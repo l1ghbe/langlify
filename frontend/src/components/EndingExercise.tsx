@@ -47,7 +47,7 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
   const ending = Math.max(...exercise.options.map((option) => option.length));
   // A long start takes two lines, and whole words as answers take three. The letters are smaller
   // then, and everything stays on the screen.
-  const startLetters = split > 9 || isWord ? 10 : 0;
+  const startLetters = isWord ? (split > 14 ? 12 : 10) : split > 9 ? 10 : 0;
   const words = exercise.before.slice(0, split).split(" ").map((word) => word.length);
   const lastLine = exercise.before.length - split + ending + exercise.after.length - 1;
   const letters = Math.max(lastLine, startLetters, ...words);

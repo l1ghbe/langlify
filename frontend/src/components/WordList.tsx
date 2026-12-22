@@ -24,12 +24,20 @@ export function WordList({ list }: { list: WordListData }) {
         {list.words.map((item) => (
           <li key={item.word}>
             <h2>
+              {item.swatch && (
+                <span className="swatch" style={{ backgroundColor: item.swatch }} aria-hidden />
+              )}
               <span className="signal" lang={language}>
                 {item.word}
               </span>{" "}
               <span className="meaning">{item.meaning}</span>
             </h2>
-            <p className="word-gender">{t(GENDERS[item.gender])}</p>
+            {item.gender && <p className="word-gender">{t(GENDERS[item.gender])}</p>}
+            {item.forms && (
+              <p className="word-gender" lang={language}>
+                {item.forms.join(", ")}
+              </p>
+            )}
             <Example example={item.example} />
             {item.note && <p className="word-note">{keepEndings(item.note)}</p>}
           </li>

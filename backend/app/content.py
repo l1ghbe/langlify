@@ -147,7 +147,11 @@ class RulePage(StrictModel):
 
 class Word(StrictModel):
     word: str
-    gender: Literal["m", "f", "n"]
+    # Only a noun with a singular has a gender. An adjective has three forms instead.
+    gender: Literal["m", "f", "n"] | None = None
+    forms: list[str] | None = Field(default=None, min_length=3, max_length=3)
+    # The colour itself, for the names of colours.
+    swatch: str | None = Field(default=None, pattern="^#[0-9a-f]{6}$")
     meaning: LocalizedText
     example: Example
     # Only if there is something to remember: the word never changes, or its gender surprises.

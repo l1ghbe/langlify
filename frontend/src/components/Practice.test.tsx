@@ -245,6 +245,8 @@ test("a word topic starts with its words and asks for a word", async () => {
       {
         word: "kawa",
         gender: "f",
+        forms: null,
+        swatch: null,
         meaning: "кофе",
         note: null,
         example: { text: "Piję [kawę].", translation: "Я пью кофе." },

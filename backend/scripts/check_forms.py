@@ -92,24 +92,45 @@ def check_course(course: Course) -> None:
             check_example(topic.name, topic.example.text, case)
 
 
+def readings(word: str) -> set[str]:
+    """Everything a noun or an adjective can be here, for example "sg:acc" or "sg:nom:f"."""
+    found = set()
+    for _, _, (_, _, tag, _, _) in dictionary.analyse(word):
+        kind, *parts = tag.split(":")
+        if kind not in ("subst", "adj") or len(parts) < 3:
+            continue
+        for number in parts[0].split("."):
+            for case in parts[1].split("."):
+                if kind == "subst":
+                    found.add(f"{number}:{case}")
+                else:
+                    found.update(f"{number}:{case}:{gender}" for gender in parts[2].split("."))
+    return found
+
+
 def check_words(page: WordPage) -> None:
     for item in page.words:
-        genders = {
-            tag.split(":")[3][0]
-            for _, _, (_, _, tag, _, _) in dictionary.analyse(item.word)
-            if tag.startswith("subst:sg") and "nom" in tag.split(":")[2].split(".")
-        }
-        report(item.gender in genders, page.name, item.word, item.gender, sorted(genders))
+        if item.forms:
+            for form, gender in zip(item.forms, ("m1", "f", "n"), strict=True):
+                report(f"sg:nom:{gender}" in readings(form), page.name, form, gender)
+        elif item.gender:
+            genders = {
+                tag.split(":")[3][0]
+                for _, _, (_, _, tag, _, _) in dictionary.analyse(item.word)
+                if tag.startswith("subst:sg") and "nom" in tag.split(":")[2].split(".")
+            }
+            report(item.gender in genders, page.name, item.word, item.gender, sorted(genders))
+        else:
+            report("pl:nom" in readings(item.word), page.name, item.word, "plural")
         for word in marked_words(item.example.text):
-            report(bool(cases_of(word, "sg")), page.name, word)
+            report(bool(readings(word)), page.name, word)
 
 
 def check_word_exercises(file: SkillFile) -> None:
     """All options must fit the phrase, so that only the meaning decides."""
     for exercise in file.exercises:
-        forms = [set().union(*cases_of(word, "sg").values()) for word in exercise.options]
-        common = set.intersection(*forms)
-        report(bool(common), exercise.id, *exercise.options, sorted(common))
+        common = set.intersection(*(readings(word) for word in exercise.options))
+        report(bool(common), exercise.id, *exercise.options, sorted(common)[:4])
 
 
 def main() -> int:

@@ -1,0 +1,389 @@
+{
+  "skill": "pl.words.family",
+  "sources": [
+    "https://eli.gov.pl/eli/DU/2025/217/ogl",
+    "https://en.wiktionary.org/wiki/Category:pl:Family"
+  ],
+  "exercises": [
+    {
+      "id": "pl-family-001",
+      "kind": "word",
+      "before": "To moja ",
+      "after": ".",
+      "options": [
+        "żona",
+        "siostra",
+        "córka"
+      ],
+      "accepted": [
+        "siostra"
+      ],
+      "translation": {
+        "ru": "Это моя сестра.",
+        "en": "This is my sister."
+      },
+      "reason": {
+        "ru": "Сестра — siostra.",
+        "en": "A sister is siostra."
+      },
+      "mistakes": {
+        "żona": {
+          "ru": "Żona — это жена. Сестра — siostra.",
+          "en": "Żona is a wife. A sister is siostra."
+        },
+        "córka": {
+          "ru": "Córka — это дочь. Сестра — siostra.",
+          "en": "Córka is a daughter. A sister is siostra."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-family-002",
+      "kind": "word",
+      "before": "Mam ",
+      "after": ".",
+      "options": [
+        "brata",
+        "syna",
+        "męża"
+      ],
+      "accepted": [
+        "brata"
+      ],
+      "translation": {
+        "ru": "У меня есть брат.",
+        "en": "I have a brother."
+      },
+      "reason": {
+        "ru": "Брат — brat, а «имею кого?» — brata.",
+        "en": "A brother is brat. After “I have” it is brata."
+      },
+      "mistakes": {
+        "syna": {
+          "ru": "Syn — это сын. Брат — brat.",
+          "en": "Syn is a son. A brother is brat."
+        },
+        "męża": {
+          "ru": "Mąż — это муж. Брат — brat.",
+          "en": "Mąż is a husband. A brother is brat."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-family-003",
+      "kind": "word",
+      "before": "Mieszkam z ",
+      "after": ".",
+      "options": [
+        "siostrami",
+        "synami",
+        "rodzicami"
+      ],
+      "accepted": [
+        "rodzicami"
+      ],
+      "translation": {
+        "ru": "Я живу с родителями.",
+        "en": "I live with my parents."
+      },
+      "reason": {
+        "ru": "Родители — rodzice, а «с родителями» — z rodzicami.",
+        "en": "Parents are rodzice, and “with my parents” is z rodzicami."
+      },
+      "mistakes": {
+        "siostrami": {
+          "ru": "Siostra — это сестра. Родители — rodzice.",
+          "en": "Siostra is a sister. Parents is rodzice."
+        },
+        "synami": {
+          "ru": "Syn — это сын. Родители — rodzice.",
+          "en": "Syn is a son. Parents is rodzice."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-family-004",
+      "kind": "word",
+      "before": "Czekam na ",
+      "after": ".",
+      "options": [
+        "mamę",
+        "tatę",
+        "babcię"
+      ],
+      "accepted": [
+        "tatę"
+      ],
+      "translation": {
+        "ru": "Я жду папу.",
+        "en": "I am waiting for my dad."
+      },
+      "reason": {
+        "ru": "Папа — tata. Слово меняется как mama: tatę.",
+        "en": "Dad is tata. The word changes like mama: tatę."
+      },
+      "mistakes": {
+        "mamę": {
+          "ru": "Mama — это мама. Папа — tata.",
+          "en": "Mama is mum. Dad is tata."
+        },
+        "babcię": {
+          "ru": "Babcia — это бабушка. Папа — tata.",
+          "en": "Babcia is a grandmother. Dad is tata."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-family-005",
+      "kind": "word",
+      "before": "To jest mój ",
+      "after": ".",
+      "options": [
+        "syn",
+        "dziadek",
+        "mąż"
+      ],
+      "accepted": [
+        "mąż"
+      ],
+      "translation": {
+        "ru": "Это мой муж.",
+        "en": "This is my husband."
+      },
+      "reason": {
+        "ru": "Муж — mąż.",
+        "en": "A husband is mąż."
+      },
+      "mistakes": {
+        "syn": {
+          "ru": "Syn — это сын. Муж — mąż.",
+          "en": "Syn is a son. A husband is mąż."
+        },
+        "dziadek": {
+          "ru": "Dziadek — это дедушка. Муж — mąż.",
+          "en": "Dziadek is a grandfather. A husband is mąż."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-family-006",
+      "kind": "word",
+      "before": "Dzwonię do ",
+      "after": ".",
+      "options": [
+        "babci",
+        "mamy",
+        "siostry"
+      ],
+      "accepted": [
+        "babci"
+      ],
+      "translation": {
+        "ru": "Я звоню бабушке.",
+        "en": "I am calling my grandmother."
+      },
+      "reason": {
+        "ru": "Бабушка — babcia. По-польски звонят «до кого?»: do babci.",
+        "en": "A grandmother is babcia. In Polish you call “to” someone: do babci."
+      },
+      "mistakes": {
+        "mamy": {
+          "ru": "Mama — это мама. Бабушка — babcia.",
+          "en": "Mama is mum. A grandmother is babcia."
+        },
+        "siostry": {
+          "ru": "Siostra — это сестра. Бабушка — babcia.",
+          "en": "Siostra is a sister. A grandmother is babcia."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-family-007",
+      "kind": "word",
+      "before": "Anna ma ",
+      "after": ".",
+      "options": [
+        "siostrę",
+        "córkę",
+        "babcię"
+      ],
+      "accepted": [
+        "córkę"
+      ],
+      "translation": {
+        "ru": "У Анны есть дочь.",
+        "en": "Anna has a daughter."
+      },
+      "reason": {
+        "ru": "Дочь — córka, а «имеет кого?» — córkę.",
+        "en": "A daughter is córka. After “has” it is córkę."
+      },
+      "mistakes": {
+        "siostrę": {
+          "ru": "Siostra — это сестра. Дочь — córka.",
+          "en": "Siostra is a sister. A daughter is córka."
+        },
+        "babcię": {
+          "ru": "Babcia — это бабушка. Дочь — córka.",
+          "en": "Babcia is a grandmother. A daughter is córka."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-family-008",
+      "kind": "word",
+      "before": "Idę do parku z ",
+      "after": ".",
+      "options": [
+        "bratem",
+        "synem",
+        "dziadkiem"
+      ],
+      "accepted": [
+        "dziadkiem"
+      ],
+      "translation": {
+        "ru": "Я иду в парк с дедушкой.",
+        "en": "I am going to the park with my grandfather."
+      },
+      "reason": {
+        "ru": "Дедушка — dziadek, а «с дедушкой» — z dziadkiem.",
+        "en": "A grandfather is dziadek, and “with my grandfather” is z dziadkiem."
+      },
+      "mistakes": {
+        "bratem": {
+          "ru": "Brat — это брат. Дедушка — dziadek.",
+          "en": "Brat is a brother. A grandfather is dziadek."
+        },
+        "synem": {
+          "ru": "Syn — это сын. Дедушка — dziadek.",
+          "en": "Syn is a son. A grandfather is dziadek."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-family-009",
+      "kind": "word",
+      "before": "Jan kocha swoją ",
+      "after": ".",
+      "options": [
+        "żonę",
+        "córkę",
+        "mamę"
+      ],
+      "accepted": [
+        "żonę"
+      ],
+      "translation": {
+        "ru": "Ян любит свою жену.",
+        "en": "Jan loves his wife."
+      },
+      "reason": {
+        "ru": "Жена — żona, а «любит кого?» — żonę.",
+        "en": "A wife is żona. After “loves” it is żonę."
+      },
+      "mistakes": {
+        "córkę": {
+          "ru": "Córka — это дочь. Жена — żona.",
+          "en": "Córka is a daughter. A wife is żona."
+        },
+        "mamę": {
+          "ru": "Mama — это мама. Жена — żona.",
+          "en": "Mama is mum. A wife is żona."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-family-010",
+      "kind": "word",
+      "before": "Ona ma ",
+      "after": ".",
+      "options": [
+        "syna",
+        "dziecko",
+        "córkę"
+      ],
+      "accepted": [
+        "dziecko"
+      ],
+      "translation": {
+        "ru": "У неё есть ребёнок.",
+        "en": "She has a child."
+      },
+      "reason": {
+        "ru": "Ребёнок — dziecko. Во фразе слово не меняется.",
+        "en": "A child is dziecko. Here the word stays as in the dictionary."
+      },
+      "mistakes": {
+        "syna": {
+          "ru": "Syn — это сын. Ребёнок — dziecko.",
+          "en": "Syn is a son. A child is dziecko."
+        },
+        "córkę": {
+          "ru": "Córka — это дочь. Ребёнок — dziecko.",
+          "en": "Córka is a daughter. A child is dziecko."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

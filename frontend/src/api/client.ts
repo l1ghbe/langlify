@@ -79,7 +79,12 @@ export interface WordList {
   about: string;
   words: {
     word: string;
-    gender: "m" | "f" | "n";
+    /** Only for a noun with a singular. */
+    gender: "m" | "f" | "n" | null;
+    /** An adjective: masculine, feminine, neuter. */
+    forms: string[] | null;
+    /** The colour itself, for the names of colours. */
+    swatch: string | null;
     meaning: string;
     note: string | null;
     example: Example;
