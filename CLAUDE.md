@@ -12,7 +12,10 @@ starting a step: it is the source of truth for scope, rules, data model and orde
   sections; all seven cases, the accusative is the model; four word topics: drinks, food,
   colours, family.
   Tabs, levels, topic parts and the roadmap are done too.
-  Next: the exam section (SPEC, "Order of work").
+  The exam tab has its dates, parts and the list of what to know.
+  Next: a page for each part of the exam (SPEC, "Order of work").
+- The exam rules change on 1 January 2027. `content/pl/exams/b1.json` keeps the day of the last check:
+  compare it with the new regulation when it is published.
 - A topic has parts, one for each level; the code of a part is the `skill` of its files. All planned
   parts are already in `content/<language>/course.json`, in a section and in a level. To write one, add
   `exercises/<topic>.json` and `rules/<topic>.json` or `words/<topic>.json`, and "soon" goes away by itself.

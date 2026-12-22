@@ -1,10 +1,12 @@
 import { useMemo, useState } from "react";
-import type { HomeData, Level, Start } from "../api/client";
+import type { HomeData, Level, Me, Start } from "../api/client";
+import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
 import { partPath, type Place, placesByCode } from "../map";
-import { Link, TODAY } from "../router";
+import { codePath, Link, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
-import { isDone, Progress } from "./Progress";
+import { isDone } from "./Progress";
+import { Step } from "./Step";
 
 function Today({ home, places }: { home: HomeData; places: Map<string, Place> }) {
   const { t, plural } = useI18n();
@@ -29,34 +31,6 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
         )}
       </div>
     </section>
-  );
-}
-
-function Step({ topic, part }: Place) {
-  const language = useTargetLanguage();
-  const state = !part.total ? "soon" : isDone(part) ? "done" : part.answered ? "started" : "new";
-  const content = (
-    <>
-      <span className={`step-mark step-${state}`} aria-hidden="true" />
-      <span className="step-name" lang={language}>
-        {topic.name}
-      </span>
-      <span className="step-question">{part.title ?? topic.title}</span>
-      <span className="topic-state">
-        <Progress of={part} />
-      </span>
-    </>
-  );
-  return (
-    <li>
-      {part.total ? (
-        <Link className="step" href={partPath(topic, part)}>
-          {content}
-        </Link>
-      ) : (
-        <div className="step">{content}</div>
-      )}
-    </li>
   );
 }
 
@@ -94,8 +68,14 @@ function RoadmapLevel({ level, steps, isOpen, onToggle }: LevelProps) {
       {/* Closed steps stay on the page for the animation, but nobody can reach them. */}
       <div className="level-steps" id={id} data-open={isOpen} inert={!isOpen}>
         <ol className="steps">
-          {steps.map((step) => (
-            <Step key={step.part.code} {...step} />
+          {steps.map(({ topic, part }) => (
+            <Step
+              key={part.code}
+              name={topic.name}
+              question={part.title ?? topic.title}
+              counts={part}
+              href={part.total ? partPath(topic, part) : null}
+            />
           ))}
         </ol>
       </div>
@@ -153,21 +133,22 @@ function StartQuestion({ home, isFirst, onStart }: StartProps) {
 
 interface HomeProps {
   home: HomeData;
-  /** null: the first visit. */
-  level: string | null;
-  exam: string | null;
+  me: Me;
   onStart: (start: Start) => void;
 }
 
 /** What to do today, and the whole way from the first letters. */
-export function Home({ home, level, exam, onStart }: HomeProps) {
-  const { t } = useI18n();
+export function Home({ home, me, onStart }: HomeProps) {
+  const { t, plural } = useI18n();
+  // No level: the first visit.
+  const { level } = me;
   const places = useMemo(() => placesByCode(home), [home]);
   const [isChoosing, setIsChoosing] = useState(false);
   // Only what the user has opened or closed. Everything else follows the chosen level.
   const [toggled, setToggled] = useState<Record<string, boolean>>({});
 
-  const goal = home.exams.find((item) => item.code === exam);
+  const goal = home.exams.find((item) => item.code === me.exam);
+  const days = me.exam_date ? daysLeft(me.exam_date) : -1;
 
   if (level === null || isChoosing) {
     return (
@@ -192,7 +173,8 @@ export function Home({ home, level, exam, onStart }: HomeProps) {
             <h2 id="roadmap">{t("roadmap")}</h2>
             {goal && (
               <p className="goal">
-                {t("goal")} <strong>{goal.title}</strong>
+                {t("goal")} <Link href={codePath(goal.code)}>{goal.title}</Link>
+                {days >= 0 && `, ${plural("daysToExam", days)}`}
               </p>
             )}
           </div>

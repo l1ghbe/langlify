@@ -1,6 +1,6 @@
 import { useI18n } from "../i18n";
 
-interface Counts {
+export interface Counts {
   total: number;
   answered: number;
   due: number;
