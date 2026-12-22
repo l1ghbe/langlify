@@ -1,0 +1,66 @@
+import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { useState } from "react";
+import { api, type Exercise } from "../api/client";
+import { useI18n } from "../i18n";
+import { EndingExercise } from "./EndingExercise";
+import { Notice } from "./Notice";
+
+/** Mistakes that are due come first, then the phrases not seen yet. */
+export function buildQueue(exercises: Exercise[]): string[] {
+  const idsIn = (state: Exercise["state"]) =>
+    exercises.filter((exercise) => exercise.state === state).map((exercise) => exercise.id);
+  return [...idsIn("due"), ...idsIn("new")];
+}
+
+export function Practice({ skillCode }: { skillCode: string }) {
+  const { t, plural, language } = useI18n();
+  const queryClient = useQueryClient();
+  const skill = useQuery({
+    queryKey: ["skill", skillCode, language],
+    queryFn: () => api.skill(skillCode),
+  });
+  // Fixed when practice starts, so that saved answers do not reorder the phrases underneath.
+  const [started, setStarted] = useState<{ queue: string[]; index: number } | null>(null);
+
+  if (skill.isPending) return <Notice text={t("loading")} />;
+  if (skill.isError) {
+    return <Notice text={t("loadFailed")} action={t("retry")} onAction={() => skill.refetch()} />;
+  }
+
+  const { exercises, title } = skill.data;
+  const { queue, index } = started ?? { queue: buildQueue(exercises), index: 0 };
+  const current = exercises.find((exercise) => exercise.id === queue[index]);
+
+  if (!current) {
+    const waiting = exercises.filter((exercise) => exercise.state === "waiting").length;
+    return (
+      <Notice
+        title={t("doneTitle")}
+        text={waiting ? plural("waiting", waiting) : t("doneClean")}
+        action={t("again")}
+        onAction={() => setStarted({ queue: exercises.map((exercise) => exercise.id), index: 0 })}
+      />
+    );
+  }
+
+  const next = async () => {
+    const isLast = index + 1 === queue.length;
+    if (isLast) await queryClient.invalidateQueries({ queryKey: ["skill", skillCode] });
+    setStarted({ queue, index: index + 1 });
+  };
+
+  return (
+    <>
+      <div className="topic">
+        <span>{title}</span>
+        <span>{plural("left", queue.length - index)}</span>
+      </div>
+      <EndingExercise
+        key={`${current.id}-${index}`}
+        exercise={current}
+        isLast={index + 1 === queue.length}
+        onNext={next}
+      />
+    </>
+  );
+}

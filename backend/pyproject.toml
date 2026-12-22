@@ -1,0 +1,41 @@
+[project]
+name = "backend"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+  "alembic>=1.20",
+  "fastapi>=0.168",
+  "psycopg[binary]>=3.3",
+  "pydantic-settings>=2.16",
+  "sqlalchemy>=2.1",
+  "uvicorn>=0.58",
+]
+
+[dependency-groups]
+dev = ["httpx>=0.29", "mypy>=2.5", "pytest>=9.2", "ruff>=0.17"]
+content = ["morfeusz2>=1.99"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "SIM", "RUF"]
+# Polish and Russian letters in the texts are intentional.
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+
+[tool.mypy]
+strict = true
+files = ["app", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

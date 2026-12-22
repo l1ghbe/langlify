@@ -1,0 +1,22 @@
+import pytest
+
+from app.domain.answers import Verdict, check_answer
+
+
+@pytest.mark.parametrize("answer", ["Poproszę kawę.", "poproszę kawę", "  Poproszę   kawę "])
+def test_ignores_case_spaces_and_full_stop(answer: str) -> None:
+    assert check_answer(answer, ["Poproszę kawę."]) is Verdict.CORRECT
+
+
+def test_missing_polish_marks_are_not_correct() -> None:
+    verdict = check_answer("Poprosze kawe", ["Poproszę kawę."])
+    assert verdict is Verdict.MISSING_MARKS
+    assert not verdict.is_correct
+
+
+def test_another_ending_is_wrong() -> None:
+    assert check_answer("Poproszę kawą", ["Poproszę kawę."]) is Verdict.WRONG
+
+
+def test_choosing_an_option_is_never_a_forgotten_mark() -> None:
+    assert check_answer("a", ["ą"], options=["a", "ą"]) is Verdict.WRONG

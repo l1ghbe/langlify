@@ -1,0 +1,73 @@
+from datetime import timedelta
+from typing import Any
+
+from fastapi.testclient import TestClient
+
+from tests.conftest import Clock
+
+SKILL = "/api/skills/pl.case.accusative"
+FIRST = "pl-acc-001"
+
+
+def answer(client: TestClient, ending: str) -> dict[str, Any]:
+    response = client.post(f"/api/exercises/{FIRST}/attempts", json={"answer": ending})
+    assert response.status_code == 201
+    result: dict[str, Any] = response.json()
+    return result
+
+
+def state(client: TestClient) -> str:
+    exercises = client.get(SKILL).json()["exercises"]
+    return str(next(item["state"] for item in exercises if item["id"] == FIRST))
+
+
+def test_solution_is_not_sent_before_the_answer(client: TestClient) -> None:
+    exercise = client.get(SKILL).json()["exercises"][0]
+    assert set(exercise) == {"id", "before", "after", "options", "translation", "state"}
+
+
+def test_correct_answer(client: TestClient) -> None:
+    assert state(client) == "new"
+    result = answer(client, "ę")
+    assert result["verdict"] == "correct"
+    assert result["solution"] == "Poproszę kawę."
+    assert result["returns_in_days"] is None
+    assert state(client) == "done"
+
+
+def test_mistake_is_explained_and_comes_back(client: TestClient, clock: Clock) -> None:
+    result = answer(client, "a")
+    assert result["verdict"] == "wrong"
+    assert "как в словаре" in result["reason"]
+    assert result["returns_in_days"] == 1
+    assert state(client) == "waiting"
+
+    clock.now += timedelta(days=1)
+    assert state(client) == "due"
+    answer(client, "ę")
+    assert state(client) == "waiting"
+
+    clock.now += timedelta(days=7)
+    answer(client, "ę")
+    clock.now += timedelta(days=30)
+    answer(client, "ę")
+    assert state(client) == "done"
+
+
+def test_language_changes_texts_but_not_progress(client: TestClient) -> None:
+    answer(client, "ę")
+    me = client.patch("/api/me", json={"base_language": "en"}).json()
+    assert me["ui_language"] == "en"
+    assert client.get(SKILL).json()["exercises"][0]["translation"] == "A coffee, please."
+    assert state(client) == "done"
+
+
+def test_unknown_items_and_foreign_hosts_are_rejected(client: TestClient) -> None:
+    assert client.get("/api/skills/nope").status_code == 404
+    assert client.post("/api/exercises/nope/attempts", json={"answer": "a"}).status_code == 404
+    assert client.get("/api/me", headers={"host": "evil.example"}).status_code == 400
+
+
+def test_security_headers(client: TestClient) -> None:
+    headers = client.get("/api/health").headers
+    assert "frame-ancestors 'none'" in headers["content-security-policy"]

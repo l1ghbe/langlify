@@ -1,0 +1,22 @@
+# 1. Build the interface.
+FROM node:22-alpine AS frontend
+WORKDIR /src
+COPY frontend/package.json frontend/package-lock.json ./
+RUN npm ci
+COPY frontend/ ./
+RUN npm run build
+
+# 2. The app itself: Python only, no Node.
+FROM python:3.13-slim
+COPY --from=ghcr.io/astral-sh/uv:0.11 /uv /bin/uv
+ENV PYTHONUNBUFFERED=1 PATH="/srv/backend/.venv/bin:$PATH"
+WORKDIR /srv/backend
+COPY backend/pyproject.toml backend/uv.lock ./
+RUN uv sync --frozen --no-dev --no-cache
+COPY backend/ ./
+COPY content/ /srv/content/
+COPY --from=frontend /src/dist /srv/frontend/dist
+RUN useradd --no-create-home app
+USER app
+EXPOSE 8000
+CMD ["sh", "-c", "alembic upgrade head && python -m app.content && exec uvicorn app.main:app --host 0.0.0.0 --port 8000"]

@@ -1,0 +1,32 @@
+services:
+  app:
+    build: .
+    ports:
+      # Only this computer can open the app: there is no sign-in yet.
+      - "127.0.0.1:${APP_PORT:-8000}:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg://app:${DB_PASSWORD:-app}@db:5432/app
+      DEV_CLOCK_OFFSET_DAYS: ${DEV_CLOCK_OFFSET_DAYS:-0}
+    depends_on:
+      db:
+        condition: service_healthy
+    mem_limit: 256m
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-app}
+      POSTGRES_DB: app
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      # Over TCP: during the first start the database answers only through its socket.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U app"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    mem_limit: 256m
+
+volumes:
+  db-data:

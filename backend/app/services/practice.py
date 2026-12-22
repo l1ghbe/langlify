@@ -1,0 +1,109 @@
+"""Use cases: which exercises to show, and what happens after an answer."""
+
+from dataclasses import dataclass
+from datetime import datetime
+from typing import Literal
+
+from sqlalchemy import select
+from sqlalchemy.orm import Session
+
+from app.content import EndingExercise
+from app.db.models import Attempt, Exercise, ReviewCard, Skill, User
+from app.domain.answers import Verdict, check_answer
+from app.domain.schedule import Card, after_answer
+
+# new: not answered yet; due: a mistake to repeat now; waiting: it will come back later;
+# done: answered correctly, nothing to repeat.
+State = Literal["new", "due", "waiting", "done"]
+
+
+class NotFoundError(Exception):
+    pass
+
+
+@dataclass(frozen=True, slots=True)
+class PracticeItem:
+    exercise: EndingExercise
+    state: State
+
+
+@dataclass(frozen=True, slots=True)
+class AnswerResult:
+    exercise: EndingExercise
+    verdict: Verdict
+    returns_at: datetime | None
+
+
+def _to_card(row: ReviewCard | None) -> Card | None:
+    return Card(row.stage, row.due_at, row.learned_at) if row else None
+
+
+def _state(card: Card | None, *, answered: bool, now: datetime) -> State:
+    if card is not None and card.learned_at is None:
+        return "due" if card.is_due(now) else "waiting"
+    return "done" if answered else "new"
+
+
+def list_practice(
+    session: Session, user: User, skill_code: str, now: datetime
+) -> tuple[Skill, list[PracticeItem]]:
+    skill = session.get(Skill, skill_code)
+    if skill is None:
+        raise NotFoundError(skill_code)
+    exercises = session.scalars(
+        select(Exercise)
+        .where(Exercise.skill_code == skill_code, Exercise.is_active)
+        .order_by(Exercise.position)
+    ).all()
+    cards = {
+        row.exercise_id: row
+        for row in session.scalars(select(ReviewCard).where(ReviewCard.user_id == user.id))
+    }
+    answered = set(
+        session.scalars(select(Attempt.exercise_id).where(Attempt.user_id == user.id).distinct())
+    )
+    items = [
+        PracticeItem(
+            exercise=EndingExercise.model_validate(row.payload),
+            state=_state(_to_card(cards.get(row.id)), answered=row.id in answered, now=now),
+        )
+        for row in exercises
+    ]
+    return skill, items
+
+
+def answer_exercise(
+    session: Session, user: User, exercise_id: str, answer: str, now: datetime
+) -> AnswerResult:
+    """Check the answer, then save the attempt and its review card in one transaction."""
+    row = session.get(Exercise, exercise_id)
+    if row is None or not row.is_active:
+        raise NotFoundError(exercise_id)
+    exercise = EndingExercise.model_validate(row.payload)
+    verdict = check_answer(answer, exercise.accepted, exercise.options)
+
+    # Two quick answers must not overwrite each other's card, so they take turns.
+    session.refresh(user, with_for_update=True)
+    session.add(
+        Attempt(
+            user_id=user.id,
+            exercise_id=exercise_id,
+            answer=answer,
+            verdict=verdict,
+            created_at=now,
+        )
+    )
+    stored = session.get(ReviewCard, (user.id, exercise_id))
+    card = after_answer(_to_card(stored), is_correct=verdict.is_correct, now=now)
+    if card is not None:
+        session.merge(
+            ReviewCard(
+                user_id=user.id,
+                exercise_id=exercise_id,
+                stage=card.stage,
+                due_at=card.due_at,
+                learned_at=card.learned_at,
+            )
+        )
+    returns_at = card.due_at if card and card.learned_at is None else None
+    return AnswerResult(exercise, verdict, returns_at)
