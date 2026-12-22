@@ -1,0 +1,390 @@
+{
+  "skill": "pl.words.drinks",
+  "sources": [
+    "https://elon.io/grammar/polish/expressions/at-the-restaurant",
+    "https://elon.io/grammar/polish/cases/genitive/partitive",
+    "https://en.wikipedia.org/wiki/Kompot"
+  ],
+  "exercises": [
+    {
+      "id": "pl-drinks-001",
+      "kind": "word",
+      "before": "Poproszę ",
+      "after": ".",
+      "options": [
+        "kawę",
+        "herbatę",
+        "wodę"
+      ],
+      "accepted": [
+        "herbatę"
+      ],
+      "translation": {
+        "ru": "Чай, пожалуйста.",
+        "en": "A tea, please."
+      },
+      "reason": {
+        "ru": "Чай — herbata. Когда просишь, -a меняется на -ę.",
+        "en": "Tea is herbata. When you ask for it, -a turns into -ę."
+      },
+      "mistakes": {
+        "kawę": {
+          "ru": "Kawa — это кофе. Чай — herbata.",
+          "en": "Kawa is coffee. Tea is herbata."
+        },
+        "wodę": {
+          "ru": "Woda — это вода. Чай — herbata.",
+          "en": "Woda is water. Tea is herbata."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-002",
+      "kind": "word",
+      "before": "Kawa z ",
+      "after": ".",
+      "options": [
+        "mlekiem",
+        "sokiem",
+        "winem"
+      ],
+      "accepted": [
+        "mlekiem"
+      ],
+      "translation": {
+        "ru": "Кофе с молоком.",
+        "en": "Coffee with milk."
+      },
+      "reason": {
+        "ru": "Молоко — mleko, а «с молоком» — z mlekiem.",
+        "en": "Milk is mleko, and “with milk” is z mlekiem."
+      },
+      "mistakes": {
+        "sokiem": {
+          "ru": "Sok — это сок. Молоко — mleko.",
+          "en": "Sok is juice. Milk is mleko."
+        },
+        "winem": {
+          "ru": "Wino — это вино. Молоко — mleko.",
+          "en": "Wino is wine. Milk is mleko."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-003",
+      "kind": "word",
+      "before": "Piję ",
+      "after": ".",
+      "options": [
+        "wodę",
+        "sok",
+        "piwo"
+      ],
+      "accepted": [
+        "sok"
+      ],
+      "translation": {
+        "ru": "Я пью сок.",
+        "en": "I am drinking juice."
+      },
+      "reason": {
+        "ru": "Сок — sok. Слово не меняется, как и в русском.",
+        "en": "Juice is sok. Here the word stays as in the dictionary."
+      },
+      "mistakes": {
+        "wodę": {
+          "ru": "Woda — это вода. Сок звучит почти как в русском: sok.",
+          "en": "Woda is water. Juice is sok."
+        },
+        "piwo": {
+          "ru": "Piwo — это пиво. Сок — sok.",
+          "en": "Piwo is beer. Juice is sok."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-004",
+      "kind": "word",
+      "before": "Szklanka ",
+      "after": ".",
+      "options": [
+        "mleka",
+        "soku",
+        "wody"
+      ],
+      "accepted": [
+        "wody"
+      ],
+      "translation": {
+        "ru": "Стакан воды.",
+        "en": "A glass of water."
+      },
+      "reason": {
+        "ru": "Вода — woda, а «стакан чего?» — wody.",
+        "en": "Water is woda, and “a glass of water” is szklanka wody."
+      },
+      "mistakes": {
+        "mleka": {
+          "ru": "Mleko — это молоко. Вода — woda.",
+          "en": "Mleko is milk. Water is woda."
+        },
+        "soku": {
+          "ru": "Sok — это сок. Вода — woda.",
+          "en": "Sok is juice. Water is woda."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-005",
+      "kind": "word",
+      "before": "Butelka ",
+      "after": ".",
+      "options": [
+        "wina",
+        "piwa",
+        "mleka"
+      ],
+      "accepted": [
+        "wina"
+      ],
+      "translation": {
+        "ru": "Бутылка вина.",
+        "en": "A bottle of wine."
+      },
+      "reason": {
+        "ru": "Вино — wino, а «бутылка чего?» — wina.",
+        "en": "Wine is wino, and “a bottle of wine” is butelka wina."
+      },
+      "mistakes": {
+        "piwa": {
+          "ru": "Piwo — это пиво. Вино — wino.",
+          "en": "Piwo is beer. Wine is wino."
+        },
+        "mleka": {
+          "ru": "Mleko — это молоко. Вино — wino.",
+          "en": "Mleko is milk. Wine is wino."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-006",
+      "kind": "word",
+      "before": "Dzieci piją ",
+      "after": ".",
+      "options": [
+        "kompot",
+        "kakao",
+        "mleko"
+      ],
+      "accepted": [
+        "kakao"
+      ],
+      "translation": {
+        "ru": "Дети пьют какао.",
+        "en": "The children are drinking cocoa."
+      },
+      "reason": {
+        "ru": "Какао — kakao. Это слово никогда не меняется.",
+        "en": "Cocoa is kakao. This word never changes."
+      },
+      "mistakes": {
+        "kompot": {
+          "ru": "Kompot — это компот. Какао — kakao.",
+          "en": "Kompot is a fruit drink. Cocoa is kakao."
+        },
+        "mleko": {
+          "ru": "Mleko — это молоко. Какао — kakao.",
+          "en": "Mleko is milk. Cocoa is kakao."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-007",
+      "kind": "word",
+      "before": "Babcia robi ",
+      "after": ".",
+      "options": [
+        "lemoniadę",
+        "herbatę",
+        "kompot"
+      ],
+      "accepted": [
+        "kompot"
+      ],
+      "translation": {
+        "ru": "Бабушка делает компот.",
+        "en": "Grandma is making a boiled fruit drink."
+      },
+      "reason": {
+        "ru": "Компот — kompot, слово то же.",
+        "en": "A drink made by boiling fruit is kompot. Many Polish families make it at home."
+      },
+      "mistakes": {
+        "lemoniadę": {
+          "ru": "Lemoniada — это лимонад. Компот — kompot.",
+          "en": "Lemoniada is lemonade. Boiled fruit makes kompot."
+        },
+        "herbatę": {
+          "ru": "Herbata — это чай. Компот — kompot.",
+          "en": "Herbata is tea. A boiled fruit drink is kompot."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-008",
+      "kind": "word",
+      "before": "Nie piję ",
+      "after": ".",
+      "options": [
+        "piwa",
+        "wina",
+        "kawy"
+      ],
+      "accepted": [
+        "piwa"
+      ],
+      "translation": {
+        "ru": "Я не пью пиво.",
+        "en": "I do not drink beer."
+      },
+      "reason": {
+        "ru": "Пиво — piwo, а после «не пью» — piwa.",
+        "en": "Beer is piwo, and after “not” it is piwa."
+      },
+      "mistakes": {
+        "wina": {
+          "ru": "Wino — это вино. Пиво — piwo.",
+          "en": "Wino is wine. Beer is piwo."
+        },
+        "kawy": {
+          "ru": "Kawa — это кофе. Пиво — piwo.",
+          "en": "Kawa is coffee. Beer is piwo."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-009",
+      "kind": "word",
+      "before": "Latem piję ",
+      "after": ".",
+      "options": [
+        "herbatę",
+        "lemoniadę",
+        "kawę"
+      ],
+      "accepted": [
+        "lemoniadę"
+      ],
+      "translation": {
+        "ru": "Летом я пью лимонад.",
+        "en": "I drink lemonade in summer."
+      },
+      "reason": {
+        "ru": "Лимонад — lemoniada, по-польски «она», поэтому -ę.",
+        "en": "Lemonade is lemoniada. What you drink changes -a to -ę."
+      },
+      "mistakes": {
+        "herbatę": {
+          "ru": "Herbata — это чай. Лимонад — lemoniada.",
+          "en": "Herbata is tea. Lemonade is lemoniada."
+        },
+        "kawę": {
+          "ru": "Kawa — это кофе. Лимонад — lemoniada.",
+          "en": "Kawa is coffee. Lemonade is lemoniada."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-010",
+      "kind": "word",
+      "before": "Rano piję ",
+      "after": ".",
+      "options": [
+        "wodę",
+        "kawę",
+        "herbatę"
+      ],
+      "accepted": [
+        "kawę"
+      ],
+      "translation": {
+        "ru": "Утром я пью кофе.",
+        "en": "I drink coffee in the morning."
+      },
+      "reason": {
+        "ru": "Кофе — kawa, по-польски «она», поэтому -ę.",
+        "en": "Coffee is kawa. What you drink changes -a to -ę."
+      },
+      "mistakes": {
+        "wodę": {
+          "ru": "Woda — это вода. Кофе — kawa.",
+          "en": "Woda is water. Coffee is kawa."
+        },
+        "herbatę": {
+          "ru": "Herbata — это чай. Кофе — kawa.",
+          "en": "Herbata is tea. Coffee is kawa."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

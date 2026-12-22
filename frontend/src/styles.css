@@ -278,6 +278,18 @@ main {
   color: var(--green);
 }
 
+/* Whole words are too long for a row on a phone, so they stand one under another. */
+.endings-words {
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.endings-words .ending {
+  height: 58px;
+  padding-bottom: 4px;
+  font-size: 42px;
+}
+
 .primary {
   min-height: 60px;
   padding: 0 28px;
@@ -546,6 +558,42 @@ a.primary {
   color: var(--green);
 }
 
+.word-about {
+  max-width: 34em;
+  font-size: 22px;
+  line-height: 30px;
+}
+
+.words {
+  display: grid;
+  gap: 32px 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rule .words h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+.words .signal {
+  font-size: 30px;
+}
+
+.word-gender,
+.word-note {
+  font-size: 17px;
+  line-height: 23px;
+  color: var(--mint);
+}
+
+.word-note {
+  margin-top: 6px;
+  color: white;
+}
+
 .contrast {
   margin-top: 14px;
   padding-left: 16px;
@@ -666,6 +714,10 @@ html:has(.rule-dialog[open]) {
     align-items: end;
     gap: clamp(32px, 6vw, 96px);
     padding-bottom: 8px;
+  }
+
+  .words {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .topics {

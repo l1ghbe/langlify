@@ -4,7 +4,7 @@ from typing import Literal, Self
 
 from pydantic import BaseModel, Field
 
-from app.content import BaseLanguage, EndingRow, RuleExample, RulePage, RulePoint
+from app.content import BaseLanguage, EndingRow, RuleExample, RulePage, RulePoint, WordPage
 from app.domain.answers import Verdict
 from app.services.practice import State
 
@@ -26,6 +26,7 @@ class ExerciseOut(BaseModel):
     id: str
     skill: str
     topic: str
+    kind: Literal["ending", "word"]
     before: str
     after: str
     options: list[str]
@@ -99,6 +100,7 @@ class EndingRowOut(BaseModel):
 
 
 class RuleOut(BaseModel):
+    kind: Literal["rule"] = "rule"
     name: str
     title: str
     idea: RulePointOut
@@ -142,6 +144,43 @@ class RuleOut(BaseModel):
             singular=[row(item) for item in rule.endings.singular],
             plural=[row(item) for item in rule.endings.plural],
             traps=[point(item) for item in rule.traps],
+        )
+
+
+class WordOut(BaseModel):
+    word: str
+    gender: Literal["m", "f", "n"]
+    meaning: str
+    note: str | None
+    example: ExampleOut
+
+
+class WordListOut(BaseModel):
+    kind: Literal["words"] = "words"
+    name: str
+    title: str
+    about: str
+    words: list[WordOut]
+
+    @classmethod
+    def of(cls, page: WordPage, language: BaseLanguage) -> Self:
+        return cls(
+            name=page.name,
+            title=page.title.in_language(language),
+            about=page.about.in_language(language),
+            words=[
+                WordOut(
+                    word=item.word,
+                    gender=item.gender,
+                    meaning=item.meaning.in_language(language),
+                    note=item.note.in_language(language) if item.note else None,
+                    example=ExampleOut(
+                        text=item.example.text,
+                        translation=item.example.translation.in_language(language),
+                    ),
+                )
+                for item in page.words
+            ],
         )
 
 

@@ -7,11 +7,13 @@ starting a step: it is the source of truth for scope, rules, data model and orde
 
 - Step 1 of section 11 is done: containers, CI, database, two languages, five accusative exercises
   working from the screen to the database.
-- Step 2 is in progress. Each topic is a rule page (SPEC, "Rule pages") and ten exercises. Done:
-  the home screen with sections; cases: all seven; the accusative is the model.
-  Next: words (drinks is the model), then verbs. One topic is one pull request.
+- Step 2 is in progress. A grammar topic is a rule page and ten exercises (SPEC, "Rule pages"), a
+  word topic is a word list and ten exercises (SPEC, "Word topics"). Done: the home screen with
+  sections; all seven cases, the accusative is the model; drinks, the model for words.
+  Next: the owner's review of drinks, then food, colours, family, then verbs. One topic is one pull
+  request.
 - A new topic: its place on the home screen is already in `content/<language>/course.json`; add
-  `exercises/<topic>.json` and `rules/<topic>.json`, and "soon" goes away by itself.
+  `exercises/<topic>.json` and `rules/<topic>.json` or `words/<topic>.json`, and "soon" goes away by itself.
 
 ## Commands
 

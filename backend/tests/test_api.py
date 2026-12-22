@@ -27,6 +27,7 @@ def test_solution_is_not_sent_before_the_answer(client: TestClient) -> None:
         "id",
         "skill",
         "topic",
+        "kind",
         "before",
         "after",
         "options",
@@ -141,3 +142,14 @@ def test_mistakes_of_all_topics_are_repeated_together(client: TestClient, clock:
         ("pl-acc-001", "biernik"),
         ("pl-gen-001", "dopełniacz"),
     ]
+
+
+def test_a_word_topic_has_a_list_instead_of_a_rule(client: TestClient) -> None:
+    page = client.get("/api/skills/pl.words.drinks/rule").json()
+    assert page["kind"] == "words"
+    assert (page["words"][0]["word"], page["words"][0]["meaning"]) == ("woda", "вода")
+
+    exercise = client.get("/api/skills/pl.words.drinks").json()["exercises"][0]
+    assert exercise["kind"] == "word"
+    result = client.post(f"/api/exercises/{exercise['id']}/attempts", json={"answer": "herbatę"})
+    assert result.json()["solution"] == "Poproszę herbatę."

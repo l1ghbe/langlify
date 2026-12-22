@@ -1,24 +1,12 @@
 import { keepPreviousData, useQuery } from "@tanstack/react-query";
-import { api, type EndingRow, type Example as ExampleData, type RulePoint, type SignalWord } from "../api/client";
+import { api, type EndingRow, type Rule, type RulePoint, type SignalWord } from "../api/client";
 import { useI18n } from "../i18n";
 import { useTargetLanguage } from "../targetLanguage";
+import { Example, keepEndings } from "./Example";
 import { MarkedText } from "./MarkedText";
 import { Notice } from "./Notice";
 import { Skeleton } from "./Skeleton";
-
-/** Keeps "-ę" on one line: an invisible joiner after the hyphen forbids the break. */
-const keepEndings = (text: string) => text.replace(/(?<!\p{L})-(?=\p{L})/gu, "-\u2060");
-
-function Example({ example }: { example: ExampleData }) {
-  return (
-    <p className="example">
-      <span className="example-text">
-        <MarkedText text={example.text} />
-      </span>
-      <span className="example-translation">{example.translation}</span>
-    </p>
-  );
-}
+import { WordList } from "./WordList";
 
 function Points({ points }: { points: RulePoint[] }) {
   return (
@@ -95,21 +83,9 @@ function Endings({ caption, rows }: { caption: string; rows: EndingRow[] }) {
 }
 
 /** When do I need this, and what do I change? The parts are described in SPEC, "Rule pages". */
-export function RulePage({ skillCode }: { skillCode: string }) {
-  const { t, language: baseLanguage } = useI18n();
+function RuleArticle({ rule }: { rule: Rule }) {
+  const { t } = useI18n();
   const language = useTargetLanguage();
-  const query = useQuery({
-    queryKey: ["rule", skillCode, baseLanguage],
-    queryFn: () => api.rule(skillCode),
-    placeholderData: keepPreviousData,
-  });
-
-  if (query.isPending) return <Skeleton />;
-  if (query.isError) {
-    return <Notice text={t("loadFailed")} action={t("retry")} onAction={() => query.refetch()} />;
-  }
-
-  const rule = query.data;
   const verbs = rule.signals.filter((signal) => signal.kind === "verb");
   const prepositions = rule.signals.filter((signal) => signal.kind === "preposition");
   return (
@@ -155,4 +131,21 @@ export function RulePage({ skillCode }: { skillCode: string }) {
       </section>
     </article>
   );
+}
+
+/** What to read before the exercises: a rule or a word list. */
+export function RulePage({ skillCode }: { skillCode: string }) {
+  const { t, language } = useI18n();
+  const query = useQuery({
+    queryKey: ["rule", skillCode, language],
+    queryFn: () => api.rule(skillCode),
+    placeholderData: keepPreviousData,
+  });
+
+  if (query.isPending) return <Skeleton />;
+  if (query.isError) {
+    return <Notice text={t("loadFailed")} action={t("retry")} onAction={() => query.refetch()} />;
+  }
+
+  return query.data.kind === "words" ? <WordList list={query.data} /> : <RuleArticle rule={query.data} />;
 }

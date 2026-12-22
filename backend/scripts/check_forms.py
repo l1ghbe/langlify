@@ -8,7 +8,7 @@ import sys
 import morfeusz2
 
 from app.config import get_settings
-from app.content import Course, RulePage, SkillFile, marked_words, read_content
+from app.content import Course, RulePage, SkillFile, WordPage, marked_words, read_content
 
 CASE_TAGS = {
     "pl.case.nominative": "nom",
@@ -92,14 +92,39 @@ def check_course(course: Course) -> None:
             check_example(topic.name, topic.example.text, case)
 
 
+def check_words(page: WordPage) -> None:
+    for item in page.words:
+        genders = {
+            tag.split(":")[3][0]
+            for _, _, (_, _, tag, _, _) in dictionary.analyse(item.word)
+            if tag.startswith("subst:sg") and "nom" in tag.split(":")[2].split(".")
+        }
+        report(item.gender in genders, page.name, item.word, item.gender, sorted(genders))
+        for word in marked_words(item.example.text):
+            report(bool(cases_of(word, "sg")), page.name, word)
+
+
+def check_word_exercises(file: SkillFile) -> None:
+    """All options must fit the phrase, so that only the meaning decides."""
+    for exercise in file.exercises:
+        forms = [set().union(*cases_of(word, "sg").values()) for word in exercise.options]
+        common = set.intersection(*forms)
+        report(bool(common), exercise.id, *exercise.options, sorted(common))
+
+
 def main() -> int:
     content = read_content(get_settings().content_dir)
     for course in content.courses:
         check_course(course)
     for file in content.skills:
-        check_exercises(file, CASE_TAGS[file.skill])
+        if file.skill in CASE_TAGS:
+            check_exercises(file, CASE_TAGS[file.skill])
+        else:
+            check_word_exercises(file)
     for rule in content.rules:
         check_rule(rule, CASE_TAGS[rule.skill])
+    for page in content.words:
+        check_words(page)
     return 1 if problems else 0
 
 

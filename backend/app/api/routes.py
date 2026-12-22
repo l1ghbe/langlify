@@ -19,13 +19,14 @@ from app.api.schemas import (
     SectionOut,
     SkillOut,
     TopicOut,
+    WordListOut,
 )
-from app.content import BaseLanguage
+from app.content import BaseLanguage, WordPage
 from app.db.models import User
 from app.domain.schedule import days_until
 from app.services.home import TopicProgress, read_home
 from app.services.practice import PracticeItem, answer_exercise, list_due, list_practice
-from app.services.rules import read_rule
+from app.services.rules import read_page
 
 router = APIRouter(prefix="/api")
 
@@ -104,6 +105,7 @@ def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
         id=item.exercise.id,
         skill=item.skill.code,
         topic=item.skill.name,
+        kind=item.exercise.kind,
         before=item.exercise.before,
         after=item.exercise.after,
         options=item.exercise.options,
@@ -133,10 +135,13 @@ def read_skill(
 
 
 @router.get("/skills/{code}/rule")
-def read_skill_rule(
+def read_skill_page(
     code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
-) -> RuleOut:
-    return RuleOut.of(read_rule(session, code), language)
+) -> RuleOut | WordListOut:
+    page = read_page(session, code)
+    if isinstance(page, WordPage):
+        return WordListOut.of(page, language)
+    return RuleOut.of(page, language)
 
 
 @router.post("/exercises/{exercise_id}/attempts", status_code=201)

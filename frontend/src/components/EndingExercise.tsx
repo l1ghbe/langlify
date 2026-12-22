@@ -19,6 +19,7 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
   const endings = useRef<HTMLDivElement>(null);
   const attempt = useMutation({ mutationFn: (ending: string) => api.answer(exercise.id, ending) });
   const result = attempt.data;
+  const isWord = exercise.kind === "word";
   const isCorrect = result?.verdict === "correct";
   const shown = result?.accepted;
 
@@ -44,8 +45,9 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
   const split = exercise.before.lastIndexOf(" ") + 1;
   // The longest line that cannot be broken decides how large the letters may be.
   const ending = Math.max(...exercise.options.map((option) => option.length));
-  // A long start takes two lines, so the letters are smaller, and the answers stay on the screen.
-  const startLetters = split > 9 ? 10 : 0;
+  // A long start takes two lines, and whole words as answers take three. The letters are smaller
+  // then, and everything stays on the screen.
+  const startLetters = split > 9 || isWord ? 10 : 0;
   const words = exercise.before.slice(0, split).split(" ").map((word) => word.length);
   const lastLine = exercise.before.length - split + ending + exercise.after.length - 1;
   const letters = Math.max(lastLine, startLetters, ...words);
@@ -64,7 +66,7 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
               ref={slot}
               className={result ? `slot slot-filled ${isCorrect ? "slot-right" : "slot-calm"}` : "slot"}
             >
-              {shown ?? <span aria-label={t("emptyEnding")}>?</span>}
+              {shown ?? <span aria-label={t(isWord ? "emptyWord" : "emptyEnding")}>?</span>}
             </span>
             {/* A question or a call looks like one. A full stop would only take space. */}
             {exercise.after !== "." && exercise.after}
@@ -76,7 +78,7 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
         <div className="feedback" aria-live="polite">
           {result ? (
             <>
-              <h2 className={isCorrect ? "pop" : undefined}>{isCorrect ? t("correct") : t("wrong")}</h2>
+              <h2 className={isCorrect ? "pop" : undefined}>{isCorrect ? t("correct") : t(isWord ? "wrongWord" : "wrong")}</h2>
               <p>{result.reason}</p>
               {!isCorrect && <p className="returns">{t("repeatsToday")}</p>}
               {result.returns_in_days !== null && (
@@ -84,11 +86,11 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
               )}
             </>
           ) : (
-            <p>{attempt.isError ? t("saveFailed") : t("chooseEnding")}</p>
+            <p>{attempt.isError ? t("saveFailed") : t(isWord ? "chooseWord" : "chooseEnding")}</p>
           )}
         </div>
 
-        <div className="endings" ref={endings} style={{ "--letters": ending } as CSSProperties}>
+        <div className={isWord ? "endings endings-words" : "endings"} ref={endings} style={{ "--letters": ending } as CSSProperties}>
           {exercise.options.map((ending) => (
             <button
               key={ending}
@@ -107,7 +109,7 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
         {/* The rule opens only after the answer: before it, the exercise stays an exercise. */}
         <div className={result ? "actions" : "actions hidden"}>
           <button type="button" className="secondary" disabled={!result} onClick={onOpenRule}>
-            {t("rule")}
+            {t(isWord ? "words" : "rule")}
           </button>
           <button
             ref={nextButton}

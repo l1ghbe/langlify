@@ -111,7 +111,7 @@ export function Practice({ skillCode }: Props) {
             {t("again")}
           </button>
           <button type="button" className="secondary" onClick={() => setOpenRule(skillCode)}>
-            {t("rule")}
+            {t(exercises[0]?.kind === "word" ? "words" : "rule")}
           </button>
         </Notice>
         {ruleDialog}

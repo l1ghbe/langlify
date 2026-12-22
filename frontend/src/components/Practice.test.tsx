@@ -7,6 +7,7 @@ import { createTranslator, I18nContext, type Language } from "../i18n";
 import { buildQueue, Practice } from "./Practice";
 
 const rule: Rule = {
+  kind: "rule",
   name: "biernik",
   title: "Винительный падеж",
   idea: { text: "Идея", example: { text: "Piję kaw[ę].", translation: "Я пью кофе." } },
@@ -38,6 +39,7 @@ const exercise = (id: string, state: Exercise["state"]): Exercise => ({
   id,
   skill: "x",
   topic: "biernik",
+  kind: "ending",
   state,
   before: "Poproszę kaw",
   after: ".",
@@ -231,4 +233,30 @@ test("coming back to a topic does not repeat what has been answered", async () =
   await new Promise((resolve) => setTimeout(resolve, 10));
   render(screenWithPractice);
   expect(await screen.findByText("Осталась 1 фраза")).toBeTruthy();
+});
+
+test("a word topic starts with its words and asks for a word", async () => {
+  vi.spyOn(api, "rule").mockResolvedValue({
+    kind: "words",
+    name: "napoje",
+    title: "Напитки",
+    about: "Двенадцать слов",
+    words: [
+      {
+        word: "kawa",
+        gender: "f",
+        meaning: "кофе",
+        note: null,
+        example: { text: "Piję [kawę].", translation: "Я пью кофе." },
+      },
+    ],
+  });
+  vi.spyOn(api, "skill").mockResolvedValue(
+    skill({ ...exercise("1", "new"), kind: "word", before: "Poproszę ", options: ["kawę", "wodę"] }),
+  );
+  renderPractice();
+  expect(await screen.findByText("женский род")).toBeTruthy();
+  await press("К фразам");
+  expect(screen.getByText("Выбери слово")).toBeTruthy();
+  expect(screen.getByRole("button", { name: "wodę" })).toBeTruthy();
 });

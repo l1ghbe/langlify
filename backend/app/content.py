@@ -31,11 +31,11 @@ class LocalizedText(StrictModel):
         return self.ru if language == "ru" else self.en
 
 
-class EndingExercise(StrictModel):
-    """Choose the ending: "Poproszę kaw" + "ę" + "."."""
+class ChoiceExercise(StrictModel):
+    """Choose what is missing: an ending ("Poproszę kaw" + "ę") or a word ("Poproszę " + "kawę")."""
 
     id: str
-    kind: Literal["ending"]
+    kind: Literal["ending", "word"]
     before: str
     after: str
     options: list[str] = Field(min_length=2)
@@ -66,7 +66,7 @@ class EndingExercise(StrictModel):
 class SkillFile(StrictModel):
     skill: str
     sources: list[str]
-    exercises: list[EndingExercise] = Field(min_length=1)
+    exercises: list[ChoiceExercise] = Field(min_length=1)
 
 
 # The part that changes is in brackets, wherever it is: "Piję kaw[ę].", "[Będę] czytać."
@@ -120,6 +120,7 @@ class EndingTables(StrictModel):
 class RulePage(StrictModel):
     """When do I need this, and what do I change? The parts are described in SPEC, "Rule pages"."""
 
+    kind: Literal["rule"] = "rule"
     skill: str
     name: str
     title: LocalizedText
@@ -142,6 +143,33 @@ class RulePage(StrictModel):
             *(signal.example for signal in self.signals),
             *contrasts,
         ]
+
+
+class Word(StrictModel):
+    word: str
+    gender: Literal["m", "f", "n"]
+    meaning: LocalizedText
+    example: Example
+    # Only if there is something to remember: the word never changes, or its gender surprises.
+    note: LocalizedText | None = None
+
+
+class WordPage(StrictModel):
+    """The page of a word topic. The parts are described in SPEC, "Word topics"."""
+
+    kind: Literal["words"]
+    skill: str
+    name: str
+    title: LocalizedText
+    about: LocalizedText
+    words: list[Word] = Field(min_length=1)
+    sources: list[str] = Field(min_length=1)
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+
+# What a topic has to read before its exercises.
+type Page = RulePage | WordPage
 
 
 class Topic(StrictModel):
@@ -175,6 +203,11 @@ class Content(NamedTuple):
     courses: list[Course]
     skills: list[SkillFile]
     rules: list[RulePage]
+    words: list[WordPage]
+
+    @property
+    def pages(self) -> list[Page]:
+        return [*self.rules, *self.words]
 
 
 def _read[Model: BaseModel](content_dir: Path, pattern: str, model: type[Model]) -> list[Model]:
@@ -191,6 +224,8 @@ def read_content(content_dir: Path) -> Content:
     courses = _read(content_dir, "*/course.json", Course)
     skills = _read(content_dir, "*/exercises/*.json", SkillFile)
     rules = _read(content_dir, "*/rules/*.json", RulePage)
+    words = _read(content_dir, "*/words/*.json", WordPage)
+    content = Content(courses, skills, rules, words)
 
     topics = [topic.code for course in courses for topic in course.topics]
     if _has_repeats(topics):
@@ -198,11 +233,11 @@ def read_content(content_dir: Path) -> Content:
     if _has_repeats([exercise.id for file in skills for exercise in file.exercises]):
         raise ValueError("exercise ids must be unique")
     written = sorted(file.skill for file in skills)
-    if sorted(rule.skill for rule in rules) != written or _has_repeats(written):
-        raise ValueError("every topic with exercises needs exactly one rule page")
+    if sorted(page.skill for page in content.pages) != written or _has_repeats(written):
+        raise ValueError("every topic with exercises needs exactly one rule page or word list")
     if unknown := set(written) - set(topics):
         raise ValueError(f"topics missing from course.json: {sorted(unknown)}")
-    return Content(courses, skills, rules)
+    return content
 
 
 def load_content(session: Session, content: Content) -> None:
@@ -227,7 +262,7 @@ def load_content(session: Session, content: Content) -> None:
                 insert(Exercise).values(row).on_conflict_do_update(index_elements=["id"], set_=row)
             )
     session.add_all(
-        Rule(skill_code=rule.skill, payload=rule.model_dump()) for rule in content.rules
+        Rule(skill_code=page.skill, payload=page.model_dump()) for page in content.pages
     )
 
 

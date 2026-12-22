@@ -11,6 +11,8 @@ export interface Exercise {
   /** The code and the name of its topic. */
   skill: string;
   topic: string;
+  /** What is chosen: the ending of a word, or the word itself. */
+  kind: "ending" | "word";
   before: string;
   after: string;
   options: string[];
@@ -70,7 +72,22 @@ export interface EndingRow {
   note: string;
 }
 
+export interface WordList {
+  kind: "words";
+  name: string;
+  title: string;
+  about: string;
+  words: {
+    word: string;
+    gender: "m" | "f" | "n";
+    meaning: string;
+    note: string | null;
+    example: Example;
+  }[];
+}
+
 export interface Rule {
+  kind: "rule";
   name: string;
   title: string;
   idea: RulePoint;
@@ -107,7 +124,7 @@ export const api = {
   home: () => request<HomeData>("/home"),
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
-  rule: (code: string) => request<Rule>(`/skills/${encodeURIComponent(code)}/rule`),
+  rule: (code: string) => request<Rule | WordList>(`/skills/${encodeURIComponent(code)}/rule`),
   answer: (id: string, answer: string) =>
     request<AttemptResult>(`/exercises/${encodeURIComponent(id)}/attempts`, "POST", { answer }),
 };
