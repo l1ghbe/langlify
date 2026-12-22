@@ -132,8 +132,15 @@ real exam, and the page says that too, next to the link to official recordings. 
 free voice were considered: the licence of the Polish voices of Piper is unclear for a public
 product. Recordings by real people come after the MVP.
 
-The law on the Polish language changes on 1 January 2027. Before the exam section is written, the
-regulation is checked again.
+**The rules are about to change.** The amended law on the Polish language
+([Dz.U. 2026 poz. 676](https://eli.gov.pl/eli/DU/2026/676/ogl)) applies from 1 January 2027, and the
+regulation of 2025 stops being valid on that day. The new one must name the parts, the time and the
+standard again. On 22 December 2026 it had not been published. So the exam page stores the day of the last
+check (`checked_on`) and a `notice`, and shows both. When the new regulation is published, the page, the
+table above and the levels are compared with it, and the notice is removed.
+
+The user chooses the exam date from the official sessions, which are content too. Sessions in the past
+are not shown.
 
 ### First content set
 
@@ -172,7 +179,9 @@ Every page has the same parts, in this order:
    Changes inside the word (`książka → książce`) are shown next to the ending.
 5. **Exceptions and traps:** only the frequent ones.
 
-For the past tense and verb aspect, parts 3 and 4 show the words and forms that matter there.
+For verbs, part 4 has one table for each kind of verb instead: a model verb, all its persons with their
+pronouns, and other frequent verbs that change in the same way. Part 3 is left out when the form does not
+depend on another word.
 A page does not try to list every word: it gives models and the most frequent words.
 
 The page opens from the topic before practice, and from the feedback after a mistake. Opening it
@@ -315,7 +324,7 @@ An attempt and its review card are saved in one transaction.
 | Method and path | Purpose |
 | --- | --- |
 | `GET /api/home` | What is due today, the roadmap, all sections and topics with their progress |
-| `GET /api/exam` | The parts of the exam, the topics it requires and their progress |
+| `GET /api/exams/{code}` | The parts of the exam, its dates and the topics it requires. The progress of topics comes from `GET /api/home` |
 | `GET /api/stories/{id}` | A story and the saved step |
 | `PUT /api/stories/{id}/progress` | Save the step |
 | `GET /api/skills/{code}` | A skill and its exercises, without the answers |
@@ -326,7 +335,7 @@ An attempt and its review card are saved in one transaction.
 | `POST /api/tests/{id}/finish` | Check it; the server decides whether time is up |
 | `PUT /api/writing/{prompt_id}` | Save a draft |
 | `GET /api/progress` | Results by skill |
-| `PATCH /api/me` | Change the interface or explanation language, the level or the exam date |
+| `PATCH /api/me` | Change the interface or explanation language, the level, the exam or its date |
 | `POST /api/reports` | Report a mistake in the content |
 | `GET /api/health` | Container health check |
 

@@ -1,6 +1,7 @@
 """Course content: reads JSON files, validates them and copies them into the database."""
 
 import re
+from datetime import date
 from pathlib import Path
 from typing import Annotated, Literal, NamedTuple, Self
 
@@ -46,6 +47,8 @@ class ChoiceExercise(StrictModel):
     accepted: list[str] = Field(min_length=1)
     # One or many. Only the dictionary check needs it.
     number: Literal["sg", "pl"] = "sg"
+    # Who does it. Only for verbs, and only for the dictionary check.
+    person: Literal[1, 2, 3] | None = None
     translation: LocalizedText
     reason: LocalizedText
     mistakes: dict[str, LocalizedText] = {}
@@ -121,6 +124,35 @@ class EndingTables(StrictModel):
     plural: list[EndingRow] = Field(min_length=1)
 
 
+class Person(StrictModel):
+    """Who does it: "ja"."""
+
+    word: str
+    meaning: LocalizedText
+
+
+class VerbForms(StrictModel):
+    """One model verb. Other verbs of the same kind are named in the note."""
+
+    verb: str
+    meaning: LocalizedText
+    note: LocalizedText
+    forms: list[MarkedText] = Field(min_length=1)
+
+
+class Conjugation(StrictModel):
+    # In the order I, you, he, we, you, they. Every verb has its forms in the same order.
+    persons: list[Person] = Field(min_length=1)
+    verbs: list[VerbForms] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def every_person_has_a_form(self) -> Self:
+        for verb in self.verbs:
+            if len(verb.forms) != len(self.persons):
+                raise ValueError(f"{verb.verb}: every person needs one form")
+        return self
+
+
 class RulePage(StrictModel):
     """When do I need this, and what do I change? The parts are described in SPEC, "Rule pages"."""
 
@@ -132,11 +164,19 @@ class RulePage(StrictModel):
     when: list[RulePoint] = Field(min_length=1)
     # Empty if the form does not depend on a verb or a preposition.
     signals: list[SignalWord] = []
-    endings: EndingTables
+    # What changes: a noun by gender and number, or a verb by person.
+    endings: EndingTables | None = None
+    conjugation: Conjugation | None = None
     traps: list[RulePoint] = Field(min_length=1)
     sources: list[str] = Field(min_length=1)
     checks: list[Check] = []
     human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def has_one_kind_of_table(self) -> Self:
+        if (self.endings is None) == (self.conjugation is None):
+            raise ValueError(f"{self.skill}: a rule needs endings or a conjugation")
+        return self
 
     @property
     def examples(self) -> list[RuleExample]:
@@ -229,6 +269,77 @@ class CourseExam(StrictModel):
     start: LocalizedText
 
 
+class ExamSession(StrictModel):
+    """One of the official dates. An exam can take two days."""
+
+    first: date
+    last: date
+
+
+class ExamPart(StrictModel):
+    code: str
+    # In the language itself, as on the exam paper.
+    name: str
+    title: LocalizedText
+    minutes: int = Field(gt=0)
+    points: int = Field(gt=0)
+    about: LocalizedText
+
+
+class ExamItem(StrictModel):
+    """Something to know: a topic of the app, or a title if there is no such topic."""
+
+    topic: str | None = None
+    title: LocalizedText | None = None
+    # Only with a title: what it looks like, and topics that cover a part of it.
+    example: str | None = None
+    topics: list[str] = []
+
+    @model_validator(mode="after")
+    def is_a_topic_or_a_title(self) -> Self:
+        if (self.topic is None) == (self.title is None):
+            raise ValueError("an exam item is either a topic or a title")
+        if self.topic and (self.example or self.topics):
+            raise ValueError(f"{self.topic}: the example comes from the topic itself")
+        return self
+
+    @property
+    def all_topics(self) -> list[str]:
+        return [self.topic] if self.topic else self.topics
+
+
+class ExamGroup(StrictModel):
+    title: LocalizedText
+    items: list[ExamItem] = Field(min_length=1)
+
+
+class ExamLink(StrictModel):
+    title: LocalizedText
+    url: str = Field(pattern="^https://")
+
+
+class ExamPage(StrictModel):
+    """What is asked and what to know. The parts are described in SPEC, "Exam B1"."""
+
+    exam: str
+    about: LocalizedText
+    # The day when the rules were last compared with the official ones.
+    checked_on: date
+    # Only while something about the rules is not certain.
+    notice: LocalizedText | None = None
+    written_minutes: int
+    oral_minutes: int
+    pass_percent: int = Field(ge=1, le=100)
+    sessions: list[ExamSession]
+    parts: list[ExamPart] = Field(min_length=1)
+    groups: list[ExamGroup] = Field(min_length=1)
+    links: list[ExamLink] = Field(min_length=1)
+
+    @property
+    def topics(self) -> list[str]:
+        return [code for group in self.groups for item in group.items for code in item.all_topics]
+
+
 class CourseSection(StrictModel):
     code: str
     title: LocalizedText
@@ -274,6 +385,7 @@ class Content(NamedTuple):
     skills: list[SkillFile]
     rules: list[RulePage]
     words: list[WordPage]
+    exams: list[ExamPage]
 
     @property
     def pages(self) -> list[Page]:
@@ -291,7 +403,8 @@ def read_content(content_dir: Path) -> Content:
     skills = _read(content_dir, "*/exercises/*.json", SkillFile)
     rules = _read(content_dir, "*/rules/*.json", RulePage)
     words = _read(content_dir, "*/words/*.json", WordPage)
-    content = Content(courses, skills, rules, words)
+    exams = _read(content_dir, "*/exams/*.json", ExamPage)
+    content = Content(courses, skills, rules, words, exams)
 
     parts = [part.code for course in courses for part in course.parts]
     topics = [topic.code for course in courses for topic in course.topics]
@@ -304,6 +417,12 @@ def read_content(content_dir: Path) -> Content:
         raise ValueError("every topic with exercises needs exactly one rule page or word list")
     if unknown := set(written) - set(parts):
         raise ValueError(f"topics missing from course.json: {sorted(unknown)}")
+    if sorted(page.exam for page in exams) != sorted(
+        exam.code for course in courses for exam in course.exams
+    ):
+        raise ValueError("every exam in course.json needs exactly one page")
+    if unknown := {code for page in exams for code in page.topics} - set(topics):
+        raise ValueError(f"an exam asks for topics missing from course.json: {sorted(unknown)}")
     return content
 
 
@@ -316,8 +435,9 @@ def load_content(session: Session, content: Content) -> None:
     session.execute(delete(Section))
     session.execute(delete(Level))
     session.execute(delete(Exam))
+    exam_pages = {page.exam: page for page in content.exams}
     for course in content.courses:
-        _load_course(session, course)
+        _load_course(session, course, exam_pages)
     for file in content.skills:
         for position, exercise in enumerate(file.exercises):
             row = {
@@ -336,7 +456,7 @@ def load_content(session: Session, content: Content) -> None:
     )
 
 
-def _load_course(session: Session, course: Course) -> None:
+def _load_course(session: Session, course: Course, exam_pages: dict[str, ExamPage]) -> None:
     session.add_all(
         Level(
             language=course.language,
@@ -356,6 +476,7 @@ def _load_course(session: Session, course: Course) -> None:
             level=exam.level,
             title=exam.title.model_dump(),
             start=exam.start.model_dump(),
+            page=exam_pages[exam.code].model_dump(mode="json"),
         )
         for position, exam in enumerate(course.exams)
     )
@@ -410,6 +531,7 @@ def ensure_local_user(session: Session) -> None:
                 ui_language=None,
                 level=None,
                 exam=None,
+                exam_date=None,
             )
         )
 

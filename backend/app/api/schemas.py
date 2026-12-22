@@ -1,10 +1,19 @@
 """What the API receives and returns."""
 
+from datetime import date
 from typing import Literal, Self
 
 from pydantic import BaseModel, Field
 
-from app.content import BaseLanguage, EndingRow, RuleExample, RulePage, RulePoint, WordPage
+from app.content import (
+    BaseLanguage,
+    EndingRow,
+    ExamPage,
+    RuleExample,
+    RulePage,
+    RulePoint,
+    WordPage,
+)
 from app.domain.answers import Verdict
 from app.services.practice import State
 
@@ -16,14 +25,17 @@ class MeOut(BaseModel):
     # None: the user has not chosen where to start.
     level: str | None
     exam: str | None
+    exam_date: date | None
 
 
 class MeUpdate(BaseModel):
     base_language: BaseLanguage | None = None
     ui_language: BaseLanguage | None = None
     level: str | None = None
-    # Sent as null: no exam is planned.
+    # Sent as null: no exam is planned. Its date goes with it.
     exam: str | None = None
+    # The first day of a session. Sent as null: not decided yet.
+    exam_date: date | None = None
 
 
 class ExerciseOut(BaseModel):
@@ -136,6 +148,13 @@ class EndingRowOut(BaseModel):
     note: str
 
 
+class VerbTableOut(BaseModel):
+    verb: str
+    meaning: str
+    note: str
+    rows: list[EndingRowOut]
+
+
 class RuleOut(BaseModel):
     kind: Literal["rule"] = "rule"
     name: str
@@ -143,8 +162,11 @@ class RuleOut(BaseModel):
     idea: RulePointOut
     when: list[RulePointOut]
     signals: list[SignalWordOut]
+    # Empty for a verb.
     singular: list[EndingRowOut]
     plural: list[EndingRowOut]
+    # Empty for a noun.
+    verbs: list[VerbTableOut]
     traps: list[RulePointOut]
 
     @classmethod
@@ -178,8 +200,27 @@ class RuleOut(BaseModel):
                 )
                 for item in rule.signals
             ],
-            singular=[row(item) for item in rule.endings.singular],
-            plural=[row(item) for item in rule.endings.plural],
+            singular=[row(item) for item in rule.endings.singular] if rule.endings else [],
+            plural=[row(item) for item in rule.endings.plural] if rule.endings else [],
+            verbs=[
+                VerbTableOut(
+                    verb=table.verb,
+                    meaning=table.meaning.in_language(language),
+                    note=table.note.in_language(language),
+                    rows=[
+                        EndingRowOut(
+                            who=person.meaning.in_language(language),
+                            base=None,
+                            form=form,
+                            note=person.word,
+                        )
+                        for person, form in zip(rule.conjugation.persons, table.forms, strict=True)
+                    ],
+                )
+                for table in rule.conjugation.verbs
+            ]
+            if rule.conjugation
+            else [],
             traps=[point(item) for item in rule.traps],
         )
 
@@ -236,3 +277,93 @@ class AttemptOut(BaseModel):
     reason: str
     # Counted here, because the server clock can be moved during development.
     returns_in_days: int | None
+
+
+class ExamSessionOut(BaseModel):
+    first: date
+    last: date
+
+
+class ExamPartOut(BaseModel):
+    code: str
+    name: str
+    title: str
+    minutes: int
+    points: int
+    about: str
+
+
+class ExamItemOut(BaseModel):
+    """Progress is not here: the app already has it for every topic."""
+
+    topic: str | None
+    title: str | None
+    example: str | None
+    topics: list[str]
+
+
+class ExamGroupOut(BaseModel):
+    title: str
+    items: list[ExamItemOut]
+
+
+class ExamLinkOut(BaseModel):
+    title: str
+    url: str
+
+
+class ExamPageOut(BaseModel):
+    title: str
+    about: str
+    checked_on: date
+    notice: str | None
+    written_minutes: int
+    oral_minutes: int
+    pass_percent: int
+    sessions: list[ExamSessionOut]
+    parts: list[ExamPartOut]
+    groups: list[ExamGroupOut]
+    links: list[ExamLinkOut]
+
+    @classmethod
+    def of(cls, title: str, page: ExamPage, language: BaseLanguage) -> Self:
+        return cls(
+            title=title,
+            about=page.about.in_language(language),
+            checked_on=page.checked_on,
+            notice=page.notice.in_language(language) if page.notice else None,
+            written_minutes=page.written_minutes,
+            oral_minutes=page.oral_minutes,
+            pass_percent=page.pass_percent,
+            sessions=[ExamSessionOut(first=item.first, last=item.last) for item in page.sessions],
+            parts=[
+                ExamPartOut(
+                    code=part.code,
+                    name=part.name,
+                    title=part.title.in_language(language),
+                    minutes=part.minutes,
+                    points=part.points,
+                    about=part.about.in_language(language),
+                )
+                for part in page.parts
+            ],
+            groups=[
+                ExamGroupOut(
+                    title=group.title.in_language(language),
+                    items=[
+                        ExamItemOut(
+                            topic=item.topic,
+                            title=item.title.in_language(language) if item.title else None,
+                            example=item.example,
+                            topics=item.topics,
+                        )
+                        for item in group.items
+                    ],
+                )
+                for group in page.groups
+            ],
+            links=[
+                ExamLinkOut(title=link.title.in_language(language), url=link.url)
+                for link in page.links
+            ],
+        )

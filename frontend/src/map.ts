@@ -1,4 +1,4 @@
-import type { HomeData, Part, Section, Topic } from "./api/client";
+import type { Exam, HomeData, Part, Section, Topic } from "./api/client";
 import { HOME, TODAY, codePath } from "./router";
 
 /** A topic with one part opens it at once, so both have the same address. */
@@ -22,6 +22,7 @@ export type Screen =
   | { kind: "home" }
   | { kind: "today" }
   | { kind: "section"; section: Section }
+  | { kind: "exam"; exam: Exam }
   | { kind: "topic"; topic: Topic }
   | { kind: "part"; topic: Topic; part: Part }
   | { kind: "unknown" };
@@ -32,6 +33,8 @@ export function findScreen(home: HomeData, path: string): Screen {
   if (path === TODAY) return { kind: "today" };
   const section = home.sections.find((item) => codePath(item.code) === path);
   if (section) return { kind: "section", section };
+  const exam = home.exams.find((item) => codePath(item.code) === path);
+  if (exam) return { kind: "exam", exam };
   for (const topic of topicsOf(home)) {
     if (topic.parts.length > 1 && topic.total > 0 && codePath(topic.code) === path)
       return { kind: "topic", topic };

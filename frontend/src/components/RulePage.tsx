@@ -1,4 +1,5 @@
 import { keepPreviousData, useQuery } from "@tanstack/react-query";
+import type { ReactNode } from "react";
 import { api, type EndingRow, type Rule, type RulePoint, type SignalWord } from "../api/client";
 import { useI18n } from "../i18n";
 import { useTargetLanguage } from "../targetLanguage";
@@ -46,7 +47,14 @@ function Signals({ signals }: { signals: SignalWord[] }) {
   );
 }
 
-function Endings({ caption, rows }: { caption: string; rows: EndingRow[] }) {
+interface EndingsProps {
+  caption: ReactNode;
+  rows: EndingRow[];
+  /** Set when the notes are words of the language that is learned. */
+  noteLang?: string;
+}
+
+function Endings({ caption, rows, noteLang }: EndingsProps) {
   const { t } = useI18n();
   const language = useTargetLanguage();
   return (
@@ -63,7 +71,7 @@ function Endings({ caption, rows }: { caption: string; rows: EndingRow[] }) {
           <tr key={row.form}>
             <th scope="row">
               {keepEndings(row.who)}
-              <span className="row-note">{keepEndings(row.note)}</span>
+              <span className="row-note" lang={noteLang}>{keepEndings(row.note)}</span>
             </th>
             <td>
               <span className="forms">
@@ -109,8 +117,24 @@ function RuleArticle({ rule }: { rule: Rule }) {
       <section>
         <h2>{t("ruleEndings")}</h2>
         <div>
-          <Endings caption={t("ruleSingular")} rows={rule.singular} />
-          <Endings caption={t("rulePlural")} rows={rule.plural} />
+          {rule.singular.length > 0 && (
+            <Endings caption={t("ruleSingular")} rows={rule.singular} />
+          )}
+          {rule.plural.length > 0 && <Endings caption={t("rulePlural")} rows={rule.plural} />}
+          {rule.verbs.map((table) => (
+            <Endings
+              key={table.verb}
+              caption={
+                <>
+                  <span lang={language}>{table.verb}</span>{" "}
+                  <span className="meaning">{table.meaning}</span>
+                  <span className="caption-note">{keepEndings(table.note)}</span>
+                </>
+              }
+              rows={table.rows}
+              noteLang={language}
+            />
+          ))}
         </div>
       </section>
       {verbs.length > 0 && (

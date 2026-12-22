@@ -15,6 +15,7 @@ const rule: Rule = {
   signals: [],
   singular: [{ who: "Предметы", base: "dom", form: "dom[]", note: "Не меняется" }],
   plural: [],
+  verbs: [],
   traps: [],
 };
 

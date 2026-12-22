@@ -8,6 +8,8 @@ export interface Me {
   level: string | null;
   /** The exam the user prepares for. */
   exam: string | null;
+  /** The first day of a session, "2027-03-06". null: not decided yet. */
+  exam_date: string | null;
 }
 
 export interface Exercise {
@@ -70,6 +72,41 @@ export interface Exam {
 export interface Start {
   level: string;
   exam: string | null;
+}
+
+/** What to know: a topic of the app, or a title if there is no such topic. */
+export interface ExamItem {
+  topic: string | null;
+  title: string | null;
+  example: string | null;
+  /** Topics that cover a part of the title. */
+  topics: string[];
+}
+
+export interface ExamPage {
+  title: string;
+  about: string;
+  checked_on: string;
+  notice: string | null;
+  written_minutes: number;
+  oral_minutes: number;
+  pass_percent: number;
+  sessions: { first: string; last: string }[];
+  parts: {
+    code: string;
+    name: string;
+    title: string;
+    minutes: number;
+    points: number;
+    about: string;
+  }[];
+  groups: { title: string; items: ExamItem[] }[];
+  links: { title: string; url: string }[];
+}
+
+export interface ExamGoal {
+  exam: string;
+  exam_date: string | null;
 }
 
 export interface Section {
@@ -142,6 +179,14 @@ export interface WordList {
   }[];
 }
 
+/** One model verb: a row for every person, with the pronoun as its note. */
+export interface VerbTable {
+  verb: string;
+  meaning: string;
+  note: string;
+  rows: EndingRow[];
+}
+
 export interface Rule {
   kind: "rule";
   name: string;
@@ -149,8 +194,11 @@ export interface Rule {
   idea: RulePoint;
   when: RulePoint[];
   signals: SignalWord[];
+  /** Empty for a verb. */
   singular: EndingRow[];
   plural: EndingRow[];
+  /** Empty for a noun. */
+  verbs: VerbTable[];
   traps: RulePoint[];
 }
 
@@ -178,6 +226,8 @@ export const api = {
   setLanguage: (language: Language) =>
     request<Me>("/me", "PATCH", { base_language: language, ui_language: null }),
   setStart: (start: Start) => request<Me>("/me", "PATCH", start),
+  setGoal: (goal: ExamGoal) => request<Me>("/me", "PATCH", goal),
+  exam: (code: string) => request<ExamPage>(`/exams/${code}`),
   home: () => request<HomeData>("/home"),
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
