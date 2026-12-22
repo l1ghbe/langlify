@@ -112,8 +112,3 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
 
 def is_level(session: Session, user: User, code: str) -> bool:
     return session.get(Level, (user.target_language, code)) is not None
-
-
-def is_exam(session: Session, user: User, code: str) -> bool:
-    exam = session.get(Exam, code)
-    return exam is not None and exam.language == user.target_language

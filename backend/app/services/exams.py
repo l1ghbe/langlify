@@ -1,0 +1,36 @@
+"""Use case: the exam that the user prepares for."""
+
+from datetime import date
+
+from sqlalchemy.orm import Session
+
+from app.content import ExamPage
+from app.db.models import Exam, User
+from app.services.practice import NotFoundError
+
+
+class WrongGoalError(Exception):
+    """There is no such exam, or it does not take place on this day."""
+
+
+def read_exam(session: Session, user: User, code: str) -> tuple[Exam, ExamPage]:
+    exam = session.get(Exam, code)
+    if exam is None or exam.language != user.target_language:
+        raise NotFoundError(code)
+    return exam, ExamPage.model_validate(exam.page)
+
+
+def set_goal(session: Session, user: User, code: str | None, day: date | None) -> None:
+    """The exam and its date change together: a date means nothing without its exam."""
+    if code is None:
+        if day is not None:
+            raise WrongGoalError("A date needs an exam")
+    else:
+        try:
+            _, page = read_exam(session, user, code)
+        except NotFoundError:
+            raise WrongGoalError("Unknown exam") from None
+        if day is not None and day not in [item.first for item in page.sessions]:
+            raise WrongGoalError("The exam does not take place on this day")
+    user.exam = code
+    user.exam_date = day
