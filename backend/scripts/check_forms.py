@@ -14,6 +14,8 @@ from app.content import Course, RulePage, SkillFile, WordPage, marked_words, rea
 CASE_TAGS = {
     "pl.case.nominative": "nom",
     "pl.case.genitive": "gen",
+    "pl.case.genitive.a2": "gen",
+    "pl.case.genitive.b1": "gen",
     "pl.case.dative": "dat",
     "pl.case.accusative": "acc",
     "pl.case.instrumental": "inst",
@@ -22,15 +24,6 @@ CASE_TAGS = {
 }
 
 NUMBERS = ("sg", "pl")
-
-# Greetings and spelling: the dictionary only has to know the words.
-PHRASES = "pl.words.start"
-
-
-def case_of(code: str) -> str | None:
-    """All parts of a topic have its case: "pl.case.genitive.a2"."""
-    return CASE_TAGS.get(".".join(code.split(".")[:3]))
-
 
 dictionary = morfeusz2.Morfeusz(expand_tags=True)
 problems = 0
@@ -118,23 +111,22 @@ def readings(word: str) -> set[str]:
     return found
 
 
-def is_known(text: str) -> bool:
-    return all(tag != "ign" for _, _, (_, _, tag, _, _) in dictionary.analyse(text))
+# Greetings and spelling: the dictionary only has to know the words.
+PHRASES = "pl.words.start"
 
 
-def check_phrases(file: SkillFile, page: WordPage) -> None:
-    for exercise in file.exercises:
-        # A wrong ending is a wrong spelling, so only the right one is a word.
-        report(is_known(exercise.solution), exercise.id, exercise.solution)
-        if exercise.kind == "word":
-            for option in exercise.options:
-                report(is_known(option), exercise.id, option)
-    for item in page.words:
-        report(is_known(item.word), page.name, item.word)
-        report(is_known(re.sub(r"[\[\]]", "", item.example.text)), page.name, item.example.text)
+def check_known(name: str, text: str) -> None:
+    text = re.sub(r"[\[\]]", "", text)
+    ok = all(tag != "ign" for _, _, (_, _, tag, _, _) in dictionary.analyse(text))
+    report(ok, name, text)
 
 
 def check_words(page: WordPage) -> None:
+    if page.skill == PHRASES:
+        for item in page.words:
+            check_known(page.name, item.word)
+            check_known(page.name, item.example.text)
+        return
     for item in page.words:
         if item.forms:
             for form, gender in zip(item.forms, ("m1", "f", "n"), strict=True):
@@ -155,6 +147,13 @@ def check_words(page: WordPage) -> None:
 def check_word_exercises(file: SkillFile) -> None:
     """All options must fit the phrase, so that only the meaning decides."""
     for exercise in file.exercises:
+        if file.skill == PHRASES:
+            # A wrong ending is a wrong spelling here, so only the right one is a word.
+            check_known(exercise.id, exercise.solution)
+            if exercise.kind == "word":
+                for option in exercise.options:
+                    check_known(exercise.id, option)
+            continue
         common = set.intersection(*(readings(word) for word in exercise.options))
         report(bool(common), exercise.id, *exercise.options, sorted(common)[:4])
 
@@ -164,18 +163,14 @@ def main() -> int:
     for course in content.courses:
         check_course(course)
     for file in content.skills:
-        if case := case_of(file.skill):
-            check_exercises(file, case)
-        elif file.skill == PHRASES:
-            check_phrases(file, next(page for page in content.words if page.skill == PHRASES))
+        if file.skill in CASE_TAGS:
+            check_exercises(file, CASE_TAGS[file.skill])
         else:
             check_word_exercises(file)
     for rule in content.rules:
-        if case := case_of(rule.skill):
-            check_rule(rule, case)
+        check_rule(rule, CASE_TAGS[rule.skill])
     for page in content.words:
-        if page.skill != PHRASES:
-            check_words(page)
+        check_words(page)
     return 1 if problems else 0
 
 
