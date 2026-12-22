@@ -1,0 +1,405 @@
+{
+  "skill": "pl.verb.aspect",
+  "sources": [
+    "https://elon.io/grammar/polish/verbs/aspect/meaning-imperfective",
+    "https://elon.io/grammar/polish/verbs/aspect/meaning-perfective",
+    "https://elon.io/grammar/polish/verbs/aspect/aspect-in-past",
+    "https://elon.io/grammar/polish/verbs/aspect/pair-formation-prefixes",
+    "https://elon.io/grammar/polish/verbs/aspect/pair-formation-suffixes",
+    "https://elon.io/grammar/polish/verbs/aspect/suppletive-and-irregular-pairs",
+    "https://elon.io/grammar/polish/verbs/aspect/aspect-with-phase-and-modal",
+    "https://elon.io/grammar/polish/verbs/aspect/aspect-with-negation"
+  ],
+  "exercises": [
+    {
+      "id": "pl-asp-001",
+      "kind": "word",
+      "before": "Już to ",
+      "after": ".",
+      "options": [
+        "robiłam",
+        "robię",
+        "zrobiłam"
+      ],
+      "accepted": [
+        "zrobiłam"
+      ],
+      "form": "past:sg:f:1:perf",
+      "translation": {
+        "ru": "Я это уже сделала.",
+        "en": "It is done, I have finished it. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Дело сделано, поэтому нужен результат: zrobiłam.",
+        "en": "The job is finished, so you need the verb for the result."
+      },
+      "mistakes": {
+        "robiłam": {
+          "ru": "Robiłam значит «я делала», а сделала или нет, неясно. Готово: zrobiłam.",
+          "en": "Robiłam is “I was doing it”, and maybe it is not finished. Done is zrobiłam."
+        },
+        "robię": {
+          "ru": "Robię значит «я делаю» сейчас. А тут уже готово: zrobiłam.",
+          "en": "Robię is “I am doing it” now. It is finished here: zrobiłam."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-002",
+      "kind": "word",
+      "before": "Długo ",
+      "after": ".",
+      "options": [
+        "czekam",
+        "czekałem",
+        "poczekałem"
+      ],
+      "accepted": [
+        "czekałem"
+      ],
+      "form": "past:sg:m:1:imperf",
+      "translation": {
+        "ru": "Я долго ждал.",
+        "en": "I waited for a long time. (A man says this.)"
+      },
+      "reason": {
+        "ru": "«Долго» это про процесс, поэтому czekałem.",
+        "en": "Długo means a long time, so the process matters: czekałem."
+      },
+      "mistakes": {
+        "poczekałem": {
+          "ru": "Poczekałem значит «я подождал», и всё. С «долго» нужно czekałem.",
+          "en": "Poczekałem is “I waited a bit, and that was it”. With długo use czekałem."
+        },
+        "czekam": {
+          "ru": "Czekam значит «я жду» сейчас. А тут прошлое: czekałem.",
+          "en": "Czekam is “I am waiting” now. This is about the past: czekałem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-003",
+      "kind": "word",
+      "before": "Codziennie coś ",
+      "after": ".",
+      "options": [
+        "kupuję",
+        "kupię",
+        "kupiłem"
+      ],
+      "accepted": [
+        "kupuję"
+      ],
+      "form": "present:sg:1",
+      "translation": {
+        "ru": "Каждый день я что-нибудь покупаю.",
+        "en": "I buy something every day."
+      },
+      "reason": {
+        "ru": "«Каждый день» это повторение, поэтому kupuję.",
+        "en": "Every day means a habit, and habits need kupować: kupuję."
+      },
+      "mistakes": {
+        "kupię": {
+          "ru": "Kupię значит «я куплю», один раз. Каждый день: kupuję.",
+          "en": "Kupię is “I will buy”, once. For every day use kupuję."
+        },
+        "kupiłem": {
+          "ru": "Kupiłem значит «я купил», один раз. Каждый день: kupuję.",
+          "en": "Kupiłem is “I bought”, once. For every day use kupuję."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-004",
+      "kind": "word",
+      "before": "Zaczęłam ",
+      "after": ".",
+      "options": [
+        "przeczytać",
+        "czytam",
+        "czytać"
+      ],
+      "accepted": [
+        "czytać"
+      ],
+      "form": "inf:imperf",
+      "translation": {
+        "ru": "Я начала читать.",
+        "en": "I have started reading. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Начать можно только процесс: zaczęłam czytać.",
+        "en": "You can only start a process, so it is czytać."
+      },
+      "mistakes": {
+        "przeczytać": {
+          "ru": "«Начала прочитать» не скажешь и по-русски. Нужно czytać.",
+          "en": "Przeczytać is reading to the end, and you cannot start with the end. You need czytać."
+        },
+        "czytam": {
+          "ru": "Czytam значит «я читаю». После «начала» нужно czytać.",
+          "en": "Czytam is “I am reading”. After zaczęłam use czytać."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-005",
+      "kind": "word",
+      "before": "Zupę już ",
+      "after": ".",
+      "options": [
+        "jem",
+        "zjadłem",
+        "jadłem"
+      ],
+      "accepted": [
+        "zjadłem"
+      ],
+      "form": "past:sg:m:1:perf",
+      "translation": {
+        "ru": "Суп я уже съел.",
+        "en": "I have finished the soup already. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Супа больше нет, это результат: zjadłem.",
+        "en": "The soup is gone. That is a result, so zjadłem."
+      },
+      "mistakes": {
+        "jadłem": {
+          "ru": "Jadłem значит «я ел», а доел или нет, неясно. Съел: zjadłem.",
+          "en": "Jadłem is “I was eating”, and maybe some is left. Finished is zjadłem."
+        },
+        "jem": {
+          "ru": "Jem значит «я ем» сейчас. Уже съел: zjadłem.",
+          "en": "Jem is “I am eating” now. It is finished here: zjadłem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-006",
+      "kind": "word",
+      "before": "Telefon nagle ",
+      "after": ".",
+      "options": [
+        "zadzwonił",
+        "dzwonił",
+        "dzwoni"
+      ],
+      "accepted": [
+        "zadzwonił"
+      ],
+      "form": "past:sg:m:3:perf",
+      "translation": {
+        "ru": "Телефон вдруг зазвонил.",
+        "en": "The phone suddenly rang."
+      },
+      "reason": {
+        "ru": "«Вдруг» это одно событие, поэтому zadzwonił.",
+        "en": "Nagle means suddenly. It is one event, so zadzwonił."
+      },
+      "mistakes": {
+        "dzwonił": {
+          "ru": "Dzwonił значит «звонил» какое-то время. Вдруг: zadzwonił.",
+          "en": "Dzwonił is “was ringing” for a while. For a sudden event use zadzwonił."
+        },
+        "dzwoni": {
+          "ru": "Dzwoni значит «звонит» сейчас. А тут прошлое: zadzwonił.",
+          "en": "Dzwoni is “is ringing” now. This is about the past: zadzwonił."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-007",
+      "kind": "word",
+      "before": "Zawsze tu ",
+      "after": ".",
+      "options": [
+        "kupiłam",
+        "kupię",
+        "kupowałam"
+      ],
+      "accepted": [
+        "kupowałam"
+      ],
+      "form": "past:sg:f:1:imperf",
+      "translation": {
+        "ru": "Я всегда покупала здесь.",
+        "en": "I always used to shop here. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "«Всегда» это повторение, поэтому kupowałam.",
+        "en": "Always means again and again, so kupowałam."
+      },
+      "mistakes": {
+        "kupiłam": {
+          "ru": "Kupiłam значит «я купила», один раз. Всегда: kupowałam.",
+          "en": "Kupiłam is “I bought”, once. For always use kupowałam."
+        },
+        "kupię": {
+          "ru": "Kupię значит «я куплю». А тут прошлое: kupowałam.",
+          "en": "Kupię is “I will buy”. This is about the past: kupowałam."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-008",
+      "kind": "word",
+      "before": "Skończyłem ",
+      "after": ".",
+      "options": [
+        "piszę",
+        "pisać",
+        "napisać"
+      ],
+      "accepted": [
+        "pisać"
+      ],
+      "form": "inf:imperf",
+      "translation": {
+        "ru": "Я закончил писать.",
+        "en": "I have finished writing. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Закончить можно только процесс: skończyłem pisać.",
+        "en": "You finish a process, so it is pisać."
+      },
+      "mistakes": {
+        "napisać": {
+          "ru": "Napisać уже значит «написать до конца». После «закончил» нужно pisać.",
+          "en": "Napisać already includes the end. After skończyłem use pisać."
+        },
+        "piszę": {
+          "ru": "Piszę значит «я пишу». После «закончил» нужно pisać.",
+          "en": "Piszę is “I am writing”. After skończyłem use pisać."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-009",
+      "kind": "word",
+      "before": "Cały dzień ",
+      "after": ".",
+      "options": [
+        "pisałam",
+        "napisałam",
+        "napiszę"
+      ],
+      "accepted": [
+        "pisałam"
+      ],
+      "form": "past:sg:f:1:imperf",
+      "translation": {
+        "ru": "Я весь день писала.",
+        "en": "I was writing all day. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "«Весь день» это процесс, поэтому pisałam.",
+        "en": "All day is about the process, so pisałam."
+      },
+      "mistakes": {
+        "napisałam": {
+          "ru": "Napisałam значит «я написала», до конца. Весь день: pisałam.",
+          "en": "Napisałam is “I finished writing it”. For all day use pisałam."
+        },
+        "napiszę": {
+          "ru": "Napiszę значит «я напишу». А тут прошлое: pisałam.",
+          "en": "Napiszę is “I will write”. This is about the past: pisałam."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-010",
+      "kind": "word",
+      "before": "W końcu to ",
+      "after": ".",
+      "options": [
+        "kupowałem",
+        "kupuję",
+        "kupiłem"
+      ],
+      "accepted": [
+        "kupiłem"
+      ],
+      "form": "past:sg:m:1:perf",
+      "translation": {
+        "ru": "Наконец-то я это купил.",
+        "en": "I finally bought it. (A man says this.)"
+      },
+      "reason": {
+        "ru": "«Наконец-то» значит, что результат есть: kupiłem.",
+        "en": "Finally means that there is a result: kupiłem."
+      },
+      "mistakes": {
+        "kupowałem": {
+          "ru": "Kupowałem значит «я покупал», а купил или нет, неясно. Купил: kupiłem.",
+          "en": "Kupowałem is “I was buying”, and we do not know the result. Here it is kupiłem."
+        },
+        "kupuję": {
+          "ru": "Kupuję значит «я покупаю» сейчас. Уже купил: kupiłem.",
+          "en": "Kupuję is “I am buying” now. It has already happened: kupiłem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

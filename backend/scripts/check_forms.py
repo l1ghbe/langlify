@@ -3,6 +3,7 @@
 Run from backend/: uv run --group content python -m scripts.check_forms
 """
 
+import re
 import sys
 
 import morfeusz2
@@ -13,6 +14,8 @@ from app.content import Content, Course, RulePage, SkillFile, WordPage, marked_w
 CASE_TAGS = {
     "pl.case.nominative": "nom",
     "pl.case.genitive": "gen",
+    "pl.case.genitive.a2": "gen",
+    "pl.case.genitive.b1": "gen",
     "pl.case.dative": "dat",
     "pl.case.accusative": "acc",
     "pl.case.instrumental": "inst",
@@ -20,7 +23,13 @@ CASE_TAGS = {
     "pl.case.vocative": "voc",
 }
 
+VERBS = "pl.verb."
+# The dictionary also has a rare "kupić", "to pile up". Everybody understands "to buy".
+RARE_VERBS = {("kupić", "imperf")}
+
 NUMBERS = ("sg", "pl")
+PERSONS = {"pri": "1", "sec": "2", "ter": "3"}
+GENDERS = {"sg:m1": "m", "sg:m2": "m", "sg:m3": "m", "sg:f": "f", "sg:n": "n", "pl:m1": "men"}
 
 dictionary = morfeusz2.Morfeusz(expand_tags=True)
 problems = 0
@@ -44,7 +53,7 @@ def cases_of(word: str, number: str, kinds: tuple[str, ...] = ("subst",)) -> dic
 
 def check_exercises(file: SkillFile, case: str) -> None:
     for exercise in file.exercises:
-        stem = exercise.before.split()[-1]
+        stem = exercise.before.split()[-1] if exercise.kind == "ending" else ""
         for ending in exercise.options:
             word = stem + ending
             forms = {number: set().union(*cases_of(word, number).values()) for number in NUMBERS}
@@ -54,6 +63,9 @@ def check_exercises(file: SkillFile, case: str) -> None:
 
 
 def check_rule(rule: RulePage, case: str) -> None:
+    if rule.endings is None:
+        report(False, rule.name, "no endings")
+        return
     for number, rows in (("sg", rule.endings.singular), ("pl", rule.endings.plural)):
         for row in rows:
             [form] = marked_words(row.form)
@@ -74,6 +86,77 @@ def check_rule(rule: RulePage, case: str) -> None:
         check_example(rule.name, example.text, example.case or case)
 
 
+def verb_forms(word: str) -> dict[str, set[str]]:
+    """For every verb that has this form: what it is, with the aspect and without it.
+
+    "present:sg:1", "future:sg:1", "past:sg:f:1", "would:sg:f:1", "ask:sg:2", "inf". In the plural
+    of the past, "men" is a group with a man in it and "others" is any other group.
+    """
+    pieces: dict[int, list[tuple[str, list[str]]]] = {}
+    for start, _, (_, entry, tag, _, _) in dictionary.analyse(word):
+        pieces.setdefault(start, []).append((entry.split(":")[0], tag.split(":")))
+    # The dictionary cuts "chciałabym" into "chciała", "by" and "m".
+    rest = [tag for start, items in pieces.items() if start > 0 for _, tag in items]
+    would = any(tag[0] == "part" for tag in rest)
+    person = next((PERSONS[tag[2]] for tag in rest if tag[0] == "aglt"), "3")
+    found: dict[str, set[str]] = {}
+    for lemma, (kind, *parts) in pieces.get(0, []):
+        if kind == "inf":
+            name, aspect = "inf", parts[0]
+        elif kind in ("fin", "impt", "bedzie"):
+            number, who, aspect = parts[:3]
+            present = kind == "fin" and aspect == "imperf"
+            tense = "ask" if kind == "impt" else "present" if present else "future"
+            name = f"{tense}:{number}:{PERSONS[who]}"
+        elif kind == "praet":
+            number, gender, aspect = parts[:3]
+            group = GENDERS.get(f"{number}:{gender}", "others")
+            name = f"{'would' if would else 'past'}:{number}:{group}:{person}"
+        else:
+            continue
+        if (lemma, aspect) not in RARE_VERBS:
+            found.setdefault(lemma, set()).update({name, f"{name}:{aspect}"})
+    return found
+
+
+def check_verb_exercises(file: SkillFile) -> None:
+    """Every option is a real form of a verb, and only the accepted one is the form that we need.
+
+    Endings must also belong to one verb. Whole words may differ: "robić" and "zrobić".
+    """
+    for exercise in file.exercises:
+        stem = exercise.before.split()[-1] if exercise.kind == "ending" else ""
+        entries = {option: verb_forms(stem + option) for option in exercise.options}
+        if exercise.kind == "ending":
+            common = set.intersection(*(set(found) for found in entries.values()))
+            entries = {
+                option: {lemma: forms for lemma, forms in found.items() if lemma in common}
+                for option, found in entries.items()
+            }
+        for option, found in entries.items():
+            forms = set().union(*found.values())
+            ok = bool(forms) and (exercise.form in forms) == (option in exercise.accepted)
+            report(ok, exercise.id, stem + option, exercise.form, sorted(forms), *sorted(found))
+
+
+def check_verb_rule(rule: RulePage) -> None:
+    for conjugation in rule.conjugations:
+        for table in conjugation.verbs:
+            for person, text in zip(conjugation.persons, table.forms, strict=True):
+                [form] = marked_words(text)
+                found = verb_forms(form)
+                forms = set().union(*(found.get(verb, set()) for verb in table.verb.split(", ")))
+                report(person.form in forms, rule.name, table.verb, form, person.form)
+    for example in rule.examples:
+        check_verb_example(rule.name, example.text)
+
+
+def check_verb_example(name: str, text: str) -> None:
+    for word in marked_words(text):
+        found = verb_forms(word)
+        report(bool(found), name, word, *(f"{lemma} {sorted(f)}" for lemma, f in found.items()))
+
+
 def check_example(name: str, text: str, case: str) -> None:
     for word in marked_words(text):
         kinds = ("subst", "adj")
@@ -90,6 +173,8 @@ def check_course(course: Course) -> None:
     for topic in course.topics:
         if case := CASE_TAGS.get(topic.code):
             check_example(topic.name, topic.example.text, case)
+        elif topic.code.startswith(VERBS):
+            check_verb_example(topic.name, topic.example.text)
 
 
 def readings(word: str) -> set[str]:
@@ -108,7 +193,22 @@ def readings(word: str) -> set[str]:
     return found
 
 
+# Greetings and spelling: the dictionary only has to know the words.
+PHRASES = "pl.words.start"
+
+
+def check_known(name: str, text: str) -> None:
+    text = re.sub(r"[\[\]]", "", text)
+    ok = all(tag != "ign" for _, _, (_, _, tag, _, _) in dictionary.analyse(text))
+    report(ok, name, text)
+
+
 def check_words(page: WordPage) -> None:
+    if page.skill == PHRASES:
+        for item in page.words:
+            check_known(page.name, item.word)
+            check_known(page.name, item.example.text)
+        return
     for item in page.words:
         if item.forms:
             for form, gender in zip(item.forms, ("m1", "f", "n"), strict=True):
@@ -129,6 +229,13 @@ def check_words(page: WordPage) -> None:
 def check_word_exercises(file: SkillFile) -> None:
     """All options must fit the phrase, so that only the meaning decides."""
     for exercise in file.exercises:
+        if file.skill == PHRASES:
+            # A wrong ending is a wrong spelling here, so only the right one is a word.
+            check_known(exercise.id, exercise.solution)
+            if exercise.kind == "word":
+                for option in exercise.options:
+                    check_known(exercise.id, option)
+            continue
         common = set.intersection(*(readings(word) for word in exercise.options))
         report(bool(common), exercise.id, *exercise.options, sorted(common)[:4])
 
@@ -157,10 +264,15 @@ def main() -> int:
     for file in content.skills:
         if file.skill in CASE_TAGS:
             check_exercises(file, CASE_TAGS[file.skill])
+        elif file.skill.startswith(VERBS):
+            check_verb_exercises(file)
         else:
             check_word_exercises(file)
     for rule in content.rules:
-        check_rule(rule, CASE_TAGS[rule.skill])
+        if rule.skill.startswith(VERBS):
+            check_verb_rule(rule)
+        else:
+            check_rule(rule, CASE_TAGS[rule.skill])
     for page in content.words:
         check_words(page)
     check_exam_texts(content)

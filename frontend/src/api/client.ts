@@ -24,6 +24,8 @@ export interface Exercise {
   options: string[];
   translation: string;
   state: "new" | "due" | "waiting" | "done";
+  /** What its topic has to read. */
+  page: "rule" | "words";
 }
 
 /** A topic at one level. Its code opens the page and the exercises. */
@@ -209,6 +211,14 @@ export interface WordList {
   }[];
 }
 
+/** One model verb: a row for every person, with the pronoun as its note. */
+export interface VerbTable {
+  verb: string;
+  meaning: string;
+  note: string;
+  rows: EndingRow[];
+}
+
 export interface Rule {
   kind: "rule";
   name: string;
@@ -216,8 +226,11 @@ export interface Rule {
   idea: RulePoint;
   when: RulePoint[];
   signals: SignalWord[];
+  /** Empty for a verb. */
   singular: EndingRow[];
   plural: EndingRow[];
+  /** Empty for a noun. */
+  verbs: VerbTable[];
   traps: RulePoint[];
 }
 
