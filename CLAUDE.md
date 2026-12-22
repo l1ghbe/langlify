@@ -9,8 +9,7 @@ starting a step: it is the source of truth for scope, rules, data model and orde
   working from the screen to the database.
 - Next is step 2: the other five grammar topics (genitive, instrumental, locative, past tense,
   verb aspect), ten exercises per topic, and the accusative topic extended to ten.
-- **Not verified yet:** `docker compose up --build`. The image was written but never built.
-  Check it first, on this computer.
+- `docker compose up --build` is verified on this computer and in CI.
 
 ## Commands
 
@@ -63,7 +62,16 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
 
 ## Way of working
 
-- Conventional Commits. Small steps, each one ends with a version that runs.
+- Never push to `main`, and never force push it. All changes go through a pull request.
+- One task is one branch and one pull request. Branch names: `feat/...`, `fix/...`, `docs/...`,
+  `ci/...`.
+- **Only the owner merges.** Claude opens the pull request and stops: no merge, no auto-merge.
+- Commits and pull request titles follow Conventional Commits: `feat:`, `fix:`, `docs:`, `test:`,
+  `refactor:`, `build:`, `ci:`, `chore:`. The title says what changes, in the imperative:
+  `fix: keep progress after a restart`. Fill in every section of the template.
+- GitHub Actions are pinned to a commit SHA, and every job lists its own permissions.
+  The pipeline is explained in `docs/ci-cd.md` (in Russian).
+- Small steps, each one ends with a version that runs.
 - After each step add a short lesson to `docs/python/`, in Russian: what the code does, comparison
   with React, Angular or TypeScript, why it is done this way, one interview question, one
   15-minute exercise. See `01-first-request.md`.
