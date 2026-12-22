@@ -1,0 +1,400 @@
+{
+  "skill": "pl.case.genitive.b1",
+  "sources": [
+    "https://elon.io/grammar/polish/nouns/plurals/irregular-plurals",
+    "https://elon.io/grammar/polish/nouns/plurals/genitive-plural",
+    "https://elon.io/grammar/polish/cases/genitive/forms",
+    "https://en.wiktionary.org/wiki/tydzie%C5%84",
+    "https://en.wiktionary.org/wiki/imi%C4%99",
+    "https://en.wiktionary.org/wiki/zwierz%C4%99",
+    "https://en.wiktionary.org/wiki/oko",
+    "https://en.wiktionary.org/wiki/muzeum"
+  ],
+  "exercises": [
+    {
+      "id": "pl-gn3-001",
+      "kind": "word",
+      "before": "Do końca ",
+      "after": ".",
+      "options": [
+        "tydzień",
+        "tygodniu",
+        "tygodnia"
+      ],
+      "accepted": [
+        "tygodnia"
+      ],
+      "translation": {
+        "ru": "До конца недели.",
+        "en": "Until the end of the week."
+      },
+      "reason": {
+        "ru": "Tydzień, но tygodnia: середина слова меняется, как в dzień, dnia.",
+        "en": "Tydzień becomes tygodnia, just as dzień becomes dnia."
+      },
+      "mistakes": {
+        "tydzień": {
+          "ru": "Tydzień это форма из словаря. «Конец недели»: koniec tygodnia.",
+          "en": "Tydzień is the dictionary form. “Of the week” is tygodnia."
+        },
+        "tygodniu": {
+          "ru": "Tygodniu говорят после w: w tym tygodniu. Здесь: tygodnia.",
+          "en": "Tygodniu goes with w: w tym tygodniu, “this week”. Here it is tygodnia."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-002",
+      "kind": "word",
+      "before": "Nie znam jego ",
+      "after": ".",
+      "options": [
+        "imieniem",
+        "imienia",
+        "imię"
+      ],
+      "accepted": [
+        "imienia"
+      ],
+      "translation": {
+        "ru": "Я не знаю его имени.",
+        "en": "I do not know his first name."
+      },
+      "reason": {
+        "ru": "Как русское «имя, имени»: imię, imienia.",
+        "en": "Imię grows at the end: imienia."
+      },
+      "mistakes": {
+        "imię": {
+          "ru": "Imię это форма из словаря. С nie: imienia.",
+          "en": "Imię is the form without nie: znam jego imię. With nie it is imienia."
+        },
+        "imieniem": {
+          "ru": "Imieniem отвечает на «чем». С nie znam: imienia.",
+          "en": "Imieniem means “by name”. After nie znam it is imienia."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-003",
+      "kind": "word",
+      "before": "Nie czuję ",
+      "after": ".",
+      "options": [
+        "ręki",
+        "rękę",
+        "ręką"
+      ],
+      "accepted": [
+        "ręki"
+      ],
+      "translation": {
+        "ru": "Я не чувствую руку.",
+        "en": "I cannot feel my hand."
+      },
+      "reason": {
+        "ru": "С nie нужна форма ręki.",
+        "en": "With nie the word becomes ręki."
+      },
+      "mistakes": {
+        "rękę": {
+          "ru": "Rękę говорят без «не»: czuję rękę. С nie: ręki.",
+          "en": "Rękę is the form without nie: czuję rękę. With nie it is ręki."
+        },
+        "ręką": {
+          "ru": "Ręką отвечает на «чем». С nie czuję: ręki.",
+          "en": "Ręką means “with a hand”. After nie czuję it is ręki."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-004",
+      "kind": "word",
+      "before": "Boję się tego ",
+      "after": ".",
+      "options": [
+        "zwierzę",
+        "zwierzęciu",
+        "zwierzęcia"
+      ],
+      "accepted": [
+        "zwierzęcia"
+      ],
+      "translation": {
+        "ru": "Я боюсь этого животного.",
+        "en": "I am afraid of this animal."
+      },
+      "reason": {
+        "ru": "Слова на -ę становятся длиннее: zwierzę, zwierzęcia.",
+        "en": "Words in -ę get longer: zwierzę, zwierzęcia."
+      },
+      "mistakes": {
+        "zwierzę": {
+          "ru": "Zwierzę это форма из словаря. После boję się: zwierzęcia.",
+          "en": "Zwierzę is the dictionary form. After boję się it is zwierzęcia."
+        },
+        "zwierzęciu": {
+          "ru": "Zwierzęciu отвечает на «кому». После boję się: zwierzęcia.",
+          "en": "Zwierzęciu is “to the animal”. After boję się it is zwierzęcia."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-005",
+      "kind": "word",
+      "before": "Tu jest dużo ",
+      "after": ".",
+      "options": [
+        "ludźmi",
+        "ludzi",
+        "ludzie"
+      ],
+      "accepted": [
+        "ludzi"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Здесь много людей.",
+        "en": "There are a lot of people here."
+      },
+      "reason": {
+        "ru": "После dużo: ludzi, похоже на «людей».",
+        "en": "After dużo, “a lot of”, ludzie becomes ludzi."
+      },
+      "mistakes": {
+        "ludzie": {
+          "ru": "Ludzie говорят, когда люди что-то делают: ludzie czekają. После dużo: ludzi.",
+          "en": "Ludzie is for people doing something: ludzie czekają. After dużo it is ludzi."
+        },
+        "ludźmi": {
+          "ru": "Ludźmi говорят после z: z ludźmi, «с людьми». После dużo: ludzi.",
+          "en": "Ludźmi goes with z, “with people”. After dużo it is ludzi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-006",
+      "kind": "word",
+      "before": "Nie mam ",
+      "after": ".",
+      "options": [
+        "braci",
+        "bracia",
+        "braćmi"
+      ],
+      "accepted": [
+        "braci"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "У меня нет братьев.",
+        "en": "I have no brothers."
+      },
+      "reason": {
+        "ru": "Братья это bracia, а «нет братьев»: braci.",
+        "en": "Brothers are bracia. With nie mam it is braci."
+      },
+      "mistakes": {
+        "bracia": {
+          "ru": "Bracia это «братья», когда они что-то делают. С nie mam: braci.",
+          "en": "Bracia is for brothers doing something. After nie mam it is braci."
+        },
+        "braćmi": {
+          "ru": "Braćmi говорят после z: z braćmi. С nie mam: braci.",
+          "en": "Braćmi goes with z, “with my brothers”. After nie mam it is braci."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-007",
+      "kind": "word",
+      "before": "Jaki kolor ",
+      "after": "?",
+      "options": [
+        "oczy",
+        "oczami",
+        "oczu"
+      ],
+      "accepted": [
+        "oczu"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Какой цвет глаз?",
+        "en": "What colour are the eyes?"
+      },
+      "reason": {
+        "ru": "Цвет «чего»: oczu.",
+        "en": "It is the colour “of the eyes”: oczu."
+      },
+      "mistakes": {
+        "oczy": {
+          "ru": "Oczy это просто «глаза». Цвет глаз: oczu.",
+          "en": "Oczy is just “eyes”. “Of the eyes” is oczu."
+        },
+        "oczami": {
+          "ru": "Oczami отвечает на «чем». Цвет глаз: oczu.",
+          "en": "Oczami means “with the eyes”. “Of the eyes” is oczu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-008",
+      "kind": "word",
+      "before": "To list od ",
+      "after": ".",
+      "options": [
+        "ojcem",
+        "ojca",
+        "ojciec"
+      ],
+      "accepted": [
+        "ojca"
+      ],
+      "translation": {
+        "ru": "Это письмо от отца.",
+        "en": "This is a letter from my father."
+      },
+      "reason": {
+        "ru": "Как русское «отец, отца»: ojciec, ojca.",
+        "en": "Ojciec loses its middle: ojca."
+      },
+      "mistakes": {
+        "ojciec": {
+          "ru": "Ojciec это форма из словаря. После od: ojca.",
+          "en": "Ojciec is the dictionary form. After od it is ojca."
+        },
+        "ojcem": {
+          "ru": "Ojcem говорят после z: z ojcem. После od: ojca.",
+          "en": "Ojcem goes with z, “with my father”. After od it is ojca."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-009",
+      "kind": "word",
+      "before": "Mieszkam tu kilka ",
+      "after": ".",
+      "options": [
+        "miesięcy",
+        "miesiące",
+        "miesiącami"
+      ],
+      "accepted": [
+        "miesięcy"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Я живу здесь несколько месяцев.",
+        "en": "I have lived here for a few months."
+      },
+      "reason": {
+        "ru": "После kilka: miesięcy. Внутри ą меняется на ę.",
+        "en": "After kilka, “a few”, it is miesięcy, with ę inside."
+      },
+      "mistakes": {
+        "miesiące": {
+          "ru": "Miesiące говорят после двух, трёх и четырёх: dwa miesiące. После kilka: miesięcy.",
+          "en": "Miesiące goes with two, three and four: dwa miesiące. After kilka it is miesięcy."
+        },
+        "miesiącami": {
+          "ru": "Miesiącami значит «месяцами». После kilka: miesięcy.",
+          "en": "Miesiącami means “for months”. After kilka it is miesięcy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-010",
+      "kind": "word",
+      "before": "Nie lubię ",
+      "after": ".",
+      "options": [
+        "muzea",
+        "muzeami",
+        "muzeów"
+      ],
+      "accepted": [
+        "muzeów"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Я не люблю музеи.",
+        "en": "I do not like museums."
+      },
+      "reason": {
+        "ru": "С nie: muzeów. А один музей не меняется: muzeum.",
+        "en": "With nie it is muzeów. One museum never changes: muzeum."
+      },
+      "mistakes": {
+        "muzea": {
+          "ru": "Muzea говорят без «не»: lubię muzea. С nie: muzeów.",
+          "en": "Muzea is the form without nie: lubię muzea. With nie it is muzeów."
+        },
+        "muzeami": {
+          "ru": "Muzeami отвечает на «чем». С nie lubię: muzeów.",
+          "en": "Muzeami means “with museums”. After nie lubię it is muzeów."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "skill": "pl.words.start",
+  "sources": [
+    "https://elon.io/grammar/polish/writing-system/alphabet-overview",
+    "https://elon.io/grammar/polish/pragmatics/greetings-and-farewells",
+    "https://elon.io/grammar/polish/annotated-texts/dialogue-greetings",
+    "https://en.wikipedia.org/wiki/Polish_orthography"
+  ],
+  "exercises": [
+    {
+      "id": "pl-start-001",
+      "kind": "word",
+      "before": "",
+      "after": "!",
+      "options": [
+        "Dziękuję",
+        "Przepraszam",
+        "Cześć"
+      ],
+      "accepted": [
+        "Cześć"
+      ],
+      "translation": {
+        "ru": "Привет! (Другу.)",
+        "en": "Hi! (To a friend.)"
+      },
+      "reason": {
+        "ru": "Другу говорят cześć, и при встрече, и на прощание.",
+        "en": "To a friend you say cześć, both for “hi” and for “bye”."
+      },
+      "mistakes": {
+        "Dziękuję": {
+          "ru": "Dziękuję значит «спасибо». «Привет» это cześć.",
+          "en": "Dziękuję is “thank you”. “Hi” is cześć."
+        },
+        "Przepraszam": {
+          "ru": "Przepraszam значит «извините». «Привет» это cześć.",
+          "en": "Przepraszam is “sorry”. “Hi” is cześć."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-start-002",
+      "kind": "word",
+      "before": "",
+      "after": "!",
+      "options": [
+        "Do widzenia",
+        "Dzień dobry",
+        "Dobranoc"
+      ],
+      "accepted": [
+        "Dzień dobry"
+      ],
+      "translation": {
+        "ru": "Доброе утро! (В магазине.)",
+        "en": "Good morning! (In a shop.)"
+      },
+      "reason": {
+        "ru": "Dzień dobry говорят весь день, с самого утра.",
+        "en": "Dzień dobry works all day, from early morning."
+      },
+      "mistakes": {
+        "Dobranoc": {
+          "ru": "Dobranoc говорят перед сном. Утром: dzień dobry.",
+          "en": "Dobranoc is for bedtime. In the morning say dzień dobry."
+        },
+        "Do widzenia": {
+          "ru": "Do widzenia говорят, когда уходят. При встрече: dzień dobry.",
+          "en": "Do widzenia is for leaving. When you come in, say dzień dobry."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-start-003",
+      "kind": "word",
+      "before": "",
+      "after": "!",
+      "options": [
+        "Do widzenia",
+        "Dzień dobry",
+        "Dobry wieczór"
+      ],
+      "accepted": [
+        "Do widzenia"
+      ],
+      "translation": {
+        "ru": "До свидания!",
+        "en": "Goodbye!"
+      },
+      "reason": {
+        "ru": "Когда уходят из магазина или с работы, говорят do widzenia.",
+        "en": "When you leave a shop or an office, say do widzenia."
+      },
+      "mistakes": {
+        "Dzień dobry": {
+          "ru": "Dzień dobry говорят при встрече. На прощание: do widzenia.",
+          "en": "Dzień dobry is for arriving. When you leave, say do widzenia."
+        },
+        "Dobry wieczór": {
+          "ru": "Dobry wieczór говорят вечером при встрече. На прощание: do widzenia.",
+          "en": "Dobry wieczór is for arriving in the evening. When you leave, say do widzenia."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-start-004",
+      "kind": "word",
+      "before": "",
+      "after": "!",
+      "options": [
+        "Dobry wieczór",
+        "Cześć",
+        "Dobranoc"
+      ],
+      "accepted": [
+        "Dobranoc"
+      ],
+      "translation": {
+        "ru": "Спокойной ночи!",
+        "en": "Good night!"
+      },
+      "reason": {
+        "ru": "Dobranoc говорят перед сном. Пишут одним словом.",
+        "en": "Dobranoc is for bedtime, and it is one word."
+      },
+      "mistakes": {
+        "Dobry wieczór": {
+          "ru": "Dobry wieczór это «добрый вечер», при встрече. Перед сном: dobranoc.",
+          "en": "Dobry wieczór is “good evening”, when you meet. At bedtime say dobranoc."
+        },
+        "Cześć": {
+          "ru": "Cześć это «привет» и «пока». Перед сном: dobranoc.",
+          "en": "Cześć is “hi” and “bye”. At bedtime say dobranoc."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-start-005",
+      "kind": "word",
+      "before": "",
+      "after": "!",
+      "options": [
+        "Przepraszam",
+        "Dziękuję",
+        "Proszę"
+      ],
+      "accepted": [
+        "Dziękuję"
+      ],
+      "translation": {
+        "ru": "Спасибо!",
+        "en": "Thank you!"
+      },
+      "reason": {
+        "ru": "Спасибо это dziękuję.",
+        "en": "Thank you is dziękuję."
+      },
+      "mistakes": {
+        "Proszę": {
+          "ru": "Proszę значит «пожалуйста», это ответ на спасибо. «Спасибо»: dziękuję.",
+          "en": "Proszę is “please” or “you’re welcome”. “Thank you” is dziękuję."
+        },
+        "Przepraszam": {
+          "ru": "Przepraszam значит «извините». «Спасибо»: dziękuję.",
+          "en": "Przepraszam is “sorry”. “Thank you” is dziękuję."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-start-006",
+      "kind": "word",
+      "before": "Tak, ",
+      "after": ".",
+      "options": [
+        "proszę",
+        "dziękuję",
+        "przepraszam"
+      ],
+      "accepted": [
+        "proszę"
+      ],
+      "translation": {
+        "ru": "Да, пожалуйста.",
+        "en": "Yes, please."
+      },
+      "reason": {
+        "ru": "Пожалуйста это proszę.",
+        "en": "Please is proszę."
+      },
+      "mistakes": {
+        "dziękuję": {
+          "ru": "Dziękuję значит «спасибо». «Пожалуйста»: proszę.",
+          "en": "Dziękuję is “thank you”. “Please” is proszę."
+        },
+        "przepraszam": {
+          "ru": "Przepraszam значит «извините». «Пожалуйста»: proszę.",
+          "en": "Przepraszam is “sorry”. “Please” is proszę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-start-007",
+      "kind": "word",
+      "before": "",
+      "after": "!",
+      "options": [
+        "Proszę",
+        "Dziękuję",
+        "Przepraszam"
+      ],
+      "accepted": [
+        "Przepraszam"
+      ],
+      "translation": {
+        "ru": "Извините!",
+        "en": "Sorry!"
+      },
+      "reason": {
+        "ru": "Извините это przepraszam. Сочетание prz читается «пш».",
+        "en": "Sorry is przepraszam. The prz at the start sounds like “psh”."
+      },
+      "mistakes": {
+        "Proszę": {
+          "ru": "Proszę значит «пожалуйста». «Извините»: przepraszam.",
+          "en": "Proszę is “please”. “Sorry” is przepraszam."
+        },
+        "Dziękuję": {
+          "ru": "Dziękuję значит «спасибо». «Извините»: przepraszam.",
+          "en": "Dziękuję is “thank you”. “Sorry” is przepraszam."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-start-008",
+      "kind": "ending",
+      "before": "Cze",
+      "after": "!",
+      "options": [
+        "sc",
+        "ść",
+        "szcz"
+      ],
+      "accepted": [
+        "ść"
+      ],
+      "translation": {
+        "ru": "Привет! (Как это пишется?)",
+        "en": "Hi! (How is it spelled?)"
+      },
+      "reason": {
+        "ru": "Два мягких звука подряд пишут ś и ć, с чёрточкой сверху.",
+        "en": "Two soft sounds in a row: ś and ć, each with a small mark on top."
+      },
+      "mistakes": {
+        "szcz": {
+          "ru": "szcz читается твёрдо, как в borszcz. Здесь мягко: cześć.",
+          "en": "szcz is a hard sound, as in borszcz. Here it is soft: cześć."
+        },
+        "sc": {
+          "ru": "Без чёрточек это «сц». Мягкие звуки: ść.",
+          "en": "Without the marks it sounds like “sts”. The soft sounds are ść."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-start-009",
+      "kind": "ending",
+      "before": "Dobry wiecz",
+      "after": "!",
+      "options": [
+        "ór",
+        "ur",
+        "or"
+      ],
+      "accepted": [
+        "ór"
+      ],
+      "translation": {
+        "ru": "Добрый вечер! (Как это пишется?)",
+        "en": "Good evening! (How is it spelled?)"
+      },
+      "reason": {
+        "ru": "Слышно «у», а пишут ó: wieczór.",
+        "en": "You hear “oo”, but here it is written ó: wieczór."
+      },
+      "mistakes": {
+        "ur": {
+          "ru": "Звучит так же, но в этом слове пишут ó: wieczór.",
+          "en": "It would sound the same, but this word is written with ó."
+        },
+        "or": {
+          "ru": "o без чёрточки читается как «о». Здесь слышно «у»: wieczór.",
+          "en": "A plain o sounds like “o”. Here you hear “oo”, so it is ó."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-start-010",
+      "kind": "word",
+      "before": "Mówię po ",
+      "after": ".",
+      "options": [
+        "angielsku",
+        "rosyjsku",
+        "polsku"
+      ],
+      "accepted": [
+        "polsku"
+      ],
+      "translation": {
+        "ru": "Я говорю по-польски.",
+        "en": "I speak Polish."
+      },
+      "reason": {
+        "ru": "По-польски это po polsku, два слова.",
+        "en": "In Polish is po polsku, two words."
+      },
+      "mistakes": {
+        "angielsku": {
+          "ru": "Angielsku это «по-английски». «По-польски»: po polsku.",
+          "en": "Po angielsku is “in English”. “In Polish” is po polsku."
+        },
+        "rosyjsku": {
+          "ru": "Rosyjsku это «по-русски». «По-польски»: po polsku.",
+          "en": "Po rosyjsku is “in Russian”. “In Polish” is po polsku."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

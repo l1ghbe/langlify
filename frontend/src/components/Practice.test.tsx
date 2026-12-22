@@ -15,6 +15,7 @@ const rule: Rule = {
   signals: [],
   singular: [{ who: "Предметы", base: "dom", form: "dom[]", note: "Не меняется" }],
   plural: [],
+  verbs: [],
   traps: [],
 };
 
@@ -40,6 +41,7 @@ const exercise = (id: string, state: Exercise["state"]): Exercise => ({
   skill: "x",
   topic: "biernik",
   kind: "ending",
+  page: "rule",
   state,
   before: "Poproszę kaw",
   after: ".",
@@ -254,11 +256,12 @@ test("a word topic starts with its words and asks for a word", async () => {
     ],
   });
   vi.spyOn(api, "skill").mockResolvedValue(
-    skill({ ...exercise("1", "new"), kind: "word", before: "Poproszę ", options: ["kawę", "wodę"] }),
+    skill({ ...exercise("1", "new"), kind: "word", page: "words", before: "Poproszę ", options: ["kawę", "wodę"] }),
   );
   renderPractice();
   expect(await screen.findByText("женский род")).toBeTruthy();
   await press("К фразам");
   expect(screen.getByText("Выбери слово")).toBeTruthy();
   expect(screen.getByRole("button", { name: "wodę" })).toBeTruthy();
+  expect(screen.getByRole("button", { name: "Слова", hidden: true })).toBeTruthy();
 });

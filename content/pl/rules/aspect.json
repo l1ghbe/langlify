@@ -1,0 +1,214 @@
+{
+  "skill": "pl.verb.aspect",
+  "name": "aspekt",
+  "title": {
+    "ru": "Вид глагола",
+    "en": "Verb aspect"
+  },
+  "idea": {
+    "text": {
+      "ru": "Глаголы ходят парами, как «читать» и «прочитать». Один про процесс, другой про результат.",
+      "en": "Most verbs come in pairs. One is about doing something, the other about getting it done."
+    },
+    "example": {
+      "text": "[Przeczytałam] książkę.",
+      "translation": {
+        "ru": "Я прочитала книгу.",
+        "en": "I have finished the book. (A woman says this.)"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Процесс: что-то длилось, а чем кончилось, неважно.",
+        "en": "The process: it went on for a while, and we do not say how it ended."
+      },
+      "example": {
+        "text": "Cały wieczór [czytałam].",
+        "translation": {
+          "ru": "Я весь вечер читала.",
+          "en": "I was reading all evening. (A woman says this.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Повторение: каждый день, часто, всегда.",
+        "en": "A habit: every day, often, always."
+      },
+      "example": {
+        "text": "Codziennie [kupuję] chleb.",
+        "translation": {
+          "ru": "Я каждый день покупаю хлеб.",
+          "en": "I buy bread every day."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Результат: дело сделано.",
+        "en": "The result: it is done."
+      },
+      "example": {
+        "text": "Już [kupiłam] chleb.",
+        "translation": {
+          "ru": "Я уже купила хлеб.",
+          "en": "I have already bought bread. (A woman says this.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Одно событие: раз, и случилось.",
+        "en": "A single event that happened at one moment."
+      },
+      "example": {
+        "text": "Nagle [zadzwonił] telefon.",
+        "translation": {
+          "ru": "Вдруг зазвонил телефон.",
+          "en": "Suddenly the phone rang."
+        }
+      }
+    }
+  ],
+  "conjugations": [
+    {
+      "persons": [
+        {
+          "word": "co robić?",
+          "meaning": {
+            "ru": "процесс, что делать",
+            "en": "the process"
+          },
+          "form": "inf:imperf"
+        },
+        {
+          "word": "co zrobić?",
+          "meaning": {
+            "ru": "результат, что сделать",
+            "en": "the result"
+          },
+          "form": "inf:perf"
+        }
+      ],
+      "verbs": [
+        {
+          "verb": "robić, zrobić",
+          "meaning": {
+            "ru": "делать, сделать",
+            "en": "to do"
+          },
+          "note": {
+            "ru": "Спереди что-то добавили. Так же: pisać, napisać (писать); czytać, przeczytać (читать); jeść, zjeść (есть).",
+            "en": "Something is added at the front. The same: pisać, napisać (write); czytać, przeczytać (read); jeść, zjeść (eat)."
+          },
+          "forms": [
+            "robić[]",
+            "[z]robić"
+          ]
+        },
+        {
+          "verb": "kupować, kupić",
+          "meaning": {
+            "ru": "покупать, купить",
+            "en": "to buy"
+          },
+          "note": {
+            "ru": "Меняется конец. Так же: dawać, dać (давать); otwierać, otworzyć (открывать); zamykać, zamknąć (закрывать).",
+            "en": "The end changes. The same: dawać, dać (give); otwierać, otworzyć (open); zamykać, zamknąć (close)."
+          },
+          "forms": [
+            "kup[ować]",
+            "kup[ić]"
+          ]
+        },
+        {
+          "verb": "mówić, powiedzieć",
+          "meaning": {
+            "ru": "говорить, сказать",
+            "en": "to say"
+          },
+          "note": {
+            "ru": "Два разных слова, их учат вместе. Так же: brać, wziąć (брать); widzieć, zobaczyć (видеть).",
+            "en": "Two different words, so learn them together. The same: brać, wziąć (take); widzieć, zobaczyć (see)."
+          },
+          "forms": [
+            "[mówić]",
+            "[powiedzieć]"
+          ]
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Глагол с результатом не бывает настоящим. Zrobię это уже «сделаю».",
+        "en": "A verb for the result has no present. Zrobię already means “I will do”."
+      },
+      "example": {
+        "text": "Zaraz [zrobię] kawę.",
+        "translation": {
+          "ru": "Сейчас сделаю кофе.",
+          "en": "I will make coffee in a moment."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После «начать», «закончить» и «перестать» всегда нужен процесс.",
+        "en": "After start, finish and stop, always use the verb for the process."
+      },
+      "example": {
+        "text": "Zaczęłam [czytać].",
+        "translation": {
+          "ru": "Я начала читать.",
+          "en": "I have started reading. (A woman says this.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С nie смысл разный: «не читала вообще» или «не дочитала».",
+        "en": "With nie the meaning changes: you never read it, or you did not finish it."
+      },
+      "example": {
+        "text": "Nie [przeczytałam] tej książki.",
+        "translation": {
+          "ru": "Я не дочитала эту книгу.",
+          "en": "I did not finish this book. (A woman says this.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Приставка часто не такая, как в русском: «позвонить», но zadzwonić.",
+        "en": "There is no rule for what goes at the front: z-, na-, prze-, za-. Learn both verbs of a pair together."
+      },
+      "example": {
+        "text": "[Zadzwonię] jutro.",
+        "translation": {
+          "ru": "Я позвоню завтра.",
+          "en": "I will call tomorrow."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/verbs/aspect/meaning-imperfective",
+    "https://elon.io/grammar/polish/verbs/aspect/meaning-perfective",
+    "https://elon.io/grammar/polish/verbs/aspect/aspect-in-past",
+    "https://elon.io/grammar/polish/verbs/aspect/pair-formation-prefixes",
+    "https://elon.io/grammar/polish/verbs/aspect/pair-formation-suffixes",
+    "https://elon.io/grammar/polish/verbs/aspect/suppletive-and-irregular-pairs",
+    "https://elon.io/grammar/polish/verbs/aspect/aspect-with-phase-and-modal",
+    "https://elon.io/grammar/polish/verbs/aspect/aspect-with-negation"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

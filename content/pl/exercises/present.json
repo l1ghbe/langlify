@@ -1,0 +1,404 @@
+{
+  "skill": "pl.verb.present",
+  "sources": [
+    "https://elon.io/grammar/polish/verbs/present/regular-am-asz",
+    "https://elon.io/grammar/polish/verbs/present/regular-e-isz",
+    "https://elon.io/grammar/polish/verbs/present/regular-e-esz",
+    "https://elon.io/grammar/polish/verbs/present/byc-present",
+    "https://elon.io/grammar/polish/verbs/present/no-continuous-tense",
+    "https://elon.io/grammar/polish/verbs/fundamentals/person-and-pro-drop",
+    "https://en.wikipedia.org/wiki/Polish_grammar"
+  ],
+  "exercises": [
+    {
+      "id": "pl-prs-001",
+      "kind": "ending",
+      "before": "Dużo czyta",
+      "after": ".",
+      "options": [
+        "m",
+        "sz",
+        "ją"
+      ],
+      "accepted": [
+        "m"
+      ],
+      "form": "present:sg:1",
+      "translation": {
+        "ru": "Я много читаю.",
+        "en": "I read a lot."
+      },
+      "reason": {
+        "ru": "Про себя говорят с -m: czytam. Слово «я» можно не добавлять.",
+        "en": "When you talk about yourself, this verb ends in -m. You do not need a word for “I”."
+      },
+      "mistakes": {
+        "sz": {
+          "ru": "Czytasz значит «ты читаешь». А про себя: czytam.",
+          "en": "Czytasz is “you read”. About yourself you say czytam."
+        },
+        "ją": {
+          "ru": "Czytają значит «они читают». А про себя: czytam.",
+          "en": "Czytają is “they read”. About yourself you say czytam."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-002",
+      "kind": "ending",
+      "before": "Co lub",
+      "after": "?",
+      "options": [
+        "ię",
+        "isz",
+        "ią"
+      ],
+      "accepted": [
+        "isz"
+      ],
+      "form": "present:sg:2",
+      "translation": {
+        "ru": "Что ты любишь?",
+        "en": "What do you like?"
+      },
+      "reason": {
+        "ru": "Как русское «люб-ишь»: lub-isz.",
+        "en": "To one person you know well: lubisz. The -sz at the end means “you”."
+      },
+      "mistakes": {
+        "ię": {
+          "ru": "Lubię значит «я люблю». А вопрос другу: lubisz.",
+          "en": "Lubię is “I like”. When you ask a friend, say lubisz."
+        },
+        "ią": {
+          "ru": "Lubią значит «они любят». А вопрос другу: lubisz.",
+          "en": "Lubią is “they like”. When you ask a friend, say lubisz."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-003",
+      "kind": "ending",
+      "before": "Tata śp",
+      "after": ".",
+      "options": [
+        "ią",
+        "ię",
+        "i"
+      ],
+      "accepted": [
+        "i"
+      ],
+      "form": "present:sg:3",
+      "translation": {
+        "ru": "Папа спит.",
+        "en": "Dad is sleeping."
+      },
+      "reason": {
+        "ru": "Папа это «он», а после «он» здесь просто -i: śpi.",
+        "en": "Dad is “he”, and for “he” this verb ends in a plain -i."
+      },
+      "mistakes": {
+        "ią": {
+          "ru": "Śpią значит «они спят». А папа один: śpi.",
+          "en": "Śpią is “they are sleeping”. Dad is one person: śpi."
+        },
+        "ię": {
+          "ru": "Śpię значит «я сплю». А про папу: śpi.",
+          "en": "Śpię is “I am sleeping”. About Dad you say śpi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-004",
+      "kind": "ending",
+      "before": "Tu mieszka",
+      "after": ".",
+      "options": [
+        "my",
+        "cie",
+        "ją"
+      ],
+      "accepted": [
+        "my"
+      ],
+      "form": "present:pl:1",
+      "translation": {
+        "ru": "Мы живём здесь.",
+        "en": "We live here."
+      },
+      "reason": {
+        "ru": "«Мы» узнают по -my, это почти само слово «мы».",
+        "en": "“We” is easy to hear: the verb ends in -my."
+      },
+      "mistakes": {
+        "cie": {
+          "ru": "Mieszkacie значит «вы живёте». А про себя с семьёй: mieszkamy.",
+          "en": "Mieszkacie is “you live”, to several people. For “we” use -my."
+        },
+        "ją": {
+          "ru": "Mieszkają значит «они живут». А «мы живём»: mieszkamy.",
+          "en": "Mieszkają is “they live”. For “we” use -my."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-005",
+      "kind": "ending",
+      "before": "Co dzieci pij",
+      "after": "?",
+      "options": [
+        "ę",
+        "ą",
+        "e"
+      ],
+      "accepted": [
+        "ą"
+      ],
+      "form": "present:pl:3",
+      "translation": {
+        "ru": "Что пьют дети?",
+        "en": "What are the children drinking?"
+      },
+      "reason": {
+        "ru": "Детей много, это «они». Для «они» на конце -ą: piją.",
+        "en": "The children are “they”, and for “they” the verb ends in -ą."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Piję значит «я пью». Хвостик тот же, а буква другая: дети piją.",
+          "en": "Piję is “I drink”. The tail looks the same, but the letter is ą for “they”."
+        },
+        "e": {
+          "ru": "Pije говорят про одного: он пьёт. Детей много: piją.",
+          "en": "Pije is for one person. There are several children, so it is piją."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-006",
+      "kind": "ending",
+      "before": "Teraz pisz",
+      "after": ".",
+      "options": [
+        "esz",
+        "ę",
+        "ą"
+      ],
+      "accepted": [
+        "ę"
+      ],
+      "form": "present:sg:1",
+      "translation": {
+        "ru": "Сейчас я пишу.",
+        "en": "I am writing now."
+      },
+      "reason": {
+        "ru": "Про себя здесь -ę: piszę. Как в «писать, пишу», с меняется на sz.",
+        "en": "About yourself, this verb ends in -ę. The same form means “I write” and “I am writing”."
+      },
+      "mistakes": {
+        "esz": {
+          "ru": "Piszesz значит «ты пишешь». А про себя: piszę.",
+          "en": "Piszesz is “you are writing”. About yourself you say piszę."
+        },
+        "ą": {
+          "ru": "Piszą значит «они пишут». А про себя: piszę.",
+          "en": "Piszą is “they are writing”. For “I” the last letter is ę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-007",
+      "kind": "ending",
+      "before": "Gdzie pracuj",
+      "after": "?",
+      "options": [
+        "esz",
+        "ą",
+        "ecie"
+      ],
+      "accepted": [
+        "ecie"
+      ],
+      "form": "present:pl:2",
+      "translation": {
+        "ru": "Где вы работаете? (Вопрос двум друзьям.)",
+        "en": "Where do you work? (To two friends.)"
+      },
+      "reason": {
+        "ru": "Когда спрашивают нескольких друзей, в конце -cie: pracujecie.",
+        "en": "When you ask several friends, the verb ends in -cie."
+      },
+      "mistakes": {
+        "esz": {
+          "ru": "Pracujesz спрашивают у одного друга. Здесь их двое: pracujecie.",
+          "en": "Pracujesz is for one friend. Here there are two: pracujecie."
+        },
+        "ą": {
+          "ru": "Pracują значит «они работают». А спрашиваем самих друзей: pracujecie.",
+          "en": "Pracują is “they work”. You are asking the friends themselves: pracujecie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-008",
+      "kind": "ending",
+      "before": "Co pani rob",
+      "after": "?",
+      "options": [
+        "icie",
+        "i",
+        "isz"
+      ],
+      "accepted": [
+        "i"
+      ],
+      "form": "present:sg:3",
+      "translation": {
+        "ru": "Что вы делаете? (Вопрос незнакомой женщине.)",
+        "en": "What are you doing? (To a woman you do not know.)"
+      },
+      "reason": {
+        "ru": "После pani глагол такой же, как для «она»: robi.",
+        "en": "After pani the verb is the same as for “she”: robi."
+      },
+      "mistakes": {
+        "icie": {
+          "ru": "По-русски здесь «вы», но robicie говорят только нескольким людям. После pani: robi.",
+          "en": "Robicie is for several people. After pani, use the form for “she”: robi."
+        },
+        "isz": {
+          "ru": "Robisz говорят тому, с кем на «ты». После pani: robi.",
+          "en": "Robisz is for a friend. After pani, use the form for “she”: robi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-009",
+      "kind": "ending",
+      "before": "Gdzie jest",
+      "after": "?",
+      "options": [
+        "em",
+        "eście",
+        "eśmy"
+      ],
+      "accepted": [
+        "eśmy"
+      ],
+      "form": "present:pl:1",
+      "translation": {
+        "ru": "Где мы?",
+        "en": "Where are we?"
+      },
+      "reason": {
+        "ru": "По-русски глагола тут нет, а по-польски нужен: jesteśmy, «мы есть».",
+        "en": "“We are” is one word in Polish: jesteśmy. The -my at the end means “we”."
+      },
+      "mistakes": {
+        "em": {
+          "ru": "Gdzie jestem значит «где я?». А «где мы?»: jesteśmy.",
+          "en": "Jestem is “I am”. For “we are” you need jesteśmy."
+        },
+        "eście": {
+          "ru": "Gdzie jesteście значит «где вы?». А «где мы?»: jesteśmy.",
+          "en": "Jesteście is “you are”, to several people. For “we are” you need jesteśmy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-010",
+      "kind": "ending",
+      "before": "Co je",
+      "after": "?",
+      "options": [
+        "sz",
+        "m",
+        "cie"
+      ],
+      "accepted": [
+        "sz"
+      ],
+      "form": "present:sg:2",
+      "translation": {
+        "ru": "Что ты ешь?",
+        "en": "What are you eating?"
+      },
+      "reason": {
+        "ru": "«Ты» узнают по -sz, как русское -шь: jesz, «ешь».",
+        "en": "The -sz at the end means “you”, to one person: jesz."
+      },
+      "mistakes": {
+        "m": {
+          "ru": "Jem значит «я ем». А вопрос другу: jesz.",
+          "en": "Jem is “I eat”. When you ask a friend, say jesz."
+        },
+        "cie": {
+          "ru": "Jecie спрашивают у нескольких людей. Здесь один: jesz.",
+          "en": "Jecie is for several people. Here you ask one person: jesz."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

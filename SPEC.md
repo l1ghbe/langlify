@@ -152,7 +152,7 @@ are not shown.
 | --- | --- |
 | A1 stories | 3 |
 | Case topics | 7: nominative, genitive, dative, accusative, instrumental, locative, vocative |
-| Verb topics | 4: present tense, past tense, future tense, verb aspect. The B1 list also needs the imperative and the conditional: they are in the roadmap as "soon" |
+| Verb topics | 6: present, past and future tense, verb aspect, the imperative, the conditional. Aspect has a second part, how to form a pair |
 | Word topics | 4: drinks, food, colours, family; about 12 words in each part |
 | Rule pages | 1 per case or verb topic, 11 in total |
 | Word lists | 1 per word topic, 4 in total |
@@ -183,7 +183,9 @@ Every page has the same parts, in this order:
    Changes inside the word (`książka → książce`) are shown next to the ending.
 5. **Exceptions and traps:** only the frequent ones.
 
-For the past tense and verb aspect, parts 3 and 4 show the words and forms that matter there.
+For verbs, part 4 has one table for each kind of verb instead: a model verb, all its persons with their
+pronouns, and other frequent verbs that change in the same way. Part 3 is left out when the form does not
+depend on another word.
 A page does not try to list every word: it gives models and the most frequent words.
 
 The page opens from the topic before practice, and from the feedback after a mistake. Opening it
@@ -199,6 +201,7 @@ page to read, ten exercises, mistakes that come back. Instead of a rule, the pag
 - the word, its translation and one short phrase where it is used;
 - what is needed to use it: the gender for a noun, the three forms for an adjective, and a note if
   something surprises;
+- the first steps (A0) use the same page: a greeting, and under it how to read its difficult letters;
 - no pictures. In the topic of colours, a plain square shows the colour itself. The name is always
   next to it, so colour is never the only sign.
 

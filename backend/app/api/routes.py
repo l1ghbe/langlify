@@ -186,6 +186,7 @@ def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
         options=item.exercise.options,
         translation=item.exercise.translation.in_language(language),
         state=item.state,
+        page=item.page,
     )
 
 

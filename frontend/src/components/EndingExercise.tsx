@@ -109,7 +109,7 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
         {/* The rule opens only after the answer: before it, the exercise stays an exercise. */}
         <div className={result ? "actions" : "actions hidden"}>
           <button type="button" className="secondary" disabled={!result} onClick={onOpenRule}>
-            {t(isWord ? "words" : "rule")}
+            {t(exercise.page)}
           </button>
           <button
             ref={nextButton}
