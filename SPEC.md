@@ -430,27 +430,28 @@ its state in words: new, "4 of 10", or the number of mistakes to repeat. Colour 
 
 ### Motion
 
-The app should feel alive and pleasant to return to. Motion is built together with each screen,
-not added at the end. It shows what has changed; it never makes the user wait.
+The app teaches how the end of a word changes, so the letters themselves move. This is its own
+language of motion, not a set of fades:
 
 | Moment | What moves |
 | --- | --- |
-| A screen or a phrase appears | The phrase first, then the answers, one after another |
-| Another tab | The block under the tab slides to the new one. The content comes from the same side |
-| A section opens | Topics rise one after another, all within 300 ms |
-| A topic under the pointer | The ending in its example lands on the block, as in practice |
-| Hover, focus, press | The control answers at once; nothing important is visible only on hover |
-| An ending is chosen | The ending lands on its block. This is the main animation of the app |
-| Right and wrong answers | Two different movements, both calm: a mistake is not punished |
-| Loading | A placeholder in the shape of the coming content. It appears only if waiting is noticeable |
-| The language changes | The old text gives way to the new one, without a jump of the layout |
+| A screen opens | The letters of its title grow from thin to heavy, one after another |
+| The pointer over a title | Letters near it become thin, and heavy again when it leaves |
+| Something from a list is opened | Its row grows into a pink curtain with its name. The screen changes behind it, and the curtain leaves in columns |
+| A list of topics | The ending in every example turns through other endings, like a reel, and stops on its own. Again under the pointer |
+| An ending is chosen | It flies from its button into the word and lands with a spring |
+| A right answer | Small blocks fly out of the ending. After a mistake nothing flies: it is not punished |
+| Another tab | The block under the tab springs to the new one |
+| Loading | A placeholder in the shape of the coming content, only if waiting is noticeable |
 
-- Durations and curves are shared CSS variables: about 150 ms for controls, 300 ms for content,
-  up to 500 ms for the ending.
-- Input is never blocked by an animation: a quick user can answer before it ends.
-- Only `transform` and `opacity` are animated where possible, so that it stays smooth on a phone.
-- With reduced motion turned on, things change without movement.
-- CSS first. A library is added only for something that CSS cannot do.
+- Clicks go through the curtain. The new screen can be used about 0.4 s after the press; the rest
+  of the motion does not block anything.
+- Going back is quick and has no curtain.
+- A title keeps its size while its letters change, so nothing below it jumps.
+- Screen readers get whole words, never single letters.
+- The setting is "like the system", on or off. It is kept on the device, not in the account: it is
+  about the battery. `/?motion=on` and `/?motion=off` change it too.
+- No library: the browser's own animations and one variable font are enough.
 
 ### Controls
 

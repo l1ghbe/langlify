@@ -6,6 +6,7 @@ import { storiesPath } from "../map";
 import { codePath, Link, SETTINGS } from "../router";
 import { Avatar } from "./AccountMenu";
 import { StartQuestion } from "./Home";
+import { Title } from "./Title";
 
 interface Props {
   me: Me;
@@ -54,7 +55,7 @@ export function ProfileScreen({ me, home, onStart }: Props) {
       <div className="profile-head">
         <Avatar name={me.name} />
         <div>
-          <h1 className="screen-title">{me.name}</h1>
+          <Title className="screen-title" text={me.name} />
           <p>{me.email}</p>
           <p>{t("memberSince", { date: formatDates(language, me.created_at.slice(0, 10)) })}</p>
         </div>

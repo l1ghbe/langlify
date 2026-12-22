@@ -1,0 +1,240 @@
+/**
+ * The switch for all motion. It belongs to the device and not to the user, because it is about the
+ * battery: the same person may want motion on a laptop and none on an old phone.
+ * "auto" follows the system.
+ */
+export const MOTION_SETTINGS = ["auto", "on", "off"] as const;
+export type MotionSetting = (typeof MOTION_SETTINGS)[number];
+
+const KEY = "motion";
+const isSetting = (value: string | null): value is MotionSetting =>
+  (MOTION_SETTINGS as readonly (string | null)[]).includes(value);
+
+export function motionSetting(): MotionSetting {
+  try {
+    const saved = localStorage.getItem(KEY);
+    return isSetting(saved) ? saved : "auto";
+  } catch {
+    // Storage can be closed by the browser. The app works without it.
+    return "auto";
+  }
+}
+
+const systemReduces = () => window.matchMedia?.("(prefers-reduced-motion: reduce)");
+
+/** styles.css looks only at this attribute, so there is one place that decides. */
+function apply(setting: MotionSetting) {
+  const isOn = setting === "auto" ? !systemReduces()?.matches : setting === "on";
+  document.documentElement.dataset.motion = isOn ? "on" : "off";
+}
+
+export const isMotionOn = () => document.documentElement.dataset.motion === "on";
+
+export function setMotion(setting: MotionSetting) {
+  try {
+    localStorage.setItem(KEY, setting);
+  } catch {
+    // It still works until the page is closed.
+  }
+  apply(setting);
+}
+
+/** Called once, before the first screen. The address "/?motion=off" changes the setting. */
+export function startMotion() {
+  const url = new URL(window.location.href);
+  const asked = url.searchParams.get(KEY);
+  if (isSetting(asked)) {
+    setMotion(asked);
+    url.searchParams.delete(KEY);
+    window.history.replaceState(window.history.state, "", url);
+  } else {
+    apply(motionSetting());
+  }
+  systemReduces()?.addEventListener("change", () => apply(motionSetting()));
+}
+
+/** The same spring as --spring in styles.css. */
+const spring = () => getComputedStyle(document.documentElement).getPropertyValue("--spring");
+const wait = (time: number) => new Promise((resolve) => setTimeout(resolve, time));
+const weight = (value: number) => `"wght" ${value}`;
+const lettersOf = (element: Element) => [...element.querySelectorAll<HTMLElement>(".letter")];
+
+/**
+ * While the letters change their weight, each one keeps the place of its heavy form. So the lines
+ * do not break in another way and nothing below the title moves.
+ */
+export function holdPlaces(title: Element) {
+  const letters = lettersOf(title);
+  const widths = letters.map((letter) => letter.getBoundingClientRect().width);
+  letters.forEach((letter, index) => (letter.style.width = `${widths[index]}px`));
+  return () => letters.forEach((letter) => (letter.style.width = ""));
+}
+
+/** The letters of a title grow from thin to heavy, one after another. */
+export function swell(title: Element) {
+  // A title under the curtain waits until it can be seen.
+  const start = document.querySelector(".curtain") ? 200 : 0;
+  const letters = lettersOf(title);
+  const pace = Math.min(34, 420 / letters.length);
+  const letGo = holdPlaces(title);
+  const moves = letters.map((letter, index) =>
+    letter.animate(
+      [
+        { fontVariationSettings: weight(60), transform: "translateY(0.32em) scaleY(0.3)", opacity: 0 },
+        { opacity: 1, offset: 0.25 },
+        { fontVariationSettings: weight(900), transform: "none", opacity: 1 },
+      ],
+      { duration: 800, delay: start + index * pace, easing: spring(), fill: "backwards" },
+    ),
+  );
+  void Promise.allSettled(moves.map((move) => move.finished)).then(letGo);
+  return () => {
+    for (const move of moves) move.cancel();
+    letGo();
+  };
+}
+
+/** The ending turns through other endings, like a reel, and stops on its own. */
+export function spin(mark: HTMLElement, others: string[], delay = 0) {
+  if (!isMotionOn() || mark.querySelector(".reel")) return;
+  const own = mark.textContent;
+  const fitting = others.filter((other) => other !== own && other.length <= own.length);
+  if (fitting.length < 2) return;
+  const start = Math.floor(Math.random() * fitting.length);
+  const row = Array.from({ length: 6 }, (_, index) => fitting[(start + index) % fitting.length]);
+  const reel = document.createElement("span");
+  reel.className = "reel";
+  reel.setAttribute("aria-hidden", "true");
+  const strip = document.createElement("span");
+  for (const text of [...row, own]) {
+    const item = document.createElement("span");
+    item.textContent = text ?? "";
+    strip.append(item);
+  }
+  reel.append(strip);
+  mark.append(reel);
+  strip
+    .animate([{ transform: "none" }, { transform: `translateY(-${row.length * 100}%)` }], {
+      duration: 900,
+      delay,
+      easing: "cubic-bezier(0.15, 0.85, 0.2, 1)",
+      fill: "both",
+    })
+    .finished.catch(() => {})
+    .then(() => reel.remove());
+}
+
+/** Small blocks fly out of a right answer and fall. */
+export function burst(from: Element | null, delay = 0) {
+  if (!from || !isMotionOn()) return;
+  const { x, y, width, height } = from.getBoundingClientRect();
+  const layer = document.createElement("div");
+  layer.className = "burst";
+  layer.setAttribute("aria-hidden", "true");
+  const moves = Array.from({ length: 16 }, (_, index) => {
+    const block = document.createElement("i");
+    const size = 8 + Math.random() * 16;
+    block.style.cssText = `left:${x + Math.random() * width}px;top:${y + height / 2}px;width:${size}px;height:${size}px`;
+    layer.append(block);
+    const side = (index / 15 - 0.5) * 2;
+    const far = side * (90 + Math.random() * 130);
+    const high = -(70 + Math.random() * 130);
+    const turn = side * 270;
+    return block.animate(
+      [
+        { transform: "scale(0)", easing: "cubic-bezier(0.1, 0.8, 0.4, 1)" },
+        {
+          transform: `translate(${far * 0.7}px, ${high}px) rotate(${turn * 0.6}deg) scale(1)`,
+          offset: 0.4,
+          easing: "cubic-bezier(0.6, 0, 0.9, 0.6)",
+        },
+        { transform: `translate(${far}px, ${high + 340}px) rotate(${turn}deg) scale(0.2)` },
+      ],
+      { duration: 900 + Math.random() * 300, delay, fill: "both" },
+    ).finished;
+  });
+  document.body.append(layer);
+  void Promise.allSettled(moves).then(() => layer.remove());
+}
+
+const COLUMNS = 6;
+
+/**
+ * The pressed row grows into a curtain with the name of the next screen. The screen changes behind
+ * it, and the curtain leaves in columns. Clicks go through it: nobody has to wait for the end.
+ */
+export async function openWithCurtain(row: Element, name: string, lang: string | undefined, go: () => void) {
+  if (!isMotionOn() || document.querySelector(".curtain")) {
+    go();
+    return;
+  }
+  const path = window.location.pathname;
+  const { top, right, bottom, left } = row.getBoundingClientRect();
+  const curtain = document.createElement("div");
+  curtain.className = "curtain";
+  curtain.setAttribute("aria-hidden", "true");
+  const columns = Array.from({ length: COLUMNS }, () => document.createElement("i"));
+  const title = document.createElement("p");
+  title.style.setProperty("--letters", String(Math.max(...name.split(" ").map((word) => word.length), 5)));
+  if (lang) title.lang = lang;
+  for (const word of name.split(" ")) {
+    const part = document.createElement("span");
+    part.className = "word";
+    for (const letter of word) {
+      const item = document.createElement("span");
+      item.className = "letter";
+      item.textContent = letter;
+      part.append(item);
+    }
+    title.append(part, " ");
+  }
+  curtain.append(...columns, title);
+  document.body.append(curtain);
+  try {
+    const { innerWidth: width, innerHeight: height } = window;
+    lettersOf(title).forEach((letter, index) =>
+      letter.animate(
+        [
+          { fontVariationSettings: weight(60), transform: "translateY(0.4em)", opacity: 0 },
+          { fontVariationSettings: weight(900), transform: "none", opacity: 1 },
+        ],
+        { duration: 380, delay: 60 + index * 14, easing: "cubic-bezier(0.2, 0.8, 0.2, 1)", fill: "backwards" },
+      ),
+    );
+    await curtain.animate(
+      [
+        {
+          clipPath: `inset(${Math.max(0, top)}px ${Math.max(0, width - right)}px ${Math.max(0, height - bottom)}px ${Math.max(0, left)}px)`,
+        },
+        { clipPath: "inset(0px)" },
+      ],
+      { duration: 320, easing: "cubic-bezier(0.7, 0, 0.15, 1)", fill: "both" },
+    ).finished;
+    // Somebody was quicker and has already gone to another screen.
+    if (window.location.pathname === path) go();
+    const end = performance.now() + 300;
+    do await wait(60);
+    while (document.querySelector("main .skeleton") && performance.now() < end);
+    lettersOf(title).forEach((letter, index) =>
+      letter.animate([{}, { fontVariationSettings: weight(60), transform: "translateY(-0.5em)", opacity: 0 }], {
+        duration: 220,
+        delay: index * 10,
+        easing: "ease-in",
+        fill: "both",
+      }),
+    );
+    await Promise.all(
+      columns.map(
+        (column, index) =>
+          column.animate([{ transform: "none" }, { transform: "translateY(-101%)" }], {
+            duration: 460,
+            delay: 80 + index * 45,
+            easing: "cubic-bezier(0.7, 0, 0.15, 1)",
+            fill: "both",
+          }).finished,
+      ),
+    );
+  } finally {
+    curtain.remove();
+  }
+}

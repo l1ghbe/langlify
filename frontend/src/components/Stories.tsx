@@ -7,20 +7,23 @@ import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { Notice } from "./Notice";
 import { HomeSkeleton } from "./Skeleton";
+import { Title } from "./Title";
 
 /** The tab with all stories. */
 export function Stories({ stories }: { stories: StoryCard[] }) {
   const { t } = useI18n();
   return (
     <section className="map" aria-labelledby="screen-title">
-      <h1 id="screen-title" className="screen-title">
-        {t("stories")}
-      </h1>
+      <Title id="screen-title" className="screen-title" text={t("stories")} />
       <p className="screen-about">{t("storiesAbout")}</p>
       <ul className="topics">
         {stories.map((story) => (
           <li key={story.code}>
-            <Link className="topic-item story-item" href={codePath(story.code)}>
+            <Link
+              className="topic-item story-item"
+              href={codePath(story.code)}
+              opens={{ name: story.title }}
+            >
               <span className="story-title">{story.title}</span>
               <span className="topic-state">
                 {story.step > 0 && story.step < story.total
@@ -202,9 +205,7 @@ function Reading({ story, home }: { story: Story; home: HomeData }) {
       <Link className="exam-back" href={storiesPath(home)}>
         ← {t("stories")}
       </Link>
-      <h1 id="screen-title" className="screen-title">
-        {story.title}
-      </h1>
+      <Title id="screen-title" className="screen-title" text={story.title} />
       <progress
         className="story-progress"
         aria-label={t("storyStep", { count: step, total: story.total })}

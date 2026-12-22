@@ -8,7 +8,9 @@
   --time-ending: 500ms;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   --bounce: cubic-bezier(0.3, 1.45, 0.5, 1);
-  --display: "Sofia Sans Extra Condensed", sans-serif;
+  /* A real spring: it goes a little too far and comes back. */
+  --spring: linear(0, 0.083, 0.271, 0.49, 0.693, 0.856, 0.971, 1.042, 1.076, 1.083, 1.075, 1.059, 1.041, 1.024, 1.011, 1.002, 0.996, 0.994, 0.993, 0.994, 0.995, 0.997, 0.998, 0.999, 1, 1, 1.001, 1.001, 1.001, 1, 1);
+  --display: "Sofia Sans Extra Condensed Variable", sans-serif;
   font-family: "Sofia Sans Variable", sans-serif;
   color: white;
   background: var(--green);
@@ -226,7 +228,8 @@ main {
 }
 
 .slot-right {
-  animation-timing-function: var(--bounce);
+  animation-duration: 800ms;
+  animation-timing-function: var(--spring);
 }
 
 .answer-side {
@@ -545,7 +548,7 @@ a.primary {
   background: var(--pink);
   transform: translateX(var(--x)) scaleX(var(--width));
   transform-origin: left;
-  transition: transform var(--time-content) var(--ease);
+  transition: transform 700ms var(--spring);
 }
 
 .map,
@@ -562,6 +565,87 @@ a.primary {
   line-height: 0.95;
   letter-spacing: -0.02em;
   color: var(--pink);
+}
+
+/* Titles are made of letters, so that each one can move: components/Title.tsx. */
+.word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.letter {
+  display: inline-block;
+  text-align: center;
+  transform-origin: 50% 85%;
+  transition: font-variation-settings 260ms;
+}
+
+.reel {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: inherit;
+}
+
+.reel > span,
+.reel > span > span {
+  display: block;
+  height: 100%;
+  padding: inherit;
+  text-align: center;
+}
+
+.reel > span {
+  padding: 0;
+}
+
+.curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.curtain > i {
+  /* One pixel more: no lines between the columns. */
+  margin-right: -1px;
+  background: var(--pink);
+}
+
+.curtain > p {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 0 0.22em;
+  padding: 0 clamp(20px, 4vw, 48px);
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: min(230px, calc((100vw - 48px) / (var(--letters) * 0.44)));
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: var(--green);
+}
+
+.burst {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.burst > i {
+  position: absolute;
+  background: white;
+}
+
+.burst > i:nth-child(odd) {
+  background: var(--pink);
 }
 
 .screen-about {
@@ -1920,6 +2004,7 @@ li:not(:last-child) > .step::before {
 }
 
 .mark {
+  position: relative;
   display: inline-block;
   margin: 0 0.03em;
   padding: 0 0.07em 0.06em;
@@ -2608,10 +2693,6 @@ main[data-from="left"] > :is(.map, .home) {
   }
 
   /* The ending lands on its block again, as in practice. */
-  a.topic-item:hover .mark {
-    animation: drop var(--time-content) var(--bounce);
-  }
-
   a.step:hover .step-mark {
     transform: scale(1.25);
   }
@@ -2709,12 +2790,6 @@ main[data-from="left"] > :is(.map, .home) {
   }
 }
 
-@keyframes drop {
-  from {
-    transform: translateY(-14px) scale(1.12);
-  }
-}
-
 @keyframes fade {
   from {
     opacity: 0;
@@ -2742,7 +2817,7 @@ main[data-from="left"] > :is(.map, .home) {
 }
 
 /* Things still change, but nothing moves. The placeholder keeps its delay, so it does not flash. */
-@media (prefers-reduced-motion: reduce) {
+html[data-motion="off"] {
   *:not(.skeleton),
   *::after {
     animation: none !important;

@@ -4,8 +4,10 @@ import { explain, MIN_PASSWORD } from "../account";
 import { api, type Me, type MeChanges } from "../api/client";
 import { useI18n } from "../i18n";
 import { LANGUAGES } from "../languages";
+import { MOTION_SETTINGS, motionSetting, setMotion } from "../motion";
 import { Field } from "./Field";
 import { Select } from "./Select";
+import { Title } from "./Title";
 
 interface Props {
   me: Me;
@@ -150,13 +152,16 @@ function DeleteForm({ onDeleted }: Pick<Props, "onDeleted">) {
   );
 }
 
+const MOTION_NAMES = { auto: "motionAuto", on: "motionOn", off: "motionOff" } as const;
+
 export function SettingsScreen({ me, onChange, onDeleted }: Props) {
   const { t } = useI18n();
   const isSame = me.ui_language === me.base_language;
   const set = useMutation({ mutationFn: onChange });
+  const [motion, setMotionShown] = useState(motionSetting);
   return (
     <div className="account-page">
-      <h1 className="screen-title">{t("settings")}</h1>
+      <Title className="screen-title" text={t("settings")} />
 
       <section aria-labelledby="settings-languages">
         <h2 id="settings-languages">{t("languages")}</h2>
@@ -190,6 +195,25 @@ export function SettingsScreen({ me, onChange, onDeleted }: Props) {
         <p className="form-error" role="alert">
           {set.isError && explain(set.error, t)}
         </p>
+      </section>
+
+      <section aria-labelledby="settings-motion">
+        <h2 id="settings-motion">{t("motion")}</h2>
+        <div className="setting">
+          <div>
+            <h3>{t("motionLabel")}</h3>
+            <p>{t("motionAbout")}</p>
+          </div>
+          <Select
+            label={t("motionLabel")}
+            value={motion}
+            options={MOTION_SETTINGS.map((code) => ({ value: code, name: t(MOTION_NAMES[code]) }))}
+            onChange={(code) => {
+              setMotion(code);
+              setMotionShown(code);
+            }}
+          />
+        </div>
       </section>
 
       <section aria-labelledby="settings-name">

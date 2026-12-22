@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import type { AttemptResult, Exercise } from "../api/client";
 import { useI18n } from "../i18n";
+import { burst } from "../motion";
 
 interface FeedbackProps {
   result: AttemptResult | undefined;
@@ -52,8 +53,13 @@ export function NextActions({ exercise, result, isLast, onNext, onOpenRule }: Ne
   const nextButton = useRef<HTMLButtonElement>(null);
   const isCorrect = result?.verdict === "correct";
   useEffect(() => {
-    if (result) nextButton.current?.focus();
-  }, [result]);
+    if (!result) return;
+    nextButton.current?.focus();
+    if (!isCorrect) return;
+    // The ending lands first.
+    const slot = document.querySelector(".slot-right");
+    burst(slot ?? document.querySelector(".sentence-right"), slot ? 220 : 0);
+  }, [result, isCorrect]);
   return (
     <div className={result ? "actions" : "actions hidden"}>
       <button type="button" className="secondary" disabled={!result} onClick={onOpenRule}>

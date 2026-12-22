@@ -7,6 +7,7 @@ import { codePath, Link, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { isDone } from "./Progress";
 import { Step } from "./Step";
+import { Title } from "./Title";
 
 function Today({ home, places }: { home: HomeData; places: Map<string, Place> }) {
   const { t, plural } = useI18n();
@@ -14,7 +15,7 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
   const next = home.next_topic && places.get(home.next_topic.code);
   return (
     <section className="today">
-      <h1>{t("today")}</h1>
+      <Title text={t("today")} />
       <div>
         <p>{home.due ? plural("mistakesDue", home.due) : t(next ? "nothingDue" : "allDone")}</p>
         {home.due > 0 ? (
@@ -94,9 +95,7 @@ export function StartQuestion({ home, isFirst, onStart }: StartProps) {
   const { t } = useI18n();
   return (
     <section className="start" aria-labelledby="start-title">
-      <h1 id="start-title" className="screen-title">
-        {t(isFirst ? "startTitle" : "startAgainTitle")}
-      </h1>
+      <Title id="start-title" className="screen-title" text={t(isFirst ? "startTitle" : "startAgainTitle")} />
       <p className="screen-about">{t("startAbout")}</p>
       <ul className="start-answers">
         {home.levels.map((level) => (

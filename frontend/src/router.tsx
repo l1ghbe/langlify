@@ -1,4 +1,5 @@
 import { type AnchorHTMLAttributes, type MouseEvent, useSyncExternalStore } from "react";
+import { openWithCurtain } from "./motion";
 
 /** Screens have addresses, so "back", reload and bookmarks work. A few addresses need no library. */
 export const HOME = "/";
@@ -23,14 +24,19 @@ export function navigate(path: string) {
   window.scrollTo(0, 0);
 }
 
-type LinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & { href: string };
+type LinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
+  href: string;
+  /** The name of the screen behind the link. The link then opens it with a curtain. */
+  opens?: { name: string; lang?: string | undefined };
+};
 
 /** A real link: opening it in a new tab still works. */
-export function Link({ href, ...props }: LinkProps) {
-  const follow = (event: MouseEvent) => {
+export function Link({ href, opens, ...props }: LinkProps) {
+  const follow = (event: MouseEvent<HTMLAnchorElement>) => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    navigate(href);
+    if (opens) void openWithCurtain(event.currentTarget, opens.name, opens.lang, () => navigate(href));
+    else navigate(href);
   };
   return <a {...props} href={href} onClick={follow} />;
 }

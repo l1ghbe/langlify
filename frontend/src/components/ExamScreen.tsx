@@ -19,6 +19,7 @@ import { Notice } from "./Notice";
 import { isDone } from "./Progress";
 import { HomeSkeleton } from "./Skeleton";
 import { MissingStep, Step } from "./Step";
+import { Title } from "./Title";
 
 interface DateProps {
   sessions: ExamPage["sessions"];
@@ -174,9 +175,7 @@ export function ExamScreen({ exam, home, me, onGoal }: Props) {
 
   return (
     <article className="map exam" aria-labelledby="screen-title">
-      <h1 id="screen-title" className="screen-title">
-        {page.title}
-      </h1>
+      <Title id="screen-title" className="screen-title" text={page.title} />
       <p className="screen-about">{page.about}</p>
 
       <ExamDate

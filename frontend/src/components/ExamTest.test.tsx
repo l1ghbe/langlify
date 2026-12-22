@@ -94,7 +94,7 @@ test("answers of one part are sent together, and the result follows", async () =
   expect(screen.getByText("Отвечено 2 из 2")).toBeTruthy();
   fireEvent.click(screen.getByRole("button", { name: "Закончить часть" }));
 
-  expect(await screen.findByText("Результат")).toBeTruthy();
+  expect(await screen.findByRole("heading", { name: "Результат" })).toBeTruthy();
   expect(save.mock.calls).toEqual([
     [
       "pl.exam.b1",
@@ -115,7 +115,7 @@ test("the part is closed when its time is over", async () => {
   show(mockExam([running(2)]));
   fireEvent.click(await screen.findByLabelText("Winda."));
   await act(() => vi.advanceTimersByTimeAsync(2500));
-  await waitFor(() => expect(screen.getByText("Результат")).toBeTruthy());
+  await waitFor(() => expect(screen.getByRole("heading", { name: "Результат" })).toBeTruthy());
   expect(save.mock.lastCall?.[2]).toEqual({ answers: { "notice/a": "Winda." }, is_finished: true });
 });
 

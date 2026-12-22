@@ -8,6 +8,7 @@ import { ExamQuestions } from "./ExamQuestions";
 import { Recording, TaskText } from "./ExamTexts";
 import { Notice } from "./Notice";
 import { HomeSkeleton } from "./Skeleton";
+import { Title } from "./Title";
 
 const LISTENING = "listening";
 const PLAYS = 2;
@@ -232,9 +233,7 @@ export function ExamTest({ exam }: { exam: Exam }) {
           ← {exam.title}
         </Link>
       )}
-      <h1 id="screen-title" className="screen-title">
-        {running ? running.title : t(test.is_finished ? "testResult" : "test")}
-      </h1>
+      <Title id="screen-title" className="screen-title" text={running ? running.title : t(test.is_finished ? "testResult" : "test")} />
       {running ? (
         <RunningPart
           key={running.code}
