@@ -1,0 +1,392 @@
+{
+  "skill": "pl.case.instrumental",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Narz%C4%99dnik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/instrumental/forms",
+    "https://elon.io/grammar/polish/cases/instrumental/summary",
+    "https://elon.io/grammar/polish/cases/instrumental/with-verbs"
+  ],
+  "exercises": [
+    {
+      "id": "pl-ins-001",
+      "kind": "ending",
+      "before": "Kawa z mlek",
+      "after": ".",
+      "options": [
+        "a",
+        "iem",
+        "u"
+      ],
+      "accepted": [
+        "iem"
+      ],
+      "translation": {
+        "ru": "Кофе с молоком.",
+        "en": "Coffee with milk."
+      },
+      "reason": {
+        "ru": "С чем? С молоком. Как «молок-ом», только -em, а после k появляется i.",
+        "en": "Z means “with”, so milk takes -em. After k it is written -iem."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Z mleka это «из молока»: так говорят про сыр. А «с молоком»: z mlekiem.",
+          "en": "Z mleka means “made from milk”. For “with milk” you need -iem."
+        },
+        "u": {
+          "ru": "Mleku отвечает на вопрос «чему?». А «с чем?»: z mlekiem.",
+          "en": "Mleku means “to the milk”. After z, “with”, you need -iem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-002",
+      "kind": "ending",
+      "before": "Jestem student",
+      "after": ".",
+      "options": [
+        "em",
+        "a",
+        "owi"
+      ],
+      "accepted": [
+        "em"
+      ],
+      "translation": {
+        "ru": "Я студент.",
+        "en": "I am a student."
+      },
+      "reason": {
+        "ru": "По-польски говорят «я есть кем?»: студент-ом, student-em.",
+        "en": "After jestem, the word for who you are takes -em."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Studenta видят или ищут. А «я студент» значит «являюсь кем?»: studentem.",
+          "en": "Studenta is for a student you see. To say what you are, use -em."
+        },
+        "owi": {
+          "ru": "Studentowi что-то дают. А после jestem нужно «кем?»: studentem.",
+          "en": "Studentowi means “to the student”. After jestem you need -em."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-003",
+      "kind": "ending",
+      "before": "Jadę autobus",
+      "after": ".",
+      "options": [
+        "u",
+        "ie",
+        "em"
+      ],
+      "accepted": [
+        "em"
+      ],
+      "translation": {
+        "ru": "Я еду на автобусе.",
+        "en": "I am going by bus."
+      },
+      "reason": {
+        "ru": "По-польски едут не «на чём», а «чем»: автобус-ом, autobus-em. Предлог не нужен.",
+        "en": "The bus is your means of travel. The ending -em already says “by”."
+      },
+      "mistakes": {
+        "u": {
+          "ru": "Autobusu говорят, когда его нет: nie ma autobusu. А едут «чем?»: autobusem.",
+          "en": "Autobusu is for a bus that is not there. The bus you travel by takes -em."
+        },
+        "ie": {
+          "ru": "Autobusie бывает после w: «в автобусе». Без предлога едут «чем?»: autobusem.",
+          "en": "Autobusie follows w, “in the bus”. “By bus” is one word: autobusem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-004",
+      "kind": "ending",
+      "before": "Idę z mam",
+      "after": ".",
+      "options": [
+        "ę",
+        "ą",
+        "y"
+      ],
+      "accepted": [
+        "ą"
+      ],
+      "translation": {
+        "ru": "Я иду с мамой.",
+        "en": "I am going with my mum."
+      },
+      "reason": {
+        "ru": "С кем? С мам-ой. По-польски это -ą.",
+        "en": "Z means “together with”. Words in -a change it to -ą."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Mamę видят и любят. А идут «с кем?»: z mamą. Разница только в ą и ę.",
+          "en": "Mamę is for a mum you see or love. “With mum” takes -ą, not -ę."
+        },
+        "y": {
+          "ru": "Mamy бывает после «нет» и «от»: od mamy. А «с кем?»: z mamą.",
+          "en": "Mamy means “of mum”. For “with mum” you need -ą."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-005",
+      "kind": "ending",
+      "before": "Piszę długopis",
+      "after": ".",
+      "options": [
+        "em",
+        "u",
+        "ie"
+      ],
+      "accepted": [
+        "em"
+      ],
+      "translation": {
+        "ru": "Я пишу ручкой.",
+        "en": "I am writing with a pen."
+      },
+      "reason": {
+        "ru": "Чем пишешь? Ручк-ой, długopis-em. Предлог не нужен, как в русском.",
+        "en": "The pen is your tool. A tool takes -em, and there is no word for “with”."
+      },
+      "mistakes": {
+        "u": {
+          "ru": "Długopisu нет или его ищут. А пишут «чем?»: długopisem.",
+          "en": "Długopisu is for a pen you are missing. The pen you use takes -em."
+        },
+        "ie": {
+          "ru": "Długopisie бывает после «о» и «в». А пишут «чем?»: długopisem.",
+          "en": "Długopisie comes after “about” or “in”. A tool takes -em."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-006",
+      "kind": "ending",
+      "before": "Interesuję się muzyk",
+      "after": ".",
+      "options": [
+        "ę",
+        "i",
+        "ą"
+      ],
+      "accepted": [
+        "ą"
+      ],
+      "translation": {
+        "ru": "Я интересуюсь музыкой.",
+        "en": "I am interested in music."
+      },
+      "reason": {
+        "ru": "Интересуюсь чем? Музык-ой, muzyk-ą. Глагол требует того же, что и русский.",
+        "en": "Interesować się always asks for -ą or -em, with no word for “in”."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Muzykę любят: lubię muzykę. А интересуются «чем?»: muzyką.",
+          "en": "Muzykę goes with “I like”. After interesuję się you need -ą."
+        },
+        "i": {
+          "ru": "Muzyki слушают: słucham muzyki. А интересуются «чем?»: muzyką.",
+          "en": "Muzyki goes with “I listen to”. After interesuję się you need -ą."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-007",
+      "kind": "ending",
+      "before": "Mieszkam z brat",
+      "after": ".",
+      "options": [
+        "a",
+        "em",
+        "u"
+      ],
+      "accepted": [
+        "em"
+      ],
+      "translation": {
+        "ru": "Я живу с братом.",
+        "en": "I live with my brother."
+      },
+      "reason": {
+        "ru": "С кем? С брат-ом, z brat-em.",
+        "en": "Z means “together with”, so brat takes -em."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Brata видят: widzę brata. А живут «с кем?»: z bratem.",
+          "en": "Brata is for a brother you see. “With my brother” takes -em."
+        },
+        "u": {
+          "ru": "Bratu помогают. А живут «с кем?»: z bratem.",
+          "en": "Bratu means “to my brother”. After z, “with”, you need -em."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-008",
+      "kind": "ending",
+      "before": "Jestem lekark",
+      "after": ".",
+      "options": [
+        "a",
+        "ą",
+        "i"
+      ],
+      "accepted": [
+        "ą"
+      ],
+      "translation": {
+        "ru": "Я врач. (Говорит женщина.)",
+        "en": "I am a doctor. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Кем ты являешься? Lekark-ą. После jestem всегда «кем?».",
+        "en": "After jestem, the word for your job takes -ą."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Lekarka подходит после «это»: to lekarka. А после jestem нужно «кем?»: lekarką.",
+          "en": "Lekarka works after “this is”: to lekarka. After jestem it becomes lekarką."
+        },
+        "i": {
+          "ru": "Lekarki говорят, когда врача нет. А после jestem нужно «кем?»: lekarką.",
+          "en": "Lekarki means “of the doctor”. After jestem you need -ą."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-009",
+      "kind": "ending",
+      "before": "Lampa jest nad stoł",
+      "after": ".",
+      "options": [
+        "u",
+        "owi",
+        "em"
+      ],
+      "accepted": [
+        "em"
+      ],
+      "translation": {
+        "ru": "Лампа над столом.",
+        "en": "The lamp is above the table."
+      },
+      "reason": {
+        "ru": "Над чем? Над стол-ом, nad stoł-em. Лампа висит на месте.",
+        "en": "Nad says where the lamp is, and the table takes -em."
+      },
+      "mistakes": {
+        "u": {
+          "ru": "Stołu бывает после «до» и «нет». А «над чем?»: nad stołem.",
+          "en": "Stołu means “of the table”. Where something hangs, nad takes -em."
+        },
+        "owi": {
+          "ru": "Stołowi отвечает на вопрос «чему?». А «над чем?»: nad stołem.",
+          "en": "Stołowi means “to the table”. After nad you need -em."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-010",
+      "kind": "ending",
+      "before": "Jem zupę łyżk",
+      "after": ".",
+      "options": [
+        "ą",
+        "ę",
+        "i"
+      ],
+      "accepted": [
+        "ą"
+      ],
+      "translation": {
+        "ru": "Я ем суп ложкой.",
+        "en": "I am eating soup with a spoon."
+      },
+      "reason": {
+        "ru": "Чем ешь? Ложк-ой, łyżk-ą. А суп остаётся zupę: его едят.",
+        "en": "The spoon is your tool, so it takes -ą. The soup is what you eat: zupę."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Łyżkę берут или видят. А едят «чем?»: łyżką.",
+          "en": "Łyżkę would be a spoon you eat! The spoon you use takes -ą."
+        },
+        "i": {
+          "ru": "Łyżki нет или её ищут. А едят «чем?»: łyżką.",
+          "en": "Łyżki is for a spoon you are missing. The spoon you use takes -ą."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

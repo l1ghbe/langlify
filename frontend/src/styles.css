@@ -187,7 +187,9 @@ main {
   margin-top: 12px;
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(84px, 30vw, 150px);
+  /* --letters is set in EndingExercise.tsx. A letter is about 0.42 of the font size wide. */
+  --fit: calc((100vw - 48px) / (var(--letters, 1) * 0.42));
+  font-size: min(clamp(84px, 30vw, 150px), var(--fit));
   line-height: 0.92;
   letter-spacing: -0.02em;
   color: var(--pink);
@@ -196,6 +198,10 @@ main {
 .line {
   display: block;
   white-space: nowrap;
+}
+
+.line-start {
+  white-space: normal;
 }
 
 .slot {
@@ -258,7 +264,8 @@ main {
   color: var(--pink);
   font-family: var(--display);
   font-weight: 900;
-  font-size: 72px;
+  /* Three buttons in a row on a phone: an ending of four letters has to fit too. */
+  font-size: min(72px, calc(235px / var(--letters, 1)));
   line-height: 1;
   transition:
     background-color var(--time-control),
@@ -702,7 +709,8 @@ html:has(.rule-dialog[open]) {
   }
 
   .phrase {
-    font-size: clamp(150px, 17vw, 270px);
+    --fit: calc(50vw / (var(--letters, 1) * 0.42));
+    font-size: min(clamp(150px, 17vw, 270px), var(--fit));
   }
 
   .answer-side {

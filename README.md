@@ -4,8 +4,8 @@ A web app for learning languages, starting with Polish. It explains grammar with
 at a time and brings your own mistakes back until they stick. Explanations are written separately
 for Russian and English speakers, not translated.
 
-> Work in progress. The home screen shows all planned topics. Two of them work: a rule page and
-> ten phrases each.
+> Work in progress. The home screen shows all planned topics. Those that are not written yet
+> say "soon".
 > The full plan is in [SPEC.md](SPEC.md).
 
 ## Run it

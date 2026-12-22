@@ -109,9 +109,11 @@ def test_rule_page_follows_the_language(client: TestClient) -> None:
 def test_home_shows_all_sections_and_progress(client: TestClient, clock: Clock) -> None:
     home = client.get("/api/home").json()
     assert [len(section["topics"]) for section in home["sections"]] == [7, 4, 4]
+    written = [topic for part in home["sections"] for topic in part["topics"] if topic["total"]]
+    first = written[0]
     assert home["next_topic"] == {
-        "code": "pl.case.genitive",
-        "name": "dopełniacz",
+        "code": first["code"],
+        "name": first["name"],
         "is_started": False,
     }
 
@@ -120,7 +122,6 @@ def test_home_shows_all_sections_and_progress(client: TestClient, clock: Clock) 
     topics = {topic["code"]: topic for topic in home["sections"][0]["topics"]}
     accusative = topics["pl.case.accusative"]
     assert (accusative["answered"], accusative["total"], accusative["due"]) == (1, 10, 0)
-    assert topics["pl.case.dative"]["total"] == 0
     # The topic left in the middle is offered before a new one.
     assert home["next_topic"]["name"] == "biernik"
     assert home["next_topic"]["is_started"]

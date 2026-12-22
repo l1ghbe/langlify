@@ -84,7 +84,7 @@ class Example(StrictModel):
 
 class RuleExample(Example):
     # Set only when the example shows another case, for contrast.
-    case: Literal["acc", "gen", "inst", "loc"] | None = None
+    case: Literal["nom", "gen", "dat", "acc", "inst", "loc", "voc"] | None = None
 
 
 class RulePoint(StrictModel):
