@@ -1,0 +1,401 @@
+{
+  "skill": "pl.verb.past",
+  "sources": [
+    "https://elon.io/grammar/polish/verbs/past/formation-gendered",
+    "https://elon.io/grammar/polish/verbs/past/byc-and-irregular-past",
+    "https://elon.io/grammar/polish/verbs/past/usage-and-aspect-preview",
+    "https://en.wikipedia.org/wiki/Polish_grammar"
+  ],
+  "exercises": [
+    {
+      "id": "pl-pst-001",
+      "kind": "ending",
+      "before": "Wczoraj pracowa",
+      "after": ".",
+      "options": [
+        "łem",
+        "ła",
+        "łam"
+      ],
+      "accepted": [
+        "łam"
+      ],
+      "form": "past:sg:f:1",
+      "translation": {
+        "ru": "Вчера я работала.",
+        "en": "I worked yesterday. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Женщина о себе говорит -łam: «ła» и «я» в одном окончании.",
+        "en": "A woman talks about herself with -łam. The -m at the end means “I”."
+      },
+      "mistakes": {
+        "łem": {
+          "ru": "Pracowałem скажет мужчина. Женщина: pracowałam.",
+          "en": "Pracowałem is what a man says. A woman says pracowałam."
+        },
+        "ła": {
+          "ru": "Pracowała значит «она работала». О себе нужно -m: pracowałam.",
+          "en": "Pracowała is “she worked”. For “I” you need the -m: pracowałam."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-002",
+      "kind": "ending",
+      "before": "Długo spa",
+      "after": ".",
+      "options": [
+        "ł",
+        "łem",
+        "łam"
+      ],
+      "accepted": [
+        "łem"
+      ],
+      "form": "past:sg:m:1",
+      "translation": {
+        "ru": "Я долго спал.",
+        "en": "I slept for a long time. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Мужчина о себе говорит -łem.",
+        "en": "A man talks about himself with -łem."
+      },
+      "mistakes": {
+        "łam": {
+          "ru": "Spałam скажет женщина. Мужчина: spałem.",
+          "en": "Spałam is what a woman says. A man says spałem."
+        },
+        "ł": {
+          "ru": "Spał значит «он спал». О себе нужно -em: spałem.",
+          "en": "Spał is “he slept”. For “I” a man says spałem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-003",
+      "kind": "ending",
+      "before": "Mama czeka",
+      "after": ".",
+      "options": [
+        "ła",
+        "ł",
+        "ło"
+      ],
+      "accepted": [
+        "ła"
+      ],
+      "form": "past:sg:f:3",
+      "translation": {
+        "ru": "Мама ждала.",
+        "en": "Mum was waiting."
+      },
+      "reason": {
+        "ru": "Мама это «она», поэтому -ła, как в русском «ждала».",
+        "en": "Mum is “she”, so the verb ends in -ła."
+      },
+      "mistakes": {
+        "ł": {
+          "ru": "Czekał говорят про мужчину: он ждал. Мама: czekała.",
+          "en": "Czekał is for a man. For Mum it is czekała."
+        },
+        "ło": {
+          "ru": "Czekało говорят про «оно». Мама это «она»: czekała.",
+          "en": "Czekało is for “it” words. Mum is “she”: czekała."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-004",
+      "kind": "ending",
+      "before": "Tata nie spa",
+      "after": ".",
+      "options": [
+        "ła",
+        "li",
+        "ł"
+      ],
+      "accepted": [
+        "ł"
+      ],
+      "form": "past:sg:m:3",
+      "translation": {
+        "ru": "Папа не спал.",
+        "en": "Dad was not sleeping."
+      },
+      "reason": {
+        "ru": "Папа это «он», поэтому просто -ł.",
+        "en": "Dad is “he”, and for “he” the verb simply ends in -ł."
+      },
+      "mistakes": {
+        "ła": {
+          "ru": "Spała говорят про женщину. Папа: spał.",
+          "en": "Spała is for a woman. For Dad it is spał."
+        },
+        "li": {
+          "ru": "Spali значит «они спали». Папа один: spał.",
+          "en": "Spali is “they were sleeping”. Dad is one person: spał."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-005",
+      "kind": "ending",
+      "before": "Co robi",
+      "after": "?",
+      "options": [
+        "łam",
+        "łaś",
+        "łeś"
+      ],
+      "accepted": [
+        "łaś"
+      ],
+      "form": "past:sg:f:2",
+      "translation": {
+        "ru": "Что ты делала?",
+        "en": "What were you doing? (To a female friend.)"
+      },
+      "reason": {
+        "ru": "Подруге говорят -łaś: «ła» для неё, -ś значит «ты».",
+        "en": "To a female friend you say -łaś. The -ś means “you”."
+      },
+      "mistakes": {
+        "łeś": {
+          "ru": "Robiłeś спрашивают у мужчины. У подруги: robiłaś.",
+          "en": "Robiłeś is for a male friend. For a woman it is robiłaś."
+        },
+        "łam": {
+          "ru": "Robiłam значит «я делала». «Ты» узнают по -ś: robiłaś.",
+          "en": "Robiłam is “I was doing”. For “you” you need -ś: robiłaś."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-006",
+      "kind": "ending",
+      "before": "Kiedy wróci",
+      "after": "?",
+      "options": [
+        "łeś",
+        "łaś",
+        "łem"
+      ],
+      "accepted": [
+        "łeś"
+      ],
+      "form": "past:sg:m:2",
+      "translation": {
+        "ru": "Когда ты вернулся?",
+        "en": "When did you get back? (To a male friend.)"
+      },
+      "reason": {
+        "ru": "Другу говорят -łeś: -ś на конце значит «ты».",
+        "en": "To a male friend you say -łeś. The -ś means “you”."
+      },
+      "mistakes": {
+        "łaś": {
+          "ru": "Wróciłaś спрашивают у женщины. У друга: wróciłeś.",
+          "en": "Wróciłaś is for a woman. For a man it is wróciłeś."
+        },
+        "łem": {
+          "ru": "Wróciłem значит «я вернулся». «Ты» узнают по -ś: wróciłeś.",
+          "en": "Wróciłem is “I got back”. For “you” you need -ś: wróciłeś."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-007",
+      "kind": "ending",
+      "before": "Długo tu by",
+      "after": ".",
+      "options": [
+        "łyśmy",
+        "li",
+        "liśmy"
+      ],
+      "accepted": [
+        "liśmy"
+      ],
+      "form": "past:pl:men:1",
+      "translation": {
+        "ru": "Мы долго были здесь. (Мужчина и женщина.)",
+        "en": "We were here for a long time. (A man and a woman.)"
+      },
+      "reason": {
+        "ru": "«Мы» узнают по -śmy. Среди нас есть мужчина, поэтому -li-.",
+        "en": "“We” ends in -śmy. There is a man in the group, so it is -liśmy."
+      },
+      "mistakes": {
+        "łyśmy": {
+          "ru": "Byłyśmy скажут одни женщины. С мужчиной: byliśmy.",
+          "en": "Byłyśmy is for women only. With a man in the group it is byliśmy."
+        },
+        "li": {
+          "ru": "Byli значит «они были». «Мы» узнают по -śmy: byliśmy.",
+          "en": "Byli is “they were”. For “we” you need -śmy: byliśmy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-008",
+      "kind": "ending",
+      "before": "Dzieci spa",
+      "after": ".",
+      "options": [
+        "ło",
+        "ły",
+        "li"
+      ],
+      "accepted": [
+        "ły"
+      ],
+      "form": "past:pl:others:3",
+      "translation": {
+        "ru": "Дети спали.",
+        "en": "The children were sleeping."
+      },
+      "reason": {
+        "ru": "Слово dzieci всегда берёт -ły, даже если это мальчики.",
+        "en": "The word dzieci always takes -ły, even when the children are boys."
+      },
+      "mistakes": {
+        "li": {
+          "ru": "Spali говорят про взрослых, если есть мужчина. Дети: spały.",
+          "en": "Spali is for a group with a man in it. The word dzieci takes spały."
+        },
+        "ło": {
+          "ru": "Spało говорят про одного ребёнка: dziecko spało. Детей много: spały.",
+          "en": "Spało is for one child: dziecko spało. For several it is spały."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-009",
+      "kind": "ending",
+      "before": "Rodzice dzwoni",
+      "after": ".",
+      "options": [
+        "li",
+        "ły",
+        "ł"
+      ],
+      "accepted": [
+        "li"
+      ],
+      "form": "past:pl:men:3",
+      "translation": {
+        "ru": "Родители звонили.",
+        "en": "My parents called."
+      },
+      "reason": {
+        "ru": "Среди родителей есть папа, поэтому -li.",
+        "en": "Dad is one of them, so the verb ends in -li."
+      },
+      "mistakes": {
+        "ły": {
+          "ru": "Dzwoniły говорят, когда мужчин нет. Здесь есть папа: dzwonili.",
+          "en": "Dzwoniły is for a group with no men. Dad is here, so: dzwonili."
+        },
+        "ł": {
+          "ru": "Dzwonił значит «он звонил». Родителей двое: dzwonili.",
+          "en": "Dzwonił is “he called”. There are two parents: dzwonili."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-010",
+      "kind": "ending",
+      "before": "Co pani mówi",
+      "after": "?",
+      "options": [
+        "łaś",
+        "łyście",
+        "ła"
+      ],
+      "accepted": [
+        "ła"
+      ],
+      "form": "past:sg:f:3",
+      "translation": {
+        "ru": "Что вы говорили? (Вопрос незнакомой женщине.)",
+        "en": "What were you saying? (To a woman you do not know.)"
+      },
+      "reason": {
+        "ru": "После pani глагол как для «она»: mówiła.",
+        "en": "After pani the verb is the same as for “she”: mówiła."
+      },
+      "mistakes": {
+        "łaś": {
+          "ru": "Mówiłaś говорят подруге, с которой на «ты». После pani: mówiła.",
+          "en": "Mówiłaś is for a friend. After pani you need mówiła."
+        },
+        "łyście": {
+          "ru": "По-русски здесь «вы», но mówiłyście говорят нескольким женщинам. После pani: mówiła.",
+          "en": "Mówiłyście is for several women. After pani you need mówiła."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -60,7 +60,7 @@ def test_a_verb_without_a_form_for_every_person_is_rejected(tmp_path: Path) -> N
     content = shutil.copytree(CONTENT, tmp_path / "content")
     path = content / "pl/rules/present.json"
     rule = json.loads(path.read_text(encoding="utf-8"))
-    rule["conjugation"]["verbs"][0]["forms"].pop()
+    rule["conjugations"][0]["verbs"][0]["forms"].pop()
     path.write_text(json.dumps(rule), encoding="utf-8")
     with pytest.raises(ValueError, match="czytać: every person needs one form"):
         read_content(content)

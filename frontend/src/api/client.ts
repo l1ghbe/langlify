@@ -24,6 +24,8 @@ export interface Exercise {
   options: string[];
   translation: string;
   state: "new" | "due" | "waiting" | "done";
+  /** What its topic has to read. */
+  page: "rule" | "words";
 }
 
 /** A topic at one level. Its code opens the page and the exercises. */
