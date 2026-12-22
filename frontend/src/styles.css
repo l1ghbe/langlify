@@ -324,6 +324,114 @@ main {
   opacity: 0.6;
 }
 
+/* The way out of practice, and how much is behind. */
+.practice-head {
+  display: grid;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.practice-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-self: start;
+  min-height: 44px;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.practice-head .story-progress {
+  margin: 0;
+}
+
+.letters {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 52px);
+  gap: 4px;
+  width: 100%;
+}
+
+.letters button {
+  min-height: 44px;
+  padding: 0 0 4px;
+  border: 0;
+  background: rgb(255 176 208 / 0.18);
+  font-size: 22px;
+  font-weight: 700;
+  transition: background-color var(--time-control);
+}
+
+.letters button:active {
+  background: var(--pink);
+  color: var(--green);
+}
+
+.listen {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 60px;
+  padding: 0;
+}
+
+.listen[data-playing="true"] .listen-waves {
+  animation: waves 900ms ease-in-out infinite alternate;
+}
+
+@keyframes waves {
+  from {
+    opacity: 0.25;
+  }
+}
+
+.week {
+  min-height: 78px;
+  margin-top: 28px;
+}
+
+.week ol {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 48px));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.week li {
+  display: grid;
+  place-items: center;
+  height: 44px;
+  border: 3px solid rgb(255 176 208 / 0.35);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* More answers, more colour. The number is in the text for a screen reader. */
+.week li[data-size="1"] {
+  background: rgb(255 176 208 / 0.3);
+}
+
+.week li[data-size="2"] {
+  background: rgb(255 176 208 / 0.65);
+  color: var(--green);
+}
+
+.week li[data-size="3"] {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--green);
+}
+
+.today .week p {
+  margin: 8px 0 0;
+  font-size: 17px;
+  line-height: 24px;
+}
+
 /* Whole sentences: words to put together, a mistake to find, a translation to write. */
 .sentence-task {
   font-family: var(--display);
@@ -389,7 +497,7 @@ h1.sentence-task {
 /* The place for the sentence is there before the first word, so nothing jumps. */
 .built {
   align-content: flex-start;
-  min-height: 116px;
+  min-height: 68px;
   padding: 8px 0;
   border-bottom: 3px solid var(--mint);
 }

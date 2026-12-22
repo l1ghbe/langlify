@@ -2,6 +2,7 @@
 
 import re
 from datetime import date
+from functools import lru_cache
 from hashlib import sha256
 from pathlib import Path
 from typing import Annotated, Any, Literal, NamedTuple, Self
@@ -659,6 +660,8 @@ class Course(StrictModel):
     """The map of one language: the same parts of topics, by level and by section."""
 
     language: str
+    # What a usual keyboard does not have. Shown under a field where an answer is typed.
+    letters: str = ""
     levels: list[CourseLevel] = Field(min_length=1)
     exams: list[CourseExam] = []
     sections: list[CourseSection] = Field(min_length=1)
@@ -883,6 +886,15 @@ def _load_course(
             session.execute(
                 insert(Skill).values(row).on_conflict_do_update(index_elements=["code"], set_=row)
             )
+
+
+@lru_cache
+def letters_of(language: str) -> str:
+    """Read from the file: one line of text does not need a table."""
+    path = get_settings().content_dir / language / "course.json"
+    if not path.is_file():
+        return ""
+    return Course.model_validate_json(path.read_text(encoding="utf-8")).letters
 
 
 def main() -> None:

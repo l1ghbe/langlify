@@ -21,9 +21,11 @@ export function buildQueue(exercises: Exercise[]): string[] {
 interface Props {
   /** null: mistakes that are due, from all topics. */
   skillCode: string | null;
+  back?: { href: string; title: string } | undefined;
+  following?: { href: string; name: string } | undefined;
 }
 
-export function Practice({ skillCode }: Props) {
+export function Practice({ skillCode, back, following }: Props) {
   const { t, plural, language } = useI18n();
   const targetLanguage = useTargetLanguage();
   const queryClient = useQueryClient();
@@ -74,6 +76,13 @@ export function Practice({ skillCode }: Props) {
   if (skillCode && !isIntroRead && exercises.every((exercise) => exercise.state === "new")) {
     return (
       <>
+        {back && (
+          <div className="practice-head">
+            <Link className="practice-back" href={back.href}>
+              ← {back.title}
+            </Link>
+          </div>
+        )}
         <RulePage skillCode={skillCode} />
         <div className="rule-start">
           <button type="button" className="primary" onClick={() => setIsIntroRead(true)}>
@@ -101,7 +110,13 @@ export function Practice({ skillCode }: Props) {
     return (
       <>
         <Notice title={t("doneTitle")} text={waiting ? plural("waiting", waiting) : t("doneClean")}>
-          {toHome("primary")}
+          {following ? (
+            <Link className="primary" href={following.href}>
+              {t("nextTopic")} <span lang={targetLanguage}>{following.name}</span>
+            </Link>
+          ) : (
+            toHome("primary")
+          )}
           <button
             type="button"
             className="secondary"
@@ -123,7 +138,11 @@ export function Practice({ skillCode }: Props) {
   const next = async (isCorrect: boolean) => {
     const nextQueue = isCorrect ? queue : [...queue, current.id];
     const isDone = index + 1 === nextQueue.length;
-    if (isDone) await queryClient.invalidateQueries({ queryKey: ["practice", skillCode] });
+    if (isDone) {
+      await queryClient.invalidateQueries({ queryKey: ["practice", skillCode] });
+      // The next topic depends on what has just been finished.
+      void queryClient.invalidateQueries({ queryKey: ["home"] });
+    }
     setStarted({ queue: nextQueue, index: index + 1, exercises: atStart });
   };
 
@@ -137,6 +156,19 @@ export function Practice({ skillCode }: Props) {
 
   return (
     <>
+      {back && (
+        <div className="practice-head">
+          <Link className="practice-back" href={back.href}>
+            ← {back.title}
+          </Link>
+          <progress
+            className="story-progress"
+            aria-label={plural("left", queue.length - index)}
+            value={index}
+            max={queue.length}
+          />
+        </div>
+      )}
       <div className="topic">
         {title ? (
           <span key={title} className="swap">

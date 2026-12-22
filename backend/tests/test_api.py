@@ -246,3 +246,22 @@ def test_a_whole_sentence_is_the_answer(client: TestClient) -> None:
     assert answer(order, "nie mam dzisiaj czas")["verdict"] == "wrong"
     assert answer(correct, "Idę do lekarza.")["verdict"] == "correct"
     assert answer(translate, "To samochod mojej siostry")["verdict"] == "missing_marks"
+
+
+def test_the_week_follows_the_calendar_of_the_user(client: TestClient, clock: Clock) -> None:
+    exercise = client.get(SKILL).json()["exercises"][0]
+    url = f"/api/exercises/{exercise['id']}/attempts"
+    client.post(url, json={"answer": "a"})
+    # 23:30 in UTC is already tomorrow in Warsaw.
+    clock.now = clock.now.replace(hour=23, minute=30)
+    client.post(url, json={"answer": "a"})
+
+    def days(offset: int) -> list[tuple[str, int]]:
+        week = client.get(f"/api/activity?offset={offset}").json()
+        assert len(week) == 7
+        return [(day["date"], day["answers"]) for day in week if day["answers"]]
+
+    assert days(0) == [("2027-01-01", 2)]
+    assert days(-60) == [("2027-01-01", 1), ("2027-01-02", 1)]
+    assert client.get("/api/activity?offset=9999").status_code == 422
+    assert client.get("/api/home").json()["letters"] == "ąćęłńóśźż"

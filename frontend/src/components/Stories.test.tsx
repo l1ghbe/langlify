@@ -16,6 +16,7 @@ const card = {
 };
 const home: HomeData = {
   language: "pl",
+  letters: "",
   due: 0,
   next_topic: null,
   levels: [],

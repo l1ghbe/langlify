@@ -1,5 +1,6 @@
 """What the API receives and returns."""
 
+import datetime as dt
 from collections.abc import Mapping
 from datetime import date, datetime
 from typing import Annotated, Literal, Self, cast
@@ -325,8 +326,14 @@ class StoryStepIn(BaseModel):
     step: int = Field(ge=0)
 
 
+class DayOut(BaseModel):
+    date: dt.date
+    answers: int
+
+
 class HomeOut(BaseModel):
     language: str
+    letters: str
     due: int
     next_topic: NextTopicOut | None
     levels: list[LevelOut]

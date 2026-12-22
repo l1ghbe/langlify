@@ -4,6 +4,7 @@ import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { useTargetLanguage } from "../targetLanguage";
 import { Feedback, NextActions } from "./Answered";
+import { TypedInput } from "./TypedInput";
 
 interface Props {
   exercise: Exercise;
@@ -98,18 +99,13 @@ function Correct({ exercise, isPending, onAnswer }: TaskProps) {
       </div>
       {found !== null && (
         <form key={found} className="typed" onSubmit={submit}>
-          <input
+          <TypedInput
             autoFocus
             aria-label={t("writeRight")}
             placeholder={t("writeRight")}
-            lang={language}
-            autoCapitalize="none"
-            autoComplete="off"
-            autoCorrect="off"
-            spellCheck={false}
             maxLength={60}
             value={typed}
-            onChange={(event) => setTyped(event.target.value)}
+            onChange={setTyped}
           />
           <button type="submit" className="primary" disabled={!typed.trim() || isPending}>
             {t("check")}
@@ -133,16 +129,13 @@ function Translate({ exercise, isPending, onAnswer }: TaskProps) {
       <p className="hint">
         {t("useWords")} <span lang={language}>{exercise.hint}</span>
       </p>
-      <input
+      <TypedInput
         autoFocus
         aria-label={t("writeSentence")}
-        lang={language}
-        autoComplete="off"
-        autoCorrect="off"
-        spellCheck={false}
+        autoCapitalize="sentences"
         maxLength={200}
         value={typed}
-        onChange={(event) => setTyped(event.target.value)}
+        onChange={setTyped}
       />
       <button type="submit" className="primary" disabled={!typed.trim() || isPending}>
         {t("check")}

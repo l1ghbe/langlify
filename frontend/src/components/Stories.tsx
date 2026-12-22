@@ -7,6 +7,7 @@ import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { Notice } from "./Notice";
 import { HomeSkeleton } from "./Skeleton";
+import { TypedInput } from "./TypedInput";
 
 /** The tab with all stories. */
 export function Stories({ stories }: { stories: StoryCard[] }) {
@@ -117,20 +118,15 @@ function Answer({ code, number, step, onDone }: AnswerProps) {
         </div>
       ) : (
         <form className="story-form" onSubmit={send}>
-          <input
-            ref={field}
+          <TypedInput
+            inputRef={field}
             className="exam-input"
             aria-label={t("examTyped")}
-            lang={language}
-            autoCapitalize="none"
-            autoComplete="off"
-            autoCorrect="off"
-            spellCheck={false}
             maxLength={200}
             value={typed}
             disabled={Boolean(result)}
             data-result={result && (result.verdict === "correct" ? "right" : "wrong")}
-            onChange={(event) => setTyped(event.target.value)}
+            onChange={setTyped}
           />
           {!result && (
             <button type="submit" className="primary" disabled={!typed.trim() || attempt.isPending}>

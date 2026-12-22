@@ -264,6 +264,7 @@ export interface Section {
 
 export interface HomeData {
   language: string;
+  letters: string;
   due: number;
   /** The code of a part. */
   next_topic: { code: string; name: string; is_started: boolean } | null;
@@ -454,6 +455,10 @@ export const api = {
   ) => request<ExamTest>(`/exams/${code}/test/parts/${part}/answers`, "PUT", sent),
   dropTest: (code: string) => request<ExamTest>(`/exams/${code}/test`, "DELETE"),
   home: () => request<HomeData>("/home"),
+  activity: () =>
+    request<{ date: string; answers: number }[]>(
+      `/activity?offset=${new Date().getTimezoneOffset()}`,
+    ),
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
   rule: (code: string) => request<Rule | WordList>(`/skills/${encodeURIComponent(code)}/rule`),

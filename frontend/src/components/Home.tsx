@@ -7,6 +7,7 @@ import { codePath, Link, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { isDone } from "./Progress";
 import { Step } from "./Step";
+import { Week } from "./Week";
 
 function Today({ home, places }: { home: HomeData; places: Map<string, Place> }) {
   const { t, plural } = useI18n();
@@ -29,6 +30,7 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
             </Link>
           )
         )}
+        <Week />
       </div>
     </section>
   );
