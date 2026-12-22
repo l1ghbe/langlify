@@ -44,6 +44,11 @@ button:not(:disabled) {
   outline-offset: 3px;
 }
 
+/* It gets the focus from the code after a screen has changed, not from the keyboard. */
+main:focus {
+  outline: none;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -357,7 +362,346 @@ a.primary {
   gap: 10px;
 }
 
-/* The home screen: a map of the language. Topics are rows on a phone and a grid on a desktop. */
+/* The main screens. One block slides under the open tab. */
+.tabs {
+  position: relative;
+  display: flex;
+  gap: 4px;
+  margin: 12px calc(-1 * clamp(20px, 4vw, 48px)) 8px;
+  padding: 4px clamp(20px, 4vw, 48px);
+  overflow-x: auto;
+  scrollbar-width: none;
+  isolation: isolate;
+}
+
+.tab {
+  flex: none;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 14px 2px;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--pink);
+  transition: color var(--time-content);
+}
+
+.tab[aria-current] {
+  color: var(--green);
+}
+
+.tab:focus-visible {
+  outline-offset: -3px;
+}
+
+/* One pixel wide and stretched, so that only the transform moves. */
+.tab-block {
+  position: absolute;
+  z-index: -1;
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+  width: 1px;
+  background: var(--pink);
+  transform: translateX(var(--x)) scaleX(var(--width));
+  transform-origin: left;
+  transition: transform var(--time-content) var(--ease);
+}
+
+.map,
+.start {
+  padding: 16px 0 40px;
+  font-size: 19px;
+  line-height: 27px;
+}
+
+.screen-title {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(72px, 20vw, 150px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: var(--pink);
+}
+
+.screen-about {
+  max-width: 34em;
+  margin: 8px 0 28px;
+  font-size: 22px;
+  line-height: 30px;
+}
+
+/* The first question: one answer for each level. */
+.start {
+  margin: auto 0;
+}
+
+.start-answers {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.start-answer {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  align-items: center;
+  width: 100%;
+  min-height: 76px;
+  padding: 8px 20px 10px;
+  border: 3px solid var(--pink);
+  background: transparent;
+  font-size: 21px;
+  line-height: 26px;
+  font-weight: 700;
+  text-align: left;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.start-level,
+.level-code,
+.part-level {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 48px;
+  line-height: 1;
+  color: var(--pink);
+}
+
+/* The roadmap: levels one under another, and a line through the steps of a level. */
+.roadmap-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px 24px;
+  margin-bottom: 12px;
+}
+
+.quiet {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 17px;
+  color: var(--mint);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.roadmap,
+.steps,
+.parts {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.level,
+.parts > li {
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+}
+
+.level {
+  padding: 8px 0 20px;
+}
+
+.level h3 {
+  margin: 0;
+  font-weight: inherit;
+  font-size: inherit;
+}
+
+.level-button {
+  position: relative;
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  align-items: center;
+  gap: 0 8px;
+  width: 100%;
+  min-height: 72px;
+  padding: 8px 32px 8px 0;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+
+.level-code {
+  grid-row: 1 / 3;
+  font-size: 64px;
+}
+
+.level-title {
+  align-self: end;
+  font-size: 24px;
+  line-height: 28px;
+  font-weight: 700;
+}
+
+.level-progress {
+  align-self: start;
+  font-size: 17px;
+  line-height: 24px;
+  color: var(--mint);
+}
+
+/* The arrow. It turns over when the level opens. */
+.level-button::after {
+  content: "";
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  width: 11px;
+  height: 11px;
+  margin-top: -9px;
+  border: solid var(--pink);
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+  transition: transform var(--time-content) var(--ease);
+}
+
+.level-button[aria-expanded="true"]::after {
+  transform: translateY(6px) rotate(225deg);
+}
+
+.level-about {
+  max-width: 34em;
+}
+
+.level-steps {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  transition:
+    grid-template-rows var(--time-content) var(--ease),
+    opacity var(--time-content);
+}
+
+.level-steps[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.steps {
+  overflow: hidden;
+}
+
+.steps > li:first-child {
+  padding-top: 16px;
+}
+
+.step {
+  position: relative;
+  display: grid;
+  grid-template-columns: 20px 1fr auto;
+  align-items: baseline;
+  gap: 0 16px;
+  padding: 10px 8px 12px 0;
+  transition: background-color var(--time-control);
+}
+
+.step:focus-visible {
+  outline-offset: -3px;
+}
+
+/* From this mark to the next one. */
+li:not(:last-child) > .step::before {
+  content: "";
+  position: absolute;
+  top: 36px;
+  bottom: -14px;
+  left: 9px;
+  width: 2px;
+  background: rgb(255 176 208 / 0.5);
+}
+
+.step-mark {
+  align-self: start;
+  width: 20px;
+  height: 20px;
+  margin-top: 5px;
+  border: 3px solid var(--pink);
+  transition: transform var(--time-control) var(--bounce);
+}
+
+.step-done {
+  background: var(--pink);
+}
+
+.step-started {
+  background: linear-gradient(to top, var(--pink) 50%, transparent 50%);
+}
+
+.step-soon {
+  border: 2px dashed var(--mint);
+}
+
+.step-name {
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+}
+
+.step-question {
+  grid-column: 2;
+  grid-row: 2;
+  color: var(--mint);
+}
+
+/* A topic that grows with the level. */
+.part {
+  display: grid;
+  grid-template-columns: 72px 1fr;
+  align-items: center;
+  gap: 0 8px;
+  padding: 16px 0 18px;
+  transition: background-color var(--time-control);
+}
+
+.part-level {
+  grid-row: 1 / 3;
+  font-size: 64px;
+}
+
+.part-title {
+  align-self: end;
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+}
+
+.part-soon > *,
+.topic-soon .level-chip {
+  color: var(--mint);
+}
+
+.topic-levels {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.level-chip {
+  padding: 0 7px 2px;
+  border: 2px solid var(--pink);
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.level-soon {
+  border: 2px dashed var(--mint);
+  color: var(--mint);
+}
+
+/* Today and the roadmap. */
 .home {
   display: flex;
   flex-direction: column;
@@ -386,11 +730,6 @@ a.primary {
   font-size: 30px;
   line-height: 36px;
   color: var(--pink);
-}
-
-.section-about {
-  margin: 4px 0 16px;
-  color: var(--mint);
 }
 
 .topics {
@@ -730,6 +1069,39 @@ html:has(.rule-dialog[open]) {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
+  .start-answers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .level-about,
+  .level-steps {
+    padding-left: 80px;
+  }
+
+  .step {
+    grid-template-columns: 20px minmax(220px, 1fr) 2fr 200px;
+  }
+
+  .step .topic-state {
+    text-align: right;
+  }
+
+  .step-question {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .part {
+    grid-template-columns: 72px 1fr auto;
+  }
+
+  .part-level,
+  .part-title {
+    grid-row: 1;
+    align-self: center;
+  }
+
   .topics {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     column-gap: 40px;
@@ -787,6 +1159,11 @@ html:has(.rule-dialog[open]) {
 .actions:not(.hidden),
 .rule > *,
 .home:not(.skeleton) > *,
+.map > *,
+.start > *,
+.start-answers > li,
+.topics > li,
+.parts > li,
 .rule-dialog {
   animation: rise var(--time-content) var(--ease) backwards;
 }
@@ -811,6 +1188,32 @@ html:has(.rule-dialog[open]) {
   animation-delay: 160ms;
 }
 
+/* Rows rise one after another, but the last ones do not keep anybody waiting. */
+:is(.topics, .parts, .start-answers) > :nth-child(2) {
+  animation-delay: 40ms;
+}
+
+:is(.topics, .parts, .start-answers) > :nth-child(3) {
+  animation-delay: 80ms;
+}
+
+:is(.topics, .parts, .start-answers) > :nth-child(4) {
+  animation-delay: 120ms;
+}
+
+:is(.topics, .parts, .start-answers) > :nth-child(n + 5) {
+  animation-delay: 160ms;
+}
+
+/* Another tab: the content comes from the side of that tab. */
+main[data-from="right"] > :is(.map, .home) {
+  animation: from-right var(--time-content) var(--ease) backwards;
+}
+
+main[data-from="left"] > :is(.map, .home) {
+  animation: from-left var(--time-content) var(--ease) backwards;
+}
+
 .feedback > :nth-child(n + 2) {
   animation-delay: 60ms;
 }
@@ -826,18 +1229,32 @@ html:has(.rule-dialog[open]) {
 }
 
 .ending:active:not(:disabled),
+.start-answer:active,
 .primary:active,
 .secondary:active {
   transform: scale(0.96);
 }
 
 @media (hover: hover) {
-  a.topic-item:hover {
+  a.topic-item:hover,
+  a.step:hover,
+  a.part:hover,
+  .start-answer:hover,
+  .tab:not([aria-current]):hover {
     background: rgb(255 176 208 / 0.14);
   }
 
+  /* The ending lands on its block again, as in practice. */
   a.topic-item:hover .mark {
-    transform: translateY(-4px);
+    animation: drop var(--time-content) var(--bounce);
+  }
+
+  a.step:hover .step-mark {
+    transform: scale(1.25);
+  }
+
+  .quiet:hover {
+    color: white;
   }
 
   .select-button:hover {
@@ -905,6 +1322,26 @@ html:has(.rule-dialog[open]) {
   }
 }
 
+@keyframes from-right {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+}
+
+@keyframes from-left {
+  from {
+    opacity: 0;
+    transform: translateX(-32px);
+  }
+}
+
+@keyframes drop {
+  from {
+    transform: translateY(-14px) scale(1.12);
+  }
+}
+
 @keyframes fade {
   from {
     opacity: 0;
@@ -943,7 +1380,8 @@ html:has(.rule-dialog[open]) {
   .ending:hover:not(:disabled),
   .primary:active,
   .secondary:active,
-  a.topic-item:hover .mark {
+  .start-answer:active,
+  a.step:hover .step-mark {
     transform: none;
   }
 }
