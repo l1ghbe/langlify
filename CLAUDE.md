@@ -7,8 +7,9 @@ starting a step: it is the source of truth for scope, rules, data model and orde
 
 - Step 1 of section 11 is done: containers, CI, database, two languages, five accusative exercises
   working from the screen to the database.
-- Next is step 2: the other five grammar topics (genitive, instrumental, locative, past tense,
-  verb aspect), ten exercises per topic, and the accusative topic extended to ten.
+- Next is step 2. First the accusative as the model: its rule page (SPEC, "Rule pages") and ten
+  exercises. After the owner's review, the other five topics: genitive, instrumental, locative,
+  past tense, verb aspect. One topic is one pull request.
 - `docker compose up --build` is verified on this computer and in CI.
 
 ## Commands
