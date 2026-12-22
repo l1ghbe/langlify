@@ -6,6 +6,8 @@ from fastapi import FastAPI, Request, Response
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
+from starlette.exceptions import HTTPException
+from starlette.types import Scope
 
 from app.api.routes import router
 from app.config import get_settings
@@ -18,6 +20,20 @@ SECURITY_HEADERS = {
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "same-origin",
 }
+
+
+class InterfaceFiles(StaticFiles):
+    """The built interface. An address of a screen, like /pl/case/genitive, is not a file: the
+    page itself decides what to show there."""
+
+    async def get_response(self, path: str, scope: Scope) -> Response:
+        try:
+            return await super().get_response(path, scope)
+        except HTTPException as error:
+            is_screen = not path.startswith("api/") and "." not in path.rsplit("/", 1)[-1]
+            if error.status_code != 404 or not is_screen:
+                raise
+            return await super().get_response("index.html", scope)
 
 
 def create_app() -> FastAPI:
@@ -41,7 +57,7 @@ def create_app() -> FastAPI:
 
     app.include_router(router)
     if settings.static_dir.is_dir():
-        app.mount("/", StaticFiles(directory=settings.static_dir, html=True))
+        app.mount("/", InterfaceFiles(directory=settings.static_dir, html=True))
     return app
 
 

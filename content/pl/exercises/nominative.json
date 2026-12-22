@@ -1,0 +1,394 @@
+{
+  "skill": "pl.case.nominative",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Mianownik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/nominative/forms-and-subject",
+    "https://elon.io/grammar/polish/cases/nominative/predicate-and-naming"
+  ],
+  "exercises": [
+    {
+      "id": "pl-nom-001",
+      "kind": "ending",
+      "before": "To jest kaw",
+      "after": ".",
+      "options": [
+        "ę",
+        "a",
+        "y"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Это кофе.",
+        "en": "This is coffee."
+      },
+      "reason": {
+        "ru": "Ты просто называешь: это что? Kawa. Слово как в словаре.",
+        "en": "You are naming it, so the word stays as in the dictionary."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Kawę пьют или просят. А здесь ты её просто называешь: kawa.",
+          "en": "Kawę is for coffee you drink. Here you only name it: kawa."
+        },
+        "y": {
+          "ru": "Kawy говорят, когда её нет. А здесь ты её называешь: kawa.",
+          "en": "Kawy is for coffee you do not have. Here you only name it: kawa."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-002",
+      "kind": "ending",
+      "before": "To moja siostr",
+      "after": ".",
+      "options": [
+        "a",
+        "ę",
+        "ą"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Это моя сестра.",
+        "en": "This is my sister."
+      },
+      "reason": {
+        "ru": "Это кто? Сестра. После to слово не меняется.",
+        "en": "After to, “this is”, the word stays as in the dictionary."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Siostrę видят: widzę siostrę. А после «это» слово не меняется: siostra.",
+          "en": "Siostrę is for a sister you see. After “this is” it stays siostra."
+        },
+        "ą": {
+          "ru": "Siostrą кто-то является: jestem siostrą. А после «это»: siostra.",
+          "en": "Siostrą follows jestem, “I am”. After “this is” it stays siostra."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-003",
+      "kind": "ending",
+      "before": "To jest mlek",
+      "after": ".",
+      "options": [
+        "a",
+        "iem",
+        "o"
+      ],
+      "accepted": [
+        "o"
+      ],
+      "translation": {
+        "ru": "Это молоко.",
+        "en": "This is milk."
+      },
+      "reason": {
+        "ru": "Средний род узнают по -o, как в русском.",
+        "en": "Words in -o are neuter. You are naming it, so -o stays."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Mleka нет, или его стакан. А здесь ты его называешь: mleko.",
+          "en": "Mleka means “of milk”. Here you only name it: mleko."
+        },
+        "iem": {
+          "ru": "Z mlekiem пьют кофе. А здесь ты его называешь: mleko.",
+          "en": "Mlekiem means “with milk”. Here you only name it: mleko."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-004",
+      "kind": "ending",
+      "before": "Gdzie jest mam",
+      "after": "?",
+      "options": [
+        "ę",
+        "y",
+        "a"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Где мама?",
+        "en": "Where is mum?"
+      },
+      "reason": {
+        "ru": "Кто где-то есть? Мама. Она главная в этой фразе.",
+        "en": "Mum is the one who is somewhere, so the word does not change."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Mamę ищут глазами: widzę mamę. А «где кто?»: mama.",
+          "en": "Mamę is for a mum you see. Here she is the one who is somewhere: mama."
+        },
+        "y": {
+          "ru": "Mamy говорят, если её нет: nie ma mamy. А «где кто?»: mama.",
+          "en": "Mamy goes with “is not here”: nie ma mamy. In “where is” it stays mama."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-005",
+      "kind": "ending",
+      "before": "Boli mnie głow",
+      "after": ".",
+      "options": [
+        "ę",
+        "a",
+        "y"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "У меня болит голова.",
+        "en": "My head hurts."
+      },
+      "reason": {
+        "ru": "Что болит? Голова. Она «делает» действие, поэтому слово не меняется.",
+        "en": "The head is what hurts, so it does the action and does not change."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Głowę моют. А болит «что?»: głowa.",
+          "en": "Głowę is for a head you wash. Here the head does the hurting: głowa."
+        },
+        "y": {
+          "ru": "Ból głowy это «головная боль». А болит «что?»: głowa.",
+          "en": "Głowy means “of the head”. Here the head does the hurting: głowa."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-006",
+      "kind": "ending",
+      "before": "Nazywam się Ann",
+      "after": ".",
+      "options": [
+        "ą",
+        "a",
+        "ę"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Меня зовут Анна.",
+        "en": "My name is Anna."
+      },
+      "reason": {
+        "ru": "Имя после nazywam się называют как есть: Anna.",
+        "en": "After nazywam się you give the name as it is."
+      },
+      "mistakes": {
+        "ą": {
+          "ru": "Z Anną идут вместе. А имя называют как есть: Anna.",
+          "en": "Anną means “with Anna”. Your name stays as it is: Anna."
+        },
+        "ę": {
+          "ru": "Annę видят. А имя называют как есть: Anna.",
+          "en": "Annę is for the Anna you see. Your name stays as it is: Anna."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-007",
+      "kind": "ending",
+      "before": "Podoba mi się Polsk",
+      "after": ".",
+      "options": [
+        "ę",
+        "ą",
+        "a"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Мне нравится Польша.",
+        "en": "I like Poland."
+      },
+      "reason": {
+        "ru": "Что нравится? Польша. Строй такой же, как в русском.",
+        "en": "Polish says “Poland is pleasing to me”. Poland does the action, so it does not change."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Polskę было бы верно после lubię: lubię Polskę. А «нравится что?»: Polska.",
+          "en": "Polskę is right after lubię. With podoba mi się, Poland does the action: Polska."
+        },
+        "ą": {
+          "ru": "Polską интересуются. А «нравится что?»: Polska.",
+          "en": "Polską goes with “I am interested in”. Here Poland does the action: Polska."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-008",
+      "kind": "ending",
+      "before": "To są książk",
+      "after": ".",
+      "options": [
+        "a",
+        "i",
+        "ę"
+      ],
+      "accepted": [
+        "i"
+      ],
+      "translation": {
+        "ru": "Это книги.",
+        "en": "These are books."
+      },
+      "reason": {
+        "ru": "Их много: книг-и, książk-i. После k пишут -i, как в русском.",
+        "en": "There are many. -a turns into -i after k."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Książka одна: to jest książka. А здесь są, их много: książki.",
+          "en": "Książka is one book. Są means “are”, so there are many: książki."
+        },
+        "ę": {
+          "ru": "Książkę читают, и она одна. А здесь их много: książki.",
+          "en": "Książkę is one book you read. Here there are many: książki."
+        }
+      },
+      "number": "pl",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-009",
+      "kind": "ending",
+      "before": "To są dom",
+      "after": ".",
+      "options": [
+        "y",
+        "ów",
+        "u"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "translation": {
+        "ru": "Это дома.",
+        "en": "These are houses."
+      },
+      "reason": {
+        "ru": "Их много: dom-y. По-русски «дом-а», а по-польски обычное -y, как «стол-ы».",
+        "en": "There are many. Words for things usually take -y."
+      },
+      "mistakes": {
+        "ów": {
+          "ru": "Domów говорят после «пять» и «много»: pięć domów. А «это что?»: domy.",
+          "en": "Domów follows “five” or “many”. When you name them, it is domy."
+        },
+        "u": {
+          "ru": "Domu один, и до него идут: do domu. А здесь их много: domy.",
+          "en": "Domu is one house, as in “to the house”. Here there are many: domy."
+        }
+      },
+      "number": "pl",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-010",
+      "kind": "ending",
+      "before": "To są studen",
+      "after": ".",
+      "options": [
+        "tów",
+        "ci",
+        "ta"
+      ],
+      "accepted": [
+        "ci"
+      ],
+      "translation": {
+        "ru": "Это студенты.",
+        "en": "These are students."
+      },
+      "reason": {
+        "ru": "Когда среди людей есть мужчины, окончание мягкое: t превращается в ci.",
+        "en": "A group with at least one man gets a soft ending: t turns into ci."
+      },
+      "mistakes": {
+        "tów": {
+          "ru": "Studentów видят, или их пять. А «это кто?»: studenci.",
+          "en": "Studentów is for students you see or count. When you name them, it is studenci."
+        },
+        "ta": {
+          "ru": "Studenta видят, и он один. А здесь их много: studenci.",
+          "en": "Studenta is one student you see. Here there are many: studenci."
+        }
+      },
+      "number": "pl",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

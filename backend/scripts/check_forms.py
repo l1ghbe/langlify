@@ -8,9 +8,19 @@ import sys
 import morfeusz2
 
 from app.config import get_settings
-from app.content import RulePage, SkillFile, marked_words, read_content
+from app.content import Course, RulePage, SkillFile, WordPage, marked_words, read_content
 
-CASE_TAGS = {"pl.case.accusative": "acc", "pl.case.genitive": "gen"}
+CASE_TAGS = {
+    "pl.case.nominative": "nom",
+    "pl.case.genitive": "gen",
+    "pl.case.dative": "dat",
+    "pl.case.accusative": "acc",
+    "pl.case.instrumental": "inst",
+    "pl.case.locative": "loc",
+    "pl.case.vocative": "voc",
+}
+
+NUMBERS = ("sg", "pl")
 
 dictionary = morfeusz2.Morfeusz(expand_tags=True)
 problems = 0
@@ -36,16 +46,24 @@ def check_exercises(file: SkillFile, case: str) -> None:
     for exercise in file.exercises:
         stem = exercise.before.split()[-1]
         for ending in exercise.options:
-            cases = set().union(*cases_of(stem + ending, "sg").values())
-            ok = (case in cases) == (ending in exercise.accepted) and bool(cases)
-            report(ok, exercise.id, stem + ending, sorted(cases))
+            word = stem + ending
+            forms = {number: set().union(*cases_of(word, number).values()) for number in NUMBERS}
+            is_right = case in forms[exercise.number]
+            ok = is_right == (ending in exercise.accepted) and any(forms.values())
+            report(ok, exercise.id, word, *(f"{n}:{sorted(cases)}" for n, cases in forms.items()))
 
 
 def check_rule(rule: RulePage, case: str) -> None:
     for number, rows in (("sg", rule.endings.singular), ("pl", rule.endings.plural)):
         for row in rows:
             [form] = marked_words(row.form)
-            base_entries, form_entries = cases_of(row.base, number), cases_of(form, number)
+            form_entries = cases_of(form, number)
+            if row.base is None:
+                ok = any(case in cases for cases in form_entries.values())
+                report(ok, rule.name, number, form)
+                continue
+            # The plural of the nominative is compared with the singular.
+            base_entries = cases_of(row.base, number) or cases_of(row.base, "sg")
             # Both forms must belong to the same word.
             ok = any(
                 "nom" in cases and case in form_entries.get(lemma, set())
@@ -53,21 +71,60 @@ def check_rule(rule: RulePage, case: str) -> None:
             )
             report(ok, rule.name, number, row.base, "->", form)
     for example in rule.examples:
-        expected = example.case or case
-        for word in marked_words(example.pl):
-            kinds = ("subst", "adj")
-            # Singular first: "kawy" is one coffee here, not the plural.
-            entries = cases_of(word, "sg", kinds) or cases_of(word, "pl", kinds)
-            cases = set().union(*entries.values())
-            report(expected in cases, rule.name, word, expected, sorted(cases))
+        check_example(rule.name, example.text, example.case or case)
+
+
+def check_example(name: str, text: str, case: str) -> None:
+    for word in marked_words(text):
+        kinds = ("subst", "adj")
+        # Singular first: "kawy" is one coffee here, not the plural.
+        entries = cases_of(word, "sg", kinds) or cases_of(word, "pl", kinds)
+        if case == "nom" and not any("nom" in cases for cases in entries.values()):
+            # "To są książki": the same form is also the genitive of one book.
+            entries = cases_of(word, "pl", kinds)
+        cases = set().union(*entries.values())
+        report(case in cases, name, word, case, sorted(cases))
+
+
+def check_course(course: Course) -> None:
+    for topic in course.topics:
+        if case := CASE_TAGS.get(topic.code):
+            check_example(topic.name, topic.example.text, case)
+
+
+def check_words(page: WordPage) -> None:
+    for item in page.words:
+        genders = {
+            tag.split(":")[3][0]
+            for _, _, (_, _, tag, _, _) in dictionary.analyse(item.word)
+            if tag.startswith("subst:sg") and "nom" in tag.split(":")[2].split(".")
+        }
+        report(item.gender in genders, page.name, item.word, item.gender, sorted(genders))
+        for word in marked_words(item.example.text):
+            report(bool(cases_of(word, "sg")), page.name, word)
+
+
+def check_word_exercises(file: SkillFile) -> None:
+    """All options must fit the phrase, so that only the meaning decides."""
+    for exercise in file.exercises:
+        forms = [set().union(*cases_of(word, "sg").values()) for word in exercise.options]
+        common = set.intersection(*forms)
+        report(bool(common), exercise.id, *exercise.options, sorted(common))
 
 
 def main() -> int:
     content = read_content(get_settings().content_dir)
+    for course in content.courses:
+        check_course(course)
     for file in content.skills:
-        check_exercises(file, CASE_TAGS[file.skill.code])
+        if file.skill in CASE_TAGS:
+            check_exercises(file, CASE_TAGS[file.skill])
+        else:
+            check_word_exercises(file)
     for rule in content.rules:
         check_rule(rule, CASE_TAGS[rule.skill])
+    for page in content.words:
+        check_words(page)
     return 1 if problems else 0
 
 

@@ -1,0 +1,346 @@
+{
+  "skill": "pl.case.nominative",
+  "name": "mianownik",
+  "title": {
+    "ru": "Именительный падеж",
+    "en": "Nominative case"
+  },
+  "idea": {
+    "text": {
+      "ru": "Слово как в словаре. Так называют предмет и того, кто сам что-то делает.",
+      "en": "The word as in the dictionary. Use it to name things, and for the one who does the action."
+    },
+    "example": {
+      "text": "To jest kaw[a].",
+      "translation": {
+        "ru": "Это кофе.",
+        "en": "This is coffee."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Называешь: это кто, это что.",
+        "en": "You name someone or something: “this is”."
+      },
+      "example": {
+        "text": "To moja siostr[a].",
+        "translation": {
+          "ru": "Это моя сестра.",
+          "en": "This is my sister."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кто делает действие.",
+        "en": "The one who does the action."
+      },
+      "example": {
+        "text": "Mam[a] pracuje.",
+        "translation": {
+          "ru": "Мама работает.",
+          "en": "Mum is working."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Что болит и что нравится. Как в русском.",
+        "en": "What hurts and what you like. In Polish these things do the action."
+      },
+      "example": {
+        "text": "Boli mnie głow[a].",
+        "translation": {
+          "ru": "У меня болит голова.",
+          "en": "My head hurts."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Как тебя зовут.",
+        "en": "Your name."
+      },
+      "example": {
+        "text": "Nazywam się Ann[a].",
+        "translation": {
+          "ru": "Меня зовут Анна.",
+          "en": "My name is Anna."
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "word": "to jest, to są",
+      "kind": "verb",
+      "meaning": {
+        "ru": "это: один предмет и несколько",
+        "en": "this is, these are"
+      },
+      "example": {
+        "text": "To są książk[i].",
+        "translation": {
+          "ru": "Это книги.",
+          "en": "These are books."
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "Без «это», после jestem, нужно «кем?».",
+          "en": "Without to, after jestem, the ending changes."
+        },
+        "example": {
+          "text": "Jestem student[em].",
+          "translation": {
+            "ru": "Я студент.",
+            "en": "I am a student."
+          },
+          "case": "inst"
+        }
+      }
+    },
+    {
+      "word": "nazywać się",
+      "kind": "verb",
+      "meaning": {
+        "ru": "зваться",
+        "en": "to be called"
+      },
+      "example": {
+        "text": "Nazywam się Ann[a].",
+        "translation": {
+          "ru": "Меня зовут Анна.",
+          "en": "My name is Anna."
+        }
+      }
+    },
+    {
+      "word": "podobać się",
+      "kind": "verb",
+      "meaning": {
+        "ru": "нравиться",
+        "en": "to be pleasing"
+      },
+      "example": {
+        "text": "Podoba mi się Polsk[a].",
+        "translation": {
+          "ru": "Мне нравится Польша.",
+          "en": "I like Poland."
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "После lubię, «люблю», окончание другое.",
+          "en": "After lubię, which also means “I like”, the ending changes."
+        },
+        "example": {
+          "text": "Lubię Polsk[ę].",
+          "translation": {
+            "ru": "Я люблю Польшу.",
+            "en": "I like Poland."
+          },
+          "case": "acc"
+        }
+      }
+    },
+    {
+      "word": "boleć",
+      "kind": "verb",
+      "meaning": {
+        "ru": "болеть (о части тела)",
+        "en": "to hurt"
+      },
+      "example": {
+        "text": "Boli mnie głow[a].",
+        "translation": {
+          "ru": "У меня болит голова.",
+          "en": "My head hurts."
+        }
+      }
+    }
+  ],
+  "endings": {
+    "singular": [
+      {
+        "who": {
+          "ru": "Мужской род: на согласную",
+          "en": "Masculine: ends in a consonant"
+        },
+        "base": null,
+        "form": "dom[]",
+        "note": {
+          "ru": "Как «дом», «брат».",
+          "en": "Dom (house), brat (brother)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский род: на -a",
+          "en": "Feminine: ends in -a"
+        },
+        "base": null,
+        "form": "kaw[a]",
+        "note": {
+          "ru": "Как «вода», «мама».",
+          "en": "Woda (water), mama (mum)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Средний род: на -o и -e",
+          "en": "Neuter: ends in -o or -e"
+        },
+        "base": null,
+        "form": "mlek[o]",
+        "note": {
+          "ru": "Как «молоко», «море»: morze.",
+          "en": "Mleko (milk), morze (sea)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский род: на согласную",
+          "en": "Feminine: some end in a consonant"
+        },
+        "base": null,
+        "form": "noc[]",
+        "note": {
+          "ru": "Как «ночь». Таких слов немного.",
+          "en": "Noc (night). There are only a few."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужчины: на -a",
+          "en": "Men: some end in -a"
+        },
+        "base": null,
+        "form": "koleg[a]",
+        "note": {
+          "ru": "Как «папа»: слово на -a, но это он.",
+          "en": "Kolega (friend) is a man, although it ends in -a."
+        }
+      }
+    ],
+    "plural": [
+      {
+        "who": {
+          "ru": "Предметы и женщины",
+          "en": "Things and women"
+        },
+        "base": "kobieta",
+        "form": "kobiet[y]",
+        "note": {
+          "ru": "Как «женщин-ы». Так же dom → domy.",
+          "en": "The usual ending is -y: dom → domy (houses)."
+        }
+      },
+      {
+        "who": {
+          "ru": "После k и g",
+          "en": "After k or g"
+        },
+        "base": "książka",
+        "form": "książk[i]",
+        "note": {
+          "ru": "Как «книг-и».",
+          "en": "Polish does not write ky or gy, so it is -i."
+        }
+      },
+      {
+        "who": {
+          "ru": "После мягких и шипящих",
+          "en": "After a soft sound, sz, cz, rz"
+        },
+        "base": "lekarz",
+        "form": "lekarz[e]",
+        "note": {
+          "ru": "Здесь -e: ulica → ulice.",
+          "en": "Here it is -e: ulica → ulice (streets)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Люди, если среди них есть мужчины",
+          "en": "People, if there is a man among them"
+        },
+        "base": "student",
+        "form": "studen[ci]",
+        "note": {
+          "ru": "Мягкое -i, и согласная меняется: kolega → koledzy.",
+          "en": "A soft -i, and the sound before it changes: kolega → koledzy (friends)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Средний род",
+          "en": "Neuter"
+        },
+        "base": "okno",
+        "form": "okn[a]",
+        "note": {
+          "ru": "Как «окн-а».",
+          "en": "-o and -e turn into -a."
+        }
+      }
+    ]
+  },
+  "traps": [
+    {
+      "text": {
+        "ru": "По-русски «у меня есть сестра», а по-польски «имею сестру».",
+        "en": "“I have” is about something you own, so the word changes."
+      },
+      "example": {
+        "text": "Mam siostr[ę].",
+        "translation": {
+          "ru": "У меня есть сестра.",
+          "en": "I have a sister."
+        },
+        "case": "acc"
+      }
+    },
+    {
+      "text": {
+        "ru": "Чего-то нет — и слово меняется, хотя кажется, что оно главное.",
+        "en": "When something is not there, the word changes, although it looks like the main one."
+      },
+      "example": {
+        "text": "Nie ma mam[y].",
+        "translation": {
+          "ru": "Мамы нет.",
+          "en": "Mum is not here."
+        },
+        "case": "gen"
+      }
+    },
+    {
+      "text": {
+        "ru": "Женщины и мужчины во множественном числе разные: studentki, но studenci.",
+        "en": "Polish keeps two plurals: studentki are all women, studenci include a man."
+      },
+      "example": {
+        "text": "To są studentk[i].",
+        "translation": {
+          "ru": "Это студентки.",
+          "en": "These are students. (All women.)"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Mianownik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/nominative/forms-and-subject",
+    "https://elon.io/grammar/polish/cases/nominative/predicate-and-naming"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

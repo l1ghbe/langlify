@@ -1,0 +1,424 @@
+{
+  "skill": "pl.case.instrumental",
+  "name": "narzędnik",
+  "title": {
+    "ru": "Творительный падеж",
+    "en": "Instrumental case"
+  },
+  "idea": {
+    "text": {
+      "ru": "С кем, с чем, чем и кем. Тогда слово меняет окончание, почти как в русском.",
+      "en": "With someone, with a tool, by bus, or what your job is. Then the word changes its ending."
+    },
+    "example": {
+      "text": "Kawa z mlek[iem].",
+      "translation": {
+        "ru": "Кофе с молоком.",
+        "en": "Coffee with milk."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Вместе с кем или с чем.",
+        "en": "Together with someone or something."
+      },
+      "example": {
+        "text": "Idę z mam[ą].",
+        "translation": {
+          "ru": "Я иду с мамой.",
+          "en": "I am going with my mum."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кто ты: профессия, роль. По-польски говорят «я есть кем?».",
+        "en": "Who you are: a job or a role, after jestem."
+      },
+      "example": {
+        "text": "Jestem student[em].",
+        "translation": {
+          "ru": "Я студент.",
+          "en": "I am a student."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Чем ты это делаешь. Предлог не нужен.",
+        "en": "The tool you use. Polish has no separate word for “with” here."
+      },
+      "example": {
+        "text": "Piszę długopis[em].",
+        "translation": {
+          "ru": "Я пишу ручкой.",
+          "en": "I am writing with a pen."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "На чём едешь. По-русски «на автобусе», по-польски «автобусом».",
+        "en": "How you travel. The ending itself means “by”."
+      },
+      "example": {
+        "text": "Jadę autobus[em].",
+        "translation": {
+          "ru": "Я еду на автобусе.",
+          "en": "I am going by bus."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Где: над, под, перед, за, между.",
+        "en": "Where: above, under, in front of, behind, between."
+      },
+      "example": {
+        "text": "Kot jest pod stoł[em].",
+        "translation": {
+          "ru": "Кот под столом.",
+          "en": "The cat is under the table."
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "word": "być",
+      "kind": "verb",
+      "meaning": {
+        "ru": "быть кем-то",
+        "en": "to be: a job or a role"
+      },
+      "example": {
+        "text": "Jestem lekark[ą].",
+        "translation": {
+          "ru": "Я врач. (Говорит женщина.)",
+          "en": "I am a doctor. (A woman says this.)"
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "А после «это» слово не меняется.",
+          "en": "After to, “this is”, the word stays as in the dictionary."
+        },
+        "example": {
+          "text": "To lekark[a].",
+          "translation": {
+            "ru": "Это врач.",
+            "en": "This is a doctor."
+          },
+          "case": "nom"
+        }
+      }
+    },
+    {
+      "word": "interesować się",
+      "kind": "verb",
+      "meaning": {
+        "ru": "интересоваться",
+        "en": "to be interested in"
+      },
+      "example": {
+        "text": "Interesuję się muzyk[ą].",
+        "translation": {
+          "ru": "Я интересуюсь музыкой.",
+          "en": "I am interested in music."
+        }
+      }
+    },
+    {
+      "word": "zajmować się",
+      "kind": "verb",
+      "meaning": {
+        "ru": "заниматься чем-то; присматривать за кем-то",
+        "en": "to do as work; to take care of"
+      },
+      "example": {
+        "text": "Zajmuję się dom[em].",
+        "translation": {
+          "ru": "Я занимаюсь домом.",
+          "en": "I take care of the house."
+        }
+      }
+    },
+    {
+      "word": "opiekować się",
+      "kind": "verb",
+      "meaning": {
+        "ru": "заботиться. По-русски «о ком», по-польски «кем»",
+        "en": "to look after"
+      },
+      "example": {
+        "text": "Opiekuję się babci[ą].",
+        "translation": {
+          "ru": "Я забочусь о бабушке.",
+          "en": "I look after my grandma."
+        }
+      }
+    },
+    {
+      "word": "z",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "с, вместе с",
+        "en": "with"
+      },
+      "example": {
+        "text": "Mieszkam z brat[em].",
+        "translation": {
+          "ru": "Я живу с братом.",
+          "en": "I live with my brother."
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "А если «откуда», окончание другое, как в русском «из Польши».",
+          "en": "If z means “from”, the ending is different."
+        },
+        "example": {
+          "text": "Jestem z Polsk[i].",
+          "translation": {
+            "ru": "Я из Польши.",
+            "en": "I am from Poland."
+          },
+          "case": "gen"
+        }
+      }
+    },
+    {
+      "word": "nad",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "над; у воды",
+        "en": "above; by the water"
+      },
+      "example": {
+        "text": "Lampa jest nad stoł[em].",
+        "translation": {
+          "ru": "Лампа над столом.",
+          "en": "The lamp is above the table."
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "Когда едут куда-то, а не находятся там, окончание другое.",
+          "en": "When you are going there, not standing there, the ending is different."
+        },
+        "example": {
+          "text": "Jadę nad morz[e].",
+          "translation": {
+            "ru": "Я еду на море.",
+            "en": "I am going to the seaside."
+          },
+          "case": "acc"
+        }
+      }
+    },
+    {
+      "word": "pod",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "под",
+        "en": "under"
+      },
+      "example": {
+        "text": "Pies śpi pod krzesł[em].",
+        "translation": {
+          "ru": "Собака спит под стулом.",
+          "en": "The dog is sleeping under the chair."
+        }
+      }
+    },
+    {
+      "word": "przed",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "перед; до какого-то времени",
+        "en": "in front of; before"
+      },
+      "example": {
+        "text": "Czekam przed kin[em].",
+        "translation": {
+          "ru": "Я жду перед кинотеатром.",
+          "en": "I am waiting in front of the cinema."
+        }
+      }
+    },
+    {
+      "word": "za",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "за, позади",
+        "en": "behind"
+      },
+      "example": {
+        "text": "Ogród jest za dom[em].",
+        "translation": {
+          "ru": "Сад за домом.",
+          "en": "The garden is behind the house."
+        }
+      }
+    }
+  ],
+  "endings": {
+    "singular": [
+      {
+        "who": {
+          "ru": "Мужской род",
+          "en": "Masculine"
+        },
+        "base": "brat",
+        "form": "brat[em]",
+        "note": {
+          "ru": "Как в русском: брат-ом.",
+          "en": "The usual ending is -em."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской и средний: после k и g",
+          "en": "Masculine and neuter, after k or g"
+        },
+        "base": "mleko",
+        "form": "mlek[iem]",
+        "note": {
+          "ru": "Перед -em пишут i: pociąg → pociągiem.",
+          "en": "Polish does not write kem or gem, so an i slips in: pociąg → pociągiem (train)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Средний род",
+          "en": "Neuter, ends in -o, -e"
+        },
+        "base": "okno",
+        "form": "okn[em]",
+        "note": {
+          "ru": "Как мужской: окн-ом.",
+          "en": "The same as masculine: morze → morzem (sea)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский род на -a",
+          "en": "Feminine, ends in -a"
+        },
+        "base": "mama",
+        "form": "mam[ą]",
+        "note": {
+          "ru": "Вместо русского -ой: мам-ой.",
+          "en": "-a turns into -ą. Do not mix it up with -ę."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский род на согласную",
+          "en": "Feminine, ends in a consonant"
+        },
+        "base": "noc",
+        "form": "noc[ą]",
+        "note": {
+          "ru": "Тоже -ą: ночь-ю.",
+          "en": "Also -ą: rzecz → rzeczą (thing)."
+        }
+      }
+    ],
+    "plural": [
+      {
+        "who": {
+          "ru": "Почти все слова",
+          "en": "Almost every word"
+        },
+        "base": "koty",
+        "form": "kot[ami]",
+        "note": {
+          "ru": "Как в русском: кот-ами. Для всех родов.",
+          "en": "One ending for all genders."
+        }
+      },
+      {
+        "who": {
+          "ru": "Люди",
+          "en": "People"
+        },
+        "base": "ludzie",
+        "form": "ludź[mi]",
+        "note": {
+          "ru": "Короткое -mi, как «людь-ми».",
+          "en": "A short -mi. Only a few words do this."
+        }
+      },
+      {
+        "who": {
+          "ru": "Дети",
+          "en": "Children"
+        },
+        "base": "dzieci",
+        "form": "dzieć[mi]",
+        "note": {
+          "ru": "Как «деть-ми».",
+          "en": "Short -mi again: z dziećmi, “with children”."
+        }
+      }
+    ]
+  },
+  "traps": [
+    {
+      "text": {
+        "ru": "Чем пишешь или едешь, говорят без z. Z значит «вместе с».",
+        "en": "A tool or a bus never takes z. Z is only for company."
+      },
+      "example": {
+        "text": "Kroję chleb noż[em].",
+        "translation": {
+          "ru": "Я режу хлеб ножом.",
+          "en": "I am cutting bread with a knife."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ą и ę меняют смысл: mamą это «с мамой», mamę это «вижу маму».",
+        "en": "One small tail changes the meaning: mamą is “with mum”, mamę is the mum you see."
+      },
+      "example": {
+        "text": "Widzę mam[ę].",
+        "translation": {
+          "ru": "Я вижу маму.",
+          "en": "I see my mum."
+        },
+        "case": "acc"
+      }
+    },
+    {
+      "text": {
+        "ru": "Интересуюсь и занимаюсь идут без предлога, забочусь тоже.",
+        "en": "“Interested in” and “look after” have small words in English. Polish has none."
+      },
+      "example": {
+        "text": "Interesuję się sport[em].",
+        "translation": {
+          "ru": "Я интересуюсь спортом.",
+          "en": "I am interested in sport."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Narz%C4%99dnik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/instrumental/forms",
+    "https://elon.io/grammar/polish/cases/instrumental/summary",
+    "https://elon.io/grammar/polish/cases/instrumental/with-verbs"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

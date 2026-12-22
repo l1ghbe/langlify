@@ -1,0 +1,406 @@
+{
+  "skill": "pl.case.locative",
+  "name": "miejscownik",
+  "title": {
+    "ru": "Предложный падеж",
+    "en": "Locative case"
+  },
+  "idea": {
+    "text": {
+      "ru": "Где ты и о чём говоришь. Это окончание бывает только после пяти маленьких слов.",
+      "en": "Where you are, and what you talk about. This ending appears only after five small words."
+    },
+    "example": {
+      "text": "Jestem w dom[u].",
+      "translation": {
+        "ru": "Я дома.",
+        "en": "I am at home."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Где: внутри чего-то, в городе, в стране.",
+        "en": "Where: inside something, in a city or a country."
+      },
+      "example": {
+        "text": "Mieszkam w Warszaw[ie].",
+        "translation": {
+          "ru": "Я живу в Варшаве.",
+          "en": "I live in Warsaw."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Где: на чём-то, на почте, на концерте.",
+        "en": "Where: on something, at the post office, at a concert."
+      },
+      "example": {
+        "text": "Kawa jest na sto[le].",
+        "translation": {
+          "ru": "Кофе на столе.",
+          "en": "The coffee is on the table."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "О ком или о чём думаешь и говоришь.",
+        "en": "Who or what you think and talk about."
+      },
+      "example": {
+        "text": "Myślę o mam[ie].",
+        "translation": {
+          "ru": "Я думаю о маме.",
+          "en": "I am thinking about my mum."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Когда: после чего-то.",
+        "en": "When: after something."
+      },
+      "example": {
+        "text": "Kawa po obie[dzie].",
+        "translation": {
+          "ru": "Кофе после обеда.",
+          "en": "Coffee after lunch."
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "word": "mieszkać w",
+      "kind": "verb",
+      "meaning": {
+        "ru": "жить где-то",
+        "en": "to live in"
+      },
+      "example": {
+        "text": "Mieszkam w Pols[ce].",
+        "translation": {
+          "ru": "Я живу в Польше.",
+          "en": "I live in Poland."
+        }
+      }
+    },
+    {
+      "word": "myśleć o",
+      "kind": "verb",
+      "meaning": {
+        "ru": "думать о",
+        "en": "to think about"
+      },
+      "example": {
+        "text": "Myślę o prac[y].",
+        "translation": {
+          "ru": "Я думаю о работе.",
+          "en": "I am thinking about work."
+        }
+      }
+    },
+    {
+      "word": "rozmawiać o",
+      "kind": "verb",
+      "meaning": {
+        "ru": "разговаривать о",
+        "en": "to talk about"
+      },
+      "example": {
+        "text": "Rozmawiamy o film[ie].",
+        "translation": {
+          "ru": "Мы говорим о фильме.",
+          "en": "We are talking about the film."
+        }
+      }
+    },
+    {
+      "word": "w",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "в, где",
+        "en": "in"
+      },
+      "example": {
+        "text": "Jestem w szko[le].",
+        "translation": {
+          "ru": "Я в школе.",
+          "en": "I am at school."
+        }
+      }
+    },
+    {
+      "word": "na",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "на, где",
+        "en": "on, at"
+      },
+      "example": {
+        "text": "Jestem na pocz[cie].",
+        "translation": {
+          "ru": "Я на почте.",
+          "en": "I am at the post office."
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "А если «куда», окончание другое, как в русском «на почту».",
+          "en": "If you are going there, the ending is different."
+        },
+        "example": {
+          "text": "Idę na poczt[ę].",
+          "translation": {
+            "ru": "Я иду на почту.",
+            "en": "I am going to the post office."
+          },
+          "case": "acc"
+        }
+      }
+    },
+    {
+      "word": "o",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "о ком, о чём",
+        "en": "about"
+      },
+      "example": {
+        "text": "Książka o Pols[ce].",
+        "translation": {
+          "ru": "Книга о Польше.",
+          "en": "A book about Poland."
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "А когда просишь о чём-то, окончание другое.",
+          "en": "When you ask for something, o takes another ending."
+        },
+        "example": {
+          "text": "Proszę o kaw[ę].",
+          "translation": {
+            "ru": "Кофе, пожалуйста.",
+            "en": "A coffee, please."
+          },
+          "case": "acc"
+        }
+      }
+    },
+    {
+      "word": "przy",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "у, рядом, за столом",
+        "en": "by, next to, at"
+      },
+      "example": {
+        "text": "Siedzę przy sto[le].",
+        "translation": {
+          "ru": "Я сижу за столом.",
+          "en": "I am sitting at the table."
+        }
+      }
+    },
+    {
+      "word": "po",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "после; по городу",
+        "en": "after; around"
+      },
+      "example": {
+        "text": "Spacer po mie[ście].",
+        "translation": {
+          "ru": "Прогулка по городу.",
+          "en": "A walk around the city."
+        }
+      }
+    }
+  ],
+  "endings": {
+    "singular": [
+      {
+        "who": {
+          "ru": "Почти все: -e, а перед ним мягкий звук",
+          "en": "Most words: -e after a softened sound"
+        },
+        "base": "Warszawa",
+        "form": "Warszaw[ie]",
+        "note": {
+          "ru": "Как «в Варшав-е». Буква i смягчает: kino → kinie, sklep → sklepie.",
+          "en": "The i makes the sound before it soft: kino → kinie, sklep → sklepie (shop)."
+        }
+      },
+      {
+        "who": {
+          "ru": "ł превращается в l",
+          "en": "ł turns into l"
+        },
+        "base": "szkoła",
+        "form": "szko[le]",
+        "note": {
+          "ru": "Так же stół → stole.",
+          "en": "The same in stół → stole (table)."
+        }
+      },
+      {
+        "who": {
+          "ru": "t превращается в ci",
+          "en": "t turns into ci"
+        },
+        "base": "kobieta",
+        "form": "kobie[cie]",
+        "note": {
+          "ru": "А d в dzi: woda → wodzie.",
+          "en": "And d into dzi: woda → wodzie (water)."
+        }
+      },
+      {
+        "who": {
+          "ru": "st превращается в ści",
+          "en": "st turns into ści"
+        },
+        "base": "miasto",
+        "form": "mie[ście]",
+        "note": {
+          "ru": "Самое непохожее слово. Запомни: w mieście.",
+          "en": "The biggest change of all. Learn it whole: w mieście, “in the city”."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский род: k превращается в c",
+          "en": "Feminine: k turns into c"
+        },
+        "base": "książka",
+        "form": "książ[ce]",
+        "note": {
+          "ru": "А g в dz: noga → nodze.",
+          "en": "And g into dz: noga → nodze (leg)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской и средний: после k, g, ch и мягких",
+          "en": "Masculine and neuter, after k, g, ch or a soft sound"
+        },
+        "base": "park",
+        "form": "park[u]",
+        "note": {
+          "ru": "Здесь -u, и слово не меняется внутри: dziecko → dziecku.",
+          "en": "Here it is -u, and nothing changes inside: dziecko → dziecku (child)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Слова, которые нужно запомнить",
+          "en": "A few to remember"
+        },
+        "base": "dom",
+        "form": "dom[u]",
+        "note": {
+          "ru": "Тоже -u: syn → synu, pan → panu.",
+          "en": "Also -u: syn → synu (son), pan → panu (gentleman)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский род после c и мягких",
+          "en": "Feminine, after c or a soft sound"
+        },
+        "base": "praca",
+        "form": "prac[y]",
+        "note": {
+          "ru": "После мягких -i: kuchnia → kuchni.",
+          "en": "After a soft sound -i: kuchnia → kuchni (kitchen)."
+        }
+      }
+    ],
+    "plural": [
+      {
+        "who": {
+          "ru": "Все слова",
+          "en": "Every word"
+        },
+        "base": "góry",
+        "form": "gór[ach]",
+        "note": {
+          "ru": "Как в русском: в гор-ах.",
+          "en": "One ending for all genders: domy → domach (houses)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Страны во множественном числе",
+          "en": "A few countries"
+        },
+        "base": "Niemcy",
+        "form": "Niem[czech]",
+        "note": {
+          "ru": "Исключение. Запомни: w Niemczech, «в Германии».",
+          "en": "An exception to learn whole: w Niemczech, “in Germany”."
+        }
+      }
+    ]
+  },
+  "traps": [
+    {
+      "text": {
+        "ru": "Где и куда — разные окончания. Ты уже там: na poczcie. Ты идёшь туда: na pocztę.",
+        "en": "Being there and going there have different endings."
+      },
+      "example": {
+        "text": "Jestem na koncer[cie].",
+        "translation": {
+          "ru": "Я на концерте.",
+          "en": "I am at a concert."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Идти «в магазин» это do, а не w. W только для «где».",
+        "en": "“To the shop” is do, not w. W only says where you are."
+      },
+      "example": {
+        "text": "Idę do szkoł[y].",
+        "translation": {
+          "ru": "Я иду в школу.",
+          "en": "I am going to school."
+        },
+        "case": "gen"
+      }
+    },
+    {
+      "text": {
+        "ru": "По-русски «у окна» и «за столом», а przy всегда берёт это окончание.",
+        "en": "Przy covers “by”, “next to” and “at”, always with this ending."
+      },
+      "example": {
+        "text": "Siedzę przy okn[ie].",
+        "translation": {
+          "ru": "Я сижу у окна.",
+          "en": "I am sitting by the window."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Miejscownik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/locative/forms",
+    "https://elon.io/grammar/polish/cases/locative/summary",
+    "https://elon.io/grammar/polish/cases/locative/location-w-na"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

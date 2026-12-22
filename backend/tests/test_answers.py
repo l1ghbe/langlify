@@ -14,6 +14,11 @@ def test_missing_polish_marks_are_not_correct() -> None:
     assert not verdict.is_correct
 
 
+def test_missing_marks_are_found_in_any_language() -> None:
+    assert check_answer("schon", ["schön"]) is Verdict.MISSING_MARKS
+    assert check_answer("lodka", ["łódka"]) is Verdict.MISSING_MARKS
+
+
 def test_another_ending_is_wrong() -> None:
     assert check_answer("Poproszę kawą", ["Poproszę kawę."]) is Verdict.WRONG
 

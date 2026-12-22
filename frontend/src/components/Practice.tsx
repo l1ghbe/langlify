@@ -2,6 +2,8 @@ import { keepPreviousData, useQuery, useQueryClient } from "@tanstack/react-quer
 import { useState } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
+import { HOME, Link } from "../router";
+import { useTargetLanguage } from "../targetLanguage";
 import { EndingExercise } from "./EndingExercise";
 import { Notice } from "./Notice";
 import { RuleDialog } from "./RuleDialog";
@@ -15,37 +17,60 @@ export function buildQueue(exercises: Exercise[]): string[] {
   return [...idsIn("due"), ...idsIn("new")];
 }
 
-export function Practice({ skillCode }: { skillCode: string }) {
+interface Props {
+  /** null: mistakes that are due, from all topics. */
+  skillCode: string | null;
+}
+
+export function Practice({ skillCode }: Props) {
   const { t, plural, language } = useI18n();
+  const targetLanguage = useTargetLanguage();
   const queryClient = useQueryClient();
-  const skill = useQuery({
-    queryKey: ["skill", skillCode, language],
-    queryFn: () => api.skill(skillCode),
+  const practice = useQuery({
+    queryKey: ["practice", skillCode, language],
+    queryFn: async () =>
+      skillCode ? api.skill(skillCode) : { title: null, exercises: await api.due() },
     // When the language changes, the old texts stay until the new ones arrive.
     placeholderData: keepPreviousData,
+    // The states are out of date after the first answer, so they are not kept for the next visit.
+    gcTime: 0,
   });
   // Set when practice starts, so that saved answers do not reorder the phrases underneath.
   // Only a mistake changes it: the phrase is added to the end, until it is answered correctly.
-  const [started, setStarted] = useState<{ queue: string[]; index: number } | null>(null);
+  const [started, setStarted] = useState<{
+    queue: string[];
+    index: number;
+    exercises: Exercise[];
+  } | null>(null);
 
   const [isIntroRead, setIsIntroRead] = useState(false);
-  const [isRuleOpen, setIsRuleOpen] = useState(false);
-  const ruleDialog = isRuleOpen && (
-    <RuleDialog skillCode={skillCode} onClose={() => setIsRuleOpen(false)} />
+  const [openRule, setOpenRule] = useState<string | null>(null);
+  const ruleDialog = openRule && (
+    <RuleDialog skillCode={openRule} onClose={() => setOpenRule(null)} />
   );
 
-  if (skill.data && !started) setStarted({ queue: buildQueue(skill.data.exercises), index: 0 });
-
-  if (skill.isPending || (skill.data && !started)) return <Skeleton />;
-  if (skill.isError) {
-    return <Notice text={t("loadFailed")} action={t("retry")} onAction={() => skill.refetch()} />;
+  if (practice.data && !started) {
+    const { exercises } = practice.data;
+    setStarted({ queue: buildQueue(exercises), index: 0, exercises });
   }
 
-  const { exercises, title } = skill.data;
-  const { queue, index } = started ?? { queue: [], index: 0 };
+  if (practice.isPending || (practice.data && !started)) return <Skeleton />;
+  if (practice.isError) {
+    return (
+      <Notice text={t("loadFailed")} action={t("retry")} onAction={() => practice.refetch()} />
+    );
+  }
+
+  const { exercises, title } = practice.data;
+  const { queue, index, exercises: atStart } = started ?? { queue: [], index: 0, exercises: [] };
+  const toHome = (className: string) => (
+    <Link className={className} href={HOME}>
+      {t("toHome")}
+    </Link>
+  );
 
   // The first visit to a topic starts with its rule.
-  if (!isIntroRead && exercises.every((exercise) => exercise.state === "new")) {
+  if (skillCode && !isIntroRead && exercises.every((exercise) => exercise.state === "new")) {
     return (
       <>
         <RulePage skillCode={skillCode} />
@@ -58,20 +83,35 @@ export function Practice({ skillCode }: { skillCode: string }) {
     );
   }
 
-  const current = exercises.find((exercise) => exercise.id === queue[index]);
+  // A mistake that has just been corrected is not due any more, so a new list may not have it.
+  const isCurrent = (exercise: Exercise) => exercise.id === queue[index];
+  const current = exercises.find(isCurrent) ?? atStart.find(isCurrent);
+
+  if (!current && !skillCode) {
+    return (
+      <Notice title={t("doneTitle")} text={t(queue.length ? "mistakesRepeated" : "doneClean")}>
+        {toHome("primary")}
+      </Notice>
+    );
+  }
 
   if (!current) {
     const waiting = exercises.filter((exercise) => exercise.state === "waiting").length;
     return (
       <>
-        <Notice
-          title={t("doneTitle")}
-          text={waiting ? plural("waiting", waiting) : t("doneClean")}
-          action={t("again")}
-          onAction={() => setStarted({ queue: exercises.map((exercise) => exercise.id), index: 0 })}
-        >
-          <button type="button" className="secondary" onClick={() => setIsRuleOpen(true)}>
-            {t("rule")}
+        <Notice title={t("doneTitle")} text={waiting ? plural("waiting", waiting) : t("doneClean")}>
+          {toHome("primary")}
+          <button
+            type="button"
+            className="secondary"
+            onClick={() =>
+              setStarted({ queue: exercises.map((exercise) => exercise.id), index: 0, exercises })
+            }
+          >
+            {t("again")}
+          </button>
+          <button type="button" className="secondary" onClick={() => setOpenRule(skillCode)}>
+            {t(exercises[0]?.kind === "word" ? "words" : "rule")}
           </button>
         </Notice>
         {ruleDialog}
@@ -82,16 +122,22 @@ export function Practice({ skillCode }: { skillCode: string }) {
   const next = async (isCorrect: boolean) => {
     const nextQueue = isCorrect ? queue : [...queue, current.id];
     const isDone = index + 1 === nextQueue.length;
-    if (isDone) await queryClient.invalidateQueries({ queryKey: ["skill", skillCode] });
-    setStarted({ queue: nextQueue, index: index + 1 });
+    if (isDone) await queryClient.invalidateQueries({ queryKey: ["practice", skillCode] });
+    setStarted({ queue: nextQueue, index: index + 1, exercises: atStart });
   };
 
   return (
     <>
       <div className="topic">
-        <span key={title} className="swap">
-          {title}
-        </span>
+        {title ? (
+          <span key={title} className="swap">
+            {title}
+          </span>
+        ) : (
+          <span key={current.topic} className="swap" lang={targetLanguage}>
+            {current.topic}
+          </span>
+        )}
         <span key={`${language}-${queue.length - index}`} className="swap">
           {plural("left", queue.length - index)}
         </span>
@@ -101,7 +147,7 @@ export function Practice({ skillCode }: { skillCode: string }) {
         exercise={current}
         isLast={index + 1 === queue.length}
         onNext={next}
-        onOpenRule={() => setIsRuleOpen(true)}
+        onOpenRule={() => setOpenRule(current.skill)}
       />
       {ruleDialog}
     </>

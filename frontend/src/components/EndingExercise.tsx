@@ -1,7 +1,8 @@
 import { useMutation } from "@tanstack/react-query";
-import { useEffect, useLayoutEffect, useRef } from "react";
+import { type CSSProperties, useEffect, useLayoutEffect, useRef } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
+import { useTargetLanguage } from "../targetLanguage";
 
 interface Props {
   exercise: Exercise;
@@ -12,11 +13,13 @@ interface Props {
 
 export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) {
   const { t, plural } = useI18n();
+  const language = useTargetLanguage();
   const nextButton = useRef<HTMLButtonElement>(null);
   const slot = useRef<HTMLSpanElement>(null);
   const endings = useRef<HTMLDivElement>(null);
   const attempt = useMutation({ mutationFn: (ending: string) => api.answer(exercise.id, ending) });
   const result = attempt.data;
+  const isWord = exercise.kind === "word";
   const isCorrect = result?.verdict === "correct";
   const shown = result?.accepted;
 
@@ -40,6 +43,14 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
 
   // The word that changes gets its own line; the rest of the phrase stays above it.
   const split = exercise.before.lastIndexOf(" ") + 1;
+  // The longest line that cannot be broken decides how large the letters may be.
+  const ending = Math.max(...exercise.options.map((option) => option.length));
+  // A long start takes two lines, and whole words as answers take three. The letters are smaller
+  // then, and everything stays on the screen.
+  const startLetters = split > 9 || isWord ? 10 : 0;
+  const words = exercise.before.slice(0, split).split(" ").map((word) => word.length);
+  const lastLine = exercise.before.length - split + ending + exercise.after.length - 1;
+  const letters = Math.max(lastLine, startLetters, ...words);
 
   return (
     <section className="exercise">
@@ -47,16 +58,18 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
         <p key={exercise.translation} className="translation swap">
           {exercise.translation}
         </p>
-        <h1 className="phrase" lang="pl">
-          <span className="line">{exercise.before.slice(0, split)}</span>
+        <h1 className="phrase" lang={language} style={{ "--letters": letters } as CSSProperties}>
+          <span className="line line-start">{exercise.before.slice(0, split)}</span>
           <span className="line">
             {exercise.before.slice(split)}
             <span
               ref={slot}
               className={result ? `slot slot-filled ${isCorrect ? "slot-right" : "slot-calm"}` : "slot"}
             >
-              {shown ?? <span aria-label={t("emptyEnding")}>?</span>}
+              {shown ?? <span aria-label={t(isWord ? "emptyWord" : "emptyEnding")}>?</span>}
             </span>
+            {/* A question or a call looks like one. A full stop would only take space. */}
+            {exercise.after !== "." && exercise.after}
           </span>
         </h1>
       </div>
@@ -65,7 +78,7 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
         <div className="feedback" aria-live="polite">
           {result ? (
             <>
-              <h2 className={isCorrect ? "pop" : undefined}>{isCorrect ? t("correct") : t("wrong")}</h2>
+              <h2 className={isCorrect ? "pop" : undefined}>{isCorrect ? t("correct") : t(isWord ? "wrongWord" : "wrong")}</h2>
               <p>{result.reason}</p>
               {!isCorrect && <p className="returns">{t("repeatsToday")}</p>}
               {result.returns_in_days !== null && (
@@ -73,16 +86,16 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
               )}
             </>
           ) : (
-            <p>{attempt.isError ? t("saveFailed") : t("chooseEnding")}</p>
+            <p>{attempt.isError ? t("saveFailed") : t(isWord ? "chooseWord" : "chooseEnding")}</p>
           )}
         </div>
 
-        <div className="endings" ref={endings}>
+        <div className={isWord ? "endings endings-words" : "endings"} ref={endings} style={{ "--letters": ending } as CSSProperties}>
           {exercise.options.map((ending) => (
             <button
               key={ending}
               type="button"
-              lang="pl"
+              lang={language}
               className="ending"
               aria-pressed={attempt.variables === ending && !attempt.isError}
               disabled={attempt.isPending || Boolean(result)}
@@ -96,7 +109,7 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
         {/* The rule opens only after the answer: before it, the exercise stays an exercise. */}
         <div className={result ? "actions" : "actions hidden"}>
           <button type="button" className="secondary" disabled={!result} onClick={onOpenRule}>
-            {t("rule")}
+            {t(isWord ? "words" : "rule")}
           </button>
           <button
             ref={nextButton}

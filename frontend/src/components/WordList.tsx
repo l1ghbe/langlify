@@ -1,0 +1,40 @@
+import type { WordList as WordListData } from "../api/client";
+import { useI18n } from "../i18n";
+import { useTargetLanguage } from "../targetLanguage";
+import { Example, keepEndings } from "./Example";
+
+const GENDERS = { m: "masculine", f: "feminine", n: "neuter" } as const;
+
+/** The page of a word topic: every word with its meaning, and inside a phrase. */
+export function WordList({ list }: { list: WordListData }) {
+  const { t } = useI18n();
+  const language = useTargetLanguage();
+  return (
+    <article className="rule">
+      <header>
+        <h1>
+          <span className="rule-name" lang={language}>
+            {list.name}
+          </span>{" "}
+          <span className="rule-title">{list.title}</span>
+        </h1>
+        <p className="word-about">{list.about}</p>
+      </header>
+      <ul className="words">
+        {list.words.map((item) => (
+          <li key={item.word}>
+            <h2>
+              <span className="signal" lang={language}>
+                {item.word}
+              </span>{" "}
+              <span className="meaning">{item.meaning}</span>
+            </h2>
+            <p className="word-gender">{t(GENDERS[item.gender])}</p>
+            <Example example={item.example} />
+            {item.note && <p className="word-note">{keepEndings(item.note)}</p>}
+          </li>
+        ))}
+      </ul>
+    </article>
+  );
+}

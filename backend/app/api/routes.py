@@ -9,18 +9,24 @@ from app.api.deps import BaseLanguageDep, NowDep, SessionDep, SettingsDep, UserD
 from app.api.schemas import (
     AttemptIn,
     AttemptOut,
+    ExampleOut,
     ExerciseOut,
+    HomeOut,
     MeOut,
     MeUpdate,
+    NextTopicOut,
     RuleOut,
+    SectionOut,
     SkillOut,
     TopicOut,
+    WordListOut,
 )
-from app.content import BaseLanguage
+from app.content import BaseLanguage, WordPage
 from app.db.models import User
 from app.domain.schedule import days_until
-from app.services.practice import answer_exercise, list_practice
-from app.services.rules import list_topics, read_rule
+from app.services.home import TopicProgress, read_home
+from app.services.practice import PracticeItem, answer_exercise, list_due, list_practice
+from app.services.rules import read_page
 
 router = APIRouter(prefix="/api")
 
@@ -53,12 +59,66 @@ def update_me(changes: MeUpdate, user: UserDep, settings: SettingsDep) -> MeOut:
     return _me(user, settings.product_name)
 
 
-@router.get("/skills")
-def read_skills(session: SessionDep, language: BaseLanguageDep) -> list[TopicOut]:
-    return [
-        TopicOut(code=skill.code, name=rule.name, title=skill.title[language])
-        for skill, rule in list_topics(session)
-    ]
+@router.get("/home")
+def read_home_screen(
+    session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
+) -> HomeOut:
+    home = read_home(session, user, now)
+
+    def topic(item: TopicProgress) -> TopicOut:
+        example = item.skill.example
+        return TopicOut(
+            code=item.skill.code,
+            name=item.skill.name,
+            title=item.skill.title[language],
+            example=ExampleOut(text=example["text"], translation=example["translation"][language]),
+            total=item.total,
+            answered=item.answered,
+            due=item.due,
+        )
+
+    following = home.next_topic
+    return HomeOut(
+        language=user.target_language,
+        due=home.due,
+        next_topic=NextTopicOut(
+            code=following.skill.code,
+            name=following.skill.name,
+            is_started=home.next_is_started,
+        )
+        if following
+        else None,
+        sections=[
+            SectionOut(
+                code=section.code,
+                title=section.title[language],
+                about=section.about[language],
+                topics=[topic(item) for item in topics],
+            )
+            for section, topics in home.sections
+        ],
+    )
+
+
+def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
+    return ExerciseOut(
+        id=item.exercise.id,
+        skill=item.skill.code,
+        topic=item.skill.name,
+        kind=item.exercise.kind,
+        before=item.exercise.before,
+        after=item.exercise.after,
+        options=item.exercise.options,
+        translation=item.exercise.translation.in_language(language),
+        state=item.state,
+    )
+
+
+@router.get("/reviews/due")
+def read_due(
+    session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
+) -> list[ExerciseOut]:
+    return [_exercise(item, language) for item in list_due(session, user, now)]
 
 
 @router.get("/skills/{code}")
@@ -70,25 +130,18 @@ def read_skill(
         code=skill.code,
         level=skill.level,
         title=skill.title[language],
-        exercises=[
-            ExerciseOut(
-                id=item.exercise.id,
-                before=item.exercise.before,
-                after=item.exercise.after,
-                options=item.exercise.options,
-                translation=item.exercise.translation.in_language(language),
-                state=item.state,
-            )
-            for item in items
-        ],
+        exercises=[_exercise(item, language) for item in items],
     )
 
 
 @router.get("/skills/{code}/rule")
-def read_skill_rule(
+def read_skill_page(
     code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
-) -> RuleOut:
-    return RuleOut.of(read_rule(session, code), language)
+) -> RuleOut | WordListOut:
+    page = read_page(session, code)
+    if isinstance(page, WordPage):
+        return WordListOut.of(page, language)
+    return RuleOut.of(page, language)
 
 
 @router.post("/exercises/{exercise_id}/attempts", status_code=201)

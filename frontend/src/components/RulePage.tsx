@@ -1,29 +1,18 @@
 import { keepPreviousData, useQuery } from "@tanstack/react-query";
-import { api, type EndingRow, type RuleExample, type RulePoint, type SignalWord } from "../api/client";
+import { api, type EndingRow, type Rule, type RulePoint, type SignalWord } from "../api/client";
 import { useI18n } from "../i18n";
+import { useTargetLanguage } from "../targetLanguage";
+import { Example, keepEndings } from "./Example";
 import { MarkedText } from "./MarkedText";
 import { Notice } from "./Notice";
 import { Skeleton } from "./Skeleton";
-
-/** Keeps "-ę" on one line: an invisible joiner after the hyphen forbids the break. */
-const keepEndings = (text: string) => text.replace(/(?<!\p{L})-(?=\p{L})/gu, "-\u2060");
-
-function Example({ example }: { example: RuleExample }) {
-  return (
-    <p className="example">
-      <span className="example-pl">
-        <MarkedText text={example.pl} />
-      </span>
-      <span className="example-translation">{example.translation}</span>
-    </p>
-  );
-}
+import { WordList } from "./WordList";
 
 function Points({ points }: { points: RulePoint[] }) {
   return (
     <ul className="points">
       {points.map((point) => (
-        <li key={point.example.pl}>
+        <li key={point.example.text}>
           <p>{keepEndings(point.text)}</p>
           <Example example={point.example} />
         </li>
@@ -33,12 +22,13 @@ function Points({ points }: { points: RulePoint[] }) {
 }
 
 function Signals({ signals }: { signals: SignalWord[] }) {
+  const language = useTargetLanguage();
   return (
     <ul className="points">
       {signals.map((signal) => (
         <li key={signal.word}>
           <h3>
-            <span className="signal" lang="pl">
+            <span className="signal" lang={language}>
               {signal.word}
             </span>{" "}
             <span className="meaning">{keepEndings(signal.meaning)}</span>
@@ -58,6 +48,7 @@ function Signals({ signals }: { signals: SignalWord[] }) {
 
 function Endings({ caption, rows }: { caption: string; rows: EndingRow[] }) {
   const { t } = useI18n();
+  const language = useTargetLanguage();
   return (
     <table className="endings-table">
       <caption>{caption}</caption>
@@ -69,16 +60,18 @@ function Endings({ caption, rows }: { caption: string; rows: EndingRow[] }) {
       </thead>
       <tbody>
         {rows.map((row) => (
-          <tr key={row.base}>
+          <tr key={row.form}>
             <th scope="row">
               {keepEndings(row.who)}
               <span className="row-note">{keepEndings(row.note)}</span>
             </th>
             <td>
               <span className="forms">
-                <span className="form-base" lang="pl">
-                  {row.base}
-                </span>{" "}
+                {row.base && (
+                  <span className="form-base" lang={language}>
+                    {row.base}
+                  </span>
+                )}{" "}
                 <MarkedText text={row.form} />
               </span>
             </td>
@@ -90,27 +83,16 @@ function Endings({ caption, rows }: { caption: string; rows: EndingRow[] }) {
 }
 
 /** When do I need this, and what do I change? The parts are described in SPEC, "Rule pages". */
-export function RulePage({ skillCode }: { skillCode: string }) {
-  const { t, language } = useI18n();
-  const query = useQuery({
-    queryKey: ["rule", skillCode, language],
-    queryFn: () => api.rule(skillCode),
-    placeholderData: keepPreviousData,
-  });
-
-  if (query.isPending) return <Skeleton />;
-  if (query.isError) {
-    return <Notice text={t("loadFailed")} action={t("retry")} onAction={() => query.refetch()} />;
-  }
-
-  const rule = query.data;
+function RuleArticle({ rule }: { rule: Rule }) {
+  const { t } = useI18n();
+  const language = useTargetLanguage();
   const verbs = rule.signals.filter((signal) => signal.kind === "verb");
   const prepositions = rule.signals.filter((signal) => signal.kind === "preposition");
   return (
     <article className="rule">
       <header className="rule-idea">
         <h1>
-          <span className="rule-name" lang="pl">
+          <span className="rule-name" lang={language}>
             {rule.name}
           </span>{" "}
           <span className="rule-title">{rule.title}</span>
@@ -131,18 +113,39 @@ export function RulePage({ skillCode }: { skillCode: string }) {
           <Endings caption={t("rulePlural")} rows={rule.plural} />
         </div>
       </section>
-      <section>
-        <h2>{t("ruleVerbs")}</h2>
-        <Signals signals={verbs} />
-      </section>
-      <section>
-        <h2>{t("rulePrepositions")}</h2>
-        <Signals signals={prepositions} />
-      </section>
+      {verbs.length > 0 && (
+        <section>
+          <h2>{t("ruleVerbs")}</h2>
+          <Signals signals={verbs} />
+        </section>
+      )}
+      {prepositions.length > 0 && (
+        <section>
+          <h2>{t("rulePrepositions")}</h2>
+          <Signals signals={prepositions} />
+        </section>
+      )}
       <section>
         <h2>{t("ruleTraps")}</h2>
         <Points points={rule.traps} />
       </section>
     </article>
   );
+}
+
+/** What to read before the exercises: a rule or a word list. */
+export function RulePage({ skillCode }: { skillCode: string }) {
+  const { t, language } = useI18n();
+  const query = useQuery({
+    queryKey: ["rule", skillCode, language],
+    queryFn: () => api.rule(skillCode),
+    placeholderData: keepPreviousData,
+  });
+
+  if (query.isPending) return <Skeleton />;
+  if (query.isError) {
+    return <Notice text={t("loadFailed")} action={t("retry")} onAction={() => query.refetch()} />;
+  }
+
+  return query.data.kind === "words" ? <WordList list={query.data} /> : <RuleArticle rule={query.data} />;
 }

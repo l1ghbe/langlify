@@ -1,0 +1,392 @@
+{
+  "skill": "pl.case.dative",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Celownik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/dative/forms",
+    "https://elon.io/grammar/polish/cases/dative/summary",
+    "https://elon.io/grammar/polish/cases/dative/after-prepositions"
+  ],
+  "exercises": [
+    {
+      "id": "pl-dat-001",
+      "kind": "ending",
+      "before": "Pomagam brat",
+      "after": ".",
+      "options": [
+        "a",
+        "u",
+        "em"
+      ],
+      "accepted": [
+        "u"
+      ],
+      "translation": {
+        "ru": "Я помогаю брату.",
+        "en": "I am helping my brother."
+      },
+      "reason": {
+        "ru": "Кому? Брат-у, brat-u. Совпадает с русским.",
+        "en": "Polish says “I give help to my brother”. The person you help takes -u here."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Brata видят. А помогают «кому?»: bratu.",
+          "en": "Brata is for a brother you see. The one you help is bratu."
+        },
+        "em": {
+          "ru": "Z bratem идут вместе. А помогают «кому?»: bratu.",
+          "en": "Bratem means “with my brother”. The one you help is bratu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-002",
+      "kind": "ending",
+      "before": "Dziękuję mam",
+      "after": ".",
+      "options": [
+        "ę",
+        "ą",
+        "ie"
+      ],
+      "accepted": [
+        "ie"
+      ],
+      "translation": {
+        "ru": "Я благодарю маму.",
+        "en": "I am thanking my mum."
+      },
+      "reason": {
+        "ru": "По-русски «благодарю кого», а по-польски «спасибо кому»: мам-е, mam-ie.",
+        "en": "You give thanks to someone. Mama takes -e, and the i makes the m soft."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "По-русски «благодарю маму», но dziękuję требует «кому?»: mamie.",
+          "en": "Mamę is for a mum you see. Thanks go to her: mamie."
+        },
+        "ą": {
+          "ru": "Mamą значит «с мамой». А спасибо говорят «кому?»: mamie.",
+          "en": "Mamą means “with mum”. Thanks go to her: mamie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-003",
+      "kind": "ending",
+      "before": "Dziękuję pan",
+      "after": ".",
+      "options": [
+        "u",
+        "a",
+        "em"
+      ],
+      "accepted": [
+        "u"
+      ],
+      "translation": {
+        "ru": "Благодарю вас. (Мужчине.)",
+        "en": "Thank you, sir."
+      },
+      "reason": {
+        "ru": "Кому? Pan-u. Так вежливо благодарят мужчину.",
+        "en": "Polite thanks to a man: dziękuję panu. The person you thank takes -u."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Proszę pana это «извините» при обращении. А спасибо говорят «кому?»: panu.",
+          "en": "Pana goes with proszę: proszę pana, “excuse me, sir”. Thanks go to him: panu."
+        },
+        "em": {
+          "ru": "Panem значит «кем?». А спасибо говорят «кому?»: panu.",
+          "en": "Panem means “with the gentleman”. Thanks go to him: panu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-004",
+      "kind": "ending",
+      "before": "Ufam siostr",
+      "after": ".",
+      "options": [
+        "ę",
+        "ze",
+        "y"
+      ],
+      "accepted": [
+        "ze"
+      ],
+      "translation": {
+        "ru": "Я доверяю сестре.",
+        "en": "I trust my sister."
+      },
+      "reason": {
+        "ru": "Кому? Сестр-е, siostr-ze. Перед e буква r превращается в rz.",
+        "en": "You give trust to someone. You add -e, and r turns into rz."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Siostrę видят и любят. А доверяют «кому?»: siostrze.",
+          "en": "Siostrę is for a sister you see. The one you trust is siostrze."
+        },
+        "y": {
+          "ru": "Siostry нет или что-то принадлежит ей. А доверяют «кому?»: siostrze.",
+          "en": "Siostry means “my sister’s”. The one you trust is siostrze."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-005",
+      "kind": "ending",
+      "before": "Daję jeść ps",
+      "after": ".",
+      "options": [
+        "u",
+        "a",
+        "em"
+      ],
+      "accepted": [
+        "u"
+      ],
+      "translation": {
+        "ru": "Я даю собаке поесть.",
+        "en": "I am feeding the dog."
+      },
+      "reason": {
+        "ru": "Кому? Ps-u. Коротких мужских слов на -u немного: brat, pan, pies, kot.",
+        "en": "You give food to the dog. Pies is one of a few short words with -u."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Psa видят или боятся. А дают «кому?»: psu.",
+          "en": "Psa is for a dog you see. The one who gets food is psu."
+        },
+        "em": {
+          "ru": "Z psem гуляют. А дают «кому?»: psu.",
+          "en": "Psem means “with the dog”. The one who gets food is psu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-006",
+      "kind": "ending",
+      "before": "Wierzę syn",
+      "after": ".",
+      "options": [
+        "a",
+        "em",
+        "owi"
+      ],
+      "accepted": [
+        "owi"
+      ],
+      "translation": {
+        "ru": "Я верю сыну.",
+        "en": "I believe my son."
+      },
+      "reason": {
+        "ru": "Кому? Syn-owi. У большинства мужских слов здесь длинное -owi.",
+        "en": "Belief goes to someone. Most masculine words take the long ending -owi."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Syna видят и любят. А верят «кому?»: synowi.",
+          "en": "Syna is for a son you see. The one you believe is synowi."
+        },
+        "em": {
+          "ru": "Z synem идут вместе. А верят «кому?»: synowi.",
+          "en": "Synem means “with my son”. The one you believe is synowi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-007",
+      "kind": "ending",
+      "before": "Pomagam dzieck",
+      "after": ".",
+      "options": [
+        "a",
+        "u",
+        "iem"
+      ],
+      "accepted": [
+        "u"
+      ],
+      "translation": {
+        "ru": "Я помогаю ребёнку.",
+        "en": "I am helping the child."
+      },
+      "reason": {
+        "ru": "Кому? Ребёнк-у, dzieck-u. У среднего рода всегда -u.",
+        "en": "The one you help takes -u. Neuter words always do."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Dziecka нет или что-то принадлежит ему. А помогают «кому?»: dziecku.",
+          "en": "Dziecka means “the child’s”. The one you help is dziecku."
+        },
+        "iem": {
+          "ru": "Z dzieckiem гуляют. А помогают «кому?»: dziecku.",
+          "en": "Dzieckiem means “with the child”. The one you help is dziecku."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-008",
+      "kind": "ending",
+      "before": "Gratuluję kole",
+      "after": ".",
+      "options": [
+        "gę",
+        "gi",
+        "dze"
+      ],
+      "accepted": [
+        "dze"
+      ],
+      "translation": {
+        "ru": "Я поздравляю приятеля.",
+        "en": "I am congratulating my friend."
+      },
+      "reason": {
+        "ru": "По-русски «поздравляю кого», а gratuluję требует «кому?»: koledze. G перед e превращается в dz.",
+        "en": "Congratulations go to someone. You add -e, and g turns into dz."
+      },
+      "mistakes": {
+        "gę": {
+          "ru": "По-русски «поздравляю приятеля», но gratuluję требует «кому?»: koledze.",
+          "en": "Kolegę is for a friend you see. Congratulations go to him: koledze."
+        },
+        "gi": {
+          "ru": "Kolegi значит «чей?». А gratuluję требует «кому?»: koledze.",
+          "en": "Kolegi means “my friend’s”. Congratulations go to him: koledze."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-009",
+      "kind": "ending",
+      "before": "Żyję dzięki lekarz",
+      "after": ".",
+      "options": [
+        "owi",
+        "a",
+        "em"
+      ],
+      "accepted": [
+        "owi"
+      ],
+      "translation": {
+        "ru": "Я живу благодаря врачу.",
+        "en": "I am alive thanks to the doctor."
+      },
+      "reason": {
+        "ru": "Благодаря кому? Врач-у, lekarz-owi. Dzięki и «спасибо» — одно слово.",
+        "en": "Dzięki means “thanks to”. The one you thank takes -owi."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Do lekarza идут. А «благодаря кому?»: dzięki lekarzowi.",
+          "en": "Lekarza goes with “to see”: do lekarza. After dzięki you need -owi."
+        },
+        "em": {
+          "ru": "Lekarzem кто-то работает. А «благодаря кому?»: dzięki lekarzowi.",
+          "en": "Lekarzem is for being a doctor. After dzięki you need -owi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-010",
+      "kind": "ending",
+      "before": "Piszę list babc",
+      "after": ".",
+      "options": [
+        "ię",
+        "i",
+        "ią"
+      ],
+      "accepted": [
+        "i"
+      ],
+      "translation": {
+        "ru": "Я пишу письмо бабушке.",
+        "en": "I am writing a letter to my grandma."
+      },
+      "reason": {
+        "ru": "Кому? Babc-i. После мягкого звука остаётся только -i.",
+        "en": "The one who gets the letter takes the ending. After a soft sound it is just -i."
+      },
+      "mistakes": {
+        "ię": {
+          "ru": "Babcię видят и любят. А пишут «кому?»: babci. Письмо здесь list.",
+          "en": "Babcię is for a grandma you see. The one who gets the letter is babci."
+        },
+        "ią": {
+          "ru": "Z babcią говорят. А пишут «кому?»: babci.",
+          "en": "Babcią means “with grandma”. The one who gets the letter is babci."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

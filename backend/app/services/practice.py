@@ -7,7 +7,7 @@ from typing import Literal
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.content import EndingExercise
+from app.content import ChoiceExercise
 from app.db.models import Attempt, Exercise, ReviewCard, Skill, User
 from app.domain.answers import Verdict, check_answer
 from app.domain.schedule import Card, after_answer
@@ -23,13 +23,14 @@ class NotFoundError(Exception):
 
 @dataclass(frozen=True, slots=True)
 class PracticeItem:
-    exercise: EndingExercise
+    skill: Skill
+    exercise: ChoiceExercise
     state: State
 
 
 @dataclass(frozen=True, slots=True)
 class AnswerResult:
-    exercise: EndingExercise
+    exercise: ChoiceExercise
     verdict: Verdict
     returns_at: datetime | None
 
@@ -64,12 +65,35 @@ def list_practice(
     )
     items = [
         PracticeItem(
-            exercise=EndingExercise.model_validate(row.payload),
+            skill=skill,
+            exercise=ChoiceExercise.model_validate(row.payload),
             state=_state(_to_card(cards.get(row.id)), answered=row.id in answered, now=now),
         )
         for row in exercises
     ]
     return skill, items
+
+
+def list_due(session: Session, user: User, now: datetime) -> list[PracticeItem]:
+    """Mistakes to repeat now, from all topics of the language. The oldest come first."""
+    rows = session.execute(
+        select(Skill, Exercise)
+        .join(Exercise, Exercise.skill_code == Skill.code)
+        .join(ReviewCard, ReviewCard.exercise_id == Exercise.id)
+        .where(
+            ReviewCard.user_id == user.id,
+            ReviewCard.learned_at.is_(None),
+            ReviewCard.due_at <= now,
+            Exercise.is_active,
+            Skill.language == user.target_language,
+            Skill.section_code.is_not(None),
+        )
+        .order_by(ReviewCard.due_at, Exercise.id)
+    ).all()
+    return [
+        PracticeItem(skill, ChoiceExercise.model_validate(exercise.payload), "due")
+        for skill, exercise in rows
+    ]
 
 
 def answer_exercise(
@@ -79,7 +103,7 @@ def answer_exercise(
     row = session.get(Exercise, exercise_id)
     if row is None or not row.is_active:
         raise NotFoundError(exercise_id)
-    exercise = EndingExercise.model_validate(row.payload)
+    exercise = ChoiceExercise.model_validate(row.payload)
     verdict = check_answer(answer, exercise.accepted, exercise.options)
 
     # Two quick answers must not overwrite each other's card, so they take turns.

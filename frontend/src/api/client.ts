@@ -8,6 +8,11 @@ export interface Me {
 
 export interface Exercise {
   id: string;
+  /** The code and the name of its topic. */
+  skill: string;
+  topic: string;
+  /** What is chosen: the ending of a word, or the word itself. */
+  kind: "ending" | "word";
   before: string;
   after: string;
   options: string[];
@@ -19,6 +24,18 @@ export interface Topic {
   code: string;
   name: string;
   title: string;
+  example: Example;
+  /** 0: the topic is not written yet. */
+  total: number;
+  answered: number;
+  due: number;
+}
+
+export interface HomeData {
+  language: string;
+  due: number;
+  next_topic: { code: string; name: string; is_started: boolean } | null;
+  sections: { code: string; title: string; about: string; topics: Topic[] }[];
 }
 
 export interface Skill {
@@ -28,33 +45,49 @@ export interface Skill {
   exercises: Exercise[];
 }
 
-/** The ending is in brackets: "Piję kaw[ę]." */
-export interface RuleExample {
-  pl: string;
+/** The part that changes is in brackets: "Piję kaw[ę]." */
+export interface Example {
+  text: string;
   translation: string;
 }
 
 export interface RulePoint {
   text: string;
-  example: RuleExample;
+  example: Example;
 }
 
 export interface SignalWord {
   word: string;
   kind: "verb" | "preposition";
   meaning: string;
-  example: RuleExample;
+  example: Example;
   contrast: RulePoint | null;
 }
 
 export interface EndingRow {
   who: string;
-  base: string;
+  /** null: the form is the dictionary one. */
+  base: string | null;
   form: string;
   note: string;
 }
 
+export interface WordList {
+  kind: "words";
+  name: string;
+  title: string;
+  about: string;
+  words: {
+    word: string;
+    gender: "m" | "f" | "n";
+    meaning: string;
+    note: string | null;
+    example: Example;
+  }[];
+}
+
 export interface Rule {
+  kind: "rule";
   name: string;
   title: string;
   idea: RulePoint;
@@ -88,9 +121,10 @@ export const api = {
   me: () => request<Me>("/me"),
   setLanguage: (language: Language) =>
     request<Me>("/me", "PATCH", { base_language: language, ui_language: null }),
-  skills: () => request<Topic[]>("/skills"),
+  home: () => request<HomeData>("/home"),
+  due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
-  rule: (code: string) => request<Rule>(`/skills/${encodeURIComponent(code)}/rule`),
+  rule: (code: string) => request<Rule | WordList>(`/skills/${encodeURIComponent(code)}/rule`),
   answer: (id: string, answer: string) =>
     request<AttemptResult>(`/exercises/${encodeURIComponent(id)}/attempts`, "POST", { answer }),
 };

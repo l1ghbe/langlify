@@ -1,15 +1,17 @@
 """Checking an answer. Pure functions: no database, no HTTP."""
 
 import re
+import unicodedata
 from collections.abc import Iterable
 from enum import StrEnum
 
-_POLISH_TO_PLAIN = str.maketrans("ąćęłńóśźż", "acelnoszz")
+# The only letters whose mark is not a separate sign in Unicode.
+_WITHOUT_STROKE = str.maketrans("łø", "lo")
 
 
 class Verdict(StrEnum):
     CORRECT = "correct"
-    # Right letters, but the Polish marks are missing: "kawe" for "kawę".
+    # Right letters, but the marks are missing: "kawe" for "kawę".
     MISSING_MARKS = "missing_marks"
     WRONG = "wrong"
 
@@ -21,6 +23,12 @@ class Verdict(StrEnum):
 def normalize(text: str) -> str:
     """Ignore letter case, extra spaces and the final full stop."""
     return re.sub(r"\s+", " ", text).strip().removesuffix(".").strip().lower()
+
+
+def without_marks(text: str) -> str:
+    """ "kawę" gives "kawe", "schön" gives "schon". Works for any language in Latin letters."""
+    letters = unicodedata.normalize("NFD", text)
+    return "".join(c for c in letters if not unicodedata.combining(c)).translate(_WITHOUT_STROKE)
 
 
 def check_answer(answer: str, accepted: Iterable[str], options: Iterable[str] = ()) -> Verdict:
@@ -35,6 +43,6 @@ def check_answer(answer: str, accepted: Iterable[str], options: Iterable[str] = 
         return Verdict.CORRECT
     if given in {normalize(item) for item in options}:
         return Verdict.WRONG
-    if given in {form.translate(_POLISH_TO_PLAIN) for form in accepted_forms}:
+    if given in {without_marks(form) for form in accepted_forms}:
         return Verdict.MISSING_MARKS
     return Verdict.WRONG

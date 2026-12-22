@@ -4,7 +4,7 @@ from typing import Literal, Self
 
 from pydantic import BaseModel, Field
 
-from app.content import BaseLanguage, EndingRow, RuleExample, RulePage, RulePoint
+from app.content import BaseLanguage, EndingRow, RuleExample, RulePage, RulePoint, WordPage
 from app.domain.answers import Verdict
 from app.services.practice import State
 
@@ -24,6 +24,9 @@ class ExerciseOut(BaseModel):
     """Sent before the answer, so it must not contain the solution."""
 
     id: str
+    skill: str
+    topic: str
+    kind: Literal["ending", "word"]
     before: str
     after: str
     options: list[str]
@@ -31,10 +34,42 @@ class ExerciseOut(BaseModel):
     state: State
 
 
+class ExampleOut(BaseModel):
+    """The part that changes is in brackets: "Piję kaw[ę]."."""
+
+    text: str
+    translation: str
+
+
 class TopicOut(BaseModel):
     code: str
     name: str
     title: str
+    example: ExampleOut
+    # 0: the topic is not written yet.
+    total: int
+    answered: int
+    due: int
+
+
+class SectionOut(BaseModel):
+    code: str
+    title: str
+    about: str
+    topics: list[TopicOut]
+
+
+class NextTopicOut(BaseModel):
+    code: str
+    name: str
+    is_started: bool
+
+
+class HomeOut(BaseModel):
+    language: str
+    due: int
+    next_topic: NextTopicOut | None
+    sections: list[SectionOut]
 
 
 class SkillOut(BaseModel):
@@ -44,34 +79,28 @@ class SkillOut(BaseModel):
     exercises: list[ExerciseOut]
 
 
-class RuleExampleOut(BaseModel):
-    """The ending is in brackets: "Piję kaw[ę]."."""
-
-    pl: str
-    translation: str
-
-
 class RulePointOut(BaseModel):
     text: str
-    example: RuleExampleOut
+    example: ExampleOut
 
 
 class SignalWordOut(BaseModel):
     word: str
     kind: Literal["verb", "preposition"]
     meaning: str
-    example: RuleExampleOut
+    example: ExampleOut
     contrast: RulePointOut | None
 
 
 class EndingRowOut(BaseModel):
     who: str
-    base: str
+    base: str | None
     form: str
     note: str
 
 
 class RuleOut(BaseModel):
+    kind: Literal["rule"] = "rule"
     name: str
     title: str
     idea: RulePointOut
@@ -83,8 +112,8 @@ class RuleOut(BaseModel):
 
     @classmethod
     def of(cls, rule: RulePage, language: BaseLanguage) -> Self:
-        def example(item: RuleExample) -> RuleExampleOut:
-            return RuleExampleOut(pl=item.pl, translation=item.translation.in_language(language))
+        def example(item: RuleExample) -> ExampleOut:
+            return ExampleOut(text=item.text, translation=item.translation.in_language(language))
 
         def point(item: RulePoint) -> RulePointOut:
             return RulePointOut(text=item.text.in_language(language), example=example(item.example))
@@ -115,6 +144,43 @@ class RuleOut(BaseModel):
             singular=[row(item) for item in rule.endings.singular],
             plural=[row(item) for item in rule.endings.plural],
             traps=[point(item) for item in rule.traps],
+        )
+
+
+class WordOut(BaseModel):
+    word: str
+    gender: Literal["m", "f", "n"]
+    meaning: str
+    note: str | None
+    example: ExampleOut
+
+
+class WordListOut(BaseModel):
+    kind: Literal["words"] = "words"
+    name: str
+    title: str
+    about: str
+    words: list[WordOut]
+
+    @classmethod
+    def of(cls, page: WordPage, language: BaseLanguage) -> Self:
+        return cls(
+            name=page.name,
+            title=page.title.in_language(language),
+            about=page.about.in_language(language),
+            words=[
+                WordOut(
+                    word=item.word,
+                    gender=item.gender,
+                    meaning=item.meaning.in_language(language),
+                    note=item.note.in_language(language) if item.note else None,
+                    example=ExampleOut(
+                        text=item.example.text,
+                        translation=item.example.translation.in_language(language),
+                    ),
+                )
+                for item in page.words
+            ],
         )
 
 
