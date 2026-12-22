@@ -387,6 +387,106 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-011",
+      "kind": "order",
+      "accepted": [
+        "Klucze leżą na stole.",
+        "Na stole leżą klucze.",
+        "Klucze na stole leżą."
+      ],
+      "extra": [
+        "stół"
+      ],
+      "translation": {
+        "ru": "Ключи лежат на столе.",
+        "en": "The keys are on the table."
+      },
+      "reason": {
+        "ru": "Где? На столе: na stole. Корень тоже меняется: stół, stole.",
+        "en": "Where? Na stole. The stem changes too: stół, stole."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-012",
+      "kind": "order",
+      "accepted": [
+        "Mój brat mieszka w Krakowie.",
+        "W Krakowie mieszka mój brat.",
+        "Mój brat w Krakowie mieszka."
+      ],
+      "extra": [
+        "Kraków"
+      ],
+      "translation": {
+        "ru": "Мой брат живёт в Кракове.",
+        "en": "My brother lives in Kraków."
+      },
+      "reason": {
+        "ru": "Где? После w: Krakowie.",
+        "en": "Where? After w: Krakowie."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-013",
+      "kind": "correct",
+      "accepted": [
+        "Spotkamy się w kawiarni."
+      ],
+      "wrong": "Spotkamy się w kawiarnia.",
+      "translation": {
+        "ru": "Встретимся в кафе.",
+        "en": "We will meet at the café."
+      },
+      "reason": {
+        "ru": "Где? После w: kawiarni.",
+        "en": "Where? After w: kawiarni."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-014",
+      "kind": "translate",
+      "accepted": [
+        "Rozmawiamy o pracy.",
+        "My rozmawiamy o pracy.",
+        "Mówimy o pracy.",
+        "My mówimy o pracy.",
+        "O pracy rozmawiamy."
+      ],
+      "hint": "rozmawiać o, praca",
+      "translation": {
+        "ru": "Мы говорим о работе.",
+        "en": "We are talking about work."
+      },
+      "reason": {
+        "ru": "О чём? После o: pracy.",
+        "en": "About what? After o: pracy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

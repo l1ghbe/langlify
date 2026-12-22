@@ -396,6 +396,108 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-011",
+      "kind": "order",
+      "accepted": [
+        "Wczoraj byliśmy w kinie.",
+        "Byliśmy wczoraj w kinie.",
+        "W kinie byliśmy wczoraj.",
+        "Byliśmy w kinie wczoraj.",
+        "Wczoraj w kinie byliśmy."
+      ],
+      "extra": [
+        "byłem",
+        "były"
+      ],
+      "translation": {
+        "ru": "Вчера мы были в кино.",
+        "en": "We were at the cinema yesterday."
+      },
+      "reason": {
+        "ru": "Мы: byliśmy. Окончание -śmy само говорит «мы».",
+        "en": "We: byliśmy. The ending -śmy already says “we”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-012",
+      "kind": "order",
+      "accepted": [
+        "Co robiłaś w weekend?",
+        "Co w weekend robiłaś?",
+        "W weekend co robiłaś?"
+      ],
+      "extra": [
+        "robiłeś"
+      ],
+      "translation": {
+        "ru": "Что ты делала в выходные?",
+        "en": "What did you do at the weekend? (to a woman)"
+      },
+      "reason": {
+        "ru": "Женщине: robiłaś. Мужчине было бы robiłeś.",
+        "en": "To a woman: robiłaś. To a man it would be robiłeś."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-013",
+      "kind": "correct",
+      "accepted": [
+        "Mama kupiła chleb."
+      ],
+      "wrong": "Mama kupił chleb.",
+      "translation": {
+        "ru": "Мама купила хлеб.",
+        "en": "Mum bought some bread."
+      },
+      "reason": {
+        "ru": "Мама, она: kupiła.",
+        "en": "Mum is “she”: kupiła."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pst-014",
+      "kind": "translate",
+      "accepted": [
+        "Dziewczynki bawiły się w parku.",
+        "W parku bawiły się dziewczynki.",
+        "Dziewczynki się bawiły w parku.",
+        "Dziewczynki w parku się bawiły."
+      ],
+      "hint": "dziewczynka, bawić się, park",
+      "translation": {
+        "ru": "Девочки играли в парке.",
+        "en": "The girls were playing in the park."
+      },
+      "reason": {
+        "ru": "Среди них нет мужчин, поэтому bawiły się. С мальчиками было бы bawili się.",
+        "en": "There are no men or boys here, so bawiły się."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

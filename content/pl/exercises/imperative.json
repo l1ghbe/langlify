@@ -396,6 +396,103 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-011",
+      "kind": "order",
+      "accepted": [
+        "Proszę mówić trochę wolniej.",
+        "Proszę trochę wolniej mówić."
+      ],
+      "extra": [
+        "mów"
+      ],
+      "translation": {
+        "ru": "Говорите, пожалуйста, немного медленнее.",
+        "en": "Please speak a little more slowly."
+      },
+      "reason": {
+        "ru": "Вежливая просьба: proszę и глагол целиком, mówić.",
+        "en": "A polite request is proszę and the whole verb: mówić."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-012",
+      "kind": "order",
+      "accepted": [
+        "Nie zapomnij kupić mleka.",
+        "Nie zapomnij mleka kupić."
+      ],
+      "extra": [
+        "zapomnisz"
+      ],
+      "translation": {
+        "ru": "Не забудь купить молоко.",
+        "en": "Do not forget to buy milk."
+      },
+      "reason": {
+        "ru": "Просьба к одному человеку: zapomnij.",
+        "en": "A request to one person: zapomnij."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-013",
+      "kind": "correct",
+      "accepted": [
+        "Dzieci, chodźcie do domu!"
+      ],
+      "wrong": "Dzieci, chodź do domu!",
+      "translation": {
+        "ru": "Дети, идите домой!",
+        "en": "Children, come home!"
+      },
+      "reason": {
+        "ru": "Детей несколько, поэтому chodźcie.",
+        "en": "There are several children, so chodźcie."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-014",
+      "kind": "translate",
+      "accepted": [
+        "Poczekaj na mnie!",
+        "Zaczekaj na mnie!",
+        "Czekaj na mnie!",
+        "Poczekaj na mnie, proszę!"
+      ],
+      "hint": "poczekać na, ja",
+      "translation": {
+        "ru": "Подожди меня!",
+        "en": "Wait for me!"
+      },
+      "reason": {
+        "ru": "Ждут всегда na кого: na mnie.",
+        "en": "You always wait na somebody: na mnie."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

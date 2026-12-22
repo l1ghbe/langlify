@@ -387,6 +387,103 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-voc-011",
+      "kind": "order",
+      "accepted": [
+        "Panie doktorze, boli mnie głowa.",
+        "Boli mnie głowa, panie doktorze.",
+        "Panie doktorze, głowa mnie boli.",
+        "Głowa mnie boli, panie doktorze."
+      ],
+      "extra": [
+        "pan"
+      ],
+      "translation": {
+        "ru": "Доктор, у меня болит голова.",
+        "en": "Doctor, I have a headache."
+      },
+      "reason": {
+        "ru": "К врачу обращаются panie doktorze: меняются оба слова.",
+        "en": "A doctor is addressed as panie doktorze: both words change."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-voc-012",
+      "kind": "order",
+      "accepted": [
+        "Gdzie jesteś, Kasiu?",
+        "Kasiu, gdzie jesteś?"
+      ],
+      "translation": {
+        "ru": "Где ты, Кася?",
+        "en": "Where are you, Kasia?"
+      },
+      "reason": {
+        "ru": "Ласковые имена на -sia, когда зовёшь: Kasiu.",
+        "en": "Short names in -sia change when you call: Kasiu."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-voc-013",
+      "kind": "correct",
+      "accepted": [
+        "Dzień dobry, panie doktorze!"
+      ],
+      "wrong": "Dzień dobry, pan doktorze!",
+      "translation": {
+        "ru": "Здравствуйте, доктор!",
+        "en": "Good morning, doctor!"
+      },
+      "reason": {
+        "ru": "Вежливое обращение меняется целиком: panie doktorze.",
+        "en": "A polite address changes as a whole: panie doktorze."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-voc-014",
+      "kind": "translate",
+      "accepted": [
+        "Dziękuję, mamo!",
+        "Dziękuję ci, mamo!",
+        "Dzięki, mamo!",
+        "Mamo, dziękuję!",
+        "Dzięki ci, mamo!"
+      ],
+      "hint": "dziękuję, mama",
+      "translation": {
+        "ru": "Спасибо, мама!",
+        "en": "Thank you, mum!"
+      },
+      "reason": {
+        "ru": "Когда обращаешься к маме: mamo.",
+        "en": "When you speak to her: mamo."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

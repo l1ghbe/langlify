@@ -1,6 +1,7 @@
 """HTTP routes: translate requests into use cases, and results into JSON."""
 
 from datetime import datetime
+from typing import Any
 
 from fastapi import APIRouter, HTTPException
 from sqlalchemy import text
@@ -38,7 +39,7 @@ from app.api.schemas import (
     TopicOut,
     WordListOut,
 )
-from app.content import BaseLanguage, WordPage
+from app.content import BaseLanguage, ChoiceExercise, SentenceExercise, WordPage
 from app.db.models import Topic, User
 from app.domain.schedule import days_until
 from app.services.exams import (
@@ -222,15 +223,19 @@ def read_exam_page(
 
 
 def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
+    exercise = item.exercise
+    task: dict[str, Any] = (
+        {"tiles": exercise.tiles, "wrong": exercise.wrong, "hint": exercise.hint}
+        if isinstance(exercise, SentenceExercise)
+        else {"before": exercise.before, "after": exercise.after, "options": exercise.options}
+    )
     return ExerciseOut(
-        id=item.exercise.id,
+        **task,
+        id=exercise.id,
         skill=item.skill.code,
         topic=item.topic.name,
-        kind=item.exercise.kind,
-        before=item.exercise.before,
-        after=item.exercise.after,
-        options=item.exercise.options,
-        translation=item.exercise.translation.in_language(language),
+        kind=exercise.kind,
+        translation=exercise.translation.in_language(language),
         state=item.state,
         page=item.page,
     )
@@ -277,7 +282,9 @@ def create_attempt(
 ) -> AttemptOut:
     result = answer_exercise(session, user, exercise_id, body.answer, now)
     exercise = result.exercise
-    reason = exercise.mistakes.get(body.answer, exercise.reason)
+    reason = exercise.reason
+    if isinstance(exercise, ChoiceExercise):
+        reason = exercise.mistakes.get(body.answer, reason)
     return AttemptOut(
         verdict=result.verdict,
         accepted=exercise.accepted[0],

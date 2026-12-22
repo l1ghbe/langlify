@@ -5,17 +5,66 @@ from pathlib import Path
 import pytest
 
 from app.config import REPO_ROOT
-from app.content import marked_words, read_content
+from app.content import SentenceExercise, marked_words, read_content
+from app.domain.answers import Verdict, words_of
 
 CONTENT = REPO_ROOT / "content"
 RULE = Path("pl/rules/accusative.json")
 
 
-def test_every_topic_has_ten_exercises_and_a_rule() -> None:
+def test_every_topic_has_ten_choices_and_a_rule() -> None:
     content = read_content(CONTENT)
     assert content.rules
     for file in content.skills:
-        assert len(file.exercises) == 10, file.skill
+        assert len(file.choices) == 10, file.skill
+        # From easy to hard: the whole sentences come after the choices.
+        assert file.exercises == [*file.choices, *file.sentences], file.skill
+        is_grammar = not file.skill.startswith("pl.words.")
+        kinds = [item.kind for item in file.sentences]
+        assert kinds == (["order", "order", "correct", "translate"] if is_grammar else []), kinds
+
+
+def test_tiles_tell_nothing() -> None:
+    for file in read_content(CONTENT).skills:
+        for item in file.sentences:
+            if item.kind == "order":
+                right = [word.lower() for word in words_of(item.solution)]
+                assert [word.lower() for word in item.tiles[: len(right)]] != right, item.id
+
+
+def test_a_wrong_tile_is_not_a_forgotten_mark() -> None:
+    [file] = [x for x in read_content(CONTENT).skills if x.skill == "pl.case.instrumental"]
+    order = file.sentences[0]
+    assert order.check("Moja siostra jest nauczycielką") is Verdict.CORRECT
+    assert order.check("Moja siostra jest nauczycielka") is Verdict.WRONG
+
+
+@pytest.mark.parametrize(
+    ("change", "problem"),
+    [
+        ({"wrong": "Czekam na mamę."}, "is right"),
+        ({"wrong": "Czeka na mama."}, "exactly one word"),
+        ({"wrong": None}, "only a sentence to correct"),
+        ({"kind": "order", "wrong": None, "accepted": ["Czekam na mamę.", "Idę."]}, "no words"),
+        ({"kind": "order", "wrong": None, "accepted": ["Czekam."]}, "cannot be mixed"),
+        ({"extra": ["tata"]}, "extra"),
+    ],
+)
+def test_a_sentence_that_makes_no_sense_is_rejected(
+    change: dict[str, object], problem: str
+) -> None:
+    text = {"ru": "Жду маму.", "en": "I am waiting for mum."}
+    exercise = {
+        "id": "x",
+        "kind": "correct",
+        "accepted": ["Czekam na mamę."],
+        "wrong": "Czekam na mama.",
+        "translation": text,
+        "reason": text,
+    }
+    assert SentenceExercise.model_validate(exercise)
+    with pytest.raises(ValueError, match=problem):
+        SentenceExercise.model_validate(exercise | change)
 
 
 def test_marked_words() -> None:

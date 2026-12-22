@@ -389,6 +389,104 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-011",
+      "kind": "order",
+      "accepted": [
+        "Gdzie są moje klucze?",
+        "Gdzie moje klucze są?"
+      ],
+      "extra": [
+        "mój",
+        "jest"
+      ],
+      "translation": {
+        "ru": "Где мои ключи?",
+        "en": "Where are my keys?"
+      },
+      "reason": {
+        "ru": "Ключей много: są и moje. По-польски глагол нельзя пропустить.",
+        "en": "There are several keys: są and moje."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-012",
+      "kind": "order",
+      "accepted": [
+        "To jest mój nowy telefon.",
+        "To mój nowy telefon."
+      ],
+      "extra": [
+        "moja",
+        "nowe"
+      ],
+      "translation": {
+        "ru": "Это мой новый телефон.",
+        "en": "This is my new phone."
+      },
+      "reason": {
+        "ru": "Telefon мужского рода, поэтому mój nowy.",
+        "en": "Telefon is masculine, so mój nowy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-013",
+      "kind": "correct",
+      "accepted": [
+        "Gdzie jest moja torba?"
+      ],
+      "wrong": "Gdzie jest moja torbę?",
+      "translation": {
+        "ru": "Где моя сумка?",
+        "en": "Where is my bag?"
+      },
+      "reason": {
+        "ru": "Сумка тут главная, она где-то есть, поэтому слово не меняется: torba.",
+        "en": "The bag is the subject here, so it keeps its first form: torba."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-014",
+      "kind": "translate",
+      "accepted": [
+        "To są moje książki.",
+        "To moje książki.",
+        "To są książki moje."
+      ],
+      "hint": "mój, książka",
+      "translation": {
+        "ru": "Это мои книги.",
+        "en": "These are my books."
+      },
+      "reason": {
+        "ru": "Книг много: są moje książki.",
+        "en": "There are several books: są moje książki."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

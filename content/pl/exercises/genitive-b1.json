@@ -395,6 +395,106 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-011",
+      "kind": "order",
+      "accepted": [
+        "Nie znam tych ludzi.",
+        "Tych ludzi nie znam."
+      ],
+      "extra": [
+        "ludzie",
+        "te"
+      ],
+      "translation": {
+        "ru": "Я не знаю этих людей.",
+        "en": "I do not know these people."
+      },
+      "reason": {
+        "ru": "После nie znam: tych ludzi.",
+        "en": "After nie znam: tych ludzi."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-012",
+      "kind": "order",
+      "accepted": [
+        "Od poniedziałku nie piję kawy.",
+        "Nie piję kawy od poniedziałku.",
+        "Od poniedziałku kawy nie piję.",
+        "Kawy nie piję od poniedziałku."
+      ],
+      "extra": [
+        "poniedziałek",
+        "kawę"
+      ],
+      "translation": {
+        "ru": "С понедельника я не пью кофе.",
+        "en": "I have not drunk coffee since Monday."
+      },
+      "reason": {
+        "ru": "С какого дня? Od poniedziałku. А после nie piję: kawy.",
+        "en": "Since when? Od poniedziałku. And after nie piję: kawy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-013",
+      "kind": "correct",
+      "accepted": [
+        "Pracuję tu od pięciu miesięcy."
+      ],
+      "wrong": "Pracuję tu od pięciu miesiące.",
+      "translation": {
+        "ru": "Я работаю тут пять месяцев.",
+        "en": "I have worked here for five months."
+      },
+      "reason": {
+        "ru": "После od pięciu нужна форма miesięcy.",
+        "en": "After od pięciu you need miesięcy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn3-014",
+      "kind": "translate",
+      "accepted": [
+        "Nie mamy dzieci.",
+        "My nie mamy dzieci.",
+        "Dzieci nie mamy."
+      ],
+      "hint": "mieć, dziecko",
+      "translation": {
+        "ru": "У нас нет детей.",
+        "en": "We do not have children."
+      },
+      "reason": {
+        "ru": "После nie mamy: dzieci. Форма та же, что и «дети».",
+        "en": "After nie mamy: dzieci, the same as the first form."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

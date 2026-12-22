@@ -388,6 +388,109 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-011",
+      "kind": "order",
+      "accepted": [
+        "Nie mam dzisiaj czasu.",
+        "Dzisiaj nie mam czasu.",
+        "Nie mam czasu dzisiaj.",
+        "Czasu dzisiaj nie mam.",
+        "Czasu nie mam dzisiaj.",
+        "Dzisiaj czasu nie mam."
+      ],
+      "extra": [
+        "czas"
+      ],
+      "translation": {
+        "ru": "У меня сегодня нет времени.",
+        "en": "I have no time today."
+      },
+      "reason": {
+        "ru": "После nie mam нужна форма «чего нет»: czasu.",
+        "en": "After nie mam you need czasu."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-012",
+      "kind": "order",
+      "accepted": [
+        "Szukam nowej pracy.",
+        "Nowej pracy szukam."
+      ],
+      "extra": [
+        "nowa",
+        "pracę"
+      ],
+      "translation": {
+        "ru": "Я ищу новую работу.",
+        "en": "I am looking for a new job."
+      },
+      "reason": {
+        "ru": "По-русски «ищу что», а szukam просит «чего»: nowej pracy.",
+        "en": "Szukam asks for this form: nowej pracy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-013",
+      "kind": "correct",
+      "accepted": [
+        "Idę do lekarza."
+      ],
+      "wrong": "Idę do lekarz.",
+      "translation": {
+        "ru": "Я иду к врачу.",
+        "en": "I am going to the doctor."
+      },
+      "reason": {
+        "ru": "После do слово меняется: lekarza.",
+        "en": "After do the word changes: lekarza."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-014",
+      "kind": "translate",
+      "accepted": [
+        "To jest samochód mojej siostry.",
+        "To samochód mojej siostry.",
+        "To jest auto mojej siostry.",
+        "To auto mojej siostry.",
+        "To jest mojej siostry samochód."
+      ],
+      "hint": "samochód, moja siostra",
+      "translation": {
+        "ru": "Это машина моей сестры.",
+        "en": "This is my sister's car."
+      },
+      "reason": {
+        "ru": "Чья машина? Меняются оба слова: mojej siostry.",
+        "en": "Whose car? Both words change: mojej siostry."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

@@ -389,6 +389,109 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-gn2-011",
+      "kind": "order",
+      "accepted": [
+        "Kupiłam kilka książek.",
+        "Kilka książek kupiłam."
+      ],
+      "extra": [
+        "książki"
+      ],
+      "translation": {
+        "ru": "Я купила несколько книг.",
+        "en": "I bought a few books. (a woman speaks)"
+      },
+      "reason": {
+        "ru": "После kilka нужна форма «чего много»: książek.",
+        "en": "After kilka you need książek."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn2-012",
+      "kind": "order",
+      "accepted": [
+        "Boję się dużych psów.",
+        "Dużych psów się boję.",
+        "Dużych psów boję się."
+      ],
+      "extra": [
+        "duże",
+        "psy"
+      ],
+      "translation": {
+        "ru": "Я боюсь больших собак.",
+        "en": "I am afraid of big dogs."
+      },
+      "reason": {
+        "ru": "Боюсь кого? Dużych psów.",
+        "en": "Boję się asks for this form: dużych psów."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn2-013",
+      "kind": "correct",
+      "accepted": [
+        "Nie mamy dzisiaj lekcji."
+      ],
+      "wrong": "Nie mamy dzisiaj lekcje.",
+      "translation": {
+        "ru": "У нас сегодня нет уроков.",
+        "en": "We have no lessons today."
+      },
+      "reason": {
+        "ru": "После nie mamy: lekcji, а не lekcje.",
+        "en": "After nie mamy it is lekcji, not lekcje."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gn2-014",
+      "kind": "translate",
+      "accepted": [
+        "Apteka jest obok dworca.",
+        "Apteka obok dworca.",
+        "Obok dworca jest apteka.",
+        "Apteka jest koło dworca.",
+        "Koło dworca jest apteka.",
+        "Apteka koło dworca.",
+        "Apteka jest przy dworcu.",
+        "Apteka znajduje się obok dworca."
+      ],
+      "hint": "apteka, obok, dworzec",
+      "translation": {
+        "ru": "Аптека рядом с вокзалом.",
+        "en": "The pharmacy is next to the station."
+      },
+      "reason": {
+        "ru": "По-русски «рядом с чем», а obok просит «чего»: dworca.",
+        "en": "Obok asks for this form: dworca."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

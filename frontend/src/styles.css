@@ -324,6 +324,111 @@ main {
   opacity: 0.6;
 }
 
+/* Whole sentences: words to put together, a mistake to find, a translation to write. */
+.sentence-task {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(46px, 11vw, 92px);
+  line-height: 0.98;
+  letter-spacing: -0.01em;
+  color: var(--pink);
+}
+
+h1.translation {
+  font-weight: inherit;
+}
+
+h1.sentence-task {
+  font-weight: 900;
+}
+
+.sentence-right {
+  margin-top: 12px;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(46px, 11vw, 92px);
+  line-height: 0.98;
+  color: var(--pink);
+}
+
+.sentence-given {
+  margin-top: 16px;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.sentence-given [data-wrong="true"] {
+  text-decoration: line-through;
+}
+
+.sentence-work {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+}
+
+.sentence-work .typed {
+  width: 100%;
+}
+
+.sentence-work .primary:disabled {
+  opacity: 0.6;
+}
+
+.built,
+.tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* The place for the sentence is there before the first word, so nothing jumps. */
+.built {
+  align-content: flex-start;
+  min-height: 116px;
+  padding: 8px 0;
+  border-bottom: 3px solid var(--mint);
+}
+
+.tile {
+  min-height: 48px;
+  padding: 2px 16px 6px;
+  border: 3px solid var(--pink);
+  background: transparent;
+  font-size: 22px;
+  font-weight: 700;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.built .tile,
+.tile[aria-pressed="true"] {
+  background: var(--pink);
+  color: var(--green);
+}
+
+/* The word has moved up. Its place stays, so the others do not move under the finger. */
+.tile:disabled {
+  opacity: 0.25;
+}
+
+.hint {
+  width: 100%;
+  font-size: 19px;
+  line-height: 26px;
+}
+
+.hint span {
+  font-weight: 700;
+  color: var(--pink);
+}
+
 .endings-words .ending {
   height: 52px;
   padding-bottom: 4px;
@@ -2210,6 +2315,7 @@ main[data-from="left"] > :is(.map, .home) {
 .compare button:active,
 .story-options button:active:not(:disabled),
 .primary:active,
+.tile:active:not(:disabled),
 .secondary:active {
   transform: scale(0.96);
 }
@@ -2518,6 +2624,10 @@ main[data-from="left"] > :is(.map, .home) {
     background: rgb(255 176 208 / 0.14);
   }
 
+  .tiles .tile:hover:not(:disabled, [aria-pressed="true"]) {
+    background: rgb(255 176 208 / 0.14);
+  }
+
   .story-options button:hover:not(:disabled),
   .compare :is(.compare-words, .compare-topics) button:not([aria-pressed="true"]):hover {
     border-color: var(--pink);
@@ -2642,6 +2752,7 @@ main[data-from="left"] > :is(.map, .home) {
   .ending:active:not(:disabled),
   .ending:hover:not(:disabled),
   .primary:active,
+  .tile:active,
   .secondary:active,
   .start-answer:active,
   .exam-session:active,

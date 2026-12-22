@@ -160,7 +160,7 @@ are not shown.
 | Word topics | 4: drinks, food, colours, family; about 12 words in each part |
 | Rule pages | 1 per case or verb topic, 11 in total |
 | Word lists | 1 per word topic, 4 in total |
-| Exercises | 10 per topic, 150 in total |
+| Exercises | 10 choices per topic, and 4 whole sentences in every grammar topic |
 | First steps (A0) | 1: letters, sounds, greetings |
 | Listening texts | 3 |
 | Reading texts | 3 |
@@ -210,6 +210,22 @@ A story is a list of steps: a line of the story or of a person, or an answer of 
 is an ending to press or a word to type. After it the right phrase stays in the conversation, with a
 short reason, and the story goes on: a mistake never stops it and is not repeated later. The place is
 saved after every step. The user is never "he" or "she" in the text.
+
+### Whole sentences
+
+Choosing an ending is easier than speaking. So every grammar topic goes from easy to hard: ten
+choices, then four sentences.
+
+| Kind | What the user does |
+| --- | --- |
+| `order`, two | Puts mixed words together. One or two of them may be wrong forms of the same word |
+| `correct` | Finds the one wrong word in a sentence and writes the right one |
+| `translate` | Writes the whole sentence. The words to use are given in their dictionary form |
+
+- Word order in Polish is free, so a sentence has a list of accepted answers. Capital letters,
+  commas and full stops do not matter.
+- An answer that is right but missing from the list is a mistake in the content, not of the user.
+- Word topics have no such sentences: there a word that comes back is typed.
 
 ### Word topics
 

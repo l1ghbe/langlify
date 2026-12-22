@@ -27,11 +27,17 @@ export interface Exercise {
   /** The code and the name of its topic. */
   skill: string;
   topic: string;
-  /** What is chosen: the ending of a word, or the word itself. */
-  kind: "ending" | "word";
+  /** What is chosen, the ending of a word or the word itself, or what is done with a sentence. */
+  kind: "ending" | "word" | "order" | "correct" | "translate";
   before: string;
   after: string;
   options: string[];
+  /** order: the words, mixed. */
+  tiles: string[];
+  /** correct: the sentence with one wrong word. */
+  wrong: string | null;
+  /** translate: the words to use. */
+  hint: string | null;
   translation: string;
   state: "new" | "due" | "waiting" | "done";
   /** What its topic has to read. */

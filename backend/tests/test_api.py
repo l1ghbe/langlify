@@ -31,6 +31,9 @@ def test_solution_is_not_sent_before_the_answer(client: TestClient) -> None:
         "before",
         "after",
         "options",
+        "tiles",
+        "wrong",
+        "hint",
         "translation",
         "state",
         "page",
@@ -130,7 +133,7 @@ def test_home_shows_all_sections_and_progress(client: TestClient, clock: Clock) 
     home = client.get("/api/home").json()
     topics = {topic["code"]: topic for topic in home["sections"][0]["topics"]}
     accusative = topics["pl.case.accusative"]
-    assert (accusative["answered"], accusative["total"], accusative["due"]) == (1, 10, 0)
+    assert (accusative["answered"], accusative["total"], accusative["due"]) == (1, 14, 0)
     # The topic left in the middle is offered before a new one.
     assert home["next_topic"]["name"] == "biernik"
     assert home["next_topic"]["is_started"]
@@ -219,3 +222,27 @@ def test_a_whole_word_in_a_verb_topic_still_has_a_rule(client: TestClient) -> No
     drinks = client.get("/api/skills/pl.words.drinks").json()["exercises"][0]
     assert (aspect["kind"], aspect["page"]) == ("word", "rule")
     assert (drinks["kind"], drinks["page"]) == ("word", "words")
+
+
+def test_a_whole_sentence_is_the_answer(client: TestClient) -> None:
+    items = client.get("/api/skills/pl.case.genitive").json()["exercises"][10:]
+    assert [item["kind"] for item in items] == ["order", "order", "correct", "translate"]
+    order, _, correct, translate = items
+    assert "czasu" in order["tiles"] and "czas" in order["tiles"]
+    assert correct["wrong"] == "Idę do lekarz."
+    assert translate["hint"]
+    # Nothing that is sent before the answer gives it away.
+    assert "lekarza" not in str(correct) and "mojej" not in str(translate)
+
+    def answer(item: dict[str, object], text: str) -> dict[str, object]:
+        response = client.post(f"/api/exercises/{item['id']}/attempts", json={"answer": text})
+        assert response.status_code == 201
+        result: dict[str, object] = response.json()
+        return result
+
+    # Another order, no capital letter and no full stop.
+    right = answer(order, "dzisiaj nie mam czasu")
+    assert (right["verdict"], right["solution"]) == ("correct", "Nie mam dzisiaj czasu.")
+    assert answer(order, "nie mam dzisiaj czas")["verdict"] == "wrong"
+    assert answer(correct, "Idę do lekarza.")["verdict"] == "correct"
+    assert answer(translate, "To samochod mojej siostry")["verdict"] == "missing_marks"

@@ -8,6 +8,7 @@ import { EndingExercise } from "./EndingExercise";
 import { Notice } from "./Notice";
 import { RuleDialog } from "./RuleDialog";
 import { RulePage } from "./RulePage";
+import { SentenceExercise } from "./SentenceExercise";
 import { Skeleton } from "./Skeleton";
 
 /** Mistakes that are due come first, then the phrases not seen yet. */
@@ -126,6 +127,14 @@ export function Practice({ skillCode }: Props) {
     setStarted({ queue: nextQueue, index: index + 1, exercises: atStart });
   };
 
+  const key = `${current.id}-${index}`;
+  const shared = {
+    exercise: current,
+    isLast: index + 1 === queue.length,
+    onNext: next,
+    onOpenRule: () => setOpenRule(current.skill),
+  };
+
   return (
     <>
       <div className="topic">
@@ -142,17 +151,19 @@ export function Practice({ skillCode }: Props) {
           {plural("left", queue.length - index)}
         </span>
       </div>
-      <EndingExercise
-        key={`${current.id}-${index}`}
-        exercise={current}
-        // A word is chosen the first time. When it comes back, it has to be remembered.
-        isTyped={
-          current.kind === "word" && (current.state !== "new" || queue.indexOf(current.id) < index)
-        }
-        isLast={index + 1 === queue.length}
-        onNext={next}
-        onOpenRule={() => setOpenRule(current.skill)}
-      />
+      {current.kind === "ending" || current.kind === "word" ? (
+        <EndingExercise
+          {...shared}
+          key={key}
+          // A word is chosen the first time. When it comes back, it has to be remembered.
+          isTyped={
+            current.kind === "word" &&
+            (current.state !== "new" || queue.indexOf(current.id) < index)
+          }
+        />
+      ) : (
+        <SentenceExercise {...shared} key={key} />
+      )}
       {ruleDialog}
     </>
   );

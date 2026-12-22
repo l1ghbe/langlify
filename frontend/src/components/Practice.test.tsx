@@ -46,6 +46,9 @@ const exercise = (id: string, state: Exercise["state"]): Exercise => ({
   before: "Poproszę kaw",
   after: ".",
   options: ["a", "ę"],
+  tiles: [],
+  wrong: null,
+  hint: null,
   translation: "Кофе, пожалуйста.",
 });
 
@@ -292,4 +295,45 @@ test("a word that comes back is typed, and the options are one press away", asyn
   // Both were wrong. This time each has to be remembered.
   await press("Показать варианты");
   expect(screen.getByRole("button", { name: "kawę" })).toBeTruthy();
+});
+
+test("a sentence is put together, corrected and translated", async () => {
+  vi.spyOn(api, "skill").mockResolvedValue(
+    skill(
+      { ...exercise("1", "due"), kind: "order", tiles: ["kawa", "piję", "kawę"] },
+      { ...exercise("2", "due"), kind: "correct", wrong: "Piję kawa." },
+      { ...exercise("3", "due"), kind: "translate", hint: "pić, kawa" },
+    ),
+  );
+  const answer = vi.spyOn(api, "answer").mockImplementation(async (_id, text) => ({
+    verdict: /piję kawę/i.test(text) ? "correct" : "wrong",
+    accepted: "Piję kawę.",
+    solution: "Piję kawę.",
+    reason: "Пью что?",
+    returns_in_days: null,
+  }));
+  renderPractice();
+  await screen.findByText(/Собери фразу/);
+  await press("kawa");
+  await press("piję");
+  expect((screen.getByRole("button", { name: "kawa" }) as HTMLButtonElement).disabled).toBe(true);
+  await press("Убрать: kawa");
+  await press("kawę");
+  await press("Проверить");
+  expect(await screen.findByText("Piję kawę.")).toBeTruthy();
+  expect(answer).toHaveBeenLastCalledWith("1", "piję kawę");
+  await press("Дальше");
+
+  await press("kawa.");
+  await userEvent.type(screen.getByLabelText("Как правильно?"), "kawą{Enter}");
+  expect(await screen.findByText("Правильно вот так")).toBeTruthy();
+  expect(screen.getByText("Piję kawą")).toBeTruthy();
+  await press("Дальше");
+
+  expect(screen.getByText("pić, kawa")).toBeTruthy();
+  await userEvent.type(screen.getByLabelText("Перевод"), "Piję kawę{Enter}");
+  expect(answer).toHaveBeenLastCalledWith("3", "Piję kawę");
+  await press("Дальше");
+  // The mistake is back.
+  expect(screen.getByText(/одна ошибка/)).toBeTruthy();
 });

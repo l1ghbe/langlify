@@ -1,8 +1,9 @@
 import { useMutation } from "@tanstack/react-query";
-import { type CSSProperties, type FormEvent, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { type CSSProperties, type FormEvent, useLayoutEffect, useRef, useState } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { useTargetLanguage } from "../targetLanguage";
+import { Feedback, NextActions } from "./Answered";
 
 interface Props {
   exercise: Exercise;
@@ -14,9 +15,8 @@ interface Props {
 }
 
 export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOpenRule }: Props) {
-  const { t, plural } = useI18n();
+  const { t } = useI18n();
   const language = useTargetLanguage();
-  const nextButton = useRef<HTMLButtonElement>(null);
   const slot = useRef<HTMLSpanElement>(null);
   const endings = useRef<HTMLDivElement>(null);
   const [typed, setTyped] = useState("");
@@ -27,10 +27,6 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
   const isWord = exercise.kind === "word";
   const isCorrect = result?.verdict === "correct";
   const shown = result?.accepted;
-
-  useEffect(() => {
-    if (result) nextButton.current?.focus();
-  }, [result]);
 
   const send = (event: FormEvent) => {
     event.preventDefault();
@@ -85,24 +81,12 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
       </div>
 
       <div className="answer-side">
-        <div className="feedback" aria-live="polite">
-          {result ? (
-            <>
-              <h2 className={isCorrect ? "pop" : undefined}>{isCorrect
-                  ? t("correct")
-                  : result.verdict === "missing_marks"
-                    ? t("missingMarks")
-                    : t(isWord ? "wrongWord" : "wrong")}</h2>
-              <p>{result.reason}</p>
-              {!isCorrect && <p className="returns">{t("repeatsToday")}</p>}
-              {result.returns_in_days !== null && (
-                <p className="returns">{plural("comesBack", result.returns_in_days)}</p>
-              )}
-            </>
-          ) : (
-            <p>{attempt.isError ? t("saveFailed") : t(isChoosing ? (isWord ? "chooseWord" : "chooseEnding") : "typeWord")}</p>
-          )}
-        </div>
+        <Feedback
+          result={result}
+          isError={attempt.isError}
+          task={t(isChoosing ? (isWord ? "chooseWord" : "chooseEnding") : "typeWord")}
+          wrong={t(isWord ? "wrongWord" : "wrong")}
+        />
 
         {!isChoosing && (
           <form className="typed" onSubmit={send}>
@@ -150,21 +134,13 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
           ))}
         </div>}
 
-        {/* The rule opens only after the answer: before it, the exercise stays an exercise. */}
-        <div className={result ? "actions" : "actions hidden"}>
-          <button type="button" className="secondary" disabled={!result} onClick={onOpenRule}>
-            {t(exercise.page)}
-          </button>
-          <button
-            ref={nextButton}
-            type="button"
-            className="primary"
-            disabled={!result}
-            onClick={() => onNext(isCorrect)}
-          >
-            {isLast && isCorrect ? t("finish") : t("next")}
-          </button>
-        </div>
+        <NextActions
+          exercise={exercise}
+          result={result}
+          isLast={isLast}
+          onNext={onNext}
+          onOpenRule={onOpenRule}
+        />
       </div>
     </section>
   );

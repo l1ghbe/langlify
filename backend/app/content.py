@@ -2,10 +2,11 @@
 
 import re
 from datetime import date
+from hashlib import sha256
 from pathlib import Path
-from typing import Annotated, Literal, NamedTuple, Self
+from typing import Annotated, Any, Literal, NamedTuple, Self
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, TypeAdapter, model_validator
 from sqlalchemy import delete, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
@@ -13,7 +14,7 @@ from sqlalchemy.orm import Session
 from app.config import get_settings
 from app.db.models import Exam, Exercise, Level, Rule, Section, Skill, Story, Topic
 from app.db.session import get_engine
-from app.domain.answers import check_answer
+from app.domain.answers import Verdict, check_answer, check_sentence, words_of
 
 BaseLanguage = Literal["ru", "en"]
 Check = Literal["dictionary", "sources", "second_reading"]
@@ -71,10 +72,96 @@ class ChoiceExercise(StrictModel):
         return f"{self.before}{self.accepted[0]}{self.after}"
 
 
+class SentenceExercise(StrictModel):
+    """The whole sentence is the answer. Harder than a choice, so these come last in a topic.
+
+    order: put the words together; correct: find the wrong word and replace it; translate.
+    """
+
+    id: str
+    kind: Literal["order", "correct", "translate"]
+    # The first one is shown. The others are different orders or words that are right as well.
+    accepted: list[str] = Field(min_length=1)
+    # order: words that do not belong to the sentence.
+    extra: list[str] = []
+    # correct: the sentence with one wrong word.
+    wrong: str | None = None
+    # translate: the words to use, in the form that a dictionary has.
+    hint: str | None = None
+    translation: LocalizedText
+    reason: LocalizedText
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def task_makes_sense(self) -> Self:
+        if (self.wrong is not None) != (self.kind == "correct"):
+            raise ValueError(f"{self.id}: only a sentence to correct has a wrong word")
+        if (self.hint is not None) != (self.kind == "translate"):
+            raise ValueError(f"{self.id}: only a translation has a hint")
+        if self.wrong is not None:
+            if self.check(self.wrong) is not Verdict.WRONG:
+                raise ValueError(f"{self.id}: the wrong sentence is right")
+            pairs = zip(self.wrong.split(), self.accepted[0].split(), strict=True)
+            if sum(shown != right for shown, right in pairs) != 1:
+                raise ValueError(f"{self.id}: exactly one word has to be wrong")
+        if self.kind == "order":
+            tiles = [word.lower() for word in self.tiles]
+            for sentence in self.accepted:
+                if not {word.lower() for word in words_of(sentence)} <= set(tiles):
+                    raise ValueError(f"{self.id}: no words for {sentence!r}")
+        elif self.extra:
+            raise ValueError(f"{self.id}: only words to order can have extra ones")
+        return self
+
+    def check(self, answer: str) -> Verdict:
+        verdict = check_sentence(answer, self.accepted)
+        # A tile is picked, not typed: "kawa" there is another form, not a forgotten mark.
+        is_other_tile = self.kind == "order" and verdict is Verdict.MISSING_MARKS
+        return Verdict.WRONG if is_other_tile else verdict
+
+    @property
+    def tiles(self) -> list[str]:
+        """The words in an order that is always the same and tells nothing."""
+        if self.kind != "order":
+            return []
+        first, *rest = words_of(self.accepted[0])
+        # A capital letter would show where the sentence starts.
+        words = [first.lower(), *rest, *self.extra]
+        right = {tuple(word.lower() for word in words_of(text)) for text in self.accepted}
+        for attempt in range(100):
+            keys = [sha256(f"{self.id}:{attempt}:{i}".encode()).digest() for i in range(len(words))]
+            mixed = [word for _, word in sorted(zip(keys, words, strict=True))]
+            shown = [word.lower() for word in mixed]
+            if not any(tuple(shown[: len(text)]) == text for text in right):
+                return mixed
+        raise ValueError(f"{self.id}: these words cannot be mixed")
+
+    @property
+    def solution(self) -> str:
+        return self.accepted[0]
+
+
+AnyExercise = Annotated[ChoiceExercise | SentenceExercise, Field(discriminator="kind")]
+_any_exercise: TypeAdapter[ChoiceExercise | SentenceExercise] = TypeAdapter(AnyExercise)
+
+
+def read_exercise(payload: dict[str, Any]) -> ChoiceExercise | SentenceExercise:
+    return _any_exercise.validate_python(payload)
+
+
 class SkillFile(StrictModel):
     skill: str
     sources: list[str]
-    exercises: list[ChoiceExercise] = Field(min_length=1)
+    exercises: list[AnyExercise] = Field(min_length=1)
+
+    @property
+    def choices(self) -> list[ChoiceExercise]:
+        return [item for item in self.exercises if isinstance(item, ChoiceExercise)]
+
+    @property
+    def sentences(self) -> list[SentenceExercise]:
+        return [item for item in self.exercises if isinstance(item, SentenceExercise)]
 
 
 # The part that changes is in brackets, wherever it is: "Piję kaw[ę].", "[Będę] czytać."

@@ -111,10 +111,17 @@ class ExerciseOut(BaseModel):
     id: str
     skill: str
     topic: str
-    kind: Literal["ending", "word"]
-    before: str
-    after: str
-    options: list[str]
+    kind: Literal["ending", "word", "order", "correct", "translate"]
+    # ending, word: the phrase around the gap, and what to choose from.
+    before: str = ""
+    after: str = ""
+    options: list[str] = []
+    # order: the words, mixed.
+    tiles: list[str] = []
+    # correct: the sentence with one wrong word.
+    wrong: str | None = None
+    # translate: the words to use.
+    hint: str | None = None
     translation: str
     state: State
     # What its topic has to read: a rule or a list of words.
