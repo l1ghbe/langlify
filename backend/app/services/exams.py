@@ -4,7 +4,7 @@ from datetime import date
 
 from sqlalchemy.orm import Session
 
-from app.content import ExamPage
+from app.content import ExamPage, ExamPart, ExamPractice, ExamTask
 from app.db.models import Exam, User
 from app.services.practice import NotFoundError
 
@@ -34,3 +34,20 @@ def set_goal(session: Session, user: User, code: str | None, day: date | None) -
             raise WrongGoalError("The exam does not take place on this day")
     user.exam = code
     user.exam_date = day
+
+
+def read_practice(
+    session: Session, user: User, code: str, part_code: str
+) -> tuple[ExamPart, ExamPractice]:
+    _, page = read_exam(session, user, code)
+    practice = next((item for item in page.practice if item.part == part_code), None)
+    if practice is None:
+        raise NotFoundError(part_code)
+    return next(part for part in page.parts if part.code == part_code), practice
+
+
+def find_task(practice: ExamPractice, task_id: str) -> ExamTask:
+    task = next((task for task in practice.tasks if task.id == task_id), None)
+    if task is None:
+        raise NotFoundError(task_id)
+    return task

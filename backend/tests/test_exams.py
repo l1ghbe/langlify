@@ -51,3 +51,29 @@ def test_the_date_belongs_to_its_exam(client: TestClient) -> None:
     # The same goal again keeps the date, no goal removes it.
     assert client.patch("/api/me", json={"exam": EXAM}).json()["exam_date"] == second
     assert client.patch("/api/me", json={"exam": None}).json()["exam_date"] is None
+
+
+def test_a_task_hides_its_answers_until_they_are_checked(client: TestClient) -> None:
+    url = f"/api/exams/{EXAM}/parts/reading"
+    task = client.get(url).json()["tasks"][0]
+    assert set(task["questions"][0]) == {"id", "text", "options"}
+
+    first = {question["id"]: question["options"][0] for question in task["questions"]}
+    result = client.post(f"{url}/tasks/{task['id']}/check", json={"answers": first}).json()
+    assert [item["is_right"] for item in result] == [False, True, False, True]
+    assert all(item["why"] and item["answer"] for item in result)
+
+    right = {item["id"]: item["answer"] for item in result}
+    result = client.post(f"{url}/tasks/{task['id']}/check", json={"answers": right}).json()
+    assert all(item["is_right"] for item in result)
+
+
+def test_a_task_needs_all_answers_and_a_known_part(client: TestClient) -> None:
+    url = f"/api/exams/{EXAM}/parts"
+    assert client.get(f"{url}/speaking").status_code == 404
+    assert client.post(f"{url}/reading/tasks/nope/check", json={"answers": {}}).status_code == 404
+    assert client.post(f"{url}/reading/tasks/letter/check", json={"answers": {}}).status_code == 422
+    parts = client.get(f"/api/exams/{EXAM}").json()["parts"]
+    practised = [part["code"] for part in parts if part["has_practice"]]
+    assert practised == ["listening", "reading"]
+    assert sorted(client.get("/api/home").json()["exams"][0]["practice"]) == practised
