@@ -24,6 +24,7 @@ Section 10 says how each of them can be added later.
 2. Play three A1 stories. Answers are given by tapping or typing.
 3. Explore the cases screen: one word, seven jobs, the ending changes in place.
 4. Practise endings and get a one-sentence reason after every answer.
+   Read the rule of the topic before practice, or open it after a mistake.
 5. Come back to their own mistakes when they are due.
 6. Prepare for B1 (section 3) and see which skills are weak.
 7. Restart the containers and find all progress still there.
@@ -49,6 +50,7 @@ grammar and reading.
 | --- | --- |
 | A1 stories | 3 |
 | Grammar topics | 6: accusative, genitive, instrumental, locative, past tense, verb aspect |
+| Rule pages | 1 per topic, 6 in total |
 | Exercises | 10 per topic, 60 in total |
 | Reading texts | 3 |
 | Writing prompts with samples | 3 |
@@ -57,11 +59,33 @@ grammar and reading.
 
 All content is original. Official exam texts are not copied into the repository.
 
+### Rule pages
+
+A rule page answers "when do I need this, and what do I change?" for someone who starts from zero.
+Every page has the same parts, in this order:
+
+1. **The idea:** one or two plain sentences and one example, without grammar terms.
+2. **When:** the situations that need it, each with an example.
+3. **Signal words:** the most frequent verbs and prepositions that require it, each with an example.
+   If a preposition also works with another case, the page shows the difference:
+   `czekam na mamę`, but `na stole`.
+4. **Endings:** a table by gender, singular and plural, with one model word in each row.
+   Changes inside the word (`książka → książce`) are shown next to the ending.
+5. **Exceptions and traps:** only the frequent ones.
+
+For the past tense and verb aspect, parts 3 and 4 show the words and forms that matter there.
+A page does not try to list every word: it gives models and the most frequent words.
+
+The page opens from the topic before practice, and from the feedback after a mistake. Opening it
+during practice does not lose the current phrase, and it is not available before the answer, so
+that the exercise stays an exercise. Rules follow the same language principle as reasons: written
+separately for Russian and English.
+
 ### Checking the Polish without a native speaker
 
-No fluent reviewer is available yet, so every item goes through three checks:
+No fluent reviewer is available yet, so every item, rule pages included, goes through three checks:
 
-1. **Dictionary:** inflected forms used as answers are looked up in a Polish morphological
+1. **Dictionary:** inflected forms used as answers or shown in rule tables are looked up in a Polish morphological
    dictionary (Morfeusz) by a developer script. It is not part of the running app.
 2. **Sources:** each grammar topic lists the reference pages its rule was checked against.
 3. **Second reading:** every sentence is re-read separately from writing it, looking for unnatural
@@ -102,7 +126,7 @@ backend/
   tests/
 frontend/
   src/
-content/pl/      stories, exercises, texts (JSON, validated on load)
+content/pl/      stories, rules, exercises, texts (JSON, validated on load)
 docs/python/     short explanations of the backend, in Russian
 compose.yaml
 ```
@@ -116,6 +140,7 @@ compose.yaml
 | `users` | id, display_name, ui_language, base_language, exam_date | One local user in the MVP |
 | `skills` | id, language, level, code, title | For example `pl.case.accusative` |
 | `exercises` | id, skill_id, kind, payload (JSONB), content_version, checks, human_reviewed | Loaded from `content/` |
+| `rules` | skill_id, payload (JSONB), content_version, checks, human_reviewed | One page per topic, loaded from `content/` |
 | `attempts` | id, user_id, exercise_id, answer, verdict, created_at | Append-only history |
 | `review_cards` | user_id, exercise_id, stage, due_at, learned_at | What comes back, and when |
 | `story_progress` | user_id, story_id, step, completed_at | Where the user stopped |
@@ -153,6 +178,7 @@ An attempt and its review card are saved in one transaction.
 | `GET /api/stories/{id}` | A story and the saved step |
 | `PUT /api/stories/{id}/progress` | Save the step |
 | `GET /api/skills/{code}` | A skill and its exercises, without the answers |
+| `GET /api/skills/{code}/rule` | The rule page of a topic |
 | `POST /api/exercises/{id}/attempts` | Check an answer and save it |
 | `GET /api/reviews/due` | Cards that are due now |
 | `POST /api/tests` | Start the mini test |
@@ -194,7 +220,8 @@ Three settings are kept apart, because they answer different questions:
 - Domain rules: unit tests, including Polish letters and dates.
 - API: integration tests against a real PostgreSQL.
 - Content: a test validates every file, and fails if an exercise has no accepted answer, or has no
-  reason or translation in Russian or English.
+  reason or translation in Russian or English. It also fails if a topic has no rule page, or if a
+  part of the page is missing in one of the languages.
 - Locales: a test fails if a key exists in one language file and is missing in the other.
 - Interface: one Playwright path from a wrong answer to its return in reviews.
 
@@ -202,6 +229,7 @@ The MVP is done when Ivan can:
 
 - [ ] start it with one command;
 - [ ] finish three stories;
+- [ ] read the rule of each grammar topic and open it again after a mistake;
 - [ ] practise all six grammar topics and take the mini test;
 - [ ] see a mistake come back (a development setting can move the clock);
 - [ ] restart the containers and keep the progress;
@@ -212,6 +240,7 @@ The MVP is done when Ivan can:
 
 | Step | What it adds | Why the MVP does not block it |
 | --- | --- | --- |
+| Dative and vocative | A rule page and exercises for each; in the MVP they are only on the cases screen | A topic is data, not code |
 | Sign-in | Google OIDC with PKCE, server sessions, HttpOnly cookies, CSRF, CSP | Data already belongs to a user |
 | AI | Free text feedback, open dialogue, retrieval, evals | Services call checking through one interface |
 | Voice | Listening tasks, spoken answers | An exercise `kind` can be added |
@@ -224,7 +253,8 @@ Sign-in must be finished before the app is available to anyone else.
 ## 11. Order of work
 
 1. Repository, containers, CI, database, two languages, one exercise working end to end.
-2. All grammar topics, reasons, returning mistakes.
+2. All grammar topics, rule pages, reasons, returning mistakes. The accusative comes first, as the
+   model: its rule page and ten exercises. The other topics follow after the owner's review.
 3. Stories, the cases screen and the "today" screen.
 4. Reading, writing, speaking cards, the mini test.
 5. Phone and desktop polish, full run-through, fixes.
