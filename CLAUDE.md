@@ -34,6 +34,9 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
 - `api/` holds no business rules. `services/` holds use cases.
 - An attempt and its review card are saved in one transaction.
 - The solution is never sent to the browser before an answer.
+- The code knows nothing about a particular language: sections, topics and rules come from
+  `content/<language>/` (SPEC, "Many languages, one app"). No `if language == "pl"` in screens or
+  services.
 - The product name lives only in `backend/app/config.py` (and in the titles of README, SPEC and
   this file). Folders, tables and containers keep neutral names, because the name may change.
 - Schema changes go through Alembic migrations.
