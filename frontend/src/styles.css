@@ -289,6 +289,41 @@ main {
   gap: 8px;
 }
 
+/* A word that comes back is typed. */
+.typed {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.typed input {
+  flex: 1 1 100%;
+  min-width: 0;
+  min-height: 64px;
+  padding: 6px 16px 10px;
+  border: 3px solid var(--pink);
+  border-radius: 0;
+  background: white;
+  color: var(--green);
+  font: inherit;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.typed input:disabled {
+  opacity: 1;
+}
+
+.typed input[data-wrong="true"] {
+  background: transparent;
+  color: white;
+  text-decoration: line-through;
+}
+
+.typed .primary:disabled {
+  opacity: 0.6;
+}
+
 .endings-words .ending {
   height: 52px;
   padding-bottom: 4px;
