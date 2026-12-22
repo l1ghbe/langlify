@@ -28,6 +28,8 @@ export function Tabs({ tabs, current }: { tabs: Tab[]; current: string }) {
     // The width changes with the window, and once more when the font has loaded.
     if (typeof ResizeObserver === "undefined") return;
     const observer = new ResizeObserver(measure);
+    // The row as well: its padding moves the tabs without changing their size.
+    observer.observe(nav);
     for (const tab of nav.querySelectorAll("a")) observer.observe(tab);
     return () => observer.disconnect();
   }, [current, titles]);

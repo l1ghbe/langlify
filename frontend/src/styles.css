@@ -444,6 +444,21 @@ a.primary {
   list-style: none;
 }
 
+.start-exam {
+  margin-top: 28px;
+}
+
+.start-exam h2 {
+  margin-bottom: 12px;
+  font-size: 22px;
+  line-height: 28px;
+  color: var(--pink);
+}
+
+.goal strong {
+  color: var(--pink);
+}
+
 .start-answer {
   display: grid;
   grid-template-columns: 64px 1fr;
@@ -1072,6 +1087,17 @@ html:has(.rule-dialog[open]) {
   .start-answers {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
+  }
+
+  .start-exam {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 24px;
+  }
+
+  .start-exam h2 {
+    margin: 0;
   }
 
   .level-about,

@@ -10,7 +10,7 @@ from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from app.config import get_settings
-from app.db.models import Exercise, Level, Rule, Section, Skill, Topic, User
+from app.db.models import Exam, Exercise, Level, Rule, Section, Skill, Topic, User
 from app.db.session import get_engine
 
 BaseLanguage = Literal["ru", "en"]
@@ -220,6 +220,15 @@ class CourseLevel(StrictModel):
     parts: list[str] = Field(min_length=1)
 
 
+class CourseExam(StrictModel):
+    """A goal, not a level: somebody can prepare for it from any level below."""
+
+    code: str
+    level: str
+    title: LocalizedText
+    start: LocalizedText
+
+
 class CourseSection(StrictModel):
     code: str
     title: LocalizedText
@@ -232,6 +241,7 @@ class Course(StrictModel):
 
     language: str
     levels: list[CourseLevel] = Field(min_length=1)
+    exams: list[CourseExam] = []
     sections: list[CourseSection] = Field(min_length=1)
 
     @property
@@ -250,6 +260,8 @@ class Course(StrictModel):
             different = sorted(set(in_topics) ^ set(in_levels))
             raise ValueError(f"levels and topics must have the same parts: {different}")
         order = [level.code for level in self.levels]
+        if unknown := {exam.level for exam in self.exams} - set(order):
+            raise ValueError(f"an exam has an unknown level: {sorted(unknown)}")
         for topic in self.topics:
             levels = [order.index(part.level) for part in topic.parts]
             if levels != sorted(levels):
@@ -303,6 +315,7 @@ def load_content(session: Session, content: Content) -> None:
     session.execute(delete(Topic))
     session.execute(delete(Section))
     session.execute(delete(Level))
+    session.execute(delete(Exam))
     for course in content.courses:
         _load_course(session, course)
     for file in content.skills:
@@ -334,6 +347,17 @@ def _load_course(session: Session, course: Course) -> None:
             start=level.start.model_dump(),
         )
         for position, level in enumerate(course.levels)
+    )
+    session.add_all(
+        Exam(
+            code=exam.code,
+            language=course.language,
+            position=position,
+            level=exam.level,
+            title=exam.title.model_dump(),
+            start=exam.start.model_dump(),
+        )
+        for position, exam in enumerate(course.exams)
     )
     session.add_all(
         Section(
@@ -385,6 +409,7 @@ def ensure_local_user(session: Session) -> None:
                 base_language="ru",
                 ui_language=None,
                 level=None,
+                exam=None,
             )
         )
 

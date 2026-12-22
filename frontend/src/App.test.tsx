@@ -41,6 +41,9 @@ const home: HomeData = {
     level("A1", ["pl.case.accusative", "pl.case.genitive"]),
     level("A2", ["pl.case.dative", "pl.case.genitive.a2"]),
   ],
+  exams: [
+    { code: "pl.exam.b1", level: "A2", title: "Экзамен B1", start: "Готовлюсь к экзамену B1" },
+  ],
   sections: [
     {
       code: "pl.cases",
@@ -63,6 +66,7 @@ const me = {
   base_language: "ru" as const,
   ui_language: "ru" as const,
   level: "A1",
+  exam: null as string | null,
 };
 
 beforeEach(() => {
@@ -172,10 +176,10 @@ test("a tab opens its section, and a topic with several parts shows them by leve
 test("the first visit asks where to start, and that level opens", async () => {
   vi.spyOn(api, "me").mockResolvedValue({ ...me, level: null });
   vi.spyOn(api, "home").mockResolvedValue({ ...home, next_topic: null });
-  const setLevel = vi.spyOn(api, "setLevel").mockResolvedValue({ ...me, level: "A2" });
+  const setStart = vi.spyOn(api, "setStart").mockResolvedValue({ ...me, level: "A2" });
   renderApp();
   await userEvent.click(await screen.findByRole("button", { name: /Начать с A2/ }));
-  expect(setLevel.mock.calls[0]?.[0]).toBe("A2");
+  expect(setStart.mock.calls[0]?.[0]).toEqual({ level: "A2", exam: null });
 
   const second = await screen.findByRole("button", { name: /Уровень A2/ });
   expect(second.getAttribute("aria-expanded")).toBe("true");
@@ -183,4 +187,15 @@ test("the first visit asks where to start, and that level opens", async () => {
   expect(first.getAttribute("aria-expanded")).toBe("false");
   await userEvent.click(first);
   expect(first.getAttribute("aria-expanded")).toBe("true");
+});
+
+test("an exam is a goal: it is chosen apart from the levels and shown above the roadmap", async () => {
+  const setStart = vi
+    .spyOn(api, "setStart")
+    .mockResolvedValue({ ...me, level: "A2", exam: "pl.exam.b1" });
+  renderApp();
+  await userEvent.click(await screen.findByRole("button", { name: "Сменить уровень или цель" }));
+  await userEvent.click(screen.getByRole("button", { name: "Готовлюсь к экзамену B1" }));
+  expect(setStart.mock.calls[0]?.[0]).toEqual({ level: "A2", exam: "pl.exam.b1" });
+  expect(await screen.findByText("Экзамен B1")).toBeTruthy();
 });

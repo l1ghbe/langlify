@@ -1,6 +1,6 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { api, type HomeData } from "./api/client";
+import { api, type HomeData, type Me, type Start } from "./api/client";
 import { Home } from "./components/Home";
 import { Notice } from "./components/Notice";
 import { Practice } from "./components/Practice";
@@ -21,15 +21,15 @@ const LANGUAGES: SelectOption<Language>[] = [
 interface ContentProps {
   home: HomeData;
   screen: Screen;
-  level: string | null;
-  onChooseLevel: (level: string) => void;
+  me: Me;
+  onStart: (start: Start) => void;
 }
 
-function Content({ home, screen, level, onChooseLevel }: ContentProps) {
+function Content({ home, screen, me, onStart }: ContentProps) {
   const { t } = useI18n();
   switch (screen.kind) {
     case "home":
-      return <Home home={home} level={level} onChooseLevel={onChooseLevel} />;
+      return <Home home={home} level={me.level} exam={me.exam} onStart={onStart} />;
     case "section":
       return <SectionScreen section={screen.section} />;
     case "topic":
@@ -76,8 +76,8 @@ export function App() {
     mutationFn: api.setLanguage,
     onSuccess: (updated) => queryClient.setQueryData(["me"], updated),
   });
-  const setLevel = useMutation({
-    mutationFn: api.setLevel,
+  const setStart = useMutation({
+    mutationFn: api.setStart,
     onSuccess: (updated) => {
       queryClient.setQueryData(["me"], updated);
       // The next topic follows the level.
@@ -165,8 +165,8 @@ export function App() {
               <Content
                 home={home.data}
                 screen={screen}
-                level={me.data.level}
-                onChooseLevel={(level) => setLevel.mutate(level)}
+                me={me.data}
+                onStart={(start) => setStart.mutate(start)}
               />
             ) : path === HOME ? (
               <HomeSkeleton />

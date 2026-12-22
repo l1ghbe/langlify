@@ -6,6 +6,8 @@ export interface Me {
   ui_language: Language;
   /** null: the user has not chosen where to start. */
   level: string | null;
+  /** The exam the user prepares for. */
+  exam: string | null;
 }
 
 export interface Exercise {
@@ -55,6 +57,21 @@ export interface Level {
   parts: string[];
 }
 
+/** A goal, not a level. */
+export interface Exam {
+  code: string;
+  level: string;
+  title: string;
+  /** The answer to "Where do you start?" */
+  start: string;
+}
+
+/** Where the user starts, and the exam if there is one. */
+export interface Start {
+  level: string;
+  exam: string | null;
+}
+
 export interface Section {
   code: string;
   title: string;
@@ -68,6 +85,7 @@ export interface HomeData {
   /** The code of a part. */
   next_topic: { code: string; name: string; is_started: boolean } | null;
   levels: Level[];
+  exams: Exam[];
   sections: Section[];
 }
 
@@ -159,7 +177,7 @@ export const api = {
   me: () => request<Me>("/me"),
   setLanguage: (language: Language) =>
     request<Me>("/me", "PATCH", { base_language: language, ui_language: null }),
-  setLevel: (level: string) => request<Me>("/me", "PATCH", { level }),
+  setStart: (start: Start) => request<Me>("/me", "PATCH", start),
   home: () => request<HomeData>("/home"),
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),

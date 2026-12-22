@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import type { HomeData, Level } from "../api/client";
+import type { HomeData, Level, Start } from "../api/client";
 import { useI18n } from "../i18n";
 import { partPath, type Place, placesByCode } from "../map";
 import { Link, TODAY } from "../router";
@@ -104,12 +104,13 @@ function RoadmapLevel({ level, steps, isOpen, onToggle }: LevelProps) {
 }
 
 interface StartProps {
-  levels: Level[];
+  home: HomeData;
   isFirst: boolean;
-  onChoose: (level: string) => void;
+  onStart: (start: Start) => void;
 }
 
-function Start({ levels, isFirst, onChoose }: StartProps) {
+/** A level says where the user is, an exam says where they are going. */
+function StartQuestion({ home, isFirst, onStart }: StartProps) {
   const { t } = useI18n();
   return (
     <section className="start" aria-labelledby="start-title">
@@ -118,15 +119,34 @@ function Start({ levels, isFirst, onChoose }: StartProps) {
       </h1>
       <p className="screen-about">{t("startAbout")}</p>
       <ul className="start-answers">
-        {levels.map((level) => (
+        {home.levels.map((level) => (
           <li key={level.code}>
-            <button type="button" className="start-answer" onClick={() => onChoose(level.code)}>
+            <button
+              type="button"
+              className="start-answer"
+              onClick={() => onStart({ level: level.code, exam: null })}
+            >
               <span className="start-level">{level.code}</span>
               {level.start}
             </button>
           </li>
         ))}
       </ul>
+      {home.exams.length > 0 && (
+        <div className="start-exam">
+          <h2>{t("startExam")}</h2>
+          {home.exams.map((exam) => (
+            <button
+              key={exam.code}
+              type="button"
+              className="primary"
+              onClick={() => onStart({ level: exam.level, exam: exam.code })}
+            >
+              {exam.start}
+            </button>
+          ))}
+        </div>
+      )}
     </section>
   );
 }
@@ -135,26 +155,29 @@ interface HomeProps {
   home: HomeData;
   /** null: the first visit. */
   level: string | null;
-  onChooseLevel: (level: string) => void;
+  exam: string | null;
+  onStart: (start: Start) => void;
 }
 
 /** What to do today, and the whole way from the first letters. */
-export function Home({ home, level, onChooseLevel }: HomeProps) {
+export function Home({ home, level, exam, onStart }: HomeProps) {
   const { t } = useI18n();
   const places = useMemo(() => placesByCode(home), [home]);
   const [isChoosing, setIsChoosing] = useState(false);
   // Only what the user has opened or closed. Everything else follows the chosen level.
   const [toggled, setToggled] = useState<Record<string, boolean>>({});
 
+  const goal = home.exams.find((item) => item.code === exam);
+
   if (level === null || isChoosing) {
     return (
-      <Start
-        levels={home.levels}
+      <StartQuestion
+        home={home}
         isFirst={level === null}
-        onChoose={(code) => {
+        onStart={(start) => {
           setIsChoosing(false);
           setToggled({});
-          onChooseLevel(code);
+          onStart(start);
         }}
       />
     );
@@ -165,7 +188,14 @@ export function Home({ home, level, onChooseLevel }: HomeProps) {
       <Today home={home} places={places} />
       <section aria-labelledby="roadmap">
         <div className="roadmap-head">
-          <h2 id="roadmap">{t("roadmap")}</h2>
+          <div>
+            <h2 id="roadmap">{t("roadmap")}</h2>
+            {goal && (
+              <p className="goal">
+                {t("goal")} <strong>{goal.title}</strong>
+              </p>
+            )}
+          </div>
           <button type="button" className="quiet" onClick={() => setIsChoosing(true)}>
             {t("changeLevel")}
           </button>
