@@ -47,6 +47,15 @@ class Exercise(Base):
     is_active: Mapped[bool] = mapped_column(default=True)
 
 
+class Rule(Base):
+    """The rule page of a topic: when it is needed and what changes."""
+
+    __tablename__ = "rules"
+
+    skill_code: Mapped[str] = mapped_column(ForeignKey("skills.code"), primary_key=True)
+    payload: Mapped[dict[str, Any]]
+
+
 class Attempt(Base):
     __tablename__ = "attempts"
     __table_args__ = (Index("ix_attempts_user_exercise", "user_id", "exercise_id"),)

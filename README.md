@@ -4,7 +4,7 @@ A web app for learning languages, starting with Polish. It explains grammar with
 at a time and brings your own mistakes back until they stick. Explanations are written separately
 for Russian and English speakers, not translated.
 
-> Work in progress. The first step works: five phrases on one topic, from the screen to the database.
+> Work in progress. One topic works, from the screen to the database: a rule page and ten phrases.
 > The full plan is in [SPEC.md](SPEC.md).
 
 ## Run it
@@ -38,7 +38,7 @@ backend/app/domain/     rules: checking answers, scheduling reviews
 backend/app/services/   use cases
 backend/app/api/        HTTP
 backend/app/db/         tables
-content/pl/             exercises, validated when they are loaded
+content/pl/             rules and exercises, validated when they are loaded
 frontend/src/           interface
 docs/python/            notes about the backend (in Russian)
 docs/ci-cd.md           the pipeline, step by step (in Russian)

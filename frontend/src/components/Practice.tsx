@@ -4,6 +4,8 @@ import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { EndingExercise } from "./EndingExercise";
 import { Notice } from "./Notice";
+import { RuleDialog } from "./RuleDialog";
+import { RulePage } from "./RulePage";
 import { Skeleton } from "./Skeleton";
 
 /** Mistakes that are due come first, then the phrases not seen yet. */
@@ -26,6 +28,12 @@ export function Practice({ skillCode }: { skillCode: string }) {
   // Only a mistake changes it: the phrase is added to the end, until it is answered correctly.
   const [started, setStarted] = useState<{ queue: string[]; index: number } | null>(null);
 
+  const [isIntroRead, setIsIntroRead] = useState(false);
+  const [isRuleOpen, setIsRuleOpen] = useState(false);
+  const ruleDialog = isRuleOpen && (
+    <RuleDialog skillCode={skillCode} onClose={() => setIsRuleOpen(false)} />
+  );
+
   if (skill.data && !started) setStarted({ queue: buildQueue(skill.data.exercises), index: 0 });
 
   if (skill.isPending || (skill.data && !started)) return <Skeleton />;
@@ -35,17 +43,39 @@ export function Practice({ skillCode }: { skillCode: string }) {
 
   const { exercises, title } = skill.data;
   const { queue, index } = started ?? { queue: [], index: 0 };
+
+  // The first visit to a topic starts with its rule.
+  if (!isIntroRead && exercises.every((exercise) => exercise.state === "new")) {
+    return (
+      <>
+        <RulePage skillCode={skillCode} />
+        <div className="rule-start">
+          <button type="button" className="primary" onClick={() => setIsIntroRead(true)}>
+            {t("startPractice")}
+          </button>
+        </div>
+      </>
+    );
+  }
+
   const current = exercises.find((exercise) => exercise.id === queue[index]);
 
   if (!current) {
     const waiting = exercises.filter((exercise) => exercise.state === "waiting").length;
     return (
-      <Notice
-        title={t("doneTitle")}
-        text={waiting ? plural("waiting", waiting) : t("doneClean")}
-        action={t("again")}
-        onAction={() => setStarted({ queue: exercises.map((exercise) => exercise.id), index: 0 })}
-      />
+      <>
+        <Notice
+          title={t("doneTitle")}
+          text={waiting ? plural("waiting", waiting) : t("doneClean")}
+          action={t("again")}
+          onAction={() => setStarted({ queue: exercises.map((exercise) => exercise.id), index: 0 })}
+        >
+          <button type="button" className="secondary" onClick={() => setIsRuleOpen(true)}>
+            {t("rule")}
+          </button>
+        </Notice>
+        {ruleDialog}
+      </>
     );
   }
 
@@ -71,7 +101,9 @@ export function Practice({ skillCode }: { skillCode: string }) {
         exercise={current}
         isLast={index + 1 === queue.length}
         onNext={next}
+        onOpenRule={() => setIsRuleOpen(true)}
       />
+      {ruleDialog}
     </>
   );
 }

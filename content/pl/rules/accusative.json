@@ -1,0 +1,423 @@
+{
+  "skill": "pl.case.accusative",
+  "name": "biernik",
+  "title": {
+    "ru": "Винительный падеж",
+    "en": "Accusative case"
+  },
+  "idea": {
+    "text": {
+      "ru": "Ты что-то пьёшь, видишь или ждёшь. Слово, на которое направлено действие, меняет окончание.",
+      "en": "You drink something, see someone or wait for someone. The word that the action lands on changes its ending."
+    },
+    "example": {
+      "pl": "Piję kaw[ę].",
+      "translation": {
+        "ru": "Я пью кофе.",
+        "en": "I am drinking coffee."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "С предметом или человеком что-то делают: вижу кого? пью что?",
+        "en": "Something is done to a thing or a person. Ask “whom?” or “what?” after the verb."
+      },
+      "example": {
+        "pl": "Widzę brat[a].",
+        "translation": {
+          "ru": "Я вижу брата.",
+          "en": "I can see my brother."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ты о чём-то просишь или кого-то ждёшь. После «proszę» и «czekam» стоит маленькое слово: o или na.",
+        "en": "You ask for something or wait for someone. Polish adds a small word here: o after “proszę”, na after “czekam”."
+      },
+      "example": {
+        "pl": "Proszę o kaw[ę].",
+        "translation": {
+          "ru": "Кофе, пожалуйста. (Буквально: прошу о кофе.)",
+          "en": "A coffee, please. (Word for word: I ask for coffee.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Движение куда-то или через что-то: куда? через что?",
+        "en": "Movement to a place or across it."
+      },
+      "example": {
+        "pl": "Idę na poczt[ę].",
+        "translation": {
+          "ru": "Я иду на почту.",
+          "en": "I am going to the post office."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "День недели, когда что-то происходит.",
+        "en": "The day of the week when something happens."
+      },
+      "example": {
+        "pl": "W środ[ę] pracuję.",
+        "translation": {
+          "ru": "В среду я работаю.",
+          "en": "I work on Wednesday."
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "word": "mieć",
+      "kind": "verb",
+      "meaning": {
+        "ru": "иметь: по-русски «у меня есть»",
+        "en": "to have"
+      },
+      "example": {
+        "pl": "Mam siostr[ę].",
+        "translation": {
+          "ru": "У меня есть сестра.",
+          "en": "I have a sister."
+        }
+      }
+    },
+    {
+      "word": "lubić",
+      "kind": "verb",
+      "meaning": {
+        "ru": "любить, нравиться",
+        "en": "to like"
+      },
+      "example": {
+        "pl": "Lubię herbat[ę].",
+        "translation": {
+          "ru": "Я люблю чай.",
+          "en": "I like tea."
+        }
+      }
+    },
+    {
+      "word": "pić, jeść",
+      "kind": "verb",
+      "meaning": {
+        "ru": "пить, есть",
+        "en": "to drink, to eat"
+      },
+      "example": {
+        "pl": "Jem zup[ę].",
+        "translation": {
+          "ru": "Я ем суп.",
+          "en": "I am eating soup."
+        }
+      }
+    },
+    {
+      "word": "widzieć, znać",
+      "kind": "verb",
+      "meaning": {
+        "ru": "видеть, знать",
+        "en": "to see, to know"
+      },
+      "example": {
+        "pl": "Znam Ann[ę].",
+        "translation": {
+          "ru": "Я знаю Анну.",
+          "en": "I know Anna."
+        }
+      }
+    },
+    {
+      "word": "czytać, kupować",
+      "kind": "verb",
+      "meaning": {
+        "ru": "читать, покупать",
+        "en": "to read, to buy"
+      },
+      "example": {
+        "pl": "Kupuję gazet[ę].",
+        "translation": {
+          "ru": "Я покупаю газету.",
+          "en": "I am buying a newspaper."
+        }
+      }
+    },
+    {
+      "word": "przez",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "через. После него всегда этот падеж",
+        "en": "across, through. Always takes this case"
+      },
+      "example": {
+        "pl": "Idę przez ulic[ę].",
+        "translation": {
+          "ru": "Я иду через улицу.",
+          "en": "I am walking across the street."
+        }
+      }
+    },
+    {
+      "word": "na",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "на: куда? или ждать кого?",
+        "en": "to a place, onto; also “wait for”"
+      },
+      "example": {
+        "pl": "Czekam na mam[ę].",
+        "translation": {
+          "ru": "Я жду маму.",
+          "en": "I am waiting for my mum."
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "А если «где?», окончание другое, как в русском «на столе».",
+          "en": "If nothing moves and you only say where, the ending is different."
+        },
+        "example": {
+          "pl": "Kawa jest na stol[e].",
+          "translation": {
+            "ru": "Кофе на столе.",
+            "en": "The coffee is on the table."
+          },
+          "case": "loc"
+        }
+      }
+    },
+    {
+      "word": "w",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "в: в какой день? играть во что?",
+        "en": "on a day; also in “play a ball game”"
+      },
+      "example": {
+        "pl": "Gram w piłk[ę].",
+        "translation": {
+          "ru": "Я играю в футбол.",
+          "en": "I play football."
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "А если «где?», окончание другое.",
+          "en": "If you say where something is, the ending is different."
+        },
+        "example": {
+          "pl": "Mleko jest w lodów[ce].",
+          "translation": {
+            "ru": "Молоко в холодильнике.",
+            "en": "The milk is in the fridge."
+          },
+          "case": "loc"
+        }
+      }
+    },
+    {
+      "word": "o",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "просить о чём-то. По-русски здесь «о чём», а по-польски «о что»",
+        "en": "ask for something"
+      },
+      "example": {
+        "pl": "Proszę o pomoc[].",
+        "translation": {
+          "ru": "Прошу помощи.",
+          "en": "I am asking for help."
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "А если говоришь или думаешь «о чём», окончание другое.",
+          "en": "If you talk or think about something, the ending is different."
+        },
+        "example": {
+          "pl": "Myślę o kaw[ie].",
+          "translation": {
+            "ru": "Я думаю о кофе.",
+            "en": "I am thinking about coffee."
+          },
+          "case": "loc"
+        }
+      }
+    }
+  ],
+  "endings": {
+    "singular": [
+      {
+        "who": {
+          "ru": "Женский род на -a",
+          "en": "Feminine, ends in -a"
+        },
+        "base": "kawa",
+        "form": "kaw[ę]",
+        "note": {
+          "ru": "Русское -у: вод-у, wod-ę.",
+          "en": "Most words in -a are feminine."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской род: люди и животные",
+          "en": "Masculine: people and animals"
+        },
+        "base": "brat",
+        "form": "brat[a]",
+        "note": {
+          "ru": "Как в русском: вижу брат-а. Бывает беглая гласная: pies → psa.",
+          "en": "Only living beings add -a. A vowel may drop out: pies → psa (dog)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужчины на -a",
+          "en": "Men whose word ends in -a"
+        },
+        "base": "kolega",
+        "form": "koleg[ę]",
+        "note": {
+          "ru": "Смотри на окончание, а не на пол: папа → папу, tata → tatę.",
+          "en": "The ending decides, not the person: tata → tatę (dad)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской род: предметы",
+          "en": "Masculine: things"
+        },
+        "base": "dom",
+        "form": "dom[]",
+        "note": {
+          "ru": "Не меняется, как в русском: вижу дом.",
+          "en": "No change. A house is not alive."
+        }
+      },
+      {
+        "who": {
+          "ru": "Средний род",
+          "en": "Neuter, ends in -o, -e, -ę, -um"
+        },
+        "base": "mleko",
+        "form": "mlek[o]",
+        "note": {
+          "ru": "Не меняется: пью молоко, piję mleko.",
+          "en": "No change, whatever you do to it."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский род на согласную",
+          "en": "Feminine, ends in a consonant"
+        },
+        "base": "noc",
+        "form": "noc[]",
+        "note": {
+          "ru": "Не меняется, как «ночь».",
+          "en": "No change: noc (night), sól (salt)."
+        }
+      }
+    ],
+    "plural": [
+      {
+        "who": {
+          "ru": "Предметы, животные, женщины",
+          "en": "Things, animals, women"
+        },
+        "base": "książki",
+        "form": "książk[i]",
+        "note": {
+          "ru": "Как в словаре во множественном числе. В русском «вижу котов», а в польском widzę koty.",
+          "en": "The same as the plural you already know: koty → koty (cats)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужчины и смешанные группы",
+          "en": "Men and mixed groups"
+        },
+        "base": "studenci",
+        "form": "student[ów]",
+        "note": {
+          "ru": "Как в русском: вижу студент-ов.",
+          "en": "Often -ów, but also -y or -i: lekarze → lekarzy (doctors)."
+        }
+      }
+    ]
+  },
+  "traps": [
+    {
+      "text": {
+        "ru": "С «не» падеж меняется: после nie нужен другой, dopełniacz.",
+        "en": "Add “not” and the ending changes again: nie calls for another case."
+      },
+      "example": {
+        "pl": "Nie piję kaw[y].",
+        "translation": {
+          "ru": "Я не пью кофе.",
+          "en": "I do not drink coffee."
+        },
+        "case": "gen"
+      }
+    },
+    {
+      "text": {
+        "ru": "Описание меняется вместе со словом, но у него своё окончание: -ą рядом с -ę.",
+        "en": "A describing word changes too, but with its own ending: -ą next to -ę."
+      },
+      "example": {
+        "pl": "Piję dobr[ą] kaw[ę].",
+        "translation": {
+          "ru": "Я пью хороший кофе.",
+          "en": "I am drinking good coffee."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Слово pani особенное: у него -ą, а не -ę.",
+        "en": "The word pani (lady, or a polite “you”) is special: it takes -ą, not -ę."
+      },
+      "example": {
+        "pl": "Znam tę pani[ą].",
+        "translation": {
+          "ru": "Я знаю эту женщину.",
+          "en": "I know that lady."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Некоторые предметы ведут себя как живые, чаще всего еда и марки машин.",
+        "en": "Some things behave as if they were alive, mostly food and cars."
+      },
+      "example": {
+        "pl": "Jem banan[a].",
+        "translation": {
+          "ru": "Я ем банан.",
+          "en": "I am eating a banana."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Biernik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/accusative/forms",
+    "https://www.lingq.com/pl/grammar-resource/polish/noun-cases/"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
