@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field
 
 from app.content import BaseLanguage, EndingRow, RuleExample, RulePage, RulePoint, WordPage
 from app.domain.answers import Verdict
-from app.services.practice import State
+from app.services.practice import PageKind, State
 
 
 class MeOut(BaseModel):
@@ -38,6 +38,8 @@ class ExerciseOut(BaseModel):
     options: list[str]
     translation: str
     state: State
+    # What its topic has to read: a rule or a list of words.
+    page: PageKind
 
 
 class ExampleOut(BaseModel):
@@ -202,13 +204,12 @@ class RuleOut(BaseModel):
                             form=form,
                             note=person.word,
                         )
-                        for person, form in zip(rule.conjugation.persons, table.forms, strict=True)
+                        for person, form in zip(conjugation.persons, table.forms, strict=True)
                     ],
                 )
-                for table in rule.conjugation.verbs
-            ]
-            if rule.conjugation
-            else [],
+                for conjugation in rule.conjugations
+                for table in conjugation.verbs
+            ],
             traps=[point(item) for item in rule.traps],
         )
 

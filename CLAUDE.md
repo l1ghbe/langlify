@@ -57,9 +57,8 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
 - No native speaker is available. For every exercise: run `check_forms`, check the rule against
   reference pages and list them in `sources`, then re-read each sentence looking for a second
   correct answer. Example of a trap: "Lubię muzyka" is correct Polish ("I like the musician").
-- `check_forms` handles nouns, adjectives and the present tense of verbs. A new case is one line in
-  `CASE_TAGS`. A verb exercise needs `person` (and `number`). The past tense and aspect still need
-  their own check, next to `VERB_TAGS`.
+- `check_forms` handles nouns, adjectives and verbs. A new case is one line in `CASE_TAGS`. A verb
+  exercise needs `form`, for example `past:sg:f:1`; the names are described in `verb_forms`.
 - In rule pages the ending is in brackets: `Piję kaw[ę].` An example of another case sets `case`.
 - `human_reviewed` stays `false` until a fluent speaker has read the item.
 - Never copy texts from official exams.

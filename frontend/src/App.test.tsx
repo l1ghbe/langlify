@@ -85,6 +85,7 @@ beforeEach(() => {
         skill: code,
         topic: code,
         kind: "ending",
+        page: "rule",
         state: "due",
         before: "Piję kaw",
         after: ".",

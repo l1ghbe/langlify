@@ -1,0 +1,401 @@
+{
+  "skill": "pl.verb.imperative",
+  "sources": [
+    "https://elon.io/grammar/polish/verbs/imperative/formation",
+    "https://elon.io/grammar/polish/verbs/imperative/politeness-and-softening",
+    "https://elon.io/grammar/polish/verbs/aspect/aspect-in-imperative",
+    "https://en.wikipedia.org/wiki/Polish_grammar"
+  ],
+  "exercises": [
+    {
+      "id": "pl-imp-001",
+      "kind": "ending",
+      "before": "Dzieci, poczekaj",
+      "after": "!",
+      "options": [
+        "my",
+        "ą",
+        "cie"
+      ],
+      "accepted": [
+        "cie"
+      ],
+      "form": "ask:pl:2",
+      "translation": {
+        "ru": "Дети, подождите!",
+        "en": "Children, wait!"
+      },
+      "reason": {
+        "ru": "Детей несколько, поэтому в конце -cie, похоже на русское -те.",
+        "en": "There are several children, so you add -cie."
+      },
+      "mistakes": {
+        "my": {
+          "ru": "Poczekajmy значит «давайте подождём». Просьба к детям: poczekajcie.",
+          "en": "Poczekajmy is “let’s wait”. To the children you say poczekajcie."
+        },
+        "ą": {
+          "ru": "Poczekają значит «они подождут». Просьба: poczekajcie.",
+          "en": "Poczekają is “they will wait”. To ask them, say poczekajcie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-002",
+      "kind": "word",
+      "before": "No to ",
+      "after": "!",
+      "options": [
+        "chodzimy",
+        "chodźmy",
+        "chodźcie"
+      ],
+      "accepted": [
+        "chodźmy"
+      ],
+      "form": "ask:pl:1",
+      "translation": {
+        "ru": "Ну, пойдём!",
+        "en": "Come on, let’s go!"
+      },
+      "reason": {
+        "ru": "«Давай вместе» узнают по -my: chodźmy.",
+        "en": "“Let’s” is the ending -my: chodźmy."
+      },
+      "mistakes": {
+        "chodźcie": {
+          "ru": "Chodźcie значит «идите сюда». Вместе: chodźmy.",
+          "en": "Chodźcie is “come here”, to several people. Together it is chodźmy."
+        },
+        "chodzimy": {
+          "ru": "Chodzimy значит «мы ходим». Предложение: chodźmy.",
+          "en": "Chodzimy is “we go” as a habit. To suggest it, say chodźmy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-003",
+      "kind": "word",
+      "before": "Tomek, ",
+      "after": "!",
+      "options": [
+        "chodź",
+        "chodźcie",
+        "chodzisz"
+      ],
+      "accepted": [
+        "chodź"
+      ],
+      "form": "ask:sg:2",
+      "translation": {
+        "ru": "Томек, иди сюда!",
+        "en": "Tomek, come here!"
+      },
+      "reason": {
+        "ru": "Одному другу говорят коротко, без окончания: chodź.",
+        "en": "To one friend, use the short form with no ending."
+      },
+      "mistakes": {
+        "chodźcie": {
+          "ru": "Chodźcie говорят нескольким людям. Томек один: chodź.",
+          "en": "Chodźcie is for several people. Tomek is one person: chodź."
+        },
+        "chodzisz": {
+          "ru": "Chodzisz значит «ты ходишь». Просьба: chodź.",
+          "en": "Chodzisz is “you go” as a habit. To call him, say chodź."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-004",
+      "kind": "word",
+      "before": "Proszę ",
+      "after": ".",
+      "options": [
+        "usiądź",
+        "usiądę",
+        "usiąść"
+      ],
+      "accepted": [
+        "usiąść"
+      ],
+      "form": "inf:perf",
+      "translation": {
+        "ru": "Садитесь, пожалуйста. (Незнакомому человеку.)",
+        "en": "Please sit down. (To a stranger.)"
+      },
+      "reason": {
+        "ru": "Незнакомому говорят proszę и слово из словаря: usiąść.",
+        "en": "To a stranger, say proszę and the dictionary form: usiąść."
+      },
+      "mistakes": {
+        "usiądź": {
+          "ru": "Usiądź говорят другу. Незнакомому: proszę usiąść.",
+          "en": "Usiądź is for a friend. To a stranger say proszę usiąść."
+        },
+        "usiądę": {
+          "ru": "Usiądę значит «я сяду». Просьба: proszę usiąść.",
+          "en": "Usiądę is “I will sit down”. To ask, say proszę usiąść."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-005",
+      "kind": "word",
+      "before": "Nie ",
+      "after": "!",
+      "options": [
+        "krzyczysz",
+        "krzycz",
+        "krzyknij"
+      ],
+      "accepted": [
+        "krzycz"
+      ],
+      "form": "ask:sg:2:imperf",
+      "translation": {
+        "ru": "Не кричи!",
+        "en": "Do not shout!"
+      },
+      "reason": {
+        "ru": "С nie нужен глагол про процесс: nie krzycz, «не кричи».",
+        "en": "With nie you need the verb for the process: krzycz."
+      },
+      "mistakes": {
+        "krzyknij": {
+          "ru": "Krzyknij значит «крикни», один раз. С nie: krzycz.",
+          "en": "Krzyknij is “give a shout”, once. With nie use krzycz."
+        },
+        "krzyczysz": {
+          "ru": "Krzyczysz значит «ты кричишь». Просьба: krzycz.",
+          "en": "Krzyczysz is “you are shouting”. To ask, say nie krzycz."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-006",
+      "kind": "word",
+      "before": "Mamo, ",
+      "after": "!",
+      "options": [
+        "zadzwoń",
+        "zadzwonisz",
+        "zadzwoni"
+      ],
+      "accepted": [
+        "zadzwoń"
+      ],
+      "form": "ask:sg:2",
+      "translation": {
+        "ru": "Мама, позвони!",
+        "en": "Mum, call me!"
+      },
+      "reason": {
+        "ru": "Маме говорят на «ты», поэтому коротко: zadzwoń.",
+        "en": "You are close to your mum, so use the short form: zadzwoń."
+      },
+      "mistakes": {
+        "zadzwonisz": {
+          "ru": "Zadzwonisz значит «ты позвонишь». Просьба: zadzwoń.",
+          "en": "Zadzwonisz is “you will call”. To ask, say zadzwoń."
+        },
+        "zadzwoni": {
+          "ru": "Zadzwoni значит «она позвонит». Просьба: zadzwoń.",
+          "en": "Zadzwoni is “she will call”. To ask, say zadzwoń."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-007",
+      "kind": "word",
+      "before": "Proszę chwilę ",
+      "after": ".",
+      "options": [
+        "poczekaj",
+        "poczekajcie",
+        "poczekać"
+      ],
+      "accepted": [
+        "poczekać"
+      ],
+      "form": "inf:perf",
+      "translation": {
+        "ru": "Подождите минуту. (Незнакомому человеку.)",
+        "en": "Please wait a moment. (To a stranger.)"
+      },
+      "reason": {
+        "ru": "После proszę незнакомому говорят слово из словаря: poczekać.",
+        "en": "To a stranger, proszę goes with the dictionary form: poczekać."
+      },
+      "mistakes": {
+        "poczekaj": {
+          "ru": "Poczekaj говорят другу. Незнакомому: proszę poczekać.",
+          "en": "Poczekaj is for a friend. To a stranger say proszę poczekać."
+        },
+        "poczekajcie": {
+          "ru": "По-русски здесь «подождите», но poczekajcie говорят нескольким друзьям. Незнакомому: poczekać.",
+          "en": "Poczekajcie is for several friends. To a stranger say proszę poczekać."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-008",
+      "kind": "word",
+      "before": "Dzieci, ",
+      "after": "!",
+      "options": [
+        "jecie",
+        "jedzcie",
+        "jedz"
+      ],
+      "accepted": [
+        "jedzcie"
+      ],
+      "form": "ask:pl:2",
+      "translation": {
+        "ru": "Дети, ешьте!",
+        "en": "Children, eat!"
+      },
+      "reason": {
+        "ru": "Детей несколько, поэтому -cie: jedzcie.",
+        "en": "There are several children, so you add -cie: jedzcie."
+      },
+      "mistakes": {
+        "jedz": {
+          "ru": "Jedz говорят одному ребёнку. Детей много: jedzcie.",
+          "en": "Jedz is for one child. To several say jedzcie."
+        },
+        "jecie": {
+          "ru": "Jecie значит «вы едите». Просьба: jedzcie.",
+          "en": "Jecie is “you are eating”. To ask, say jedzcie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-009",
+      "kind": "word",
+      "before": "Cicho ",
+      "after": "!",
+      "options": [
+        "bądź",
+        "bądźcie",
+        "jesteś"
+      ],
+      "accepted": [
+        "bądź"
+      ],
+      "form": "ask:sg:2",
+      "translation": {
+        "ru": "Тише! (Одному ребёнку.)",
+        "en": "Be quiet! (To one child.)"
+      },
+      "reason": {
+        "ru": "Bądź значит «будь». Это особая форма, её нужно запомнить.",
+        "en": "Bądź is the special form of “be” for one person."
+      },
+      "mistakes": {
+        "bądźcie": {
+          "ru": "Bądźcie говорят нескольким детям. Здесь один: bądź.",
+          "en": "Bądźcie is for several children. To one say bądź."
+        },
+        "jesteś": {
+          "ru": "Jesteś значит, что так уже есть. Просьба «будь»: bądź.",
+          "en": "Jesteś is “you are”. To ask someone to be quiet, say bądź."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-imp-010",
+      "kind": "word",
+      "before": "Nie ",
+      "after": "!",
+      "options": [
+        "otwórz",
+        "otwierasz",
+        "otwieraj"
+      ],
+      "accepted": [
+        "otwieraj"
+      ],
+      "form": "ask:sg:2:imperf",
+      "translation": {
+        "ru": "Не открывай!",
+        "en": "Do not open it!"
+      },
+      "reason": {
+        "ru": "С nie нужен глагол про процесс: otwieraj, «не открывай».",
+        "en": "With nie you need the verb for the process: otwieraj."
+      },
+      "mistakes": {
+        "otwórz": {
+          "ru": "Otwórz значит «открой». С nie говорят otwieraj.",
+          "en": "Otwórz is “open it”. With nie it becomes otwieraj."
+        },
+        "otwierasz": {
+          "ru": "Otwierasz значит «ты открываешь». Просьба: otwieraj.",
+          "en": "Otwierasz is “you are opening”. To ask, say nie otwieraj."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

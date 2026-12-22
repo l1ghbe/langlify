@@ -141,7 +141,7 @@ regulation is checked again.
 | --- | --- |
 | A1 stories | 3 |
 | Case topics | 7: nominative, genitive, dative, accusative, instrumental, locative, vocative |
-| Verb topics | 4: present tense, past tense, future tense, verb aspect. The B1 list also needs the imperative and the conditional: they are in the roadmap as "soon" |
+| Verb topics | 6: present, past and future tense, verb aspect, the imperative, the conditional. The second part of aspect, how to form a pair, is in the roadmap as "soon" |
 | Word topics | 4: drinks, food, colours, family; about 12 words in each part |
 | Rule pages | 1 per case or verb topic, 11 in total |
 | Word lists | 1 per word topic, 4 in total |

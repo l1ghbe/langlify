@@ -46,8 +46,8 @@ class ChoiceExercise(StrictModel):
     accepted: list[str] = Field(min_length=1)
     # One or many. Only the dictionary check needs it.
     number: Literal["sg", "pl"] = "sg"
-    # Who does it. Only for verbs, and only for the dictionary check.
-    person: Literal[1, 2, 3] | None = None
+    # What the right form of a verb is: "past:sg:f:1". Only the dictionary check needs it.
+    form: str | None = None
     translation: LocalizedText
     reason: LocalizedText
     mistakes: dict[str, LocalizedText] = {}
@@ -124,15 +124,18 @@ class EndingTables(StrictModel):
 
 
 class Person(StrictModel):
-    """Who does it: "ja"."""
+    """Who does it: "ja". The past tense also needs the gender, and a request has fewer persons."""
 
     word: str
     meaning: LocalizedText
+    # For the dictionary check: "present:sg:1".
+    form: str
 
 
 class VerbForms(StrictModel):
     """One model verb. Other verbs of the same kind are named in the note."""
 
+    # Or a pair of verbs: "robić, zrobić".
     verb: str
     meaning: LocalizedText
     note: LocalizedText
@@ -140,7 +143,7 @@ class VerbForms(StrictModel):
 
 
 class Conjugation(StrictModel):
-    # In the order I, you, he, we, you, they. Every verb has its forms in the same order.
+    # Every verb has its forms in the same order.
     persons: list[Person] = Field(min_length=1)
     verbs: list[VerbForms] = Field(min_length=1)
 
@@ -165,7 +168,8 @@ class RulePage(StrictModel):
     signals: list[SignalWord] = []
     # What changes: a noun by gender and number, or a verb by person.
     endings: EndingTables | None = None
-    conjugation: Conjugation | None = None
+    # Several when verbs are shown with different persons: one in full, the others in short.
+    conjugations: list[Conjugation] = []
     traps: list[RulePoint] = Field(min_length=1)
     sources: list[str] = Field(min_length=1)
     checks: list[Check] = []
@@ -173,8 +177,8 @@ class RulePage(StrictModel):
 
     @model_validator(mode="after")
     def has_one_kind_of_table(self) -> Self:
-        if (self.endings is None) == (self.conjugation is None):
-            raise ValueError(f"{self.skill}: a rule needs endings or a conjugation")
+        if (self.endings is None) == (not self.conjugations):
+            raise ValueError(f"{self.skill}: a rule needs endings or conjugations")
         return self
 
     @property

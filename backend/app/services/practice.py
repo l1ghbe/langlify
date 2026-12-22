@@ -8,13 +8,16 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.content import ChoiceExercise
-from app.db.models import Attempt, Exercise, ReviewCard, Skill, Topic, User
+from app.db.models import Attempt, Exercise, ReviewCard, Rule, Skill, Topic, User
 from app.domain.answers import Verdict, check_answer
 from app.domain.schedule import Card, after_answer
 
 # new: not answered yet; due: a mistake to repeat now; waiting: it will come back later;
 # done: answered correctly, nothing to repeat.
 State = Literal["new", "due", "waiting", "done"]
+
+# What the page of the topic is, so that the button to it has the right name.
+PageKind = Literal["rule", "words"]
 
 
 class NotFoundError(Exception):
@@ -27,6 +30,7 @@ class PracticeItem:
     topic: Topic
     exercise: ChoiceExercise
     state: State
+    page: PageKind
 
 
 @dataclass(frozen=True, slots=True)
@@ -44,6 +48,10 @@ def _state(card: Card | None, *, answered: bool, now: datetime) -> State:
     if card is not None and card.learned_at is None:
         return "due" if card.is_due(now) else "waiting"
     return "done" if answered else "new"
+
+
+def _page_kind(page: Rule | None) -> PageKind:
+    return "words" if page and page.payload["kind"] == "words" else "rule"
 
 
 def list_practice(
@@ -65,12 +73,14 @@ def list_practice(
     answered = set(
         session.scalars(select(Attempt.exercise_id).where(Attempt.user_id == user.id).distinct())
     )
+    page = _page_kind(session.get(Rule, skill_code))
     items = [
         PracticeItem(
             skill=skill,
             topic=topic,
             exercise=ChoiceExercise.model_validate(row.payload),
             state=_state(_to_card(cards.get(row.id)), answered=row.id in answered, now=now),
+            page=page,
         )
         for row in exercises
     ]
@@ -80,10 +90,11 @@ def list_practice(
 def list_due(session: Session, user: User, now: datetime) -> list[PracticeItem]:
     """Mistakes to repeat now, from all topics of the language. The oldest come first."""
     rows = session.execute(
-        select(Skill, Topic, Exercise)
+        select(Skill, Topic, Exercise, Rule)
         .join(Topic, Topic.code == Skill.topic_code)
         .join(Exercise, Exercise.skill_code == Skill.code)
         .join(ReviewCard, ReviewCard.exercise_id == Exercise.id)
+        .outerjoin(Rule, Rule.skill_code == Skill.code)
         .where(
             ReviewCard.user_id == user.id,
             ReviewCard.learned_at.is_(None),
@@ -94,8 +105,14 @@ def list_due(session: Session, user: User, now: datetime) -> list[PracticeItem]:
         .order_by(ReviewCard.due_at, Exercise.id)
     ).all()
     return [
-        PracticeItem(skill, topic, ChoiceExercise.model_validate(exercise.payload), "due")
-        for skill, topic, exercise in rows
+        PracticeItem(
+            skill=skill,
+            topic=topic,
+            exercise=ChoiceExercise.model_validate(exercise.payload),
+            state="due",
+            page=_page_kind(page),
+        )
+        for skill, topic, exercise, page in rows
     ]
 
 

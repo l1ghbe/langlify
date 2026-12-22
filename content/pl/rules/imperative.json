@@ -1,0 +1,249 @@
+{
+  "skill": "pl.verb.imperative",
+  "name": "tryb rozkazujący",
+  "title": {
+    "ru": "Просьбы и советы",
+    "en": "Asking and telling"
+  },
+  "idea": {
+    "text": {
+      "ru": "Другу говорят коротко: Chodź! Нескольким людям добавляют -cie, как в «иди, идите».",
+      "en": "To a friend, use the short form: Chodź! To several people, add -cie."
+    },
+    "example": {
+      "text": "Chodź[cie] tutaj!",
+      "translation": {
+        "ru": "Идите сюда!",
+        "en": "Come here! (To several people.)"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Просьба к другу или ребёнку.",
+        "en": "You ask a friend or a child."
+      },
+      "example": {
+        "text": "[Zadzwoń] jutro!",
+        "translation": {
+          "ru": "Позвони завтра!",
+          "en": "Call tomorrow!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Просьба к нескольким людям, с которыми на «ты».",
+        "en": "You ask several people you know well."
+      },
+      "example": {
+        "text": "Poczekaj[cie] na mnie!",
+        "translation": {
+          "ru": "Подождите меня!",
+          "en": "Wait for me! (To several people.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Предложение сделать вместе.",
+        "en": "You suggest doing something together: “let’s”."
+      },
+      "example": {
+        "text": "Chodź[my] do kina!",
+        "translation": {
+          "ru": "Пойдём в кино!",
+          "en": "Let’s go to the cinema!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Просьба к незнакомому человеку: proszę и слово из словаря.",
+        "en": "You ask a stranger: proszę and the dictionary form."
+      },
+      "example": {
+        "text": "Proszę [poczekać].",
+        "translation": {
+          "ru": "Подождите, пожалуйста.",
+          "en": "Please wait."
+        }
+      }
+    }
+  ],
+  "conjugations": [
+    {
+      "persons": [
+        {
+          "word": "ty",
+          "meaning": {
+            "ru": "другу",
+            "en": "to a friend"
+          },
+          "form": "ask:sg:2"
+        },
+        {
+          "word": "my",
+          "meaning": {
+            "ru": "давайте вместе",
+            "en": "let’s"
+          },
+          "form": "ask:pl:1"
+        },
+        {
+          "word": "wy",
+          "meaning": {
+            "ru": "нескольким друзьям",
+            "en": "to several friends"
+          },
+          "form": "ask:pl:2"
+        },
+        {
+          "word": "pan, pani",
+          "meaning": {
+            "ru": "незнакомому человеку",
+            "en": "to a stranger"
+          },
+          "form": "inf"
+        }
+      ],
+      "verbs": [
+        {
+          "verb": "zrobić",
+          "meaning": {
+            "ru": "сделать",
+            "en": "to do"
+          },
+          "note": {
+            "ru": "Возьми «они сделают», zrobią, и убери конец. Так же: kupić (купить): kup!",
+            "en": "Take “they will do”, zrobią, and cut off the end. The same: kupić (buy): kup!"
+          },
+          "forms": [
+            "[zrób]",
+            "zrób[my]",
+            "zrób[cie]",
+            "proszę [zrobić]"
+          ]
+        },
+        {
+          "verb": "poczekać",
+          "meaning": {
+            "ru": "подождать",
+            "en": "to wait"
+          },
+          "note": {
+            "ru": "На конце -aj, как в русском «читай». Так же: czytać: czytaj!",
+            "en": "It ends in -aj. The same: czytać (read): czytaj!"
+          },
+          "forms": [
+            "poczek[aj]",
+            "poczekaj[my]",
+            "poczekaj[cie]",
+            "proszę [poczekać]"
+          ]
+        },
+        {
+          "verb": "napisać",
+          "meaning": {
+            "ru": "написать",
+            "en": "to write"
+          },
+          "note": {
+            "ru": "Основа как в «напишу»: napisz. Так же: iść (идти): idź!",
+            "en": "It is built from napiszą, not from napisać. The same: iść (go): idź!"
+          },
+          "forms": [
+            "[napisz]",
+            "napisz[my]",
+            "napisz[cie]",
+            "proszę [napisać]"
+          ]
+        },
+        {
+          "verb": "być",
+          "meaning": {
+            "ru": "быть",
+            "en": "to be"
+          },
+          "note": {
+            "ru": "Особая форма. Ещё такие: jeść (есть): jedz! dać (дать): daj! wziąć (взять): weź!",
+            "en": "A special form. Others like it: jeść (eat): jedz! dać (give): daj! wziąć (take): weź!"
+          },
+          "forms": [
+            "[bądź]",
+            "bądź[my]",
+            "bądź[cie]",
+            "proszę [być]"
+          ]
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Подождите» одному незнакомому человеку это не poczekajcie, а proszę poczekać.",
+        "en": "The short form sounds rude to a stranger, even with “please”. Use proszę and the dictionary form."
+      },
+      "example": {
+        "text": "Proszę [usiąść].",
+        "translation": {
+          "ru": "Садитесь, пожалуйста.",
+          "en": "Please sit down."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С nie берут глагол про процесс, как в «не покупай».",
+        "en": "With nie, use the verb for the process: kup, but nie kupuj."
+      },
+      "example": {
+        "text": "Nie [kupuj] chleba.",
+        "translation": {
+          "ru": "Не покупай хлеб.",
+          "en": "Do not buy bread."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ещё вежливее: niech pan или niech pani и глагол, как для «он» и «она».",
+        "en": "Warmer and still polite: niech pan or niech pani, with the form for “he” or “she”."
+      },
+      "example": {
+        "text": "Niech pani [usiądzie].",
+        "translation": {
+          "ru": "Присядьте, пожалуйста.",
+          "en": "Do sit down. (To a woman you do not know.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Chodź значит «иди сюда», idź значит «иди туда».",
+        "en": "Chodź means “come here”, idź means “go away from here”."
+      },
+      "example": {
+        "text": "[Idź] do domu!",
+        "translation": {
+          "ru": "Иди домой!",
+          "en": "Go home!"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/verbs/imperative/formation",
+    "https://elon.io/grammar/polish/verbs/imperative/politeness-and-softening",
+    "https://elon.io/grammar/polish/verbs/aspect/aspect-in-imperative",
+    "https://en.wikipedia.org/wiki/Polish_grammar"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
