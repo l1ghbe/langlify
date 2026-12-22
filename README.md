@@ -41,6 +41,7 @@ backend/app/db/         tables
 content/pl/             exercises, validated when they are loaded
 frontend/src/           interface
 docs/python/            notes about the backend (in Russian)
+docs/ci-cd.md           the pipeline, step by step (in Russian)
 ```
 
 ## Work on it
