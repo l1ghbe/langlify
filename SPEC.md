@@ -85,8 +85,9 @@ separately for Russian and English.
 
 No fluent reviewer is available yet, so every item, rule pages included, goes through three checks:
 
-1. **Dictionary:** inflected forms used as answers or shown in rule tables are looked up in a Polish morphological
-   dictionary (Morfeusz) by a developer script. It is not part of the running app.
+1. **Dictionary:** inflected forms used as answers or shown in rule tables are looked up in a
+   Polish morphological dictionary (Morfeusz) by a developer script. It is not part of the running
+   app.
 2. **Sources:** each grammar topic lists the reference pages its rule was checked against.
 3. **Second reading:** every sentence is re-read separately from writing it, looking for unnatural
    phrasing and for a second answer that would also be correct.
