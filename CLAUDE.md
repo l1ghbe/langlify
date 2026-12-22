@@ -15,6 +15,7 @@ starting a step: it is the source of truth for scope, rules, data model and orde
   The exam tab has its dates, parts and the list of what to know.
   Four parts can be practised (`exams/practice/`): reading, listening, writing, speaking.
   The mock test is in `exams/tests/`; its texts must not repeat the ones for practice.
+  `comparisons/cases.json` shows one word in all cases.
   Next: SPEC, "Order of work".
 - The exam rules change on 1 January 2027. `content/pl/exams/b1.json` keeps the day of the last check:
   compare it with the new regulation when it is published.

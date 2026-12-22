@@ -278,6 +278,22 @@ def check_exam_texts(content: Content) -> None:
                 check_text(f"test {part.part} {task.id}", texts)
 
 
+def check_comparisons(content: Content) -> None:
+    """Every form is in its case, and it is a form of the word that is compared."""
+    for item in content.comparisons:
+        for word in item.words:
+            check_text(f"compare {word.word}", [re.sub(r"[\[\]]", "", x.text) for x in word.forms])
+            for cue, form in zip(item.cues, word.forms, strict=True):
+                shown = re.search(r"(\w*)\[(\w*)\]", form.text)
+                found = cases_of("".join(shown.groups()) if shown else "", "sg")
+                # The dictionary tells homonyms apart: "brat:Sm1".
+                cases = set().union(
+                    *(found[lemma] for lemma in found if lemma.split(":")[0] == word.word)
+                )
+                case = CASE_TAGS[cue.topic]
+                report(case in cases, "compare", word.word, form.text, case, sorted(cases))
+
+
 def main() -> int:
     content = read_content(get_settings().content_dir)
     for course in content.courses:
@@ -297,6 +313,7 @@ def main() -> int:
     for page in content.words:
         check_words(page)
     check_exam_texts(content)
+    check_comparisons(content)
     return 1 if problems else 0
 
 

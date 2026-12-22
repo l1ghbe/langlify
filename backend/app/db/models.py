@@ -72,6 +72,8 @@ class Section(Base):
     position: Mapped[int]
     title: Mapped[dict[str, Any]]
     about: Mapped[dict[str, Any]]
+    # One word in every topic of the section. None: there is nothing to compare.
+    comparison: Mapped[dict[str, Any] | None]
 
 
 class Topic(Base):

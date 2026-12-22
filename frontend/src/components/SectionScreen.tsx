@@ -1,6 +1,6 @@
 import type { Section, Topic } from "../api/client";
 import { useI18n } from "../i18n";
-import { partPath } from "../map";
+import { comparisonPath, partPath } from "../map";
 import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { MarkedText } from "./MarkedText";
@@ -44,12 +44,18 @@ function TopicItem({ topic }: { topic: Topic }) {
 
 /** A tab: every topic of one kind. */
 export function SectionScreen({ section }: { section: Section }) {
+  const { t } = useI18n();
   return (
     <section className="map" aria-labelledby="screen-title">
       <h1 id="screen-title" className="screen-title">
         {section.title}
       </h1>
       <p className="screen-about">{section.about}</p>
+      {section.has_comparison && (
+        <Link className="secondary compare-link" href={comparisonPath(section)}>
+          {t("compare")}
+        </Link>
+      )}
       <ul className="topics">
         {section.topics.map((topic) => (
           <TopicItem key={topic.code} topic={topic} />

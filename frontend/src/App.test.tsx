@@ -49,6 +49,7 @@ const home: HomeData = {
       code: "pl.cases",
       title: "Падежи",
       about: "Окончания",
+      has_comparison: false,
       topics: [
         topic("pl.case.genitive", "dopełniacz", [
           part("pl.case.genitive"),
