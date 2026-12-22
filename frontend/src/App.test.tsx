@@ -3,7 +3,7 @@ import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { App } from "./App";
-import { api, type HomeData } from "./api/client";
+import { api, type ExamPage, type HomeData } from "./api/client";
 
 const part = (code: string, level = "A1", total = 10, answered = 0) => ({
   code,
@@ -67,6 +67,7 @@ const me = {
   ui_language: "ru" as const,
   level: "A1",
   exam: null as string | null,
+  exam_date: null as string | null,
 };
 
 beforeEach(() => {
@@ -197,5 +198,82 @@ test("an exam is a goal: it is chosen apart from the levels and shown above the 
   await userEvent.click(await screen.findByRole("button", { name: "Сменить уровень или цель" }));
   await userEvent.click(screen.getByRole("button", { name: "Готовлюсь к экзамену B1" }));
   expect(setStart.mock.calls[0]?.[0]).toEqual({ level: "A2", exam: "pl.exam.b1" });
-  expect(await screen.findByText("Экзамен B1")).toBeTruthy();
+  expect(await screen.findByText("Цель:")).toBeTruthy();
+});
+
+const examPage: ExamPage = {
+  title: "Экзамен B1",
+  about: "Пять частей",
+  checked_on: "2026-12-22",
+  notice: "Правила могут измениться",
+  written_minutes: 190,
+  oral_minutes: 15,
+  pass_percent: 50,
+  sessions: [
+    { first: "2020-03-07", last: "2020-03-08" },
+    { first: "2999-03-06", last: "2999-03-07" },
+  ],
+  parts: [
+    { code: "grammar", name: "poprawność", title: "Грамматика", minutes: 45, points: 30, about: "" },
+  ],
+  groups: [
+    {
+      title: "Падежи",
+      items: ["pl.case.genitive", "pl.case.accusative", "pl.case.dative"].map((code) => ({
+        topic: code,
+        title: null,
+        example: null,
+        topics: [],
+      })),
+    },
+    {
+      title: "Ещё",
+      items: [{ topic: null, title: "Числительные", example: "Mam dwie siostry.", topics: [] }],
+    },
+  ],
+  links: [{ title: "Примеры", url: "https://example.com/" }],
+};
+
+test("the exam tab shows what is asked, and what is done of it", async () => {
+  window.history.replaceState(null, "", "/pl/exam/b1");
+  vi.spyOn(api, "exam").mockResolvedValue(examPage);
+  vi.spyOn(api, "home").mockResolvedValue({
+    ...home,
+    sections: home.sections.map((section) => ({
+      ...section,
+      topics: section.topics.map((item) =>
+        item.code === "pl.case.accusative"
+          ? topic(item.code, item.name, [part(item.code, "A1", 10, 10)])
+          : item,
+      ),
+    })),
+  });
+  renderApp();
+  expect(await screen.findByRole("heading", { name: "Экзамен B1" })).toBeTruthy();
+  expect(screen.getByRole("link", { name: "Экзамен B1" }).getAttribute("aria-current")).toBe("page");
+  expect(screen.getByText("Правила могут измениться")).toBeTruthy();
+  expect(screen.getByText("Пройдено 1 из 3")).toBeTruthy();
+  expect(screen.getByRole("link", { name: /biernik/ }).getAttribute("href")).toBe(
+    "/pl/case/accusative",
+  );
+  // Asked at the exam, but not written yet: visible, and leads nowhere.
+  expect(screen.getByText("celownik")).toBeTruthy();
+  expect(screen.queryByRole("link", { name: /celownik/ })).toBeNull();
+  expect(screen.getByText("Числительные")).toBeTruthy();
+});
+
+test("the date is one of the official ones that are still ahead", async () => {
+  window.history.replaceState(null, "", "/pl/exam/b1");
+  vi.spyOn(api, "exam").mockResolvedValue(examPage);
+  const goal = { exam: "pl.exam.b1", exam_date: "2999-03-06" };
+  const setGoal = vi.spyOn(api, "setGoal").mockResolvedValue({ ...me, ...goal });
+  renderApp();
+  await userEvent.click(await screen.findByRole("button", { name: /марта 2999/ }));
+  expect(screen.queryByRole("button", { name: /2020/ })).toBeNull();
+  expect(setGoal.mock.calls[0]?.[0]).toEqual(goal);
+  expect(await screen.findByText(/до экзамена/)).toBeTruthy();
+
+  await userEvent.click(screen.getByRole("button", { name: "Изменить дату" }));
+  await userEvent.click(screen.getByRole("button", { name: "Пока не знаю" }));
+  expect(setGoal.mock.calls[1]?.[0]).toEqual({ ...goal, exam_date: null });
 });

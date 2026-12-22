@@ -10,6 +10,7 @@ from app.api.schemas import (
     AttemptIn,
     AttemptOut,
     ExamOut,
+    ExamPageOut,
     ExampleOut,
     ExerciseOut,
     HomeOut,
@@ -27,7 +28,8 @@ from app.api.schemas import (
 from app.content import BaseLanguage, WordPage
 from app.db.models import Topic, User
 from app.domain.schedule import days_until
-from app.services.home import PartProgress, is_exam, is_level, read_home
+from app.services.exams import WrongGoalError, read_exam, set_goal
+from app.services.home import PartProgress, is_level, read_home
 from app.services.practice import PracticeItem, answer_exercise, list_due, list_practice
 from app.services.rules import read_page
 
@@ -47,6 +49,7 @@ def _me(user: User, product_name: str) -> MeOut:
         ui_language=cast(BaseLanguage, user.ui_language or user.base_language),
         level=user.level,
         exam=user.exam,
+        exam_date=user.exam_date,
     )
 
 
@@ -61,16 +64,22 @@ def update_me(
 ) -> MeOut:
     if changes.level is not None and not is_level(session, user, changes.level):
         raise HTTPException(status_code=422, detail="Unknown level")
-    if changes.exam is not None and not is_exam(session, user, changes.exam):
-        raise HTTPException(status_code=422, detail="Unknown exam")
+    sent = changes.model_fields_set
+    if sent & {"exam", "exam_date"}:
+        exam = changes.exam if "exam" in sent else user.exam
+        # The date stays only while the exam stays.
+        kept = user.exam_date if exam == user.exam else None
+        day = changes.exam_date if "exam_date" in sent else kept
+        try:
+            set_goal(session, user, exam, day)
+        except WrongGoalError as error:
+            raise HTTPException(status_code=422, detail=str(error)) from error
     if changes.base_language is not None:
         user.base_language = changes.base_language
-    if "ui_language" in changes.model_fields_set:
+    if "ui_language" in sent:
         user.ui_language = changes.ui_language
     if changes.level is not None:
         user.level = changes.level
-    if "exam" in changes.model_fields_set:
-        user.exam = changes.exam
     return _me(user, settings.product_name)
 
 
@@ -143,6 +152,14 @@ def read_home_screen(
             for section, topics in home.sections
         ],
     )
+
+
+@router.get("/exams/{code}")
+def read_exam_page(
+    code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
+) -> ExamPageOut:
+    exam, page = read_exam(session, user, code)
+    return ExamPageOut.of(exam.title[language], page, language)
 
 
 def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
