@@ -1,6 +1,6 @@
 """Database tables."""
 
-from datetime import datetime
+from datetime import date, datetime
 from typing import Any, ClassVar
 from uuid import UUID, uuid4
 
@@ -30,6 +30,8 @@ class User(Base):
     level: Mapped[str | None]
     # The exam the user prepares for. It is a goal, so it is kept apart from the level.
     exam: Mapped[str | None]
+    # The first day of an official session.
+    exam_date: Mapped[date | None]
 
 
 class Level(Base):
@@ -56,6 +58,8 @@ class Exam(Base):
     level: Mapped[str]
     title: Mapped[dict[str, Any]]
     start: Mapped[dict[str, Any]]
+    # The validated file of the exam, as in Rule.
+    page: Mapped[dict[str, Any]]
 
 
 class Section(Base):
