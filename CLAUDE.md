@@ -1,0 +1,70 @@
+# Wordlify: notes for Claude Code
+
+Language learning web app. Polish first, explained in Russian or English. Read `SPEC.md` before
+starting a step: it is the source of truth for scope, rules, data model and order of work.
+
+## State
+
+- Step 1 of section 11 is done: containers, CI, database, two languages, five accusative exercises
+  working from the screen to the database.
+- Next is step 2: the other five grammar topics (genitive, instrumental, locative, past tense,
+  verb aspect), ten exercises per topic, and the accusative topic extended to ten.
+- **Not verified yet:** `docker compose up --build`. The image was written but never built.
+  Check it first, on this computer.
+
+## Commands
+
+```sh
+docker compose up --build                 # http://localhost:8000
+DEV_CLOCK_OFFSET_DAYS=1 docker compose up # the app thinks it is tomorrow
+```
+
+From `backend/` (needs PostgreSQL on localhost:5432 with databases `app` and `app_test`, see README):
+
+```sh
+uv sync
+uv run ruff format --check . && uv run ruff check . && uv run mypy && uv run pytest
+uv run --group content python -m scripts.check_forms
+```
+
+From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
+
+## Rules of the code
+
+- `domain/` is pure: no FastAPI, no SQLAlchemy, no reading of the clock. Time is a parameter.
+- `api/` holds no business rules. `services/` holds use cases.
+- An attempt and its review card are saved in one transaction.
+- The solution is never sent to the browser before an answer.
+- The product name lives only in `backend/app/config.py` (and in the titles of README, SPEC and
+  this file). Folders, tables and containers keep neutral names, because the name may change.
+- Schema changes go through Alembic migrations.
+- Keep it light: two containers, 256 MB each. Do not add Redis, queues or local models.
+- No paid or external service in the MVP. AI, voice and cloud come later.
+
+## Rules of the content
+
+- Explain one idea per exercise, in plain words. No grammar terms in the first sentence.
+- Russian and English reasons are written separately, not translated from each other.
+- Every wrong option has its own explanation.
+- No native speaker is available. For every exercise: run `check_forms`, check the rule against
+  reference pages and list them in `sources`, then re-read each sentence looking for a second
+  correct answer. Example of a trap: "Lubię muzyka" is correct Polish ("I like the musician").
+- `check_forms` handles only the accusative so far. Extend it together with each new topic.
+- `human_reviewed` stays `false` until a fluent speaker has read the item.
+- Never copy texts from official exams.
+
+## Rules of the interface
+
+- "Living word" style: very large type, two colours (`#0c4634`, `#ffb0d0`), white, the ending on a
+  solid block. No illustrations, mascots, gradients, streaks or lives.
+- Phone and desktop are both designed. Check 390x844 and 1280x800 in a browser before finishing.
+- Inline styles and external files are blocked by the security policy; fonts are bundled.
+- Every text exists in both files in `frontend/src/locales/`.
+
+## Way of working
+
+- Conventional Commits. Small steps, each one ends with a version that runs.
+- After each step add a short lesson to `docs/python/`, in Russian: what the code does, comparison
+  with React, Angular or TypeScript, why it is done this way, one interview question, one
+  15-minute exercise. See `01-first-request.md`.
+- The repository is public: no secrets and no personal data in files or commits.
