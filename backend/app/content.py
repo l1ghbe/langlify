@@ -87,7 +87,7 @@ class RuleExample(StrictModel):
     pl: MarkedText
     translation: LocalizedText
     # Set only when the example shows another case, for contrast.
-    case: Literal["gen", "loc"] | None = None
+    case: Literal["acc", "gen", "inst", "loc"] | None = None
 
 
 class RulePoint(StrictModel):

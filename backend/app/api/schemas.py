@@ -31,6 +31,12 @@ class ExerciseOut(BaseModel):
     state: State
 
 
+class TopicOut(BaseModel):
+    code: str
+    name: str
+    title: str
+
+
 class SkillOut(BaseModel):
     code: str
     level: str

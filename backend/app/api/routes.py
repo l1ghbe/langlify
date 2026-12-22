@@ -6,12 +6,21 @@ from fastapi import APIRouter
 from sqlalchemy import text
 
 from app.api.deps import BaseLanguageDep, NowDep, SessionDep, SettingsDep, UserDep
-from app.api.schemas import AttemptIn, AttemptOut, ExerciseOut, MeOut, MeUpdate, RuleOut, SkillOut
+from app.api.schemas import (
+    AttemptIn,
+    AttemptOut,
+    ExerciseOut,
+    MeOut,
+    MeUpdate,
+    RuleOut,
+    SkillOut,
+    TopicOut,
+)
 from app.content import BaseLanguage
 from app.db.models import User
 from app.domain.schedule import days_until
 from app.services.practice import answer_exercise, list_practice
-from app.services.rules import read_rule
+from app.services.rules import list_topics, read_rule
 
 router = APIRouter(prefix="/api")
 
@@ -42,6 +51,14 @@ def update_me(changes: MeUpdate, user: UserDep, settings: SettingsDep) -> MeOut:
     if "ui_language" in changes.model_fields_set:
         user.ui_language = changes.ui_language
     return _me(user, settings.product_name)
+
+
+@router.get("/skills")
+def read_skills(session: SessionDep, language: BaseLanguageDep) -> list[TopicOut]:
+    return [
+        TopicOut(code=skill.code, name=rule.name, title=skill.title[language])
+        for skill, rule in list_topics(session)
+    ]
 
 
 @router.get("/skills/{code}")

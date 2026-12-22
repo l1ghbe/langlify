@@ -1,0 +1,464 @@
+{
+  "skill": "pl.case.genitive",
+  "name": "dopełniacz",
+  "title": {
+    "ru": "Родительный падеж",
+    "en": "Genitive case"
+  },
+  "idea": {
+    "text": {
+      "ru": "Чего-то нет, не хватает, или это чьё-то. Тогда слово меняет окончание.",
+      "en": "Something is missing, or it belongs to someone. Then the word changes its ending."
+    },
+    "example": {
+      "pl": "Nie ma wod[y].",
+      "translation": {
+        "ru": "Нет воды.",
+        "en": "There is no water."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Чего-то или кого-то нет. По-польски «нет» здесь — nie ma.",
+        "en": "Something or someone is not there. Polish says nie ma."
+      },
+      "example": {
+        "pl": "Nie ma Ann[y].",
+        "translation": {
+          "ru": "Анны нет.",
+          "en": "Anna is not here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ты чего-то не делаешь. «Пью кофе» — kawę, а «не пью кофе» — kawy.",
+        "en": "You do not do something. “I drink coffee” has kawę, but “I do not drink coffee” has kawy."
+      },
+      "example": {
+        "pl": "Nie piję kaw[y].",
+        "translation": {
+          "ru": "Я не пью кофе.",
+          "en": "I do not drink coffee."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Чьё это? Чей? Владелец стоит вторым, как в русском.",
+        "en": "Whose is it? The owner comes second and takes the ending, like “of” in English."
+      },
+      "example": {
+        "pl": "To dom brat[a].",
+        "translation": {
+          "ru": "Это дом брата.",
+          "en": "This is my brother’s house."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сколько чего? После «много», «мало», «стакан» и после чисел от пяти.",
+        "en": "How much, how many? After “a lot”, “a little”, “a glass of” and numbers from five up."
+      },
+      "example": {
+        "pl": "Mam dużo książ[ek].",
+        "translation": {
+          "ru": "У меня много книг.",
+          "en": "I have a lot of books."
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "word": "szukać",
+      "kind": "verb",
+      "meaning": {
+        "ru": "искать. По-русски «ищу работу», по-польски «ищу работы»",
+        "en": "to look for"
+      },
+      "example": {
+        "pl": "Szukam prac[y].",
+        "translation": {
+          "ru": "Я ищу работу.",
+          "en": "I am looking for a job."
+        }
+      }
+    },
+    {
+      "word": "słuchać",
+      "kind": "verb",
+      "meaning": {
+        "ru": "слушать. По-русски «слушаю музыку», по-польски «слушаю музыки»",
+        "en": "to listen to"
+      },
+      "example": {
+        "pl": "Słucham muzyk[i].",
+        "translation": {
+          "ru": "Я слушаю музыку.",
+          "en": "I am listening to music."
+        }
+      }
+    },
+    {
+      "word": "potrzebować",
+      "kind": "verb",
+      "meaning": {
+        "ru": "нуждаться в чём-то, быть нужным",
+        "en": "to need"
+      },
+      "example": {
+        "pl": "Potrzebuję pomoc[y].",
+        "translation": {
+          "ru": "Мне нужна помощь.",
+          "en": "I need help."
+        }
+      }
+    },
+    {
+      "word": "bać się",
+      "kind": "verb",
+      "meaning": {
+        "ru": "бояться",
+        "en": "to be afraid of"
+      },
+      "example": {
+        "pl": "Boję się ps[a].",
+        "translation": {
+          "ru": "Я боюсь собаки.",
+          "en": "I am afraid of the dog."
+        }
+      }
+    },
+    {
+      "word": "uczyć się",
+      "kind": "verb",
+      "meaning": {
+        "ru": "учить, учиться. По-русски «учу язык», по-польски «учусь языка»",
+        "en": "to learn"
+      },
+      "example": {
+        "pl": "Uczę się język[a].",
+        "translation": {
+          "ru": "Я учу язык.",
+          "en": "I am learning a language."
+        }
+      }
+    },
+    {
+      "word": "do",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "куда: в магазин, к врачу; до какого времени",
+        "en": "to a place or a person; until"
+      },
+      "example": {
+        "pl": "Idę do sklep[u].",
+        "translation": {
+          "ru": "Я иду в магазин.",
+          "en": "I am going to the shop."
+        }
+      }
+    },
+    {
+      "word": "z",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "откуда: из, с",
+        "en": "from, out of"
+      },
+      "example": {
+        "pl": "Jestem z Polsk[i].",
+        "translation": {
+          "ru": "Я из Польши.",
+          "en": "I am from Poland."
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "А если «вместе с чем», окончание другое, как в русском «с молоком».",
+          "en": "If z means “together with”, the ending is different."
+        },
+        "example": {
+          "pl": "Kawa z mlek[iem].",
+          "translation": {
+            "ru": "Кофе с молоком.",
+            "en": "Coffee with milk."
+          },
+          "case": "inst"
+        }
+      }
+    },
+    {
+      "word": "od",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "от кого, с какого времени",
+        "en": "from a person; since"
+      },
+      "example": {
+        "pl": "List od mam[y].",
+        "translation": {
+          "ru": "Письмо от мамы.",
+          "en": "A letter from my mum."
+        }
+      }
+    },
+    {
+      "word": "bez",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "без",
+        "en": "without"
+      },
+      "example": {
+        "pl": "Kawa bez cukr[u].",
+        "translation": {
+          "ru": "Кофе без сахара.",
+          "en": "Coffee without sugar."
+        }
+      }
+    },
+    {
+      "word": "dla",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "для",
+        "en": "for a person"
+      },
+      "example": {
+        "pl": "Prezent dla siostr[y].",
+        "translation": {
+          "ru": "Подарок для сестры.",
+          "en": "A present for my sister."
+        }
+      }
+    },
+    {
+      "word": "u",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "у кого-то дома или в гостях",
+        "en": "at someone’s place"
+      },
+      "example": {
+        "pl": "Jestem u brat[a].",
+        "translation": {
+          "ru": "Я у брата.",
+          "en": "I am at my brother’s."
+        }
+      }
+    }
+  ],
+  "endings": {
+    "singular": [
+      {
+        "who": {
+          "ru": "Женский род на -a",
+          "en": "Feminine, ends in -a"
+        },
+        "base": "kawa",
+        "form": "kaw[y]",
+        "note": {
+          "ru": "Как в русском: вод-ы, wod-y.",
+          "en": "The usual ending is -y: woda → wody (water)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский род: после k, g и мягких",
+          "en": "Feminine, after k, g or a soft sound"
+        },
+        "base": "książka",
+        "form": "książk[i]",
+        "note": {
+          "ru": "Как «книг-и»: после k и g пишут -i, а не -y.",
+          "en": "Polish does not write ky or gy, so -y turns into -i."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской род: люди и животные",
+          "en": "Masculine: people and animals"
+        },
+        "base": "brat",
+        "form": "brat[a]",
+        "note": {
+          "ru": "То же, что в biernik: вижу brata, нет brata.",
+          "en": "The same form as after “I see”."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской род: предметы, часто -u",
+          "en": "Masculine: things, often -u"
+        },
+        "base": "sklep",
+        "form": "sklep[u]",
+        "note": {
+          "ru": "Места, вещества, понятия: domu, cukru, czasu. Немного похоже на «чаю», «сахару».",
+          "en": "Places, materials, ideas: domu (house), cukru (sugar), czasu (time)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской род: предметы, иногда -a",
+          "en": "Masculine: things, sometimes -a"
+        },
+        "base": "chleb",
+        "form": "chleb[a]",
+        "note": {
+          "ru": "Точного правила нет. Учи слово сразу парой: chleb, chleba.",
+          "en": "No rule decides for you. Learn both forms together: chleb, chleba (bread)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Средний род",
+          "en": "Neuter, ends in -o, -e"
+        },
+        "base": "mleko",
+        "form": "mlek[a]",
+        "note": {
+          "ru": "Как в русском: молок-а.",
+          "en": "Always -a: okno → okna (window)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский род на согласную",
+          "en": "Feminine, ends in a consonant"
+        },
+        "base": "noc",
+        "form": "noc[y]",
+        "note": {
+          "ru": "После мягкой согласной -i: sól → soli.",
+          "en": "After a soft sound -i: sól → soli (salt)."
+        }
+      }
+    ],
+    "plural": [
+      {
+        "who": {
+          "ru": "Женский и средний род",
+          "en": "Feminine and neuter"
+        },
+        "base": "kobiety",
+        "form": "kobiet[]",
+        "note": {
+          "ru": "Окончание исчезает, как в русском: женщины → женщин.",
+          "en": "The ending disappears: “five women” is pięć kobiet."
+        }
+      },
+      {
+        "who": {
+          "ru": "Когда без гласной не выговорить",
+          "en": "When the word would be hard to say"
+        },
+        "base": "książki",
+        "form": "książ[ek]",
+        "note": {
+          "ru": "Появляется e, как в «чашки → чашек».",
+          "en": "An e slips in: okna → okien (windows)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской род",
+          "en": "Masculine"
+        },
+        "base": "domy",
+        "form": "dom[ów]",
+        "note": {
+          "ru": "Как в русском: дом-ов.",
+          "en": "Usually -ów: studenci → studentów (students)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской род: после мягких и шипящих",
+          "en": "Masculine, after a soft sound, sz, cz, rz"
+        },
+        "base": "lekarze",
+        "form": "lekarz[y]",
+        "note": {
+          "ru": "Часто -y или -i, как «врач-ей»: nauczyciele → nauczycieli.",
+          "en": "Often -y or -i: nauczyciele → nauczycieli (teachers)."
+        }
+      }
+    ]
+  },
+  "traps": [
+    {
+      "text": {
+        "ru": "«Не» меняет падеж только у того, что раньше стояло в biernik. Другие слова остаются как были.",
+        "en": "“Not” changes only the words that had the “I see, I drink” ending. Other words stay as they were."
+      },
+      "example": {
+        "pl": "Nie jadę autobus[em].",
+        "translation": {
+          "ru": "Я не еду на автобусе.",
+          "en": "I am not going by bus."
+        },
+        "case": "inst"
+      }
+    },
+    {
+      "text": {
+        "ru": "По-русски «в магазин» и «на почту» — один падеж. По-польски после do и после na они разные.",
+        "en": "“To” can be do or na, depending on the place, and each asks for its own ending."
+      },
+      "example": {
+        "pl": "Idę na poczt[ę].",
+        "translation": {
+          "ru": "Я иду на почту.",
+          "en": "I am going to the post office."
+        },
+        "case": "acc"
+      }
+    },
+    {
+      "text": {
+        "ru": "После двух, трёх и четырёх — как в «вижу книги»: dwie książki. С пяти — książek.",
+        "en": "Two, three and four take the plain plural: dwie książki. From five up it is książek."
+      },
+      "example": {
+        "pl": "Mam pięć książ[ek].",
+        "translation": {
+          "ru": "У меня пять книг.",
+          "en": "I have five books."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Мужчины на -a меняются как kawa: kolega → kolegi, tata → taty.",
+        "en": "Men whose word ends in -a follow kawa: kolega → kolegi, tata → taty."
+      },
+      "example": {
+        "pl": "To dom koleg[i].",
+        "translation": {
+          "ru": "Это дом приятеля.",
+          "en": "This is my friend’s house."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Dope%C5%82niacz_(przypadek)",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/genitive/forms",
+    "https://elon.io/grammar/polish/cases/genitive/of-negation",
+    "https://elon.io/grammar/polish/prepositions/overview",
+    "https://www.lingq.com/pl/grammar-resource/polish/noun-cases/"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

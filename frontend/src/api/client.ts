@@ -15,6 +15,12 @@ export interface Exercise {
   state: "new" | "due" | "waiting" | "done";
 }
 
+export interface Topic {
+  code: string;
+  name: string;
+  title: string;
+}
+
 export interface Skill {
   code: string;
   level: string;
@@ -82,6 +88,7 @@ export const api = {
   me: () => request<Me>("/me"),
   setLanguage: (language: Language) =>
     request<Me>("/me", "PATCH", { base_language: language, ui_language: null }),
+  skills: () => request<Topic[]>("/skills"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
   rule: (code: string) => request<Rule>(`/skills/${encodeURIComponent(code)}/rule`),
   answer: (id: string, answer: string) =>
