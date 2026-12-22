@@ -40,6 +40,7 @@ class Level(Base):
     position: Mapped[int]
     title: Mapped[dict[str, Any]]
     about: Mapped[dict[str, Any]]
+    start: Mapped[dict[str, Any]]
 
 
 class Section(Base):

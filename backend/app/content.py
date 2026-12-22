@@ -214,6 +214,8 @@ class CourseLevel(StrictModel):
     title: LocalizedText
     # What the user will be able to do.
     about: LocalizedText
+    # The answer to "Where do you start?" that opens this level.
+    start: LocalizedText
     # Codes of topic parts, in the recommended order.
     parts: list[str] = Field(min_length=1)
 
@@ -329,6 +331,7 @@ def _load_course(session: Session, course: Course) -> None:
             position=position,
             title=level.title.model_dump(),
             about=level.about.model_dump(),
+            start=level.start.model_dump(),
         )
         for position, level in enumerate(course.levels)
     )

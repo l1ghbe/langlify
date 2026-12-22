@@ -72,6 +72,7 @@ class LevelOut(BaseModel):
     code: str
     title: str
     about: str
+    start: str
     # Codes of parts, in the recommended order.
     parts: list[str]
 

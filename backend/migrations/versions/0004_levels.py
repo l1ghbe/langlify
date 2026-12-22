@@ -22,6 +22,7 @@ def upgrade() -> None:
         sa.Column("position", sa.Integer(), nullable=False),
         sa.Column("title", JSONB, nullable=False),
         sa.Column("about", JSONB, nullable=False),
+        sa.Column("start", JSONB, nullable=False),
         sa.PrimaryKeyConstraint("language", "code"),
     )
     op.create_table(

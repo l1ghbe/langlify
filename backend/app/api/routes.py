@@ -113,6 +113,7 @@ def read_home_screen(
                 code=level.code,
                 title=level.title[language],
                 about=level.about[language],
+                start=level.start[language],
                 parts=[item.skill.code for item in parts],
             )
             for level, parts in home.levels
