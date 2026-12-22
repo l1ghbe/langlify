@@ -153,3 +153,10 @@ def test_a_word_topic_has_a_list_instead_of_a_rule(client: TestClient) -> None:
     assert exercise["kind"] == "word"
     result = client.post(f"/api/exercises/{exercise['id']}/attempts", json={"answer": "herbatę"})
     assert result.json()["solution"] == "Poproszę herbatę."
+
+
+def test_a_colour_has_three_forms_and_a_square_instead_of_a_gender(client: TestClient) -> None:
+    red = client.get("/api/skills/pl.words.colours/rule").json()["words"][0]
+    assert red["forms"] == ["czerwony", "czerwona", "czerwone"]
+    assert red["swatch"] == "#d62828"
+    assert red["gender"] is None

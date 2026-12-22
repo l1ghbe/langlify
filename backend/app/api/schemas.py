@@ -149,7 +149,9 @@ class RuleOut(BaseModel):
 
 class WordOut(BaseModel):
     word: str
-    gender: Literal["m", "f", "n"]
+    gender: Literal["m", "f", "n"] | None
+    forms: list[str] | None
+    swatch: str | None
     meaning: str
     note: str | None
     example: ExampleOut
@@ -172,6 +174,8 @@ class WordListOut(BaseModel):
                 WordOut(
                     word=item.word,
                     gender=item.gender,
+                    forms=item.forms,
+                    swatch=item.swatch,
                     meaning=item.meaning.in_language(language),
                     note=item.note.in_language(language) if item.note else None,
                     example=ExampleOut(
