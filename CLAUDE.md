@@ -1,4 +1,4 @@
-# Wordlify: notes for Claude Code
+# Langlify: notes for Claude Code
 
 Language learning web app. Polish first, explained in Russian or English. Read `SPEC.md` before
 starting a step: it is the source of truth for scope, rules, data model and order of work.

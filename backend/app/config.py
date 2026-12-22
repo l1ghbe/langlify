@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     # The only place where the name is written.
-    product_name: str = "Wordlify"
+    product_name: str = "Langlify"
     database_url: str = "postgresql+psycopg://app:app@localhost:5432/app"
     content_dir: Path = REPO_ROOT / "content"
     static_dir: Path = REPO_ROOT / "frontend" / "dist"
