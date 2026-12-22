@@ -1,9 +1,10 @@
-import { useQuery, useQueryClient } from "@tanstack/react-query";
+import { keepPreviousData, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useState } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { EndingExercise } from "./EndingExercise";
 import { Notice } from "./Notice";
+import { Skeleton } from "./Skeleton";
 
 /** Mistakes that are due come first, then the phrases not seen yet. */
 export function buildQueue(exercises: Exercise[]): string[] {
@@ -18,18 +19,22 @@ export function Practice({ skillCode }: { skillCode: string }) {
   const skill = useQuery({
     queryKey: ["skill", skillCode, language],
     queryFn: () => api.skill(skillCode),
+    // When the language changes, the old texts stay until the new ones arrive.
+    placeholderData: keepPreviousData,
   });
   // Set when practice starts, so that saved answers do not reorder the phrases underneath.
   // Only a mistake changes it: the phrase is added to the end, until it is answered correctly.
   const [started, setStarted] = useState<{ queue: string[]; index: number } | null>(null);
 
-  if (skill.isPending) return <Notice text={t("loading")} />;
+  if (skill.data && !started) setStarted({ queue: buildQueue(skill.data.exercises), index: 0 });
+
+  if (skill.isPending || (skill.data && !started)) return <Skeleton />;
   if (skill.isError) {
     return <Notice text={t("loadFailed")} action={t("retry")} onAction={() => skill.refetch()} />;
   }
 
   const { exercises, title } = skill.data;
-  const { queue, index } = started ?? { queue: buildQueue(exercises), index: 0 };
+  const { queue, index } = started ?? { queue: [], index: 0 };
   const current = exercises.find((exercise) => exercise.id === queue[index]);
 
   if (!current) {
@@ -54,8 +59,12 @@ export function Practice({ skillCode }: { skillCode: string }) {
   return (
     <>
       <div className="topic">
-        <span>{title}</span>
-        <span>{plural("left", queue.length - index)}</span>
+        <span key={title} className="swap">
+          {title}
+        </span>
+        <span key={`${language}-${queue.length - index}`} className="swap">
+          {plural("left", queue.length - index)}
+        </span>
       </div>
       <EndingExercise
         key={`${current.id}-${index}`}

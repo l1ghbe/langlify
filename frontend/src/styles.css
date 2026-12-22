@@ -2,6 +2,12 @@
   --green: #0c4634;
   --pink: #ffb0d0;
   --mint: #cfe5dc;
+  /* Motion: short for controls, longer for content, the longest for the ending. */
+  --time-control: 150ms;
+  --time-content: 300ms;
+  --time-ending: 500ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --bounce: cubic-bezier(0.3, 1.45, 0.5, 1);
   --display: "Sofia Sans Extra Condensed", sans-serif;
   font-family: "Sofia Sans Variable", sans-serif;
   color: white;
@@ -19,8 +25,7 @@ p {
   margin: 0;
 }
 
-button,
-select {
+button {
   font: inherit;
   color: inherit;
 }
@@ -62,12 +67,80 @@ header {
   font-weight: 700;
 }
 
-.language select {
-  height: 44px;
-  border: 0;
-  background: var(--green);
+.select {
+  position: relative;
+  z-index: 1;
   font-size: 17px;
   font-weight: 500;
+}
+
+.select-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 44px;
+  margin-right: -12px;
+  padding: 0 12px;
+  border: 0;
+  background: transparent;
+  transition: background-color var(--time-control);
+}
+
+.chevron {
+  transition: transform var(--time-control) var(--ease);
+}
+
+.select-button[aria-expanded="true"] .chevron {
+  transform: rotate(180deg);
+}
+
+/* Stays in the page when closed, so that closing is animated too. */
+.select-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  right: -12px;
+  min-width: 180px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  background: var(--pink);
+  color: var(--green);
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition:
+    opacity var(--time-control),
+    transform var(--time-control) var(--ease),
+    visibility var(--time-control);
+}
+
+.select-list-open {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: 0 16px;
+  cursor: pointer;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control);
+}
+
+.option[aria-selected="true"]::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: currentColor;
+}
+
+.option-active {
+  background: white;
 }
 
 main {
@@ -127,7 +200,13 @@ main {
 }
 
 .slot-filled {
+  position: relative;
   background: white;
+  animation: land var(--time-ending) var(--ease);
+}
+
+.slot-right {
+  animation-timing-function: var(--bounce);
 }
 
 .answer-side {
@@ -172,6 +251,10 @@ main {
   font-weight: 900;
   font-size: 72px;
   line-height: 1;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
 }
 
 .ending[aria-pressed="true"] {
@@ -187,6 +270,9 @@ main {
   color: var(--green);
   font-size: 20px;
   font-weight: 700;
+  transition:
+    background-color var(--time-control),
+    transform var(--time-control) var(--ease);
 }
 
 .hidden {
@@ -231,5 +317,137 @@ main {
 
   .answer-side {
     align-self: center;
+  }
+}
+
+/* What appears: the phrase first, then the answers one after another. */
+.phrase,
+.notice,
+.feedback > *,
+.primary:not(.hidden) {
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.ending {
+  animation: rise var(--time-content) var(--ease) 80ms backwards;
+}
+
+.ending:nth-child(2) {
+  animation-delay: 130ms;
+}
+
+.ending:nth-child(n + 3) {
+  animation-delay: 180ms;
+}
+
+.feedback > :nth-child(n + 2) {
+  animation-delay: 60ms;
+}
+
+.feedback > .pop {
+  animation: pop var(--time-content) var(--bounce) backwards;
+  transform-origin: left center;
+}
+
+/* A text that is replaced in place: another language, another number. */
+.swap {
+  animation: fade var(--time-content) backwards;
+}
+
+.ending:active:not(:disabled),
+.primary:active {
+  transform: scale(0.96);
+}
+
+@media (hover: hover) {
+  .select-button:hover {
+    background: rgb(255 176 208 / 0.14);
+  }
+
+  .ending:hover:not(:disabled, :active) {
+    background: rgb(255 176 208 / 0.14);
+    transform: scale(1.04);
+  }
+
+  .primary:hover {
+    background: var(--pink);
+  }
+}
+
+/* The shape of the exercise while it is loading. A fast answer never shows it. */
+.skeleton {
+  flex: 1;
+  animation: fade var(--time-content) 250ms backwards;
+}
+
+.bone {
+  background: var(--pink);
+  opacity: 0.16;
+  animation: breathe 1.4s ease-in-out infinite alternate;
+}
+
+.bone-text {
+  width: 180px;
+  height: 22px;
+}
+
+.bone-phrase {
+  height: 0.78em;
+  margin-top: 0.14em;
+}
+
+.bone-phrase:last-child {
+  width: 62%;
+}
+
+.bone-ending {
+  height: 96px;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+}
+
+@keyframes breathe {
+  to {
+    opacity: 0.3;
+  }
+}
+
+/* --from-* are measured in EndingExercise.tsx: the button that the ending comes from. */
+@keyframes land {
+  from {
+    transform: translate(var(--from-x, 0), var(--from-y, 0)) scale(var(--from-scale, 1));
+  }
+}
+
+/* Things still change, but nothing moves. The placeholder keeps its delay, so it does not flash. */
+@media (prefers-reduced-motion: reduce) {
+  *:not(.skeleton),
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .ending:active:not(:disabled),
+  .ending:hover:not(:disabled),
+  .primary:active {
+    transform: none;
   }
 }

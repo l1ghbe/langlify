@@ -3,11 +3,13 @@ import { useEffect, useMemo } from "react";
 import { api } from "./api/client";
 import { Notice } from "./components/Notice";
 import { Practice } from "./components/Practice";
+import { Select, type SelectOption } from "./components/Select";
+import { Skeleton } from "./components/Skeleton";
 import { createTranslator, I18nContext, type Language } from "./i18n";
 
-const LANGUAGES: { code: Language; name: string }[] = [
-  { code: "ru", name: "Русский" },
-  { code: "en", name: "English" },
+const LANGUAGES: SelectOption<Language>[] = [
+  { value: "ru", name: "Русский", lang: "ru" },
+  { value: "en", name: "English", lang: "en" },
 ];
 
 export function App() {
@@ -36,23 +38,16 @@ export function App() {
         <header>
           <span className="brand">{productName}</span>
           {me.data && (
-            <label className="language">
-              <span className="visually-hidden">{t("languageLabel")}</span>
-              <select
-                value={me.data.base_language}
-                onChange={(event) => setLanguage.mutate(event.target.value as Language)}
-              >
-                {LANGUAGES.map(({ code, name }) => (
-                  <option key={code} value={code} lang={code}>
-                    {name}
-                  </option>
-                ))}
-              </select>
-            </label>
+            <Select
+              label={t("languageLabel")}
+              value={me.data.base_language}
+              options={LANGUAGES}
+              onChange={(code) => setLanguage.mutate(code)}
+            />
           )}
         </header>
         <main>
-          {me.isPending && <Notice text={t("loading")} />}
+          {me.isPending && <Skeleton />}
           {me.isError && (
             <Notice text={t("loadFailed")} action={t("retry")} onAction={() => me.refetch()} />
           )}
