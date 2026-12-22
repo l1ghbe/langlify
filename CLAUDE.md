@@ -7,8 +7,9 @@ starting a step: it is the source of truth for scope, rules, data model and orde
 
 - Step 1 of section 11 is done: containers, CI, database, two languages, five accusative exercises
   working from the screen to the database.
-- Next is step 2: the other five grammar topics (genitive, instrumental, locative, past tense,
-  verb aspect), ten exercises per topic, and the accusative topic extended to ten.
+- Next is step 2. First the accusative as the model: its rule page (SPEC, "Rule pages") and ten
+  exercises. After the owner's review, the other five topics: genitive, instrumental, locative,
+  past tense, verb aspect. One topic is one pull request.
 - `docker compose up --build` is verified on this computer and in CI.
 
 ## Commands
@@ -57,6 +58,8 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
 - "Living word" style: very large type, two colours (`#0c4634`, `#ffb0d0`), white, the ending on a
   solid block. No illustrations, mascots, gradients, streaks or lives.
 - Phone and desktop are both designed. Check 390x844 and 1280x800 in a browser before finishing.
+- Every new screen comes with its motion (SPEC, "Motion"): appearing, hover, answer, loading. Check it
+  with reduced motion too. No native `select`: use the one in the style of the app.
 - Inline styles and external files are blocked by the security policy; fonts are bundled.
 - Every text exists in both files in `frontend/src/locales/`.
 
