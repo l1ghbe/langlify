@@ -7,9 +7,9 @@ starting a step: it is the source of truth for scope, rules, data model and orde
 
 - Step 1 of section 11 is done: containers, CI, database, two languages, five accusative exercises
   working from the screen to the database.
-- Step 2 is in progress. The accusative is the model topic: a rule page (SPEC, "Rule pages") and ten
-  exercises. After the owner's review, the other five topics: genitive, instrumental, locative,
-  past tense, verb aspect. One topic is one pull request.
+- Step 2 is in progress. Each topic is a rule page (SPEC, "Rule pages") and ten exercises. Done:
+  accusative (the model, approved by the owner), genitive. Next: instrumental, locative, past tense,
+  verb aspect. One topic is one pull request.
 
 ## Commands
 
