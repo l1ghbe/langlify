@@ -6,7 +6,7 @@ import { useI18n } from "../i18n";
 interface Props {
   exercise: Exercise;
   isLast: boolean;
-  onNext: () => void;
+  onNext: (isCorrect: boolean) => void;
 }
 
 export function EndingExercise({ exercise, isLast, onNext }: Props) {
@@ -45,6 +45,7 @@ export function EndingExercise({ exercise, isLast, onNext }: Props) {
             <>
               <h2>{isCorrect ? t("correct") : t("wrong")}</h2>
               <p>{result.reason}</p>
+              {!isCorrect && <p className="returns">{t("repeatsToday")}</p>}
               {result.returns_in_days !== null && (
                 <p className="returns">{plural("comesBack", result.returns_in_days)}</p>
               )}
@@ -75,9 +76,9 @@ export function EndingExercise({ exercise, isLast, onNext }: Props) {
           type="button"
           className={result ? "primary" : "primary hidden"}
           disabled={!result}
-          onClick={onNext}
+          onClick={() => onNext(isCorrect)}
         >
-          {isLast ? t("finish") : t("next")}
+          {isLast && isCorrect ? t("finish") : t("next")}
         </button>
       </div>
     </section>

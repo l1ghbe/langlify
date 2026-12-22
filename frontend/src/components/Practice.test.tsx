@@ -24,32 +24,67 @@ test("mistakes come before new phrases", () => {
   expect(buildQueue(all)).toEqual(["3", "1"]);
 });
 
-test("explains a mistake and shows the right ending", async () => {
-  const skill = (state: Exercise["state"]) => ({
-    code: "x",
-    level: "A1",
-    title: "Тема",
-    exercises: [exercise("1", state)],
-  });
-  vi.spyOn(api, "skill").mockResolvedValueOnce(skill("new")).mockResolvedValue(skill("waiting"));
-  vi.spyOn(api, "answer").mockResolvedValue({
-    verdict: "wrong",
+const skill = (...exercises: Exercise[]) => ({ code: "x", level: "A1", title: "Тема", exercises });
+
+/** The server: "ę" is right, and a mistake comes back tomorrow. */
+function mockAnswers() {
+  return vi.spyOn(api, "answer").mockImplementation(async (_id, ending) => ({
+    verdict: ending === "ę" ? "correct" : "wrong",
     accepted: "ę",
     solution: "Poproszę kawę.",
     reason: "Ты её просишь.",
     returns_in_days: 1,
-  });
+  }));
+}
+
+const renderPractice = () =>
   render(
     <QueryClientProvider client={new QueryClient()}>
       <Practice skillCode="x" />
     </QueryClientProvider>,
   );
 
-  await userEvent.click(await screen.findByRole("button", { name: "a" }));
+const press = async (name: string) => userEvent.click(await screen.findByRole("button", { name }));
+
+test("explains a mistake, repeats it, and finishes after the right answer", async () => {
+  vi.spyOn(api, "skill")
+    .mockResolvedValueOnce(skill(exercise("1", "new")))
+    .mockResolvedValue(skill(exercise("1", "waiting")));
+  mockAnswers();
+  renderPractice();
+
+  await press("a");
   expect(await screen.findByText("Ты её просишь.")).toBeTruthy();
+  expect(screen.getByText("Повторим ещё раз в конце занятия")).toBeTruthy();
   expect(screen.getByText("Вернётся через 1 день")).toBeTruthy();
   expect(screen.getByRole("heading", { level: 1 }).textContent).toContain("kawę");
 
-  await userEvent.click(screen.getByRole("button", { name: "Закончить" }));
+  // The only phrase was wrong, so practice goes on with the same phrase, not answered yet.
+  await press("Дальше");
+  expect(screen.getByRole("heading", { level: 1 }).textContent).toContain("kaw?");
+  await press("ę");
+  expect(await screen.findByText("Верно")).toBeTruthy();
+  expect(screen.queryByText("Повторим ещё раз в конце занятия")).toBeNull();
+
+  await press("Закончить");
   expect(await screen.findByText("1 фраза вернётся позже, чтобы запомниться.")).toBeTruthy();
+});
+
+test("a mistake waits for the other phrases, and repeats until it is right", async () => {
+  vi.spyOn(api, "skill").mockResolvedValue(skill(exercise("1", "new"), exercise("2", "new")));
+  const answer = mockAnswers();
+  renderPractice();
+
+  for (const [ending, button] of [
+    ["a", "Дальше"],
+    ["ę", "Дальше"],
+    ["a", "Дальше"],
+    ["ę", "Закончить"],
+  ] as const) {
+    await press(ending);
+    await press(button);
+  }
+
+  expect(await screen.findByText("На сегодня всё")).toBeTruthy();
+  expect(answer.mock.calls.map(([id]) => id)).toEqual(["1", "2", "1", "1"]);
 });

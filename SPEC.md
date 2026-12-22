@@ -139,6 +139,8 @@ An attempt and its review card are saved in one transaction.
 ### Bringing mistakes back
 
 - A wrong answer creates a card, or resets it: it is due in 1 day.
+- The phrase is also repeated at the end of the same practice, until it is answered correctly.
+  This does not move the card: it still comes back in 1 day. An answer cannot be undone.
 - A correct answer to a due card moves it on: 1 day, then 7 days, then 30 days, then learned.
 - A correct answer before the due date is saved, but does not move the card.
 - There are no streaks, lives or penalties.

@@ -54,6 +54,19 @@ def test_mistake_is_explained_and_comes_back(client: TestClient, clock: Clock) -
     assert state(client) == "done"
 
 
+def test_right_answer_a_minute_later_still_comes_back_tomorrow(
+    client: TestClient, clock: Clock
+) -> None:
+    answer(client, "a")
+    clock.now += timedelta(minutes=1)
+    result = answer(client, "ę")
+    assert result["verdict"] == "correct"
+    assert result["returns_in_days"] == 1
+
+    clock.now += timedelta(days=1)
+    assert state(client) == "due"
+
+
 def test_language_changes_texts_but_not_progress(client: TestClient) -> None:
     answer(client, "ę")
     me = client.patch("/api/me", json={"base_language": "en"}).json()

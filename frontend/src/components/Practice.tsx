@@ -19,7 +19,8 @@ export function Practice({ skillCode }: { skillCode: string }) {
     queryKey: ["skill", skillCode, language],
     queryFn: () => api.skill(skillCode),
   });
-  // Fixed when practice starts, so that saved answers do not reorder the phrases underneath.
+  // Set when practice starts, so that saved answers do not reorder the phrases underneath.
+  // Only a mistake changes it: the phrase is added to the end, until it is answered correctly.
   const [started, setStarted] = useState<{ queue: string[]; index: number } | null>(null);
 
   if (skill.isPending) return <Notice text={t("loading")} />;
@@ -43,10 +44,11 @@ export function Practice({ skillCode }: { skillCode: string }) {
     );
   }
 
-  const next = async () => {
-    const isLast = index + 1 === queue.length;
-    if (isLast) await queryClient.invalidateQueries({ queryKey: ["skill", skillCode] });
-    setStarted({ queue, index: index + 1 });
+  const next = async (isCorrect: boolean) => {
+    const nextQueue = isCorrect ? queue : [...queue, current.id];
+    const isDone = index + 1 === nextQueue.length;
+    if (isDone) await queryClient.invalidateQueries({ queryKey: ["skill", skillCode] });
+    setStarted({ queue: nextQueue, index: index + 1 });
   };
 
   return (

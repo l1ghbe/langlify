@@ -26,3 +26,8 @@ def after_answer(card: Card | None, *, is_correct: bool, now: datetime) -> Card 
     if next_stage == len(INTERVALS):
         return Card(stage=card.stage, due_at=card.due_at, learned_at=now)
     return Card(stage=next_stage, due_at=now + INTERVALS[next_stage])
+
+
+def days_until(moment: datetime, now: datetime) -> int:
+    """Whole days, rounded up: 23 hours and 59 minutes are still "in 1 day", not "in 0 days"."""
+    return -((now - moment) // timedelta(days=1))
