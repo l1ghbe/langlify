@@ -1,6 +1,6 @@
 # Wordlify: MVP specification
 
-Status: draft 3. "Wordlify" is a working name.
+Status: draft 4. "Wordlify" is a working name.
 
 ## 1. Goal
 
@@ -8,51 +8,130 @@ A language learning web app that a person can really study with. Polish is the f
 German is planned as the second. The app is built for many languages: a language is a folder of
 content, not a copy of the code.
 
-Everything starts from the home screen. It is made of sections, and all of them share one progress
-history. For Polish they are:
+There are two ways through the same content, and one progress history:
+
+- **By level:** a roadmap from the first letters to B1, for someone who asks "what do I learn next?"
+- **By section:** everything about one thing, for someone who knows what they need.
+
+Sections are tabs. For Polish they are:
 
 - **Cases:** all seven, each with a rule and practice.
 - **Verbs:** present, past and future tense, verb aspect.
-- **Words:** everyday vocabulary by theme: drinks, food, colours, family.
+- **Words:** vocabulary by theme: drinks, food, colours, family. A theme grows with the level.
 - **Stories:** Polish from zero (A1), told through short interactive stories.
-- **Exam B1:** preparation for the state certificate exam in Polish.
+- **Exam B1:** everything for the state certificate exam in one place: what is asked, the rules to
+  know, listening, reading, writing, speaking and a mock test.
 
 The MVP runs on a laptop, costs nothing and needs no external service.
 
 ### Not in the MVP
 
-AI features, voice and audio, cloud deployment, payments, ads, a second language, native apps.
+AI features, voice recording, cloud deployment, payments, ads, a second language, native apps.
 Section 10 says how each of them can be added later.
 
 ## 2. What the user can do
 
 1. Open the app on a phone-sized or desktop screen, choose Russian or English as the language of
-   explanations, and see the home screen: what to repeat today, and all sections.
+   explanations, say where to start (from zero, I know some Polish, I have an exam), and see the
+   home screen: what to repeat today, and the roadmap.
 2. Go back to the home screen from anywhere by pressing the name of the app.
 3. Open any topic in any order. Nothing is locked.
 4. Practise endings and get a one-sentence reason after every answer.
    Read the rule of the topic before practice, or open it after a mistake.
 5. Compare the cases on one screen: one word, seven jobs, the ending changes in place.
-6. Learn words by theme, together with the forms they take in a phrase.
+6. Learn words by theme and level, together with the forms they take in a phrase.
 7. Come back to their own mistakes from all topics when they are due.
 8. Play three A1 stories. Answers are given by tapping or typing.
-9. Prepare for B1 (section 3) and see which skills are weak.
+9. Prepare for B1 (section 3): set the exam date, see which required topics are still open, and
+   practise every part of the exam.
 10. Restart the containers and find all progress still there.
 
-## 3. Exam B1 track
+## 3. Content
 
-The adult B1 exam has five parts. Each part must be passed with at least 50% of its points.
+### Levels
+
+Levels follow the public standard for the state exams: annex 1 to the regulation of 14 February 2025
+([Dz.U. 2025 poz. 217](https://eli.gov.pl/eli/DU/2025/217/ogl)). For each level from A1 to C2 it
+lists the grammar, the themes and the kinds of text. It is our syllabus, so the roadmap is not
+invented, and what a user learns for a level is what the exam asks at that level.
+
+| Level | In one sentence | In the MVP |
+| --- | --- | --- |
+| A0 | Letters, sounds, greetings. Our own first step: the official scale starts at A1 | One topic |
+| A1 | Say who you are, order, buy, ask the way | Yes |
+| A2 | Talk about yesterday and plans, ask someone to do something, compare | Topics that B1 needs |
+| B1 | Tell a story, give an opinion, write a letter | What the exam asks |
+| B2, C1, C2 | Precise and natural speech | After the MVP |
+
+**A topic grows with the level.** It is made of parts, and a part has one level, its own page and its
+own ten exercises:
+
+| Topic | A1 | A2 | B1 | C1 |
+| --- | --- | --- | --- | --- |
+| Colours | red, yellow, green | shades: light, dark, beige | what a colour says: `blady`, `kolorowy` | pearl, terracotta, lemon |
+| Genitive | `nie ma wody`, `do sklepu` | `potrzebuję pomocy`, `obok szpitala` | hard words: `tygodnia`, `ręki`, `imienia` | |
+
+- The user opens one topic and sees its parts in order of level, with the progress of each.
+- Everything written so far becomes the first part of its topic. Exercise ids stay the same, so
+  no progress is lost.
+- The level of a part comes from the standard. For example, the standard first asks for the dative
+  and the vocative at A2, so they belong there, although the other five cases start at A1.
+- A part that is not written yet is shown as "soon". Levels above B1 are not shown before they
+  have content.
+- The standard has no word lists. It names themes, and we choose the words: first the ones used most
+  often, then the ones that make speech exact.
+
+### The roadmap
+
+The roadmap shows the levels one under another, and inside a level the parts of all topics in the
+recommended order: a case, then words to use it with, then a verb. It is the same content as in the
+sections, in another order.
+
+- Each level says in plain words what the user will be able to do after it.
+- The current level is open, the others are folded. Nothing is locked: any part can be opened.
+- The first visit asks one question: from zero, I know some Polish, or I have an exam. The answer
+  only chooses which level is open. It can be changed at any time, and there is no placement test
+  in the MVP.
+- Progress is counted in parts: "5 of 12 topics in A1". The app does not say "you are A2": it has not
+  measured that.
+
+### Exam B1
+
+The adult B1 exam has a written part of at most 190 minutes, with four modules, and an oral part of
+at most 15 minutes. Each module and the oral part must be passed with at least 50% of its points
+(§ 14 and the pass rules of the same regulation). The minutes and points of one module are from
+the official sample tests and can differ a little between sessions.
 
 | Part | Time | Points | In the MVP |
 | --- | --- | --- | --- |
-| Grammar | 45 min | 30 | Topic practice and a timed mini test, checked by code |
+| Listening | 25 min | 30 | Original texts read aloud by the voice of the device, with questions, checked by code |
 | Reading | 45 min | 30 | Texts with questions, checked by code |
+| Grammar | 45 min | 30 | Topic practice and the mock test, checked by code |
 | Writing | 75 min | 30 | Prompt, timer, word count, checklist and a sample answer; the user assesses it |
 | Speaking | up to 15 min | 40 | Task cards and a timer; no recording and no score |
-| Listening | 25 min | 30 | Not covered; the app says so and links to the official sample tests |
 
-The app never shows a predicted exam result. It reports only what it measured:
-grammar and reading.
+The exam tab has, in this order:
+
+1. **About the exam:** the parts, the time, the pass mark, and links to the official site and its
+   sample tests. If the user has set a date, the number of days left.
+2. **What to know:** the grammar and themes that the standard lists for B1, each linked to its topic and
+   showing whether it is done. This is the roadmap of the exam, and it uses the same topics: a case
+   practised for the exam is also done in its section.
+3. **One page for each part:** how the tasks look, how to approach them, and practice.
+4. **Mock test:** listening, reading and grammar with a timer.
+
+The app never shows a predicted exam result. It reports only what it measured: listening, reading
+and grammar.
+
+**Listening without recordings.** The MVP uses speech built into the browser and only a Polish voice
+installed on the device, so nothing is sent anywhere and nothing costs money. If there is no such voice,
+the app says so and explains how to install one. A synthetic voice is slower and cleaner than a
+real exam, and the page says that too, next to the link to official recordings. Audio files made with a
+free voice were considered: the licence of the Polish voices of Piper is unclear for a public
+product. Recordings by real people come after the MVP.
+
+The law on the Polish language changes on 1 January 2027. Before the exam section is written, the
+regulation is checked again.
 
 ### First content set
 
@@ -61,16 +140,21 @@ grammar and reading.
 | A1 stories | 3 |
 | Case topics | 7: nominative, genitive, dative, accusative, instrumental, locative, vocative |
 | Verb topics | 4: present tense, past tense, future tense, verb aspect |
-| Word topics | 4: drinks, food, colours, family; about 12 words in each |
+| Word topics | 4: drinks, food, colours, family; about 12 words in each part |
 | Rule pages | 1 per case or verb topic, 11 in total |
 | Word lists | 1 per word topic, 4 in total |
 | Exercises | 10 per topic, 150 in total |
+| First steps (A0) | 1: letters, sounds, greetings |
+| Listening texts | 3 |
 | Reading texts | 3 |
 | Writing prompts with samples | 3 |
 | Speaking cards | 6 |
-| Mini test | 1: grammar and reading |
+| Mock test | 1: listening, reading and grammar |
 
 All content is original. Official exam texts are not copied into the repository.
+
+The table counts the first part of each topic. More parts are added where the B1 list needs them, one
+pull request each.
 
 ### Rule pages
 
@@ -100,8 +184,10 @@ A word topic has the same shape as a grammar topic, so that the user learns the 
 page to read, ten exercises, mistakes that come back. Instead of a rule, the page is a word list:
 
 - the word, its translation and one short phrase where it is used;
-- what is needed to use it: the gender for a noun, the changed form if it surprises;
-- no pictures. In the topic of colours, a plain square shows the colour itself.
+- what is needed to use it: the gender for a noun, the three forms for an adjective, and a note if
+  something surprises;
+- no pictures. In the topic of colours, a plain square shows the colour itself. The name is always
+  next to it, so colour is never the only sign.
 
 Exercises ask for the word inside a phrase, by choosing or by typing, not for a bare translation.
 The words are reused in grammar topics: `kawa` learned in drinks is the `kawę` of the accusative.
@@ -170,6 +256,9 @@ Adding a language means adding `content/<code>/`. The code knows nothing about c
   its own section about articles.
 - A section has a title and a list of topics. A topic has a code, a name in the language itself
   (`biernik`), a plain question in the language of explanations ("Whom? What?") and an example.
+  A topic has parts, each with a level.
+- The levels of a language, their descriptions and the order of the roadmap are in the same file. An
+  exam is content too: its parts, and the list of topics it requires.
 - Exercises and rule pages mark **what changes**, wherever it is: `kaw[ę]` in Polish, `d[en] Hund`
   in German. The screens do not assume that it is the end of a word.
 - What does depend on the language is kept in one place for each: which letters count as forgotten
@@ -183,15 +272,16 @@ The user sees a choice of target language only when there is more than one.
 
 | Table | Key fields | Purpose |
 | --- | --- | --- |
-| `users` | id, display_name, target_language, ui_language, base_language, exam_date | One local user in the MVP |
-| `sections` | language, code, position, title | A block of the home screen, for example `pl.cases` |
-| `skills` | id, section, position, language, level, code, name, title | A topic, for example `pl.case.accusative` |
+| `users` | id, display_name, target_language, ui_language, base_language, level, exam_date | One local user in the MVP. `level` is only the level opened in the roadmap |
+| `sections` | language, code, position, title | A tab, for example `pl.cases` |
+| `topics` | code, section, position, name, title, example | What the user sees as one topic, for example `pl.case.accusative` |
+| `skills` | id, topic, position, language, level, code | A part of a topic at one level: one page and ten exercises |
 | `exercises` | id, skill_id, kind, payload (JSONB), content_version, checks, human_reviewed | Loaded from `content/` |
 | `rules` | skill_id, payload (JSONB), content_version, checks, human_reviewed | The page of a topic: a rule or a word list, loaded from `content/` |
 | `attempts` | id, user_id, exercise_id, answer, verdict, created_at | Append-only history |
 | `review_cards` | user_id, exercise_id, stage, due_at, learned_at | What comes back, and when |
 | `story_progress` | user_id, story_id, step, completed_at | Where the user stopped |
-| `test_sessions` | id, user_id, started_at, finished_at, result (JSONB) | Mini test |
+| `test_sessions` | id, user_id, started_at, finished_at, result (JSONB) | Mock test |
 | `writing_drafts` | id, user_id, prompt_id, text, checklist (JSONB), updated_at | Writing practice |
 | `content_reports` | id, user_id, exercise_id, comment, created_at | "Report a mistake" |
 
@@ -221,18 +311,19 @@ An attempt and its review card are saved in one transaction.
 
 | Method and path | Purpose |
 | --- | --- |
-| `GET /api/home` | What is due today, all sections and topics with their progress |
+| `GET /api/home` | What is due today, the roadmap, all sections and topics with their progress |
+| `GET /api/exam` | The parts of the exam, the topics it requires and their progress |
 | `GET /api/stories/{id}` | A story and the saved step |
 | `PUT /api/stories/{id}/progress` | Save the step |
 | `GET /api/skills/{code}` | A skill and its exercises, without the answers |
 | `GET /api/skills/{code}/rule` | The rule page of a topic |
 | `POST /api/exercises/{id}/attempts` | Check an answer and save it |
 | `GET /api/reviews/due` | Cards that are due now |
-| `POST /api/tests` | Start the mini test |
+| `POST /api/tests` | Start the mock test |
 | `POST /api/tests/{id}/finish` | Check it; the server decides whether time is up |
 | `PUT /api/writing/{prompt_id}` | Save a draft |
 | `GET /api/progress` | Results by skill |
-| `PATCH /api/me` | Change the interface or explanation language |
+| `PATCH /api/me` | Change the interface or explanation language, the level or the exam date |
 | `POST /api/reports` | Report a mistake in the content |
 | `GET /api/health` | Container health check |
 
@@ -242,23 +333,40 @@ An attempt and its review card are saved in one transaction.
 - Phone and desktop are both designed; desktop shows the word and the explanation side by side.
 - Works with the keyboard, visible focus, text contrast of at least 4.5:1, respects reduced motion.
 
-### The home screen
+### Home, tabs and topics
 
 The app opens on the home screen, and the name of the app in the header always leads back to it.
+Under the header there is one row of tabs, the same on every main screen:
 
-1. **Today**, at the top: how many mistakes are due, from all topics together, and one button to
-   start. If nothing is due, it offers the topic the user left last, or a new one.
-2. **Sections**, one under another. Each topic shows its name, the plain question it answers, one
-   example with the changing part on a block, and its state in words: new, "4 of 10", or the
-   number of mistakes to repeat. Colour is never the only sign.
+| Tab | What is there |
+| --- | --- |
+| **My way** (home) | "Today" and the roadmap |
+| **Cases**, **Verbs**, **Words**, **Stories** | All topics of the section |
+| **Exam B1** | Section 3, "Exam B1" |
 
-- All seven cases are on the screen from the start. A topic that is not written yet is shown as
-  "soon" and cannot be opened, so the user sees the whole map without dead ends.
-- No topic is locked, and there is no forced order. The order on the screen is the recommended one.
-- Every screen has its own address, for example `/pl/case/genitive`. The back button, reloading
-  and bookmarks work, and leaving a topic in the middle keeps the saved answers.
+- **A theme is not a tab.** Drinks and colours are inside Words. Themes will grow to dozens and
+  tabs will not, so the row stays short. A new tab appears only for a new kind of content.
+- Tabs come from `course.json`, so German shows its own.
+- Each tab has an address, for example `/pl/cases`. They are links: the back button, bookmarks and
+  opening in a new browser tab work. During practice the tabs are hidden, so that nothing distracts.
+- On a phone the row scrolls sideways, and the open tab is always fully visible.
+
+**Today**, at the top of the home screen: how many mistakes are due, from all topics together, and
+one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
+roadmap.
+
+**A section** shows its topics as large rows on a phone and as a grid on a desktop. Each topic has its
+name, the plain question it answers, one example with the changing part on a block, its levels, and
+its state in words: new, "4 of 10", or the number of mistakes to repeat. Colour is never the only sign.
+
+**A topic** shows its parts by level. If there is only one, it opens at once, without an extra step.
+
+- All seven cases are visible from the start. What is not written yet is "soon" and cannot be opened,
+  so the user sees the whole map without dead ends.
+- No topic is locked, and there is no forced order.
+- Every screen has its own address, for example `/pl/case/genitive`. Leaving a topic in the middle
+  keeps the saved answers.
 - Topics are not hidden in a select. A select is only for settings, such as the language.
-- On a phone topics are one column of large rows, on a desktop a grid.
 
 ### Motion
 
@@ -268,6 +376,9 @@ not added at the end. It shows what has changed; it never makes the user wait.
 | Moment | What moves |
 | --- | --- |
 | A screen or a phrase appears | The phrase first, then the answers, one after another |
+| Another tab | The block under the tab slides to the new one. The content comes from the same side |
+| A section opens | Topics rise one after another, all within 300 ms |
+| A topic under the pointer | The ending in its example lands on the block, as in practice |
 | Hover, focus, press | The control answers at once; nothing important is visible only on hover |
 | An ending is chosen | The ending lands on its block. This is the main animation of the app |
 | Right and wrong answers | Two different movements, both calm: a mistake is not punished |
@@ -322,10 +433,11 @@ Three settings are kept apart, because they answer different questions:
 The MVP is done when Ivan can:
 
 - [ ] start it with one command;
-- [ ] reach every topic from the home screen, and return to it from anywhere;
+- [ ] reach every topic both from the roadmap and from its tab, and return home from anywhere;
+- [ ] open the exam tab, see which required topics are still open, and practise all five parts;
 - [ ] finish three stories;
 - [ ] read the rule of each grammar topic and open it again after a mistake;
-- [ ] practise all seven cases, four verb topics and four word topics, and take the mini test;
+- [ ] practise all seven cases, four verb topics and four word topics, and take the mock test;
 - [ ] see a mistake come back (a development setting can move the clock);
 - [ ] restart the containers and keep the progress;
 - [ ] switch between Russian and English without losing progress;
@@ -338,7 +450,9 @@ The MVP is done when Ivan can:
 | Sign-in | Google OIDC with PKCE, server sessions, HttpOnly cookies, CSRF, CSP | Data already belongs to a user |
 | Profile | A page with personal settings; the language select moves there | Settings are already stored per user |
 | AI | Free text feedback, open dialogue, retrieval, evals | Services call checking through one interface |
-| Voice | Listening tasks, spoken answers | An exercise `kind` can be added |
+| More levels | B2, C1, C2, and more parts of every topic | A level is a field of a part |
+| Placement test | Finds the level to start from | The roadmap already opens at a chosen level |
+| Voice | Recordings by real people, spoken answers | An exercise `kind` can be added |
 | Google Cloud | Public release | The app already runs in containers |
 | Second target language | German A1: its own sections, rules and words | A language is a content folder, and a test proves it |
 | More word topics | Numbers, clothes, home, city, travel, work | A topic is data, not code |
@@ -348,15 +462,18 @@ Sign-in must be finished before the app is available to anyone else.
 
 ## 11. Order of work
 
-1. Repository, containers, CI, database, two languages, one exercise working end to end.
-2. Sections and topics, one pull request for each line:
-   1. the accusative as the model topic, then the genitive (done);
-   2. the home screen, sections described in content, addresses for every screen, "today";
-   3. the other cases: instrumental, locative, dative, nominative, vocative;
-   4. the first word topic, drinks, as a model, then food, colours, family;
-   5. verbs: present, past, future, aspect.
-3. Stories, and the screen that compares all cases of one word.
-4. Reading, writing, speaking cards, the mini test.
-5. Phone, desktop and motion polish, full run-through, fixes.
+1. Repository, containers, CI, database, two languages, one exercise working end to end. Done.
+2. The home screen, seven cases, drinks. Done.
+3. Food, colours, family: the first parts, A1.
+4. Tabs, topics with parts, levels and the roadmap. The first visit question. One pull request for
+   the data and one for the screens.
+5. Exam B1, one pull request for each line:
+   1. the tab: about the exam, what to know, the exam date;
+   2. listening and reading;
+   3. writing and speaking.
+6. Verbs: present, past, future, aspect. Then the parts that the B1 list still needs.
+7. The mock test: it needs the verbs.
+8. A0, stories, and the screen that compares all cases of one word.
+9. Phone, desktop and motion polish, full run-through, fixes.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.
