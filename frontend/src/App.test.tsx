@@ -62,7 +62,7 @@ const home: HomeData = {
 };
 
 const me = {
-  product_name: "Wordlify",
+  product_name: "Langlify",
   base_language: "ru" as const,
   ui_language: "ru" as const,
   level: "A1",
@@ -113,9 +113,9 @@ test("a topic opens from the home screen, and the name of the app leads back", a
   await userEvent.click(await screen.findByRole("link", { name: /biernik.*4 из 10/ }));
   expect(await screen.findByText("Тема pl.case.accusative")).toBeTruthy();
   expect(window.location.pathname).toBe("/pl/case/accusative");
-  expect(document.title).toBe("biernik · Wordlify");
+  expect(document.title).toBe("biernik · Langlify");
 
-  await userEvent.click(screen.getByRole("link", { name: "Wordlify" }));
+  await userEvent.click(screen.getByRole("link", { name: "Langlify" }));
   expect(await screen.findByRole("heading", { name: "Сегодня" })).toBeTruthy();
   // The progress is read again.
   expect(api.home).toHaveBeenCalledTimes(2);
@@ -136,7 +136,7 @@ test("an address opens its screen, and the back button works", async () => {
   window.history.replaceState(null, "", "/pl/case/genitive/a1");
   renderApp();
   expect(await screen.findByText("Тема pl.case.genitive")).toBeTruthy();
-  await userEvent.click(screen.getByRole("link", { name: "Wordlify" }));
+  await userEvent.click(screen.getByRole("link", { name: "Langlify" }));
   await screen.findByRole("heading", { name: "Сегодня" });
   window.history.back();
   expect(await screen.findByText("Тема pl.case.genitive")).toBeTruthy();

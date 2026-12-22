@@ -1,6 +1,6 @@
-# Wordlify: MVP specification
+# Langlify: MVP specification
 
-Status: draft 4. "Wordlify" is a working name.
+Status: draft 4.
 
 ## 1. Goal
 

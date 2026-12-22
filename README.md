@@ -1,4 +1,4 @@
-# Wordlify
+# Langlify
 
 A web app for learning languages, starting with Polish. It explains grammar with one simple idea
 at a time and brings your own mistakes back until they stick. Explanations are written separately
