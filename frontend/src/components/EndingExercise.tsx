@@ -4,6 +4,7 @@ import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { useTargetLanguage } from "../targetLanguage";
 import { Feedback, NextActions } from "./Answered";
+import { TypedInput } from "./TypedInput";
 
 interface Props {
   exercise: Exercise;
@@ -90,20 +91,15 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
 
         {!isChoosing && (
           <form className="typed" onSubmit={send}>
-            <input
+            <TypedInput
               // The only thing to do on this screen is to type.
               autoFocus
               aria-label={t("typeWord")}
-              lang={language}
-              autoCapitalize="none"
-              autoComplete="off"
-              autoCorrect="off"
-              spellCheck={false}
               maxLength={100}
               value={typed}
               disabled={Boolean(result)}
               data-wrong={result && !isCorrect}
-              onChange={(event) => setTyped(event.target.value)}
+              onChange={setTyped}
             />
             {!result && (
               <>

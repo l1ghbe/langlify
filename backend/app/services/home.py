@@ -2,7 +2,7 @@
 
 from collections import defaultdict
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import date, datetime, timedelta
 
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
@@ -121,3 +121,18 @@ def read_comparison(session: Session, user: User, code: str) -> Comparison:
 
 def is_level(session: Session, user: User, code: str) -> bool:
     return session.get(Level, (user.target_language, code)) is not None
+
+
+def count_answers(
+    session: Session, user: User, now: datetime, offset: timedelta
+) -> list[tuple[date, int]]:
+    """The last seven days of the user's own calendar, today last. Empty days are there too."""
+    today = (now - offset).date()
+    first = today - timedelta(days=6)
+    day = func.date(func.timezone("UTC", Attempt.created_at) - offset)
+    rows = session.execute(
+        select(day, func.count()).where(Attempt.user_id == user.id, day >= first).group_by(day)
+    ).all()
+    counts: dict[date, int] = {item: answers for item, answers in rows}
+    days = [first + timedelta(days=number) for number in range(7)]
+    return [(item, counts.get(item, 0)) for item in days]

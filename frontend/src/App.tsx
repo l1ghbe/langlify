@@ -8,6 +8,7 @@ import {
   type MeChanges,
   SIGNED_OUT,
   type Start,
+  type Topic,
 } from "./api/client";
 import { AccountMenu } from "./components/AccountMenu";
 import { AuthScreen } from "./components/AuthScreen";
@@ -27,9 +28,23 @@ import { Stories, StoryScreen } from "./components/Stories";
 import { Tabs } from "./components/Tabs";
 import { createTranslator, I18nContext, type Language, useI18n } from "./i18n";
 import { guessLanguage, LANGUAGES } from "./languages";
-import { findScreen, type Screen, storiesPath } from "./map";
+import { findScreen, partPath, placesByCode, type Screen, storiesPath } from "./map";
 import { codePath, HOME, Link, navigate, usePath } from "./router";
-import { TargetLanguageContext } from "./targetLanguage";
+import { LettersContext, TargetLanguageContext } from "./targetLanguage";
+
+/** Where a topic was opened: the list of its parts, or its section. */
+function backFrom(home: HomeData, topic: Topic) {
+  if (topic.parts.length > 1) return { href: codePath(topic.code), title: topic.name };
+  const section = home.sections.find((item) => item.topics.includes(topic));
+  return section ? { href: codePath(section.code), title: section.title } : undefined;
+}
+
+/** What to do after a topic, if there is anything else. */
+function following(home: HomeData, code: string) {
+  const next = home.next_topic?.code === code ? null : home.next_topic;
+  const place = next && placesByCode(home).get(next.code);
+  return place ? { href: partPath(place.topic, place.part), name: place.topic.name } : undefined;
+}
 
 interface ContentProps {
   home: HomeData;
@@ -63,9 +78,16 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: Con
     case "topic":
       return <TopicScreen topic={screen.topic} />;
     case "today":
-      return <Practice key="today" skillCode={null} />;
+      return <Practice key="today" skillCode={null} back={{ href: HOME, title: t("myWay") }} />;
     case "part":
-      return <Practice key={screen.part.code} skillCode={screen.part.code} />;
+      return (
+        <Practice
+          key={screen.part.code}
+          skillCode={screen.part.code}
+          back={backFrom(home, screen.topic)}
+          following={following(home, screen.part.code)}
+        />
+      );
     case "profile":
       return <ProfileScreen me={me} home={home} onStart={onStart} />;
     case "settings":
@@ -179,6 +201,7 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
 
   return (
     <TargetLanguageContext value={home.data?.language}>
+      <LettersContext value={home.data?.letters ?? ""}>
       <div className="page">
         <header>
           <Link className="brand" href={HOME}>
@@ -216,6 +239,7 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
           )}
         </main>
       </div>
+      </LettersContext>
     </TargetLanguageContext>
   );
 }

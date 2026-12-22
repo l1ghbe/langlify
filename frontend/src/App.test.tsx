@@ -35,6 +35,7 @@ const level = (code: string, parts: string[]) => ({
 
 const home: HomeData = {
   language: "pl",
+  letters: "ąę",
   due: 0,
   next_topic: { code: "pl.case.genitive", name: "dopełniacz", is_started: false },
   levels: [
@@ -80,6 +81,7 @@ beforeEach(() => {
   window.scrollTo = vi.fn();
   vi.spyOn(api, "me").mockResolvedValue(me);
   vi.spyOn(api, "home").mockResolvedValue(home);
+  vi.spyOn(api, "activity").mockResolvedValue([{ date: "2026-12-22", answers: 3 }]);
   vi.spyOn(api, "due").mockResolvedValue([]);
   vi.spyOn(api, "skill").mockImplementation(async (code) => ({
     code,
@@ -285,4 +287,24 @@ test("the date is one of the official ones that are still ahead", async () => {
   await userEvent.click(screen.getByRole("button", { name: "Изменить дату" }));
   await userEvent.click(screen.getByRole("button", { name: "Пока не знаю" }));
   expect(setGoal.mock.calls[1]?.[0]).toEqual({ ...goal, exam_date: null });
+});
+
+test("the week is shown without judging, and practice leads on to the next topic", async () => {
+  renderApp();
+  expect(await screen.findByText("3 ответа за семь дней")).toBeTruthy();
+  await userEvent.click(screen.getByRole("link", { name: /biernik.*4 из 10/ }));
+  expect((await screen.findByRole("link", { name: "← Падежи" })).getAttribute("href")).toBe(
+    "/pl/cases",
+  );
+  vi.spyOn(api, "answer").mockResolvedValue({
+    verdict: "correct",
+    accepted: "ę",
+    solution: "Piję kawę.",
+    reason: "Пью что?",
+    returns_in_days: null,
+  });
+  await userEvent.click(screen.getByRole("button", { name: "ę" }));
+  await userEvent.click(await screen.findByRole("button", { name: "Закончить" }));
+  const next = await screen.findByRole("link", { name: "Дальше: dopełniacz" });
+  expect(next.getAttribute("href")).toBe("/pl/case/genitive/a1");
 });

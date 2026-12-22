@@ -1,9 +1,9 @@
 """HTTP routes: translate requests into use cases, and results into JSON."""
 
-from datetime import datetime
-from typing import Any
+from datetime import datetime, timedelta
+from typing import Annotated, Any
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Query
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 
@@ -12,6 +12,7 @@ from app.api.schemas import (
     AttemptIn,
     AttemptOut,
     ComparisonOut,
+    DayOut,
     ExamAnswerOut,
     ExamAnswersIn,
     ExamDraft,
@@ -39,7 +40,7 @@ from app.api.schemas import (
     TopicOut,
     WordListOut,
 )
-from app.content import BaseLanguage, ChoiceExercise, SentenceExercise, WordPage
+from app.content import BaseLanguage, ChoiceExercise, SentenceExercise, WordPage, letters_of
 from app.db.models import Topic, User
 from app.domain.schedule import days_until
 from app.services.exams import (
@@ -51,7 +52,7 @@ from app.services.exams import (
     save_draft,
     set_goal,
 )
-from app.services.home import PartProgress, is_level, read_comparison, read_home
+from app.services.home import PartProgress, count_answers, is_level, read_comparison, read_home
 from app.services.mock_exam import (
     WrongMomentError,
     drop_test,
@@ -104,6 +105,18 @@ def update_me(
     return MeOut.of(user, settings.product_name)
 
 
+@router.get("/activity")
+def read_activity(
+    session: SessionDep,
+    user: UserDep,
+    now: NowDep,
+    offset: Annotated[int, Query(ge=-14 * 60, le=14 * 60)] = 0,
+) -> list[DayOut]:
+    """Answers in each of the last seven days. `offset`: minutes from the user's time to UTC."""
+    days = count_answers(session, user, now, timedelta(minutes=offset))
+    return [DayOut(date=day, answers=answers) for day, answers in days]
+
+
 @router.get("/home")
 def read_home_screen(
     session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
@@ -136,6 +149,7 @@ def read_home_screen(
     following = home.next_part
     return HomeOut(
         language=user.target_language,
+        letters=letters_of(user.target_language),
         due=home.due,
         next_topic=NextTopicOut(
             code=following.skill.code,

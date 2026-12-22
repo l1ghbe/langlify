@@ -18,6 +18,7 @@ const anna: Me = {
 };
 const home: HomeData = {
   language: "pl",
+  letters: "",
   due: 0,
   next_topic: null,
   levels: [{ code: "A1", title: "Первые фразы", about: "", start: "Знаю слова", parts: [] }],
@@ -36,10 +37,15 @@ beforeEach(() => {
   window.scrollTo = vi.fn();
   vi.spyOn(navigator, "language", "get").mockReturnValue("ru-RU");
   sent = [];
-  server = { "GET /app": [200, { product_name: "Langlify" }], "GET /home": [200, home] };
+  server = {
+    "GET /app": [200, { product_name: "Langlify" }],
+    "GET /home": [200, home],
+  };
   vi.spyOn(window, "fetch").mockImplementation(async (url, init) => {
     const call = `${init?.method ?? "GET"} ${String(url).replace("/api", "")}`;
     sent.push({ call, body: init?.body ? JSON.parse(String(init.body)) : undefined });
+    // The week is an extra of the home screen. These tests are not about it.
+    if (call.startsWith("GET /activity")) return new Response("[]");
     const answer = server[call] ?? [401, { detail: "signed_out" }];
     const [status, body] = typeof answer === "function" ? answer() : answer;
     return new Response(body === undefined ? null : JSON.stringify(body), { status });

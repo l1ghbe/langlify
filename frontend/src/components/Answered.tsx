@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import type { AttemptResult, Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { burst } from "../motion";
+import { ListenButton } from "./ListenButton";
 
 interface FeedbackProps {
   result: AttemptResult | undefined;
@@ -65,6 +66,7 @@ export function NextActions({ exercise, result, isLast, onNext, onOpenRule }: Ne
       <button type="button" className="secondary" disabled={!result} onClick={onOpenRule}>
         {t(exercise.page)}
       </button>
+      {result && <ListenButton text={result.solution} />}
       <button
         ref={nextButton}
         type="button"
