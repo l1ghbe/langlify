@@ -11,8 +11,15 @@ export function RuleDialog({ skillCode, onClose }: { skillCode: string; onClose:
     if (!dialog.current?.open) dialog.current?.showModal();
   }, []);
 
+  // The dialog leaves smoothly, and only then is taken off the page.
+  const leave = async () => {
+    const running = dialog.current?.getAnimations?.() ?? [];
+    await Promise.allSettled(running.map((animation) => animation.finished));
+    onClose();
+  };
+
   return (
-    <dialog ref={dialog} className="rule-dialog" aria-label={t("rule")} onClose={onClose}>
+    <dialog ref={dialog} className="rule-dialog" aria-label={t("rule")} onClose={leave}>
       <div className="rule-close">
         {/* close() also returns focus to the button that opened the rule. */}
         <button type="button" className="secondary" onClick={() => dialog.current?.close()}>

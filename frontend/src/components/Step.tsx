@@ -20,7 +20,7 @@ export function Step({ name, question, counts, href, done = isDone(counts) }: St
   const content = (
     <>
       <span className={`step-mark step-${state}`} aria-hidden="true" />
-      <span className="step-name" lang={language}>
+      <span className="step-name" data-morph lang={language}>
         {name}
       </span>
       <span className="step-question">{question}</span>

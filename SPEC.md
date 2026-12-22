@@ -400,6 +400,8 @@ not added at the end. It shows what has changed; it never makes the user wait.
 | Hover, focus, press | The control answers at once; nothing important is visible only on hover |
 | An ending is chosen | The ending lands on its block. This is the main animation of the app |
 | Right and wrong answers | Two different movements, both calm: a mistake is not punished |
+| Another screen | The old one fades away, the header stays. The name of a topic grows into the title of its screen, and "back" returns it to the list |
+| A rule opens over a phrase | It slides up over the phrase and goes back down |
 | Loading | A placeholder in the shape of the coming content. It appears only if waiting is noticeable |
 | The language changes | The old text gives way to the new one, without a jump of the layout |
 
@@ -407,7 +409,10 @@ not added at the end. It shows what has changed; it never makes the user wait.
   up to 500 ms for the ending.
 - Input is never blocked by an animation: a quick user can answer before it ends.
 - Only `transform` and `opacity` are animated where possible, so that it stays smooth on a phone.
-- With reduced motion turned on, things change without movement.
+- With motion turned off, things change without movement. The switch is `frontend/src/motion.ts`: `auto`
+  follows the system, `on` and `off` are the choice of the user. It is stored on the device, because it is
+  about the battery. Until there is a settings page, `/?motion=on`, `off` or `auto` changes it.
+- The old screen waits for the texts of the new one for 200 ms at most.
 - CSS first. A library is added only for something that CSS cannot do.
 
 ### Controls
@@ -466,7 +471,7 @@ The MVP is done when Ivan can:
 | Step | What it adds | Why the MVP does not block it |
 | --- | --- | --- |
 | Sign-in | Google OIDC with PKCE, server sessions, HttpOnly cookies, CSRF, CSP | Data already belongs to a user |
-| Profile | A page with personal settings; the language select moves there | Settings are already stored per user |
+| Profile | A page with personal settings: the language select moves there, and the switch for motion gets a place | Settings are already stored per user |
 | AI | Free text feedback, open dialogue, retrieval, evals | Services call checking through one interface |
 | More levels | B2, C1, C2, and more parts of every topic | A level is a field of a part |
 | Placement test | Finds the level to start from | The roadmap already opens at a chosen level |

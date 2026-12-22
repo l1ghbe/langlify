@@ -34,13 +34,13 @@ function Content({ home, screen, me, onStart, onGoal }: ContentProps) {
     case "home":
       return <Home home={home} me={me} onStart={onStart} />;
     case "section":
-      return <SectionScreen section={screen.section} />;
+      return <SectionScreen key={screen.section.code} section={screen.section} />;
     case "exam":
       return <ExamScreen exam={screen.exam} home={home} me={me} onGoal={onGoal} />;
     case "examPart":
-      return <ExamPractice exam={screen.exam} part={screen.part} taskId={screen.task} />;
+      return <ExamPractice key={`${screen.part}/${screen.task}`} exam={screen.exam} part={screen.part} taskId={screen.task} />;
     case "topic":
-      return <TopicScreen topic={screen.topic} />;
+      return <TopicScreen key={screen.topic.code} topic={screen.topic} />;
     case "today":
       return <Practice key="today" skillCode={null} />;
     case "part":

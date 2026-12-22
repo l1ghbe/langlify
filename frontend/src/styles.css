@@ -2,6 +2,7 @@
   --green: #0c4634;
   --pink: #ffb0d0;
   --mint: #cfe5dc;
+  --tint: rgb(255 176 208 / 0.14);
   /* Motion: short for controls, longer for content, the longest for the ending. */
   --time-control: 150ms;
   --time-content: 300ms;
@@ -65,6 +66,9 @@ main:focus {
 }
 
 .page > header {
+  /* Above the tabs, also while both have names in a transition. */
+  position: relative;
+  z-index: 2;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -1616,7 +1620,10 @@ html:has(.rule-dialog[open]) {
 .start-answers > li,
 .topics > li,
 .parts > li,
-.rule-dialog {
+.exam-tasks > li,
+.exam-sessions > li,
+.exam-why,
+.exam-text {
   animation: rise var(--time-content) var(--ease) backwards;
 }
 
@@ -1641,19 +1648,19 @@ html:has(.rule-dialog[open]) {
 }
 
 /* Rows rise one after another, but the last ones do not keep anybody waiting. */
-:is(.topics, .parts, .start-answers) > :nth-child(2) {
+:is(.topics, .parts, .start-answers, .exam-tasks, .exam-sessions) > :nth-child(2) {
   animation-delay: 40ms;
 }
 
-:is(.topics, .parts, .start-answers) > :nth-child(3) {
+:is(.topics, .parts, .start-answers, .exam-tasks, .exam-sessions) > :nth-child(3) {
   animation-delay: 80ms;
 }
 
-:is(.topics, .parts, .start-answers) > :nth-child(4) {
+:is(.topics, .parts, .start-answers, .exam-tasks, .exam-sessions) > :nth-child(4) {
   animation-delay: 120ms;
 }
 
-:is(.topics, .parts, .start-answers) > :nth-child(n + 5) {
+:is(.topics, .parts, .start-answers, .exam-tasks, .exam-sessions) > :nth-child(n + 5) {
   animation-delay: 160ms;
 }
 
@@ -1688,14 +1695,76 @@ main[data-from="left"] > :is(.map, .home) {
   transform: scale(0.96);
 }
 
+/* A row fills from the side where reading starts, and its name makes a small step. */
+a.topic-item,
+a.step,
+a.part,
+.level-button,
+.exam-task,
+.start-answer,
+.exam-session:not([aria-pressed="true"]) {
+  background: linear-gradient(var(--tint), var(--tint)) no-repeat left / 0 100%;
+  transition:
+    background-size var(--time-content) var(--ease),
+    transform var(--time-control) var(--ease);
+}
+
+.topic-item > *,
+.step-name,
+.step-question,
+.part-title,
+.level-code {
+  transition: transform var(--time-content) var(--ease);
+}
+
+.exam-task {
+  transition:
+    background-size var(--time-content) var(--ease),
+    padding var(--time-content) var(--ease);
+}
+
+.quiet,
+.goal a,
+.themes a,
+.exam-links a,
+.exam-practise,
+.exam-back {
+  transition:
+    color var(--time-control),
+    text-underline-offset var(--time-control) var(--ease);
+}
+
 @media (hover: hover) {
   a.topic-item:hover,
   a.step:hover,
   a.part:hover,
+  .level-button:hover,
+  .exam-task:hover,
   .start-answer:hover,
-  .exam-session:not([aria-pressed="true"]):hover,
-  .tab:not([aria-current]):hover {
-    background: rgb(255 176 208 / 0.14);
+  .exam-session:not([aria-pressed="true"]):hover {
+    background-size: 100% 100%;
+  }
+
+  a.topic-item:hover > :not(.topic-state),
+  a.step:hover :is(.step-name, .step-question),
+  a.part:hover .part-title {
+    transform: translateX(8px);
+  }
+
+  .level-button:hover .level-code {
+    transform: scale(1.08);
+  }
+
+  .level-button:hover::after {
+    transform: translateY(3px) rotate(45deg);
+  }
+
+  .level-button[aria-expanded="true"]:hover::after {
+    transform: translateY(3px) rotate(225deg);
+  }
+
+  .exam-task:hover {
+    padding-left: 12px;
   }
 
   /* The ending lands on its block again, as in practice. */
@@ -1707,25 +1776,38 @@ main[data-from="left"] > :is(.map, .home) {
     transform: scale(1.25);
   }
 
-  .quiet:hover {
-    color: white;
+  .tab:not([aria-current]):hover,
+  .select-button:hover,
+  .secondary:hover {
+    background: var(--tint);
   }
 
-  .select-button:hover {
-    background: rgb(255 176 208 / 0.14);
+  .exam-option:not([data-result], :has(input:checked)):hover {
+    border-color: var(--pink);
+    background: var(--tint);
+  }
+
+  fieldset:disabled .exam-option:not([data-result]):hover {
+    border-color: rgb(255 176 208 / 0.45);
+    background: none;
+  }
+
+  :is(.quiet, .goal a, .themes a, .exam-links a, .exam-practise, .exam-back):hover {
+    color: white;
+    text-underline-offset: 7px;
   }
 
   .ending:hover:not(:disabled, :active) {
-    background: rgb(255 176 208 / 0.14);
+    background: var(--tint);
     transform: scale(1.04);
   }
 
-  .primary:hover {
+  .primary:hover:not(:disabled) {
     background: var(--pink);
   }
 
-  .secondary:hover {
-    background: rgb(255 176 208 / 0.14);
+  :is(.primary, .secondary):hover:not(:disabled, :active) {
+    transform: translateY(-3px);
   }
 }
 
@@ -1822,21 +1904,168 @@ main[data-from="left"] > :is(.map, .home) {
   }
 }
 
-/* Things still change, but nothing moves. The placeholder keeps its delay, so it does not flash. */
-@media (prefers-reduced-motion: reduce) {
+/* The rule opens over the phrase and goes back down. */
+.rule-dialog {
+  transform: translateY(100%);
+  transition:
+    transform var(--time-content) var(--ease),
+    overlay var(--time-content) allow-discrete,
+    display var(--time-content) allow-discrete;
+}
+
+.rule-dialog[open] {
+  transform: none;
+}
+
+@starting-style {
+  .rule-dialog[open] {
+    transform: translateY(100%);
+  }
+}
+
+/* A sample answer opens to its own height, where the browser can do it. */
+.prompt-sample {
+  interpolate-size: allow-keywords;
+}
+
+.prompt-sample::details-content {
+  height: 0;
+  overflow: clip;
+  opacity: 0;
+  transition:
+    height var(--time-content) var(--ease),
+    opacity var(--time-content),
+    content-visibility var(--time-content) allow-discrete;
+}
+
+.prompt-sample[open]::details-content {
+  height: auto;
+  opacity: 1;
+}
+
+/* From one screen to another (motion.ts). The old one fades above the new one, which is already
+   appearing in its own way. The header and the tabs stay where they are. */
+[data-leaving] .page > header {
+  view-transition-name: header;
+}
+
+[data-leaving] .tabs {
+  view-transition-name: tabs;
+}
+
+/* A press during the transition goes to the new screen. */
+::view-transition {
+  pointer-events: none;
+}
+
+::view-transition-old(*),
+::view-transition-new(*) {
+  mix-blend-mode: normal;
+}
+
+::view-transition-new(*) {
+  animation: none;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+  animation: leave 150ms ease-out both;
+}
+
+:root:has(main[data-from="right"])::view-transition-old(root) {
+  animation-name: leave-left;
+}
+
+:root:has(main[data-from="left"])::view-transition-old(root) {
+  animation-name: leave-right;
+}
+
+::view-transition-group(header),
+::view-transition-group(tabs) {
+  animation: none;
+}
+
+::view-transition-old(header):not(:only-child),
+::view-transition-old(tabs):not(:only-child) {
+  display: none;
+}
+
+::view-transition-old(tabs):only-child,
+::view-transition-old(header):only-child {
+  animation: leave 150ms ease-out both;
+}
+
+::view-transition-new(tabs):only-child {
+  animation: fade var(--time-content) backwards;
+}
+
+/* The name of a topic grows into the title. The letters keep their proportions. */
+::view-transition-group(title) {
+  animation-duration: 380ms;
+  animation-timing-function: var(--ease);
+}
+
+::view-transition-old(title),
+::view-transition-new(title) {
+  width: auto;
+  height: 100%;
+}
+
+::view-transition-old(title) {
+  animation: leave-still 200ms ease-out both;
+}
+
+::view-transition-new(title):not(:only-child) {
+  animation: fade 200ms ease-out both;
+}
+
+@keyframes leave {
+  to {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes leave-left {
+  to {
+    opacity: 0;
+    transform: translateX(-32px);
+  }
+}
+
+@keyframes leave-right {
+  to {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+}
+
+@keyframes leave-still {
+  to {
+    opacity: 0;
+  }
+}
+
+/* The switch (motion.ts): things still change, but nothing moves. The placeholder keeps its delay,
+   so it does not flash. */
+[data-motion="off"] {
   *:not(.skeleton),
-  *::after {
+  *::before,
+  *::after,
+  *::backdrop {
     animation: none !important;
     transition: none !important;
   }
 
-  .ending:active:not(:disabled),
-  .ending:hover:not(:disabled),
-  .primary:active,
-  .secondary:active,
-  .start-answer:active,
-  .exam-session:active,
-  a.step:hover .step-mark {
-    transform: none;
+  /* Apart from the rest: a browser that does not know it would drop the whole rule. */
+  *::details-content {
+    transition: none !important;
+  }
+
+  :is(.ending, .primary, .secondary, .start-answer, .exam-session, .exam-task):is(:hover, :active),
+  a.topic-item:hover > *,
+  a:hover :is(.step-name, .step-question, .part-title, .step-mark),
+  .level-button:hover .level-code {
+    transform: none !important;
   }
 }

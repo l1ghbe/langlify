@@ -2,6 +2,7 @@ import { keepPreviousData, useQuery, useQueryClient } from "@tanstack/react-quer
 import { useState } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
+import { transition } from "../motion";
 import { HOME, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { EndingExercise } from "./EndingExercise";
@@ -69,13 +70,15 @@ export function Practice({ skillCode }: Props) {
     </Link>
   );
 
+  const startPhrases = () => transition(() => setIsIntroRead(true), { top: 0 });
+
   // The first visit to a topic starts with its rule.
   if (skillCode && !isIntroRead && exercises.every((exercise) => exercise.state === "new")) {
     return (
       <>
         <RulePage skillCode={skillCode} />
         <div className="rule-start">
-          <button type="button" className="primary" onClick={() => setIsIntroRead(true)}>
+          <button type="button" className="primary" onClick={startPhrases}>
             {t("startPractice")}
           </button>
         </div>

@@ -10,7 +10,7 @@ function TopicItem({ topic }: { topic: Topic }) {
   const language = useTargetLanguage();
   const content = (
     <>
-      <span className="topic-name" lang={language}>
+      <span className="topic-name" data-morph lang={language}>
         {topic.name}
       </span>
       <span className="topic-state">

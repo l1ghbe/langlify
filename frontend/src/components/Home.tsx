@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import type { HomeData, Level, Me, Start } from "../api/client";
 import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
+import { transition } from "../motion";
 import { partPath, type Place, placesByCode } from "../map";
 import { codePath, Link, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
@@ -156,9 +157,11 @@ export function Home({ home, me, onStart }: HomeProps) {
         home={home}
         isFirst={level === null}
         onStart={(start) => {
-          setIsChoosing(false);
-          setToggled({});
           onStart(start);
+          transition(() => {
+            setIsChoosing(false);
+            setToggled({});
+          });
         }}
       />
     );
@@ -178,7 +181,7 @@ export function Home({ home, me, onStart }: HomeProps) {
               </p>
             )}
           </div>
-          <button type="button" className="quiet" onClick={() => setIsChoosing(true)}>
+          <button type="button" className="quiet" onClick={() => transition(() => setIsChoosing(true))}>
             {t("changeLevel")}
           </button>
         </div>
