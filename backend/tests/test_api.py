@@ -109,9 +109,16 @@ def test_rule_page_follows_the_language(client: TestClient) -> None:
 
 def test_home_shows_all_sections_and_progress(client: TestClient, clock: Clock) -> None:
     home = client.get("/api/home").json()
-    assert [len(section["topics"]) for section in home["sections"]] == [7, 4, 4]
-    written = [topic for part in home["sections"] for topic in part["topics"] if topic["total"]]
-    first = written[0]
+    assert [len(section["topics"]) for section in home["sections"]] == [7, 6, 5]
+    parts = {
+        part["code"]: {**part, "name": topic["name"]}
+        for section in home["sections"]
+        for topic in section["topics"]
+        for part in topic["parts"]
+    }
+    first = next(
+        parts[code] for level in home["levels"] for code in level["parts"] if parts[code]["total"]
+    )
     assert home["next_topic"] == {
         "code": first["code"],
         "name": first["name"],
@@ -160,3 +167,26 @@ def test_a_colour_has_three_forms_and_a_square_instead_of_a_gender(client: TestC
     assert red["forms"] == ["czerwony", "czerwona", "czerwone"]
     assert red["swatch"] == "#d62828"
     assert red["gender"] is None
+
+
+def test_a_topic_has_parts_and_the_roadmap_has_the_same_ones(client: TestClient) -> None:
+    home = client.get("/api/home").json()
+    assert [level["code"] for level in home["levels"]] == ["A0", "A1", "A2", "B1"]
+    genitive = home["sections"][0]["topics"][1]
+    assert [(part["code"], part["level"]) for part in genitive["parts"]] == [
+        ("pl.case.genitive", "A1"),
+        ("pl.case.genitive.a2", "A2"),
+        ("pl.case.genitive.b1", "B1"),
+    ]
+    assert "pl.case.genitive.a2" in home["levels"][2]["parts"]
+
+
+def test_the_next_topic_follows_the_chosen_level(client: TestClient) -> None:
+    assert client.get("/api/me").json()["level"] is None
+    assert client.get("/api/home").json()["next_topic"]["code"] == "pl.case.nominative"
+
+    assert client.patch("/api/me", json={"level": "A2"}).json()["level"] == "A2"
+    assert client.get("/api/home").json()["next_topic"]["code"] == "pl.case.dative"
+    # Changing something else does not reset it.
+    assert client.patch("/api/me", json={"base_language": "en"}).json()["level"] == "A2"
+    assert client.patch("/api/me", json={"level": "Z9"}).status_code == 422

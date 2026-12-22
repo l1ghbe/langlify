@@ -13,11 +13,14 @@ class MeOut(BaseModel):
     product_name: str
     base_language: BaseLanguage
     ui_language: BaseLanguage
+    # None: the user has not chosen where to start.
+    level: str | None
 
 
 class MeUpdate(BaseModel):
     base_language: BaseLanguage | None = None
     ui_language: BaseLanguage | None = None
+    level: str | None = None
 
 
 class ExerciseOut(BaseModel):
@@ -41,15 +44,36 @@ class ExampleOut(BaseModel):
     translation: str
 
 
+class PartOut(BaseModel):
+    """A topic at one level. Its code opens the page and the exercises."""
+
+    code: str
+    level: str
+    title: str | None
+    # 0: the part is not written yet.
+    total: int
+    answered: int
+    due: int
+
+
 class TopicOut(BaseModel):
     code: str
     name: str
     title: str
     example: ExampleOut
-    # 0: the topic is not written yet.
+    parts: list[PartOut]
+    # All parts together.
     total: int
     answered: int
     due: int
+
+
+class LevelOut(BaseModel):
+    code: str
+    title: str
+    about: str
+    # Codes of parts, in the recommended order.
+    parts: list[str]
 
 
 class SectionOut(BaseModel):
@@ -69,6 +93,7 @@ class HomeOut(BaseModel):
     language: str
     due: int
     next_topic: NextTopicOut | None
+    levels: list[LevelOut]
     sections: list[SectionOut]
 
 

@@ -10,7 +10,7 @@ from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from app.config import get_settings
-from app.db.models import Exercise, Rule, Section, Skill, User
+from app.db.models import Exercise, Level, Rule, Section, Skill, Topic, User
 from app.db.session import get_engine
 
 BaseLanguage = Literal["ru", "en"]
@@ -19,6 +19,10 @@ Check = Literal["dictionary", "sources", "second_reading"]
 
 class StrictModel(BaseModel):
     model_config = ConfigDict(extra="forbid")
+
+
+def _has_repeats(items: list[str]) -> bool:
+    return len(set(items)) != len(items)
 
 
 class LocalizedText(StrictModel):
@@ -176,31 +180,79 @@ class WordPage(StrictModel):
 type Page = RulePage | WordPage
 
 
-class Topic(StrictModel):
+class TopicPart(StrictModel):
+    """A topic at one level: one page and its exercises."""
+
     code: str
-    level: Literal["A1", "A2", "B1"]
+    level: str
+    # What this part is about. Needed only to tell the parts of one topic apart.
+    title: LocalizedText | None = None
+
+
+class CourseTopic(StrictModel):
+    code: str
     # In the language itself: "biernik".
     name: str
     title: LocalizedText
     example: Example
+    # In the order of levels.
+    parts: list[TopicPart] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def parts_can_be_told_apart(self) -> Self:
+        if len(self.parts) > 1 and not all(part.title for part in self.parts):
+            raise ValueError(f"{self.code}: every part of a topic with several needs a title")
+        if _has_repeats([part.level for part in self.parts]):
+            raise ValueError(f"{self.code}: only one part for each level")
+        return self
+
+
+class CourseLevel(StrictModel):
+    """A step of the roadmap."""
+
+    code: str
+    title: LocalizedText
+    # What the user will be able to do.
+    about: LocalizedText
+    # Codes of topic parts, in the recommended order.
+    parts: list[str] = Field(min_length=1)
 
 
 class CourseSection(StrictModel):
     code: str
     title: LocalizedText
     about: LocalizedText
-    topics: list[Topic] = Field(min_length=1)
+    topics: list[CourseTopic] = Field(min_length=1)
 
 
 class Course(StrictModel):
-    """The home screen of one language: its sections and topics, in order."""
+    """The map of one language: the same parts of topics, by level and by section."""
 
     language: str
+    levels: list[CourseLevel] = Field(min_length=1)
     sections: list[CourseSection] = Field(min_length=1)
 
     @property
-    def topics(self) -> list[Topic]:
+    def topics(self) -> list[CourseTopic]:
         return [topic for section in self.sections for topic in section.topics]
+
+    @property
+    def parts(self) -> list[TopicPart]:
+        return [part for topic in self.topics for part in topic.parts]
+
+    @model_validator(mode="after")
+    def roadmap_has_every_part_once(self) -> Self:
+        in_topics = sorted((part.level, part.code) for part in self.parts)
+        in_levels = sorted((level.code, code) for level in self.levels for code in level.parts)
+        if in_topics != in_levels:
+            different = sorted(set(in_topics) ^ set(in_levels))
+            raise ValueError(f"levels and topics must have the same parts: {different}")
+        order = [level.code for level in self.levels]
+        for topic in self.topics:
+            levels = [order.index(part.level) for part in topic.parts]
+            if levels != sorted(levels):
+                raise ValueError(f"{topic.code}: parts must go in the order of levels")
+        return self
 
 
 class Content(NamedTuple):
@@ -219,10 +271,6 @@ def _read[Model: BaseModel](content_dir: Path, pattern: str, model: type[Model])
     return [model.model_validate_json(path.read_text(encoding="utf-8")) for path in paths]
 
 
-def _has_repeats(items: list[str]) -> bool:
-    return len(set(items)) != len(items)
-
-
 def read_content(content_dir: Path) -> Content:
     """Every folder is a language. Nothing here depends on which one."""
     courses = _read(content_dir, "*/course.json", Course)
@@ -231,15 +279,16 @@ def read_content(content_dir: Path) -> Content:
     words = _read(content_dir, "*/words/*.json", WordPage)
     content = Content(courses, skills, rules, words)
 
+    parts = [part.code for course in courses for part in course.parts]
     topics = [topic.code for course in courses for topic in course.topics]
-    if _has_repeats(topics):
-        raise ValueError("topic codes must be unique")
+    if _has_repeats(topics) or _has_repeats(parts):
+        raise ValueError("codes of topics and of their parts must be unique")
     if _has_repeats([exercise.id for file in skills for exercise in file.exercises]):
         raise ValueError("exercise ids must be unique")
     written = sorted(file.skill for file in skills)
     if sorted(page.skill for page in content.pages) != written or _has_repeats(written):
         raise ValueError("every topic with exercises needs exactly one rule page or word list")
-    if unknown := set(written) - set(topics):
+    if unknown := set(written) - set(parts):
         raise ValueError(f"topics missing from course.json: {sorted(unknown)}")
     return content
 
@@ -247,9 +296,11 @@ def read_content(content_dir: Path) -> Content:
 def load_content(session: Session, content: Content) -> None:
     """Safe to run again: changed items are updated, removed ones are hidden."""
     session.execute(update(Exercise).values(is_active=False))
-    session.execute(update(Skill).values(section_code=None))
+    session.execute(update(Skill).values(topic_code=None))
     session.execute(delete(Rule))
+    session.execute(delete(Topic))
     session.execute(delete(Section))
+    session.execute(delete(Level))
     for course in content.courses:
         _load_course(session, course)
     for file in content.skills:
@@ -271,22 +322,50 @@ def load_content(session: Session, content: Content) -> None:
 
 
 def _load_course(session: Session, course: Course) -> None:
-    for section_position, section in enumerate(course.sections):
-        session.execute(
-            insert(Section).values(
-                code=section.code,
-                language=course.language,
-                position=section_position,
-                title=section.title.model_dump(),
-                about=section.about.model_dump(),
-            )
+    session.add_all(
+        Level(
+            language=course.language,
+            code=level.code,
+            position=position,
+            title=level.title.model_dump(),
+            about=level.about.model_dump(),
         )
-        for position, topic in enumerate(section.topics):
+        for position, level in enumerate(course.levels)
+    )
+    session.add_all(
+        Section(
+            code=section.code,
+            language=course.language,
+            position=position,
+            title=section.title.model_dump(),
+            about=section.about.model_dump(),
+        )
+        for position, section in enumerate(course.sections)
+    )
+    session.add_all(
+        Topic(
+            code=topic.code,
+            section_code=section.code,
+            position=position,
+            name=topic.name,
+            title=topic.title.model_dump(),
+            example=topic.example.model_dump(),
+        )
+        for section in course.sections
+        for position, topic in enumerate(section.topics)
+    )
+    # The skills below point at these rows.
+    session.flush()
+    in_roadmap = {code: place for level in course.levels for place, code in enumerate(level.parts)}
+    for topic in course.topics:
+        for part in topic.parts:
             row = {
-                **topic.model_dump(),
+                "code": part.code,
+                "topic_code": topic.code,
                 "language": course.language,
-                "section_code": section.code,
-                "position": position,
+                "level": part.level,
+                "position": in_roadmap[part.code],
+                "title": part.title.model_dump() if part.title else None,
             }
             session.execute(
                 insert(Skill).values(row).on_conflict_do_update(index_elements=["code"], set_=row)
@@ -302,6 +381,7 @@ def ensure_local_user(session: Session) -> None:
                 target_language="pl",
                 base_language="ru",
                 ui_language=None,
+                level=None,
             )
         )
 

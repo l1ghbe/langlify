@@ -1,5 +1,36 @@
 {
   "language": "xx",
+  "levels": [
+    {
+      "code": "one",
+      "title": {
+        "ru": "Текст",
+        "en": "Text"
+      },
+      "about": {
+        "ru": "Текст",
+        "en": "Text"
+      },
+      "parts": [
+        "xx.start.later",
+        "xx.start.mi"
+      ]
+    },
+    {
+      "code": "two",
+      "title": {
+        "ru": "Текст",
+        "en": "Text"
+      },
+      "about": {
+        "ru": "Текст",
+        "en": "Text"
+      },
+      "parts": [
+        "xx.start.mi.two"
+      ]
+    }
+  ],
   "sections": [
     {
       "code": "xx.starts",
@@ -14,7 +45,6 @@
       "topics": [
         {
           "code": "xx.start.mi",
-          "level": "A1",
           "name": "mitano",
           "title": {
             "ru": "Текст",
@@ -26,11 +56,28 @@
               "ru": "Текст",
               "en": "Text"
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "xx.start.mi",
+              "level": "one",
+              "title": {
+                "ru": "Текст",
+                "en": "Text"
+              }
+            },
+            {
+              "code": "xx.start.mi.two",
+              "level": "two",
+              "title": {
+                "ru": "Текст",
+                "en": "Text"
+              }
+            }
+          ]
         },
         {
           "code": "xx.start.later",
-          "level": "A1",
           "name": "later",
           "title": {
             "ru": "Текст",
@@ -42,7 +89,13 @@
               "ru": "Текст",
               "en": "Text"
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "xx.start.later",
+              "level": "one"
+            }
+          ]
         }
       ]
     }

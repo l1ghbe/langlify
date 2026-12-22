@@ -12,7 +12,7 @@ from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 class Base(DeclarativeBase):
     type_annotation_map: ClassVar[dict[Any, Any]] = {
         datetime: DateTime(timezone=True),
-        dict[str, Any]: JSONB,
+        dict[str, Any]: JSONB(none_as_null=True),
     }
 
 
@@ -26,10 +26,24 @@ class User(Base):
     base_language: Mapped[str]
     # None: the buttons follow the language of explanations.
     ui_language: Mapped[str | None]
+    # Where the roadmap opens. None: the user has not been asked yet.
+    level: Mapped[str | None]
+
+
+class Level(Base):
+    """A step of the roadmap, for example A1."""
+
+    __tablename__ = "levels"
+
+    language: Mapped[str] = mapped_column(primary_key=True)
+    code: Mapped[str] = mapped_column(primary_key=True)
+    position: Mapped[int]
+    title: Mapped[dict[str, Any]]
+    about: Mapped[dict[str, Any]]
 
 
 class Section(Base):
-    """A block of the home screen."""
+    """A tab, for example all cases."""
 
     __tablename__ = "sections"
 
@@ -40,20 +54,34 @@ class Section(Base):
     about: Mapped[dict[str, Any]]
 
 
+class Topic(Base):
+    """What the user sees as one topic. It has a part for every level where it grows."""
+
+    __tablename__ = "topics"
+
+    code: Mapped[str] = mapped_column(primary_key=True)
+    section_code: Mapped[str] = mapped_column(ForeignKey("sections.code"))
+    position: Mapped[int]
+    name: Mapped[str]
+    title: Mapped[dict[str, Any]]
+    example: Mapped[dict[str, Any]]
+
+
 class Skill(Base):
-    """A topic. It may have no exercises yet."""
+    """A part of a topic at one level: one page and its exercises. It may be not written yet."""
 
     __tablename__ = "skills"
 
     code: Mapped[str] = mapped_column(primary_key=True)
-    # None: the topic was removed from the content, but its history stays.
-    section_code: Mapped[str | None] = mapped_column(ForeignKey("sections.code"))
-    position: Mapped[int]
-    name: Mapped[str]
-    example: Mapped[dict[str, Any]]
+    # None: the part was removed from the content, but its history stays.
+    topic_code: Mapped[str | None] = mapped_column(ForeignKey("topics.code"))
     language: Mapped[str]
     level: Mapped[str]
-    title: Mapped[dict[str, Any]]
+    # The place in the roadmap, inside the level.
+    position: Mapped[int]
+    title: Mapped[dict[str, Any] | None]
+
+    topic: Mapped[Topic | None] = relationship()
 
 
 class Exercise(Base):
