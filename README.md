@@ -114,7 +114,7 @@ tests.
 
 ## What is next
 
-- After the MVP: a profile and more languages, German first.
+- After the MVP: accounts with a profile and settings, then more languages, German first.
 
 The full plan is in [SPEC.md](SPEC.md).
 
