@@ -90,6 +90,26 @@ jobs:
         run: |
           curl --fail --silent --show-error --retry 30 --retry-delay 2 --retry-all-errors http://localhost:8000/api/health
           curl --fail --silent --show-error http://localhost:8000/ | grep '<div id="root">'
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: e2e/package-lock.json
+      - name: Install the browser
+        working-directory: e2e
+        run: npm ci && npx playwright install --with-deps --only-shell chromium
+      - name: A mistake today
+        working-directory: e2e
+        run: npm run test:day-1
+      - name: The same app tomorrow
+        env:
+          DEV_CLOCK_OFFSET_DAYS: 1
+        run: |
+          docker compose up --detach
+          curl --fail --silent --show-error --retry 30 --retry-delay 2 --retry-all-errors http://localhost:8000/api/health
+      - name: The mistake has come back
+        working-directory: e2e
+        run: npm run test:day-2
       - if: failure()
         run: docker compose logs
 
