@@ -327,8 +327,33 @@ main {
 /* The way out of practice, and how much is behind. */
 .practice-head {
   display: grid;
-  gap: 6px;
-  margin-top: 6px;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 16px;
+}
+
+.practice-head + .topic {
+  margin-top: 0;
+}
+
+.actions:has(.listen) {
+  grid-template-columns: auto auto 1fr;
+}
+
+/* The buttons stay on the screen of a phone, with the way back above the phrase. */
+@media (max-width: 899px) {
+  .practice-head ~ .exercise {
+    gap: 8px;
+    padding-top: 10px;
+  }
+
+  .practice-head ~ .exercise .answer-side {
+    gap: 10px;
+  }
+
+  .practice-head ~ .exercise .feedback {
+    min-height: 120px;
+  }
 }
 
 .practice-back {
