@@ -121,12 +121,34 @@ export interface ExamTask {
   questions: { id: string; text: string; options: string[] }[];
 }
 
+export interface ExamDraft {
+  text: string;
+  /** Numbers of the ticked points of the checklist. */
+  checked: number[];
+}
+
+export interface ExamPrompt {
+  id: string;
+  title: string;
+  minutes: number;
+  /** null: it is said, not written. */
+  words: number | null;
+  task: string;
+  points: string[];
+  phrases: { text: string; translation: string }[];
+  checklist: string[];
+  sample: string[];
+  draft: ExamDraft;
+}
+
 export interface ExamPracticeData {
   code: string;
   name: string;
   title: string;
   how: string[];
+  /** Either texts with questions, or prompts. */
   tasks: ExamTask[];
+  prompts: ExamPrompt[];
 }
 
 export interface ExamAnswer {
@@ -262,6 +284,8 @@ export const api = {
   exam: (code: string) => request<ExamPage>(`/exams/${code}`),
   examPractice: (code: string, part: string) =>
     request<ExamPracticeData>(`/exams/${code}/parts/${part}`),
+  saveDraft: (code: string, part: string, prompt: string, draft: ExamDraft) =>
+    request<ExamDraft>(`/exams/${code}/parts/${part}/prompts/${prompt}/draft`, "PUT", draft),
   checkExamTask: (code: string, part: string, task: string, answers: Record<string, string>) =>
     request<ExamAnswer[]>(`/exams/${code}/parts/${part}/tasks/${task}/check`, "POST", { answers }),
   home: () => request<HomeData>("/home"),

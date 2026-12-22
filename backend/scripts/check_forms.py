@@ -244,17 +244,27 @@ def check_exam_texts(content: Content) -> None:
     """Texts are not taught word by word, but every word has to exist."""
     for page in content.exams:
         for practice in page.practice:
-            for task in practice.tasks:
-                texts = [line.text for line in task.lines]
-                for question in task.questions:
-                    texts += [question.text, *question.options]
+            groups = {
+                task.id: [line.text for line in task.lines]
+                + [
+                    text
+                    for question in task.questions
+                    for text in (question.text, *question.options)
+                ]
+                for task in practice.tasks
+            } | {
+                prompt.id: [prompt.task, *prompt.points, *prompt.sample]
+                + [phrase.text for phrase in prompt.phrases]
+                for prompt in practice.prompts
+            }
+            for name, texts in groups.items():
                 unknown = {
                     word
                     for text in texts
                     for _, _, (word, _, tag, _, _) in dictionary.analyse(text)
                     if tag == "ign"
                 }
-                report(not unknown, practice.part, task.id, *sorted(unknown))
+                report(not unknown, practice.part, name, *sorted(unknown))
 
 
 def main() -> int:

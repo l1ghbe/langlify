@@ -298,7 +298,7 @@ The user sees a choice of target language only when there is more than one.
 | `review_cards` | user_id, exercise_id, stage, due_at, learned_at | What comes back, and when |
 | `story_progress` | user_id, story_id, step, completed_at | Where the user stopped |
 | `test_sessions` | id, user_id, started_at, finished_at, result (JSONB) | Mock test |
-| `writing_drafts` | id, user_id, prompt_id, text, checklist (JSONB), updated_at | Writing practice |
+| `writing_drafts` | user_id, prompt, text, checked (JSONB), updated_at | Writing practice. `prompt` is the exam, the part and the id |
 | `content_reports` | id, user_id, exercise_id, comment, created_at | "Report a mistake" |
 
 `user_id` is on every personal row from day one, so real accounts need no rework.
@@ -339,7 +339,7 @@ An attempt and its review card are saved in one transaction.
 | `GET /api/reviews/due` | Cards that are due now |
 | `POST /api/tests` | Start the mock test |
 | `POST /api/tests/{id}/finish` | Check it; the server decides whether time is up |
-| `PUT /api/writing/{prompt_id}` | Save a draft |
+| `PUT /api/exams/{code}/parts/{part}/prompts/{prompt}/draft` | Save the draft of a text and its checklist |
 | `GET /api/progress` | Results by skill |
 | `PATCH /api/me` | Change the interface or explanation language, the level, the exam or its date |
 | `POST /api/reports` | Report a mistake in the content |

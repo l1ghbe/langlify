@@ -11,6 +11,7 @@ from app.api.schemas import (
     AttemptOut,
     ExamAnswerOut,
     ExamAnswersIn,
+    ExamDraft,
     ExamOut,
     ExamPageOut,
     ExampleOut,
@@ -31,7 +32,15 @@ from app.api.schemas import (
 from app.content import BaseLanguage, WordPage
 from app.db.models import Topic, User
 from app.domain.schedule import days_until
-from app.services.exams import WrongGoalError, find_task, read_exam, read_practice, set_goal
+from app.services.exams import (
+    WrongGoalError,
+    find_task,
+    read_drafts,
+    read_exam,
+    read_practice,
+    save_draft,
+    set_goal,
+)
 from app.services.home import PartProgress, is_level, read_home
 from app.services.practice import PracticeItem, answer_exercise, list_due, list_practice
 from app.services.rules import read_page
@@ -236,7 +245,27 @@ def create_attempt(
 def read_exam_practice(
     code: str, part: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
 ) -> ExamPracticeOut:
-    return ExamPracticeOut.of(*read_practice(session, user, code, part), language)
+    description, practice = read_practice(session, user, code, part)
+    drafts = {
+        prompt: ExamDraft(text=draft.text, checked=draft.checked)
+        for prompt, draft in read_drafts(session, user, practice).items()
+    }
+    return ExamPracticeOut.of(description, practice, drafts, language)
+
+
+@router.put("/exams/{code}/parts/{part}/prompts/{prompt}/draft")
+def save_exam_draft(
+    code: str,
+    part: str,
+    prompt: str,
+    sent: ExamDraft,
+    session: SessionDep,
+    user: UserDep,
+    now: NowDep,
+) -> ExamDraft:
+    _, practice = read_practice(session, user, code, part)
+    draft = save_draft(session, user, practice, prompt, sent.text, sent.checked, now)
+    return ExamDraft(text=draft.text, checked=draft.checked)
 
 
 @router.post("/exams/{code}/parts/{part}/tasks/{task}/check")
