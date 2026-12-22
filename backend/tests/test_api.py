@@ -95,3 +95,9 @@ def test_rule_page_follows_the_language(client: TestClient) -> None:
     client.patch("/api/me", json={"base_language": "en"})
     assert client.get(f"{SKILL}/rule").json()["title"] == "Accusative case"
     assert client.get("/api/skills/nope/rule").status_code == 404
+
+
+def test_topics_are_listed(client: TestClient) -> None:
+    topics = client.get("/api/skills").json()
+    assert [topic["name"] for topic in topics] == ["biernik", "dopełniacz"]
+    assert client.get(f"/api/skills/{topics[1]['code']}/rule").json()["name"] == "dopełniacz"

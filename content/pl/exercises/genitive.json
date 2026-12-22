@@ -1,0 +1,401 @@
+{
+  "skill": {
+    "code": "pl.case.genitive",
+    "language": "pl",
+    "level": "A1",
+    "title": {
+      "ru": "Нет, ищу, без: кого и чего?",
+      "en": "Not there, looking for, without"
+    }
+  },
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Dope%C5%82niacz_(przypadek)",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/genitive/forms",
+    "https://elon.io/grammar/polish/cases/genitive/of-negation",
+    "https://elon.io/grammar/polish/prepositions/overview",
+    "https://www.lingq.com/pl/grammar-resource/polish/noun-cases/"
+  ],
+  "exercises": [
+    {
+      "id": "pl-gen-001",
+      "kind": "ending",
+      "before": "Nie ma wod",
+      "after": ".",
+      "options": [
+        "a",
+        "y",
+        "ę"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "translation": {
+        "ru": "Нет воды.",
+        "en": "There is no water."
+      },
+      "reason": {
+        "ru": "Чего нет? Воды. Окончание почти то же: вод-ы, wod-y.",
+        "en": "Something is missing. The missing thing takes -y instead of -a."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Woda просто называет воду. Когда её нет, слово меняется: вод-ы, wod-y.",
+          "en": "Woda names water that is there. Once it is missing, -a becomes -y."
+        },
+        "ę": {
+          "ru": "Wodę пьют или видят. А здесь её нет: «нет воды», wody.",
+          "en": "Wodę is for water you drink or see. Here there is none, so you need -y."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-002",
+      "kind": "ending",
+      "before": "Nie piję kaw",
+      "after": ".",
+      "options": [
+        "ę",
+        "y",
+        "a"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "translation": {
+        "ru": "Я не пью кофе.",
+        "en": "I do not drink coffee."
+      },
+      "reason": {
+        "ru": "Пью что? Kawę. Но «не» меняет окончание: не пью чего? Kawy.",
+        "en": "You drink kawę. Add “not”, and the ending changes to -y."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Kawę было бы верно без «не»: piję kawę. После nie piję нужно -y.",
+          "en": "Kawę is right without “not”: piję kawę. After nie piję it turns into kawy."
+        },
+        "a": {
+          "ru": "Kawa — слово как в словаре. А здесь ты её не пьёшь: не пью чего? Kawy.",
+          "en": "Kawa is the dictionary form. Here it is what you do not drink: -y."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-003",
+      "kind": "ending",
+      "before": "Nie mam czas",
+      "after": ".",
+      "options": [
+        "u",
+        "owi",
+        "ie"
+      ],
+      "accepted": [
+        "u"
+      ],
+      "translation": {
+        "ru": "У меня нет времени.",
+        "en": "I do not have time."
+      },
+      "reason": {
+        "ru": "Нет чего? Времени. У многих слов мужского рода здесь -u, похоже на «нет чаю».",
+        "en": "You are missing time. Many masculine words for ideas and things take -u."
+      },
+      "mistakes": {
+        "owi": {
+          "ru": "Czasowi отвечает на вопрос «чему?». А нет «чего?»: czasu.",
+          "en": "Czasowi is for giving something to time. When you have none, it is -u."
+        },
+        "ie": {
+          "ru": "Czasie бывает после w: w czasie, «во время». После nie mam нужно -u.",
+          "en": "Czasie follows w: w czasie, “during”. After nie mam you need -u."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-004",
+      "kind": "ending",
+      "before": "Szukam prac",
+      "after": ".",
+      "options": [
+        "ę",
+        "y",
+        "ą"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "translation": {
+        "ru": "Я ищу работу.",
+        "en": "I am looking for a job."
+      },
+      "reason": {
+        "ru": "Русский подсказывает «работу», но szukam требует «чего?»: ищу работы, pracy.",
+        "en": "Szukam means “I look for”, and you do not have the thing yet. So it takes -y."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Так сказали бы по-русски: ищу работу. Но после szukam всегда «чего?»: pracy.",
+          "en": "Pracę fits “I have a job”: mam pracę. While you are still looking, it is -y."
+        },
+        "ą": {
+          "ru": "Pracą — это «работой», чем. После szukam нужно «чего?»: pracy.",
+          "en": "Pracą means “with work”. After szukam you need -y."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-005",
+      "kind": "ending",
+      "before": "Idę do sklep",
+      "after": ".",
+      "options": [
+        "u",
+        "ie",
+        "em"
+      ],
+      "accepted": [
+        "u"
+      ],
+      "translation": {
+        "ru": "Я иду в магазин.",
+        "en": "I am going to the shop."
+      },
+      "reason": {
+        "ru": "Куда? Do sklepu. По-польски в магазин идут «до магазина», поэтому -u.",
+        "en": "Do means “to”. The place you are going to takes -u here."
+      },
+      "mistakes": {
+        "ie": {
+          "ru": "Sklepie — это когда ты уже внутри: w sklepie, «в магазине». А идёшь ты do sklepu.",
+          "en": "Sklepie is for being inside: w sklepie. You are still on the way: do sklepu."
+        },
+        "em": {
+          "ru": "Sklepem — это «магазином» или «перед магазином». После do нужно -u.",
+          "en": "Sklepem is used for “in front of the shop”. After do you need -u."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-006",
+      "kind": "ending",
+      "before": "Kawa bez cukr",
+      "after": ".",
+      "options": [
+        "u",
+        "em",
+        "owi"
+      ],
+      "accepted": [
+        "u"
+      ],
+      "translation": {
+        "ru": "Кофе без сахара.",
+        "en": "Coffee without sugar."
+      },
+      "reason": {
+        "ru": "Без чего? Без сахара. Вещества мужского рода чаще всего получают -u. Гласная выпала: cukier, cukru.",
+        "en": "Bez means “without”. Sugar is not there, so it takes -u. The e drops out: cukier, cukru."
+      },
+      "mistakes": {
+        "em": {
+          "ru": "Cukrem — это «сахаром», как в «с сахаром»: z cukrem. А bez наоборот: cukru.",
+          "en": "Cukrem goes with “with”: z cukrem. Bez is the opposite and takes -u."
+        },
+        "owi": {
+          "ru": "Cukrowi — это «сахару», чему. А после bez «чего?»: cukru.",
+          "en": "Cukrowi is for giving something to sugar. After bez you need -u."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-007",
+      "kind": "ending",
+      "before": "Słucham radi",
+      "after": ".",
+      "options": [
+        "o",
+        "a",
+        "em"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Я слушаю радио.",
+        "en": "I am listening to the radio."
+      },
+      "reason": {
+        "ru": "По-русски «радио» не меняется, а в польском меняется. Słucham чего? Radia.",
+        "en": "Słucham means “I listen to” and always changes the word after it: radio becomes radia."
+      },
+      "mistakes": {
+        "o": {
+          "ru": "В русском «радио» всегда одинаковое, поэтому так и тянет. Но по-польски слушают «чего?»: radia.",
+          "en": "Radio is the dictionary form. After słucham it has to change: radia."
+        },
+        "em": {
+          "ru": "Radiem — это «чем?», например «управлять радио». А слушают «чего?»: radia.",
+          "en": "Radiem means “with the radio”. After słucham you need -a."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-008",
+      "kind": "ending",
+      "before": "To dom brat",
+      "after": ".",
+      "options": [
+        "a",
+        "em",
+        "u"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Это дом брата.",
+        "en": "This is my brother’s house."
+      },
+      "reason": {
+        "ru": "Чей дом? Брата. Точно как в русском: брат-а, brat-a.",
+        "en": "Whose house? The owner comes second and gets the ending -a, a little like ’s."
+      },
+      "mistakes": {
+        "em": {
+          "ru": "Bratem — это «братом» или «с братом». А дом «чей?»: brata.",
+          "en": "Bratem goes with “together with my brother”. For the owner you need -a."
+        },
+        "u": {
+          "ru": "Bratu — это «брату», кому дают. А дом «чей?»: brata.",
+          "en": "Bratu is for giving something to a brother. The house is already his: -a."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-009",
+      "kind": "ending",
+      "before": "Boję się ps",
+      "after": ".",
+      "options": [
+        "em",
+        "a",
+        "u"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Я боюсь собаки.",
+        "en": "I am afraid of the dog."
+      },
+      "reason": {
+        "ru": "Боюсь кого? Собаки. Pies — мужского рода и живой, поэтому -a: psa. Гласная выпала.",
+        "en": "Boję się means “I am afraid of”. A living masculine word takes -a, and pies loses its vowel: psa."
+      },
+      "mistakes": {
+        "em": {
+          "ru": "Psem — это «собакой» или «с собакой»: гулять с собакой. А боятся «кого?»: psa.",
+          "en": "Psem goes with “with the dog”, as in going for a walk. What you fear takes -a."
+        },
+        "u": {
+          "ru": "Psu — это «собаке», кому: дать собаке. А боятся «кого?»: psa.",
+          "en": "Psu is for giving something to the dog. What you fear takes -a."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-010",
+      "kind": "ending",
+      "before": "Jestem z Polsk",
+      "after": ".",
+      "options": [
+        "a",
+        "i",
+        "ę"
+      ],
+      "accepted": [
+        "i"
+      ],
+      "translation": {
+        "ru": "Я из Польши.",
+        "en": "I am from Poland."
+      },
+      "reason": {
+        "ru": "Откуда? Из Польши. После k вместо -y пишут -i: Polski.",
+        "en": "Z means “from” here. The place takes -y, but after k Polish writes -i: Polski."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Polska — это «Польша», как на карте. А ты «из Польши»: z Polski.",
+          "en": "Polska is the name on the map. When you come from there, it is z Polski."
+        },
+        "ę": {
+          "ru": "Polskę любят или видят. А откуда? Z Polski.",
+          "en": "Polskę is for loving or seeing Poland. For “from” you need -i."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

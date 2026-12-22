@@ -67,6 +67,11 @@ button:not(:disabled) {
   font-weight: 700;
 }
 
+.settings {
+  display: flex;
+  gap: 16px;
+}
+
 .select {
   position: relative;
   z-index: 1;
@@ -350,7 +355,8 @@ main {
   display: block;
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(110px, 30vw, 190px);
+  /* The longest name, "miejscownik", has to fit on a phone. */
+  font-size: clamp(72px, 23vw, 190px);
   line-height: 0.95;
   letter-spacing: -0.02em;
   color: var(--pink);
@@ -532,7 +538,15 @@ html:has(.rule-dialog[open]) {
   }
 
   .rule-idea {
-    align-items: end;
+    row-gap: 0;
+  }
+
+  .rule-idea h1 {
+    grid-column: 1 / -1;
+  }
+
+  .rule-idea > div {
+    grid-column: 2;
   }
 
   .forms {

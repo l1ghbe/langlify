@@ -10,7 +10,7 @@ import morfeusz2
 from app.config import get_settings
 from app.content import RulePage, SkillFile, marked_words, read_content
 
-CASE_TAGS = {"pl.case.accusative": "acc"}
+CASE_TAGS = {"pl.case.accusative": "acc", "pl.case.genitive": "gen"}
 
 dictionary = morfeusz2.Morfeusz(expand_tags=True)
 problems = 0
@@ -55,7 +55,10 @@ def check_rule(rule: RulePage, case: str) -> None:
     for example in rule.examples:
         expected = example.case or case
         for word in marked_words(example.pl):
-            cases = set().union(*cases_of(word, "sg", ("subst", "adj")).values())
+            kinds = ("subst", "adj")
+            # Singular first: "kawy" is one coffee here, not the plural.
+            entries = cases_of(word, "sg", kinds) or cases_of(word, "pl", kinds)
+            cases = set().union(*entries.values())
             report(expected in cases, rule.name, word, expected, sorted(cases))
 
 
