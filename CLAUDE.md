@@ -8,7 +8,7 @@ starting a step: it is the source of truth for scope, rules, data model and orde
 - Step 1 of section 11 is done: containers, CI, database, two languages, five accusative exercises
   working from the screen to the database.
 - Step 2 is in progress. Each topic is a rule page (SPEC, "Rule pages") and ten exercises. Done:
-  the home screen with sections; cases: accusative (the model), genitive, instrumental.
+  the home screen with sections; cases: accusative (the model), genitive, instrumental, locative.
   Next: the other cases, then words and verbs. One topic is one pull request.
 - A new topic: its place on the home screen is already in `content/<language>/course.json`; add
   `exercises/<topic>.json` and `rules/<topic>.json`, and "soon" goes away by itself.

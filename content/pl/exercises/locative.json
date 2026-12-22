@@ -1,0 +1,392 @@
+{
+  "skill": "pl.case.locative",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Miejscownik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/locative/forms",
+    "https://elon.io/grammar/polish/cases/locative/summary",
+    "https://elon.io/grammar/polish/cases/locative/location-w-na"
+  ],
+  "exercises": [
+    {
+      "id": "pl-loc-001",
+      "kind": "ending",
+      "before": "Jestem w dom",
+      "after": ".",
+      "options": [
+        "em",
+        "u",
+        "owi"
+      ],
+      "accepted": [
+        "u"
+      ],
+      "translation": {
+        "ru": "Я дома.",
+        "en": "I am at home."
+      },
+      "reason": {
+        "ru": "Где? W domu. Почти как русское «на дом-у». Это слово лучше запомнить целиком.",
+        "en": "After w, “in”, dom takes -u. Learn w domu as one phrase."
+      },
+      "mistakes": {
+        "em": {
+          "ru": "Domem отвечает на вопрос «чем?»: za domem, «за домом». А «в чём?»: w domu.",
+          "en": "Domem follows “behind” or “in front of”. After w you need -u."
+        },
+        "owi": {
+          "ru": "Domowi отвечает на вопрос «чему?». А «где?»: w domu.",
+          "en": "Domowi means “to the house”. After w you need -u."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-002",
+      "kind": "ending",
+      "before": "Mieszkam w Warszaw",
+      "after": ".",
+      "options": [
+        "ę",
+        "y",
+        "ie"
+      ],
+      "accepted": [
+        "ie"
+      ],
+      "translation": {
+        "ru": "Я живу в Варшаве.",
+        "en": "I live in Warsaw."
+      },
+      "reason": {
+        "ru": "Где? В Варшав-е, w Warszaw-ie. Перед e согласная становится мягкой, поэтому i.",
+        "en": "After w, Warszawa takes -e. The i shows that the w before it is soft."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Warszawę видят и любят. А живут «где?»: w Warszawie.",
+          "en": "Warszawę is for the city you see or like. Where you live takes -ie."
+        },
+        "y": {
+          "ru": "Do Warszawy едут. А живут «где?»: w Warszawie.",
+          "en": "Warszawy goes with “to”: do Warszawy. Where you live takes -ie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-003",
+      "kind": "ending",
+      "before": "Kawa jest na sto",
+      "after": ".",
+      "options": [
+        "le",
+        "łu",
+        "łem"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "translation": {
+        "ru": "Кофе на столе.",
+        "en": "The coffee is on the table."
+      },
+      "reason": {
+        "ru": "Где? На стол-е, na sto-le. Ł перед e превращается в l.",
+        "en": "After na, “on”, you add -e, and ł turns into l: stole."
+      },
+      "mistakes": {
+        "łu": {
+          "ru": "Stołu бывает после «до» и «нет». А «на чём?»: na stole.",
+          "en": "Stołu means “of the table”. After na, “on”, it is stole."
+        },
+        "łem": {
+          "ru": "Stołem бывает после «под» и «над». А «на чём?»: na stole.",
+          "en": "Stołem follows “under” or “above”. After na it is stole."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-004",
+      "kind": "ending",
+      "before": "Jestem w szko",
+      "after": ".",
+      "options": [
+        "łę",
+        "le",
+        "ły"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "translation": {
+        "ru": "Я в школе.",
+        "en": "I am at school."
+      },
+      "reason": {
+        "ru": "Где? В школ-е, w szko-le. Ł перед e превращается в l.",
+        "en": "After w you add -e, and ł turns into l: szkole."
+      },
+      "mistakes": {
+        "łę": {
+          "ru": "Szkołę видят или заканчивают. А находятся «где?»: w szkole.",
+          "en": "Szkołę is for the school you see. Where you are takes -le."
+        },
+        "ły": {
+          "ru": "Do szkoły идут. А находятся «где?»: w szkole.",
+          "en": "Szkoły goes with “to”: do szkoły. Once you are there, it is w szkole."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-005",
+      "kind": "ending",
+      "before": "Jestem w prac",
+      "after": ".",
+      "options": [
+        "y",
+        "ę",
+        "ą"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "translation": {
+        "ru": "Я на работе.",
+        "en": "I am at work."
+      },
+      "reason": {
+        "ru": "Где? W pracy. По-польски «в работе», и после c пишут -y.",
+        "en": "After w, praca takes -y, because c is followed by y here. Polish says “in work”."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Pracę бывает после mam: mam pracę, «у меня есть работа». А «где?»: w pracy.",
+          "en": "Pracę goes with “I have”: mam pracę. Where you are takes -y."
+        },
+        "ą": {
+          "ru": "Pracą занимаются или интересуются. А «где?»: w pracy.",
+          "en": "Pracą means “with work”. After w you need -y."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-006",
+      "kind": "ending",
+      "before": "Myślę o mam",
+      "after": ".",
+      "options": [
+        "ę",
+        "ie",
+        "y"
+      ],
+      "accepted": [
+        "ie"
+      ],
+      "translation": {
+        "ru": "Я думаю о маме.",
+        "en": "I am thinking about my mum."
+      },
+      "reason": {
+        "ru": "О ком? О мам-е, o mam-ie. Перед e слышно мягкое m, поэтому i.",
+        "en": "O means “about”. Mama takes -e, and the i makes the m soft."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "Mamę видят и любят. А думают «о ком?»: o mamie.",
+          "en": "Mamę is for a mum you see. The mum you think about takes -ie."
+        },
+        "y": {
+          "ru": "Mamy бывает после «нет» и «от». А думают «о ком?»: o mamie.",
+          "en": "Mamy means “of mum”. After o, “about”, you need -ie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-007",
+      "kind": "ending",
+      "before": "Jestem w kin",
+      "after": ".",
+      "options": [
+        "a",
+        "em",
+        "ie"
+      ],
+      "accepted": [
+        "ie"
+      ],
+      "translation": {
+        "ru": "Я в кино.",
+        "en": "I am at the cinema."
+      },
+      "reason": {
+        "ru": "Где? W kin-ie. По-русски «кино» не меняется, а по-польски меняется.",
+        "en": "After w, kino takes -e. The i makes the n soft."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Do kina идут. А находятся «где?»: w kinie.",
+          "en": "Kina goes with “to”: do kina. Once you are there, it is w kinie."
+        },
+        "em": {
+          "ru": "Kinem бывает после «перед»: przed kinem. А «где?»: w kinie.",
+          "en": "Kinem follows “in front of”. After w you need -ie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-008",
+      "kind": "ending",
+      "before": "Siedzę przy okn",
+      "after": ".",
+      "options": [
+        "ie",
+        "a",
+        "em"
+      ],
+      "accepted": [
+        "ie"
+      ],
+      "translation": {
+        "ru": "Я сижу у окна.",
+        "en": "I am sitting by the window."
+      },
+      "reason": {
+        "ru": "Przy значит «у, рядом», но окончание как в «на окн-е»: okn-ie.",
+        "en": "Przy means “by, next to”. It takes the same ending as “in” and “on”."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "По-русски «у окна», а przy требует другого: как «на окне», oknie.",
+          "en": "Okna means “of the window”. After przy you need -ie."
+        },
+        "em": {
+          "ru": "Oknem бывает после «за» и «под»: pod oknem. А после przy: oknie.",
+          "en": "Oknem follows “under” or “behind”. After przy you need -ie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-009",
+      "kind": "ending",
+      "before": "Mieszkam w Pols",
+      "after": ".",
+      "options": [
+        "kę",
+        "ce",
+        "ki"
+      ],
+      "accepted": [
+        "ce"
+      ],
+      "translation": {
+        "ru": "Я живу в Польше.",
+        "en": "I live in Poland."
+      },
+      "reason": {
+        "ru": "Где? W Pols-ce. Перед e буква k превращается в c.",
+        "en": "After w you add -e, and k turns into c: Polsce."
+      },
+      "mistakes": {
+        "kę": {
+          "ru": "Polskę любят: lubię Polskę. А живут «где?»: w Polsce.",
+          "en": "Polskę goes with “I like”. Where you live is w Polsce."
+        },
+        "ki": {
+          "ru": "Z Polski приезжают: «из Польши». А живут «где?»: w Polsce.",
+          "en": "Polski goes with “from”: z Polski. Where you live is w Polsce."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-010",
+      "kind": "ending",
+      "before": "Jestem na pocz",
+      "after": ".",
+      "options": [
+        "tę",
+        "ty",
+        "cie"
+      ],
+      "accepted": [
+        "cie"
+      ],
+      "translation": {
+        "ru": "Я на почте.",
+        "en": "I am at the post office."
+      },
+      "reason": {
+        "ru": "Где? На почт-е, na pocz-cie. Перед e буква t превращается в ci.",
+        "en": "You are already there, so after na you add -e, and t turns into ci."
+      },
+      "mistakes": {
+        "tę": {
+          "ru": "Na pocztę идут: «куда?». А ты уже там, «где?»: na poczcie.",
+          "en": "Na pocztę is for going there. You are already there: na poczcie."
+        },
+        "ty": {
+          "ru": "Poczty нет или её ищут. А «где?»: na poczcie.",
+          "en": "Poczty means “of the post office”. Where you are is na poczcie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
