@@ -47,7 +47,8 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
   // A long start takes two lines, so the letters are smaller, and the answers stay on the screen.
   const startLetters = split > 9 ? 10 : 0;
   const words = exercise.before.slice(0, split).split(" ").map((word) => word.length);
-  const letters = Math.max(exercise.before.length - split + ending, startLetters, ...words);
+  const lastLine = exercise.before.length - split + ending + exercise.after.length - 1;
+  const letters = Math.max(lastLine, startLetters, ...words);
 
   return (
     <section className="exercise">
@@ -65,6 +66,8 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
             >
               {shown ?? <span aria-label={t("emptyEnding")}>?</span>}
             </span>
+            {/* A question or a call looks like one. A full stop would only take space. */}
+            {exercise.after !== "." && exercise.after}
           </span>
         </h1>
       </div>

@@ -20,6 +20,8 @@ CASE_TAGS = {
     "pl.case.vocative": "voc",
 }
 
+NUMBERS = ("sg", "pl")
+
 dictionary = morfeusz2.Morfeusz(expand_tags=True)
 problems = 0
 
@@ -44,16 +46,24 @@ def check_exercises(file: SkillFile, case: str) -> None:
     for exercise in file.exercises:
         stem = exercise.before.split()[-1]
         for ending in exercise.options:
-            cases = set().union(*cases_of(stem + ending, "sg").values())
-            ok = (case in cases) == (ending in exercise.accepted) and bool(cases)
-            report(ok, exercise.id, stem + ending, sorted(cases))
+            word = stem + ending
+            forms = {number: set().union(*cases_of(word, number).values()) for number in NUMBERS}
+            is_right = case in forms[exercise.number]
+            ok = is_right == (ending in exercise.accepted) and any(forms.values())
+            report(ok, exercise.id, word, *(f"{n}:{sorted(cases)}" for n, cases in forms.items()))
 
 
 def check_rule(rule: RulePage, case: str) -> None:
     for number, rows in (("sg", rule.endings.singular), ("pl", rule.endings.plural)):
         for row in rows:
             [form] = marked_words(row.form)
-            base_entries, form_entries = cases_of(row.base, number), cases_of(form, number)
+            form_entries = cases_of(form, number)
+            if row.base is None:
+                ok = any(case in cases for cases in form_entries.values())
+                report(ok, rule.name, number, form)
+                continue
+            # The plural of the nominative is compared with the singular.
+            base_entries = cases_of(row.base, number) or cases_of(row.base, "sg")
             # Both forms must belong to the same word.
             ok = any(
                 "nom" in cases and case in form_entries.get(lemma, set())
@@ -69,6 +79,9 @@ def check_example(name: str, text: str, case: str) -> None:
         kinds = ("subst", "adj")
         # Singular first: "kawy" is one coffee here, not the plural.
         entries = cases_of(word, "sg", kinds) or cases_of(word, "pl", kinds)
+        if case == "nom" and not any("nom" in cases for cases in entries.values()):
+            # "To są książki": the same form is also the genitive of one book.
+            entries = cases_of(word, "pl", kinds)
         cases = set().union(*entries.values())
         report(case in cases, name, word, case, sorted(cases))
 

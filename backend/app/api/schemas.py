@@ -93,7 +93,7 @@ class SignalWordOut(BaseModel):
 
 class EndingRowOut(BaseModel):
     who: str
-    base: str
+    base: str | None
     form: str
     note: str
 

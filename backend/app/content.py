@@ -40,6 +40,8 @@ class EndingExercise(StrictModel):
     after: str
     options: list[str] = Field(min_length=2)
     accepted: list[str] = Field(min_length=1)
+    # One or many. Only the dictionary check needs it.
+    number: Literal["sg", "pl"] = "sg"
     translation: LocalizedText
     reason: LocalizedText
     mistakes: dict[str, LocalizedText] = {}
@@ -104,7 +106,8 @@ class SignalWord(StrictModel):
 
 class EndingRow(StrictModel):
     who: LocalizedText
-    base: str
+    # None: the form is the dictionary one, so there is nothing to compare it with.
+    base: str | None
     form: MarkedText
     note: LocalizedText
 

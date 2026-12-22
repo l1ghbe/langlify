@@ -72,16 +72,18 @@ function Endings({ caption, rows }: { caption: string; rows: EndingRow[] }) {
       </thead>
       <tbody>
         {rows.map((row) => (
-          <tr key={row.base}>
+          <tr key={row.form}>
             <th scope="row">
               {keepEndings(row.who)}
               <span className="row-note">{keepEndings(row.note)}</span>
             </th>
             <td>
               <span className="forms">
-                <span className="form-base" lang={language}>
-                  {row.base}
-                </span>{" "}
+                {row.base && (
+                  <span className="form-base" lang={language}>
+                    {row.base}
+                  </span>
+                )}{" "}
                 <MarkedText text={row.form} />
               </span>
             </td>
@@ -135,14 +137,18 @@ export function RulePage({ skillCode }: { skillCode: string }) {
           <Endings caption={t("rulePlural")} rows={rule.plural} />
         </div>
       </section>
-      <section>
-        <h2>{t("ruleVerbs")}</h2>
-        <Signals signals={verbs} />
-      </section>
-      <section>
-        <h2>{t("rulePrepositions")}</h2>
-        <Signals signals={prepositions} />
-      </section>
+      {verbs.length > 0 && (
+        <section>
+          <h2>{t("ruleVerbs")}</h2>
+          <Signals signals={verbs} />
+        </section>
+      )}
+      {prepositions.length > 0 && (
+        <section>
+          <h2>{t("rulePrepositions")}</h2>
+          <Signals signals={prepositions} />
+        </section>
+      )}
       <section>
         <h2>{t("ruleTraps")}</h2>
         <Points points={rule.traps} />

@@ -64,7 +64,8 @@ export interface SignalWord {
 
 export interface EndingRow {
   who: string;
-  base: string;
+  /** null: the form is the dictionary one. */
+  base: string | null;
   form: string;
   note: string;
 }
