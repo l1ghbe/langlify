@@ -11,7 +11,7 @@ from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from app.config import get_settings
-from app.db.models import Exam, Exercise, Level, Rule, Section, Skill, Topic, User
+from app.db.models import Exam, Exercise, Level, Rule, Section, Skill, Story, Topic, User
 from app.db.session import get_engine
 from app.domain.answers import check_answer
 
@@ -469,6 +469,55 @@ class ExamPage(StrictModel):
         return [code for group in self.groups for item in group.items for code in item.all_topics]
 
 
+class StoryLine(StrictModel):
+    kind: Literal["line"]
+    # None: the story itself is telling.
+    speaker: str | None
+    text: str
+    translation: LocalizedText
+
+
+class StoryAnswer(StrictModel):
+    """What the user says: "Poproszę kaw" and an ending, or a typed word."""
+
+    kind: Literal["answer"]
+    prompt: LocalizedText
+    before: str
+    after: str
+    # Empty: the answer is typed. An empty option means "no ending".
+    options: list[str]
+    # The first one is shown.
+    accepted: list[str] = Field(min_length=1)
+    translation: LocalizedText
+    why: LocalizedText
+
+    @model_validator(mode="after")
+    def can_be_answered(self) -> Self:
+        if self.options:
+            if _has_repeats(self.options) or not set(self.accepted) < set(self.options):
+                raise ValueError(f"{self.before}: right and wrong options are needed")
+        elif not all(self.accepted):
+            raise ValueError(f"{self.before}: a typed answer cannot be empty")
+        return self
+
+    @property
+    def text(self) -> str:
+        return self.before + self.accepted[0] + self.after
+
+
+class StoryFile(StrictModel):
+    story: str
+    level: str
+    position: int
+    title: LocalizedText
+    about: LocalizedText
+    steps: list[Annotated[StoryLine | StoryAnswer, Field(discriminator="kind")]] = Field(
+        min_length=1
+    )
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+
 class Cue(StrictModel):
     """What stands next to a topic in a comparison: "with whom?"."""
 
@@ -559,6 +608,7 @@ class Content(NamedTuple):
     words: list[WordPage]
     exams: list[ExamPage]
     comparisons: list[Comparison]
+    stories: list[StoryFile]
 
     @property
     def pages(self) -> list[Page]:
@@ -587,8 +637,9 @@ def read_content(content_dir: Path) -> Content:
         )
         for page in _read(content_dir, "*/exams/*.json", ExamPage)
     ]
+    stories = _read(content_dir, "*/stories/*.json", StoryFile)
     comparisons = _read(content_dir, "*/comparisons/*.json", Comparison)
-    content = Content(courses, skills, rules, words, exams, comparisons)
+    content = Content(courses, skills, rules, words, exams, comparisons, stories)
 
     parts = [part.code for course in courses for part in course.parts]
     topics = [topic.code for course in courses for topic in course.topics]
@@ -615,6 +666,11 @@ def read_content(content_dir: Path) -> Content:
     for item in comparisons:
         if [cue.topic for cue in item.cues] != topics_of.get(item.section):
             raise ValueError(f"{item.section}: a comparison needs every topic, in the same order")
+    if _has_repeats([story.story for story in stories]):
+        raise ValueError("codes of stories must be unique")
+    known_levels = {(course.language, level.code) for course in courses for level in course.levels}
+    if {(story.story.split(".")[0], story.level) for story in stories} - known_levels:
+        raise ValueError("a story needs a level of its language")
     exam_parts = [(page.exam, part.code) for page in exams for part in page.parts]
     practised = [(item.exam, item.part) for item in practice]
     if set(practised) - set(exam_parts) or len(set(practised)) != len(practised):
@@ -638,6 +694,7 @@ def load_content(session: Session, content: Content) -> None:
     session.execute(delete(Section))
     session.execute(delete(Level))
     session.execute(delete(Exam))
+    session.execute(delete(Story))
     exam_pages = {page.exam: page for page in content.exams}
     comparisons = {item.section: item for item in content.comparisons}
     for course in content.courses:
@@ -655,6 +712,15 @@ def load_content(session: Session, content: Content) -> None:
             session.execute(
                 insert(Exercise).values(row).on_conflict_do_update(index_elements=["id"], set_=row)
             )
+    session.add_all(
+        Story(
+            code=story.story,
+            language=story.story.split(".")[0],
+            position=story.position,
+            payload=story.model_dump(),
+        )
+        for story in content.stories
+    )
     session.add_all(
         Rule(skill_code=page.skill, payload=page.model_dump()) for page in content.pages
     )

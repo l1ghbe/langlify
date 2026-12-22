@@ -1,4 +1,4 @@
-import type { Exam, HomeData, Part, Section, Topic } from "./api/client";
+import type { Exam, HomeData, Part, Section, StoryCard, Topic } from "./api/client";
 import { HOME, TODAY, codePath } from "./router";
 
 /** A topic with one part opens it at once, so both have the same address. */
@@ -23,6 +23,8 @@ export type Screen =
   | { kind: "today" }
   | { kind: "section"; section: Section }
   | { kind: "comparison"; section: Section }
+  | { kind: "stories" }
+  | { kind: "story"; story: StoryCard }
   | { kind: "exam"; exam: Exam }
   | { kind: "examTest"; exam: Exam }
   | { kind: "examPart"; exam: Exam; part: string; task: string | null }
@@ -34,12 +36,17 @@ export const testPath = (exam: { code: string }) => `${codePath(exam.code)}/test
 
 export const comparisonPath = (section: { code: string }) => `${codePath(section.code)}/compare`;
 
+export const storiesPath = (home: HomeData) => codePath(`${home.language}.stories`);
+
 /** Which screen an address means. The addresses come from the content of the language. */
 export function findScreen(home: HomeData, path: string): Screen {
   if (path === HOME) return { kind: "home" };
   if (path === TODAY) return { kind: "today" };
   const section = home.sections.find((item) => codePath(item.code) === path);
   if (section) return { kind: "section", section };
+  if (home.stories.length > 0 && path === storiesPath(home)) return { kind: "stories" };
+  const story = home.stories.find((item) => codePath(item.code) === path);
+  if (story) return { kind: "story", story };
   const compared = home.sections.find((item) => item.has_comparison && comparisonPath(item) === path);
   if (compared) return { kind: "comparison", section: compared };
   const exam = home.exams.find((item) => codePath(item.code) === path);

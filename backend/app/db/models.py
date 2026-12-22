@@ -154,6 +154,30 @@ class ReviewCard(Base):
     exercise: Mapped[Exercise] = relationship()
 
 
+class Story(Base):
+    __tablename__ = "stories"
+
+    code: Mapped[str] = mapped_column(primary_key=True)
+    language: Mapped[str]
+    position: Mapped[int]
+    # The validated file of the story, as in Rule.
+    payload: Mapped[dict[str, Any]]
+
+
+class StoryProgress(Base):
+    __tablename__ = "story_progress"
+
+    user_id: Mapped[UUID] = mapped_column(
+        ForeignKey("users.id", ondelete="CASCADE"), primary_key=True
+    )
+    # Stories are loaded again at every start, so there is no foreign key.
+    story: Mapped[str] = mapped_column(primary_key=True)
+    # How many steps are behind.
+    step: Mapped[int]
+    # The first time. Reading it again changes only the step.
+    completed_at: Mapped[datetime | None]
+
+
 class TestSession(Base):
     """One try of a mock exam. The result is counted from the answers when it is read."""
 

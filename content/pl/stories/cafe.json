@@ -1,0 +1,252 @@
+{
+  "story": "pl.story.cafe",
+  "level": "A1",
+  "position": 1,
+  "title": {
+    "ru": "В кафе",
+    "en": "At the café"
+  },
+  "about": {
+    "ru": "Заказать кофе просто. А если нечем заплатить?",
+    "en": "Ordering coffee is easy. What if you cannot pay?"
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Jest zimno. Wchodzisz do małej kawiarni.",
+      "translation": {
+        "ru": "Холодно. Ты заходишь в маленькое кафе.",
+        "en": "It is cold. You walk into a small café."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kelnerka",
+      "text": "Dzień dobry! Co podać?",
+      "translation": {
+        "ru": "Добрый день! Что принести?",
+        "en": "Hello! What can I get you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси кофе",
+        "en": "Ask for coffee"
+      },
+      "before": "Poproszę kaw",
+      "after": ".",
+      "options": [
+        "a",
+        "ę",
+        "y"
+      ],
+      "accepted": [
+        "ę"
+      ],
+      "translation": {
+        "ru": "Кофе, пожалуйста.",
+        "en": "A coffee, please."
+      },
+      "why": {
+        "ru": "Просим что? Это biernik: kawa → kawę.",
+        "en": "You ask for a thing, so it is the accusative: kawa → kawę."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kelnerka",
+      "text": "Z mlekiem czy bez?",
+      "translation": {
+        "ru": "С молоком или без?",
+        "en": "With milk or without?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: с молоком",
+        "en": "Say: with milk"
+      },
+      "before": "Z mlek",
+      "after": ".",
+      "options": [
+        "iem",
+        "a",
+        "u"
+      ],
+      "accepted": [
+        "iem"
+      ],
+      "translation": {
+        "ru": "С молоком.",
+        "en": "With milk."
+      },
+      "why": {
+        "ru": "Z со значением «с чем» требует narzędnik: z mlekiem.",
+        "en": "Z meaning “with” needs the instrumental: z mlekiem."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kelnerka",
+      "text": "Coś do jedzenia? Mamy sernik i szarlotkę.",
+      "translation": {
+        "ru": "Что-нибудь поесть? Есть сырник и шарлотка.",
+        "en": "Anything to eat? We have cheesecake and apple pie."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси шарлотку. Слово: szarlotka",
+        "en": "Ask for the apple pie. The word: szarlotka"
+      },
+      "before": "Poproszę ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "szarlotkę"
+      ],
+      "translation": {
+        "ru": "Шарлотку, пожалуйста.",
+        "en": "The apple pie, please."
+      },
+      "why": {
+        "ru": "Снова biernik: szarlotka → szarlotkę.",
+        "en": "The accusative again: szarlotka → szarlotkę."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kelnerka",
+      "text": "Proszę bardzo. Razem dwadzieścia osiem złotych.",
+      "translation": {
+        "ru": "Пожалуйста. Всего двадцать восемь злотых.",
+        "en": "Here you are. Twenty-eight zlotys altogether."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, можно ли картой",
+        "en": "Ask if you can pay by card"
+      },
+      "before": "Czy mogę zapłacić kart",
+      "after": "?",
+      "options": [
+        "ę",
+        "ą",
+        "a"
+      ],
+      "accepted": [
+        "ą"
+      ],
+      "translation": {
+        "ru": "Можно заплатить картой?",
+        "en": "Can I pay by card?"
+      },
+      "why": {
+        "ru": "Платим чем? Это narzędnik: kartą.",
+        "en": "The card is what you pay with, so it is the instrumental: kartą."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kelnerka",
+      "text": "Niestety, dziś tylko gotówka.",
+      "translation": {
+        "ru": "К сожалению, сегодня только наличные.",
+        "en": "Sorry, only cash today."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Masz tylko dwadzieścia złotych.",
+      "translation": {
+        "ru": "У тебя только двадцать злотых.",
+        "en": "You have only twenty zlotys."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pan przy oknie",
+      "text": "Ja zapłacę! Mam dziś urodziny.",
+      "translation": {
+        "ru": "Я заплачу! У меня сегодня день рождения.",
+        "en": "I will pay! It is my birthday today."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздравь его",
+        "en": "Wish him a happy birthday"
+      },
+      "before": "Wszystkiego ",
+      "after": "!",
+      "options": [
+        "najlepszego",
+        "dobry",
+        "smacznego"
+      ],
+      "accepted": [
+        "najlepszego"
+      ],
+      "translation": {
+        "ru": "Всего наилучшего!",
+        "en": "All the best!"
+      },
+      "why": {
+        "ru": "Так поздравляют: Wszystkiego najlepszego! Smacznego говорят перед едой.",
+        "en": "This is how people congratulate: Wszystkiego najlepszego! Smacznego is said before a meal."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pan przy oknie",
+      "text": "Dziękuję! Proszę, tu jest wolne miejsce.",
+      "translation": {
+        "ru": "Спасибо! Пожалуйста, здесь свободное место.",
+        "en": "Thank you! Please, this seat is free."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поблагодари его. Слово: dziękować",
+        "en": "Thank him. The word: dziękować"
+      },
+      "before": "Bardzo ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "dziękuję"
+      ],
+      "translation": {
+        "ru": "Большое спасибо.",
+        "en": "Thank you very much."
+      },
+      "why": {
+        "ru": "Глаголы на -ować с «я» дают -uję: dziękuję.",
+        "en": "Verbs in -ować end in -uję with “I”: dziękuję."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Kawa jest gorąca, a szarlotka bardzo dobra.",
+      "translation": {
+        "ru": "Кофе горячий, а шарлотка очень вкусная.",
+        "en": "The coffee is hot, and the apple pie is very good."
+      }
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

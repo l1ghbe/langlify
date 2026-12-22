@@ -1,0 +1,227 @@
+{
+  "story": "pl.story.dinner",
+  "level": "A1",
+  "position": 3,
+  "title": {
+    "ru": "Ужин у Оли",
+    "en": "Dinner at Ola's"
+  },
+  "about": {
+    "ru": "Оля готовит ужин. Нужно купить хлеб и сыр.",
+    "en": "Ola is making dinner. You need to buy bread and cheese."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Dzwoni telefon. To Ola.",
+      "translation": {
+        "ru": "Звонит телефон. Это Оля.",
+        "en": "The phone rings. It is Ola."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ola",
+      "text": "Cześć! Robię dziś kolację. Masz czas?",
+      "translation": {
+        "ru": "Привет! Я сегодня готовлю ужин. У тебя есть время?",
+        "en": "Hi! I am making dinner today. Are you free?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, во сколько",
+        "en": "Ask what time"
+      },
+      "before": "Tak! O której godzin",
+      "after": "?",
+      "options": [
+        "a",
+        "ie",
+        "ę"
+      ],
+      "accepted": [
+        "ie"
+      ],
+      "translation": {
+        "ru": "Да! Во сколько?",
+        "en": "Yes! At what time?"
+      },
+      "why": {
+        "ru": "О времени спрашивают с miejscownik: o której godzinie.",
+        "en": "Time is asked with the locative: o której godzinie."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ola",
+      "text": "O siódmej. Kup, proszę, chleb i ser.",
+      "translation": {
+        "ru": "В семь. Купи, пожалуйста, хлеб и сыр.",
+        "en": "At seven. Please buy bread and cheese."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sprzedawca",
+      "text": "Dzień dobry! Chleba już nie ma, ale są bułki.",
+      "translation": {
+        "ru": "Добрый день! Хлеба уже нет, но есть булочки.",
+        "en": "Hello! There is no bread left, but there are rolls."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси пять булочек. Слово: bułka",
+        "en": "Ask for five rolls. The word: bułka"
+      },
+      "before": "Poproszę pięć ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "bułek"
+      ],
+      "translation": {
+        "ru": "Пять булочек, пожалуйста.",
+        "en": "Five rolls, please."
+      },
+      "why": {
+        "ru": "После пяти нужно «много чего»: bułka → pięć bułek.",
+        "en": "From five up you need the form for “many of”: bułka → pięć bułek."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси ещё бутылку воды",
+        "en": "Ask for a bottle of water too"
+      },
+      "before": "I jeszcze butelkę wod",
+      "after": ".",
+      "options": [
+        "ę",
+        "a",
+        "y"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "translation": {
+        "ru": "И ещё бутылку воды.",
+        "en": "And a bottle of water."
+      },
+      "why": {
+        "ru": "Бутылка чего? Это dopełniacz: woda → wody.",
+        "en": "A bottle of what? It is the genitive: woda → wody."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Jest siódma. Ola otwiera drzwi.",
+      "translation": {
+        "ru": "Семь часов. Оля открывает дверь.",
+        "en": "It is seven. Ola opens the door."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ola",
+      "text": "Cześć! To jest mój brat Marek.",
+      "translation": {
+        "ru": "Привет! Это мой брат Марек.",
+        "en": "Hi! This is my brother Marek."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что тебе приятно",
+        "en": "Say that it is nice to meet him"
+      },
+      "before": "Bardzo mi ",
+      "after": "!",
+      "options": [
+        "miły",
+        "miło",
+        "miła"
+      ],
+      "accepted": [
+        "miło"
+      ],
+      "translation": {
+        "ru": "Очень приятно!",
+        "en": "Nice to meet you!"
+      },
+      "why": {
+        "ru": "При знакомстве говорят miło, это слово не меняется.",
+        "en": "When people meet, they say miło, and it does not change."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ola",
+      "text": "Masz bułki? Super! A gdzie jest ser?",
+      "translation": {
+        "ru": "Булочки есть? Супер! А где сыр?",
+        "en": "Have you got the rolls? Great! And where is the cheese?"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Patrzysz do torby. Są bułki i woda.",
+      "translation": {
+        "ru": "Ты смотришь в сумку. Там булочки и вода.",
+        "en": "You look into the bag. There are rolls and water."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Признайся, что сыра нет. Слово: ser",
+        "en": "Admit that you have no cheese. The word: ser"
+      },
+      "before": "Przepraszam! Nie mam ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "sera"
+      ],
+      "translation": {
+        "ru": "Извини! У меня нет сыра.",
+        "en": "Sorry! I have no cheese."
+      },
+      "why": {
+        "ru": "Nie mam требует dopełniacz: ser → sera.",
+        "en": "Nie mam needs the genitive: ser → sera."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Marek",
+      "text": "Nie szkodzi. Mam dżem!",
+      "translation": {
+        "ru": "Ничего страшного. У меня есть джем!",
+        "en": "Never mind. I have jam!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Bułki z dżemem też są dobre.",
+      "translation": {
+        "ru": "Булочки с джемом тоже вкусные.",
+        "en": "Rolls with jam are good too."
+      }
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -44,6 +44,7 @@ const home: HomeData = {
   exams: [
     { code: "pl.exam.b1", level: "A2", title: "Экзамен B1", start: "Готовлюсь к экзамену B1", practice: [], has_test: false },
   ],
+  stories: [],
   sections: [
     {
       code: "pl.cases",

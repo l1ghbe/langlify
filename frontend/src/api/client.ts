@@ -160,6 +160,40 @@ export interface ExamAnswer {
   why: string;
 }
 
+export interface StoryCard {
+  code: string;
+  level: string;
+  title: string;
+  about: string;
+  /** How many steps are behind. */
+  step: number;
+  total: number;
+  is_completed: boolean;
+}
+
+export interface StoryStep {
+  kind: "line" | "answer";
+  speaker: string | null;
+  /** null: not answered yet. */
+  text: string | null;
+  translation: string;
+  prompt: string | null;
+  before: string;
+  after: string;
+  /** Without options the answer is typed. An empty one means "no ending". */
+  options: string[];
+}
+
+export interface Story extends StoryCard {
+  steps: StoryStep[];
+}
+
+export interface StoryResult {
+  verdict: "correct" | "missing_marks" | "wrong";
+  text: string;
+  why: string;
+}
+
 /** One word in every topic of a section. */
 export interface Comparison {
   title: string;
@@ -220,6 +254,7 @@ export interface HomeData {
   levels: Level[];
   exams: Exam[];
   sections: Section[];
+  stories: StoryCard[];
 }
 
 export interface Skill {
@@ -314,6 +349,8 @@ async function request<Result>(path: string, method = "GET", body?: unknown): Pr
       : { headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }),
   });
   if (!response.ok) throw new Error(`${method} ${path}: ${response.status}`);
+  // 204: saved, and there is nothing to read.
+  if (response.status === 204) return undefined as Result;
   return response.json() as Promise<Result>;
 }
 
@@ -330,6 +367,11 @@ export const api = {
     request<ExamDraft>(`/exams/${code}/parts/${part}/prompts/${prompt}/draft`, "PUT", draft),
   checkExamTask: (code: string, part: string, task: string, answers: Record<string, string>) =>
     request<ExamAnswer[]>(`/exams/${code}/parts/${part}/tasks/${task}/check`, "POST", { answers }),
+  story: (code: string) => request<Story>(`/stories/${code}`),
+  answerStory: (code: string, step: number, answer: string) =>
+    request<StoryResult>(`/stories/${code}/steps/${step}/answer`, "POST", { answer }),
+  saveStory: (code: string, step: number) =>
+    request<void>(`/stories/${code}/progress`, "PUT", { step }),
   comparison: (section: string) => request<Comparison>(`/sections/${section}/comparison`),
   examTest: (code: string) => request<ExamTest>(`/exams/${code}/test`),
   startTestPart: (code: string, part: string) =>

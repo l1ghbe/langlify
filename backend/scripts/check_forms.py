@@ -9,7 +9,16 @@ import sys
 import morfeusz2
 
 from app.config import get_settings
-from app.content import Content, Course, RulePage, SkillFile, WordPage, marked_words, read_content
+from app.content import (
+    Content,
+    Course,
+    RulePage,
+    SkillFile,
+    StoryAnswer,
+    WordPage,
+    marked_words,
+    read_content,
+)
 
 CASE_TAGS = {
     "pl.case.nominative": "nom",
@@ -294,6 +303,15 @@ def check_comparisons(content: Content) -> None:
                 report(case in cases, "compare", word.word, form.text, case, sorted(cases))
 
 
+def check_stories(content: Content) -> None:
+    for story in content.stories:
+        check_text(story.story, [step.text for step in story.steps])
+        for step in story.steps:
+            if isinstance(step, StoryAnswer) and step.options:
+                stem = step.before.split(" ")[-1]
+                check_text(f"{story.story} options", [stem + option for option in step.options])
+
+
 def main() -> int:
     content = read_content(get_settings().content_dir)
     for course in content.courses:
@@ -314,6 +332,7 @@ def main() -> int:
         check_words(page)
     check_exam_texts(content)
     check_comparisons(content)
+    check_stories(content)
     return 1 if problems else 0
 
 

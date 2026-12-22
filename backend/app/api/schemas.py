@@ -18,11 +18,14 @@ from app.content import (
     RuleExample,
     RulePage,
     RulePoint,
+    StoryAnswer,
+    StoryLine,
     WordPage,
 )
 from app.domain.answers import Verdict
 from app.services.mock_exam import PartState, TestProgress
 from app.services.practice import PageKind, State
+from app.services.stories import ReadStory
 
 
 class MeOut(BaseModel):
@@ -176,6 +179,88 @@ class ExamOut(BaseModel):
     has_test: bool
 
 
+class StoryCardOut(BaseModel):
+    code: str
+    level: str
+    title: str
+    about: str
+    step: int
+    total: int
+    is_completed: bool
+
+    @classmethod
+    def of(cls, item: ReadStory, language: BaseLanguage) -> Self:
+        return cls(
+            code=item.story.story,
+            level=item.story.level,
+            title=item.story.title.in_language(language),
+            about=item.story.about.in_language(language),
+            step=item.step,
+            total=len(item.story.steps),
+            is_completed=item.is_completed,
+        )
+
+
+class StoryStepOut(BaseModel):
+    kind: Literal["line", "answer"]
+    speaker: str | None = None
+    # None: the user has not answered yet.
+    text: str | None
+    translation: str
+    # Only for an answer.
+    prompt: str | None = None
+    before: str = ""
+    after: str = ""
+    options: list[str] = []
+
+    @classmethod
+    def of(cls, step: StoryLine | StoryAnswer, is_behind: bool, language: BaseLanguage) -> Self:
+        translation = step.translation.in_language(language)
+        if isinstance(step, StoryLine):
+            return cls(
+                kind=step.kind, speaker=step.speaker, text=step.text, translation=translation
+            )
+        return cls(
+            kind=step.kind,
+            text=step.text if is_behind else None,
+            translation=translation,
+            prompt=step.prompt.in_language(language),
+            before=step.before,
+            after=step.after,
+            options=step.options,
+        )
+
+
+class StoryOut(StoryCardOut):
+    steps: list[StoryStepOut]
+
+    @classmethod
+    def of(cls, item: ReadStory, language: BaseLanguage) -> Self:
+        card = StoryCardOut.of(item, language)
+        return cls(
+            **card.model_dump(),
+            steps=[
+                StoryStepOut.of(step, number < item.step, language)
+                for number, step in enumerate(item.story.steps)
+            ],
+        )
+
+
+class StoryAnswerIn(BaseModel):
+    answer: str = Field(max_length=200)
+
+
+class StoryAnswerOut(BaseModel):
+    verdict: Verdict
+    # The whole phrase as it should be.
+    text: str
+    why: str
+
+
+class StoryStepIn(BaseModel):
+    step: int = Field(ge=0)
+
+
 class HomeOut(BaseModel):
     language: str
     due: int
@@ -183,6 +268,7 @@ class HomeOut(BaseModel):
     levels: list[LevelOut]
     exams: list[ExamOut]
     sections: list[SectionOut]
+    stories: list[StoryCardOut]
 
 
 class SkillOut(BaseModel):

@@ -30,6 +30,11 @@ from app.api.schemas import (
     RuleOut,
     SectionOut,
     SkillOut,
+    StoryAnswerIn,
+    StoryAnswerOut,
+    StoryCardOut,
+    StoryOut,
+    StoryStepIn,
     TestAnswersIn,
     TopicOut,
     WordListOut,
@@ -56,6 +61,7 @@ from app.services.mock_exam import (
 )
 from app.services.practice import PracticeItem, answer_exercise, list_due, list_practice
 from app.services.rules import read_page
+from app.services.stories import answer_step, list_stories, read_story, save_step
 
 router = APIRouter(prefix="/api")
 
@@ -178,7 +184,35 @@ def read_home_screen(
             )
             for section, topics in home.sections
         ],
+        stories=[StoryCardOut.of(item, language) for item in list_stories(session, user)],
     )
+
+
+@router.get("/stories/{code}")
+def read_one_story(
+    code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
+) -> StoryOut:
+    return StoryOut.of(read_story(session, user, code), language)
+
+
+@router.post("/stories/{code}/steps/{number}/answer")
+def answer_in_story(
+    code: str,
+    number: int,
+    sent: StoryAnswerIn,
+    session: SessionDep,
+    user: UserDep,
+    language: BaseLanguageDep,
+) -> StoryAnswerOut:
+    verdict, step = answer_step(session, user, code, number, sent.answer)
+    return StoryAnswerOut(verdict=verdict, text=step.text, why=step.why.in_language(language))
+
+
+@router.put("/stories/{code}/progress", status_code=204)
+def save_story_step(
+    code: str, sent: StoryStepIn, session: SessionDep, user: UserDep, now: NowDep
+) -> None:
+    save_step(session, user, code, sent.step, now)
 
 
 @router.get("/sections/{code}/comparison")

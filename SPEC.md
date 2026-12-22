@@ -204,6 +204,13 @@ screen, its ending stands on a block, and pressing a case changes only the endin
 sentence, its translation and, where there is something to notice, a short note. The code does not
 know about cases, so German can compare its own four in the same way.
 
+### Stories
+
+A story is a list of steps: a line of the story or of a person, or an answer of the user. An answer
+is an ending to press or a word to type. After it the right phrase stays in the conversation, with a
+short reason, and the story goes on: a mistake never stops it and is not repeated later. The place is
+saved after every step. The user is never "he" or "she" in the text.
+
 ### Word topics
 
 A word topic has the same shape as a grammar topic, so that the user learns the app only once: a
@@ -307,7 +314,8 @@ The user sees a choice of target language only when there is more than one.
 | `rules` | skill_id, payload (JSONB), content_version, checks, human_reviewed | The page of a topic: a rule or a word list, loaded from `content/` |
 | `attempts` | id, user_id, exercise_id, answer, verdict, created_at | Append-only history |
 | `review_cards` | user_id, exercise_id, stage, due_at, learned_at | What comes back, and when |
-| `story_progress` | user_id, story_id, step, completed_at | Where the user stopped |
+| `stories` | code, language, position, payload (JSONB) | Loaded from `content/` |
+| `story_progress` | user_id, story, step, completed_at | Where the user stopped. `completed_at` stays when a story is read again |
 | `test_sessions` | id, user_id, exam, test, started_at, parts (JSONB) | Tries of the mock test: when each part started, whether it is finished, the answers. The result is counted when it is read |
 | `writing_drafts` | user_id, prompt, text, checked (JSONB), updated_at | Writing practice. `prompt` is the exam, the part and the id |
 | `content_reports` | id, user_id, exercise_id, comment, created_at | "Report a mistake" |
@@ -342,8 +350,9 @@ An attempt and its review card are saved in one transaction.
 | `GET /api/exams/{code}` | The parts of the exam, its dates and the topics it requires. The progress of topics comes from `GET /api/home` |
 | `GET /api/exams/{code}/parts/{part}` | How to approach a part of the exam, and its texts with questions, without the answers |
 | `POST /api/exams/{code}/parts/{part}/tasks/{task}/check` | Checks all answers to one text and explains them. Nothing is saved |
-| `GET /api/stories/{id}` | A story and the saved step |
-| `PUT /api/stories/{id}/progress` | Save the step |
+| `GET /api/stories/{code}` | A story and the saved step. An answer is hidden until its step is behind |
+| `POST /api/stories/{code}/steps/{number}/answer` | Check an answer; nothing is saved |
+| `PUT /api/stories/{code}/progress` | Save the step |
 | `GET /api/skills/{code}` | A skill and its exercises, without the answers |
 | `GET /api/skills/{code}/rule` | The rule page of a topic |
 | `POST /api/exercises/{id}/attempts` | Check an answer and save it |
@@ -505,7 +514,7 @@ Sign-in must be finished before the app is available to anyone else.
    3. writing and speaking.
 6. Verbs: present, past, future, aspect. Then the parts that the B1 list still needs.
 7. The mock test: it needs the verbs. Done.
-8. A0. Done. The screen that compares all cases of one word. Done. Stories.
+8. A0. Done. The screen that compares all cases of one word. Done. Stories. Done.
 9. Phone, desktop and motion polish, full run-through, fixes.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.
