@@ -125,7 +125,8 @@ class RulePage(StrictModel):
     title: LocalizedText
     idea: RulePoint
     when: list[RulePoint] = Field(min_length=1)
-    signals: list[SignalWord] = Field(min_length=1)
+    # Empty if the form does not depend on a verb or a preposition.
+    signals: list[SignalWord] = []
     endings: EndingTables
     traps: list[RulePoint] = Field(min_length=1)
     sources: list[str] = Field(min_length=1)

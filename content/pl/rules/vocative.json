@@ -1,0 +1,210 @@
+{
+  "skill": "pl.case.vocative",
+  "name": "wołacz",
+  "title": {
+    "ru": "Звательный падеж",
+    "en": "Vocative case"
+  },
+  "idea": {
+    "text": {
+      "ru": "Ты зовёшь человека или обращаешься к нему. По-русски имя не меняется, а по-польски меняется.",
+      "en": "You call someone or speak to them. In Polish the name itself changes."
+    },
+    "example": {
+      "text": "Mam[o]!",
+      "translation": {
+        "ru": "Мама!",
+        "en": "Mum!"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Зовёшь или здороваешься.",
+        "en": "You call someone or say hello."
+      },
+      "example": {
+        "text": "Cześć, Ani[u]!",
+        "translation": {
+          "ru": "Привет, Аня!",
+          "en": "Hi, Ania!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вежливо обращаешься по должности.",
+        "en": "You address someone politely by their title."
+      },
+      "example": {
+        "text": "Dzień dobry, panie doktor[ze]!",
+        "translation": {
+          "ru": "Здравствуйте, доктор!",
+          "en": "Good morning, doctor!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Начинаешь письмо.",
+        "en": "You begin a letter."
+      },
+      "example": {
+        "text": "Drogi Jan[ie]!",
+        "translation": {
+          "ru": "Дорогой Ян!",
+          "en": "Dear Jan,"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Восклицаешь, как «боже».",
+        "en": "You exclaim."
+      },
+      "example": {
+        "text": "Mój Bo[że]!",
+        "translation": {
+          "ru": "Боже мой!",
+          "en": "My God!"
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "endings": {
+    "singular": [
+      {
+        "who": {
+          "ru": "На -a: мама, полное имя",
+          "en": "Ends in -a: mum, full names"
+        },
+        "base": "mama",
+        "form": "mam[o]",
+        "note": {
+          "ru": "Так же tata → tato, Anna → Anno.",
+          "en": "The same in tata → tato (dad), Anna → Anno."
+        }
+      },
+      {
+        "who": {
+          "ru": "Ласковые имена и слова на мягкий звук",
+          "en": "Warm names and words with a soft sound"
+        },
+        "base": "Kasia",
+        "form": "Kasi[u]",
+        "note": {
+          "ru": "Так же babcia → babciu.",
+          "en": "The same in babcia → babciu (grandma)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской род: -e, и согласная меняется",
+          "en": "Masculine: -e, and the sound before it changes"
+        },
+        "base": "doktor",
+        "form": "doktor[ze]",
+        "note": {
+          "ru": "Так же pan → panie, Jan → Janie.",
+          "en": "The same in pan → panie (sir), Jan → Janie."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской род: после k, g, ch и мягких",
+          "en": "Masculine, after k, g, ch or a soft sound"
+        },
+        "base": "synek",
+        "form": "synk[u]",
+        "note": {
+          "ru": "Так же Marek → Marku, lekarz → lekarzu.",
+          "en": "The same in Marek → Marku, lekarz → lekarzu (doctor)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Pani",
+          "en": "Pani"
+        },
+        "base": "pani",
+        "form": "pani[]",
+        "note": {
+          "ru": "Не меняется.",
+          "en": "Does not change."
+        }
+      }
+    ],
+    "plural": [
+      {
+        "who": {
+          "ru": "Все слова",
+          "en": "Every word"
+        },
+        "base": "dzieci",
+        "form": "dzieci[]",
+        "note": {
+          "ru": "Во множественном числе не меняется: Dzieci!",
+          "en": "Nothing changes when you speak to many: Dzieci! (Children!)"
+        }
+      }
+    ]
+  },
+  "traps": [
+    {
+      "text": {
+        "ru": "Друзей часто зовут без изменения: Marek! Так говорят все. Marku звучит серьёзнее.",
+        "en": "Friends often skip it with men’s names: Marek! It is normal. Marku sounds more serious."
+      },
+      "example": {
+        "text": "Cześć, Marek[]!",
+        "translation": {
+          "ru": "Привет, Марек!",
+          "en": "Hi, Marek!"
+        },
+        "case": "nom"
+      }
+    },
+    {
+      "text": {
+        "ru": "Чтобы обратиться к незнакомому мужчине, говорят proszę pana. Это готовая фраза с другим окончанием.",
+        "en": "To get a stranger’s attention, say proszę pana. It is a fixed phrase with another ending."
+      },
+      "example": {
+        "text": "Proszę pan[a]!",
+        "translation": {
+          "ru": "Извините! (Мужчине.)",
+          "en": "Excuse me, sir!"
+        },
+        "case": "gen"
+      }
+    },
+    {
+      "text": {
+        "ru": "Имя после запятой не влияет на глагол: любят здесь «тебя».",
+        "en": "The name after the comma stands apart. The one you love is “you”."
+      },
+      "example": {
+        "text": "Kocham cię, mam[o]!",
+        "translation": {
+          "ru": "Я люблю тебя, мама!",
+          "en": "I love you, mum!"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Wo%C5%82acz",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/vocative/forms-and-use",
+    "https://elon.io/grammar/polish/cases/vocative/regional-and-colloquial",
+    "https://elon.io/grammar/polish/cases/vocative/in-letters-and-titles"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
