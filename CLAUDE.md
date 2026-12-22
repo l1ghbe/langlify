@@ -7,10 +7,9 @@ starting a step: it is the source of truth for scope, rules, data model and orde
 
 - Step 1 of section 11 is done: containers, CI, database, two languages, five accusative exercises
   working from the screen to the database.
-- Next is step 2. First the accusative as the model: its rule page (SPEC, "Rule pages") and ten
+- Step 2 is in progress. The accusative is the model topic: a rule page (SPEC, "Rule pages") and ten
   exercises. After the owner's review, the other five topics: genitive, instrumental, locative,
   past tense, verb aspect. One topic is one pull request.
-- `docker compose up --build` is verified on this computer and in CI.
 
 ## Commands
 
@@ -49,7 +48,9 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
 - No native speaker is available. For every exercise: run `check_forms`, check the rule against
   reference pages and list them in `sources`, then re-read each sentence looking for a second
   correct answer. Example of a trap: "Lubię muzyka" is correct Polish ("I like the musician").
-- `check_forms` handles only the accusative so far. Extend it together with each new topic.
+- `check_forms` handles nouns and adjectives; a new case is one line in `CASE_TAGS`. Verbs (past
+  tense, aspect) still need their own check.
+- In rule pages the ending is in brackets: `Piję kaw[ę].` An example of another case sets `case`.
 - `human_reviewed` stays `false` until a fluent speaker has read the item.
 - Never copy texts from official exams.
 

@@ -6,11 +6,12 @@ from fastapi import APIRouter
 from sqlalchemy import text
 
 from app.api.deps import BaseLanguageDep, NowDep, SessionDep, SettingsDep, UserDep
-from app.api.schemas import AttemptIn, AttemptOut, ExerciseOut, MeOut, MeUpdate, SkillOut
+from app.api.schemas import AttemptIn, AttemptOut, ExerciseOut, MeOut, MeUpdate, RuleOut, SkillOut
 from app.content import BaseLanguage
 from app.db.models import User
 from app.domain.schedule import days_until
 from app.services.practice import answer_exercise, list_practice
+from app.services.rules import read_rule
 
 router = APIRouter(prefix="/api")
 
@@ -64,6 +65,13 @@ def read_skill(
             for item in items
         ],
     )
+
+
+@router.get("/skills/{code}/rule")
+def read_skill_rule(
+    code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
+) -> RuleOut:
+    return RuleOut.of(read_rule(session, code), language)
 
 
 @router.post("/exercises/{exercise_id}/attempts", status_code=201)

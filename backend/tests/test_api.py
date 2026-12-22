@@ -84,3 +84,14 @@ def test_unknown_items_and_foreign_hosts_are_rejected(client: TestClient) -> Non
 def test_security_headers(client: TestClient) -> None:
     headers = client.get("/api/health").headers
     assert "frame-ancestors 'none'" in headers["content-security-policy"]
+
+
+def test_rule_page_follows_the_language(client: TestClient) -> None:
+    rule = client.get(f"{SKILL}/rule").json()
+    assert rule["name"] == "biernik"
+    assert rule["title"] == "Винительный падеж"
+    assert rule["idea"]["example"]["pl"] == "Piję kaw[ę]."
+
+    client.patch("/api/me", json={"base_language": "en"})
+    assert client.get(f"{SKILL}/rule").json()["title"] == "Accusative case"
+    assert client.get("/api/skills/nope/rule").status_code == 404

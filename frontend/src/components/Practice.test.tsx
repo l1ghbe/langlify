@@ -1,10 +1,33 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { afterEach, expect, test, vi } from "vitest";
-import { api, type Exercise } from "../api/client";
+import { afterEach, beforeEach, expect, test, vi } from "vitest";
+import { api, type Exercise, type Rule } from "../api/client";
 import { createTranslator, I18nContext, type Language } from "../i18n";
 import { buildQueue, Practice } from "./Practice";
+
+const rule: Rule = {
+  name: "biernik",
+  title: "Винительный падеж",
+  idea: { text: "Идея", example: { pl: "Piję kaw[ę].", translation: "Я пью кофе." } },
+  when: [],
+  signals: [],
+  singular: [{ who: "Предметы", base: "dom", form: "dom[]", note: "Не меняется" }],
+  plural: [],
+  traps: [],
+};
+
+beforeEach(() => {
+  vi.spyOn(api, "rule").mockResolvedValue(rule);
+  // jsdom draws nothing, so it may not know how to show a dialog.
+  HTMLDialogElement.prototype.showModal = function showModal() {
+    this.open = true;
+  };
+  HTMLDialogElement.prototype.close = function close() {
+    this.open = false;
+    this.dispatchEvent(new Event("close"));
+  };
+});
 
 afterEach(() => {
   cleanup();
@@ -53,6 +76,7 @@ test("explains a mistake, repeats it, and finishes after the right answer", asyn
     .mockResolvedValue(skill(exercise("1", "waiting")));
   mockAnswers();
   renderPractice();
+  await press("К фразам");
 
   await press("a");
   expect(await screen.findByText("Ты её просишь.")).toBeTruthy();
@@ -75,6 +99,7 @@ test("a mistake waits for the other phrases, and repeats until it is right", asy
   vi.spyOn(api, "skill").mockResolvedValue(skill(exercise("1", "new"), exercise("2", "new")));
   const answer = mockAnswers();
   renderPractice();
+  await press("К фразам");
 
   for (const [ending, button] of [
     ["a", "Дальше"],
@@ -107,6 +132,7 @@ test("changing the language keeps the answered phrase on the screen", async () =
     </I18nContext>
   );
   const { rerender } = render(inLanguage("ru"));
+  await press("К фразам");
   await press("a");
   await screen.findByText("Не то окончание");
 
@@ -114,4 +140,34 @@ test("changing the language keeps the answered phrase on the screen", async () =
   expect(await screen.findByText("A coffee, please.")).toBeTruthy();
   expect(screen.getByText("Not this ending")).toBeTruthy();
   expect(screen.getByRole("heading", { level: 1 }).textContent).toContain("kawę");
+});
+
+test("the first visit starts with the rule, the next ones with a phrase", async () => {
+  vi.spyOn(api, "skill").mockResolvedValue(skill(exercise("1", "new")));
+  renderPractice();
+  expect((await screen.findByRole("heading", { level: 1 })).textContent).toContain("biernik");
+  expect(screen.getByRole("row", { name: /Предметы/ }).textContent).toContain("dom dom");
+  expect(screen.queryByRole("button", { name: "ę" })).toBeNull();
+  cleanup();
+
+  vi.spyOn(api, "skill").mockResolvedValue(skill(exercise("1", "done"), exercise("2", "new")));
+  renderPractice();
+  expect(await screen.findByRole("button", { name: "ę" })).toBeTruthy();
+});
+
+test("the rule opens only after an answer and does not lose the phrase", async () => {
+  vi.spyOn(api, "skill").mockResolvedValue(skill(exercise("1", "done"), exercise("2", "new")));
+  mockAnswers();
+  renderPractice();
+  const ruleButton = await screen.findByRole<HTMLButtonElement>("button", { name: "Правило" });
+  expect(ruleButton.disabled).toBe(true);
+
+  await press("a");
+  await screen.findByText("Не то окончание");
+  await press("Правило");
+  expect(await screen.findByText("Винительный падеж")).toBeTruthy();
+
+  await press("Закрыть");
+  expect(screen.queryByRole("dialog")).toBeNull();
+  expect(screen.getByText("Не то окончание")).toBeTruthy();
 });

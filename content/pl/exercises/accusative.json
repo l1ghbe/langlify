@@ -4,12 +4,13 @@
     "language": "pl",
     "level": "A1",
     "title": {
-      "ru": "Прошу, пью, читаю: окончание -ę",
-      "en": "Asking, drinking, reading: the ending -ę"
+      "ru": "Пью, вижу, жду: кого и что?",
+      "en": "Drinking, seeing, waiting for: whom and what?"
     }
   },
   "sources": [
-    "https://app.colanguage.com/polish/grammar/rzeczowniki-biernik",
+    "https://pl.wikipedia.org/wiki/Biernik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
     "https://elon.io/grammar/polish/cases/accusative/forms",
     "https://www.lingq.com/pl/grammar-resource/polish/noun-cases/"
   ],
@@ -195,6 +196,196 @@
         "ą": {
           "ru": "Zupą отвечает на вопрос «чем?»: облиться супом. А едят «что?»: -ę.",
           "en": "Zupą means “with soup”, as in spilling it on yourself. What you eat takes -ę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-acc-006",
+      "kind": "ending",
+      "before": "Widzę brat",
+      "after": ".",
+      "options": [
+        "a",
+        "em",
+        "u"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Я вижу брата.",
+        "en": "I can see my brother."
+      },
+      "reason": {
+        "ru": "Вижу кого? Брата. Для мужчин и животных окончание то же, что в русском: брат-а, brat-a.",
+        "en": "Whom do you see? Your brother. A masculine word for a person or an animal adds -a."
+      },
+      "mistakes": {
+        "em": {
+          "ru": "Bratem — это «братом»: горжусь братом. А видят «кого?»: брат-а, brat-a.",
+          "en": "Bratem means “with” or “as a brother”. Here he is the one you see: add -a."
+        },
+        "u": {
+          "ru": "Bratu — это «брату», кому. А здесь «вижу кого?», поэтому -a.",
+          "en": "Bratu is for giving something to a brother. You only see him here: -a."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-acc-007",
+      "kind": "ending",
+      "before": "Mam koleg",
+      "after": ".",
+      "options": [
+        "a",
+        "ę",
+        "ą"
+      ],
+      "accepted": [
+        "ę"
+      ],
+      "translation": {
+        "ru": "У меня есть приятель.",
+        "en": "I have a friend."
+      },
+      "reason": {
+        "ru": "Kolega — мужчина, но слово кончается на -a и меняется, как «папа»: пап-у, koleg-ę.",
+        "en": "Kolega is a man, but the word ends in -a. The ending decides, so -a becomes -ę."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Kolega — это «приятель», кто. А mam значит «имею кого?», поэтому -ę.",
+          "en": "Kolega only names him. After mam he is the one you have: -ę."
+        },
+        "ą": {
+          "ru": "Kolegą — это «приятелем» или «с приятелем». После mam нужно -ę.",
+          "en": "Kolegą goes with “together with a friend”. After mam you need -ę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-acc-008",
+      "kind": "ending",
+      "before": "Piję mlek",
+      "after": ".",
+      "options": [
+        "o",
+        "u",
+        "iem"
+      ],
+      "accepted": [
+        "o"
+      ],
+      "translation": {
+        "ru": "Я пью молоко.",
+        "en": "I am drinking milk."
+      },
+      "reason": {
+        "ru": "Пью что? Молоко. Слова на -o здесь не меняются, и в русском так же.",
+        "en": "What are you drinking? Milk. Words in -o stay as they are, even when the action lands on them."
+      },
+      "mistakes": {
+        "u": {
+          "ru": "Mleku — это «молоку» или «в молоке». А пьют «что?», и слово остаётся как в словаре: -o.",
+          "en": "Mleku is used for “in milk”. When you drink it, the word does not change: -o."
+        },
+        "iem": {
+          "ru": "Mlekiem — это «молоком», чем. А пьют «что?», и слово не меняется: -o.",
+          "en": "Mlekiem means “with milk”. When you drink it, the word does not change: -o."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-acc-009",
+      "kind": "ending",
+      "before": "Czekam na mam",
+      "after": ".",
+      "options": [
+        "a",
+        "ę",
+        "ą"
+      ],
+      "accepted": [
+        "ę"
+      ],
+      "translation": {
+        "ru": "Я жду маму.",
+        "en": "I am waiting for my mum."
+      },
+      "reason": {
+        "ru": "По-русски «жду маму», по-польски «жду на маму». Лишнее слово na, а окончание то же: мам-у, mam-ę.",
+        "en": "Polish waits “on” someone: czekam na. The person you wait for takes -ę."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Mama — это «мама», кто. А ждёшь ты «маму»: -ę.",
+          "en": "Mama only names her. She is the one you are waiting for: -ę."
+        },
+        "ą": {
+          "ru": "Mamą — это «мамой» или «с мамой». После czekam na нужно -ę.",
+          "en": "Mamą goes with “together with mum”. After czekam na you need -ę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-acc-010",
+      "kind": "ending",
+      "before": "Idę przez ulic",
+      "after": ".",
+      "options": [
+        "a",
+        "ę",
+        "ą"
+      ],
+      "accepted": [
+        "ę"
+      ],
+      "translation": {
+        "ru": "Я иду через улицу.",
+        "en": "I am walking across the street."
+      },
+      "reason": {
+        "ru": "Через что? Через улицу. После przez всегда этот падеж: улиц-у, ulic-ę.",
+        "en": "Przez means “across”. The word after it always changes the same way: -a becomes -ę."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Ulica — это «улица», как на карте. После przez она меняется: -ę.",
+          "en": "Ulica is the name of the thing, as on a map. After przez it has to change: -ę."
+        },
+        "ą": {
+          "ru": "Ulicą — это «улицей»: идти улицей, вдоль неё. А через неё — przez ulicę.",
+          "en": "Ulicą without przez means walking along the street. To cross it you need przez and -ę."
         }
       },
       "checks": [

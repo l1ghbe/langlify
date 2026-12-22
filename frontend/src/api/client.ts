@@ -22,6 +22,43 @@ export interface Skill {
   exercises: Exercise[];
 }
 
+/** The ending is in brackets: "Piję kaw[ę]." */
+export interface RuleExample {
+  pl: string;
+  translation: string;
+}
+
+export interface RulePoint {
+  text: string;
+  example: RuleExample;
+}
+
+export interface SignalWord {
+  word: string;
+  kind: "verb" | "preposition";
+  meaning: string;
+  example: RuleExample;
+  contrast: RulePoint | null;
+}
+
+export interface EndingRow {
+  who: string;
+  base: string;
+  form: string;
+  note: string;
+}
+
+export interface Rule {
+  name: string;
+  title: string;
+  idea: RulePoint;
+  when: RulePoint[];
+  signals: SignalWord[];
+  singular: EndingRow[];
+  plural: EndingRow[];
+  traps: RulePoint[];
+}
+
 export interface AttemptResult {
   verdict: "correct" | "missing_marks" | "wrong";
   accepted: string;
@@ -46,6 +83,7 @@ export const api = {
   setLanguage: (language: Language) =>
     request<Me>("/me", "PATCH", { base_language: language, ui_language: null }),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
+  rule: (code: string) => request<Rule>(`/skills/${encodeURIComponent(code)}/rule`),
   answer: (id: string, answer: string) =>
     request<AttemptResult>(`/exercises/${encodeURIComponent(id)}/attempts`, "POST", { answer }),
 };

@@ -54,7 +54,7 @@ button:not(:disabled) {
   padding: 20px clamp(20px, 4vw, 48px) 24px;
 }
 
-header {
+.page > header {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -275,6 +275,25 @@ main {
     transform var(--time-control) var(--ease);
 }
 
+.secondary {
+  min-height: 60px;
+  padding: 0 24px;
+  border: 3px solid var(--pink);
+  background: transparent;
+  color: var(--pink);
+  font-size: 20px;
+  font-weight: 700;
+  transition:
+    background-color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 10px;
+}
+
 .hidden {
   visibility: hidden;
 }
@@ -298,7 +317,228 @@ main {
   color: var(--pink);
 }
 
+.notice-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* The rule page. The same word style as in the exercise, but smaller: here people read. */
+.rule {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  max-width: 1180px;
+  padding: 16px 0 32px;
+  font-size: 19px;
+  line-height: 27px;
+}
+
+.rule h2 {
+  margin-bottom: 16px;
+  font-size: 26px;
+  line-height: 32px;
+  color: var(--pink);
+}
+
+.rule-idea p:first-child {
+  font-size: 22px;
+  line-height: 30px;
+}
+
+.rule-name {
+  display: block;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(110px, 30vw, 190px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: var(--pink);
+}
+
+.rule-title {
+  display: block;
+  margin: 4px 0 20px;
+  font-size: 19px;
+  font-weight: 500;
+  color: var(--mint);
+}
+
+.points {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.points h3 {
+  margin: 0;
+  font-weight: 400;
+}
+
+.signal {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+}
+
+.meaning {
+  color: var(--mint);
+}
+
+.example {
+  margin-top: 6px;
+}
+
+.example-pl {
+  display: block;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 44px;
+  line-height: 1.15;
+  color: var(--pink);
+}
+
+.example-translation {
+  color: var(--mint);
+}
+
+.mark {
+  display: inline-block;
+  margin: 0 0.03em;
+  padding: 0 0.07em 0.06em;
+  line-height: 0.95;
+  background: white;
+  color: var(--green);
+}
+
+.contrast {
+  margin-top: 14px;
+  padding-left: 16px;
+  border-left: 3px solid var(--pink);
+}
+
+.contrast .example-pl {
+  font-size: 34px;
+}
+
+.endings-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.endings-table + .endings-table {
+  margin-top: 32px;
+}
+
+.endings-table caption {
+  padding-bottom: 4px;
+  text-align: left;
+  color: var(--mint);
+}
+
+.endings-table th,
+.endings-table td {
+  padding: 12px 0;
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+  text-align: left;
+  vertical-align: top;
+  font-weight: 500;
+}
+
+.endings-table td {
+  width: 1%;
+  padding-left: 16px;
+}
+
+/* One under another on a phone, side by side on a wide screen. */
+.forms {
+  display: grid;
+  gap: 4px 20px;
+  white-space: nowrap;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 36px;
+  line-height: 1.1;
+  color: var(--pink);
+}
+
+.form-base {
+  color: var(--mint);
+}
+
+.row-note {
+  display: block;
+  font-size: 17px;
+  line-height: 23px;
+  font-weight: 400;
+  color: var(--mint);
+}
+
+.rule-start,
+.rule-close {
+  position: sticky;
+  z-index: 1;
+  display: flex;
+  background: var(--green);
+}
+
+.rule-start {
+  bottom: 0;
+  padding: 12px 0;
+}
+
+.rule-start .primary {
+  flex: 1;
+  max-width: 420px;
+}
+
+.rule-close {
+  top: 0;
+  justify-content: flex-end;
+  padding: 12px 0;
+}
+
+.rule-close .secondary {
+  min-height: 48px;
+}
+
+.rule-dialog {
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0 clamp(20px, 4vw, 48px);
+  border: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--green);
+  color: white;
+}
+
+html:has(.rule-dialog[open]) {
+  overflow: hidden;
+}
+
 @media (min-width: 900px) {
+  .rule > section,
+  .rule-idea {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    gap: clamp(32px, 6vw, 96px);
+  }
+
+  .rule-idea {
+    align-items: end;
+  }
+
+  .forms {
+    grid-template-columns: 3.4em 4em;
+  }
+
   .exercise {
     display: grid;
     grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr);
@@ -324,7 +564,9 @@ main {
 .phrase,
 .notice,
 .feedback > *,
-.primary:not(.hidden) {
+.actions:not(.hidden),
+.rule > *,
+.rule-dialog {
   animation: rise var(--time-content) var(--ease) backwards;
 }
 
@@ -355,7 +597,8 @@ main {
 }
 
 .ending:active:not(:disabled),
-.primary:active {
+.primary:active,
+.secondary:active {
   transform: scale(0.96);
 }
 
@@ -371,6 +614,10 @@ main {
 
   .primary:hover {
     background: var(--pink);
+  }
+
+  .secondary:hover {
+    background: rgb(255 176 208 / 0.14);
   }
 }
 
@@ -447,7 +694,8 @@ main {
 
   .ending:active:not(:disabled),
   .ending:hover:not(:disabled),
-  .primary:active {
+  .primary:active,
+  .secondary:active {
     transform: none;
   }
 }

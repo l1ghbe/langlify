@@ -7,9 +7,10 @@ interface Props {
   exercise: Exercise;
   isLast: boolean;
   onNext: (isCorrect: boolean) => void;
+  onOpenRule: () => void;
 }
 
-export function EndingExercise({ exercise, isLast, onNext }: Props) {
+export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) {
   const { t, plural } = useI18n();
   const nextButton = useRef<HTMLButtonElement>(null);
   const slot = useRef<HTMLSpanElement>(null);
@@ -92,15 +93,21 @@ export function EndingExercise({ exercise, isLast, onNext }: Props) {
           ))}
         </div>
 
-        <button
-          ref={nextButton}
-          type="button"
-          className={result ? "primary" : "primary hidden"}
-          disabled={!result}
-          onClick={() => onNext(isCorrect)}
-        >
-          {isLast && isCorrect ? t("finish") : t("next")}
-        </button>
+        {/* The rule opens only after the answer: before it, the exercise stays an exercise. */}
+        <div className={result ? "actions" : "actions hidden"}>
+          <button type="button" className="secondary" disabled={!result} onClick={onOpenRule}>
+            {t("rule")}
+          </button>
+          <button
+            ref={nextButton}
+            type="button"
+            className="primary"
+            disabled={!result}
+            onClick={() => onNext(isCorrect)}
+          >
+            {isLast && isCorrect ? t("finish") : t("next")}
+          </button>
+        </div>
       </div>
     </section>
   );
