@@ -32,7 +32,7 @@ Section 10 says how each of them can be added later.
 ## 2. What the user can do
 
 1. Open the app on a phone-sized or desktop screen, choose Russian or English as the language of
-   explanations, say where to start (from zero, I know some Polish, I have an exam), and see the
+   explanations, say where to start (for example, from zero or with an exam ahead), and see the
    home screen: what to repeat today, and the roadmap.
 2. Go back to the home screen from anywhere by pressing the name of the app.
 3. Open any topic in any order. Nothing is locked.
@@ -89,8 +89,8 @@ sections, in another order.
 
 - Each level says in plain words what the user will be able to do after it.
 - The current level is open, the others are folded. Nothing is locked: any part can be opened.
-- The first visit asks one question: from zero, I know some Polish, or I have an exam. The answer
-  only chooses which level is open. It can be changed at any time, and there is no placement test
+- The first visit asks where to start, with one plain answer for each level: from zero, I know a few
+  words, I can talk a little, I have an exam. It only chooses which level is open. It can be changed at any time, and there is no placement test
   in the MVP.
 - Progress is counted in parts: "5 of 12 topics in A1". The app does not say "you are A2": it has not
   measured that.
@@ -139,7 +139,7 @@ regulation is checked again.
 | --- | --- |
 | A1 stories | 3 |
 | Case topics | 7: nominative, genitive, dative, accusative, instrumental, locative, vocative |
-| Verb topics | 4: present tense, past tense, future tense, verb aspect |
+| Verb topics | 4: present tense, past tense, future tense, verb aspect. The B1 list also needs the imperative and the conditional: they are in the roadmap as "soon" |
 | Word topics | 4: drinks, food, colours, family; about 12 words in each part |
 | Rule pages | 1 per case or verb topic, 11 in total |
 | Word lists | 1 per word topic, 4 in total |

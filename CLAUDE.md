@@ -12,7 +12,8 @@ starting a step: it is the source of truth for scope, rules, data model and orde
   sections; all seven cases, the accusative is the model; four word topics: drinks, food,
   colours, family.
   Next: tabs, levels and the roadmap, then the exam section (SPEC, "Order of work").
-- A new topic: its place on the home screen is already in `content/<language>/course.json`; add
+- A topic has parts, one for each level; the code of a part is the `skill` of its files. All planned
+  parts are already in `content/<language>/course.json`, in a section and in a level. To write one, add
   `exercises/<topic>.json` and `rules/<topic>.json` or `words/<topic>.json`, and "soon" goes away by itself.
 
 ## Commands

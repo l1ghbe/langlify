@@ -8,7 +8,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.content import ChoiceExercise
-from app.db.models import Attempt, Exercise, ReviewCard, Skill, User
+from app.db.models import Attempt, Exercise, ReviewCard, Skill, Topic, User
 from app.domain.answers import Verdict, check_answer
 from app.domain.schedule import Card, after_answer
 
@@ -24,6 +24,7 @@ class NotFoundError(Exception):
 @dataclass(frozen=True, slots=True)
 class PracticeItem:
     skill: Skill
+    topic: Topic
     exercise: ChoiceExercise
     state: State
 
@@ -47,9 +48,10 @@ def _state(card: Card | None, *, answered: bool, now: datetime) -> State:
 
 def list_practice(
     session: Session, user: User, skill_code: str, now: datetime
-) -> tuple[Skill, list[PracticeItem]]:
+) -> tuple[Skill, Topic, list[PracticeItem]]:
     skill = session.get(Skill, skill_code)
-    if skill is None:
+    topic = skill.topic if skill else None
+    if skill is None or topic is None:
         raise NotFoundError(skill_code)
     exercises = session.scalars(
         select(Exercise)
@@ -66,18 +68,20 @@ def list_practice(
     items = [
         PracticeItem(
             skill=skill,
+            topic=topic,
             exercise=ChoiceExercise.model_validate(row.payload),
             state=_state(_to_card(cards.get(row.id)), answered=row.id in answered, now=now),
         )
         for row in exercises
     ]
-    return skill, items
+    return skill, topic, items
 
 
 def list_due(session: Session, user: User, now: datetime) -> list[PracticeItem]:
     """Mistakes to repeat now, from all topics of the language. The oldest come first."""
     rows = session.execute(
-        select(Skill, Exercise)
+        select(Skill, Topic, Exercise)
+        .join(Topic, Topic.code == Skill.topic_code)
         .join(Exercise, Exercise.skill_code == Skill.code)
         .join(ReviewCard, ReviewCard.exercise_id == Exercise.id)
         .where(
@@ -86,13 +90,12 @@ def list_due(session: Session, user: User, now: datetime) -> list[PracticeItem]:
             ReviewCard.due_at <= now,
             Exercise.is_active,
             Skill.language == user.target_language,
-            Skill.section_code.is_not(None),
         )
         .order_by(ReviewCard.due_at, Exercise.id)
     ).all()
     return [
-        PracticeItem(skill, ChoiceExercise.model_validate(exercise.payload), "due")
-        for skill, exercise in rows
+        PracticeItem(skill, topic, ChoiceExercise.model_validate(exercise.payload), "due")
+        for skill, topic, exercise in rows
     ]
 
 

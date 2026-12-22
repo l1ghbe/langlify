@@ -30,6 +30,7 @@ def test_a_made_up_language_works(
     home = client.get("/api/home").json()
     assert home["language"] == "xx"
     assert [topic["total"] for topic in home["sections"][0]["topics"]] == [1, 0]
+    assert [level["code"] for level in home["levels"]] == ["one", "two"]
     assert client.get("/api/skills/xx.start.mi/rule").json()["singular"][0]["form"] == "[mi]tano"
 
     result = client.post("/api/exercises/xx-1/attempts", json={"answer": "mi"}).json()

@@ -1,17 +1,19 @@
-"""Use case: the home screen of the language that the user learns."""
+"""Use case: the map of the language that the user learns, by section and by level."""
 
+from collections import defaultdict
 from dataclasses import dataclass
 from datetime import datetime
 
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.db.models import Attempt, Exercise, ReviewCard, Section, Skill, User
+from app.db.models import Attempt, Exercise, Level, ReviewCard, Section, Skill, Topic, User
 
 
 @dataclass(frozen=True, slots=True)
-class TopicProgress:
+class PartProgress:
     skill: Skill
+    topic: Topic
     total: int
     answered: int
     due: int
@@ -23,10 +25,12 @@ class TopicProgress:
 
 @dataclass(frozen=True, slots=True)
 class Home:
-    sections: list[tuple[Section, list[TopicProgress]]]
+    # The same parts twice: grouped by section and topic, and in the order of the roadmap.
+    sections: list[tuple[Section, list[tuple[Topic, list[PartProgress]]]]]
+    levels: list[tuple[Level, list[PartProgress]]]
     due: int
-    # Where to go when nothing is due: the topic left in the middle, or the first new one.
-    next_topic: TopicProgress | None
+    # Where to go when nothing is due: the part left in the middle, or the next one in the roadmap.
+    next_part: PartProgress | None
     next_is_started: bool
 
 
@@ -41,11 +45,14 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
     rows = session.execute(
         select(
             Skill,
+            Topic,
             func.count(Exercise.id),
             func.count(answered.c.exercise_id),
             func.count(ReviewCard.exercise_id),
             func.max(answered.c.last_attempt),
         )
+        .join(Topic, Topic.code == Skill.topic_code)
+        .join(Level, (Level.language == Skill.language) & (Level.code == Skill.level))
         .outerjoin(Exercise, (Exercise.skill_code == Skill.code) & Exercise.is_active)
         .outerjoin(answered, answered.c.exercise_id == Exercise.id)
         .outerjoin(
@@ -55,27 +62,47 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
             & ReviewCard.learned_at.is_(None)
             & (ReviewCard.due_at <= now),
         )
-        .where(Skill.language == user.target_language, Skill.section_code.is_not(None))
-        .group_by(Skill.code)
-        .order_by(Skill.position)
+        .where(Skill.language == user.target_language)
+        .group_by(Skill.code, Topic.code, Level.position)
+        .order_by(Level.position, Skill.position)
     ).all()
-    topics = [TopicProgress(skill, total, done, due) for skill, total, done, due, _ in rows]
-    last_attempts = {skill.code: last for skill, _, _, _, last in rows if last is not None}
+    roadmap = [
+        PartProgress(skill, topic, total, done, due) for skill, topic, total, done, due, _ in rows
+    ]
+    last_attempts = {skill.code: last for skill, _, _, _, _, last in rows if last is not None}
+
+    by_topic: defaultdict[str, list[PartProgress]] = defaultdict(list)
+    by_level: defaultdict[str, list[PartProgress]] = defaultdict(list)
+    for part in roadmap:
+        by_topic[part.topic.code].append(part)
+        by_level[part.skill.level].append(part)
+
+    by_section: defaultdict[str, list[tuple[Topic, list[PartProgress]]]] = defaultdict(list)
+    for parts in sorted(by_topic.values(), key=lambda parts: parts[0].topic.position):
+        by_section[parts[0].topic.section_code].append((parts[0].topic, parts))
 
     sections = session.scalars(
         select(Section).where(Section.language == user.target_language).order_by(Section.position)
     ).all()
-    in_order = [
-        (section, [topic for topic in topics if topic.skill.section_code == section.code])
-        for section in sections
-    ]
+    levels = session.scalars(
+        select(Level).where(Level.language == user.target_language).order_by(Level.position)
+    ).all()
 
-    unfinished = [topic for _, group in in_order for topic in group if topic.has_new]
-    started = [topic for topic in unfinished if topic.answered]
-    left_last = max(started, key=lambda topic: last_attempts[topic.skill.code], default=None)
+    unfinished = [part for part in roadmap if part.has_new]
+    started = [part for part in unfinished if part.answered]
+    left_last = max(started, key=lambda part: last_attempts[part.skill.code], default=None)
+    # A user who starts from A2 is not sent back to A1, unless there is nothing else.
+    codes = [level.code for level in levels]
+    from_level = codes[codes.index(user.level) :] if user.level in codes else codes
+    ahead = [part for part in unfinished if part.skill.level in from_level]
     return Home(
-        sections=in_order,
-        due=sum(topic.due for topic in topics),
-        next_topic=left_last or next(iter(unfinished), None),
+        sections=[(section, by_section[section.code]) for section in sections],
+        levels=[(level, by_level[level.code]) for level in levels],
+        due=sum(part.due for part in roadmap),
+        next_part=left_last or next(iter(ahead or unfinished), None),
         next_is_started=left_last is not None,
     )
+
+
+def is_level(session: Session, user: User, code: str) -> bool:
+    return session.get(Level, (user.target_language, code)) is not None

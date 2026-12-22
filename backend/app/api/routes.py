@@ -2,7 +2,7 @@
 
 from typing import cast
 
-from fastapi import APIRouter
+from fastapi import APIRouter, HTTPException
 from sqlalchemy import text
 
 from app.api.deps import BaseLanguageDep, NowDep, SessionDep, SettingsDep, UserDep
@@ -12,9 +12,11 @@ from app.api.schemas import (
     ExampleOut,
     ExerciseOut,
     HomeOut,
+    LevelOut,
     MeOut,
     MeUpdate,
     NextTopicOut,
+    PartOut,
     RuleOut,
     SectionOut,
     SkillOut,
@@ -22,9 +24,9 @@ from app.api.schemas import (
     WordListOut,
 )
 from app.content import BaseLanguage, WordPage
-from app.db.models import User
+from app.db.models import Topic, User
 from app.domain.schedule import days_until
-from app.services.home import TopicProgress, read_home
+from app.services.home import PartProgress, is_level, read_home
 from app.services.practice import PracticeItem, answer_exercise, list_due, list_practice
 from app.services.rules import read_page
 
@@ -42,6 +44,7 @@ def _me(user: User, product_name: str) -> MeOut:
         product_name=product_name,
         base_language=cast(BaseLanguage, user.base_language),
         ui_language=cast(BaseLanguage, user.ui_language or user.base_language),
+        level=user.level,
     )
 
 
@@ -51,11 +54,17 @@ def read_me(user: UserDep, settings: SettingsDep) -> MeOut:
 
 
 @router.patch("/me")
-def update_me(changes: MeUpdate, user: UserDep, settings: SettingsDep) -> MeOut:
+def update_me(
+    changes: MeUpdate, session: SessionDep, user: UserDep, settings: SettingsDep
+) -> MeOut:
+    if changes.level is not None and not is_level(session, user, changes.level):
+        raise HTTPException(status_code=422, detail="Unknown level")
     if changes.base_language is not None:
         user.base_language = changes.base_language
     if "ui_language" in changes.model_fields_set:
         user.ui_language = changes.ui_language
+    if changes.level is not None:
+        user.level = changes.level
     return _me(user, settings.product_name)
 
 
@@ -65,35 +74,56 @@ def read_home_screen(
 ) -> HomeOut:
     home = read_home(session, user, now)
 
-    def topic(item: TopicProgress) -> TopicOut:
-        example = item.skill.example
-        return TopicOut(
+    def part(item: PartProgress) -> PartOut:
+        return PartOut(
             code=item.skill.code,
-            name=item.skill.name,
-            title=item.skill.title[language],
-            example=ExampleOut(text=example["text"], translation=example["translation"][language]),
+            level=item.skill.level,
+            title=item.skill.title[language] if item.skill.title else None,
             total=item.total,
             answered=item.answered,
             due=item.due,
         )
 
-    following = home.next_topic
+    def topic(item: Topic, parts: list[PartProgress]) -> TopicOut:
+        example = item.example
+        return TopicOut(
+            code=item.code,
+            name=item.name,
+            title=item.title[language],
+            example=ExampleOut(text=example["text"], translation=example["translation"][language]),
+            parts=[part(item) for item in parts],
+            total=sum(item.total for item in parts),
+            answered=sum(item.answered for item in parts),
+            due=sum(item.due for item in parts),
+        )
+
+    following = home.next_part
     return HomeOut(
         language=user.target_language,
         due=home.due,
         next_topic=NextTopicOut(
             code=following.skill.code,
-            name=following.skill.name,
+            name=following.topic.name,
             is_started=home.next_is_started,
         )
         if following
         else None,
+        levels=[
+            LevelOut(
+                code=level.code,
+                title=level.title[language],
+                about=level.about[language],
+                start=level.start[language],
+                parts=[item.skill.code for item in parts],
+            )
+            for level, parts in home.levels
+        ],
         sections=[
             SectionOut(
                 code=section.code,
                 title=section.title[language],
                 about=section.about[language],
-                topics=[topic(item) for item in topics],
+                topics=[topic(item, parts) for item, parts in topics],
             )
             for section, topics in home.sections
         ],
@@ -104,7 +134,7 @@ def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
     return ExerciseOut(
         id=item.exercise.id,
         skill=item.skill.code,
-        topic=item.skill.name,
+        topic=item.topic.name,
         kind=item.exercise.kind,
         before=item.exercise.before,
         after=item.exercise.after,
@@ -125,11 +155,11 @@ def read_due(
 def read_skill(
     code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
 ) -> SkillOut:
-    skill, items = list_practice(session, user, code, now)
+    skill, topic, items = list_practice(session, user, code, now)
     return SkillOut(
         code=skill.code,
         level=skill.level,
-        title=skill.title[language],
+        title=topic.title[language],
         exercises=[_exercise(item, language) for item in items],
     )
 

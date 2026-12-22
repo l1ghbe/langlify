@@ -1,5 +1,98 @@
 {
   "language": "pl",
+  "levels": [
+    {
+      "code": "A0",
+      "title": {
+        "ru": "Первые шаги",
+        "en": "First steps"
+      },
+      "about": {
+        "ru": "Прочитаешь вывеску и поздороваешься.",
+        "en": "Read a sign and say hello."
+      },
+      "start": {
+        "ru": "Начинаю с нуля",
+        "en": "I am starting from zero"
+      },
+      "parts": [
+        "pl.words.start"
+      ]
+    },
+    {
+      "code": "A1",
+      "title": {
+        "ru": "Самое нужное",
+        "en": "The essentials"
+      },
+      "about": {
+        "ru": "Расскажешь о себе, закажешь еду, купишь нужное и спросишь дорогу.",
+        "en": "Talk about yourself, order food, buy what you need and ask the way."
+      },
+      "start": {
+        "ru": "Знаю несколько слов",
+        "en": "I know a few words"
+      },
+      "parts": [
+        "pl.case.nominative",
+        "pl.words.drinks",
+        "pl.case.accusative",
+        "pl.verb.present",
+        "pl.words.food",
+        "pl.case.genitive",
+        "pl.words.family",
+        "pl.case.instrumental",
+        "pl.case.locative",
+        "pl.words.colours",
+        "pl.verb.past",
+        "pl.verb.future"
+      ]
+    },
+    {
+      "code": "A2",
+      "title": {
+        "ru": "Каждый день",
+        "en": "Everyday life"
+      },
+      "about": {
+        "ru": "Расскажешь о вчера и завтра, попросишь о помощи, сравнишь.",
+        "en": "Talk about yesterday and tomorrow, ask for help, compare."
+      },
+      "start": {
+        "ru": "Могу немного поговорить",
+        "en": "I can talk a little"
+      },
+      "parts": [
+        "pl.case.dative",
+        "pl.verb.aspect",
+        "pl.case.genitive.a2",
+        "pl.case.vocative",
+        "pl.words.colours.a2",
+        "pl.verb.imperative",
+        "pl.verb.conditional"
+      ]
+    },
+    {
+      "code": "B1",
+      "title": {
+        "ru": "Своими словами",
+        "en": "In your own words"
+      },
+      "about": {
+        "ru": "Расскажешь историю, объяснишь своё мнение, напишешь письмо.",
+        "en": "Tell a story, explain your opinion, write a letter."
+      },
+      "start": {
+        "ru": "Готовлюсь к экзамену B1",
+        "en": "I am preparing for the B1 exam"
+      },
+      "parts": [
+        "pl.case.genitive.b1",
+        "pl.verb.aspect.b1",
+        "pl.words.colours.b1"
+      ]
+    }
+  ],
   "sections": [
     {
       "code": "pl.cases",
@@ -14,7 +107,6 @@
       "topics": [
         {
           "code": "pl.case.nominative",
-          "level": "A1",
           "name": "mianownik",
           "title": {
             "ru": "Кто это? Что это?",
@@ -26,11 +118,16 @@
               "ru": "Это кофе.",
               "en": "This is coffee."
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.case.nominative",
+              "level": "A1"
+            }
+          ]
         },
         {
           "code": "pl.case.genitive",
-          "level": "A1",
           "name": "dopełniacz",
           "title": {
             "ru": "Нет, ищу, без: кого и чего?",
@@ -42,11 +139,36 @@
               "ru": "Нет воды.",
               "en": "There is no water."
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.case.genitive",
+              "level": "A1",
+              "title": {
+                "ru": "Чего нет, без чего, куда",
+                "en": "What is missing, without what, where to"
+              }
+            },
+            {
+              "code": "pl.case.genitive.a2",
+              "level": "A2",
+              "title": {
+                "ru": "Что нужно, рядом с чем, после чего",
+                "en": "What you need, next to what, after what"
+              }
+            },
+            {
+              "code": "pl.case.genitive.b1",
+              "level": "B1",
+              "title": {
+                "ru": "Слова с трудными формами",
+                "en": "Words with difficult forms"
+              }
+            }
+          ]
         },
         {
           "code": "pl.case.dative",
-          "level": "A1",
           "name": "celownik",
           "title": {
             "ru": "Даю, помогаю: кому и чему?",
@@ -58,11 +180,16 @@
               "ru": "Я помогаю брату.",
               "en": "I am helping my brother."
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.case.dative",
+              "level": "A2"
+            }
+          ]
         },
         {
           "code": "pl.case.accusative",
-          "level": "A1",
           "name": "biernik",
           "title": {
             "ru": "Пью, вижу, жду: кого и что?",
@@ -74,11 +201,16 @@
               "ru": "Я пью кофе.",
               "en": "I am drinking coffee."
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.case.accusative",
+              "level": "A1"
+            }
+          ]
         },
         {
           "code": "pl.case.instrumental",
-          "level": "A1",
           "name": "narzędnik",
           "title": {
             "ru": "С кем? Чем? Кем работаю?",
@@ -90,11 +222,16 @@
               "ru": "Кофе с молоком.",
               "en": "Coffee with milk."
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.case.instrumental",
+              "level": "A1"
+            }
+          ]
         },
         {
           "code": "pl.case.locative",
-          "level": "A1",
           "name": "miejscownik",
           "title": {
             "ru": "Где? О чём?",
@@ -106,11 +243,16 @@
               "ru": "Я дома.",
               "en": "I am at home."
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.case.locative",
+              "level": "A1"
+            }
+          ]
         },
         {
           "code": "pl.case.vocative",
-          "level": "A1",
           "name": "wołacz",
           "title": {
             "ru": "Как позвать человека?",
@@ -122,7 +264,13 @@
               "ru": "Мама!",
               "en": "Mum!"
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.case.vocative",
+              "level": "A2"
+            }
+          ]
         }
       ]
     },
@@ -139,7 +287,6 @@
       "topics": [
         {
           "code": "pl.verb.present",
-          "level": "A1",
           "name": "czas teraźniejszy",
           "title": {
             "ru": "Что я делаю сейчас?",
@@ -151,11 +298,16 @@
               "ru": "Я читаю книгу.",
               "en": "I am reading a book."
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.verb.present",
+              "level": "A1"
+            }
+          ]
         },
         {
           "code": "pl.verb.past",
-          "level": "A1",
           "name": "czas przeszły",
           "title": {
             "ru": "Что я делал или делала?",
@@ -167,11 +319,16 @@
               "ru": "Я читала книгу.",
               "en": "I was reading a book. (A woman says this.)"
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.verb.past",
+              "level": "A1"
+            }
+          ]
         },
         {
           "code": "pl.verb.future",
-          "level": "A1",
           "name": "czas przyszły",
           "title": {
             "ru": "Что я буду делать?",
@@ -183,11 +340,16 @@
               "ru": "Я буду читать.",
               "en": "I will be reading."
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.verb.future",
+              "level": "A1"
+            }
+          ]
         },
         {
           "code": "pl.verb.aspect",
-          "level": "A1",
           "name": "aspekt",
           "title": {
             "ru": "Делал или сделал?",
@@ -199,7 +361,67 @@
               "ru": "Я прочитала книгу.",
               "en": "I have read the book. (A woman says this.)"
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.verb.aspect",
+              "level": "A2",
+              "title": {
+                "ru": "Процесс или результат",
+                "en": "The process or the result"
+              }
+            },
+            {
+              "code": "pl.verb.aspect.b1",
+              "level": "B1",
+              "title": {
+                "ru": "Как образовать пару",
+                "en": "How to form the pair"
+              }
+            }
+          ]
+        },
+        {
+          "code": "pl.verb.imperative",
+          "name": "tryb rozkazujący",
+          "title": {
+            "ru": "Как попросить или велеть?",
+            "en": "How do you ask or tell someone to do it?"
+          },
+          "example": {
+            "text": "Chodź[cie] tutaj!",
+            "translation": {
+              "ru": "Идите сюда!",
+              "en": "Come here! (To several people.)"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.verb.imperative",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.verb.conditional",
+          "name": "tryb przypuszczający",
+          "title": {
+            "ru": "Что я бы сделал или сделала?",
+            "en": "What would I do?"
+          },
+          "example": {
+            "text": "Chciała[bym] kawę.",
+            "translation": {
+              "ru": "Я бы хотела кофе.",
+              "en": "I would like a coffee. (A woman says this.)"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.verb.conditional",
+              "level": "A2"
+            }
+          ]
         }
       ]
     },
@@ -215,8 +437,28 @@
       },
       "topics": [
         {
+          "code": "pl.words.start",
+          "name": "pierwsze kroki",
+          "title": {
+            "ru": "Буквы, звуки, приветствия",
+            "en": "Letters, sounds, greetings"
+          },
+          "example": {
+            "text": "[Dzień] dobry!",
+            "translation": {
+              "ru": "Добрый день!",
+              "en": "Good morning!"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.start",
+              "level": "A0"
+            }
+          ]
+        },
+        {
           "code": "pl.words.drinks",
-          "level": "A1",
           "name": "napoje",
           "title": {
             "ru": "Напитки",
@@ -228,11 +470,16 @@
               "ru": "Чай, пожалуйста.",
               "en": "A tea, please."
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.words.drinks",
+              "level": "A1"
+            }
+          ]
         },
         {
           "code": "pl.words.food",
-          "level": "A1",
           "name": "jedzenie",
           "title": {
             "ru": "Еда",
@@ -244,11 +491,16 @@
               "ru": "Я ем хлеб.",
               "en": "I am eating bread."
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.words.food",
+              "level": "A1"
+            }
+          ]
         },
         {
           "code": "pl.words.colours",
-          "level": "A1",
           "name": "kolory",
           "title": {
             "ru": "Цвета",
@@ -260,11 +512,36 @@
               "ru": "Это красный дом.",
               "en": "This is a red house."
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.words.colours",
+              "level": "A1",
+              "title": {
+                "ru": "Основные цвета",
+                "en": "The main colours"
+              }
+            },
+            {
+              "code": "pl.words.colours.a2",
+              "level": "A2",
+              "title": {
+                "ru": "Светлые, тёмные и другие оттенки",
+                "en": "Light, dark and other shades"
+              }
+            },
+            {
+              "code": "pl.words.colours.b1",
+              "level": "B1",
+              "title": {
+                "ru": "Блёклый, яркий, прозрачный",
+                "en": "Pale, bright, transparent"
+              }
+            }
+          ]
         },
         {
           "code": "pl.words.family",
-          "level": "A1",
           "name": "rodzina",
           "title": {
             "ru": "Семья",
@@ -276,7 +553,13 @@
               "ru": "Это моя сестра.",
               "en": "This is my sister."
             }
-          }
+          },
+          "parts": [
+            {
+              "code": "pl.words.family",
+              "level": "A1"
+            }
+          ]
         }
       ]
     }
