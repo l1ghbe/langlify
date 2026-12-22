@@ -145,6 +145,10 @@ export function Practice({ skillCode }: Props) {
       <EndingExercise
         key={`${current.id}-${index}`}
         exercise={current}
+        // A word is chosen the first time. When it comes back, it has to be remembered.
+        isTyped={
+          current.kind === "word" && (current.state !== "new" || queue.indexOf(current.id) < index)
+        }
         isLast={index + 1 === queue.length}
         onNext={next}
         onOpenRule={() => setOpenRule(current.skill)}

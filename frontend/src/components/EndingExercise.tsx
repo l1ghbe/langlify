@@ -1,22 +1,27 @@
 import { useMutation } from "@tanstack/react-query";
-import { type CSSProperties, useEffect, useLayoutEffect, useRef } from "react";
+import { type CSSProperties, type FormEvent, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { useTargetLanguage } from "../targetLanguage";
 
 interface Props {
   exercise: Exercise;
+  /** The word is remembered and typed, not chosen. */
+  isTyped?: boolean;
   isLast: boolean;
   onNext: (isCorrect: boolean) => void;
   onOpenRule: () => void;
 }
 
-export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) {
+export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOpenRule }: Props) {
   const { t, plural } = useI18n();
   const language = useTargetLanguage();
   const nextButton = useRef<HTMLButtonElement>(null);
   const slot = useRef<HTMLSpanElement>(null);
   const endings = useRef<HTMLDivElement>(null);
+  const [typed, setTyped] = useState("");
+  // Somebody without the letters of this language on the keyboard is not stuck.
+  const [isChoosing, setIsChoosing] = useState(!isTyped);
   const attempt = useMutation({ mutationFn: (ending: string) => api.answer(exercise.id, ending) });
   const result = attempt.data;
   const isWord = exercise.kind === "word";
@@ -26,6 +31,11 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
   useEffect(() => {
     if (result) nextButton.current?.focus();
   }, [result]);
+
+  const send = (event: FormEvent) => {
+    event.preventDefault();
+    if (typed.trim() && !result && !attempt.isPending) attempt.mutate(typed);
+  };
 
   // The right ending flies into the word from its own button. The movement itself is in styles.css;
   // here we only measure where it starts.
@@ -78,7 +88,11 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
         <div className="feedback" aria-live="polite">
           {result ? (
             <>
-              <h2 className={isCorrect ? "pop" : undefined}>{isCorrect ? t("correct") : t(isWord ? "wrongWord" : "wrong")}</h2>
+              <h2 className={isCorrect ? "pop" : undefined}>{isCorrect
+                  ? t("correct")
+                  : result.verdict === "missing_marks"
+                    ? t("missingMarks")
+                    : t(isWord ? "wrongWord" : "wrong")}</h2>
               <p>{result.reason}</p>
               {!isCorrect && <p className="returns">{t("repeatsToday")}</p>}
               {result.returns_in_days !== null && (
@@ -86,11 +100,41 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
               )}
             </>
           ) : (
-            <p>{attempt.isError ? t("saveFailed") : t(isWord ? "chooseWord" : "chooseEnding")}</p>
+            <p>{attempt.isError ? t("saveFailed") : t(isChoosing ? (isWord ? "chooseWord" : "chooseEnding") : "typeWord")}</p>
           )}
         </div>
 
-        <div className={isWord ? "endings endings-words" : "endings"} ref={endings} style={{ "--letters": ending } as CSSProperties}>
+        {!isChoosing && (
+          <form className="typed" onSubmit={send}>
+            <input
+              // The only thing to do on this screen is to type.
+              autoFocus
+              aria-label={t("typeWord")}
+              lang={language}
+              autoCapitalize="none"
+              autoComplete="off"
+              autoCorrect="off"
+              spellCheck={false}
+              maxLength={100}
+              value={typed}
+              disabled={Boolean(result)}
+              data-wrong={result && !isCorrect}
+              onChange={(event) => setTyped(event.target.value)}
+            />
+            {!result && (
+              <>
+                <button type="submit" className="primary" disabled={!typed.trim() || attempt.isPending}>
+                  {t("check")}
+                </button>
+                <button type="button" className="secondary" onClick={() => setIsChoosing(true)}>
+                  {t("showOptions")}
+                </button>
+              </>
+            )}
+          </form>
+        )}
+
+        {isChoosing && <div className={isWord ? "endings endings-words" : "endings"} ref={endings} style={{ "--letters": ending } as CSSProperties}>
           {exercise.options.map((ending) => (
             <button
               key={ending}
@@ -104,7 +148,7 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
               {ending}
             </button>
           ))}
-        </div>
+        </div>}
 
         {/* The rule opens only after the answer: before it, the exercise stays an exercise. */}
         <div className={result ? "actions" : "actions hidden"}>

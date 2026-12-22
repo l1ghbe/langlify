@@ -265,3 +265,31 @@ test("a word topic starts with its words and asks for a word", async () => {
   expect(screen.getByRole("button", { name: "wodę" })).toBeTruthy();
   expect(screen.getByRole("button", { name: "Слова", hidden: true })).toBeTruthy();
 });
+
+test("a word that comes back is typed, and the options are one press away", async () => {
+  const word = { kind: "word" as const, before: "Poproszę ", options: ["kawę", "wodę"] };
+  vi.spyOn(api, "skill").mockResolvedValue(
+    skill({ ...exercise("1", "due"), ...word }, { ...exercise("2", "new"), ...word }),
+  );
+  const answer = vi.spyOn(api, "answer").mockResolvedValue({
+    verdict: "missing_marks",
+    accepted: "kawę",
+    solution: "Poproszę kawę.",
+    reason: "Кофе.",
+    returns_in_days: 1,
+  });
+  renderPractice();
+  await userEvent.type(await screen.findByLabelText("Вспомни и напиши слово"), "kawe{Enter}");
+  expect(await screen.findByText("Почти! Не хватает польских букв")).toBeTruthy();
+  expect(answer).toHaveBeenCalledWith("1", "kawe");
+  await press("Дальше");
+
+  // The second one is new, so it is chosen.
+  expect(screen.queryByLabelText("Вспомни и напиши слово")).toBeNull();
+  await press("wodę");
+  await press("Дальше");
+
+  // Both were wrong. This time each has to be remembered.
+  await press("Показать варианты");
+  expect(screen.getByRole("button", { name: "kawę" })).toBeTruthy();
+});
