@@ -115,7 +115,7 @@ tests.
 - A mock B1 exam.
 - One word in all its cases on one screen.
 - Short interactive stories for beginners.
-- After the MVP: a profile and more languages, German first.
+- After the MVP: accounts with a profile and settings, then more languages, German first.
 
 The full plan is in [SPEC.md](SPEC.md).
 
