@@ -1,0 +1,366 @@
+{
+  "skill": "pl.case.dative",
+  "name": "celownik",
+  "title": {
+    "ru": "Дательный падеж",
+    "en": "Dative case"
+  },
+  "idea": {
+    "text": {
+      "ru": "Кому ты даёшь, помогаешь, говоришь спасибо. Человек, которому что-то достаётся, меняет окончание.",
+      "en": "Someone gets something: a present, help, thanks. The one who gets it changes the ending."
+    },
+    "example": {
+      "text": "Pomagam brat[u].",
+      "translation": {
+        "ru": "Я помогаю брату.",
+        "en": "I am helping my brother."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Кому даёшь, покупаешь, пишешь.",
+        "en": "The one you give, buy or write something to."
+      },
+      "example": {
+        "text": "Piszę list babc[i].",
+        "translation": {
+          "ru": "Я пишу письмо бабушке.",
+          "en": "I am writing a letter to my grandma."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кому помогаешь, доверяешь, говоришь спасибо.",
+        "en": "The one you help, trust or thank. English has no “to” here, Polish does."
+      },
+      "example": {
+        "text": "Dziękuję mam[ie].",
+        "translation": {
+          "ru": "Я благодарю маму.",
+          "en": "I am thanking my mum."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кому холодно, весело, скучно. Как в русском.",
+        "en": "Who feels cold, bored or happy. Polish says “it is cold to mum”."
+      },
+      "example": {
+        "text": "Mam[ie] jest zimno.",
+        "translation": {
+          "ru": "Маме холодно.",
+          "en": "My mum is cold."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кому что-то нравится. Как в русском.",
+        "en": "Who likes something. Polish says “it is pleasing to my brother”."
+      },
+      "example": {
+        "text": "Brat[u] podoba się Kraków.",
+        "translation": {
+          "ru": "Брату нравится Краков.",
+          "en": "My brother likes Kraków."
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "word": "pomagać",
+      "kind": "verb",
+      "meaning": {
+        "ru": "помогать",
+        "en": "to help"
+      },
+      "example": {
+        "text": "Pomagam dzieck[u].",
+        "translation": {
+          "ru": "Я помогаю ребёнку.",
+          "en": "I am helping the child."
+        }
+      }
+    },
+    {
+      "word": "dziękować",
+      "kind": "verb",
+      "meaning": {
+        "ru": "благодарить. По-русски «кого», по-польски «кому»",
+        "en": "to thank"
+      },
+      "example": {
+        "text": "Dziękuję pan[u].",
+        "translation": {
+          "ru": "Благодарю вас. (Мужчине.)",
+          "en": "Thank you, sir."
+        }
+      }
+    },
+    {
+      "word": "gratulować",
+      "kind": "verb",
+      "meaning": {
+        "ru": "поздравлять. По-русски «кого», по-польски «кому»",
+        "en": "to congratulate"
+      },
+      "example": {
+        "text": "Gratuluję kole[dze].",
+        "translation": {
+          "ru": "Я поздравляю приятеля.",
+          "en": "I am congratulating my friend."
+        }
+      }
+    },
+    {
+      "word": "ufać",
+      "kind": "verb",
+      "meaning": {
+        "ru": "доверять",
+        "en": "to trust"
+      },
+      "example": {
+        "text": "Ufam siostr[ze].",
+        "translation": {
+          "ru": "Я доверяю сестре.",
+          "en": "I trust my sister."
+        }
+      }
+    },
+    {
+      "word": "dawać",
+      "kind": "verb",
+      "meaning": {
+        "ru": "давать, дарить",
+        "en": "to give"
+      },
+      "example": {
+        "text": "Daję ps[u] wodę.",
+        "translation": {
+          "ru": "Я даю собаке воду.",
+          "en": "I am giving the dog water."
+        }
+      }
+    },
+    {
+      "word": "dzięki",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "благодаря",
+        "en": "thanks to"
+      },
+      "example": {
+        "text": "Żyję dzięki lekarz[owi].",
+        "translation": {
+          "ru": "Я живу благодаря врачу.",
+          "en": "I am alive thanks to the doctor."
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "Dzięki говорят только о хорошем. Если из-за чего-то плохого, нужно przez и другое окончание.",
+          "en": "Dzięki is only for good things. For bad ones Polish uses przez, with another ending."
+        },
+        "example": {
+          "text": "Nie śpię przez kaw[ę].",
+          "translation": {
+            "ru": "Я не сплю из-за кофе.",
+            "en": "I cannot sleep because of coffee."
+          },
+          "case": "acc"
+        }
+      }
+    },
+    {
+      "word": "przeciwko",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "против. По-русски «кого», по-польски «кому»",
+        "en": "against"
+      },
+      "example": {
+        "text": "Gramy przeciwko Pols[ce].",
+        "translation": {
+          "ru": "Мы играем против Польши.",
+          "en": "We are playing against Poland."
+        }
+      }
+    }
+  ],
+  "endings": {
+    "singular": [
+      {
+        "who": {
+          "ru": "Мужской род: большинство",
+          "en": "Masculine: most words"
+        },
+        "base": "syn",
+        "form": "syn[owi]",
+        "note": {
+          "ru": "Длинное окончание -owi.",
+          "en": "The long ending -owi: lekarz → lekarzowi (doctor)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской род: несколько коротких слов",
+          "en": "Masculine: a few short words"
+        },
+        "base": "brat",
+        "form": "brat[u]",
+        "note": {
+          "ru": "Запомни: brat, pan, pies, kot, ojciec → ojcu.",
+          "en": "Learn them: brat, pan, pies, kot, and ojciec → ojcu (father)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Средний род",
+          "en": "Neuter, ends in -o, -e"
+        },
+        "base": "dziecko",
+        "form": "dzieck[u]",
+        "note": {
+          "ru": "Как в русском: окн-у, okn-u.",
+          "en": "Always -u: okno → oknu (window)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский род на -a",
+          "en": "Feminine, ends in -a"
+        },
+        "base": "mama",
+        "form": "mam[ie]",
+        "note": {
+          "ru": "Как «мам-е». То же окончание, что после «о»: o mamie.",
+          "en": "The same form as after “about”: o mamie."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский: r превращается в rz",
+          "en": "Feminine: r turns into rz"
+        },
+        "base": "siostra",
+        "form": "siostr[ze]",
+        "note": {
+          "ru": "Перед e согласная меняется.",
+          "en": "The sound before -e changes."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский: k превращается в c",
+          "en": "Feminine: k turns into c"
+        },
+        "base": "koleżanka",
+        "form": "koleżan[ce]",
+        "note": {
+          "ru": "А g в dz: noga → nodze.",
+          "en": "And g into dz: noga → nodze (leg)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский: после мягких",
+          "en": "Feminine, after a soft sound"
+        },
+        "base": "babcia",
+        "form": "babc[i]",
+        "note": {
+          "ru": "Только -i: ciocia → cioci.",
+          "en": "Only -i: ciocia → cioci (aunt)."
+        }
+      }
+    ],
+    "plural": [
+      {
+        "who": {
+          "ru": "Все слова",
+          "en": "Every word"
+        },
+        "base": "kobiety",
+        "form": "kobiet[om]",
+        "note": {
+          "ru": "Почти как в русском: женщин-ам.",
+          "en": "One ending for all genders."
+        }
+      },
+      {
+        "who": {
+          "ru": "Дети",
+          "en": "Children"
+        },
+        "base": "dzieci",
+        "form": "dzieci[om]",
+        "note": {
+          "ru": "Как «дет-ям».",
+          "en": "The same ending: dzieciom."
+        }
+      }
+    ]
+  },
+  "traps": [
+    {
+      "text": {
+        "ru": "По-русски «звоню маме», а по-польски звонят «до мамы».",
+        "en": "You call “to” someone with do, and that asks for another ending."
+      },
+      "example": {
+        "text": "Dzwonię do mam[y].",
+        "translation": {
+          "ru": "Я звоню маме.",
+          "en": "I am calling my mum."
+        },
+        "case": "gen"
+      }
+    },
+    {
+      "text": {
+        "ru": "«Для мамы» и «маме» по-польски тоже разные вещи: после dla другое окончание.",
+        "en": "“For mum” with the word dla has another ending."
+      },
+      "example": {
+        "text": "Prezent dla mam[y].",
+        "translation": {
+          "ru": "Подарок для мамы.",
+          "en": "A present for my mum."
+        },
+        "case": "gen"
+      }
+    },
+    {
+      "text": {
+        "ru": "Мужчины на -a меняются как женские слова: kolega → koledze.",
+        "en": "Men whose word ends in -a follow the feminine pattern."
+      },
+      "example": {
+        "text": "Pomagam kole[dze].",
+        "translation": {
+          "ru": "Я помогаю приятелю.",
+          "en": "I am helping my friend."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Celownik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/dative/forms",
+    "https://elon.io/grammar/polish/cases/dative/summary",
+    "https://elon.io/grammar/polish/cases/dative/after-prepositions"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
