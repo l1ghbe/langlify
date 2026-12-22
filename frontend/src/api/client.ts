@@ -70,6 +70,7 @@ export interface Exam {
   start: string;
   /** Codes of the parts that can be practised. */
   practice: string[];
+  has_test: boolean;
 }
 
 /** Where the user starts, and the exam if there is one. */
@@ -118,6 +119,7 @@ export interface ExamTask {
   id: string;
   title: string;
   lines: ExamLine[];
+  /** Without options the answer is typed. */
   questions: { id: string; text: string; options: string[] }[];
 }
 
@@ -156,6 +158,32 @@ export interface ExamAnswer {
   is_right: boolean;
   answer: string;
   why: string;
+}
+
+export interface TestPart {
+  code: string;
+  title: string;
+  minutes: number;
+  questions: number;
+  state: "waiting" | "running" | "done";
+  seconds_left: number | null;
+  /** Empty until the time of this part has started. */
+  tasks: ExamTask[];
+  /** The key is the task and the question: "notices/a". */
+  answers: Record<string, string>;
+  /** null until the whole test is finished. */
+  right: number | null;
+  results: ExamAnswer[];
+}
+
+/** A mock exam: the latest try, and the results of the ones before. */
+export interface ExamTest {
+  title: string;
+  pass_percent: number;
+  is_started: boolean;
+  is_finished: boolean;
+  parts: TestPart[];
+  earlier: { started_at: string; right: Record<string, number> }[];
 }
 
 export interface ExamGoal {
@@ -288,6 +316,15 @@ export const api = {
     request<ExamDraft>(`/exams/${code}/parts/${part}/prompts/${prompt}/draft`, "PUT", draft),
   checkExamTask: (code: string, part: string, task: string, answers: Record<string, string>) =>
     request<ExamAnswer[]>(`/exams/${code}/parts/${part}/tasks/${task}/check`, "POST", { answers }),
+  examTest: (code: string) => request<ExamTest>(`/exams/${code}/test`),
+  startTestPart: (code: string, part: string) =>
+    request<ExamTest>(`/exams/${code}/test/parts/${part}/start`, "POST"),
+  saveTestAnswers: (
+    code: string,
+    part: string,
+    sent: { answers: Record<string, string>; is_finished: boolean },
+  ) => request<ExamTest>(`/exams/${code}/test/parts/${part}/answers`, "PUT", sent),
+  dropTest: (code: string) => request<ExamTest>(`/exams/${code}/test`, "DELETE"),
   home: () => request<HomeData>("/home"),
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),

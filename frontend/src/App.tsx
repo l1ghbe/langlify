@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { api, type ExamGoal, type HomeData, type Me, type Start } from "./api/client";
 import { ExamPractice } from "./components/ExamPractice";
 import { ExamScreen } from "./components/ExamScreen";
+import { ExamTest } from "./components/ExamTest";
 import { Home } from "./components/Home";
 import { Notice } from "./components/Notice";
 import { Practice } from "./components/Practice";
@@ -39,6 +40,8 @@ function Content({ home, screen, me, onStart, onGoal }: ContentProps) {
       return <ExamScreen exam={screen.exam} home={home} me={me} onGoal={onGoal} />;
     case "examPart":
       return <ExamPractice exam={screen.exam} part={screen.part} taskId={screen.task} />;
+    case "examTest":
+      return <ExamTest exam={screen.exam} />;
     case "topic":
       return <TopicScreen topic={screen.topic} />;
     case "today":
@@ -117,7 +120,7 @@ export function App() {
       ? t("today")
       : screen.kind === "section"
         ? screen.section.title
-        : screen.kind === "exam" || screen.kind === "examPart"
+        : "exam" in screen
           ? screen.exam.title
           : "topic" in screen
             ? screen.topic.name

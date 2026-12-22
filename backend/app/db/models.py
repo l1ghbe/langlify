@@ -152,6 +152,24 @@ class ReviewCard(Base):
     exercise: Mapped[Exercise] = relationship()
 
 
+class TestSession(Base):
+    """One try of a mock exam. The result is counted from the answers when it is read."""
+
+    __tablename__ = "test_sessions"
+    __table_args__ = (Index("ix_test_sessions_user_started", "user_id", "started_at"),)
+    # pytest takes every class with this name for a test.
+    __test__ = False
+
+    id: Mapped[UUID] = mapped_column(primary_key=True, default=uuid4)
+    user_id: Mapped[UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
+    exam: Mapped[str]
+    # Which mock exam it was. It is content, so there is no foreign key.
+    test: Mapped[str]
+    started_at: Mapped[datetime]
+    # By the code of a part: when it was started and finished, and the answers.
+    parts: Mapped[dict[str, Any]]
+
+
 class WritingDraft(Base):
     """What the user wrote for one prompt. Nobody else reads or scores it."""
 
