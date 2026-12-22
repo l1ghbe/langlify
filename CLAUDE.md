@@ -58,6 +58,8 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
 - "Living word" style: very large type, two colours (`#0c4634`, `#ffb0d0`), white, the ending on a
   solid block. No illustrations, mascots, gradients, streaks or lives.
 - Phone and desktop are both designed. Check 390x844 and 1280x800 in a browser before finishing.
+- Every new screen comes with its motion (SPEC, "Motion"): appearing, hover, answer, loading. Check it
+  with reduced motion too. No native `select`: use the one in the style of the app.
 - Inline styles and external files are blocked by the security policy; fonts are bundled.
 - Every text exists in both files in `frontend/src/locales/`.
 

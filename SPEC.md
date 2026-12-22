@@ -196,6 +196,33 @@ An attempt and its review card are saved in one transaction.
 - Phone and desktop are both designed; desktop shows the word and the explanation side by side.
 - Works with the keyboard, visible focus, text contrast of at least 4.5:1, respects reduced motion.
 
+### Motion
+
+The app should feel alive and pleasant to return to. Motion is built together with each screen,
+not added at the end. It shows what has changed; it never makes the user wait.
+
+| Moment | What moves |
+| --- | --- |
+| A screen or a phrase appears | The phrase first, then the answers, one after another |
+| Hover, focus, press | The control answers at once; nothing important is visible only on hover |
+| An ending is chosen | The ending lands on its block. This is the main animation of the app |
+| Right and wrong answers | Two different movements, both calm: a mistake is not punished |
+| Loading | A placeholder in the shape of the coming content. It appears only if waiting is noticeable |
+| The language changes | The old text gives way to the new one, without a jump of the layout |
+
+- Durations and curves are shared CSS variables: about 150 ms for controls, 300 ms for content,
+  up to 500 ms for the ending.
+- Input is never blocked by an animation: a quick user can answer before it ends.
+- Only `transform` and `opacity` are animated where possible, so that it stays smooth on a phone.
+- With reduced motion turned on, things change without movement.
+- CSS first. A library is added only for something that CSS cannot do.
+
+### Controls
+
+Controls are drawn in the style of the app, the language select included. A custom select must do
+everything the native one does: arrows, Home, End, Enter, Escape, typing the first letter, visible
+focus, correct roles for screen readers, and comfortable touch targets on a phone.
+
 ### Languages
 
 Three settings are kept apart, because they answer different questions:
@@ -243,6 +270,7 @@ The MVP is done when Ivan can:
 | --- | --- | --- |
 | Dative and vocative | A rule page and exercises for each; in the MVP they are only on the cases screen | A topic is data, not code |
 | Sign-in | Google OIDC with PKCE, server sessions, HttpOnly cookies, CSRF, CSP | Data already belongs to a user |
+| Profile | A page with personal settings; the language select moves there | Settings are already stored per user |
 | AI | Free text feedback, open dialogue, retrieval, evals | Services call checking through one interface |
 | Voice | Listening tasks, spoken answers | An exercise `kind` can be added |
 | Google Cloud | Public release | The app already runs in containers |
@@ -258,6 +286,6 @@ Sign-in must be finished before the app is available to anyone else.
    model: its rule page and ten exercises. The other topics follow after the owner's review.
 3. Stories, the cases screen and the "today" screen.
 4. Reading, writing, speaking cards, the mini test.
-5. Phone and desktop polish, full run-through, fixes.
+5. Phone, desktop and motion polish, full run-through, fixes.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.
