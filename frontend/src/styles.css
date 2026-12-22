@@ -714,6 +714,99 @@ fieldset:disabled .exam-option {
   text-decoration: line-through;
 }
 
+.prompt-task {
+  max-width: 34em;
+  margin-top: 20px;
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 700;
+}
+
+.prompt-phrases {
+  max-width: 34em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.prompt-phrases li + li {
+  margin-top: 10px;
+}
+
+.prompt-phrases strong {
+  display: block;
+  color: var(--pink);
+}
+
+.prompt-timer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
+.prompt-time {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.prompt-text {
+  display: block;
+  width: 100%;
+  max-width: 34em;
+  min-height: 320px;
+  padding: 14px 16px;
+  border: 3px solid var(--pink);
+  border-radius: 0;
+  background: white;
+  color: var(--green);
+  font: inherit;
+  font-size: 19px;
+  line-height: 29px;
+  resize: vertical;
+}
+
+.prompt-count {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 34em;
+  margin-top: 8px;
+  color: var(--mint);
+}
+
+.prompt-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 34em;
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+.prompt-check input {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin: 2px 0 0;
+  accent-color: var(--pink);
+}
+
+.prompt-sample summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--pink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
 .exam-why {
   margin-top: 10px;
 }

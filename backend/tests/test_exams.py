@@ -70,10 +70,39 @@ def test_a_task_hides_its_answers_until_they_are_checked(client: TestClient) -> 
 
 def test_a_task_needs_all_answers_and_a_known_part(client: TestClient) -> None:
     url = f"/api/exams/{EXAM}/parts"
-    assert client.get(f"{url}/speaking").status_code == 404
+    assert client.get(f"{url}/grammar").status_code == 404
     assert client.post(f"{url}/reading/tasks/nope/check", json={"answers": {}}).status_code == 404
     assert client.post(f"{url}/reading/tasks/letter/check", json={"answers": {}}).status_code == 422
     parts = client.get(f"/api/exams/{EXAM}").json()["parts"]
     practised = [part["code"] for part in parts if part["has_practice"]]
-    assert practised == ["listening", "reading"]
-    assert sorted(client.get("/api/home").json()["exams"][0]["practice"]) == practised
+    assert practised == ["listening", "reading", "writing", "speaking"]
+    in_home = client.get("/api/home").json()["exams"][0]["practice"]
+    assert sorted(in_home) == sorted(practised)
+
+
+def test_a_draft_is_kept(client: TestClient) -> None:
+    url = f"/api/exams/{EXAM}/parts"
+    prompt = client.get(f"{url}/writing").json()["prompts"][0]
+    assert prompt["draft"] == {"text": "", "checked": []}
+
+    address = f"{url}/writing/prompts/{prompt['id']}/draft"
+    client.put(address, json={"text": "Cześć!", "checked": []})
+    # An unknown point of the checklist is ignored.
+    saved = client.put(address, json={"text": "Cześć, Aniu!", "checked": [1, 0, 99]}).json()
+    assert saved == {"text": "Cześć, Aniu!", "checked": [0, 1]}
+    first, second, _ = client.get(f"{url}/writing").json()["prompts"]
+    assert first["draft"] == saved
+    assert second["draft"]["text"] == ""
+
+    assert client.put(address, json={"text": "a" * 10_001, "checked": []}).status_code == 422
+    # What is said is not written down.
+    spoken = f"{url}/speaking/prompts/home/draft"
+    assert client.put(spoken, json={"text": "", "checked": []}).status_code == 404
+
+
+def test_samples_are_long_enough() -> None:
+    [page] = read_content(get_settings().content_dir).exams
+    for practice in page.practice:
+        for prompt in practice.prompts:
+            length = len(" ".join(prompt.sample).split())
+            assert length >= (prompt.words or 30), prompt.id

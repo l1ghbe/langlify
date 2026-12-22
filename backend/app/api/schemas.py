@@ -1,5 +1,6 @@
 """What the API receives and returns."""
 
+from collections.abc import Mapping
 from datetime import date
 from typing import Literal, Self
 
@@ -309,15 +310,47 @@ class ExamTaskOut(BaseModel):
     questions: list[ExamQuestionOut]
 
 
+class ExamPhraseOut(BaseModel):
+    text: str
+    translation: str
+
+
+class ExamDraft(BaseModel):
+    text: str = Field(max_length=10_000)
+    # Numbers of the ticked points of the checklist.
+    checked: list[int] = Field(max_length=50)
+
+
+class ExamPromptOut(BaseModel):
+    id: str
+    title: str
+    minutes: int
+    words: int | None
+    task: str
+    points: list[str]
+    phrases: list[ExamPhraseOut]
+    checklist: list[str]
+    # Not a secret: there is no single right answer.
+    sample: list[str]
+    draft: ExamDraft
+
+
 class ExamPracticeOut(BaseModel):
     code: str
     name: str
     title: str
     how: list[str]
     tasks: list[ExamTaskOut]
+    prompts: list[ExamPromptOut]
 
     @classmethod
-    def of(cls, part: ExamPart, practice: ExamPractice, language: BaseLanguage) -> Self:
+    def of(
+        cls,
+        part: ExamPart,
+        practice: ExamPractice,
+        drafts: Mapping[str, ExamDraft],
+        language: BaseLanguage,
+    ) -> Self:
         return cls(
             code=part.code,
             name=part.name,
@@ -334,6 +367,24 @@ class ExamPracticeOut(BaseModel):
                     ],
                 )
                 for task in practice.tasks
+            ],
+            prompts=[
+                ExamPromptOut(
+                    id=prompt.id,
+                    title=prompt.title.in_language(language),
+                    minutes=prompt.minutes,
+                    words=prompt.words,
+                    task=prompt.task,
+                    points=prompt.points,
+                    phrases=[
+                        ExamPhraseOut(text=x.text, translation=x.translation.in_language(language))
+                        for x in prompt.phrases
+                    ],
+                    checklist=[text.in_language(language) for text in prompt.checklist],
+                    sample=prompt.sample,
+                    draft=drafts.get(prompt.id, ExamDraft(text="", checked=[])),
+                )
+                for prompt in practice.prompts
             ],
         )
 

@@ -13,8 +13,8 @@ starting a step: it is the source of truth for scope, rules, data model and orde
   colours, family.
   Tabs, levels, topic parts and the roadmap are done too.
   The exam tab has its dates, parts and the list of what to know.
-  Reading and listening can be practised (`exams/practice/`): three texts each, more are welcome.
-  Next: the pages for writing and speaking (SPEC, "Order of work").
+  Four parts can be practised (`exams/practice/`): reading, listening, writing, speaking.
+  Next: the mock test (SPEC, "Order of work").
 - The exam rules change on 1 January 2027. `content/pl/exams/b1.json` keeps the day of the last check:
   compare it with the new regulation when it is published.
 - A topic has parts, one for each level; the code of a part is the `skill` of its files. All planned

@@ -6,6 +6,7 @@ import { codePath, Link } from "../router";
 import { useSpeech } from "../speech";
 import { useTargetLanguage } from "../targetLanguage";
 import { Notice } from "./Notice";
+import { Prompt } from "./ExamPrompt";
 import { HomeSkeleton } from "./Skeleton";
 
 const LISTENING = "listening";
@@ -180,19 +181,21 @@ export function ExamPractice({ exam, part, taskId }: Props) {
     return <Notice text={t("loadFailed")} action={t("retry")} onAction={() => query.refetch()} />;
   if (!query.data) return <HomeSkeleton />;
 
-  const { title, name, how, tasks } = query.data;
+  const { title, name, how, tasks, prompts } = query.data;
   const path = `${codePath(exam.code)}/${part}`;
   const index = tasks.findIndex((task) => task.id === taskId);
   const task = tasks[index];
   const following = tasks[index + 1];
+  const prompt = prompts.find((item) => item.id === taskId);
+  const opened = task ?? prompt;
 
   return (
     <article className="map exam" aria-labelledby="screen-title">
-      <Link className="exam-back" href={task ? path : codePath(exam.code)}>
-        ← {task ? title : exam.title}
+      <Link className="exam-back" href={opened ? path : codePath(exam.code)}>
+        ← {opened ? title : exam.title}
       </Link>
       <h1 id="screen-title" className="screen-title">
-        {task ? task.title : title}
+        {opened ? opened.title : title}
       </h1>
       {task ? (
         <Task
@@ -202,6 +205,8 @@ export function ExamPractice({ exam, part, taskId }: Props) {
           task={task}
           next={following ? `${path}/${following.id}` : null}
         />
+      ) : prompt ? (
+        <Prompt key={prompt.id} exam={exam} part={part} prompt={prompt} />
       ) : (
         <>
           <p className="exam-part-name" lang={targetLanguage}>
@@ -217,14 +222,22 @@ export function ExamPractice({ exam, part, taskId }: Props) {
             {part === LISTENING && <p className="exam-notice">{t("voiceAbout")}</p>}
           </section>
           <section>
-            <h2>{t("examTexts")}</h2>
-            <p>{t("examTextsAbout")}</p>
+            <h2>{t(prompts.length ? "examTasks" : "examTexts")}</h2>
+            <p>{t(prompts.length ? "examTasksAbout" : "examTextsAbout")}</p>
             <ol className="exam-tasks">
               {tasks.map((item) => (
                 <li key={item.id}>
                   <Link className="exam-task" href={`${path}/${item.id}`}>
                     {item.title}
                     <span>{t("examQuestions", { count: item.questions.length })}</span>
+                  </Link>
+                </li>
+              ))}
+              {prompts.map((item) => (
+                <li key={item.id}>
+                  <Link className="exam-task" href={`${path}/${item.id}`}>
+                    {item.title}
+                    <span>{t(item.draft.text ? "draftStarted" : "examMinutes", { count: item.minutes })}</span>
                   </Link>
                 </li>
               ))}

@@ -150,3 +150,19 @@ class ReviewCard(Base):
     learned_at: Mapped[datetime | None]
 
     exercise: Mapped[Exercise] = relationship()
+
+
+class WritingDraft(Base):
+    """What the user wrote for one prompt. Nobody else reads or scores it."""
+
+    __tablename__ = "writing_drafts"
+
+    user_id: Mapped[UUID] = mapped_column(
+        ForeignKey("users.id", ondelete="CASCADE"), primary_key=True
+    )
+    # The exam, the part and the id of the prompt. Prompts are content, so there is no foreign key.
+    prompt: Mapped[str] = mapped_column(primary_key=True)
+    text: Mapped[str]
+    # Numbers of the points of the checklist that the user has ticked.
+    checked: Mapped[list[int]] = mapped_column(JSONB)
+    updated_at: Mapped[datetime]

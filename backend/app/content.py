@@ -316,6 +316,28 @@ class ExamTask(StrictModel):
         return self
 
 
+class ExamPhrase(StrictModel):
+    text: str
+    translation: LocalizedText
+
+
+class ExamPrompt(StrictModel):
+    """Something to write or to say. The user compares it with the checklist and the sample."""
+
+    id: str
+    title: LocalizedText
+    minutes: int = Field(gt=0)
+    # The shortest good length. None: it is said, not written.
+    words: int | None
+    # In the language itself, as on the exam paper.
+    task: str
+    points: list[str] = Field(min_length=1)
+    phrases: list[ExamPhrase]
+    checklist: list[LocalizedText] = Field(min_length=1)
+    # One possible answer, by paragraphs.
+    sample: list[str] = Field(min_length=1)
+
+
 class ExamPractice(StrictModel):
     """Our own tasks for one part. Official tasks are never copied."""
 
@@ -323,14 +345,18 @@ class ExamPractice(StrictModel):
     part: str
     # How to approach this part.
     how: list[LocalizedText] = Field(min_length=1)
-    tasks: list[ExamTask] = Field(min_length=1)
+    # Either texts with questions, or prompts.
+    tasks: list[ExamTask] = []
+    prompts: list[ExamPrompt] = []
     checks: list[Check] = []
     human_reviewed: bool = False
 
     @model_validator(mode="after")
     def tasks_differ(self) -> Self:
-        if _has_repeats([task.id for task in self.tasks]):
-            raise ValueError(f"{self.part}: ids of tasks repeat")
+        if bool(self.tasks) == bool(self.prompts):
+            raise ValueError(f"{self.part}: either tasks or prompts")
+        if _has_repeats([task.id for task in self.tasks] + [item.id for item in self.prompts]):
+            raise ValueError(f"{self.part}: ids repeat")
         return self
 
 

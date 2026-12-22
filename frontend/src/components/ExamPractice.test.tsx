@@ -35,6 +35,7 @@ beforeEach(() => {
     title: "Чтение",
     how: ["Сначала вопросы"],
     tasks: [task],
+    prompts: [],
   });
   vi.spyOn(api, "checkExamTask").mockResolvedValue([
     { id: "a", is_right: false, answer: "Winda.", why: "Лифт не работает." },
@@ -94,4 +95,39 @@ test("without a voice the text can be read", async () => {
   show("listening");
   expect(await screen.findByText("Winda nie działa.")).toBeTruthy();
   expect(screen.queryByRole("button", { name: "Слушать" })).toBeNull();
+});
+
+test("a draft is counted and saved when the field is left", async () => {
+  const draft = { text: "Cześć!", checked: [] };
+  vi.mocked(api.examPractice).mockResolvedValue({
+    code: "writing",
+    name: "pisanie",
+    title: "Письмо",
+    how: ["Сначала пункты"],
+    tasks: [],
+    prompts: [
+      {
+        id: "notice",
+        title: "Приглашение",
+        minutes: 20,
+        words: 60,
+        task: "Napisz e-mail.",
+        points: ["kiedy"],
+        phrases: [],
+        checklist: ["Есть подпись"],
+        sample: ["Cześć, Marku!"],
+        draft,
+      },
+    ],
+  });
+  const save = vi.spyOn(api, "saveDraft").mockImplementation(async (_, __, ___, value) => value);
+  show("writing");
+  const field = await screen.findByLabelText("Твой текст");
+  expect(field).toHaveProperty("value", "Cześć!");
+  fireEvent.change(field, { target: { value: "Cześć, Marku! Zapraszam." } });
+  expect(screen.getByText("Слов: 3 из 60")).toBeTruthy();
+  fireEvent.blur(field);
+  expect(await screen.findByText("Сохранено")).toBeTruthy();
+  expect(save).toHaveBeenCalledTimes(1);
+  expect(save.mock.calls[0]?.[3]).toEqual({ text: "Cześć, Marku! Zapraszam.", checked: [] });
 });
