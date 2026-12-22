@@ -188,6 +188,7 @@ page to read, ten exercises, mistakes that come back. Instead of a rule, the pag
 - the word, its translation and one short phrase where it is used;
 - what is needed to use it: the gender for a noun, the three forms for an adjective, and a note if
   something surprises;
+- the first steps (A0) use the same page: a greeting, and under it how to read its difficult letters;
 - no pictures. In the topic of colours, a plain square shows the colour itself. The name is always
   next to it, so colour is never the only sign.
 

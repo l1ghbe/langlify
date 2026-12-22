@@ -3,6 +3,7 @@
 Run from backend/: uv run --group content python -m scripts.check_forms
 """
 
+import re
 import sys
 
 import morfeusz2
@@ -21,6 +22,15 @@ CASE_TAGS = {
 }
 
 NUMBERS = ("sg", "pl")
+
+# Greetings and spelling: the dictionary only has to know the words.
+PHRASES = "pl.words.start"
+
+
+def case_of(code: str) -> str | None:
+    """All parts of a topic have its case: "pl.case.genitive.a2"."""
+    return CASE_TAGS.get(".".join(code.split(".")[:3]))
+
 
 dictionary = morfeusz2.Morfeusz(expand_tags=True)
 problems = 0
@@ -44,7 +54,7 @@ def cases_of(word: str, number: str, kinds: tuple[str, ...] = ("subst",)) -> dic
 
 def check_exercises(file: SkillFile, case: str) -> None:
     for exercise in file.exercises:
-        stem = exercise.before.split()[-1]
+        stem = exercise.before.split()[-1] if exercise.kind == "ending" else ""
         for ending in exercise.options:
             word = stem + ending
             forms = {number: set().union(*cases_of(word, number).values()) for number in NUMBERS}
@@ -108,6 +118,22 @@ def readings(word: str) -> set[str]:
     return found
 
 
+def is_known(text: str) -> bool:
+    return all(tag != "ign" for _, _, (_, _, tag, _, _) in dictionary.analyse(text))
+
+
+def check_phrases(file: SkillFile, page: WordPage) -> None:
+    for exercise in file.exercises:
+        # A wrong ending is a wrong spelling, so only the right one is a word.
+        report(is_known(exercise.solution), exercise.id, exercise.solution)
+        if exercise.kind == "word":
+            for option in exercise.options:
+                report(is_known(option), exercise.id, option)
+    for item in page.words:
+        report(is_known(item.word), page.name, item.word)
+        report(is_known(re.sub(r"[\[\]]", "", item.example.text)), page.name, item.example.text)
+
+
 def check_words(page: WordPage) -> None:
     for item in page.words:
         if item.forms:
@@ -138,14 +164,18 @@ def main() -> int:
     for course in content.courses:
         check_course(course)
     for file in content.skills:
-        if file.skill in CASE_TAGS:
-            check_exercises(file, CASE_TAGS[file.skill])
+        if case := case_of(file.skill):
+            check_exercises(file, case)
+        elif file.skill == PHRASES:
+            check_phrases(file, next(page for page in content.words if page.skill == PHRASES))
         else:
             check_word_exercises(file)
     for rule in content.rules:
-        check_rule(rule, CASE_TAGS[rule.skill])
+        if case := case_of(rule.skill):
+            check_rule(rule, case)
     for page in content.words:
-        check_words(page)
+        if page.skill != PHRASES:
+            check_words(page)
     return 1 if problems else 0
 
 

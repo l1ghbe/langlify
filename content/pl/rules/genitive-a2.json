@@ -1,0 +1,395 @@
+{
+  "skill": "pl.case.genitive.a2",
+  "name": "dopełniacz",
+  "title": {
+    "ru": "Что нужно, рядом с чем, вместо чего",
+    "en": "What you need, next to what, instead of what"
+  },
+  "idea": {
+    "text": {
+      "ru": "Окончания те же, что в первой части. Новое здесь: слова, после которых они нужны.",
+      "en": "The endings are the ones from the first part. What is new is the words that ask for them."
+    },
+    "example": {
+      "text": "Potrzebuję pomoc[y].",
+      "translation": {
+        "ru": "Мне нужна помощь.",
+        "en": "I need help."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Что нужно или чего не хватает.",
+        "en": "What you need, or what is missing."
+      },
+      "example": {
+        "text": "Potrzebuję czas[u].",
+        "translation": {
+          "ru": "Мне нужно время.",
+          "en": "I need time."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Где это: рядом, недалеко, напротив.",
+        "en": "Where it is: next to, near, opposite."
+      },
+      "example": {
+        "text": "Bank jest obok szpital[a].",
+        "translation": {
+          "ru": "Банк рядом с больницей.",
+          "en": "The bank is next to the hospital."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кого или чего это не касается: кроме, вместо.",
+        "en": "Everyone except, or one thing instead of another."
+      },
+      "example": {
+        "text": "Herbata zamiast kaw[y].",
+        "translation": {
+          "ru": "Чай вместо кофе.",
+          "en": "Tea instead of coffee."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Что желают: здоровья, счастья.",
+        "en": "What you wish someone: health, happiness."
+      },
+      "example": {
+        "text": "Życzę ci zdrowi[a].",
+        "translation": {
+          "ru": "Желаю тебе здоровья.",
+          "en": "I wish you good health."
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "word": "używać",
+      "kind": "verb",
+      "meaning": {
+        "ru": "пользоваться. По-русски «чем», по-польски «чего»",
+        "en": "to use"
+      },
+      "example": {
+        "text": "Używam telefon[u].",
+        "translation": {
+          "ru": "Я пользуюсь телефоном.",
+          "en": "I use a phone."
+        }
+      }
+    },
+    {
+      "word": "życzyć",
+      "kind": "verb",
+      "meaning": {
+        "ru": "желать",
+        "en": "to wish"
+      },
+      "example": {
+        "text": "Życzę wam szczęści[a].",
+        "translation": {
+          "ru": "Желаю вам счастья.",
+          "en": "I wish you happiness."
+        }
+      }
+    },
+    {
+      "word": "pilnować",
+      "kind": "verb",
+      "meaning": {
+        "ru": "присматривать. По-русски «за кем», по-польски «кого»",
+        "en": "to look after"
+      },
+      "example": {
+        "text": "Pilnuję dzieck[a].",
+        "translation": {
+          "ru": "Я присматриваю за ребёнком.",
+          "en": "I am looking after the child."
+        }
+      }
+    },
+    {
+      "word": "brakuje",
+      "kind": "verb",
+      "meaning": {
+        "ru": "не хватает",
+        "en": "is missing, is not enough"
+      },
+      "example": {
+        "text": "Brakuje mi czas[u].",
+        "translation": {
+          "ru": "Мне не хватает времени.",
+          "en": "I do not have enough time."
+        }
+      }
+    },
+    {
+      "word": "obok, koło",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "рядом с чем",
+        "en": "next to"
+      },
+      "example": {
+        "text": "Czekam koło aptek[i].",
+        "translation": {
+          "ru": "Я жду около аптеки.",
+          "en": "I am waiting next to the pharmacy."
+        }
+      }
+    },
+    {
+      "word": "blisko, niedaleko",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "близко, недалеко",
+        "en": "near, not far from"
+      },
+      "example": {
+        "text": "Mieszkam blisko park[u].",
+        "translation": {
+          "ru": "Я живу рядом с парком.",
+          "en": "I live near a park."
+        }
+      }
+    },
+    {
+      "word": "naprzeciwko",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "напротив",
+        "en": "opposite"
+      },
+      "example": {
+        "text": "Hotel jest naprzeciwko kościoł[a].",
+        "translation": {
+          "ru": "Отель напротив костёла.",
+          "en": "The hotel is opposite the church."
+        }
+      }
+    },
+    {
+      "word": "podczas",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "во время",
+        "en": "during"
+      },
+      "example": {
+        "text": "Podczas lekcj[i] jest cicho.",
+        "translation": {
+          "ru": "Во время урока тихо.",
+          "en": "It is quiet during the lesson."
+        }
+      }
+    },
+    {
+      "word": "oprócz",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "кроме",
+        "en": "except"
+      },
+      "example": {
+        "text": "Wszyscy oprócz brat[a].",
+        "translation": {
+          "ru": "Все, кроме брата.",
+          "en": "Everyone except my brother."
+        }
+      }
+    },
+    {
+      "word": "zamiast",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "вместо",
+        "en": "instead of"
+      },
+      "example": {
+        "text": "Zupa zamiast sałatk[i].",
+        "translation": {
+          "ru": "Суп вместо салата.",
+          "en": "Soup instead of salad."
+        }
+      }
+    }
+  ],
+  "endings": {
+    "singular": [
+      {
+        "who": {
+          "ru": "Женский род",
+          "en": "Feminine"
+        },
+        "base": "apteka",
+        "form": "aptek[i]",
+        "note": {
+          "ru": "После k и g пишут -i, в остальных словах -y.",
+          "en": "-i after k and g, otherwise -y."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский род на согласную",
+          "en": "Feminine, no -a"
+        },
+        "base": "pomoc",
+        "form": "pomoc[y]",
+        "note": {
+          "ru": "Окончание то же, что у kawa: kawy, pomocy.",
+          "en": "The same ending as kawa: kawy, pomocy."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской род, здания и места",
+          "en": "Masculine, buildings"
+        },
+        "base": "szpital",
+        "form": "szpital[a]",
+        "note": {
+          "ru": "У мест бывает и -a, и -u. Учи вместе: do szpitala, do parku.",
+          "en": "Places take -a or -u. Learn them in a phrase: do szpitala, do parku."
+        }
+      },
+      {
+        "who": {
+          "ru": "Мужской род, исчезает e",
+          "en": "Masculine, the e drops out"
+        },
+        "base": "dworzec",
+        "form": "dwor[ca]",
+        "note": {
+          "ru": "Как в русском «отец, отца».",
+          "en": "The e before the last letter goes away."
+        }
+      },
+      {
+        "who": {
+          "ru": "Средний род",
+          "en": "Neuter"
+        },
+        "base": "zdrowie",
+        "form": "zdrowi[a]",
+        "note": {
+          "ru": "Всегда -a.",
+          "en": "Always -a."
+        }
+      }
+    ],
+    "plural": [
+      {
+        "who": {
+          "ru": "Мужской род",
+          "en": "Masculine"
+        },
+        "base": "studenci",
+        "form": "student[ów]",
+        "note": {
+          "ru": "Похоже на русское -ов.",
+          "en": "The usual ending is -ów."
+        }
+      },
+      {
+        "who": {
+          "ru": "Женский и средний род",
+          "en": "Feminine and neuter"
+        },
+        "base": "minuty",
+        "form": "minut[]",
+        "note": {
+          "ru": "Окончания нет, как в «пять минут».",
+          "en": "No ending at all."
+        }
+      },
+      {
+        "who": {
+          "ru": "Между согласными появляется e",
+          "en": "An extra e"
+        },
+        "base": "koleżanki",
+        "form": "koleżan[ek]",
+        "note": {
+          "ru": "Как в русском «студентка, студенток».",
+          "en": "It makes the word easier to say."
+        }
+      },
+      {
+        "who": {
+          "ru": "Деньги",
+          "en": "Money"
+        },
+        "base": "pieniądze",
+        "form": "pieni[ędzy]",
+        "note": {
+          "ru": "Внутри ą меняется на ę.",
+          "en": "The ą inside becomes ę."
+        }
+      }
+    ]
+  },
+  "traps": [
+    {
+      "text": {
+        "ru": "По-русски «пользуюсь телефоном», а по-польски «пользуюсь телефона».",
+        "en": "English “use” takes a plain object. Polish używać changes the word after it."
+      },
+      "example": {
+        "text": "Nie używam telefon[u].",
+        "translation": {
+          "ru": "Я не пользуюсь телефоном.",
+          "en": "I do not use a phone."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "По-русски «рядом с банком», а obok просит то же окончание, что и «нет банка».",
+        "en": "Obok already means “next to”, so do not add z or do after it."
+      },
+      "example": {
+        "text": "Stoję obok bank[u].",
+        "translation": {
+          "ru": "Я стою рядом с банком.",
+          "en": "I am standing next to the bank."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Мне нужно» по-польски говорят от себя: potrzebuję, «я нуждаюсь».",
+        "en": "Do not use mieć for “need”. The verb is potrzebować, and it ends in -uję about yourself."
+      },
+      "example": {
+        "text": "Potrzebuję samochod[u].",
+        "translation": {
+          "ru": "Мне нужна машина.",
+          "en": "I need a car."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/cases/genitive/after-prepositions",
+    "https://elon.io/grammar/polish/cases/genitive/after-verbs",
+    "https://elon.io/grammar/polish/cases/genitive/forms",
+    "https://elon.io/grammar/polish/nouns/plurals/genitive-plural",
+    "https://pl.wikipedia.org/wiki/Dope%C5%82niacz_(przypadek)"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
