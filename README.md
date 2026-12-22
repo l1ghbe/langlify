@@ -99,6 +99,16 @@ uv run pytest
 
 Frontend, from `frontend/`: `npm ci`, then `npm run dev`.
 
+The browser test, from `e2e/`, needs Chrome and an app with an empty database on another port:
+
+```sh
+npm ci
+APP_PORT=8003 docker compose -p langlify-e2e up --build -d
+APP_URL=http://localhost:8003 npm run test:day-1
+APP_PORT=8003 DEV_CLOCK_OFFSET_DAYS=1 docker compose -p langlify-e2e up -d
+APP_URL=http://localhost:8003 npm run test:day-2
+```
+
 </details>
 
 ## How the Polish is checked
