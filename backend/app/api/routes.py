@@ -9,6 +9,7 @@ from app.api.deps import BaseLanguageDep, NowDep, SessionDep, SettingsDep, UserD
 from app.api.schemas import AttemptIn, AttemptOut, ExerciseOut, MeOut, MeUpdate, SkillOut
 from app.content import BaseLanguage
 from app.db.models import User
+from app.domain.schedule import days_until
 from app.services.practice import answer_exercise, list_practice
 
 router = APIRouter(prefix="/api")
@@ -82,5 +83,5 @@ def create_attempt(
         accepted=exercise.accepted[0],
         solution=exercise.solution,
         reason=reason.in_language(language),
-        returns_in_days=(result.returns_at - now).days if result.returns_at else None,
+        returns_in_days=days_until(result.returns_at, now) if result.returns_at else None,
     )
