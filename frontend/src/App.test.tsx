@@ -42,7 +42,7 @@ const home: HomeData = {
     level("A2", ["pl.case.dative", "pl.case.genitive.a2"]),
   ],
   exams: [
-    { code: "pl.exam.b1", level: "A2", title: "Экзамен B1", start: "Готовлюсь к экзамену B1" },
+    { code: "pl.exam.b1", level: "A2", title: "Экзамен B1", start: "Готовлюсь к экзамену B1", practice: [] },
   ],
   sections: [
     {
@@ -215,7 +215,7 @@ const examPage: ExamPage = {
     { first: "2999-03-06", last: "2999-03-07" },
   ],
   parts: [
-    { code: "grammar", name: "poprawność", title: "Грамматика", minutes: 45, points: 30, about: "" },
+    { code: "grammar", name: "poprawność", title: "Грамматика", minutes: 45, points: 30, about: "", has_practice: false },
   ],
   groups: [
     {

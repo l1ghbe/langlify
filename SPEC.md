@@ -139,6 +139,10 @@ standard again. On 22 December 2026 it had not been published. So the exam page 
 check (`checked_on`) and a `notice`, and shows both. When the new regulation is published, the page, the
 table above and the levels are compared with it, and the notice is removed.
 
+**Our own texts.** `content/<language>/exams/practice/` has one file for each part that can be
+practised: how to approach it, texts and questions. Official tasks are never copied. The text of a
+recording is shown after the answers are checked, or at once if the device has no voice.
+
 The user chooses the exam date from the official sessions, which are content too. Sessions in the past
 are not shown.
 
@@ -325,6 +329,8 @@ An attempt and its review card are saved in one transaction.
 | --- | --- |
 | `GET /api/home` | What is due today, the roadmap, all sections and topics with their progress |
 | `GET /api/exams/{code}` | The parts of the exam, its dates and the topics it requires. The progress of topics comes from `GET /api/home` |
+| `GET /api/exams/{code}/parts/{part}` | How to approach a part of the exam, and its texts with questions, without the answers |
+| `POST /api/exams/{code}/parts/{part}/tasks/{task}/check` | Checks all answers to one text and explains them. Nothing is saved |
 | `GET /api/stories/{id}` | A story and the saved step |
 | `PUT /api/stories/{id}/progress` | Save the step |
 | `GET /api/skills/{code}` | A skill and its exercises, without the answers |

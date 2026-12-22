@@ -9,6 +9,8 @@ from app.content import (
     BaseLanguage,
     EndingRow,
     ExamPage,
+    ExamPart,
+    ExamPractice,
     RuleExample,
     RulePage,
     RulePoint,
@@ -112,6 +114,8 @@ class ExamOut(BaseModel):
     level: str
     title: str
     start: str
+    # Codes of the parts that can be practised. Each has a screen.
+    practice: list[str]
 
 
 class HomeOut(BaseModel):
@@ -292,6 +296,8 @@ class ExamPartOut(BaseModel):
     minutes: int
     points: int
     about: str
+    # There are tasks to practise with.
+    has_practice: bool
 
 
 class ExamItemOut(BaseModel):
@@ -311,6 +317,67 @@ class ExamGroupOut(BaseModel):
 class ExamLinkOut(BaseModel):
     title: str
     url: str
+
+
+class ExamLineOut(BaseModel):
+    speaker: str | None
+    text: str
+
+
+class ExamQuestionOut(BaseModel):
+    """Sent before the answer, so it must not contain the solution."""
+
+    id: str
+    text: str
+    options: list[str]
+
+
+class ExamTaskOut(BaseModel):
+    id: str
+    title: str
+    lines: list[ExamLineOut]
+    questions: list[ExamQuestionOut]
+
+
+class ExamPracticeOut(BaseModel):
+    code: str
+    name: str
+    title: str
+    how: list[str]
+    tasks: list[ExamTaskOut]
+
+    @classmethod
+    def of(cls, part: ExamPart, practice: ExamPractice, language: BaseLanguage) -> Self:
+        return cls(
+            code=part.code,
+            name=part.name,
+            title=part.title.in_language(language),
+            how=[text.in_language(language) for text in practice.how],
+            tasks=[
+                ExamTaskOut(
+                    id=task.id,
+                    title=task.title.in_language(language),
+                    lines=[ExamLineOut(speaker=x.speaker, text=x.text) for x in task.lines],
+                    questions=[
+                        ExamQuestionOut(id=x.id, text=x.text, options=x.options)
+                        for x in task.questions
+                    ],
+                )
+                for task in practice.tasks
+            ],
+        )
+
+
+class ExamAnswersIn(BaseModel):
+    # The id of a question and the chosen option.
+    answers: dict[str, str]
+
+
+class ExamAnswerOut(BaseModel):
+    id: str
+    is_right: bool
+    answer: str
+    why: str
 
 
 class ExamPageOut(BaseModel):
@@ -345,6 +412,7 @@ class ExamPageOut(BaseModel):
                     minutes=part.minutes,
                     points=part.points,
                     about=part.about.in_language(language),
+                    has_practice=part.code in {item.part for item in page.practice},
                 )
                 for part in page.parts
             ],

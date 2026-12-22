@@ -23,6 +23,7 @@ export type Screen =
   | { kind: "today" }
   | { kind: "section"; section: Section }
   | { kind: "exam"; exam: Exam }
+  | { kind: "examPart"; exam: Exam; part: string; task: string | null }
   | { kind: "topic"; topic: Topic }
   | { kind: "part"; topic: Topic; part: Part }
   | { kind: "unknown" };
@@ -35,6 +36,13 @@ export function findScreen(home: HomeData, path: string): Screen {
   if (section) return { kind: "section", section };
   const exam = home.exams.find((item) => codePath(item.code) === path);
   if (exam) return { kind: "exam", exam };
+  for (const item of home.exams)
+    for (const part of item.practice) {
+      const partAddress = `${codePath(item.code)}/${part}`;
+      if (path === partAddress) return { kind: "examPart", exam: item, part, task: null };
+      if (path.startsWith(`${partAddress}/`))
+        return { kind: "examPart", exam: item, part, task: path.slice(partAddress.length + 1) };
+    }
   for (const topic of topicsOf(home)) {
     if (topic.parts.length > 1 && topic.total > 0 && codePath(topic.code) === path)
       return { kind: "topic", topic };

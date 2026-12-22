@@ -9,7 +9,7 @@ import sys
 import morfeusz2
 
 from app.config import get_settings
-from app.content import Course, RulePage, SkillFile, WordPage, marked_words, read_content
+from app.content import Content, Course, RulePage, SkillFile, WordPage, marked_words, read_content
 
 CASE_TAGS = {
     "pl.case.nominative": "nom",
@@ -240,6 +240,23 @@ def check_word_exercises(file: SkillFile) -> None:
         report(bool(common), exercise.id, *exercise.options, sorted(common)[:4])
 
 
+def check_exam_texts(content: Content) -> None:
+    """Texts are not taught word by word, but every word has to exist."""
+    for page in content.exams:
+        for practice in page.practice:
+            for task in practice.tasks:
+                texts = [line.text for line in task.lines]
+                for question in task.questions:
+                    texts += [question.text, *question.options]
+                unknown = {
+                    word
+                    for text in texts
+                    for _, _, (word, _, tag, _, _) in dictionary.analyse(text)
+                    if tag == "ign"
+                }
+                report(not unknown, practice.part, task.id, *sorted(unknown))
+
+
 def main() -> int:
     content = read_content(get_settings().content_dir)
     for course in content.courses:
@@ -258,6 +275,7 @@ def main() -> int:
             check_rule(rule, CASE_TAGS[rule.skill])
     for page in content.words:
         check_words(page)
+    check_exam_texts(content)
     return 1 if problems else 0
 
 

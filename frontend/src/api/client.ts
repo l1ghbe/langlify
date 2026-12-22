@@ -68,6 +68,8 @@ export interface Exam {
   title: string;
   /** The answer to "Where do you start?" */
   start: string;
+  /** Codes of the parts that can be practised. */
+  practice: string[];
 }
 
 /** Where the user starts, and the exam if there is one. */
@@ -101,9 +103,37 @@ export interface ExamPage {
     minutes: number;
     points: number;
     about: string;
+    has_practice: boolean;
   }[];
   groups: { title: string; items: ExamItem[] }[];
   links: { title: string; url: string }[];
+}
+
+export interface ExamLine {
+  speaker: string | null;
+  text: string;
+}
+
+export interface ExamTask {
+  id: string;
+  title: string;
+  lines: ExamLine[];
+  questions: { id: string; text: string; options: string[] }[];
+}
+
+export interface ExamPracticeData {
+  code: string;
+  name: string;
+  title: string;
+  how: string[];
+  tasks: ExamTask[];
+}
+
+export interface ExamAnswer {
+  id: string;
+  is_right: boolean;
+  answer: string;
+  why: string;
 }
 
 export interface ExamGoal {
@@ -230,6 +260,10 @@ export const api = {
   setStart: (start: Start) => request<Me>("/me", "PATCH", start),
   setGoal: (goal: ExamGoal) => request<Me>("/me", "PATCH", goal),
   exam: (code: string) => request<ExamPage>(`/exams/${code}`),
+  examPractice: (code: string, part: string) =>
+    request<ExamPracticeData>(`/exams/${code}/parts/${part}`),
+  checkExamTask: (code: string, part: string, task: string, answers: Record<string, string>) =>
+    request<ExamAnswer[]>(`/exams/${code}/parts/${part}/tasks/${task}/check`, "POST", { answers }),
   home: () => request<HomeData>("/home"),
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),

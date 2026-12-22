@@ -322,6 +322,61 @@ class ExamLink(StrictModel):
     url: str = Field(pattern="^https://")
 
 
+class ExamLine(StrictModel):
+    """A paragraph, or what one person says."""
+
+    speaker: str | None
+    text: str
+
+
+class ExamQuestion(StrictModel):
+    id: str
+    text: str
+    options: list[str] = Field(min_length=2)
+    answer: str
+    # Why it is right, with the words of the text that show it.
+    why: LocalizedText
+
+    @model_validator(mode="after")
+    def answer_is_an_option(self) -> Self:
+        if self.answer not in self.options or _has_repeats(self.options):
+            raise ValueError(f"{self.id}: the answer must be one of different options")
+        return self
+
+
+class ExamTask(StrictModel):
+    """One text, to read or to listen to, with its questions."""
+
+    id: str
+    title: LocalizedText
+    lines: list[ExamLine] = Field(min_length=1)
+    questions: list[ExamQuestion] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def questions_differ(self) -> Self:
+        if _has_repeats([question.id for question in self.questions]):
+            raise ValueError(f"{self.id}: ids of questions repeat")
+        return self
+
+
+class ExamPractice(StrictModel):
+    """Our own tasks for one part. Official tasks are never copied."""
+
+    exam: str
+    part: str
+    # How to approach this part.
+    how: list[LocalizedText] = Field(min_length=1)
+    tasks: list[ExamTask] = Field(min_length=1)
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def tasks_differ(self) -> Self:
+        if _has_repeats([task.id for task in self.tasks]):
+            raise ValueError(f"{self.part}: ids of tasks repeat")
+        return self
+
+
 class ExamPage(StrictModel):
     """What is asked and what to know. The parts are described in SPEC, "Exam B1"."""
 
@@ -338,6 +393,8 @@ class ExamPage(StrictModel):
     parts: list[ExamPart] = Field(min_length=1)
     groups: list[ExamGroup] = Field(min_length=1)
     links: list[ExamLink] = Field(min_length=1)
+    # Kept in files of their own, exams/practice.
+    practice: list[ExamPractice] = []
 
     @property
     def topics(self) -> list[str]:
@@ -407,7 +464,11 @@ def read_content(content_dir: Path) -> Content:
     skills = _read(content_dir, "*/exercises/*.json", SkillFile)
     rules = _read(content_dir, "*/rules/*.json", RulePage)
     words = _read(content_dir, "*/words/*.json", WordPage)
-    exams = _read(content_dir, "*/exams/*.json", ExamPage)
+    practice = _read(content_dir, "*/exams/practice/*.json", ExamPractice)
+    exams = [
+        page.model_copy(update={"practice": [item for item in practice if item.exam == page.exam]})
+        for page in _read(content_dir, "*/exams/*.json", ExamPage)
+    ]
     content = Content(courses, skills, rules, words, exams)
 
     parts = [part.code for course in courses for part in course.parts]
@@ -425,6 +486,10 @@ def read_content(content_dir: Path) -> Content:
         exam.code for course in courses for exam in course.exams
     ):
         raise ValueError("every exam in course.json needs exactly one page")
+    exam_parts = [(page.exam, part.code) for page in exams for part in page.parts]
+    practised = [(item.exam, item.part) for item in practice]
+    if set(practised) - set(exam_parts) or len(set(practised)) != len(practised):
+        raise ValueError("practice needs a part of an exam, and only one file for each")
     if unknown := {code for page in exams for code in page.topics} - set(topics):
         raise ValueError(f"an exam asks for topics missing from course.json: {sorted(unknown)}")
     return content
