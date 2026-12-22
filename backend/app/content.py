@@ -6,12 +6,12 @@ from pathlib import Path
 from typing import Annotated, Literal, NamedTuple, Self
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
-from sqlalchemy import delete, select, update
+from sqlalchemy import delete, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from app.config import get_settings
-from app.db.models import Exam, Exercise, Level, Rule, Section, Skill, Story, Topic, User
+from app.db.models import Exam, Exercise, Level, Rule, Section, Skill, Story, Topic
 from app.db.session import get_engine
 from app.domain.answers import check_answer
 
@@ -798,26 +798,9 @@ def _load_course(
             )
 
 
-def ensure_local_user(session: Session) -> None:
-    """There is no sign-in yet, so the app works with one local user."""
-    if session.scalar(select(User).limit(1)) is None:
-        session.add(
-            User(
-                display_name="Local user",
-                target_language="pl",
-                base_language="ru",
-                ui_language=None,
-                level=None,
-                exam=None,
-                exam_date=None,
-            )
-        )
-
-
 def main() -> None:
     with Session(get_engine()) as session, session.begin():
         load_content(session, read_content(get_settings().content_dir))
-        ensure_local_user(session)
 
 
 if __name__ == "__main__":

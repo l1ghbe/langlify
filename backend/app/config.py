@@ -1,5 +1,6 @@
 """Settings, read once from environment variables."""
 
+import secrets
 from functools import lru_cache
 from pathlib import Path
 
@@ -17,6 +18,11 @@ class Settings(BaseSettings):
     content_dir: Path = REPO_ROOT / "content"
     static_dir: Path = REPO_ROOT / "frontend" / "dist"
     allowed_hosts: list[str] = ["localhost", "127.0.0.1"]
+    # Signs access tokens. Empty: a new one at every start, which is enough for one process, because
+    # the browser then quietly gets a new access token. Several processes need the same secret.
+    jwt_secret: str = ""
+    # Turn on wherever the app is opened over HTTPS.
+    secure_cookies: bool = False
     # Moves "now" forward, so that returning mistakes can be tried without waiting.
     dev_clock_offset_days: int = 0
 
@@ -24,3 +30,8 @@ class Settings(BaseSettings):
 @lru_cache
 def get_settings() -> Settings:
     return Settings()
+
+
+@lru_cache
+def get_jwt_secret() -> str:
+    return get_settings().jwt_secret or secrets.token_urlsafe(48)

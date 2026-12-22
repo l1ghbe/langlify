@@ -1,18 +1,25 @@
 import { expect, test } from "@playwright/test";
+import { ANNA } from "./account";
 
 // The same database after a restart, with the clock one day ahead.
 test.use({ viewport: { width: 1280, height: 800 } });
 
 test("the mistake comes back, in any language", async ({ page }) => {
   await page.goto("/");
+  // Another device: no cookies here.
+  await page.getByLabel("Почта").fill(ANNA.email);
+  await page.getByLabel("Пароль", { exact: true }).fill(ANNA.password);
+  await page.getByRole("button", { name: "Войти" }).click();
   await expect(page.getByText("1 ошибку пора повторить.")).toBeVisible();
 
-  const language = page.getByRole("banner").getByRole("combobox");
-  await language.click();
+  await page.getByRole("button", { name: `Аккаунт: ${ANNA.name}` }).click();
+  await page.getByRole("link", { name: "Настройки" }).click();
+  await page.getByRole("combobox", { name: "Язык объяснений" }).click();
   await page.getByRole("option", { name: "English" }).click();
-  await expect(page.getByRole("link", { name: "Cases", exact: true })).toBeVisible();
-  await language.click();
+  await expect(page.getByRole("heading", { name: "Settings" })).toBeVisible();
+  await page.getByRole("combobox", { name: "Language of explanations" }).click();
   await page.getByRole("option", { name: "Русский" }).click();
+  await page.getByRole("link", { name: "Langlify" }).click();
 
   await page.getByRole("link", { name: "Повторить ошибки" }).click();
   await page.getByRole("button", { name: "ę", exact: true }).click();
@@ -22,4 +29,10 @@ test("the mistake comes back, in any language", async ({ page }) => {
 
   await page.getByRole("link", { name: "На главный экран" }).click();
   await expect(page.getByText("Повторять пока нечего. Можно идти дальше.")).toBeVisible();
+
+  await page.getByRole("button", { name: `Аккаунт: ${ANNA.name}` }).click();
+  await page.getByRole("button", { name: "Выйти" }).click();
+  await expect(page.getByRole("heading", { name: "Вход" })).toBeVisible();
+  await page.goto("/pl/cases");
+  await expect(page.getByRole("heading", { name: "Вход" })).toBeVisible();
 });

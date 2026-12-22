@@ -3,6 +3,8 @@ import { type AnchorHTMLAttributes, type MouseEvent, useSyncExternalStore } from
 /** Screens have addresses, so "back", reload and bookmarks work. A few addresses need no library. */
 export const HOME = "/";
 export const TODAY = "/today";
+export const PROFILE = "/profile";
+export const SETTINGS = "/settings";
 /** pl.case.genitive is shown at /pl/case/genitive. */
 export const codePath = (code: string) => `/${code.split(".").map(encodeURIComponent).join("/")}`;
 

@@ -10,7 +10,17 @@ export interface Me {
   exam: string | null;
   /** The first day of a session, "2027-03-06". null: not decided yet. */
   exam_date: string | null;
+  name: string;
+  email: string | null;
+  created_at: string;
 }
+
+export type MeChanges = Partial<
+  Pick<Me, "name" | "base_language" | "level" | "exam" | "exam_date"> & {
+    /** null: the same as the language of explanations. */
+    ui_language: Language | null;
+  }
+>;
 
 export interface Exercise {
   id: string;
@@ -341,23 +351,78 @@ export interface AttemptResult {
   returns_in_days: number | null;
 }
 
+export class ApiError extends Error {
+  constructor(
+    message: string,
+    readonly status: number,
+    /** A word for the program, like "email_taken". */
+    readonly code: string | null,
+  ) {
+    super(message);
+  }
+}
+
+/** The session is over: nothing can be read until the user signs in again. */
+export const SIGNED_OUT = "signed-out";
+
+let refreshing: Promise<boolean> | null = null;
+
+/** Asks for new tokens. Requests that fail together wait for one answer. */
+function refresh(): Promise<boolean> {
+  refreshing ??= fetch("/api/auth/refresh", { method: "POST" })
+    .then((response) => {
+      // No answer or a broken server does not mean that the session is over.
+      if (response.status >= 500) throw new Error(`refresh: ${response.status}`);
+      return response.ok;
+    })
+    .finally(() => {
+      refreshing = null;
+    });
+  return refreshing;
+}
+
 async function request<Result>(path: string, method = "GET", body?: unknown): Promise<Result> {
-  const response = await fetch(`/api${path}`, {
-    method,
-    ...(body === undefined
-      ? {}
-      : { headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }),
-  });
-  if (!response.ok) throw new Error(`${method} ${path}: ${response.status}`);
+  const send = () =>
+    fetch(`/api${path}`, {
+      method,
+      ...(body === undefined
+        ? {}
+        : { headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }),
+    });
+  let response = await send();
+  // The access token lives for a few minutes. A wrong password is also 401, but only at sign-in.
+  if (response.status === 401 && path !== "/auth/sign-in") {
+    if (await refresh()) response = await send();
+    if (response.status === 401) window.dispatchEvent(new Event(SIGNED_OUT));
+  }
+  if (!response.ok) {
+    const answer = (await response.json().catch(() => null)) as { detail?: unknown } | null;
+    const code = typeof answer?.detail === "string" ? answer.detail : null;
+    throw new ApiError(`${method} ${path}: ${response.status}`, response.status, code);
+  }
   // 204: saved, and there is nothing to read.
   if (response.status === 204) return undefined as Result;
   return response.json() as Promise<Result>;
 }
 
 export const api = {
-  me: () => request<Me>("/me"),
-  setLanguage: (language: Language) =>
-    request<Me>("/me", "PATCH", { base_language: language, ui_language: null }),
+  /** The name of the app: the only thing to know before signing in. */
+  app: () => request<{ product_name: string }>("/app"),
+  /** null: nobody has signed in. */
+  me: () =>
+    request<Me>("/me").catch((error: unknown) => {
+      if (error instanceof ApiError && error.status === 401) return null;
+      throw error;
+    }),
+  signUp: (sent: { name: string; email: string; password: string; base_language: Language }) =>
+    request<Me>("/auth/sign-up", "POST", sent),
+  signIn: (sent: { email: string; password: string }) =>
+    request<Me>("/auth/sign-in", "POST", sent),
+  signOut: () => request<void>("/auth/sign-out", "POST"),
+  changePassword: (current: string, next: string) =>
+    request<void>("/auth/password", "POST", { current, new: next }),
+  deleteAccount: (password: string) => request<void>("/auth/delete-account", "POST", { password }),
+  setMe: (changes: MeChanges) => request<Me>("/me", "PATCH", changes),
   setStart: (start: Start) => request<Me>("/me", "PATCH", start),
   setGoal: (goal: ExamGoal) => request<Me>("/me", "PATCH", goal),
   exam: (code: string) => request<ExamPage>(`/exams/${code}`),

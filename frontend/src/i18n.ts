@@ -15,9 +15,9 @@ export function createTranslator(language: Language) {
   const rules = new Intl.PluralRules(language);
   return {
     language,
-    t: (key: KeysOf<string>, values: Record<string, number> = {}) =>
+    t: (key: KeysOf<string>, values: Record<string, number | string> = {}) =>
       Object.entries(values).reduce(
-        (text, [name, value]) => text.replace(`{${name}}`, String(value)),
+        (text, [name, value]) => text.replace(`{${name}}`, () => String(value)),
         messages[language][key] as string,
       ),
     /** Russian needs three forms: 1 фраза, 2 фразы, 5 фраз. */

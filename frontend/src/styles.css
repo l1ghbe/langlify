@@ -2214,6 +2214,282 @@ main[data-from="left"] > :is(.map, .home) {
   transform: scale(0.96);
 }
 
+/* Accounts: sign-in, the menu in the header, profile, settings. */
+.auth {
+  display: grid;
+  gap: 8px clamp(32px, 8vw, 120px);
+  margin: auto 0;
+  padding: 24px 0;
+}
+
+.form {
+  display: grid;
+  gap: 18px;
+  width: 100%;
+  max-width: 460px;
+}
+
+.form .primary,
+.form .secondary {
+  justify-self: start;
+}
+
+.form > p:empty,
+.form-error:empty {
+  display: none;
+}
+
+.form-error {
+  font-size: 19px;
+  line-height: 26px;
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.form .secondary:disabled {
+  opacity: 0.6;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 19px;
+  line-height: 26px;
+  font-weight: 700;
+}
+
+.field-row {
+  display: flex;
+  border: 3px solid var(--mint);
+  background: white;
+  color: var(--green);
+  transition: border-color var(--time-control);
+}
+
+.field-row:focus-within {
+  border-color: var(--pink);
+}
+
+.field-row:has(input:focus-visible) {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+.field-row:has([aria-invalid="true"]) {
+  border-color: var(--pink);
+}
+
+.field-row input {
+  flex: 1;
+  min-width: 0;
+  min-height: 54px;
+  padding: 4px 14px 6px;
+  border: 0;
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 20px;
+}
+
+.field-show {
+  min-width: 44px;
+  padding: 0 14px;
+  border: 0;
+  background: transparent;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.field-show:focus-visible {
+  outline-color: var(--green);
+  outline-offset: -5px;
+}
+
+.field-hint,
+.field-error {
+  margin-top: 6px;
+  font-size: 17px;
+  line-height: 24px;
+  color: var(--mint);
+}
+
+.field-error {
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.auth-other {
+  font-size: 19px;
+}
+
+.auth-other .quiet {
+  font-size: inherit;
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  background: var(--pink);
+  color: var(--green);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.account {
+  min-width: 0;
+}
+
+.account .select-button {
+  max-width: min(52vw, 320px);
+}
+
+.account-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.account .chevron {
+  flex: none;
+}
+
+.account .option {
+  width: 100%;
+  border: 0;
+  background: transparent;
+}
+
+.account .option:hover,
+.account .option:focus-visible {
+  background: white;
+  outline: none;
+}
+
+.account-page {
+  display: grid;
+  gap: 44px;
+  padding: 36px 0 48px;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.account-page h2 {
+  margin-bottom: 14px;
+  font-size: 30px;
+  line-height: 36px;
+  color: var(--pink);
+}
+
+.account-page h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.account-page section > p + .form,
+.account-page section > p + .secondary {
+  margin-top: 18px;
+}
+
+.account-page > .quiet {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+}
+
+.profile-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+}
+
+.profile-head > div {
+  min-width: 0;
+}
+
+.profile-head .screen-title {
+  overflow-wrap: anywhere;
+  font-size: clamp(52px, 9vw, 104px);
+}
+
+.profile-head .avatar {
+  width: 112px;
+  height: 112px;
+  font-family: var(--display);
+  font-size: 92px;
+  font-weight: 900;
+}
+
+.done-list {
+  max-width: 720px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.done-list a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 60px;
+  border-bottom: 3px solid rgb(255 255 255 / 0.18);
+  font-weight: 700;
+}
+
+.done-line {
+  position: absolute;
+  inset: auto 0 -3px;
+  height: 3px;
+  background: var(--pink);
+  transform-origin: left;
+}
+
+.setting {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 720px;
+  min-height: 76px;
+  padding: 10px 0 12px;
+  border-bottom: 3px solid rgb(255 255 255 / 0.18);
+}
+
+.setting .select-button {
+  margin-right: 0;
+}
+
+.setting .select-list {
+  right: 0;
+}
+
+/* The upper list lies over the lower button. */
+.setting .select:has([aria-expanded="true"]) {
+  z-index: 2;
+}
+
+@media (min-width: 900px) {
+  .auth {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+    align-items: center;
+  }
+}
+
 @media (hover: hover) {
   a.topic-item:hover,
   .test-result summary:hover,

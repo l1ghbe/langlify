@@ -44,7 +44,7 @@ You need Docker.
 docker compose up --build
 ```
 
-Open <http://localhost:8000>. There is no sign-in yet, so only your own computer can open the app.
+Open <http://localhost:8000>. Create an account: any email will do, because no letters are sent. The first account takes the progress made before accounts. Only your own computer can open the app.
 Your progress stays after a restart.
 
 | To | Run |
@@ -124,7 +124,7 @@ tests.
 
 ## What is next
 
-- After the MVP: accounts with a profile and settings, then more languages, German first.
+- Next: signing in with Google, then more languages, German first.
 
 The full plan is in [SPEC.md](SPEC.md).
 

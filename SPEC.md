@@ -26,7 +26,7 @@ The MVP runs on a laptop, costs nothing and needs no external service.
 
 ### Not in the MVP
 
-Accounts, AI features, voice recording, cloud deployment, payments, ads, a second language, native apps.
+Signing in with Google, AI features, voice recording, cloud deployment, payments, ads, a second language, native apps.
 Section 10 says how each of them can be added later.
 
 ## 2. What the user can do
@@ -491,7 +491,7 @@ The MVP is done when Ivan can:
 
 | Step | What it adds | Why the MVP does not block it |
 | --- | --- | --- |
-| Accounts | Sign-up, sign-in, profile, settings, sign-out: see "Accounts" below. The first step after the MVP | Data already belongs to a user, and one function knows who it is |
+| Accounts | Sign-up, sign-in, profile, settings, sign-out: see "Accounts" below. Email and password are done, Google is next | Data already belongs to a user, and one function knows who it is |
 | AI | Free text feedback, open dialogue, retrieval, evals | Services call checking through one interface |
 | More levels | B2, C1, C2, and more parts of every topic | A level is a field of a part |
 | Placement test | Finds the level to start from | The roadmap already opens at a chosen level |
@@ -513,7 +513,7 @@ comes right after sign-up.
 | --- | --- |
 | Sign-up | Name, email, password. The language of explanations can be chosen here, because nothing is known about the user yet |
 | Sign-in | Email and password. A wrong email and a wrong password give the same message |
-| Profile | Name, picture or first letter, level and goal, what has been learned |
+| Profile | Name, first letter, level and goal, what has been learned |
 | Settings | Language of explanations, language of buttons, motion (as the system, on, off), password, delete the account |
 
 **The header.** An icon and the name of the user take the place of the language select. They open a
@@ -522,7 +522,7 @@ decided with the user when this step starts.
 
 Two steps, each with its own pull requests:
 
-1. **Email and password with JWT.**
+1. **Email and password with JWT.** Done.
    - The access token lives for 15 minutes. The refresh token lives for 30 days, is replaced each time
      it is used, and only its hash is stored. Using an old one closes that session.
    - Both are in `HttpOnly`, `Secure`, `SameSite=Lax` cookies: a script on the page cannot read them.
@@ -535,8 +535,9 @@ Two steps, each with its own pull requests:
 
 | Table | Key fields | Purpose |
 | --- | --- | --- |
-| `users` | + email (unique, ignoring case), password_hash (empty for Google only), created_at | The account |
-| `refresh_tokens` | id, user_id, token_hash, expires_at, revoked_at, created_at | Open sessions |
+| `users` | + email (unique, kept in lower case), password_hash (empty for Google only), created_at | The account |
+| `refresh_tokens` | token_hash, session_id, user_id, expires_at, used_at | Open sessions. Tokens of one session share `session_id` |
+| `failed_sign_ins` | email, created_at | Five failures in 15 minutes stop attempts for that email |
 | `oauth_accounts` | provider, subject, user_id | Step 2 |
 
 - `get_user` in `backend/app/api/deps.py` is the only code that has to learn who the user is.
@@ -559,6 +560,6 @@ Two steps, each with its own pull requests:
 7. The mock test: it needs the verbs. Done.
 8. A0. Done. The screen that compares all cases of one word. Done. Stories. Done.
 9. Phone, desktop and motion polish, full run-through, fixes.
-10. After the MVP, before everything else in section 10: accounts.
+10. Accounts with email and password. Done. Google comes later.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.

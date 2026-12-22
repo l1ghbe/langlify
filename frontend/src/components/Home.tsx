@@ -90,7 +90,7 @@ interface StartProps {
 }
 
 /** A level says where the user is, an exam says where they are going. */
-function StartQuestion({ home, isFirst, onStart }: StartProps) {
+export function StartQuestion({ home, isFirst, onStart }: StartProps) {
   const { t } = useI18n();
   return (
     <section className="start" aria-labelledby="start-title">

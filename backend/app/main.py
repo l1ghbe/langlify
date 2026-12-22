@@ -9,6 +9,8 @@ from fastapi.staticfiles import StaticFiles
 from starlette.exceptions import HTTPException
 from starlette.types import Scope
 
+from app.api.auth import is_from_another_site
+from app.api.auth import router as auth_router
 from app.api.routes import router
 from app.config import get_settings
 from app.services.practice import NotFoundError
@@ -47,6 +49,8 @@ def create_app() -> FastAPI:
     async def add_security_headers(
         request: Request, call_next: Callable[[Request], Awaitable[Response]]
     ) -> Response:
+        if is_from_another_site(request):
+            return JSONResponse({"detail": "Another site"}, status_code=403)
         response = await call_next(request)
         response.headers.update(SECURITY_HEADERS)
         return response
@@ -55,6 +59,7 @@ def create_app() -> FastAPI:
     def not_found(_request: Request, _error: NotFoundError) -> JSONResponse:
         return JSONResponse({"detail": "Not found"}, status_code=404)
 
+    app.include_router(auth_router)
     app.include_router(router)
     if settings.static_dir.is_dir():
         app.mount("/", InterfaceFiles(directory=settings.static_dir, html=True))

@@ -1,6 +1,16 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { useEffect, useMemo, useRef, useState } from "react";
-import { api, type ExamGoal, type HomeData, type Me, type Start } from "./api/client";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  api,
+  type ExamGoal,
+  type HomeData,
+  type Me,
+  type MeChanges,
+  SIGNED_OUT,
+  type Start,
+} from "./api/client";
+import { AccountMenu } from "./components/AccountMenu";
+import { AuthScreen } from "./components/AuthScreen";
 import { ComparisonScreen } from "./components/ComparisonScreen";
 import { ExamPractice } from "./components/ExamPractice";
 import { ExamScreen } from "./components/ExamScreen";
@@ -8,20 +18,18 @@ import { ExamTest } from "./components/ExamTest";
 import { Home } from "./components/Home";
 import { Notice } from "./components/Notice";
 import { Practice } from "./components/Practice";
-import { Select, type SelectOption } from "./components/Select";
+import { ProfileScreen } from "./components/ProfileScreen";
 import { SectionScreen, TopicScreen } from "./components/SectionScreen";
+import { Select } from "./components/Select";
+import { SettingsScreen } from "./components/SettingsScreen";
 import { HomeSkeleton, Skeleton } from "./components/Skeleton";
 import { Stories, StoryScreen } from "./components/Stories";
 import { Tabs } from "./components/Tabs";
 import { createTranslator, I18nContext, type Language, useI18n } from "./i18n";
+import { guessLanguage, LANGUAGES } from "./languages";
 import { findScreen, type Screen, storiesPath } from "./map";
-import { codePath, HOME, Link, usePath } from "./router";
+import { codePath, HOME, Link, navigate, usePath } from "./router";
 import { TargetLanguageContext } from "./targetLanguage";
-
-const LANGUAGES: SelectOption<Language>[] = [
-  { value: "ru", name: "Русский", lang: "ru" },
-  { value: "en", name: "English", lang: "en" },
-];
 
 interface ContentProps {
   home: HomeData;
@@ -29,9 +37,11 @@ interface ContentProps {
   me: Me;
   onStart: (start: Start) => void;
   onGoal: (goal: ExamGoal) => void;
+  onChange: (changes: MeChanges) => Promise<unknown>;
+  onDeleted: () => void;
 }
 
-function Content({ home, screen, me, onStart, onGoal }: ContentProps) {
+function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: ContentProps) {
   const { t } = useI18n();
   switch (screen.kind) {
     case "home":
@@ -56,6 +66,10 @@ function Content({ home, screen, me, onStart, onGoal }: ContentProps) {
       return <Practice key="today" skillCode={null} />;
     case "part":
       return <Practice key={screen.part.code} skillCode={screen.part.code} />;
+    case "profile":
+      return <ProfileScreen me={me} home={home} onStart={onStart} />;
+    case "settings":
+      return <SettingsScreen me={me} onChange={onChange} onDeleted={onDeleted} />;
     case "unknown":
       return (
         <Notice text={t("notFound")}>
@@ -89,14 +103,15 @@ function useDirection(index: number) {
   return last.direction;
 }
 
-export function App() {
+/** Everything after signing in. */
+function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
   const queryClient = useQueryClient();
   const path = usePath();
-  const me = useQuery({ queryKey: ["me"], queryFn: api.me });
-  const setLanguage = useMutation({
-    mutationFn: api.setLanguage,
+  const change = useMutation({
+    mutationFn: api.setMe,
     onSuccess: (updated) => queryClient.setQueryData(["me"], updated),
   });
+  const signOut = useMutation({ mutationFn: api.signOut, onSuccess: onSignedOut });
   const setStart = useMutation({
     mutationFn: api.setStart,
     onSuccess: (updated) => {
@@ -109,25 +124,18 @@ export function App() {
     mutationFn: api.setGoal,
     onSuccess: (updated) => queryClient.setQueryData(["me"], updated),
   });
-  const language = me.data?.ui_language ?? "ru";
-  const i18n = useMemo(() => createTranslator(language), [language]);
-  const { t } = i18n;
+  const { t } = useI18n();
   const home = useQuery({
-    queryKey: ["home", language],
+    queryKey: ["home", me.base_language, me.ui_language],
     queryFn: api.home,
     placeholderData: keepPreviousData,
   });
-  const failed = [me, home].filter((query) => query.isError);
 
-  useEffect(() => {
-    document.documentElement.lang = language;
-  }, [language]);
-
-  const productName = me.data?.product_name;
+  const productName = me.product_name;
   const screen: Screen = home.data ? findScreen(home.data, path) : { kind: "unknown" };
   const screenName =
-    screen.kind === "today"
-      ? t("today")
+    screen.kind === "today" || screen.kind === "profile" || screen.kind === "settings"
+      ? t(screen.kind)
       : "section" in screen
         ? screen.section.title
         : "exam" in screen
@@ -140,7 +148,7 @@ export function App() {
                 ? screen.story.title
                 : null;
   useEffect(() => {
-    if (productName) document.title = screenName ? `${screenName} · ${productName}` : productName;
+    document.title = screenName ? `${screenName} · ${productName}` : productName;
   }, [productName, screenName]);
 
   const tabs = home.data
@@ -153,7 +161,7 @@ export function App() {
     : [];
   const tab = home.data ? openTab(home.data, screen) : null;
   // The first question has the screen to itself, and so has practice.
-  const isFirstVisit = me.data?.level === null && screen.kind === "home";
+  const isFirstVisit = me.level === null && screen.kind === "home";
   const hasTabs = tab !== null && !isFirstVisit;
   const direction = useDirection(tabs.findIndex((item) => item.href === tab));
 
@@ -170,46 +178,136 @@ export function App() {
   }, [path, hasTabs, queryClient]);
 
   return (
+    <TargetLanguageContext value={home.data?.language}>
+      <div className="page">
+        <header>
+          <Link className="brand" href={HOME}>
+            {productName}
+          </Link>
+          <AccountMenu name={me.name} onSignOut={() => signOut.mutate()} />
+        </header>
+        {signOut.isError && (
+          <p className="form-error" role="alert">
+            {t("signOutFailed")}
+          </p>
+        )}
+        {hasTabs && <Tabs tabs={tabs} current={tab} />}
+        <main ref={main} tabIndex={-1} data-from={direction}>
+          {home.isError ? (
+            <Notice
+              text={t("loadFailed")}
+              action={t("retry")}
+              onAction={() => void home.refetch()}
+            />
+          ) : home.data ? (
+            <Content
+              home={home.data}
+              screen={screen}
+              me={me}
+              onStart={(start) => setStart.mutate(start)}
+              onGoal={(goal) => setGoal.mutate(goal)}
+              onChange={change.mutateAsync}
+              onDeleted={onSignedOut}
+            />
+          ) : path === HOME ? (
+            <HomeSkeleton />
+          ) : (
+            <Skeleton />
+          )}
+        </main>
+      </div>
+    </TargetLanguageContext>
+  );
+}
+
+interface SignedOutProps {
+  language: Language;
+  onLanguage: (language: Language) => void;
+  onSignedIn: (me: Me) => void;
+}
+
+function SignedOut({ language, onLanguage, onSignedIn }: SignedOutProps) {
+  const { t } = useI18n();
+  const app = useQuery({ queryKey: ["app"], queryFn: api.app });
+  const productName = app.data?.product_name;
+  useEffect(() => {
+    if (productName) document.title = productName;
+  }, [productName]);
+  return (
+    <div className="page">
+      <header>
+        <span className="brand">{productName}</span>
+        <Select
+          label={t("languageLabel")}
+          value={language}
+          options={LANGUAGES}
+          onChange={onLanguage}
+        />
+      </header>
+      <main>
+        <AuthScreen onSignedIn={onSignedIn} />
+      </main>
+    </div>
+  );
+}
+
+export function App() {
+  const queryClient = useQueryClient();
+  const me = useQuery({ queryKey: ["me"], queryFn: api.me });
+  // Chosen or guessed before the account tells it.
+  const [guess, setGuess] = useState(guessLanguage);
+  const language = me.data?.ui_language ?? guess;
+  const i18n = useMemo(() => createTranslator(language), [language]);
+
+  useEffect(() => {
+    document.documentElement.lang = language;
+  }, [language]);
+
+  /** Nothing of one user may stay on the screen of the next one. */
+  const setUser = useCallback(
+    (user: Me | null) => {
+      queryClient.removeQueries({ predicate: (query) => query.queryKey[0] !== "me" });
+      queryClient.setQueryData(["me"], user);
+    },
+    [queryClient],
+  );
+
+  useEffect(() => {
+    const onSignedOut = () => setUser(null);
+    window.addEventListener(SIGNED_OUT, onSignedOut);
+    return () => window.removeEventListener(SIGNED_OUT, onSignedOut);
+  }, [setUser]);
+
+  return (
     <I18nContext value={i18n}>
-      <TargetLanguageContext value={home.data?.language}>
+      {me.data ? (
+        <SignedIn
+          key={me.data.email}
+          me={me.data}
+          onSignedOut={() => {
+            setGuess(language);
+            navigate(HOME);
+            setUser(null);
+          }}
+        />
+      ) : me.data === null ? (
+        <SignedOut language={language} onLanguage={setGuess} onSignedIn={setUser} />
+      ) : (
         <div className="page">
-          <header>
-            <Link className="brand" href={HOME}>
-              {productName}
-            </Link>
-            {me.data && (
-              <Select
-                label={t("languageLabel")}
-                value={me.data.base_language}
-                options={LANGUAGES}
-                onChange={(code) => setLanguage.mutate(code)}
-              />
-            )}
-          </header>
-          {hasTabs && <Tabs tabs={tabs} current={tab} />}
-          <main ref={main} tabIndex={-1} data-from={direction}>
-            {failed.length > 0 ? (
+          <header />
+          <main>
+            {me.isError ? (
               <Notice
-                text={t("loadFailed")}
-                action={t("retry")}
-                onAction={() => failed.forEach((query) => query.refetch())}
+                text={i18n.t("loadFailed")}
+                action={i18n.t("retry")}
+                onAction={() => void me.refetch()}
               />
-            ) : me.data && home.data ? (
-              <Content
-                home={home.data}
-                screen={screen}
-                me={me.data}
-                onStart={(start) => setStart.mutate(start)}
-                onGoal={(goal) => setGoal.mutate(goal)}
-              />
-            ) : path === HOME ? (
-              <HomeSkeleton />
             ) : (
-              <Skeleton />
+              <HomeSkeleton />
             )}
           </main>
         </div>
-      </TargetLanguageContext>
+      )}
     </I18nContext>
   );
 }

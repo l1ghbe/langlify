@@ -2,9 +2,9 @@
 
 from collections.abc import Mapping
 from datetime import date, datetime
-from typing import Annotated, Literal, Self
+from typing import Annotated, Literal, Self, cast
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StringConstraints
 
 from app.content import (
     BaseLanguage,
@@ -22,10 +22,49 @@ from app.content import (
     StoryLine,
     WordPage,
 )
+from app.db.models import User
 from app.domain.answers import Verdict
 from app.services.mock_exam import PartState, TestProgress
 from app.services.practice import PageKind, State
 from app.services.stories import ReadStory
+
+
+class AppOut(BaseModel):
+    product_name: str
+
+
+Name = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=60)]
+# Whether the address exists only a letter can tell, so just the shape is checked.
+Email = Annotated[
+    str,
+    StringConstraints(
+        strip_whitespace=True, to_lower=True, max_length=254, pattern=r"^[^@\s]+@[^@\s]+\.[^@\s]+$"
+    ),
+]
+# Length helps more than rules about signs. The upper limit keeps hashing cheap.
+NewPassword = Annotated[str, Field(min_length=8, max_length=128)]
+OldPassword = Annotated[str, Field(max_length=128)]
+
+
+class SignUpIn(BaseModel):
+    name: Name
+    email: Email
+    password: NewPassword
+    base_language: BaseLanguage
+
+
+class SignInIn(BaseModel):
+    email: Email
+    password: OldPassword
+
+
+class PasswordIn(BaseModel):
+    current: OldPassword
+    new: NewPassword
+
+
+class DeleteIn(BaseModel):
+    password: OldPassword
 
 
 class MeOut(BaseModel):
@@ -36,9 +75,27 @@ class MeOut(BaseModel):
     level: str | None
     exam: str | None
     exam_date: date | None
+    name: str
+    email: str | None
+    created_at: datetime
+
+    @classmethod
+    def of(cls, user: User, product_name: str) -> Self:
+        return cls(
+            product_name=product_name,
+            base_language=cast(BaseLanguage, user.base_language),
+            ui_language=cast(BaseLanguage, user.ui_language or user.base_language),
+            level=user.level,
+            exam=user.exam,
+            exam_date=user.exam_date,
+            name=user.display_name,
+            email=user.email,
+            created_at=user.created_at,
+        )
 
 
 class MeUpdate(BaseModel):
+    name: Name | None = None
     base_language: BaseLanguage | None = None
     ui_language: BaseLanguage | None = None
     level: str | None = None

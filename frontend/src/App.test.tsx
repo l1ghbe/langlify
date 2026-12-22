@@ -70,6 +70,9 @@ const me = {
   level: "A1",
   exam: null as string | null,
   exam_date: null as string | null,
+  name: "Аня",
+  email: "anna@example.com",
+  created_at: "2026-12-22T10:00:00Z",
 };
 
 beforeEach(() => {

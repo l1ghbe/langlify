@@ -1,0 +1,212 @@
+import { useMutation } from "@tanstack/react-query";
+import { type FormEvent, useState } from "react";
+import { explain, MIN_PASSWORD } from "../account";
+import { api, type Me, type MeChanges } from "../api/client";
+import { useI18n } from "../i18n";
+import { LANGUAGES } from "../languages";
+import { Field } from "./Field";
+import { Select } from "./Select";
+
+interface Props {
+  me: Me;
+  onChange: (changes: MeChanges) => Promise<unknown>;
+  onDeleted: () => void;
+}
+
+function NameForm({ me, onChange }: Pick<Props, "me" | "onChange">) {
+  const { t } = useI18n();
+  const [name, setName] = useState(me.name);
+  const save = useMutation({ mutationFn: onChange });
+  const isEmpty = !name.trim();
+  const submit = (event: FormEvent) => {
+    event.preventDefault();
+    if (!isEmpty && !save.isPending) save.mutate({ name: name.trim() });
+  };
+  return (
+    <form className="form" noValidate onSubmit={submit}>
+      <Field
+        label={t("name")}
+        name="name"
+        autoComplete="name"
+        maxLength={60}
+        value={name}
+        error={isEmpty ? t("nameNeeded") : save.isError ? explain(save.error, t) : null}
+        onChange={(value) => {
+          setName(value);
+          save.reset();
+        }}
+      />
+      <button type="submit" className="secondary">
+        {t("save")}
+      </button>
+      <p role="status">{save.isSuccess && t("saved")}</p>
+    </form>
+  );
+}
+
+function PasswordForm({ email }: { email: string }) {
+  const { t } = useI18n();
+  const [current, setCurrent] = useState("");
+  const [next, setNext] = useState("");
+  const [isChecked, setIsChecked] = useState(false);
+  const change = useMutation({
+    mutationFn: () => api.changePassword(current, next),
+    onSuccess: () => {
+      setCurrent("");
+      setNext("");
+      setIsChecked(false);
+    },
+  });
+  const isShort = next.length < MIN_PASSWORD;
+  const submit = (event: FormEvent) => {
+    event.preventDefault();
+    setIsChecked(true);
+    if (current && !isShort && !change.isPending) change.mutate();
+  };
+  const edit = (set: (value: string) => void) => (value: string) => {
+    set(value);
+    change.reset();
+  };
+  return (
+    <form className="form" noValidate onSubmit={submit}>
+      {/* Tells a password manager whose password this is. */}
+      <input type="hidden" name="username" autoComplete="username" value={email} />
+      <Field
+        label={t("passwordNow")}
+        name="current"
+        type="password"
+        autoComplete="current-password"
+        maxLength={128}
+        value={current}
+        error={
+          change.isError
+            ? explain(change.error, t)
+            : isChecked && !current
+              ? t("passwordNeeded")
+              : null
+        }
+        onChange={edit(setCurrent)}
+      />
+      <Field
+        label={t("passwordNew")}
+        name="new"
+        type="password"
+        autoComplete="new-password"
+        maxLength={128}
+        value={next}
+        hint={t("passwordHint", { count: MIN_PASSWORD })}
+        error={isChecked && isShort ? t("passwordShort", { count: MIN_PASSWORD }) : null}
+        onChange={edit(setNext)}
+      />
+      <button type="submit" className="secondary">
+        {t("changePassword")}
+      </button>
+      <p role="status">{change.isSuccess && t("passwordChanged")}</p>
+    </form>
+  );
+}
+
+function DeleteForm({ onDeleted }: Pick<Props, "onDeleted">) {
+  const { t } = useI18n();
+  const [isOpen, setIsOpen] = useState(false);
+  const [password, setPassword] = useState("");
+  const remove = useMutation({ mutationFn: api.deleteAccount, onSuccess: onDeleted });
+  if (!isOpen)
+    return (
+      <button type="button" className="quiet" onClick={() => setIsOpen(true)}>
+        {t("deleteAccount")}
+      </button>
+    );
+  const submit = (event: FormEvent) => {
+    event.preventDefault();
+    if (password && !remove.isPending) remove.mutate(password);
+  };
+  return (
+    <form className="form" noValidate onSubmit={submit}>
+      <p>{t("deleteAbout")}</p>
+      <Field
+        label={t("password")}
+        name="password"
+        type="password"
+        autoComplete="current-password"
+        autoFocus
+        maxLength={128}
+        value={password}
+        error={remove.isError ? explain(remove.error, t) : null}
+        onChange={(value) => {
+          setPassword(value);
+          remove.reset();
+        }}
+      />
+      <div className="form-actions">
+        <button type="button" className="primary" onClick={() => setIsOpen(false)}>
+          {t("keepAccount")}
+        </button>
+        <button type="submit" className="secondary" disabled={!password}>
+          {t("deleteForever")}
+        </button>
+      </div>
+    </form>
+  );
+}
+
+export function SettingsScreen({ me, onChange, onDeleted }: Props) {
+  const { t } = useI18n();
+  const isSame = me.ui_language === me.base_language;
+  const set = useMutation({ mutationFn: onChange });
+  return (
+    <div className="account-page">
+      <h1 className="screen-title">{t("settings")}</h1>
+
+      <section aria-labelledby="settings-languages">
+        <h2 id="settings-languages">{t("languages")}</h2>
+        <div className="setting">
+          <div>
+            <h3>{t("languageLabel")}</h3>
+            <p>{t("languageAbout")}</p>
+          </div>
+          <Select
+            label={t("languageLabel")}
+            value={me.base_language}
+            options={LANGUAGES}
+            // The buttons follow, unless another language was chosen for them.
+            onChange={(code) =>
+              set.mutate({ base_language: code, ...(isSame ? { ui_language: null } : {}) })
+            }
+          />
+        </div>
+        <div className="setting">
+          <div>
+            <h3>{t("uiLanguageLabel")}</h3>
+            <p>{t("uiLanguageAbout")}</p>
+          </div>
+          <Select
+            label={t("uiLanguageLabel")}
+            value={me.ui_language}
+            options={LANGUAGES}
+            onChange={(code) => set.mutate({ ui_language: code === me.base_language ? null : code })}
+          />
+        </div>
+        <p className="form-error" role="alert">
+          {set.isError && explain(set.error, t)}
+        </p>
+      </section>
+
+      <section aria-labelledby="settings-name">
+        <h2 id="settings-name">{t("howToCall")}</h2>
+        <NameForm me={me} onChange={onChange} />
+      </section>
+
+      <section aria-labelledby="settings-password">
+        <h2 id="settings-password">{t("password")}</h2>
+        <p>{t("passwordAbout")}</p>
+        <PasswordForm email={me.email ?? ""} />
+      </section>
+
+      <section aria-labelledby="settings-delete">
+        <h2 id="settings-delete">{t("deleteTitle")}</h2>
+        <DeleteForm onDeleted={onDeleted} />
+      </section>
+    </div>
+  );
+}

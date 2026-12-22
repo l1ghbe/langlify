@@ -1,7 +1,6 @@
 """HTTP routes: translate requests into use cases, and results into JSON."""
 
 from datetime import datetime
-from typing import cast
 
 from fastapi import APIRouter, HTTPException
 from sqlalchemy import text
@@ -72,20 +71,9 @@ def health(session: SessionDep) -> dict[str, str]:
     return {"status": "ok"}
 
 
-def _me(user: User, product_name: str) -> MeOut:
-    return MeOut(
-        product_name=product_name,
-        base_language=cast(BaseLanguage, user.base_language),
-        ui_language=cast(BaseLanguage, user.ui_language or user.base_language),
-        level=user.level,
-        exam=user.exam,
-        exam_date=user.exam_date,
-    )
-
-
 @router.get("/me")
 def read_me(user: UserDep, settings: SettingsDep) -> MeOut:
-    return _me(user, settings.product_name)
+    return MeOut.of(user, settings.product_name)
 
 
 @router.patch("/me")
@@ -104,13 +92,15 @@ def update_me(
             set_goal(session, user, exam, day)
         except WrongGoalError as error:
             raise HTTPException(status_code=422, detail=str(error)) from error
+    if changes.name is not None:
+        user.display_name = changes.name
     if changes.base_language is not None:
         user.base_language = changes.base_language
     if "ui_language" in sent:
         user.ui_language = changes.ui_language
     if changes.level is not None:
         user.level = changes.level
-    return _me(user, settings.product_name)
+    return MeOut.of(user, settings.product_name)
 
 
 @router.get("/home")
