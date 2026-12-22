@@ -1,6 +1,6 @@
-# Language App: MVP specification
+# Wordlify: MVP specification
 
-Status: draft 2. The product has no final name yet.
+Status: draft 2. "Wordlify" is a working name.
 
 ## 1. Goal
 
