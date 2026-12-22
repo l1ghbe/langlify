@@ -1,6 +1,7 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { api, type HomeData, type Me, type Start } from "./api/client";
+import { api, type ExamGoal, type HomeData, type Me, type Start } from "./api/client";
+import { ExamScreen } from "./components/ExamScreen";
 import { Home } from "./components/Home";
 import { Notice } from "./components/Notice";
 import { Practice } from "./components/Practice";
@@ -23,15 +24,18 @@ interface ContentProps {
   screen: Screen;
   me: Me;
   onStart: (start: Start) => void;
+  onGoal: (goal: ExamGoal) => void;
 }
 
-function Content({ home, screen, me, onStart }: ContentProps) {
+function Content({ home, screen, me, onStart, onGoal }: ContentProps) {
   const { t } = useI18n();
   switch (screen.kind) {
     case "home":
-      return <Home home={home} level={me.level} exam={me.exam} onStart={onStart} />;
+      return <Home home={home} me={me} onStart={onStart} />;
     case "section":
       return <SectionScreen section={screen.section} />;
+    case "exam":
+      return <ExamScreen exam={screen.exam} home={home} me={me} onGoal={onGoal} />;
     case "topic":
       return <TopicScreen topic={screen.topic} />;
     case "today":
@@ -53,6 +57,7 @@ function Content({ home, screen, me, onStart }: ContentProps) {
 function openTab(home: HomeData, screen: Screen): string | null {
   if (screen.kind === "home") return HOME;
   if (screen.kind === "section") return codePath(screen.section.code);
+  if (screen.kind === "exam") return codePath(screen.exam.code);
   if (screen.kind !== "topic") return null;
   const section = home.sections.find((item) => item.topics.includes(screen.topic));
   return section ? codePath(section.code) : null;
@@ -84,6 +89,10 @@ export function App() {
       return queryClient.invalidateQueries({ queryKey: ["home"] });
     },
   });
+  const setGoal = useMutation({
+    mutationFn: api.setGoal,
+    onSuccess: (updated) => queryClient.setQueryData(["me"], updated),
+  });
   const language = me.data?.ui_language ?? "ru";
   const i18n = useMemo(() => createTranslator(language), [language]);
   const { t } = i18n;
@@ -105,9 +114,11 @@ export function App() {
       ? t("today")
       : screen.kind === "section"
         ? screen.section.title
-        : "topic" in screen
-          ? screen.topic.name
-          : null;
+        : screen.kind === "exam"
+          ? screen.exam.title
+          : "topic" in screen
+            ? screen.topic.name
+            : null;
   useEffect(() => {
     if (productName) document.title = screenName ? `${screenName} · ${productName}` : productName;
   }, [productName, screenName]);
@@ -115,7 +126,10 @@ export function App() {
   const tabs = home.data
     ? [
         { href: HOME, title: t("myWay") },
-        ...home.data.sections.map(({ code, title }) => ({ href: codePath(code), title })),
+        ...[...home.data.sections, ...home.data.exams].map(({ code, title }) => ({
+          href: codePath(code),
+          title,
+        })),
       ]
     : [];
   const tab = home.data ? openTab(home.data, screen) : null;
@@ -167,6 +181,7 @@ export function App() {
                 screen={screen}
                 me={me.data}
                 onStart={(start) => setStart.mutate(start)}
+                onGoal={(goal) => setGoal.mutate(goal)}
               />
             ) : path === HOME ? (
               <HomeSkeleton />
