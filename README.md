@@ -1,12 +1,38 @@
-# Wordlify
+![Langlify. Learn a language one ending at a time. Polish first, explained for Russian and English speakers.](docs/images/banner.png)
 
-A web app for learning languages, starting with Polish. It explains grammar with one simple idea
-at a time and brings your own mistakes back until they stick. Explanations are written separately
-for Russian and English speakers, not translated.
+[![CI](../../actions/workflows/ci.yaml/badge.svg)](../../actions/workflows/ci.yaml)
 
-> Work in progress. The home screen shows all planned topics. Those that are not written yet
-> say "soon".
-> The full plan is in [SPEC.md](SPEC.md).
+**Langlify is a web app for learning a language through its grammar, words and real phrases.**
+Polish is the first language. Each rule starts from one simple idea, every mistake is explained,
+and what you got wrong comes back until it sticks.
+
+Explanations are written separately for Russian and English speakers, not translated: a Russian
+speaker already knows what a case is, an English speaker does not.
+
+## How it feels
+
+Choose an ending and it flies into the word. Then you see why it is right.
+
+<p align="center">
+  <img src="docs/images/ending.gif" width="560" alt="The phrase “Poproszę kaw…” with three endings to choose from. The ending “ę” is chosen, flies into the word and an explanation appears." />
+</p>
+
+## What is inside
+
+| | |
+| --- | --- |
+| **Roadmap** | Levels A0, A1, A2 and B1. Say where you are and see what to learn next. Nothing is locked. |
+| **Cases** | All seven Polish cases: when you need each one, the endings, and where it is easy to slip. |
+| **Verbs** | Present, past and future, aspect, requests and “I would like”. |
+| **Words** | Greetings, drinks, food, family and colours. A theme grows with your level. |
+| **B1 exam** | Dates, parts and what to know for the state certificate, with practice in reading, listening, writing and speaking. |
+| **Today** | Mistakes from every topic in one place: they return after 1, 7 and 30 days. |
+
+So far there are 230 exercises, 16 rule pages, 84 words with examples, and 15 exam practice tasks.
+
+![The home screen: what to do today and the roadmap by level](docs/images/home.png)
+
+![Three screens on a phone: the past tense, shades of colour and the B1 exam](docs/images/phones.png)
 
 ## Run it
 
@@ -16,15 +42,13 @@ You need Docker.
 docker compose up --build
 ```
 
-Open <http://localhost:8000>. Your progress stays after a restart.
+Open <http://localhost:8000>. There is no sign-in yet, so only your own computer can open the app.
+Your progress stays after a restart.
 
-To see a mistake come back without waiting for a day:
-
-```sh
-DEV_CLOCK_OFFSET_DAYS=1 docker compose up
-```
-
-To delete all progress: `docker compose down --volumes`.
+| To | Run |
+| --- | --- |
+| See a mistake come back without waiting for a day | `DEV_CLOCK_OFFSET_DAYS=1 docker compose up` |
+| Delete all progress | `docker compose down --volumes` |
 
 ## How it is built
 
@@ -33,32 +57,35 @@ To delete all progress: `docker compose down --volumes`.
 | Backend | Python, FastAPI, SQLAlchemy, Alembic |
 | Database | PostgreSQL |
 | Frontend | React, TypeScript, TanStack Query |
+| Delivery | Docker, GitHub Actions, CodeQL, Dependabot, GHCR |
+
+**A language is a folder of content, not a copy of the code.** It describes its own sections,
+topics and levels, and is validated when it is loaded. A test adds an invented second language to
+make sure that the code does not depend on Polish.
 
 ```text
 backend/app/domain/     rules: checking answers, scheduling reviews
 backend/app/services/   use cases
 backend/app/api/        HTTP
 backend/app/db/         tables
-content/pl/             rules and exercises, validated when they are loaded
+content/pl/             rules, words, exercises and exam practice
 frontend/src/           interface
 docs/python/            notes about the backend (in Russian)
 docs/ci-cd.md           the pipeline, step by step (in Russian)
 ```
 
-## Work on it
+<details>
+<summary><b>Work on it without rebuilding the image</b></summary>
 
-```sh
-docker compose up db    # needs a published port, see below
-```
-
-The database port is not published by default. For local development, create
-`compose.override.yaml`:
+The database port is not published by default. Create `compose.override.yaml`:
 
 ```yaml
 services:
   db:
     ports: ["127.0.0.1:5432:5432"]
 ```
+
+Then run `docker compose up db`.
 
 Backend, from `backend/`:
 
@@ -72,11 +99,25 @@ uv run pytest
 
 Frontend, from `frontend/`: `npm ci`, then `npm run dev`.
 
-## Polish content
+</details>
 
-No native speaker has reviewed the exercises yet; each one is marked `human_reviewed: false`.
+## How the Polish is checked
+
 Every ending is looked up in the [Morfeusz](http://morfeusz.sgjp.pl/) dictionary, including the
-wrong ones, to make sure that they really are wrong.
+wrong ones, to make sure that they really are wrong. Rules are compared with grammar references.
+
+**No fluent speaker has reviewed the content yet.** Each exercise is marked
+`human_reviewed: false` until someone does. The exam practice is our own, not taken from official
+tests.
+
+## What is next
+
+- A mock B1 exam.
+- One word in all its cases on one screen.
+- Short interactive stories for beginners.
+- After the MVP: a profile and more languages, German first.
+
+The full plan is in [SPEC.md](SPEC.md).
 
 ## License
 

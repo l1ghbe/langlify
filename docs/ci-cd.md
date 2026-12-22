@@ -15,7 +15,7 @@ flowchart TD
     rules -->|"всё зелёное, обсуждения закрыты"| merge["Merge делает владелец"]
     merge --> again["Те же проверки на main"]
     again --> publish["publish: сборка образа"]
-    publish --> ghcr["ghcr.io/l1ghbe/wordlify:SHA"]
+    publish --> ghcr["ghcr.io/l1ghbe/langlify:SHA"]
     dependabot["Dependabot, по понедельникам"] --> branch
 ```
 
@@ -64,7 +64,7 @@ action взломают, наш pipeline продолжит брать пров�
 Настройки лежат в `.github/rulesets/main.json`, но GitHub этот файл сам не читает. Включить:
 
 ```sh
-gh api --method POST repos/l1ghbe/wordlify/rulesets --input .github/rulesets/main.json
+gh api --method POST repos/l1ghbe/langlify/rulesets --input .github/rulesets/main.json
 ```
 
 Изменить существующий: тот же запрос с `--method PUT` и `/rulesets/<id>` в адресе.
@@ -77,7 +77,7 @@ gh api --method POST repos/l1ghbe/wordlify/rulesets --input .github/rulesets/mai
 Образ собирается под `linux/amd64`. Mac на Apple Silicon запустит его через эмуляцию:
 
 ```sh
-docker pull --platform linux/amd64 ghcr.io/l1ghbe/wordlify:<полный SHA коммита>
+docker pull --platform linux/amd64 ghcr.io/l1ghbe/langlify:<полный SHA коммита>
 ```
 
 Новый пакет в GHCR обычно закрыт. Чтобы скачивать без входа, его нужно один раз сделать публичным
