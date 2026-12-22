@@ -184,7 +184,7 @@ def test_a_topic_has_parts_and_the_roadmap_has_the_same_ones(client: TestClient)
 
 def test_the_next_topic_follows_the_chosen_level(client: TestClient) -> None:
     assert client.get("/api/me").json()["level"] is None
-    assert client.get("/api/home").json()["next_topic"]["code"] == "pl.case.nominative"
+    assert client.get("/api/home").json()["next_topic"]["code"] == "pl.words.start"
 
     assert client.patch("/api/me", json={"level": "A2"}).json()["level"] == "A2"
     assert client.get("/api/home").json()["next_topic"]["code"] == "pl.case.dative"

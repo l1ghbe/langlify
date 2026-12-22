@@ -3,6 +3,7 @@
 Run from backend/: uv run --group content python -m scripts.check_forms
 """
 
+import re
 import sys
 
 import morfeusz2
@@ -13,6 +14,8 @@ from app.content import Course, RulePage, SkillFile, WordPage, marked_words, rea
 CASE_TAGS = {
     "pl.case.nominative": "nom",
     "pl.case.genitive": "gen",
+    "pl.case.genitive.a2": "gen",
+    "pl.case.genitive.b1": "gen",
     "pl.case.dative": "dat",
     "pl.case.accusative": "acc",
     "pl.case.instrumental": "inst",
@@ -50,7 +53,7 @@ def cases_of(word: str, number: str, kinds: tuple[str, ...] = ("subst",)) -> dic
 
 def check_exercises(file: SkillFile, case: str) -> None:
     for exercise in file.exercises:
-        stem = exercise.before.split()[-1]
+        stem = exercise.before.split()[-1] if exercise.kind == "ending" else ""
         for ending in exercise.options:
             word = stem + ending
             forms = {number: set().union(*cases_of(word, number).values()) for number in NUMBERS}
@@ -190,7 +193,22 @@ def readings(word: str) -> set[str]:
     return found
 
 
+# Greetings and spelling: the dictionary only has to know the words.
+PHRASES = "pl.words.start"
+
+
+def check_known(name: str, text: str) -> None:
+    text = re.sub(r"[\[\]]", "", text)
+    ok = all(tag != "ign" for _, _, (_, _, tag, _, _) in dictionary.analyse(text))
+    report(ok, name, text)
+
+
 def check_words(page: WordPage) -> None:
+    if page.skill == PHRASES:
+        for item in page.words:
+            check_known(page.name, item.word)
+            check_known(page.name, item.example.text)
+        return
     for item in page.words:
         if item.forms:
             for form, gender in zip(item.forms, ("m1", "f", "n"), strict=True):
@@ -211,6 +229,13 @@ def check_words(page: WordPage) -> None:
 def check_word_exercises(file: SkillFile) -> None:
     """All options must fit the phrase, so that only the meaning decides."""
     for exercise in file.exercises:
+        if file.skill == PHRASES:
+            # A wrong ending is a wrong spelling here, so only the right one is a word.
+            check_known(exercise.id, exercise.solution)
+            if exercise.kind == "word":
+                for option in exercise.options:
+                    check_known(exercise.id, option)
+            continue
         common = set.intersection(*(readings(word) for word in exercise.options))
         report(bool(common), exercise.id, *exercise.options, sorted(common)[:4])
 

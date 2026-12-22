@@ -1,0 +1,271 @@
+{
+  "skill": "pl.case.genitive.b1",
+  "name": "dopełniacz",
+  "title": {
+    "ru": "Слова с трудными формами",
+    "en": "Words with difficult forms"
+  },
+  "idea": {
+    "text": {
+      "ru": "Когда нужен этот падеж, уже понятно. Здесь слова, у которых меняется не только конец.",
+      "en": "You already know when to use this case. These words change more than the ending."
+    },
+    "example": {
+      "text": "Do końca [tygodnia].",
+      "translation": {
+        "ru": "До конца недели.",
+        "en": "Until the end of the week."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Время: неделя, день, месяц.",
+        "en": "Time: a week, a day, a month."
+      },
+      "example": {
+        "text": "Kilka [miesięcy].",
+        "translation": {
+          "ru": "Несколько месяцев.",
+          "en": "A few months."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Люди и семья.",
+        "en": "People and family."
+      },
+      "example": {
+        "text": "List od [ojca].",
+        "translation": {
+          "ru": "Письмо от отца.",
+          "en": "A letter from my father."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Тело: рука, глаза.",
+        "en": "The body: a hand, eyes."
+      },
+      "example": {
+        "text": "Kolor [oczu].",
+        "translation": {
+          "ru": "Цвет глаз.",
+          "en": "The colour of someone’s eyes."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Слова на -ę и на -um.",
+        "en": "Words that end in -ę and in -um."
+      },
+      "example": {
+        "text": "Nie znam jego [imienia].",
+        "translation": {
+          "ru": "Я не знаю его имени.",
+          "en": "I do not know his first name."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "endings": {
+    "singular": [
+      {
+        "who": {
+          "ru": "Неделя",
+          "en": "A week"
+        },
+        "base": "tydzień",
+        "form": "[tygodnia]",
+        "note": {
+          "ru": "Так же: dzień, dnia (день).",
+          "en": "The same idea: dzień, dnia (a day)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Слова на -mię",
+          "en": "Words in -mię"
+        },
+        "base": "imię",
+        "form": "imi[enia]",
+        "note": {
+          "ru": "Как в русском «имя, имени».",
+          "en": "The end grows: -enia."
+        }
+      },
+      {
+        "who": {
+          "ru": "Животные и дети на -ę",
+          "en": "Animals and babies in -ę"
+        },
+        "base": "zwierzę",
+        "form": "zwierz[ęcia]",
+        "note": {
+          "ru": "Слово становится длиннее: добавляется -cia.",
+          "en": "The end grows: -ęcia."
+        }
+      },
+      {
+        "who": {
+          "ru": "Исчезает e",
+          "en": "The e drops out"
+        },
+        "base": "ojciec",
+        "form": "oj[ca]",
+        "note": {
+          "ru": "Как «отец, отца». Так же: pies, psa (собака).",
+          "en": "The same: pies, psa (a dog)."
+        }
+      },
+      {
+        "who": {
+          "ru": "Слова на -um",
+          "en": "Words in -um"
+        },
+        "base": "muzeum",
+        "form": "muzeum[]",
+        "note": {
+          "ru": "В единственном числе не меняются совсем.",
+          "en": "They never change in the singular."
+        }
+      }
+    ],
+    "plural": [
+      {
+        "who": {
+          "ru": "Люди",
+          "en": "People"
+        },
+        "base": "ludzie",
+        "form": "ludz[i]",
+        "note": {
+          "ru": "Один человек: człowiek, а «нет человека»: człowieka.",
+          "en": "One person is człowiek, and its form is człowieka."
+        }
+      },
+      {
+        "who": {
+          "ru": "Братья",
+          "en": "Brothers"
+        },
+        "base": "bracia",
+        "form": "brac[i]",
+        "note": {
+          "ru": "У слова «друзья» иначе: przyjaciele, przyjaciół.",
+          "en": "Friends are different: przyjaciele, przyjaciół."
+        }
+      },
+      {
+        "who": {
+          "ru": "Глаза и руки",
+          "en": "Eyes and hands"
+        },
+        "base": "oczy",
+        "form": "ocz[u]",
+        "note": {
+          "ru": "Руки: ręce, rąk.",
+          "en": "Hands: ręce, rąk."
+        }
+      },
+      {
+        "who": {
+          "ru": "Месяцы",
+          "en": "Months"
+        },
+        "base": "miesiące",
+        "form": "miesi[ęcy]",
+        "note": {
+          "ru": "Внутри ą меняется на ę, как в pieniędzy.",
+          "en": "The ą inside becomes ę, as in pieniędzy."
+        }
+      },
+      {
+        "who": {
+          "ru": "Животные",
+          "en": "Animals"
+        },
+        "base": "zwierzęta",
+        "form": "zwierz[ąt]",
+        "note": {
+          "ru": "Имена: imiona, imion.",
+          "en": "First names: imiona, imion."
+        }
+      },
+      {
+        "who": {
+          "ru": "Музеи",
+          "en": "Museums"
+        },
+        "base": "muzea",
+        "form": "muze[ów]",
+        "note": {
+          "ru": "Так же: centra, centrów (центры).",
+          "en": "The same: centra, centrów (centres)."
+        }
+      }
+    ]
+  },
+  "traps": [
+    {
+      "text": {
+        "ru": "Год и годы: rok, но lata. После пяти говорят lat, как «пять лет».",
+        "en": "One year is rok, two years are dwa lata, and from five up it is lat."
+      },
+      "example": {
+        "text": "Mam trzydzieści [lat].",
+        "translation": {
+          "ru": "Мне тридцать лет.",
+          "en": "I am thirty years old."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Слова на -um в единственном числе не меняются, даже после «нет».",
+        "en": "Do not add anything to a word in -um while there is only one."
+      },
+      "example": {
+        "text": "Nie ma tu [muzeum].",
+        "translation": {
+          "ru": "Здесь нет музея.",
+          "en": "There is no museum here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ręka: в единственном числе ręki, а во множественном rąk.",
+        "en": "Ręka changes its vowel twice: ręki for one hand, rąk for several."
+      },
+      "example": {
+        "text": "Nie mam wolnej [ręki].",
+        "translation": {
+          "ru": "У меня нет свободной руки.",
+          "en": "I do not have a free hand."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/nouns/plurals/irregular-plurals",
+    "https://elon.io/grammar/polish/nouns/plurals/genitive-plural",
+    "https://elon.io/grammar/polish/cases/genitive/forms",
+    "https://en.wiktionary.org/wiki/tydzie%C5%84",
+    "https://en.wiktionary.org/wiki/imi%C4%99",
+    "https://en.wiktionary.org/wiki/zwierz%C4%99",
+    "https://en.wiktionary.org/wiki/oko",
+    "https://en.wiktionary.org/wiki/muzeum"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
