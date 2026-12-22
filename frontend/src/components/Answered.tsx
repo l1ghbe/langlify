@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import type { AttemptResult, Exercise } from "../api/client";
 import { useI18n } from "../i18n";
+import { Report } from "./Report";
 
 interface FeedbackProps {
   result: AttemptResult | undefined;
@@ -55,6 +56,7 @@ export function NextActions({ exercise, result, isLast, onNext, onOpenRule }: Ne
     if (result) nextButton.current?.focus();
   }, [result]);
   return (
+    <>
     <div className={result ? "actions" : "actions hidden"}>
       <button type="button" className="secondary" disabled={!result} onClick={onOpenRule}>
         {t(exercise.page)}
@@ -69,5 +71,7 @@ export function NextActions({ exercise, result, isLast, onNext, onOpenRule }: Ne
         {isLast && isCorrect ? t("finish") : t("next")}
       </button>
     </div>
+    {result && <Report exerciseId={exercise.id} />}
+    </>
   );
 }

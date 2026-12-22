@@ -240,3 +240,18 @@ class WritingDraft(Base):
     # Numbers of the points of the checklist that the user has ticked.
     checked: Mapped[list[int]] = mapped_column(JSONB)
     updated_at: Mapped[datetime]
+
+
+class ContentReport(Base):
+    """A mistake in the content that a user has found."""
+
+    __tablename__ = "content_reports"
+    __table_args__ = (
+        UniqueConstraint("user_id", "exercise_id", name="uq_content_reports_user_exercise"),
+    )
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
+    exercise_id: Mapped[str] = mapped_column(ForeignKey("exercises.id"))
+    comment: Mapped[str]
+    created_at: Mapped[datetime] = mapped_column(server_default=func.now())

@@ -257,7 +257,9 @@ No fluent reviewer is available yet, so every item, rule pages included, goes th
    phrasing and for a second answer that would also be correct.
 
 Each item stores `checks` (which of these it passed) and `human_reviewed`, which stays `false` until
-a fluent speaker has read it. A "report a mistake" button saves the item id and a comment locally.
+a fluent speaker has read it. After every
+answer there is a "report a mistake" button. It saves the exercise and a comment in the database of
+the app, and `python -m app.reports` prints them.
 
 ## 4. Architecture
 

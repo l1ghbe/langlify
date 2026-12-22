@@ -27,6 +27,7 @@ from app.api.schemas import (
     MeUpdate,
     NextTopicOut,
     PartOut,
+    ReportIn,
     RuleOut,
     SectionOut,
     SkillOut,
@@ -60,6 +61,7 @@ from app.services.mock_exam import (
     start_part,
 )
 from app.services.practice import PracticeItem, answer_exercise, list_due, list_practice
+from app.services.reports import report_mistake
 from app.services.rules import read_page
 from app.services.stories import answer_step, list_stories, read_story, save_step
 
@@ -292,6 +294,11 @@ def create_attempt(
         reason=reason.in_language(language),
         returns_in_days=days_until(result.returns_at, now) if result.returns_at else None,
     )
+
+
+@router.post("/reports", status_code=204)
+def create_report(body: ReportIn, session: SessionDep, user: UserDep) -> None:
+    report_mistake(session, user, body.exercise_id, body.comment)
 
 
 @router.get("/exams/{code}/parts/{part}")

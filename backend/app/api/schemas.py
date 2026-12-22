@@ -483,6 +483,11 @@ class AttemptIn(BaseModel):
     answer: str = Field(min_length=1, max_length=200)
 
 
+class ReportIn(BaseModel):
+    exercise_id: str = Field(max_length=100)
+    comment: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=500)]
+
+
 class AttemptOut(BaseModel):
     verdict: Verdict
     accepted: str
