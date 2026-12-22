@@ -190,3 +190,16 @@ def test_the_next_topic_follows_the_chosen_level(client: TestClient) -> None:
     # Changing something else does not reset it.
     assert client.patch("/api/me", json={"base_language": "en"}).json()["level"] == "A2"
     assert client.patch("/api/me", json={"level": "Z9"}).status_code == 422
+
+
+def test_an_exam_is_a_goal_apart_from_the_level(client: TestClient) -> None:
+    [exam] = client.get("/api/home").json()["exams"]
+    assert (exam["code"], exam["level"]) == ("pl.exam.b1", "B1")
+
+    me = client.patch("/api/me", json={"level": "B1", "exam": exam["code"]}).json()
+    assert (me["level"], me["exam"]) == ("B1", "pl.exam.b1")
+    # Another setting leaves the goal alone; null removes it, and the level stays.
+    assert client.patch("/api/me", json={"base_language": "en"}).json()["exam"] == "pl.exam.b1"
+    me = client.patch("/api/me", json={"exam": None}).json()
+    assert (me["level"], me["exam"]) == ("B1", None)
+    assert client.patch("/api/me", json={"exam": "nope"}).status_code == 422

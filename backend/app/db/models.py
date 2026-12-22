@@ -28,6 +28,8 @@ class User(Base):
     ui_language: Mapped[str | None]
     # Where the roadmap opens. None: the user has not been asked yet.
     level: Mapped[str | None]
+    # The exam the user prepares for. It is a goal, so it is kept apart from the level.
+    exam: Mapped[str | None]
 
 
 class Level(Base):
@@ -40,6 +42,19 @@ class Level(Base):
     position: Mapped[int]
     title: Mapped[dict[str, Any]]
     about: Mapped[dict[str, Any]]
+    start: Mapped[dict[str, Any]]
+
+
+class Exam(Base):
+    """A goal of the user, for example the state exam at B1."""
+
+    __tablename__ = "exams"
+
+    code: Mapped[str] = mapped_column(primary_key=True)
+    language: Mapped[str]
+    position: Mapped[int]
+    level: Mapped[str]
+    title: Mapped[dict[str, Any]]
     start: Mapped[dict[str, Any]]
 
 

@@ -88,11 +88,13 @@ recommended order: a case, then words to use it with, then a verb. It is the sam
 sections, in another order.
 
 - Each level says in plain words what the user will be able to do after it.
-- The current level is open, the others are folded. Nothing is locked: any part can be opened.
+- The chosen level is open, and so is the one with the next topic. The others are folded. Nothing is locked: any part can be opened.
 - The first visit asks where to start, with one plain answer for each level: from zero, I know a few
-  words, I can talk a little, I have an exam. It only chooses which level is open. It can be changed at any time, and there is no placement test
+  words, I can talk a little, I can talk about familiar things. It only chooses which level is open.
+- An exam is a goal, not a level, so it is a separate answer: a user can be at B1 without an exam.
+  The goal is shown above the roadmap. It can be changed at any time, and there is no placement test
   in the MVP.
-- Progress is counted in parts: "5 of 12 topics in A1". The app does not say "you are A2": it has not
+- Progress is counted in parts: "5 of 12 done" in A1. The app does not say "you are A2": it has not
   measured that.
 
 ### Exam B1
@@ -272,7 +274,7 @@ The user sees a choice of target language only when there is more than one.
 
 | Table | Key fields | Purpose |
 | --- | --- | --- |
-| `users` | id, display_name, target_language, ui_language, base_language, level, exam_date | One local user in the MVP. `level` is only the level opened in the roadmap |
+| `users` | id, display_name, target_language, ui_language, base_language, level, exam, exam_date | One local user in the MVP. `level` is only the level opened in the roadmap, `exam` is the goal |
 | `sections` | language, code, position, title | A tab, for example `pl.cases` |
 | `topics` | code, section, position, name, title, example | What the user sees as one topic, for example `pl.case.accusative` |
 | `skills` | id, topic, position, language, level, code | A part of a topic at one level: one page and ten exercises |

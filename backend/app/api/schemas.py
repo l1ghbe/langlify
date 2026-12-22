@@ -15,12 +15,15 @@ class MeOut(BaseModel):
     ui_language: BaseLanguage
     # None: the user has not chosen where to start.
     level: str | None
+    exam: str | None
 
 
 class MeUpdate(BaseModel):
     base_language: BaseLanguage | None = None
     ui_language: BaseLanguage | None = None
     level: str | None = None
+    # Sent as null: no exam is planned.
+    exam: str | None = None
 
 
 class ExerciseOut(BaseModel):
@@ -90,11 +93,19 @@ class NextTopicOut(BaseModel):
     is_started: bool
 
 
+class ExamOut(BaseModel):
+    code: str
+    level: str
+    title: str
+    start: str
+
+
 class HomeOut(BaseModel):
     language: str
     due: int
     next_topic: NextTopicOut | None
     levels: list[LevelOut]
+    exams: list[ExamOut]
     sections: list[SectionOut]
 
 

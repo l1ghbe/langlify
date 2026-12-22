@@ -1,0 +1,42 @@
+import type { HomeData, Part, Section, Topic } from "./api/client";
+import { HOME, TODAY, codePath } from "./router";
+
+/** A topic with one part opens it at once, so both have the same address. */
+export const partPath = (topic: Topic, part: Part) =>
+  topic.parts.length > 1 ? `${codePath(topic.code)}/${part.level.toLowerCase()}` : codePath(topic.code);
+
+export const topicsOf = (home: HomeData) => home.sections.flatMap((section) => section.topics);
+
+export interface Place {
+  topic: Topic;
+  part: Part;
+}
+
+/** Parts come inside topics. Levels have only their codes, in the order of the roadmap. */
+export const placesByCode = (home: HomeData) =>
+  new Map<string, Place>(
+    topicsOf(home).flatMap((topic) => topic.parts.map((part) => [part.code, { topic, part }])),
+  );
+
+export type Screen =
+  | { kind: "home" }
+  | { kind: "today" }
+  | { kind: "section"; section: Section }
+  | { kind: "topic"; topic: Topic }
+  | { kind: "part"; topic: Topic; part: Part }
+  | { kind: "unknown" };
+
+/** Which screen an address means. The addresses come from the content of the language. */
+export function findScreen(home: HomeData, path: string): Screen {
+  if (path === HOME) return { kind: "home" };
+  if (path === TODAY) return { kind: "today" };
+  const section = home.sections.find((item) => codePath(item.code) === path);
+  if (section) return { kind: "section", section };
+  for (const topic of topicsOf(home)) {
+    if (topic.parts.length > 1 && topic.total > 0 && codePath(topic.code) === path)
+      return { kind: "topic", topic };
+    const part = topic.parts.find((item) => item.total > 0 && partPath(topic, item) === path);
+    if (part) return { kind: "part", topic, part };
+  }
+  return { kind: "unknown" };
+}

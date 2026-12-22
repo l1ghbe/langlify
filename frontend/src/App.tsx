@@ -1,13 +1,16 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { useEffect, useMemo, useRef } from "react";
-import { api, type HomeData } from "./api/client";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { api, type HomeData, type Me, type Start } from "./api/client";
 import { Home } from "./components/Home";
 import { Notice } from "./components/Notice";
 import { Practice } from "./components/Practice";
 import { Select, type SelectOption } from "./components/Select";
+import { SectionScreen, TopicScreen } from "./components/SectionScreen";
 import { HomeSkeleton, Skeleton } from "./components/Skeleton";
+import { Tabs } from "./components/Tabs";
 import { createTranslator, I18nContext, type Language, useI18n } from "./i18n";
-import { HOME, Link, TODAY, topicPath, usePath } from "./router";
+import { findScreen, type Screen } from "./map";
+import { codePath, HOME, Link, usePath } from "./router";
 import { TargetLanguageContext } from "./targetLanguage";
 
 const LANGUAGES: SelectOption<Language>[] = [
@@ -15,24 +18,54 @@ const LANGUAGES: SelectOption<Language>[] = [
   { value: "en", name: "English", lang: "en" },
 ];
 
-const findTopic = (home: HomeData | undefined, path: string) =>
-  home?.sections
-    .flatMap((section) => section.topics)
-    .find((topic) => topic.total > 0 && topicPath(topic.code) === path);
+interface ContentProps {
+  home: HomeData;
+  screen: Screen;
+  me: Me;
+  onStart: (start: Start) => void;
+}
 
-function Screen({ home, path }: { home: HomeData; path: string }) {
+function Content({ home, screen, me, onStart }: ContentProps) {
   const { t } = useI18n();
-  const topic = findTopic(home, path);
-  if (path === HOME) return <Home home={home} />;
-  if (path === TODAY) return <Practice key={path} skillCode={null} />;
-  if (topic) return <Practice key={path} skillCode={topic.code} />;
-  return (
-    <Notice text={t("notFound")}>
-      <Link className="primary" href={HOME}>
-        {t("toHome")}
-      </Link>
-    </Notice>
-  );
+  switch (screen.kind) {
+    case "home":
+      return <Home home={home} level={me.level} exam={me.exam} onStart={onStart} />;
+    case "section":
+      return <SectionScreen section={screen.section} />;
+    case "topic":
+      return <TopicScreen topic={screen.topic} />;
+    case "today":
+      return <Practice key="today" skillCode={null} />;
+    case "part":
+      return <Practice key={screen.part.code} skillCode={screen.part.code} />;
+    case "unknown":
+      return (
+        <Notice text={t("notFound")}>
+          <Link className="primary" href={HOME}>
+            {t("toHome")}
+          </Link>
+        </Notice>
+      );
+  }
+}
+
+/** The tab that an address belongs to. A topic is inside its section. */
+function openTab(home: HomeData, screen: Screen): string | null {
+  if (screen.kind === "home") return HOME;
+  if (screen.kind === "section") return codePath(screen.section.code);
+  if (screen.kind !== "topic") return null;
+  const section = home.sections.find((item) => item.topics.includes(screen.topic));
+  return section ? codePath(section.code) : null;
+}
+
+/** Which side the content comes from: the same as the tab that was pressed. */
+function useDirection(index: number) {
+  const [last, setLast] = useState({ index, direction: "none" });
+  if (last.index !== index) {
+    const isBoth = last.index >= 0 && index >= 0;
+    setLast({ index, direction: !isBoth ? "none" : index > last.index ? "right" : "left" });
+  }
+  return last.direction;
 }
 
 export function App() {
@@ -42,6 +75,14 @@ export function App() {
   const setLanguage = useMutation({
     mutationFn: api.setLanguage,
     onSuccess: (updated) => queryClient.setQueryData(["me"], updated),
+  });
+  const setStart = useMutation({
+    mutationFn: api.setStart,
+    onSuccess: (updated) => {
+      queryClient.setQueryData(["me"], updated);
+      // The next topic follows the level.
+      return queryClient.invalidateQueries({ queryKey: ["home"] });
+    },
   });
   const language = me.data?.ui_language ?? "ru";
   const i18n = useMemo(() => createTranslator(language), [language]);
@@ -58,11 +99,30 @@ export function App() {
   }, [language]);
 
   const productName = me.data?.product_name;
-  const topicName = findTopic(home.data, path)?.name;
-  const screenName = path === TODAY ? t("today") : topicName;
+  const screen: Screen = home.data ? findScreen(home.data, path) : { kind: "unknown" };
+  const screenName =
+    screen.kind === "today"
+      ? t("today")
+      : screen.kind === "section"
+        ? screen.section.title
+        : "topic" in screen
+          ? screen.topic.name
+          : null;
   useEffect(() => {
     if (productName) document.title = screenName ? `${screenName} · ${productName}` : productName;
   }, [productName, screenName]);
+
+  const tabs = home.data
+    ? [
+        { href: HOME, title: t("myWay") },
+        ...home.data.sections.map(({ code, title }) => ({ href: codePath(code), title })),
+      ]
+    : [];
+  const tab = home.data ? openTab(home.data, screen) : null;
+  // The first question has the screen to itself, and so has practice.
+  const isFirstVisit = me.data?.level === null && screen.kind === "home";
+  const hasTabs = tab !== null && !isFirstVisit;
+  const direction = useDirection(tabs.findIndex((item) => item.href === tab));
 
   // The link that was pressed is gone with its screen, so the keyboard goes on from the new one.
   const main = useRef<HTMLElement>(null);
@@ -70,10 +130,11 @@ export function App() {
   useEffect(() => {
     if (shownPath.current === path) return;
     shownPath.current = path;
-    main.current?.focus({ preventScroll: true });
+    // A tab is still there after it was pressed, and keeps the focus.
+    if (document.activeElement === document.body) main.current?.focus({ preventScroll: true });
     // Answers given on the last screen have changed the progress.
-    if (path === HOME) void queryClient.invalidateQueries({ queryKey: ["home"] });
-  }, [path, queryClient]);
+    if (hasTabs) void queryClient.invalidateQueries({ queryKey: ["home"] });
+  }, [path, hasTabs, queryClient]);
 
   return (
     <I18nContext value={i18n}>
@@ -92,7 +153,8 @@ export function App() {
               />
             )}
           </header>
-          <main ref={main} tabIndex={-1}>
+          {hasTabs && <Tabs tabs={tabs} current={tab} />}
+          <main ref={main} tabIndex={-1} data-from={direction}>
             {failed.length > 0 ? (
               <Notice
                 text={t("loadFailed")}
@@ -100,7 +162,12 @@ export function App() {
                 onAction={() => failed.forEach((query) => query.refetch())}
               />
             ) : me.data && home.data ? (
-              <Screen home={home.data} path={path} />
+              <Content
+                home={home.data}
+                screen={screen}
+                me={me.data}
+                onStart={(start) => setStart.mutate(start)}
+              />
             ) : path === HOME ? (
               <HomeSkeleton />
             ) : (

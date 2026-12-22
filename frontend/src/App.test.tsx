@@ -5,42 +5,74 @@ import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { App } from "./App";
 import { api, type HomeData } from "./api/client";
 
-const topic = (code: string, name: string, total = 10) => ({
+const part = (code: string, level = "A1", total = 10, answered = 0) => ({
+  code,
+  level,
+  title: `Часть ${level}`,
+  total,
+  answered,
+  due: 0,
+});
+
+const topic = (code: string, name: string, parts = [part(code)]) => ({
   code,
   name,
   title: `Вопрос ${name}`,
   example: { text: "Piję kaw[ę].", translation: "Я пью кофе." },
-  total,
-  answered: 0,
+  parts,
+  total: parts.reduce((sum, item) => sum + item.total, 0),
+  answered: parts.reduce((sum, item) => sum + item.answered, 0),
   due: 0,
+});
+
+const level = (code: string, parts: string[]) => ({
+  code,
+  title: `Уровень ${code}`,
+  about: "Сможешь",
+  start: `Начать с ${code}`,
+  parts,
 });
 
 const home: HomeData = {
   language: "pl",
   due: 0,
   next_topic: { code: "pl.case.genitive", name: "dopełniacz", is_started: false },
+  levels: [
+    level("A1", ["pl.case.accusative", "pl.case.genitive"]),
+    level("A2", ["pl.case.dative", "pl.case.genitive.a2"]),
+  ],
+  exams: [
+    { code: "pl.exam.b1", level: "A2", title: "Экзамен B1", start: "Готовлюсь к экзамену B1" },
+  ],
   sections: [
     {
       code: "pl.cases",
       title: "Падежи",
       about: "Окончания",
       topics: [
-        topic("pl.case.genitive", "dopełniacz"),
-        { ...topic("pl.case.accusative", "biernik"), answered: 4 },
-        topic("pl.case.dative", "celownik", 0),
+        topic("pl.case.genitive", "dopełniacz", [
+          part("pl.case.genitive"),
+          part("pl.case.genitive.a2", "A2"),
+        ]),
+        topic("pl.case.accusative", "biernik", [part("pl.case.accusative", "A1", 10, 4)]),
+        topic("pl.case.dative", "celownik", [part("pl.case.dative", "A2", 0)]),
       ],
     },
   ],
 };
 
+const me = {
+  product_name: "Wordlify",
+  base_language: "ru" as const,
+  ui_language: "ru" as const,
+  level: "A1",
+  exam: null as string | null,
+};
+
 beforeEach(() => {
   window.history.replaceState(null, "", "/");
   window.scrollTo = vi.fn();
-  vi.spyOn(api, "me").mockResolvedValue({
-    product_name: "Wordlify",
-    base_language: "ru",
-    ui_language: "ru",
-  });
+  vi.spyOn(api, "me").mockResolvedValue(me);
   vi.spyOn(api, "home").mockResolvedValue(home);
   vi.spyOn(api, "due").mockResolvedValue([]);
   vi.spyOn(api, "skill").mockImplementation(async (code) => ({
@@ -100,7 +132,7 @@ test("a topic that is not written yet is visible, but cannot be opened", async (
 });
 
 test("an address opens its screen, and the back button works", async () => {
-  window.history.replaceState(null, "", "/pl/case/genitive");
+  window.history.replaceState(null, "", "/pl/case/genitive/a1");
   renderApp();
   expect(await screen.findByText("Тема pl.case.genitive")).toBeTruthy();
   await userEvent.click(screen.getByRole("link", { name: "Wordlify" }));
@@ -112,7 +144,7 @@ test("an address opens its screen, and the back button works", async () => {
 test("today offers mistakes first, then the next topic", async () => {
   renderApp();
   const next = await screen.findByRole("link", { name: "Начать: dopełniacz" });
-  expect(next.getAttribute("href")).toBe("/pl/case/genitive");
+  expect(next.getAttribute("href")).toBe("/pl/case/genitive/a1");
   cleanup();
 
   vi.spyOn(api, "home").mockResolvedValue({ ...home, due: 2 });
@@ -120,4 +152,50 @@ test("today offers mistakes first, then the next topic", async () => {
   expect(await screen.findByText("2 ошибки пора повторить.")).toBeTruthy();
   await userEvent.click(screen.getByRole("link", { name: "Повторить ошибки" }));
   expect(await screen.findByText("Повторять пока нечего.")).toBeTruthy();
+});
+
+test("a tab opens its section, and a topic with several parts shows them by level", async () => {
+  renderApp();
+  const tab = await screen.findByRole("link", { name: "Падежи" });
+  expect(tab.getAttribute("aria-current")).toBeNull();
+  await userEvent.click(tab);
+  expect(await screen.findByRole("heading", { name: "Падежи" })).toBeTruthy();
+  expect(window.location.pathname).toBe("/pl/cases");
+  expect(tab.getAttribute("aria-current")).toBe("page");
+  // The tab is still there, so the keyboard stays on it.
+  expect(document.activeElement).toBe(tab);
+
+  await userEvent.click(screen.getByRole("link", { name: /dopełniacz/ }));
+  await userEvent.click(await screen.findByRole("link", { name: /A2.*Часть A2/ }));
+  expect(window.location.pathname).toBe("/pl/case/genitive/a2");
+  expect(api.skill).toHaveBeenCalledWith("pl.case.genitive.a2");
+  // Nothing distracts from practice.
+  expect(screen.queryByRole("navigation")).toBeNull();
+});
+
+test("the first visit asks where to start, and that level opens", async () => {
+  vi.spyOn(api, "me").mockResolvedValue({ ...me, level: null });
+  vi.spyOn(api, "home").mockResolvedValue({ ...home, next_topic: null });
+  const setStart = vi.spyOn(api, "setStart").mockResolvedValue({ ...me, level: "A2" });
+  renderApp();
+  await userEvent.click(await screen.findByRole("button", { name: /Начать с A2/ }));
+  expect(setStart.mock.calls[0]?.[0]).toEqual({ level: "A2", exam: null });
+
+  const second = await screen.findByRole("button", { name: /Уровень A2/ });
+  expect(second.getAttribute("aria-expanded")).toBe("true");
+  const first = screen.getByRole("button", { name: /Уровень A1/ });
+  expect(first.getAttribute("aria-expanded")).toBe("false");
+  await userEvent.click(first);
+  expect(first.getAttribute("aria-expanded")).toBe("true");
+});
+
+test("an exam is a goal: it is chosen apart from the levels and shown above the roadmap", async () => {
+  const setStart = vi
+    .spyOn(api, "setStart")
+    .mockResolvedValue({ ...me, level: "A2", exam: "pl.exam.b1" });
+  renderApp();
+  await userEvent.click(await screen.findByRole("button", { name: "Сменить уровень или цель" }));
+  await userEvent.click(screen.getByRole("button", { name: "Готовлюсь к экзамену B1" }));
+  expect(setStart.mock.calls[0]?.[0]).toEqual({ level: "A2", exam: "pl.exam.b1" });
+  expect(await screen.findByText("Экзамен B1")).toBeTruthy();
 });

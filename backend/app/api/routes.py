@@ -9,6 +9,7 @@ from app.api.deps import BaseLanguageDep, NowDep, SessionDep, SettingsDep, UserD
 from app.api.schemas import (
     AttemptIn,
     AttemptOut,
+    ExamOut,
     ExampleOut,
     ExerciseOut,
     HomeOut,
@@ -26,7 +27,7 @@ from app.api.schemas import (
 from app.content import BaseLanguage, WordPage
 from app.db.models import Topic, User
 from app.domain.schedule import days_until
-from app.services.home import PartProgress, is_level, read_home
+from app.services.home import PartProgress, is_exam, is_level, read_home
 from app.services.practice import PracticeItem, answer_exercise, list_due, list_practice
 from app.services.rules import read_page
 
@@ -45,6 +46,7 @@ def _me(user: User, product_name: str) -> MeOut:
         base_language=cast(BaseLanguage, user.base_language),
         ui_language=cast(BaseLanguage, user.ui_language or user.base_language),
         level=user.level,
+        exam=user.exam,
     )
 
 
@@ -59,12 +61,16 @@ def update_me(
 ) -> MeOut:
     if changes.level is not None and not is_level(session, user, changes.level):
         raise HTTPException(status_code=422, detail="Unknown level")
+    if changes.exam is not None and not is_exam(session, user, changes.exam):
+        raise HTTPException(status_code=422, detail="Unknown exam")
     if changes.base_language is not None:
         user.base_language = changes.base_language
     if "ui_language" in changes.model_fields_set:
         user.ui_language = changes.ui_language
     if changes.level is not None:
         user.level = changes.level
+    if "exam" in changes.model_fields_set:
+        user.exam = changes.exam
     return _me(user, settings.product_name)
 
 
@@ -117,6 +123,15 @@ def read_home_screen(
                 parts=[item.skill.code for item in parts],
             )
             for level, parts in home.levels
+        ],
+        exams=[
+            ExamOut(
+                code=exam.code,
+                level=exam.level,
+                title=exam.title[language],
+                start=exam.start[language],
+            )
+            for exam in home.exams
         ],
         sections=[
             SectionOut(

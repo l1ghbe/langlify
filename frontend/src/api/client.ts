@@ -4,6 +4,10 @@ export interface Me {
   product_name: string;
   base_language: Language;
   ui_language: Language;
+  /** null: the user has not chosen where to start. */
+  level: string | null;
+  /** The exam the user prepares for. */
+  exam: string | null;
 }
 
 export interface Exercise {
@@ -20,22 +24,69 @@ export interface Exercise {
   state: "new" | "due" | "waiting" | "done";
 }
 
-export interface Topic {
+/** A topic at one level. Its code opens the page and the exercises. */
+export interface Part {
   code: string;
-  name: string;
-  title: string;
-  example: Example;
-  /** 0: the topic is not written yet. */
+  level: string;
+  title: string | null;
+  /** 0: the part is not written yet. */
   total: number;
   answered: number;
   due: number;
 }
 
+export interface Topic {
+  code: string;
+  name: string;
+  title: string;
+  example: Example;
+  parts: Part[];
+  /** All parts together. */
+  total: number;
+  answered: number;
+  due: number;
+}
+
+export interface Level {
+  code: string;
+  title: string;
+  about: string;
+  /** The answer to "Where do you start?" */
+  start: string;
+  /** Codes of parts, in the recommended order. */
+  parts: string[];
+}
+
+/** A goal, not a level. */
+export interface Exam {
+  code: string;
+  level: string;
+  title: string;
+  /** The answer to "Where do you start?" */
+  start: string;
+}
+
+/** Where the user starts, and the exam if there is one. */
+export interface Start {
+  level: string;
+  exam: string | null;
+}
+
+export interface Section {
+  code: string;
+  title: string;
+  about: string;
+  topics: Topic[];
+}
+
 export interface HomeData {
   language: string;
   due: number;
+  /** The code of a part. */
   next_topic: { code: string; name: string; is_started: boolean } | null;
-  sections: { code: string; title: string; about: string; topics: Topic[] }[];
+  levels: Level[];
+  exams: Exam[];
+  sections: Section[];
 }
 
 export interface Skill {
@@ -126,6 +177,7 @@ export const api = {
   me: () => request<Me>("/me"),
   setLanguage: (language: Language) =>
     request<Me>("/me", "PATCH", { base_language: language, ui_language: null }),
+  setStart: (start: Start) => request<Me>("/me", "PATCH", start),
   home: () => request<HomeData>("/home"),
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),

@@ -7,7 +7,7 @@ from datetime import datetime
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.db.models import Attempt, Exercise, Level, ReviewCard, Section, Skill, Topic, User
+from app.db.models import Attempt, Exam, Exercise, Level, ReviewCard, Section, Skill, Topic, User
 
 
 @dataclass(frozen=True, slots=True)
@@ -28,6 +28,7 @@ class Home:
     # The same parts twice: grouped by section and topic, and in the order of the roadmap.
     sections: list[tuple[Section, list[tuple[Topic, list[PartProgress]]]]]
     levels: list[tuple[Level, list[PartProgress]]]
+    exams: list[Exam]
     due: int
     # Where to go when nothing is due: the part left in the middle, or the next one in the roadmap.
     next_part: PartProgress | None
@@ -88,6 +89,10 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
         select(Level).where(Level.language == user.target_language).order_by(Level.position)
     ).all()
 
+    exams = session.scalars(
+        select(Exam).where(Exam.language == user.target_language).order_by(Exam.position)
+    ).all()
+
     unfinished = [part for part in roadmap if part.has_new]
     started = [part for part in unfinished if part.answered]
     left_last = max(started, key=lambda part: last_attempts[part.skill.code], default=None)
@@ -98,6 +103,7 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
     return Home(
         sections=[(section, by_section[section.code]) for section in sections],
         levels=[(level, by_level[level.code]) for level in levels],
+        exams=list(exams),
         due=sum(part.due for part in roadmap),
         next_part=left_last or next(iter(ahead or unfinished), None),
         next_is_started=left_last is not None,
@@ -106,3 +112,8 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
 
 def is_level(session: Session, user: User, code: str) -> bool:
     return session.get(Level, (user.target_language, code)) is not None
+
+
+def is_exam(session: Session, user: User, code: str) -> bool:
+    exam = session.get(Exam, code)
+    return exam is not None and exam.language == user.target_language
