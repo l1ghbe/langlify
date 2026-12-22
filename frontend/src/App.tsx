@@ -1,6 +1,7 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { api, type ExamGoal, type HomeData, type Me, type Start } from "./api/client";
+import { ExamPractice } from "./components/ExamPractice";
 import { ExamScreen } from "./components/ExamScreen";
 import { Home } from "./components/Home";
 import { Notice } from "./components/Notice";
@@ -36,6 +37,8 @@ function Content({ home, screen, me, onStart, onGoal }: ContentProps) {
       return <SectionScreen section={screen.section} />;
     case "exam":
       return <ExamScreen exam={screen.exam} home={home} me={me} onGoal={onGoal} />;
+    case "examPart":
+      return <ExamPractice exam={screen.exam} part={screen.part} taskId={screen.task} />;
     case "topic":
       return <TopicScreen topic={screen.topic} />;
     case "today":
@@ -114,7 +117,7 @@ export function App() {
       ? t("today")
       : screen.kind === "section"
         ? screen.section.title
-        : screen.kind === "exam"
+        : screen.kind === "exam" || screen.kind === "examPart"
           ? screen.exam.title
           : "topic" in screen
             ? screen.topic.name

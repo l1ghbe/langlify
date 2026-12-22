@@ -1,0 +1,310 @@
+{
+  "exam": "pl.exam.b1",
+  "part": "reading",
+  "how": [
+    {
+      "ru": "Сначала прочитай вопросы, потом текст. Так видно, что искать.",
+      "en": "Read the questions first, then the text. You will know what to look for."
+    },
+    {
+      "ru": "Незнакомое слово пропусти. Часто смысл понятен и без него.",
+      "en": "Skip a word you do not know. The meaning is often clear without it."
+    },
+    {
+      "ru": "В ответе редко стоят те же слова, что в тексте. Ищи тот же смысл.",
+      "en": "The right answer rarely repeats the words of the text. Look for the same meaning."
+    },
+    {
+      "ru": "Не оставляй пустых ответов.",
+      "en": "Do not leave an answer empty."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "notices",
+      "title": {
+        "ru": "Объявления",
+        "en": "Notices"
+      },
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Uwaga! W sobotę winda nie będzie działać od godziny ósmej do dwunastej. Przepraszamy za kłopot. Administracja budynku."
+        },
+        {
+          "speaker": "B",
+          "text": "Oddam za darmo dwa krzesła i mały stół. Meble są używane, ale w dobrym stanie. Trzeba je odebrać do końca tygodnia."
+        },
+        {
+          "speaker": "C",
+          "text": "Biblioteka informuje: od maja książki można oddawać o każdej porze. Specjalna skrzynka stoi przed wejściem."
+        },
+        {
+          "speaker": "D",
+          "text": "Kurs pływania dla dorosłych. Zajęcia we wtorki i czwartki wieczorem. Pierwsza lekcja jest bezpłatna. Nie musisz umieć pływać!"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a",
+          "text": "A. W sobotę o dziesiątej mieszkańcy…",
+          "options": [
+            "mogą jechać windą.",
+            "muszą iść po schodach.",
+            "nie mogą wejść do budynku."
+          ],
+          "answer": "muszą iść po schodach.",
+          "why": {
+            "ru": "Лифт не работает с восьми до двенадцати, значит в десять остаётся лестница.",
+            "en": "The lift is off from eight to twelve, so at ten there are only the stairs."
+          }
+        },
+        {
+          "id": "b",
+          "text": "B. Autor ogłoszenia…",
+          "options": [
+            "nie chce pieniędzy za meble.",
+            "szuka tanich mebli.",
+            "sprzedaje nowe meble."
+          ],
+          "answer": "nie chce pieniędzy za meble.",
+          "why": {
+            "ru": "Za darmo значит «бесплатно».",
+            "en": "Za darmo means “for free”."
+          }
+        },
+        {
+          "id": "c",
+          "text": "C. Co się zmieni od maja?",
+          "options": [
+            "Za książki trzeba będzie płacić.",
+            "Biblioteka będzie otwarta w nocy.",
+            "Książkę oddasz, nawet kiedy biblioteka jest zamknięta."
+          ],
+          "answer": "Książkę oddasz, nawet kiedy biblioteka jest zamknięta.",
+          "why": {
+            "ru": "O każdej porze значит «в любое время», а ящик стоит снаружи. Сама библиотека ночью не работает.",
+            "en": "O każdej porze means “at any time”, and the box is outside. The library itself is not open at night."
+          }
+        },
+        {
+          "id": "d",
+          "text": "D. Na kurs może przyjść…",
+          "options": [
+            "dorosły, który nigdy nie pływał.",
+            "tylko osoba, która dobrze pływa.",
+            "dziecko z rodzicami."
+          ],
+          "answer": "dorosły, który nigdy nie pływał.",
+          "why": {
+            "ru": "Курс для взрослых, и уметь плавать не нужно.",
+            "en": "The course is for adults, and you do not have to know how to swim."
+          }
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "title": {
+        "ru": "Письмо подруге",
+        "en": "A letter to a friend"
+      },
+      "lines": [
+        {
+          "speaker": null,
+          "text": "Cześć, Kasiu!"
+        },
+        {
+          "speaker": null,
+          "text": "Przepraszam, że tak długo nie pisałam, ale w zeszłym miesiącu zmieniłam pracę i przeprowadziłam się do Gdańska. Na początku było mi trudno, bo nikogo tu nie znałam. Teraz mam już dwie koleżanki z biura i w piątki chodzimy razem na basen."
+        },
+        {
+          "speaker": null,
+          "text": "Mieszkanie jest małe, ale jasne. Z okna widać park, a nad morze jadę tylko piętnaście minut tramwajem. Płacę więcej niż w Łodzi, za to nie potrzebuję już samochodu, więc go sprzedałam."
+        },
+        {
+          "speaker": null,
+          "text": "Może przyjedziesz do mnie w czerwcu? W maju będę miała dużo pracy, a w lipcu jadę z rodzicami w góry. Napisz, który weekend ci pasuje. Nie musisz szukać hotelu, mam wygodną kanapę!"
+        },
+        {
+          "speaker": null,
+          "text": "Ściskam, Magda"
+        }
+      ],
+      "questions": [
+        {
+          "id": "a",
+          "text": "Dlaczego Magda długo nie pisała?",
+          "options": [
+            "Była chora.",
+            "Miała dużo zmian w życiu.",
+            "Nie miała adresu Kasi."
+          ],
+          "answer": "Miała dużo zmian w życiu.",
+          "why": {
+            "ru": "Она сменила работу и переехала. В ответе это названо одним словом: zmiany.",
+            "en": "She changed her job and moved. The answer sums it up in one word: zmiany."
+          }
+        },
+        {
+          "id": "b",
+          "text": "Jak Magda jeździ nad morze?",
+          "options": [
+            "Tramwajem.",
+            "Samochodem.",
+            "Rowerem."
+          ],
+          "answer": "Tramwajem.",
+          "why": {
+            "ru": "Пятнадцать минут на трамвае. Машину она продала.",
+            "en": "Fifteen minutes by tram. She has sold her car."
+          }
+        },
+        {
+          "id": "c",
+          "text": "Mieszkanie w Gdańsku jest…",
+          "options": [
+            "ciemne.",
+            "daleko od parku.",
+            "droższe niż w Łodzi."
+          ],
+          "answer": "droższe niż w Łodzi.",
+          "why": {
+            "ru": "Płacę więcej niż w Łodzi: «плачу больше, чем в Лодзи».",
+            "en": "Płacę więcej niż w Łodzi: she pays more than in Łódź."
+          }
+        },
+        {
+          "id": "d",
+          "text": "Kiedy Magda zaprasza Kasię?",
+          "options": [
+            "W maju.",
+            "W czerwcu.",
+            "W lipcu."
+          ],
+          "answer": "W czerwcu.",
+          "why": {
+            "ru": "В мае у неё много работы, а в июле она едет в горы.",
+            "en": "In May she has a lot of work, and in July she goes to the mountains."
+          }
+        },
+        {
+          "id": "e",
+          "text": "Gdzie Kasia może spać?",
+          "options": [
+            "W hotelu.",
+            "U rodziców Magdy.",
+            "U Magdy."
+          ],
+          "answer": "U Magdy.",
+          "why": {
+            "ru": "У Магды удобный диван, kanapa, поэтому отель не нужен.",
+            "en": "Magda has a comfortable sofa, kanapa, so there is no need for a hotel."
+          }
+        }
+      ]
+    },
+    {
+      "id": "article",
+      "title": {
+        "ru": "Статья: улица без машин",
+        "en": "An article: a street without cars"
+      },
+      "lines": [
+        {
+          "speaker": null,
+          "text": "Jeszcze pięć lat temu na ulicy Ogrodowej stały tylko samochody. Dziś są tu ławki, drzewa i mała kawiarnia. Zmianę zaproponowali sami mieszkańcy. Napisali list do urzędu miasta, a potem przez rok spotykali się z urzędnikami."
+        },
+        {
+          "speaker": null,
+          "text": "Nie wszyscy byli zadowoleni. Właściciele sklepów bali się, że bez parkingu stracą klientów. Stało się inaczej: ludzie przychodzą pieszo i zostają dłużej. „Sprzedaję teraz więcej chleba niż kiedyś”, mówi pan Marek, który prowadzi piekarnię."
+        },
+        {
+          "speaker": null,
+          "text": "Jest jednak jeden problem. Latem wieczorami bywa głośno i starsi mieszkańcy nie mogą spać. Dlatego od lipca kawiarnia będzie zamykana wcześniej, o dwudziestej drugiej."
+        },
+        {
+          "speaker": null,
+          "text": "Inne miasta już pytają o ten pomysł. Mieszkańcy radzą, żeby najpierw porozmawiać z sąsiadami, a dopiero potem rysować plany."
+        }
+      ],
+      "questions": [
+        {
+          "id": "a",
+          "text": "Kto wymyślił zmianę?",
+          "options": [
+            "Urząd miasta.",
+            "Właściciele sklepów.",
+            "Ludzie, którzy tam mieszkają."
+          ],
+          "answer": "Ludzie, którzy tam mieszkają.",
+          "why": {
+            "ru": "Sami mieszkańcy значит «сами жители». Мэрия только получила письмо.",
+            "en": "Sami mieszkańcy means “the residents themselves”. The city office only got their letter."
+          }
+        },
+        {
+          "id": "b",
+          "text": "Czego bali się właściciele sklepów?",
+          "options": [
+            "Że będzie za głośno.",
+            "Że będzie mniej klientów.",
+            "Że wzrosną ceny."
+          ],
+          "answer": "Że będzie mniej klientów.",
+          "why": {
+            "ru": "Stracą klientów: «потеряют покупателей». Шум мешает жителям, а не магазинам.",
+            "en": "Stracą klientów means “they will lose customers”. The noise is a problem for the residents, not for the shops."
+          }
+        },
+        {
+          "id": "c",
+          "text": "Co mówi pan Marek?",
+          "options": [
+            "Że zarabia na zmianie.",
+            "Że chce zamknąć piekarnię.",
+            "Że brakuje mu parkingu."
+          ],
+          "answer": "Że zarabia na zmianie.",
+          "why": {
+            "ru": "Он продаёт больше хлеба, чем раньше, значит перемена ему выгодна.",
+            "en": "He sells more bread than before, so the change is good for his business."
+          }
+        },
+        {
+          "id": "d",
+          "text": "Dlaczego kawiarnia będzie zamykana wcześniej?",
+          "options": [
+            "Bo ma mało gości.",
+            "Bo hałas przeszkadza mieszkańcom.",
+            "Bo kończy się lato."
+          ],
+          "answer": "Bo hałas przeszkadza mieszkańcom.",
+          "why": {
+            "ru": "Вечером шумно, и пожилые жители не могут спать.",
+            "en": "It is loud in the evening, and older residents cannot sleep."
+          }
+        },
+        {
+          "id": "e",
+          "text": "Co radzą mieszkańcy?",
+          "options": [
+            "Zacząć od rozmowy z sąsiadami.",
+            "Zacząć od planów.",
+            "Zapytać inne miasta."
+          ],
+          "answer": "Zacząć od rozmowy z sąsiadami.",
+          "why": {
+            "ru": "Najpierw значит «сначала», dopiero potem «и только потом».",
+            "en": "Najpierw means “first”, dopiero potem “and only then”."
+          }
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

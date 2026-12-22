@@ -33,6 +33,7 @@ def test_solution_is_not_sent_before_the_answer(client: TestClient) -> None:
         "options",
         "translation",
         "state",
+        "page",
     }
 
 
@@ -183,7 +184,7 @@ def test_a_topic_has_parts_and_the_roadmap_has_the_same_ones(client: TestClient)
 
 def test_the_next_topic_follows_the_chosen_level(client: TestClient) -> None:
     assert client.get("/api/me").json()["level"] is None
-    assert client.get("/api/home").json()["next_topic"]["code"] == "pl.case.nominative"
+    assert client.get("/api/home").json()["next_topic"]["code"] == "pl.words.start"
 
     assert client.patch("/api/me", json={"level": "A2"}).json()["level"] == "A2"
     assert client.get("/api/home").json()["next_topic"]["code"] == "pl.case.dative"
@@ -211,3 +212,10 @@ def test_the_rule_of_a_verb_has_a_table_for_every_kind_of_verb(client: TestClien
     assert [table["verb"] for table in rule["verbs"]] == ["czytać", "robić", "pisać", "być"]
     first = rule["verbs"][0]["rows"][0]
     assert first == {"who": "я", "base": None, "form": "czyta[m]", "note": "ja"}
+
+
+def test_a_whole_word_in_a_verb_topic_still_has_a_rule(client: TestClient) -> None:
+    aspect = client.get("/api/skills/pl.verb.aspect").json()["exercises"][0]
+    drinks = client.get("/api/skills/pl.words.drinks").json()["exercises"][0]
+    assert (aspect["kind"], aspect["page"]) == ("word", "rule")
+    assert (drinks["kind"], drinks["page"]) == ("word", "words")

@@ -290,7 +290,7 @@ main {
 }
 
 .endings-words .ending {
-  height: 58px;
+  height: 52px;
   padding-bottom: 4px;
   font-size: 42px;
 }
@@ -567,6 +567,248 @@ a.primary {
 .exam-part-about {
   max-width: 34em;
   margin-top: 6px;
+}
+
+.exam-practise,
+.exam-back {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--pink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.exam-how {
+  max-width: 34em;
+  margin: 0;
+  padding-left: 1.2em;
+}
+
+.exam-how li + li {
+  margin-top: 8px;
+}
+
+.exam-tasks {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.exam-task {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 16px;
+  padding: 14px 0 16px;
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  color: var(--pink);
+  text-decoration: none;
+  transition: color var(--time-control);
+}
+
+.exam-task span {
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--mint);
+}
+
+.exam-text {
+  max-width: 34em;
+  margin-top: 24px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.exam-text p + p {
+  margin-top: 14px;
+}
+
+.exam-player {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.exam-player a {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.exam-questions {
+  max-width: 34em;
+  margin-top: 40px;
+}
+
+.exam-questions fieldset {
+  min-width: 0;
+  margin: 0 0 32px;
+  padding: 0;
+  border: 0;
+}
+
+.exam-questions legend {
+  padding: 0;
+  margin-bottom: 10px;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 700;
+}
+
+.exam-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  margin-top: 8px;
+  padding: 8px 16px 10px;
+  border: 3px solid rgb(255 176 208 / 0.45);
+  cursor: pointer;
+  transition:
+    background-color var(--time-control),
+    border-color var(--time-control),
+    color var(--time-control);
+}
+
+.exam-option input {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--green);
+}
+
+.exam-option:not([data-result]):has(input:checked) {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--green);
+}
+
+.exam-option:has(input:focus-visible) {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+fieldset:disabled .exam-option {
+  cursor: default;
+}
+
+.exam-option[data-result="right"] {
+  background: white;
+  border-color: white;
+  color: var(--green);
+}
+
+.exam-option[data-result="wrong"] {
+  background: transparent;
+  border-color: var(--pink);
+  color: white;
+  text-decoration: line-through;
+}
+
+.prompt-task {
+  max-width: 34em;
+  margin-top: 20px;
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 700;
+}
+
+.prompt-phrases {
+  max-width: 34em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.prompt-phrases li + li {
+  margin-top: 10px;
+}
+
+.prompt-phrases strong {
+  display: block;
+  color: var(--pink);
+}
+
+.prompt-timer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
+.prompt-time {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 64px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.prompt-text {
+  display: block;
+  width: 100%;
+  max-width: 34em;
+  min-height: 320px;
+  padding: 14px 16px;
+  border: 3px solid var(--pink);
+  border-radius: 0;
+  background: white;
+  color: var(--green);
+  font: inherit;
+  font-size: 19px;
+  line-height: 29px;
+  resize: vertical;
+}
+
+.prompt-count {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 34em;
+  margin-top: 8px;
+  color: var(--mint);
+}
+
+.prompt-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 34em;
+  padding: 10px 0;
+  cursor: pointer;
+}
+
+.prompt-check input {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin: 2px 0 0;
+  accent-color: var(--pink);
+}
+
+.prompt-sample summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--pink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+
+.exam-why {
+  margin-top: 10px;
 }
 
 .exam-group {

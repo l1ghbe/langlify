@@ -47,8 +47,8 @@ class ChoiceExercise(StrictModel):
     accepted: list[str] = Field(min_length=1)
     # One or many. Only the dictionary check needs it.
     number: Literal["sg", "pl"] = "sg"
-    # Who does it. Only for verbs, and only for the dictionary check.
-    person: Literal[1, 2, 3] | None = None
+    # What the right form of a verb is: "past:sg:f:1". Only the dictionary check needs it.
+    form: str | None = None
     translation: LocalizedText
     reason: LocalizedText
     mistakes: dict[str, LocalizedText] = {}
@@ -125,15 +125,18 @@ class EndingTables(StrictModel):
 
 
 class Person(StrictModel):
-    """Who does it: "ja"."""
+    """Who does it: "ja". The past tense also needs the gender, and a request has fewer persons."""
 
     word: str
     meaning: LocalizedText
+    # For the dictionary check: "present:sg:1".
+    form: str
 
 
 class VerbForms(StrictModel):
     """One model verb. Other verbs of the same kind are named in the note."""
 
+    # Or a pair of verbs: "robić, zrobić".
     verb: str
     meaning: LocalizedText
     note: LocalizedText
@@ -141,7 +144,7 @@ class VerbForms(StrictModel):
 
 
 class Conjugation(StrictModel):
-    # In the order I, you, he, we, you, they. Every verb has its forms in the same order.
+    # Every verb has its forms in the same order.
     persons: list[Person] = Field(min_length=1)
     verbs: list[VerbForms] = Field(min_length=1)
 
@@ -166,7 +169,8 @@ class RulePage(StrictModel):
     signals: list[SignalWord] = []
     # What changes: a noun by gender and number, or a verb by person.
     endings: EndingTables | None = None
-    conjugation: Conjugation | None = None
+    # Several when verbs are shown with different persons: one in full, the others in short.
+    conjugations: list[Conjugation] = []
     traps: list[RulePoint] = Field(min_length=1)
     sources: list[str] = Field(min_length=1)
     checks: list[Check] = []
@@ -174,8 +178,8 @@ class RulePage(StrictModel):
 
     @model_validator(mode="after")
     def has_one_kind_of_table(self) -> Self:
-        if (self.endings is None) == (self.conjugation is None):
-            raise ValueError(f"{self.skill}: a rule needs endings or a conjugation")
+        if (self.endings is None) == (not self.conjugations):
+            raise ValueError(f"{self.skill}: a rule needs endings or conjugations")
         return self
 
     @property
@@ -318,6 +322,87 @@ class ExamLink(StrictModel):
     url: str = Field(pattern="^https://")
 
 
+class ExamLine(StrictModel):
+    """A paragraph, or what one person says."""
+
+    speaker: str | None
+    text: str
+
+
+class ExamQuestion(StrictModel):
+    id: str
+    text: str
+    options: list[str] = Field(min_length=2)
+    answer: str
+    # Why it is right, with the words of the text that show it.
+    why: LocalizedText
+
+    @model_validator(mode="after")
+    def answer_is_an_option(self) -> Self:
+        if self.answer not in self.options or _has_repeats(self.options):
+            raise ValueError(f"{self.id}: the answer must be one of different options")
+        return self
+
+
+class ExamTask(StrictModel):
+    """One text, to read or to listen to, with its questions."""
+
+    id: str
+    title: LocalizedText
+    lines: list[ExamLine] = Field(min_length=1)
+    questions: list[ExamQuestion] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def questions_differ(self) -> Self:
+        if _has_repeats([question.id for question in self.questions]):
+            raise ValueError(f"{self.id}: ids of questions repeat")
+        return self
+
+
+class ExamPhrase(StrictModel):
+    text: str
+    translation: LocalizedText
+
+
+class ExamPrompt(StrictModel):
+    """Something to write or to say. The user compares it with the checklist and the sample."""
+
+    id: str
+    title: LocalizedText
+    minutes: int = Field(gt=0)
+    # The shortest good length. None: it is said, not written.
+    words: int | None
+    # In the language itself, as on the exam paper.
+    task: str
+    points: list[str] = Field(min_length=1)
+    phrases: list[ExamPhrase]
+    checklist: list[LocalizedText] = Field(min_length=1)
+    # One possible answer, by paragraphs.
+    sample: list[str] = Field(min_length=1)
+
+
+class ExamPractice(StrictModel):
+    """Our own tasks for one part. Official tasks are never copied."""
+
+    exam: str
+    part: str
+    # How to approach this part.
+    how: list[LocalizedText] = Field(min_length=1)
+    # Either texts with questions, or prompts.
+    tasks: list[ExamTask] = []
+    prompts: list[ExamPrompt] = []
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def tasks_differ(self) -> Self:
+        if bool(self.tasks) == bool(self.prompts):
+            raise ValueError(f"{self.part}: either tasks or prompts")
+        if _has_repeats([task.id for task in self.tasks] + [item.id for item in self.prompts]):
+            raise ValueError(f"{self.part}: ids repeat")
+        return self
+
+
 class ExamPage(StrictModel):
     """What is asked and what to know. The parts are described in SPEC, "Exam B1"."""
 
@@ -334,6 +419,8 @@ class ExamPage(StrictModel):
     parts: list[ExamPart] = Field(min_length=1)
     groups: list[ExamGroup] = Field(min_length=1)
     links: list[ExamLink] = Field(min_length=1)
+    # Kept in files of their own, exams/practice.
+    practice: list[ExamPractice] = []
 
     @property
     def topics(self) -> list[str]:
@@ -403,7 +490,11 @@ def read_content(content_dir: Path) -> Content:
     skills = _read(content_dir, "*/exercises/*.json", SkillFile)
     rules = _read(content_dir, "*/rules/*.json", RulePage)
     words = _read(content_dir, "*/words/*.json", WordPage)
-    exams = _read(content_dir, "*/exams/*.json", ExamPage)
+    practice = _read(content_dir, "*/exams/practice/*.json", ExamPractice)
+    exams = [
+        page.model_copy(update={"practice": [item for item in practice if item.exam == page.exam]})
+        for page in _read(content_dir, "*/exams/*.json", ExamPage)
+    ]
     content = Content(courses, skills, rules, words, exams)
 
     parts = [part.code for course in courses for part in course.parts]
@@ -421,6 +512,10 @@ def read_content(content_dir: Path) -> Content:
         exam.code for course in courses for exam in course.exams
     ):
         raise ValueError("every exam in course.json needs exactly one page")
+    exam_parts = [(page.exam, part.code) for page in exams for part in page.parts]
+    practised = [(item.exam, item.part) for item in practice]
+    if set(practised) - set(exam_parts) or len(set(practised)) != len(practised):
+        raise ValueError("practice needs a part of an exam, and only one file for each")
     if unknown := {code for page in exams for code in page.topics} - set(topics):
         raise ValueError(f"an exam asks for topics missing from course.json: {sorted(unknown)}")
     return content

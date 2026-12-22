@@ -13,7 +13,8 @@ starting a step: it is the source of truth for scope, rules, data model and orde
   colours, family.
   Tabs, levels, topic parts and the roadmap are done too.
   The exam tab has its dates, parts and the list of what to know.
-  Next: a page for each part of the exam (SPEC, "Order of work").
+  Four parts can be practised (`exams/practice/`): reading, listening, writing, speaking.
+  Next: the mock test (SPEC, "Order of work").
 - The exam rules change on 1 January 2027. `content/pl/exams/b1.json` keeps the day of the last check:
   compare it with the new regulation when it is published.
 - A topic has parts, one for each level; the code of a part is the `skill` of its files. All planned
@@ -60,9 +61,8 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
 - No native speaker is available. For every exercise: run `check_forms`, check the rule against
   reference pages and list them in `sources`, then re-read each sentence looking for a second
   correct answer. Example of a trap: "Lubię muzyka" is correct Polish ("I like the musician").
-- `check_forms` handles nouns, adjectives and the present tense of verbs. A new case is one line in
-  `CASE_TAGS`. A verb exercise needs `person` (and `number`). The past tense and aspect still need
-  their own check, next to `VERB_TAGS`.
+- `check_forms` handles nouns, adjectives and verbs. A new case is one line in `CASE_TAGS`. A verb
+  exercise needs `form`, for example `past:sg:f:1`; the names are described in `verb_forms`.
 - In rule pages the ending is in brackets: `Piję kaw[ę].` An example of another case sets `case`.
 - `human_reviewed` stays `false` until a fluent speaker has read the item.
 - Never copy texts from official exams.

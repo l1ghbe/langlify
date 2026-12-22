@@ -1,5 +1,6 @@
 """What the API receives and returns."""
 
+from collections.abc import Mapping
 from datetime import date
 from typing import Literal, Self
 
@@ -9,13 +10,15 @@ from app.content import (
     BaseLanguage,
     EndingRow,
     ExamPage,
+    ExamPart,
+    ExamPractice,
     RuleExample,
     RulePage,
     RulePoint,
     WordPage,
 )
 from app.domain.answers import Verdict
-from app.services.practice import State
+from app.services.practice import PageKind, State
 
 
 class MeOut(BaseModel):
@@ -50,6 +53,8 @@ class ExerciseOut(BaseModel):
     options: list[str]
     translation: str
     state: State
+    # What its topic has to read: a rule or a list of words.
+    page: PageKind
 
 
 class ExampleOut(BaseModel):
@@ -110,6 +115,8 @@ class ExamOut(BaseModel):
     level: str
     title: str
     start: str
+    # Codes of the parts that can be practised. Each has a screen.
+    practice: list[str]
 
 
 class HomeOut(BaseModel):
@@ -214,13 +221,12 @@ class RuleOut(BaseModel):
                             form=form,
                             note=person.word,
                         )
-                        for person, form in zip(rule.conjugation.persons, table.forms, strict=True)
+                        for person, form in zip(conjugation.persons, table.forms, strict=True)
                     ],
                 )
-                for table in rule.conjugation.verbs
-            ]
-            if rule.conjugation
-            else [],
+                for conjugation in rule.conjugations
+                for table in conjugation.verbs
+            ],
             traps=[point(item) for item in rule.traps],
         )
 
@@ -291,6 +297,8 @@ class ExamPartOut(BaseModel):
     minutes: int
     points: int
     about: str
+    # There are tasks to practise with.
+    has_practice: bool
 
 
 class ExamItemOut(BaseModel):
@@ -310,6 +318,117 @@ class ExamGroupOut(BaseModel):
 class ExamLinkOut(BaseModel):
     title: str
     url: str
+
+
+class ExamLineOut(BaseModel):
+    speaker: str | None
+    text: str
+
+
+class ExamQuestionOut(BaseModel):
+    """Sent before the answer, so it must not contain the solution."""
+
+    id: str
+    text: str
+    options: list[str]
+
+
+class ExamTaskOut(BaseModel):
+    id: str
+    title: str
+    lines: list[ExamLineOut]
+    questions: list[ExamQuestionOut]
+
+
+class ExamPhraseOut(BaseModel):
+    text: str
+    translation: str
+
+
+class ExamDraft(BaseModel):
+    text: str = Field(max_length=10_000)
+    # Numbers of the ticked points of the checklist.
+    checked: list[int] = Field(max_length=50)
+
+
+class ExamPromptOut(BaseModel):
+    id: str
+    title: str
+    minutes: int
+    words: int | None
+    task: str
+    points: list[str]
+    phrases: list[ExamPhraseOut]
+    checklist: list[str]
+    # Not a secret: there is no single right answer.
+    sample: list[str]
+    draft: ExamDraft
+
+
+class ExamPracticeOut(BaseModel):
+    code: str
+    name: str
+    title: str
+    how: list[str]
+    tasks: list[ExamTaskOut]
+    prompts: list[ExamPromptOut]
+
+    @classmethod
+    def of(
+        cls,
+        part: ExamPart,
+        practice: ExamPractice,
+        drafts: Mapping[str, ExamDraft],
+        language: BaseLanguage,
+    ) -> Self:
+        return cls(
+            code=part.code,
+            name=part.name,
+            title=part.title.in_language(language),
+            how=[text.in_language(language) for text in practice.how],
+            tasks=[
+                ExamTaskOut(
+                    id=task.id,
+                    title=task.title.in_language(language),
+                    lines=[ExamLineOut(speaker=x.speaker, text=x.text) for x in task.lines],
+                    questions=[
+                        ExamQuestionOut(id=x.id, text=x.text, options=x.options)
+                        for x in task.questions
+                    ],
+                )
+                for task in practice.tasks
+            ],
+            prompts=[
+                ExamPromptOut(
+                    id=prompt.id,
+                    title=prompt.title.in_language(language),
+                    minutes=prompt.minutes,
+                    words=prompt.words,
+                    task=prompt.task,
+                    points=prompt.points,
+                    phrases=[
+                        ExamPhraseOut(text=x.text, translation=x.translation.in_language(language))
+                        for x in prompt.phrases
+                    ],
+                    checklist=[text.in_language(language) for text in prompt.checklist],
+                    sample=prompt.sample,
+                    draft=drafts.get(prompt.id, ExamDraft(text="", checked=[])),
+                )
+                for prompt in practice.prompts
+            ],
+        )
+
+
+class ExamAnswersIn(BaseModel):
+    # The id of a question and the chosen option.
+    answers: dict[str, str]
+
+
+class ExamAnswerOut(BaseModel):
+    id: str
+    is_right: bool
+    answer: str
+    why: str
 
 
 class ExamPageOut(BaseModel):
@@ -344,6 +463,7 @@ class ExamPageOut(BaseModel):
                     minutes=part.minutes,
                     points=part.points,
                     about=part.about.in_language(language),
+                    has_practice=part.code in {item.part for item in page.practice},
                 )
                 for part in page.parts
             ],

@@ -1,0 +1,237 @@
+{
+  "exam": "pl.exam.b1",
+  "part": "writing",
+  "how": [
+    {
+      "ru": "Сначала отметь все пункты задания. За пропущенный пункт теряешь баллы, даже если текст красивый.",
+      "en": "First mark every point of the task. A missing point costs marks, even in a beautiful text."
+    },
+    {
+      "ru": "Пиши простыми фразами, в которых уверенно знаешь формы.",
+      "en": "Write simple sentences with forms you are sure about."
+    },
+    {
+      "ru": "Оставь пять минут на проверку: падежи, окончания глаголов, польские буквы.",
+      "en": "Keep five minutes to check cases, verb endings and Polish letters."
+    },
+    {
+      "ru": "Считай слова: слишком короткий текст оценят ниже.",
+      "en": "Count the words: a text that is too short gets fewer points."
+    }
+  ],
+  "prompts": [
+    {
+      "id": "invitation",
+      "title": {
+        "ru": "Приглашение другу",
+        "en": "An invitation to a friend"
+      },
+      "minutes": 20,
+      "words": 60,
+      "task": "Masz urodziny. Napisz e-mail do kolegi lub koleżanki i zaproś tę osobę na imprezę.",
+      "points": [
+        "kiedy i gdzie jest impreza",
+        "jak tam dojechać",
+        "co przynieść",
+        "prośba o odpowiedź"
+      ],
+      "phrases": [
+        {
+          "text": "Chcę Cię zaprosić na…",
+          "translation": {
+            "ru": "Хочу пригласить тебя на…",
+            "en": "I want to invite you to…"
+          }
+        },
+        {
+          "text": "Najłatwiej dojechać autobusem.",
+          "translation": {
+            "ru": "Проще всего доехать на автобусе.",
+            "en": "The easiest way is by bus."
+          }
+        },
+        {
+          "text": "Napisz mi, czy przyjdziesz.",
+          "translation": {
+            "ru": "Напиши, придёшь ли ты.",
+            "en": "Write and tell me if you are coming."
+          }
+        }
+      ],
+      "checklist": [
+        {
+          "ru": "Есть ответ на каждый пункт задания",
+          "en": "Every point of the task is answered"
+        },
+        {
+          "ru": "Есть обращение, прощание и подпись",
+          "en": "There is a greeting, a closing and a name"
+        },
+        {
+          "ru": "Тон подходит: с другом на «ты», в магазин вежливо",
+          "en": "The tone fits: friendly to a friend, polite to a shop"
+        },
+        {
+          "ru": "После глаголов и предлогов проверены падежи",
+          "en": "Cases after verbs and prepositions are checked"
+        },
+        {
+          "ru": "На месте все ą, ę, ł, ó, ś, ż и другие польские буквы",
+          "en": "All Polish letters are there: ą, ę, ł, ó, ś, ż and others"
+        }
+      ],
+      "sample": [
+        "Cześć, Marku!",
+        "W następną sobotę mam urodziny i chcę Cię zaprosić na małą imprezę. Zaczynamy o osiemnastej u mnie w domu. Będzie kilka osób z pracy i moja siostra, którą już znasz.",
+        "Najłatwiej dojechać do mnie autobusem numer pięć. Wysiądź przy szkole i idź prosto. Mój dom jest drugi po lewej stronie.",
+        "Nie kupuj prezentu! Jeśli możesz, przynieś gitarę, bo pięknie grasz. Jedzenie i napoje już mam.",
+        "Napisz mi, proszę, do czwartku, czy przyjdziesz. Mam nadzieję, że się zobaczymy!",
+        "Pozdrawiam",
+        "Ania"
+      ]
+    },
+    {
+      "id": "complaint",
+      "title": {
+        "ru": "Письмо в магазин",
+        "en": "A letter to a shop"
+      },
+      "minutes": 30,
+      "words": 90,
+      "task": "Twoje nowe słuchawki przestały działać. Napisz list do sklepu internetowego.",
+      "points": [
+        "co to za produkt i kiedy był kupiony",
+        "na czym polega problem",
+        "czego oczekujesz",
+        "jak się z Tobą skontaktować"
+      ],
+      "phrases": [
+        {
+          "text": "Szanowni Państwo,",
+          "translation": {
+            "ru": "Уважаемые дамы и господа!",
+            "en": "Dear Sir or Madam,"
+          }
+        },
+        {
+          "text": "Proszę o zwrot pieniędzy.",
+          "translation": {
+            "ru": "Прошу вернуть деньги.",
+            "en": "Please refund my money."
+          }
+        },
+        {
+          "text": "Z poważaniem",
+          "translation": {
+            "ru": "С уважением",
+            "en": "Yours faithfully"
+          }
+        }
+      ],
+      "checklist": [
+        {
+          "ru": "Есть ответ на каждый пункт задания",
+          "en": "Every point of the task is answered"
+        },
+        {
+          "ru": "Есть обращение, прощание и подпись",
+          "en": "There is a greeting, a closing and a name"
+        },
+        {
+          "ru": "Тон подходит: с другом на «ты», в магазин вежливо",
+          "en": "The tone fits: friendly to a friend, polite to a shop"
+        },
+        {
+          "ru": "После глаголов и предлогов проверены падежи",
+          "en": "Cases after verbs and prepositions are checked"
+        },
+        {
+          "ru": "На месте все ą, ę, ł, ó, ś, ż и другие польские буквы",
+          "en": "All Polish letters are there: ą, ę, ł, ó, ś, ż and others"
+        }
+      ],
+      "sample": [
+        "Szanowni Państwo,",
+        "trzeciego marca kupiłam w Państwa sklepie internetowym czarne słuchawki. Paczka przyszła szybko i na początku wszystko było w porządku.",
+        "Niestety po dwóch tygodniach pojawił się problem. Prawa słuchawka przestała działać, a w lewej dźwięk jest bardzo cichy. Słuchawki nigdy nie spadły i zawsze używałam ich zgodnie z instrukcją. Próbowałam połączyć je z innym telefonem, ale to nie pomogło.",
+        "Proszę o wymianę słuchawek na nowe. Jeśli to niemożliwe, proszę o zwrot pieniędzy. Do listu dołączam kopię rachunku i zdjęcie.",
+        "Proszę o odpowiedź do końca miesiąca. Można do mnie napisać lub zadzwonić po godzinie szesnastej.",
+        "Z poważaniem",
+        "Anna Nowak"
+      ]
+    },
+    {
+      "id": "city",
+      "title": {
+        "ru": "Мнение: жить в большом городе",
+        "en": "An opinion: living in a big city"
+      },
+      "minutes": 35,
+      "words": 100,
+      "task": "Czy warto mieszkać w dużym mieście? Napisz tekst na forum internetowe.",
+      "points": [
+        "zalety",
+        "wady",
+        "przykład z życia",
+        "Twoja opinia"
+      ],
+      "phrases": [
+        {
+          "text": "Z jednej strony…, z drugiej strony…",
+          "translation": {
+            "ru": "С одной стороны…, с другой стороны…",
+            "en": "On the one hand…, on the other hand…"
+          }
+        },
+        {
+          "text": "Moim zdaniem…",
+          "translation": {
+            "ru": "По моему мнению…",
+            "en": "In my opinion…"
+          }
+        },
+        {
+          "text": "Są jednak również wady.",
+          "translation": {
+            "ru": "Но есть и минусы.",
+            "en": "However, there are also disadvantages."
+          }
+        }
+      ],
+      "checklist": [
+        {
+          "ru": "Есть ответ на каждый пункт задания",
+          "en": "Every point of the task is answered"
+        },
+        {
+          "ru": "Есть вступление и вывод",
+          "en": "There is an opening and a conclusion"
+        },
+        {
+          "ru": "Мысли связаны словами: bo, ale, dlatego, jednak",
+          "en": "Ideas are linked with words such as bo, ale, dlatego, jednak"
+        },
+        {
+          "ru": "После глаголов и предлогов проверены падежи",
+          "en": "Cases after verbs and prepositions are checked"
+        },
+        {
+          "ru": "На месте все ą, ę, ł, ó, ś, ż и другие польские буквы",
+          "en": "All Polish letters are there: ą, ę, ł, ó, ś, ż and others"
+        }
+      ],
+      "sample": [
+        "Wiele osób marzy o życiu w dużym mieście. Czy naprawdę warto?",
+        "Miasto ma dużo zalet. Łatwiej tu znaleźć ciekawą pracę, a wieczorem można pójść do kina, teatru albo na koncert. Nie trzeba mieć samochodu, bo autobusy i tramwaje jeżdżą często. Blisko są też szkoły i lekarze.",
+        "Są jednak również wady. Mieszkania są drogie, na ulicach jest głośno, a powietrze bywa brudne. Ludzie często się spieszą i nie znają swoich sąsiadów.",
+        "Moja koleżanka pięć lat mieszkała w centrum Warszawy. W zeszłym roku przeprowadziła się do małej miejscowości pod miastem. Mówi, że teraz lepiej śpi, ale brakuje jej spotkań ze znajomymi.",
+        "Moim zdaniem duże miasto jest najlepsze dla ludzi młodych, którzy się uczą i szukają pracy. Rodzinom z małymi dziećmi radzę wybrać spokojniejsze miejsce."
+      ]
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

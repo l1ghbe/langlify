@@ -206,6 +206,11 @@ export function ExamScreen({ exam, home, me, onGoal }: Props) {
                 {t("examPartSize", { minutes: part.minutes, points: part.points })}
               </p>
               <p className="exam-part-about">{part.about}</p>
+              {part.has_practice && (
+                <Link className="exam-practise" href={`${codePath(exam.code)}/${part.code}`}>
+                  {t("examPractise")}
+                </Link>
+              )}
             </li>
           ))}
         </ol>

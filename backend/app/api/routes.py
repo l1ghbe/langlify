@@ -9,9 +9,13 @@ from app.api.deps import BaseLanguageDep, NowDep, SessionDep, SettingsDep, UserD
 from app.api.schemas import (
     AttemptIn,
     AttemptOut,
+    ExamAnswerOut,
+    ExamAnswersIn,
+    ExamDraft,
     ExamOut,
     ExamPageOut,
     ExampleOut,
+    ExamPracticeOut,
     ExerciseOut,
     HomeOut,
     LevelOut,
@@ -28,7 +32,15 @@ from app.api.schemas import (
 from app.content import BaseLanguage, WordPage
 from app.db.models import Topic, User
 from app.domain.schedule import days_until
-from app.services.exams import WrongGoalError, read_exam, set_goal
+from app.services.exams import (
+    WrongGoalError,
+    find_task,
+    read_drafts,
+    read_exam,
+    read_practice,
+    save_draft,
+    set_goal,
+)
 from app.services.home import PartProgress, is_level, read_home
 from app.services.practice import PracticeItem, answer_exercise, list_due, list_practice
 from app.services.rules import read_page
@@ -139,6 +151,7 @@ def read_home_screen(
                 level=exam.level,
                 title=exam.title[language],
                 start=exam.start[language],
+                practice=[item["part"] for item in exam.page["practice"]],
             )
             for exam in home.exams
         ],
@@ -173,6 +186,7 @@ def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
         options=item.exercise.options,
         translation=item.exercise.translation.in_language(language),
         state=item.state,
+        page=item.page,
     )
 
 
@@ -225,3 +239,56 @@ def create_attempt(
         reason=reason.in_language(language),
         returns_in_days=days_until(result.returns_at, now) if result.returns_at else None,
     )
+
+
+@router.get("/exams/{code}/parts/{part}")
+def read_exam_practice(
+    code: str, part: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
+) -> ExamPracticeOut:
+    description, practice = read_practice(session, user, code, part)
+    drafts = {
+        prompt: ExamDraft(text=draft.text, checked=draft.checked)
+        for prompt, draft in read_drafts(session, user, practice).items()
+    }
+    return ExamPracticeOut.of(description, practice, drafts, language)
+
+
+@router.put("/exams/{code}/parts/{part}/prompts/{prompt}/draft")
+def save_exam_draft(
+    code: str,
+    part: str,
+    prompt: str,
+    sent: ExamDraft,
+    session: SessionDep,
+    user: UserDep,
+    now: NowDep,
+) -> ExamDraft:
+    _, practice = read_practice(session, user, code, part)
+    draft = save_draft(session, user, practice, prompt, sent.text, sent.checked, now)
+    return ExamDraft(text=draft.text, checked=draft.checked)
+
+
+@router.post("/exams/{code}/parts/{part}/tasks/{task}/check")
+def check_exam_task(
+    code: str,
+    part: str,
+    task: str,
+    sent: ExamAnswersIn,
+    session: SessionDep,
+    user: UserDep,
+    language: BaseLanguageDep,
+) -> list[ExamAnswerOut]:
+    """Nothing is saved: this is practice, not a mock test."""
+    _, practice = read_practice(session, user, code, part)
+    questions = find_task(practice, task).questions
+    if set(sent.answers) != {question.id for question in questions}:
+        raise HTTPException(status_code=422, detail="Answer every question")
+    return [
+        ExamAnswerOut(
+            id=question.id,
+            is_right=sent.answers[question.id] == question.answer,
+            answer=question.answer,
+            why=question.why.in_language(language),
+        )
+        for question in questions
+    ]

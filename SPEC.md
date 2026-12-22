@@ -139,6 +139,10 @@ standard again. On 22 December 2026 it had not been published. So the exam page 
 check (`checked_on`) and a `notice`, and shows both. When the new regulation is published, the page, the
 table above and the levels are compared with it, and the notice is removed.
 
+**Our own texts.** `content/<language>/exams/practice/` has one file for each part that can be
+practised: how to approach it, texts and questions. Official tasks are never copied. The text of a
+recording is shown after the answers are checked, or at once if the device has no voice.
+
 The user chooses the exam date from the official sessions, which are content too. Sessions in the past
 are not shown.
 
@@ -148,7 +152,7 @@ are not shown.
 | --- | --- |
 | A1 stories | 3 |
 | Case topics | 7: nominative, genitive, dative, accusative, instrumental, locative, vocative |
-| Verb topics | 4: present tense, past tense, future tense, verb aspect. The B1 list also needs the imperative and the conditional: they are in the roadmap as "soon" |
+| Verb topics | 6: present, past and future tense, verb aspect, the imperative, the conditional. Aspect has a second part, how to form a pair |
 | Word topics | 4: drinks, food, colours, family; about 12 words in each part |
 | Rule pages | 1 per case or verb topic, 11 in total |
 | Word lists | 1 per word topic, 4 in total |
@@ -197,6 +201,7 @@ page to read, ten exercises, mistakes that come back. Instead of a rule, the pag
 - the word, its translation and one short phrase where it is used;
 - what is needed to use it: the gender for a noun, the three forms for an adjective, and a note if
   something surprises;
+- the first steps (A0) use the same page: a greeting, and under it how to read its difficult letters;
 - no pictures. In the topic of colours, a plain square shows the colour itself. The name is always
   next to it, so colour is never the only sign.
 
@@ -293,7 +298,7 @@ The user sees a choice of target language only when there is more than one.
 | `review_cards` | user_id, exercise_id, stage, due_at, learned_at | What comes back, and when |
 | `story_progress` | user_id, story_id, step, completed_at | Where the user stopped |
 | `test_sessions` | id, user_id, started_at, finished_at, result (JSONB) | Mock test |
-| `writing_drafts` | id, user_id, prompt_id, text, checklist (JSONB), updated_at | Writing practice |
+| `writing_drafts` | user_id, prompt, text, checked (JSONB), updated_at | Writing practice. `prompt` is the exam, the part and the id |
 | `content_reports` | id, user_id, exercise_id, comment, created_at | "Report a mistake" |
 
 `user_id` is on every personal row from day one, so real accounts need no rework.
@@ -324,6 +329,8 @@ An attempt and its review card are saved in one transaction.
 | --- | --- |
 | `GET /api/home` | What is due today, the roadmap, all sections and topics with their progress |
 | `GET /api/exams/{code}` | The parts of the exam, its dates and the topics it requires. The progress of topics comes from `GET /api/home` |
+| `GET /api/exams/{code}/parts/{part}` | How to approach a part of the exam, and its texts with questions, without the answers |
+| `POST /api/exams/{code}/parts/{part}/tasks/{task}/check` | Checks all answers to one text and explains them. Nothing is saved |
 | `GET /api/stories/{id}` | A story and the saved step |
 | `PUT /api/stories/{id}/progress` | Save the step |
 | `GET /api/skills/{code}` | A skill and its exercises, without the answers |
@@ -332,7 +339,7 @@ An attempt and its review card are saved in one transaction.
 | `GET /api/reviews/due` | Cards that are due now |
 | `POST /api/tests` | Start the mock test |
 | `POST /api/tests/{id}/finish` | Check it; the server decides whether time is up |
-| `PUT /api/writing/{prompt_id}` | Save a draft |
+| `PUT /api/exams/{code}/parts/{part}/prompts/{prompt}/draft` | Save the draft of a text and its checklist |
 | `GET /api/progress` | Results by skill |
 | `PATCH /api/me` | Change the interface or explanation language, the level, the exam or its date |
 | `POST /api/reports` | Report a mistake in the content |
