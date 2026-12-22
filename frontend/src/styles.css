@@ -686,7 +686,7 @@ a.primary {
   accent-color: var(--green);
 }
 
-.exam-option:has(input:checked) {
+.exam-option:not([data-result]):has(input:checked) {
   background: var(--pink);
   border-color: var(--pink);
   color: var(--green);
