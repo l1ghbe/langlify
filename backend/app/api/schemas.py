@@ -148,6 +148,13 @@ class EndingRowOut(BaseModel):
     note: str
 
 
+class VerbTableOut(BaseModel):
+    verb: str
+    meaning: str
+    note: str
+    rows: list[EndingRowOut]
+
+
 class RuleOut(BaseModel):
     kind: Literal["rule"] = "rule"
     name: str
@@ -155,8 +162,11 @@ class RuleOut(BaseModel):
     idea: RulePointOut
     when: list[RulePointOut]
     signals: list[SignalWordOut]
+    # Empty for a verb.
     singular: list[EndingRowOut]
     plural: list[EndingRowOut]
+    # Empty for a noun.
+    verbs: list[VerbTableOut]
     traps: list[RulePointOut]
 
     @classmethod
@@ -190,8 +200,27 @@ class RuleOut(BaseModel):
                 )
                 for item in rule.signals
             ],
-            singular=[row(item) for item in rule.endings.singular],
-            plural=[row(item) for item in rule.endings.plural],
+            singular=[row(item) for item in rule.endings.singular] if rule.endings else [],
+            plural=[row(item) for item in rule.endings.plural] if rule.endings else [],
+            verbs=[
+                VerbTableOut(
+                    verb=table.verb,
+                    meaning=table.meaning.in_language(language),
+                    note=table.note.in_language(language),
+                    rows=[
+                        EndingRowOut(
+                            who=person.meaning.in_language(language),
+                            base=None,
+                            form=form,
+                            note=person.word,
+                        )
+                        for person, form in zip(rule.conjugation.persons, table.forms, strict=True)
+                    ],
+                )
+                for table in rule.conjugation.verbs
+            ]
+            if rule.conjugation
+            else [],
             traps=[point(item) for item in rule.traps],
         )
 

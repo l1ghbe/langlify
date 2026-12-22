@@ -179,7 +179,9 @@ Every page has the same parts, in this order:
    Changes inside the word (`książka → książce`) are shown next to the ending.
 5. **Exceptions and traps:** only the frequent ones.
 
-For the past tense and verb aspect, parts 3 and 4 show the words and forms that matter there.
+For verbs, part 4 has one table for each kind of verb instead: a model verb, all its persons with their
+pronouns, and other frequent verbs that change in the same way. Part 3 is left out when the form does not
+depend on another word.
 A page does not try to list every word: it gives models and the most frequent words.
 
 The page opens from the topic before practice, and from the feedback after a mistake. Opening it

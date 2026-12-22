@@ -203,3 +203,11 @@ def test_an_exam_is_a_goal_apart_from_the_level(client: TestClient) -> None:
     me = client.patch("/api/me", json={"exam": None}).json()
     assert (me["level"], me["exam"]) == ("B1", None)
     assert client.patch("/api/me", json={"exam": "nope"}).status_code == 422
+
+
+def test_the_rule_of_a_verb_has_a_table_for_every_kind_of_verb(client: TestClient) -> None:
+    rule = client.get("/api/skills/pl.verb.present/rule").json()
+    assert (rule["singular"], rule["plural"]) == ([], [])
+    assert [table["verb"] for table in rule["verbs"]] == ["czytać", "robić", "pisać", "być"]
+    first = rule["verbs"][0]["rows"][0]
+    assert first == {"who": "я", "base": None, "form": "czyta[m]", "note": "ja"}
