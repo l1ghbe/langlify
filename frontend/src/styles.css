@@ -2220,6 +2220,47 @@ li:not(:last-child) > .step::before {
 }
 
 /* One under another on a phone, side by side on a wide screen. */
+.report {
+  margin: -10px 0 -8px;
+  font-size: 17px;
+  color: var(--mint);
+}
+
+.report > p {
+  min-height: 44px;
+  align-content: center;
+}
+
+.report-dialog {
+  width: min(520px, 100vw - 32px);
+  padding: 24px;
+  border: 3px solid var(--pink);
+  background: var(--green);
+  color: white;
+}
+
+.report-dialog::backdrop {
+  background: rgb(4 28 21 / 0.75);
+}
+
+.report-dialog label {
+  display: grid;
+  gap: 10px;
+  font-size: 19px;
+  line-height: 26px;
+}
+
+.report-dialog textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 3px solid var(--mint);
+  border-radius: 0;
+  background: white;
+  color: var(--green);
+  font: inherit;
+  resize: vertical;
+}
+
 .forms {
   display: grid;
   gap: 4px 20px;

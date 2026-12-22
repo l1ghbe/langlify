@@ -462,6 +462,8 @@ export const api = {
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
   rule: (code: string) => request<Rule | WordList>(`/skills/${encodeURIComponent(code)}/rule`),
+  report: (exercise_id: string, comment: string) =>
+    request<void>("/reports", "POST", { exercise_id, comment }),
   answer: (id: string, answer: string) =>
     request<AttemptResult>(`/exercises/${encodeURIComponent(id)}/attempts`, "POST", { answer }),
 };

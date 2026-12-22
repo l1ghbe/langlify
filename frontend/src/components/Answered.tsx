@@ -3,6 +3,7 @@ import type { AttemptResult, Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { burst } from "../motion";
 import { ListenButton } from "./ListenButton";
+import { Report } from "./Report";
 
 interface FeedbackProps {
   result: AttemptResult | undefined;
@@ -62,6 +63,7 @@ export function NextActions({ exercise, result, isLast, onNext, onOpenRule }: Ne
     burst(slot ?? document.querySelector(".sentence-right"), slot ? 220 : 0);
   }, [result, isCorrect]);
   return (
+    <>
     <div className={result ? "actions" : "actions hidden"}>
       <button type="button" className="secondary" disabled={!result} onClick={onOpenRule}>
         {t(exercise.page)}
@@ -77,5 +79,7 @@ export function NextActions({ exercise, result, isLast, onNext, onOpenRule }: Ne
         {isLast && isCorrect ? t("finish") : t("next")}
       </button>
     </div>
+    {result && <Report exerciseId={exercise.id} />}
+    </>
   );
 }

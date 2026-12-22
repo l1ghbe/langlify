@@ -2,7 +2,10 @@ from datetime import timedelta
 from typing import Any
 
 from fastapi.testclient import TestClient
+from sqlalchemy import Connection
+from sqlalchemy.orm import Session
 
+from app.services.reports import list_reports
 from tests.conftest import Clock
 
 SKILL = "/api/skills/pl.case.accusative"
@@ -265,3 +268,20 @@ def test_the_week_follows_the_calendar_of_the_user(client: TestClient, clock: Cl
     assert days(-60) == [("2027-01-01", 1), ("2027-01-02", 1)]
     assert client.get("/api/activity?offset=9999").status_code == 422
     assert client.get("/api/home").json()["letters"] == "ąćęłńóśźż"
+
+
+def test_a_mistake_in_the_content_is_reported_once(
+    client: TestClient, connection: Connection
+) -> None:
+    exercise = client.get(SKILL).json()["exercises"][0]["id"]
+    for comment in ("first", "  second "):
+        sent = {"exercise_id": exercise, "comment": comment}
+        assert client.post("/api/reports", json=sent).status_code == 204
+    with Session(connection) as session:
+        assert [(item.exercise_id, item.comment) for item in list_reports(session)] == [
+            (exercise, "second")
+        ]
+    unknown = {"exercise_id": "nope", "comment": "text"}
+    assert client.post("/api/reports", json=unknown).status_code == 404
+    empty = {"exercise_id": exercise, "comment": "  "}
+    assert client.post("/api/reports", json=empty).status_code == 422
