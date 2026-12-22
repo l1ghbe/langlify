@@ -30,6 +30,11 @@ button {
   color: inherit;
 }
 
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
 button:not(:disabled) {
   cursor: pointer;
 }
@@ -63,13 +68,11 @@ button:not(:disabled) {
 }
 
 .brand {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
   font-size: 26px;
   font-weight: 700;
-}
-
-.settings {
-  display: flex;
-  gap: 16px;
 }
 
 .select {
@@ -149,6 +152,7 @@ button:not(:disabled) {
 }
 
 main {
+  outline: none;
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -293,6 +297,12 @@ main {
     transform var(--time-control) var(--ease);
 }
 
+a.primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3em;
+}
+
 .actions {
   display: grid;
   grid-template-columns: auto 1fr;
@@ -326,6 +336,115 @@ main {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
+}
+
+/* The home screen: a map of the language. Topics are rows on a phone and a grid on a desktop. */
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+  padding: 16px 0 40px;
+  font-size: 19px;
+  line-height: 27px;
+}
+
+.today h1 {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(96px, 27vw, 220px);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: var(--pink);
+}
+
+.today p {
+  margin: 8px 0 20px;
+  font-size: 22px;
+  line-height: 30px;
+}
+
+.home h2 {
+  font-size: 30px;
+  line-height: 36px;
+  color: var(--pink);
+}
+
+.section-about {
+  margin: 4px 0 16px;
+  color: var(--mint);
+}
+
+.topics {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.topics > li {
+  display: grid;
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+}
+
+.topic-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: start;
+  align-items: baseline;
+  gap: 2px 16px;
+  padding: 16px 0 20px;
+  transition: background-color var(--time-control);
+}
+
+.topic-name {
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+}
+
+.topic-state {
+  font-size: 17px;
+  color: var(--mint);
+}
+
+.topic-state strong {
+  padding: 2px 8px 3px;
+  background: var(--pink);
+  color: var(--green);
+}
+
+.topic-question,
+.topic-example {
+  grid-column: 1 / -1;
+}
+
+.topic-question {
+  color: var(--mint);
+}
+
+.topic-example {
+  margin-top: 8px;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 44px;
+  line-height: 1.1;
+  color: var(--pink);
+}
+
+.topic-example .mark {
+  transition: transform var(--time-control) var(--bounce);
+}
+
+/* Not written yet: calm, but still easy to read. */
+.topic-soon .topic-name,
+.topic-soon .topic-example {
+  color: var(--mint);
+}
+
+.topic-soon .mark {
+  background: transparent;
+  color: inherit;
+  box-shadow: inset 0 0 0 2px var(--mint);
 }
 
 /* The rule page. The same word style as in the exercise, but smaller: here people read. */
@@ -398,7 +517,7 @@ main {
   margin-top: 6px;
 }
 
-.example-pl {
+.example-text {
   display: block;
   font-family: var(--display);
   font-weight: 900;
@@ -426,7 +545,7 @@ main {
   border-left: 3px solid var(--pink);
 }
 
-.contrast .example-pl {
+.contrast .example-text {
   font-size: 34px;
 }
 
@@ -530,6 +649,23 @@ html:has(.rule-dialog[open]) {
 }
 
 @media (min-width: 900px) {
+  .home {
+    gap: 80px;
+  }
+
+  .today {
+    display: grid;
+    grid-template-columns: auto minmax(320px, 1fr);
+    align-items: end;
+    gap: clamp(32px, 6vw, 96px);
+    padding-bottom: 8px;
+  }
+
+  .topics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 40px;
+  }
+
   .rule > section,
   .rule-idea {
     display: grid;
@@ -580,6 +716,7 @@ html:has(.rule-dialog[open]) {
 .feedback > *,
 .actions:not(.hidden),
 .rule > *,
+.home:not(.skeleton) > *,
 .rule-dialog {
   animation: rise var(--time-content) var(--ease) backwards;
 }
@@ -594,6 +731,14 @@ html:has(.rule-dialog[open]) {
 
 .ending:nth-child(n + 3) {
   animation-delay: 180ms;
+}
+
+.home > :nth-child(2) {
+  animation-delay: 80ms;
+}
+
+.home > :nth-child(n + 3) {
+  animation-delay: 160ms;
 }
 
 .feedback > :nth-child(n + 2) {
@@ -617,6 +762,14 @@ html:has(.rule-dialog[open]) {
 }
 
 @media (hover: hover) {
+  a.topic-item:hover {
+    background: rgb(255 176 208 / 0.14);
+  }
+
+  a.topic-item:hover .mark {
+    transform: translateY(-4px);
+  }
+
   .select-button:hover {
     background: rgb(255 176 208 / 0.14);
   }
@@ -650,6 +803,16 @@ html:has(.rule-dialog[open]) {
 .bone-text {
   width: 180px;
   height: 22px;
+}
+
+.bone-title {
+  width: 60%;
+  height: 120px;
+}
+
+.bone-topic {
+  height: 120px;
+  margin-bottom: 20px;
 }
 
 .bone-phrase {
@@ -709,7 +872,8 @@ html:has(.rule-dialog[open]) {
   .ending:active:not(:disabled),
   .ending:hover:not(:disabled),
   .primary:active,
-  .secondary:active {
+  .secondary:active,
+  a.topic-item:hover .mark {
     transform: none;
   }
 }

@@ -8,6 +8,9 @@ export interface Me {
 
 export interface Exercise {
   id: string;
+  /** The code and the name of its topic. */
+  skill: string;
+  topic: string;
   before: string;
   after: string;
   options: string[];
@@ -19,6 +22,18 @@ export interface Topic {
   code: string;
   name: string;
   title: string;
+  example: Example;
+  /** 0: the topic is not written yet. */
+  total: number;
+  answered: number;
+  due: number;
+}
+
+export interface HomeData {
+  language: string;
+  due: number;
+  next_topic: { code: string; name: string; is_started: boolean } | null;
+  sections: { code: string; title: string; about: string; topics: Topic[] }[];
 }
 
 export interface Skill {
@@ -28,22 +43,22 @@ export interface Skill {
   exercises: Exercise[];
 }
 
-/** The ending is in brackets: "Piję kaw[ę]." */
-export interface RuleExample {
-  pl: string;
+/** The part that changes is in brackets: "Piję kaw[ę]." */
+export interface Example {
+  text: string;
   translation: string;
 }
 
 export interface RulePoint {
   text: string;
-  example: RuleExample;
+  example: Example;
 }
 
 export interface SignalWord {
   word: string;
   kind: "verb" | "preposition";
   meaning: string;
-  example: RuleExample;
+  example: Example;
   contrast: RulePoint | null;
 }
 
@@ -88,7 +103,8 @@ export const api = {
   me: () => request<Me>("/me"),
   setLanguage: (language: Language) =>
     request<Me>("/me", "PATCH", { base_language: language, ui_language: null }),
-  skills: () => request<Topic[]>("/skills"),
+  home: () => request<HomeData>("/home"),
+  due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
   rule: (code: string) => request<Rule>(`/skills/${encodeURIComponent(code)}/rule`),
   answer: (id: string, answer: string) =>

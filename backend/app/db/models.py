@@ -21,15 +21,36 @@ class User(Base):
 
     id: Mapped[UUID] = mapped_column(primary_key=True, default=uuid4)
     display_name: Mapped[str]
+    # The language being learned.
+    target_language: Mapped[str]
     base_language: Mapped[str]
     # None: the buttons follow the language of explanations.
     ui_language: Mapped[str | None]
 
 
+class Section(Base):
+    """A block of the home screen."""
+
+    __tablename__ = "sections"
+
+    code: Mapped[str] = mapped_column(primary_key=True)
+    language: Mapped[str]
+    position: Mapped[int]
+    title: Mapped[dict[str, Any]]
+    about: Mapped[dict[str, Any]]
+
+
 class Skill(Base):
+    """A topic. It may have no exercises yet."""
+
     __tablename__ = "skills"
 
     code: Mapped[str] = mapped_column(primary_key=True)
+    # None: the topic was removed from the content, but its history stays.
+    section_code: Mapped[str | None] = mapped_column(ForeignKey("sections.code"))
+    position: Mapped[int]
+    name: Mapped[str]
+    example: Mapped[dict[str, Any]]
     language: Mapped[str]
     level: Mapped[str]
     title: Mapped[dict[str, Any]]

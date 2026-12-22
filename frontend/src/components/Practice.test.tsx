@@ -9,7 +9,7 @@ import { buildQueue, Practice } from "./Practice";
 const rule: Rule = {
   name: "biernik",
   title: "Винительный падеж",
-  idea: { text: "Идея", example: { pl: "Piję kaw[ę].", translation: "Я пью кофе." } },
+  idea: { text: "Идея", example: { text: "Piję kaw[ę].", translation: "Я пью кофе." } },
   when: [],
   signals: [],
   singular: [{ who: "Предметы", base: "dom", form: "dom[]", note: "Не меняется" }],
@@ -36,6 +36,8 @@ afterEach(() => {
 
 const exercise = (id: string, state: Exercise["state"]): Exercise => ({
   id,
+  skill: "x",
+  topic: "biernik",
   state,
   before: "Poproszę kaw",
   after: ".",
@@ -170,4 +172,63 @@ test("the rule opens only after an answer and does not lose the phrase", async (
   await press("Закрыть");
   expect(screen.queryByRole("dialog")).toBeNull();
   expect(screen.getByText("Не то окончание")).toBeTruthy();
+});
+
+test("mistakes of all topics are repeated without an intro, each with its own rule", async () => {
+  vi.spyOn(api, "due")
+    .mockResolvedValueOnce([exercise("1", "due"), { ...exercise("2", "due"), skill: "y", topic: "dopełniacz" }])
+    .mockResolvedValue([]);
+  mockAnswers();
+  render(
+    <QueryClientProvider client={new QueryClient()}>
+      <Practice skillCode={null} />
+    </QueryClientProvider>,
+  );
+  expect(await screen.findByText("biernik")).toBeTruthy();
+  await press("ę");
+  await press("Дальше");
+  expect(screen.getByText("dopełniacz")).toBeTruthy();
+  await press("ę");
+  await press("Правило");
+  expect(api.rule).toHaveBeenCalledWith("y");
+  await press("Закрыть");
+  await press("Закончить");
+  expect(await screen.findByText("Ошибки повторены. Каждая вернётся в свой день.")).toBeTruthy();
+});
+
+test("a phrase stays on the screen when it leaves the list of mistakes", async () => {
+  vi.spyOn(api, "due").mockResolvedValueOnce([exercise("1", "due")]).mockResolvedValue([]);
+  mockAnswers();
+  const client = new QueryClient();
+  const inLanguage = (language: Language) => (
+    <I18nContext value={createTranslator(language)}>
+      <QueryClientProvider client={client}>
+        <Practice skillCode={null} />
+      </QueryClientProvider>
+    </I18nContext>
+  );
+  const { rerender } = render(inLanguage("ru"));
+  await press("ę");
+  await screen.findByText("Верно");
+  rerender(inLanguage("en"));
+  await vi.waitFor(() => expect(api.due).toHaveBeenCalledTimes(2));
+  expect(await screen.findByText("Correct")).toBeTruthy();
+});
+
+test("coming back to a topic does not repeat what has been answered", async () => {
+  vi.spyOn(api, "skill")
+    .mockResolvedValueOnce(skill(exercise("1", "done"), exercise("2", "new"), exercise("3", "new")))
+    .mockResolvedValue(skill(exercise("1", "done"), exercise("2", "done"), exercise("3", "new")));
+  const client = new QueryClient();
+  const screenWithPractice = (
+    <QueryClientProvider client={client}>
+      <Practice skillCode="x" />
+    </QueryClientProvider>
+  );
+  render(screenWithPractice);
+  expect(await screen.findByText("Осталось 2 фразы")).toBeTruthy();
+  cleanup();
+  await new Promise((resolve) => setTimeout(resolve, 10));
+  render(screenWithPractice);
+  expect(await screen.findByText("Осталась 1 фраза")).toBeTruthy();
 });

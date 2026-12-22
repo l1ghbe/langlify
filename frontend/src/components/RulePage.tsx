@@ -1,6 +1,7 @@
 import { keepPreviousData, useQuery } from "@tanstack/react-query";
-import { api, type EndingRow, type RuleExample, type RulePoint, type SignalWord } from "../api/client";
+import { api, type EndingRow, type Example as ExampleData, type RulePoint, type SignalWord } from "../api/client";
 import { useI18n } from "../i18n";
+import { useTargetLanguage } from "../targetLanguage";
 import { MarkedText } from "./MarkedText";
 import { Notice } from "./Notice";
 import { Skeleton } from "./Skeleton";
@@ -8,11 +9,11 @@ import { Skeleton } from "./Skeleton";
 /** Keeps "-ę" on one line: an invisible joiner after the hyphen forbids the break. */
 const keepEndings = (text: string) => text.replace(/(?<!\p{L})-(?=\p{L})/gu, "-\u2060");
 
-function Example({ example }: { example: RuleExample }) {
+function Example({ example }: { example: ExampleData }) {
   return (
     <p className="example">
-      <span className="example-pl">
-        <MarkedText text={example.pl} />
+      <span className="example-text">
+        <MarkedText text={example.text} />
       </span>
       <span className="example-translation">{example.translation}</span>
     </p>
@@ -23,7 +24,7 @@ function Points({ points }: { points: RulePoint[] }) {
   return (
     <ul className="points">
       {points.map((point) => (
-        <li key={point.example.pl}>
+        <li key={point.example.text}>
           <p>{keepEndings(point.text)}</p>
           <Example example={point.example} />
         </li>
@@ -33,12 +34,13 @@ function Points({ points }: { points: RulePoint[] }) {
 }
 
 function Signals({ signals }: { signals: SignalWord[] }) {
+  const language = useTargetLanguage();
   return (
     <ul className="points">
       {signals.map((signal) => (
         <li key={signal.word}>
           <h3>
-            <span className="signal" lang="pl">
+            <span className="signal" lang={language}>
               {signal.word}
             </span>{" "}
             <span className="meaning">{keepEndings(signal.meaning)}</span>
@@ -58,6 +60,7 @@ function Signals({ signals }: { signals: SignalWord[] }) {
 
 function Endings({ caption, rows }: { caption: string; rows: EndingRow[] }) {
   const { t } = useI18n();
+  const language = useTargetLanguage();
   return (
     <table className="endings-table">
       <caption>{caption}</caption>
@@ -76,7 +79,7 @@ function Endings({ caption, rows }: { caption: string; rows: EndingRow[] }) {
             </th>
             <td>
               <span className="forms">
-                <span className="form-base" lang="pl">
+                <span className="form-base" lang={language}>
                   {row.base}
                 </span>{" "}
                 <MarkedText text={row.form} />
@@ -91,9 +94,10 @@ function Endings({ caption, rows }: { caption: string; rows: EndingRow[] }) {
 
 /** When do I need this, and what do I change? The parts are described in SPEC, "Rule pages". */
 export function RulePage({ skillCode }: { skillCode: string }) {
-  const { t, language } = useI18n();
+  const { t, language: baseLanguage } = useI18n();
+  const language = useTargetLanguage();
   const query = useQuery({
-    queryKey: ["rule", skillCode, language],
+    queryKey: ["rule", skillCode, baseLanguage],
     queryFn: () => api.rule(skillCode),
     placeholderData: keepPreviousData,
   });
@@ -110,7 +114,7 @@ export function RulePage({ skillCode }: { skillCode: string }) {
     <article className="rule">
       <header className="rule-idea">
         <h1>
-          <span className="rule-name" lang="pl">
+          <span className="rule-name" lang={language}>
             {rule.name}
           </span>{" "}
           <span className="rule-title">{rule.title}</span>

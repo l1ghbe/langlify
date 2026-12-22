@@ -2,6 +2,7 @@ import { useMutation } from "@tanstack/react-query";
 import { useEffect, useLayoutEffect, useRef } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
+import { useTargetLanguage } from "../targetLanguage";
 
 interface Props {
   exercise: Exercise;
@@ -12,6 +13,7 @@ interface Props {
 
 export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) {
   const { t, plural } = useI18n();
+  const language = useTargetLanguage();
   const nextButton = useRef<HTMLButtonElement>(null);
   const slot = useRef<HTMLSpanElement>(null);
   const endings = useRef<HTMLDivElement>(null);
@@ -47,7 +49,7 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
         <p key={exercise.translation} className="translation swap">
           {exercise.translation}
         </p>
-        <h1 className="phrase" lang="pl">
+        <h1 className="phrase" lang={language}>
           <span className="line">{exercise.before.slice(0, split)}</span>
           <span className="line">
             {exercise.before.slice(split)}
@@ -82,7 +84,7 @@ export function EndingExercise({ exercise, isLast, onNext, onOpenRule }: Props) 
             <button
               key={ending}
               type="button"
-              lang="pl"
+              lang={language}
               className="ending"
               aria-pressed={attempt.variables === ending && !attempt.isError}
               disabled={attempt.isPending || Boolean(result)}

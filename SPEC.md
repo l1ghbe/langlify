@@ -178,7 +178,6 @@ An attempt and its review card are saved in one transaction.
 | `GET /api/today` | Due cards, next story, weak skills |
 | `GET /api/stories/{id}` | A story and the saved step |
 | `PUT /api/stories/{id}/progress` | Save the step |
-| `GET /api/skills` | The list of topics |
 | `GET /api/skills/{code}` | A skill and its exercises, without the answers |
 | `GET /api/skills/{code}/rule` | The rule page of a topic |
 | `POST /api/exercises/{id}/attempts` | Check an answer and save it |

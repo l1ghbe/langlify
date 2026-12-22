@@ -24,6 +24,8 @@ class ExerciseOut(BaseModel):
     """Sent before the answer, so it must not contain the solution."""
 
     id: str
+    skill: str
+    topic: str
     before: str
     after: str
     options: list[str]
@@ -31,10 +33,42 @@ class ExerciseOut(BaseModel):
     state: State
 
 
+class ExampleOut(BaseModel):
+    """The part that changes is in brackets: "Piję kaw[ę]."."""
+
+    text: str
+    translation: str
+
+
 class TopicOut(BaseModel):
     code: str
     name: str
     title: str
+    example: ExampleOut
+    # 0: the topic is not written yet.
+    total: int
+    answered: int
+    due: int
+
+
+class SectionOut(BaseModel):
+    code: str
+    title: str
+    about: str
+    topics: list[TopicOut]
+
+
+class NextTopicOut(BaseModel):
+    code: str
+    name: str
+    is_started: bool
+
+
+class HomeOut(BaseModel):
+    language: str
+    due: int
+    next_topic: NextTopicOut | None
+    sections: list[SectionOut]
 
 
 class SkillOut(BaseModel):
@@ -44,23 +78,16 @@ class SkillOut(BaseModel):
     exercises: list[ExerciseOut]
 
 
-class RuleExampleOut(BaseModel):
-    """The ending is in brackets: "Piję kaw[ę]."."""
-
-    pl: str
-    translation: str
-
-
 class RulePointOut(BaseModel):
     text: str
-    example: RuleExampleOut
+    example: ExampleOut
 
 
 class SignalWordOut(BaseModel):
     word: str
     kind: Literal["verb", "preposition"]
     meaning: str
-    example: RuleExampleOut
+    example: ExampleOut
     contrast: RulePointOut | None
 
 
@@ -83,8 +110,8 @@ class RuleOut(BaseModel):
 
     @classmethod
     def of(cls, rule: RulePage, language: BaseLanguage) -> Self:
-        def example(item: RuleExample) -> RuleExampleOut:
-            return RuleExampleOut(pl=item.pl, translation=item.translation.in_language(language))
+        def example(item: RuleExample) -> ExampleOut:
+            return ExampleOut(text=item.text, translation=item.translation.in_language(language))
 
         def point(item: RulePoint) -> RulePointOut:
             return RulePointOut(text=item.text.in_language(language), example=example(item.example))

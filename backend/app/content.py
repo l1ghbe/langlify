@@ -10,7 +10,7 @@ from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from app.config import get_settings
-from app.db.models import Exercise, Rule, Skill, User
+from app.db.models import Exercise, Rule, Section, Skill, User
 from app.db.session import get_engine
 
 BaseLanguage = Literal["ru", "en"]
@@ -61,31 +61,28 @@ class EndingExercise(StrictModel):
         return f"{self.before}{self.accepted[0]}{self.after}"
 
 
-class SkillInfo(StrictModel):
-    code: str
-    language: str
-    level: Literal["A1", "A2", "B1"]
-    title: LocalizedText
-
-
 class SkillFile(StrictModel):
-    skill: SkillInfo
+    skill: str
     sources: list[str]
     exercises: list[EndingExercise] = Field(min_length=1)
 
 
-# The ending is in brackets: "Piję kaw[ę]." Empty brackets mean that nothing is added: "dom[]".
+# The part that changes is in brackets, wherever it is: "Piję kaw[ę].", "[Będę] czytać."
+# Empty brackets mean that nothing is added: "dom[]".
 MarkedText = Annotated[str, Field(pattern=r"^[^\[\]]*(\[[^\[\]]*\][^\[\]]*)+$")]
 
 
 def marked_words(text: str) -> list[str]:
-    """The words with a marked ending, without the brackets: "Piję kaw[ę]." gives ["kawę"]."""
+    """The words with a marked part, without the brackets: "Piję kaw[ę]." gives ["kawę"]."""
     return [word.replace("[", "").replace("]", "") for word in re.findall(r"\w*\[\w*\]\w*", text)]
 
 
-class RuleExample(StrictModel):
-    pl: MarkedText
+class Example(StrictModel):
+    text: MarkedText
     translation: LocalizedText
+
+
+class RuleExample(Example):
     # Set only when the example shows another case, for contrast.
     case: Literal["acc", "gen", "inst", "loc"] | None = None
 
@@ -143,38 +140,80 @@ class RulePage(StrictModel):
         ]
 
 
+class Topic(StrictModel):
+    code: str
+    level: Literal["A1", "A2", "B1"]
+    # In the language itself: "biernik".
+    name: str
+    title: LocalizedText
+    example: Example
+
+
+class CourseSection(StrictModel):
+    code: str
+    title: LocalizedText
+    about: LocalizedText
+    topics: list[Topic] = Field(min_length=1)
+
+
+class Course(StrictModel):
+    """The home screen of one language: its sections and topics, in order."""
+
+    language: str
+    sections: list[CourseSection] = Field(min_length=1)
+
+    @property
+    def topics(self) -> list[Topic]:
+        return [topic for section in self.sections for topic in section.topics]
+
+
 class Content(NamedTuple):
+    courses: list[Course]
     skills: list[SkillFile]
     rules: list[RulePage]
 
 
-def read_content(content_dir: Path) -> Content:
-    paths = sorted(content_dir.glob("*/exercises/*.json"))
-    files = [SkillFile.model_validate_json(path.read_text(encoding="utf-8")) for path in paths]
-    ids = [exercise.id for file in files for exercise in file.exercises]
-    if len(set(ids)) != len(ids):
-        raise ValueError("exercise ids must be unique")
+def _read[Model: BaseModel](content_dir: Path, pattern: str, model: type[Model]) -> list[Model]:
+    paths = sorted(content_dir.glob(pattern))
+    return [model.model_validate_json(path.read_text(encoding="utf-8")) for path in paths]
 
-    rule_paths = sorted(content_dir.glob("*/rules/*.json"))
-    rules = [RulePage.model_validate_json(path.read_text(encoding="utf-8")) for path in rule_paths]
-    if sorted(rule.skill for rule in rules) != sorted(file.skill.code for file in files):
-        raise ValueError("every topic needs exactly one rule page")
-    return Content(files, rules)
+
+def _has_repeats(items: list[str]) -> bool:
+    return len(set(items)) != len(items)
+
+
+def read_content(content_dir: Path) -> Content:
+    """Every folder is a language. Nothing here depends on which one."""
+    courses = _read(content_dir, "*/course.json", Course)
+    skills = _read(content_dir, "*/exercises/*.json", SkillFile)
+    rules = _read(content_dir, "*/rules/*.json", RulePage)
+
+    topics = [topic.code for course in courses for topic in course.topics]
+    if _has_repeats(topics):
+        raise ValueError("topic codes must be unique")
+    if _has_repeats([exercise.id for file in skills for exercise in file.exercises]):
+        raise ValueError("exercise ids must be unique")
+    written = sorted(file.skill for file in skills)
+    if sorted(rule.skill for rule in rules) != written or _has_repeats(written):
+        raise ValueError("every topic with exercises needs exactly one rule page")
+    if unknown := set(written) - set(topics):
+        raise ValueError(f"topics missing from course.json: {sorted(unknown)}")
+    return Content(courses, skills, rules)
 
 
 def load_content(session: Session, content: Content) -> None:
     """Safe to run again: changed items are updated, removed ones are hidden."""
     session.execute(update(Exercise).values(is_active=False))
+    session.execute(update(Skill).values(section_code=None))
     session.execute(delete(Rule))
+    session.execute(delete(Section))
+    for course in content.courses:
+        _load_course(session, course)
     for file in content.skills:
-        skill = file.skill.model_dump()
-        session.execute(
-            insert(Skill).values(skill).on_conflict_do_update(index_elements=["code"], set_=skill)
-        )
         for position, exercise in enumerate(file.exercises):
             row = {
                 "id": exercise.id,
-                "skill_code": file.skill.code,
+                "skill_code": file.skill,
                 "position": position,
                 "kind": exercise.kind,
                 "payload": exercise.model_dump(),
@@ -188,10 +227,40 @@ def load_content(session: Session, content: Content) -> None:
     )
 
 
+def _load_course(session: Session, course: Course) -> None:
+    for section_position, section in enumerate(course.sections):
+        session.execute(
+            insert(Section).values(
+                code=section.code,
+                language=course.language,
+                position=section_position,
+                title=section.title.model_dump(),
+                about=section.about.model_dump(),
+            )
+        )
+        for position, topic in enumerate(section.topics):
+            row = {
+                **topic.model_dump(),
+                "language": course.language,
+                "section_code": section.code,
+                "position": position,
+            }
+            session.execute(
+                insert(Skill).values(row).on_conflict_do_update(index_elements=["code"], set_=row)
+            )
+
+
 def ensure_local_user(session: Session) -> None:
     """There is no sign-in yet, so the app works with one local user."""
     if session.scalar(select(User).limit(1)) is None:
-        session.add(User(display_name="Local user", base_language="ru", ui_language=None))
+        session.add(
+            User(
+                display_name="Local user",
+                target_language="pl",
+                base_language="ru",
+                ui_language=None,
+            )
+        )
 
 
 def main() -> None:

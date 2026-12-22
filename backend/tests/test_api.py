@@ -23,7 +23,16 @@ def state(client: TestClient) -> str:
 
 def test_solution_is_not_sent_before_the_answer(client: TestClient) -> None:
     exercise = client.get(SKILL).json()["exercises"][0]
-    assert set(exercise) == {"id", "before", "after", "options", "translation", "state"}
+    assert set(exercise) == {
+        "id",
+        "skill",
+        "topic",
+        "before",
+        "after",
+        "options",
+        "translation",
+        "state",
+    }
 
 
 def test_correct_answer(client: TestClient) -> None:
@@ -90,14 +99,44 @@ def test_rule_page_follows_the_language(client: TestClient) -> None:
     rule = client.get(f"{SKILL}/rule").json()
     assert rule["name"] == "biernik"
     assert rule["title"] == "Винительный падеж"
-    assert rule["idea"]["example"]["pl"] == "Piję kaw[ę]."
+    assert rule["idea"]["example"]["text"] == "Piję kaw[ę]."
 
     client.patch("/api/me", json={"base_language": "en"})
     assert client.get(f"{SKILL}/rule").json()["title"] == "Accusative case"
     assert client.get("/api/skills/nope/rule").status_code == 404
 
 
-def test_topics_are_listed(client: TestClient) -> None:
-    topics = client.get("/api/skills").json()
-    assert [topic["name"] for topic in topics] == ["biernik", "dopełniacz"]
-    assert client.get(f"/api/skills/{topics[1]['code']}/rule").json()["name"] == "dopełniacz"
+def test_home_shows_all_sections_and_progress(client: TestClient, clock: Clock) -> None:
+    home = client.get("/api/home").json()
+    assert [len(section["topics"]) for section in home["sections"]] == [7, 4, 4]
+    assert home["next_topic"] == {
+        "code": "pl.case.genitive",
+        "name": "dopełniacz",
+        "is_started": False,
+    }
+
+    answer(client, "a")
+    home = client.get("/api/home").json()
+    topics = {topic["code"]: topic for topic in home["sections"][0]["topics"]}
+    accusative = topics["pl.case.accusative"]
+    assert (accusative["answered"], accusative["total"], accusative["due"]) == (1, 10, 0)
+    assert topics["pl.case.dative"]["total"] == 0
+    # The topic left in the middle is offered before a new one.
+    assert home["next_topic"]["name"] == "biernik"
+    assert home["next_topic"]["is_started"]
+
+    clock.now += timedelta(days=1)
+    assert client.get("/api/home").json()["due"] == 1
+
+
+def test_mistakes_of_all_topics_are_repeated_together(client: TestClient, clock: Clock) -> None:
+    answer(client, "a")
+    client.post("/api/exercises/pl-gen-001/attempts", json={"answer": "a"})
+    assert client.get("/api/reviews/due").json() == []
+
+    clock.now += timedelta(days=1)
+    due = client.get("/api/reviews/due").json()
+    assert [(item["id"], item["topic"]) for item in due] == [
+        ("pl-acc-001", "biernik"),
+        ("pl-gen-001", "dopełniacz"),
+    ]

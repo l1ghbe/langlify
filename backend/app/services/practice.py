@@ -23,6 +23,7 @@ class NotFoundError(Exception):
 
 @dataclass(frozen=True, slots=True)
 class PracticeItem:
+    skill: Skill
     exercise: EndingExercise
     state: State
 
@@ -64,12 +65,35 @@ def list_practice(
     )
     items = [
         PracticeItem(
+            skill=skill,
             exercise=EndingExercise.model_validate(row.payload),
             state=_state(_to_card(cards.get(row.id)), answered=row.id in answered, now=now),
         )
         for row in exercises
     ]
     return skill, items
+
+
+def list_due(session: Session, user: User, now: datetime) -> list[PracticeItem]:
+    """Mistakes to repeat now, from all topics of the language. The oldest come first."""
+    rows = session.execute(
+        select(Skill, Exercise)
+        .join(Exercise, Exercise.skill_code == Skill.code)
+        .join(ReviewCard, ReviewCard.exercise_id == Exercise.id)
+        .where(
+            ReviewCard.user_id == user.id,
+            ReviewCard.learned_at.is_(None),
+            ReviewCard.due_at <= now,
+            Exercise.is_active,
+            Skill.language == user.target_language,
+            Skill.section_code.is_not(None),
+        )
+        .order_by(ReviewCard.due_at, Exercise.id)
+    ).all()
+    return [
+        PracticeItem(skill, EndingExercise.model_validate(exercise.payload), "due")
+        for skill, exercise in rows
+    ]
 
 
 def answer_exercise(
