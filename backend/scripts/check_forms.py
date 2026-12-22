@@ -20,7 +20,13 @@ CASE_TAGS = {
     "pl.case.vocative": "voc",
 }
 
+# How the dictionary marks the forms of a verb topic. A perfective verb in "fin" is the future.
+VERB_TAGS = {
+    "pl.verb.present": ("fin", "imperf"),
+}
+
 NUMBERS = ("sg", "pl")
+PERSONS = ("sg:pri", "sg:sec", "sg:ter", "pl:pri", "pl:sec", "pl:ter")
 
 dictionary = morfeusz2.Morfeusz(expand_tags=True)
 problems = 0
@@ -54,6 +60,9 @@ def check_exercises(file: SkillFile, case: str) -> None:
 
 
 def check_rule(rule: RulePage, case: str) -> None:
+    if rule.endings is None:
+        report(False, rule.name, "no endings")
+        return
     for number, rows in (("sg", rule.endings.singular), ("pl", rule.endings.plural)):
         for row in rows:
             [form] = marked_words(row.form)
@@ -74,6 +83,53 @@ def check_rule(rule: RulePage, case: str) -> None:
         check_example(rule.name, example.text, example.case or case)
 
 
+def persons_of(word: str, tags: tuple[str, str]) -> dict[str, set[str]]:
+    """For every verb that has this form: who does it, for example "sg:pri" for "I"."""
+    kind, aspect = tags
+    found: dict[str, set[str]] = {}
+    for _, _, (_, entry, tag, _, _) in dictionary.analyse(word):
+        parts = tag.split(":")
+        if parts[0] == kind and aspect in parts[3].split("."):
+            lemma = entry.split(":")[0]
+            persons = {f"{n}:{p}" for n in parts[1].split(".") for p in parts[2].split(".")}
+            found.setdefault(lemma, set()).update(persons)
+    return found
+
+
+def check_verb_exercises(file: SkillFile, tags: tuple[str, str]) -> None:
+    """All options are forms of one verb, and only the accepted one is for the right person."""
+    for exercise in file.exercises:
+        stem = exercise.before.split()[-1]
+        forms = {ending: persons_of(stem + ending, tags) for ending in exercise.options}
+        common = set.intersection(*(set(entries) for entries in forms.values()))
+        if exercise.person is None:
+            report(False, exercise.id, "no person")
+            continue
+        who = PERSONS[exercise.person - 1 + 3 * NUMBERS.index(exercise.number)]
+        for ending, entries in forms.items():
+            persons = set().union(*(entries[lemma] for lemma in common))
+            ok = bool(persons) and (who in persons) == (ending in exercise.accepted)
+            report(ok, exercise.id, stem + ending, who, sorted(persons), *sorted(common))
+
+
+def check_verb_rule(rule: RulePage, tags: tuple[str, str]) -> None:
+    if rule.conjugation is None:
+        report(False, rule.name, "no conjugation")
+        return
+    for table in rule.conjugation.verbs:
+        for who, text in zip(PERSONS, table.forms, strict=True):
+            [form] = marked_words(text)
+            persons = persons_of(form, tags).get(table.verb, set())
+            report(who in persons, rule.name, table.verb, form, who, sorted(persons))
+    for example in rule.examples:
+        check_verb_example(rule.name, example.text, tags)
+
+
+def check_verb_example(name: str, text: str, tags: tuple[str, str]) -> None:
+    for word in marked_words(text):
+        report(bool(persons_of(word, tags)), name, word, persons_of(word, tags))
+
+
 def check_example(name: str, text: str, case: str) -> None:
     for word in marked_words(text):
         kinds = ("subst", "adj")
@@ -90,6 +146,8 @@ def check_course(course: Course) -> None:
     for topic in course.topics:
         if case := CASE_TAGS.get(topic.code):
             check_example(topic.name, topic.example.text, case)
+        elif tags := VERB_TAGS.get(topic.code):
+            check_verb_example(topic.name, topic.example.text, tags)
 
 
 def readings(word: str) -> set[str]:
@@ -140,10 +198,15 @@ def main() -> int:
     for file in content.skills:
         if file.skill in CASE_TAGS:
             check_exercises(file, CASE_TAGS[file.skill])
+        elif file.skill in VERB_TAGS:
+            check_verb_exercises(file, VERB_TAGS[file.skill])
         else:
             check_word_exercises(file)
     for rule in content.rules:
-        check_rule(rule, CASE_TAGS[rule.skill])
+        if rule.skill in VERB_TAGS:
+            check_verb_rule(rule, VERB_TAGS[rule.skill])
+        else:
+            check_rule(rule, CASE_TAGS[rule.skill])
     for page in content.words:
         check_words(page)
     return 1 if problems else 0

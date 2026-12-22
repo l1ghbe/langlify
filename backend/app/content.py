@@ -46,6 +46,8 @@ class ChoiceExercise(StrictModel):
     accepted: list[str] = Field(min_length=1)
     # One or many. Only the dictionary check needs it.
     number: Literal["sg", "pl"] = "sg"
+    # Who does it. Only for verbs, and only for the dictionary check.
+    person: Literal[1, 2, 3] | None = None
     translation: LocalizedText
     reason: LocalizedText
     mistakes: dict[str, LocalizedText] = {}
@@ -121,6 +123,35 @@ class EndingTables(StrictModel):
     plural: list[EndingRow] = Field(min_length=1)
 
 
+class Person(StrictModel):
+    """Who does it: "ja"."""
+
+    word: str
+    meaning: LocalizedText
+
+
+class VerbForms(StrictModel):
+    """One model verb. Other verbs of the same kind are named in the note."""
+
+    verb: str
+    meaning: LocalizedText
+    note: LocalizedText
+    forms: list[MarkedText] = Field(min_length=1)
+
+
+class Conjugation(StrictModel):
+    # In the order I, you, he, we, you, they. Every verb has its forms in the same order.
+    persons: list[Person] = Field(min_length=1)
+    verbs: list[VerbForms] = Field(min_length=1)
+
+    @model_validator(mode="after")
+    def every_person_has_a_form(self) -> Self:
+        for verb in self.verbs:
+            if len(verb.forms) != len(self.persons):
+                raise ValueError(f"{verb.verb}: every person needs one form")
+        return self
+
+
 class RulePage(StrictModel):
     """When do I need this, and what do I change? The parts are described in SPEC, "Rule pages"."""
 
@@ -132,11 +163,19 @@ class RulePage(StrictModel):
     when: list[RulePoint] = Field(min_length=1)
     # Empty if the form does not depend on a verb or a preposition.
     signals: list[SignalWord] = []
-    endings: EndingTables
+    # What changes: a noun by gender and number, or a verb by person.
+    endings: EndingTables | None = None
+    conjugation: Conjugation | None = None
     traps: list[RulePoint] = Field(min_length=1)
     sources: list[str] = Field(min_length=1)
     checks: list[Check] = []
     human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def has_one_kind_of_table(self) -> Self:
+        if (self.endings is None) == (self.conjugation is None):
+            raise ValueError(f"{self.skill}: a rule needs endings or a conjugation")
+        return self
 
     @property
     def examples(self) -> list[RuleExample]:
