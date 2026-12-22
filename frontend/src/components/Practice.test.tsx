@@ -3,6 +3,7 @@ import { cleanup, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, expect, test, vi } from "vitest";
 import { api, type Exercise } from "../api/client";
+import { createTranslator, I18nContext, type Language } from "../i18n";
 import { buildQueue, Practice } from "./Practice";
 
 afterEach(() => {
@@ -87,4 +88,30 @@ test("a mistake waits for the other phrases, and repeats until it is right", asy
 
   expect(await screen.findByText("На сегодня всё")).toBeTruthy();
   expect(answer.mock.calls.map(([id]) => id)).toEqual(["1", "2", "1", "1"]);
+});
+
+test("changing the language keeps the answered phrase on the screen", async () => {
+  vi.spyOn(api, "skill")
+    .mockResolvedValueOnce(skill(exercise("1", "new"), exercise("2", "new")))
+    .mockResolvedValue({
+      ...skill({ ...exercise("1", "waiting"), translation: "A coffee, please." }, exercise("2", "new")),
+      title: "Topic",
+    });
+  mockAnswers();
+  const client = new QueryClient();
+  const inLanguage = (language: Language) => (
+    <I18nContext value={createTranslator(language)}>
+      <QueryClientProvider client={client}>
+        <Practice skillCode="x" />
+      </QueryClientProvider>
+    </I18nContext>
+  );
+  const { rerender } = render(inLanguage("ru"));
+  await press("a");
+  await screen.findByText("Не то окончание");
+
+  rerender(inLanguage("en"));
+  expect(await screen.findByText("A coffee, please.")).toBeTruthy();
+  expect(screen.getByText("Not this ending")).toBeTruthy();
+  expect(screen.getByRole("heading", { level: 1 }).textContent).toContain("kawę");
 });

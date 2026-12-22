@@ -1,5 +1,5 @@
 import { useMutation } from "@tanstack/react-query";
-import { useEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 
@@ -12,6 +12,8 @@ interface Props {
 export function EndingExercise({ exercise, isLast, onNext }: Props) {
   const { t, plural } = useI18n();
   const nextButton = useRef<HTMLButtonElement>(null);
+  const slot = useRef<HTMLSpanElement>(null);
+  const endings = useRef<HTMLDivElement>(null);
   const attempt = useMutation({ mutationFn: (ending: string) => api.answer(exercise.id, ending) });
   const result = attempt.data;
   const isCorrect = result?.verdict === "correct";
@@ -21,18 +23,37 @@ export function EndingExercise({ exercise, isLast, onNext }: Props) {
     if (result) nextButton.current?.focus();
   }, [result]);
 
+  // The right ending flies into the word from its own button. The movement itself is in styles.css;
+  // here we only measure where it starts.
+  useLayoutEffect(() => {
+    if (!shown || !slot.current) return;
+    const button = endings.current?.children[exercise.options.indexOf(shown)];
+    if (!button) return;
+    const from = button.getBoundingClientRect();
+    const to = slot.current.getBoundingClientRect();
+    const { style } = slot.current;
+    style.setProperty("--from-x", `${from.x + from.width / 2 - (to.x + to.width / 2)}px`);
+    style.setProperty("--from-y", `${from.y + from.height / 2 - (to.y + to.height / 2)}px`);
+    style.setProperty("--from-scale", `${from.height / (to.height || 1)}`);
+  }, [shown, exercise.options]);
+
   // The word that changes gets its own line; the rest of the phrase stays above it.
   const split = exercise.before.lastIndexOf(" ") + 1;
 
   return (
     <section className="exercise">
       <div className="phrase-side">
-        <p className="translation">{exercise.translation}</p>
+        <p key={exercise.translation} className="translation swap">
+          {exercise.translation}
+        </p>
         <h1 className="phrase" lang="pl">
           <span className="line">{exercise.before.slice(0, split)}</span>
           <span className="line">
             {exercise.before.slice(split)}
-            <span className={result ? "slot slot-filled" : "slot"}>
+            <span
+              ref={slot}
+              className={result ? `slot slot-filled ${isCorrect ? "slot-right" : "slot-calm"}` : "slot"}
+            >
               {shown ?? <span aria-label={t("emptyEnding")}>?</span>}
             </span>
           </span>
@@ -43,7 +64,7 @@ export function EndingExercise({ exercise, isLast, onNext }: Props) {
         <div className="feedback" aria-live="polite">
           {result ? (
             <>
-              <h2>{isCorrect ? t("correct") : t("wrong")}</h2>
+              <h2 className={isCorrect ? "pop" : undefined}>{isCorrect ? t("correct") : t("wrong")}</h2>
               <p>{result.reason}</p>
               {!isCorrect && <p className="returns">{t("repeatsToday")}</p>}
               {result.returns_in_days !== null && (
@@ -55,7 +76,7 @@ export function EndingExercise({ exercise, isLast, onNext }: Props) {
           )}
         </div>
 
-        <div className="endings">
+        <div className="endings" ref={endings}>
           {exercise.options.map((ending) => (
             <button
               key={ending}
