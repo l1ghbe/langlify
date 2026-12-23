@@ -2525,6 +2525,27 @@ li:not(:last-child) > .step::before {
   color: var(--mint);
 }
 
+.wide-table th,
+.wide-table td {
+  padding-block: 7px;
+  vertical-align: baseline;
+}
+
+.wide-table th {
+  width: 28%;
+}
+
+.wide-table td {
+  width: auto;
+}
+
+.wide-table .forms {
+  display: flex;
+  flex-wrap: wrap;
+  white-space: normal;
+  font-size: 32px;
+}
+
 .row-note {
   display: block;
   font-size: 17px;

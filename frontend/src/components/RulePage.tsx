@@ -52,13 +52,15 @@ interface EndingsProps {
   rows: (Omit<EndingRow, "note"> & { note: string | null })[];
   /** Set when the notes are words of the language that is learned. */
   noteLang?: string;
+  /** Rows of any length: a year in words does not fit on one line. */
+  isWide?: boolean;
 }
 
-function Endings({ caption, rows, noteLang }: EndingsProps) {
+function Endings({ caption, rows, noteLang, isWide }: EndingsProps) {
   const { t } = useI18n();
   const language = useTargetLanguage();
   return (
-    <table className="endings-table">
+    <table className={isWide ? "endings-table wide-table" : "endings-table"}>
       <caption>{caption}</caption>
       <thead className="visually-hidden">
         <tr>
@@ -151,6 +153,7 @@ function RuleArticle({ rule }: { rule: Rule }) {
                 </>
               }
               rows={table.rows}
+              isWide
             />
           ))}
         </div>
