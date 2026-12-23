@@ -35,6 +35,7 @@
           },
           "example": "Może pójdziemy do kina?",
           "topics": [
+            "pl.words.invite",
             "pl.verb.future"
           ]
         },
@@ -55,7 +56,9 @@
             "en": "make a short phone call"
           },
           "example": "Dzwonię w sprawie mieszkania.",
-          "topics": []
+          "topics": [
+            "pl.words.phone"
+          ]
         },
         {
           "text": {
@@ -64,6 +67,7 @@
           },
           "example": "Ten pokój jest większy.",
           "topics": [
+            "pl.words.feelings",
             "pl.sentence.comparison"
           ]
         }
@@ -92,6 +96,7 @@
           },
           "example": "Tu nie wolno palić.",
           "topics": [
+            "pl.words.signs",
             "pl.verb.imperative"
           ]
         }
@@ -172,7 +177,9 @@
             "en": "men and everybody else: oni, one"
           },
           "example": "mili panowie, miłe panie",
-          "topics": []
+          "topics": [
+            "pl.sentence.men"
+          ]
         }
       ]
     },
@@ -189,6 +196,7 @@
           },
           "example": "ciemnozielona kurtka",
           "topics": [
+            "pl.words.clothes",
             "pl.words.colours"
           ]
         },
@@ -228,7 +236,9 @@
             "en": "bank, post office, library"
           },
           "example": "Chcę wysłać paczkę.",
-          "topics": []
+          "topics": [
+            "pl.words.services"
+          ]
         },
         {
           "text": {
@@ -236,7 +246,51 @@
             "en": "nature and animals"
           },
           "example": "las, jezioro, ptak",
-          "topics": []
+          "topics": [
+            "pl.words.nature"
+          ]
+        },
+        {
+          "text": {
+            "ru": "ресторан и блюда",
+            "en": "restaurants and dishes"
+          },
+          "example": "Stolik dla dwóch osób.",
+          "topics": [
+            "pl.words.restaurant",
+            "pl.words.food"
+          ]
+        },
+        {
+          "text": {
+            "ru": "учёба, оценки, экзамен",
+            "en": "school, marks, exams"
+          },
+          "example": "Zdałam egzamin!",
+          "topics": [
+            "pl.words.school"
+          ]
+        },
+        {
+          "text": {
+            "ru": "интернет, новости, телевидение",
+            "en": "internet, news, television"
+          },
+          "example": "Oglądam wiadomości.",
+          "topics": [
+            "pl.words.media"
+          ]
+        },
+        {
+          "text": {
+            "ru": "достопримечательности",
+            "en": "sights"
+          },
+          "example": "Zwiedzamy zamek.",
+          "topics": [
+            "pl.words.sights",
+            "pl.words.town"
+          ]
         }
       ]
     }
@@ -383,7 +437,8 @@
               "why": {
                 "ru": "«cały dzień padało» – весь день шёл дождь. Слово deszcz часто пропускают.",
                 "en": "“cały dzień padało”: it rained all day. The word deszcz is often left out."
-              }
+              },
+              "topic": "pl.words.weather"
             },
             {
               "id": "2",
@@ -536,7 +591,8 @@
               "why": {
                 "ru": "«Karta nic nie kosztuje». 20 грошей – это за день опоздания.",
                 "en": "“Karta nic nie kosztuje.” The 20 groszy are for each late day."
-              }
+              },
+              "topic": "pl.words.services"
             },
             {
               "id": "2",
@@ -565,7 +621,8 @@
               "why": {
                 "ru": "nie wolno – нельзя. Похоже на «не вольно», то есть нет свободы.",
                 "en": "nie wolno is “not allowed”."
-              }
+              },
+              "topic": "pl.words.services"
             }
           ]
         }
@@ -808,7 +865,8 @@
               "why": {
                 "ru": "Kurtka – куртка. Walizka – чемодан, szklanka – стакан.",
                 "en": "Kurtka is a jacket, walizka a suitcase, szklanka a glass."
-              }
+              },
+              "topic": "pl.words.clothes"
             },
             {
               "id": "2",
@@ -822,7 +880,8 @@
               "why": {
                 "ru": "Poczta – почта. Идут na pocztę, как «на почту».",
                 "en": "Poczta is the post office."
-              }
+              },
+              "topic": "pl.words.services"
             },
             {
               "id": "3",
@@ -920,7 +979,8 @@
               "why": {
                 "ru": "niestety – к сожалению. Nie ma za co – «не за что».",
                 "en": "niestety is “unfortunately”. Nie ma za co is “don’t mention it”."
-              }
+              },
+              "topic": "pl.words.invite"
             },
             {
               "id": "2",
@@ -939,7 +999,7 @@
                 "ru": "rozmawiać z – разговаривать с. После z творительный: z Anną.",
                 "en": "rozmawiać z is “to talk with”, and then the instrumental: z Anną."
               },
-              "topic": "pl.case.instrumental"
+              "topic": "pl.words.phone"
             },
             {
               "id": "3",
@@ -977,7 +1037,7 @@
                 "ru": "Może в начале фразы – «может»: мягкое предложение.",
                 "en": "Może at the start is “maybe”: a gentle suggestion."
               },
-              "topic": "pl.verb.future"
+              "topic": "pl.words.invite"
             },
             {
               "id": "5",
@@ -1014,7 +1074,8 @@
               "why": {
                 "ru": "«Ничего страшного». Nawzajem – «взаимно», в ответ на пожелание.",
                 "en": "“No harm done.” Nawzajem is “you too”, after a wish."
-              }
+              },
+              "topic": "pl.words.invite"
             }
           ]
         }

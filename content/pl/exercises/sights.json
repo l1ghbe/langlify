@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.sights",
+  "sources": [
+    "https://en.wiktionary.org/wiki/zamek",
+    "https://en.wiktionary.org/wiki/muzeum",
+    "https://en.wiktionary.org/wiki/pałac",
+    "https://en.wiktionary.org/wiki/rynek",
+    "https://en.wiktionary.org/wiki/pomnik",
+    "https://en.wiktionary.org/wiki/wieża",
+    "https://en.wiktionary.org/wiki/teatr",
+    "https://en.wiktionary.org/wiki/przewodnik",
+    "https://en.wiktionary.org/wiki/turysta",
+    "https://en.wiktionary.org/wiki/wystawa",
+    "https://en.wiktionary.org/wiki/wejście",
+    "https://en.wiktionary.org/wiki/widok"
+  ],
+  "exercises": [
+    {
+      "id": "pl-sgt-001",
+      "kind": "word",
+      "before": "",
+      "after": " jest nieczynne w poniedziałki.",
+      "options": [
+        "Wejście",
+        "Kino",
+        "Muzeum"
+      ],
+      "accepted": [
+        "Muzeum"
+      ],
+      "translation": {
+        "ru": "Музей закрыт по понедельникам.",
+        "en": "The museum is closed on Mondays."
+      },
+      "reason": {
+        "ru": "Muzeum это музей, и слово среднего рода.",
+        "en": "Muzeum is a museum."
+      },
+      "mistakes": {
+        "Wejście": {
+          "ru": "Wejście это вход.",
+          "en": "Wejście means: entrance."
+        },
+        "Kino": {
+          "ru": "Kino это кино.",
+          "en": "Kino means: a cinema."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-002",
+      "kind": "word",
+      "before": "Spotkamy się na ",
+      "after": ".",
+      "options": [
+        "zamku",
+        "rynku",
+        "widoku"
+      ],
+      "accepted": [
+        "rynku"
+      ],
+      "translation": {
+        "ru": "Встретимся на рыночной площади.",
+        "en": "Let us meet at the market square."
+      },
+      "reason": {
+        "ru": "Rynek это главная площадь, а не только рынок.",
+        "en": "Rynek is the main square."
+      },
+      "mistakes": {
+        "zamku": {
+          "ru": "Zamku это замок.",
+          "en": "Zamku means: castle."
+        },
+        "widoku": {
+          "ru": "Widoku это вид.",
+          "en": "Widoku means: view."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-003",
+      "kind": "word",
+      "before": "Z wieży jest piękny ",
+      "after": ".",
+      "options": [
+        "widok",
+        "pomnik",
+        "turysta"
+      ],
+      "accepted": [
+        "widok"
+      ],
+      "translation": {
+        "ru": "С башни красивый вид.",
+        "en": "There is a beautiful view from the tower."
+      },
+      "reason": {
+        "ru": "Widok от widzieć, «видеть».",
+        "en": "Widok comes from widzieć, to see."
+      },
+      "mistakes": {
+        "pomnik": {
+          "ru": "Pomnik это памятник.",
+          "en": "Pomnik means: monument."
+        },
+        "turysta": {
+          "ru": "Turysta это турист.",
+          "en": "Turysta means: tourist."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-004",
+      "kind": "word",
+      "before": "Król mieszkał w tym ",
+      "after": ".",
+      "options": [
+        "pomniku",
+        "teatrze",
+        "zamku"
+      ],
+      "accepted": [
+        "zamku"
+      ],
+      "translation": {
+        "ru": "Король жил в этом замке.",
+        "en": "The king lived in this castle."
+      },
+      "reason": {
+        "ru": "Zamek это замок.",
+        "en": "Zamek is a castle."
+      },
+      "mistakes": {
+        "pomniku": {
+          "ru": "Pomniku это памятник.",
+          "en": "Pomniku means: monument."
+        },
+        "teatrze": {
+          "ru": "Teatrze это театр.",
+          "en": "Teatrze means: theatre."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-005",
+      "kind": "word",
+      "before": "Wchodzimy na ",
+      "after": ".",
+      "options": [
+        "wystawę",
+        "wieżę",
+        "scenę"
+      ],
+      "accepted": [
+        "wieżę"
+      ],
+      "translation": {
+        "ru": "Мы поднимаемся на башню.",
+        "en": "We are climbing the tower."
+      },
+      "reason": {
+        "ru": "Wieża это башня, как «вежа».",
+        "en": "Wieża is a tower."
+      },
+      "mistakes": {
+        "wystawę": {
+          "ru": "Wystawę это выставка.",
+          "en": "Wystawę means: exhibition."
+        },
+        "scenę": {
+          "ru": "Scenę это сцена.",
+          "en": "Scenę means: a stage."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-006",
+      "kind": "word",
+      "before": "",
+      "after": " opowiada o historii.",
+      "options": [
+        "Przewodnik",
+        "Turysta",
+        "Kelner"
+      ],
+      "accepted": [
+        "Przewodnik"
+      ],
+      "translation": {
+        "ru": "Гид рассказывает об истории.",
+        "en": "The guide is talking about history."
+      },
+      "reason": {
+        "ru": "Przewodnik ведёт за собой: prowadzić.",
+        "en": "A przewodnik leads people: prowadzić."
+      },
+      "mistakes": {
+        "Turysta": {
+          "ru": "Turysta это турист.",
+          "en": "Turysta means: tourist."
+        },
+        "Kelner": {
+          "ru": "Kelner это официант.",
+          "en": "Kelner means: a waiter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-007",
+      "kind": "word",
+      "before": "",
+      "after": " stoi w parku.",
+      "options": [
+        "Teatr",
+        "Pałac",
+        "Pomnik"
+      ],
+      "accepted": [
+        "Pomnik"
+      ],
+      "translation": {
+        "ru": "Памятник стоит в парке.",
+        "en": "The monument is in the park."
+      },
+      "reason": {
+        "ru": "Pomnik похоже на «помнить».",
+        "en": "Pomnik keeps a memory: pamięć."
+      },
+      "mistakes": {
+        "Teatr": {
+          "ru": "Teatr это театр.",
+          "en": "Teatr means: theatre."
+        },
+        "Pałac": {
+          "ru": "Pałac это дворец.",
+          "en": "Pałac means: palace."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-008",
+      "kind": "word",
+      "before": "Kupiłam bilety do ",
+      "after": ".",
+      "options": [
+        "pałacu",
+        "teatru",
+        "zamku"
+      ],
+      "accepted": [
+        "teatru"
+      ],
+      "translation": {
+        "ru": "Я купила билеты в театр. (Говорит женщина.)",
+        "en": "I bought theatre tickets. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Teatr это театр, без «е» в конце.",
+        "en": "Teatr is a theatre."
+      },
+      "mistakes": {
+        "pałacu": {
+          "ru": "Pałacu это дворец.",
+          "en": "Pałacu means: palace."
+        },
+        "zamku": {
+          "ru": "Zamku это замок.",
+          "en": "Zamku means: castle."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-009",
+      "kind": "word",
+      "before": "",
+      "after": " jest otwarta do maja.",
+      "options": [
+        "Wystawa",
+        "Wieża",
+        "Restauracja"
+      ],
+      "accepted": [
+        "Wystawa"
+      ],
+      "translation": {
+        "ru": "Выставка открыта до мая.",
+        "en": "The exhibition is open until May."
+      },
+      "reason": {
+        "ru": "Wystawa это выставка.",
+        "en": "Wystawa is an exhibition."
+      },
+      "mistakes": {
+        "Wieża": {
+          "ru": "Wieża это башня.",
+          "en": "Wieża means: tower."
+        },
+        "Restauracja": {
+          "ru": "Restauracja это ресторан.",
+          "en": "Restauracja means: a restaurant."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-010",
+      "kind": "word",
+      "before": "Gdzie jest ",
+      "after": "?",
+      "options": [
+        "wyjście",
+        "muzeum",
+        "wejście"
+      ],
+      "accepted": [
+        "wejście"
+      ],
+      "translation": {
+        "ru": "Где вход?",
+        "en": "Where is the entrance?"
+      },
+      "reason": {
+        "ru": "We- внутрь, wy- наружу: wejście и wyjście.",
+        "en": "We- is in, wy- is out: wejście and wyjście."
+      },
+      "mistakes": {
+        "wyjście": {
+          "ru": "Wyjście это выход.",
+          "en": "Wyjście means: the exit."
+        },
+        "muzeum": {
+          "ru": "Muzeum это музей.",
+          "en": "Muzeum means: museum."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

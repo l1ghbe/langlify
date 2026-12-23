@@ -91,14 +91,32 @@
       },
       "parts": [
         "pl.case.dative",
+        "pl.sentence.pronouns.a2",
+        "pl.words.clothes",
+        "pl.sentence.comparison",
+        "pl.verb.aspect",
+        "pl.words.invite",
         "pl.number.order",
         "pl.number.date",
-        "pl.verb.aspect",
-        "pl.case.genitive.a2",
-        "pl.case.vocative",
-        "pl.words.colours.a2",
+        "pl.words.phone",
+        "pl.verb.conditional",
+        "pl.sentence.linking.a2",
+        "pl.words.home",
+        "pl.words.restaurant",
+        "pl.sentence.adjectives",
         "pl.verb.imperative",
-        "pl.verb.conditional"
+        "pl.words.health",
+        "pl.words.feelings",
+        "pl.sentence.men",
+        "pl.words.services",
+        "pl.case.genitive.a2",
+        "pl.words.travel",
+        "pl.words.sights",
+        "pl.case.vocative",
+        "pl.words.nature",
+        "pl.words.school",
+        "pl.words.media",
+        "pl.words.colours.a2"
       ]
     },
     {
@@ -117,15 +135,10 @@
       },
       "parts": [
         "pl.sentence.linking",
-        "pl.words.home",
-        "pl.sentence.adjectives",
         "pl.words.work",
-        "pl.sentence.comparison",
         "pl.case.genitive.b1",
-        "pl.words.health",
         "pl.sentence.pronouns",
         "pl.verb.aspect.b1",
-        "pl.words.travel",
         "pl.sentence.which",
         "pl.words.colours.b1"
       ]
@@ -984,6 +997,216 @@
           ]
         },
         {
+          "code": "pl.words.clothes",
+          "name": "ubrania",
+          "title": {
+            "ru": "Одежда и обувь",
+            "en": "Clothes and shoes"
+          },
+          "example": {
+            "text": "Załóż ciepłą [kurtkę].",
+            "translation": {
+              "ru": "Надень тёплую куртку.",
+              "en": "Put on a warm jacket."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.clothes",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.restaurant",
+          "name": "w restauracji",
+          "title": {
+            "ru": "В ресторане",
+            "en": "At a restaurant"
+          },
+          "example": {
+            "text": "Poproszę [rachunek].",
+            "translation": {
+              "ru": "Счёт, пожалуйста.",
+              "en": "The bill, please."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.restaurant",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.invite",
+          "name": "propozycje",
+          "title": {
+            "ru": "Пригласить, согласиться, отказаться",
+            "en": "Invite, accept, refuse"
+          },
+          "example": {
+            "text": "[Może] pójdziemy do kina?",
+            "translation": {
+              "ru": "Может, сходим в кино?",
+              "en": "How about going to the cinema?"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.invite",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.phone",
+          "name": "rozmowa telefoniczna",
+          "title": {
+            "ru": "Разговор по телефону",
+            "en": "Phone calls"
+          },
+          "example": {
+            "text": "Dzwonię w [sprawie] pracy.",
+            "translation": {
+              "ru": "Я звоню по поводу работы.",
+              "en": "I am calling about the job."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.phone",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.feelings",
+          "name": "uczucia i opinie",
+          "title": {
+            "ru": "Чувства и мнение",
+            "en": "Feelings and opinions"
+          },
+          "example": {
+            "text": "[Cieszę] się, że jesteś.",
+            "translation": {
+              "ru": "Я рад, что ты здесь.",
+              "en": "I am glad you are here."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.feelings",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.services",
+          "name": "usługi",
+          "title": {
+            "ru": "Банк, почта, библиотека",
+            "en": "Bank, post office, library"
+          },
+          "example": {
+            "text": "Chcę wysłać [paczkę].",
+            "translation": {
+              "ru": "Я хочу отправить посылку.",
+              "en": "I want to send a parcel."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.services",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.sights",
+          "name": "zwiedzanie",
+          "title": {
+            "ru": "Что посмотреть в городе",
+            "en": "Sightseeing"
+          },
+          "example": {
+            "text": "Zwiedzamy [zamek].",
+            "translation": {
+              "ru": "Мы осматриваем замок.",
+              "en": "We are visiting the castle."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.sights",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.nature",
+          "name": "przyroda",
+          "title": {
+            "ru": "Природа и животные",
+            "en": "Nature and animals"
+          },
+          "example": {
+            "text": "Idziemy do [lasu].",
+            "translation": {
+              "ru": "Мы идём в лес.",
+              "en": "We are going to the forest."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.nature",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.school",
+          "name": "nauka",
+          "title": {
+            "ru": "Учёба",
+            "en": "School and learning"
+          },
+          "example": {
+            "text": "Jutro mam [egzamin].",
+            "translation": {
+              "ru": "Завтра у меня экзамен.",
+              "en": "I have an exam tomorrow."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.school",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.media",
+          "name": "media i internet",
+          "title": {
+            "ru": "Интернет и новости",
+            "en": "Internet and news"
+          },
+          "example": {
+            "text": "Jakie jest [hasło]?",
+            "translation": {
+              "ru": "Какой пароль?",
+              "en": "What is the password?"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.media",
+              "level": "A2"
+            }
+          ]
+        },
+        {
           "code": "pl.words.family",
           "name": "rodzina",
           "title": {
@@ -1029,7 +1252,7 @@
             },
             {
               "code": "pl.words.home",
-              "level": "B1",
+              "level": "A2",
               "title": {
                 "ru": "Аренда и соседи",
                 "en": "Renting and neighbours"
@@ -1083,7 +1306,7 @@
             },
             {
               "code": "pl.words.health",
-              "level": "B1",
+              "level": "A2",
               "title": {
                 "ru": "У врача",
                 "en": "At the doctor’s"
@@ -1116,7 +1339,7 @@
             },
             {
               "code": "pl.words.travel",
-              "level": "B1",
+              "level": "A2",
               "title": {
                 "ru": "Поездка и багаж",
                 "en": "Trips and luggage"
@@ -1259,11 +1482,32 @@
             },
             {
               "code": "pl.sentence.adjectives",
-              "level": "B1",
+              "level": "A2",
               "title": {
                 "ru": "Какого, какому, каким",
                 "en": "In every case"
               }
+            }
+          ]
+        },
+        {
+          "code": "pl.sentence.men",
+          "name": "oni, one",
+          "title": {
+            "ru": "Мужчины и все остальные",
+            "en": "Men and everybody else"
+          },
+          "example": {
+            "text": "To są mil[i] panowie.",
+            "translation": {
+              "ru": "Это приятные мужчины.",
+              "en": "These are nice men."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sentence.men",
+              "level": "A2"
             }
           ]
         },
@@ -1284,7 +1528,7 @@
           "parts": [
             {
               "code": "pl.sentence.comparison",
-              "level": "B1"
+              "level": "A2"
             }
           ]
         },
@@ -1309,6 +1553,14 @@
               "title": {
                 "ru": "Мой, твой, этот, его",
                 "en": "My, your, this, his"
+              }
+            },
+            {
+              "code": "pl.sentence.pronouns.a2",
+              "level": "A2",
+              "title": {
+                "ru": "Меня, мне, со мной",
+                "en": "Me, to me, with me"
               }
             },
             {
@@ -1345,11 +1597,19 @@
               }
             },
             {
+              "code": "pl.sentence.linking.a2",
+              "level": "A2",
+              "title": {
+                "ru": "Что, чтобы, когда",
+                "en": "That, so that, when"
+              }
+            },
+            {
               "code": "pl.sentence.linking",
               "level": "B1",
               "title": {
-                "ru": "Что, чтобы, если",
-                "en": "That, so that, if"
+                "ru": "Если, хотя, чтобы ты",
+                "en": "If, although, so that you"
               }
             }
           ]

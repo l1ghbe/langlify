@@ -1,0 +1,492 @@
+{
+  "skill": "pl.sentence.pronouns.a2",
+  "sources": [
+    "https://elon.io/grammar/polish/pronouns/personal/declension-stressed-clitic",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-prb-001",
+      "kind": "word",
+      "before": "Znam ",
+      "after": " od roku.",
+      "options": [
+        "mu",
+        "on",
+        "go"
+      ],
+      "accepted": [
+        "go"
+      ],
+      "translation": {
+        "ru": "Я знаю его год.",
+        "en": "I have known him for a year."
+      },
+      "reason": {
+        "ru": "Знаю кого? Его: go.",
+        "en": "I know whom? Him: go."
+      },
+      "mistakes": {
+        "mu": {
+          "ru": "Mu это «ему»: daję mu.",
+          "en": "Mu is “to him”: daję mu."
+        },
+        "on": {
+          "ru": "On это «он»: on pracuje.",
+          "en": "On is “he”: on pracuje."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-002",
+      "kind": "word",
+      "before": "Bardzo ",
+      "after": " kocham.",
+      "options": [
+        "jej",
+        "ją",
+        "ona"
+      ],
+      "accepted": [
+        "ją"
+      ],
+      "translation": {
+        "ru": "Я очень её люблю.",
+        "en": "I love her very much."
+      },
+      "reason": {
+        "ru": "Люблю кого? Её: ją.",
+        "en": "I love whom? Her: ją."
+      },
+      "mistakes": {
+        "jej": {
+          "ru": "Jej это «ей»: daję jej.",
+          "en": "Jej is “to her”: daję jej."
+        },
+        "ona": {
+          "ru": "Ona это «она»: ona śpi.",
+          "en": "Ona is “she”: ona śpi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-003",
+      "kind": "word",
+      "before": "Pomagam ",
+      "after": " w domu.",
+      "options": [
+        "jej",
+        "ją",
+        "ona"
+      ],
+      "accepted": [
+        "jej"
+      ],
+      "translation": {
+        "ru": "Я помогаю ей дома.",
+        "en": "I help her at home."
+      },
+      "reason": {
+        "ru": "Помогаю кому? Ей: jej.",
+        "en": "Pomagam asks “to whom”: jej."
+      },
+      "mistakes": {
+        "ją": {
+          "ru": "Ją это «её»: widzę ją.",
+          "en": "Ją is for “I see her”: widzę ją."
+        },
+        "ona": {
+          "ru": "Ona это «она»: ona śpi.",
+          "en": "Ona is “she”: ona śpi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-004",
+      "kind": "word",
+      "before": "Daj ",
+      "after": " wody.",
+      "options": [
+        "mnie",
+        "ja",
+        "mi"
+      ],
+      "accepted": [
+        "mi"
+      ],
+      "translation": {
+        "ru": "Дай мне воды.",
+        "en": "Give me some water."
+      },
+      "reason": {
+        "ru": "Дай кому? Мне: mi.",
+        "en": "Give to whom? To me: mi."
+      },
+      "mistakes": {
+        "mnie": {
+          "ru": "Mnie после daj звучит неправильно, нужна короткая форма.",
+          "en": "After daj you need the short form."
+        },
+        "ja": {
+          "ru": "Ja это «я»: ja piję.",
+          "en": "Ja is “I”: ja piję."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-005",
+      "kind": "word",
+      "before": "Pójdziesz ze ",
+      "after": "?",
+      "options": [
+        "mnie",
+        "mną",
+        "mi"
+      ],
+      "accepted": [
+        "mną"
+      ],
+      "translation": {
+        "ru": "Пойдёшь со мной?",
+        "en": "Will you come with me?"
+      },
+      "reason": {
+        "ru": "С кем? Со мной: ze mną.",
+        "en": "With whom? Ze mną."
+      },
+      "mistakes": {
+        "mnie": {
+          "ru": "Mnie это «меня»: znasz mnie.",
+          "en": "Mnie is for “you know me”: znasz mnie."
+        },
+        "mi": {
+          "ru": "Mi это «мне»: daj mi.",
+          "en": "Mi is “to me”: daj mi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-006",
+      "kind": "word",
+      "before": "Czekam na ",
+      "after": ".",
+      "options": [
+        "ciebie",
+        "ci",
+        "ty"
+      ],
+      "accepted": [
+        "ciebie"
+      ],
+      "translation": {
+        "ru": "Я жду тебя.",
+        "en": "I am waiting for you."
+      },
+      "reason": {
+        "ru": "После предлога нужна длинная форма: na ciebie.",
+        "en": "After a preposition use the long form: na ciebie."
+      },
+      "mistakes": {
+        "ci": {
+          "ru": "Ci это «тебе»: daję ci.",
+          "en": "Ci is “to you”: daję ci."
+        },
+        "ty": {
+          "ru": "Ty это «ты»: ty czekasz.",
+          "en": "Ty is “you” who acts: ty czekasz."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-007",
+      "kind": "word",
+      "before": "Zapraszam ",
+      "after": " na kolację.",
+      "options": [
+        "wam",
+        "wy",
+        "was"
+      ],
+      "accepted": [
+        "was"
+      ],
+      "translation": {
+        "ru": "Я приглашаю вас на ужин. (Нескольких друзей.)",
+        "en": "I invite you to supper. (Several friends.)"
+      },
+      "reason": {
+        "ru": "Приглашаю кого? Вас: was.",
+        "en": "I invite whom? Was."
+      },
+      "mistakes": {
+        "wam": {
+          "ru": "Wam это «вам»: daję wam.",
+          "en": "Wam is “to you”: daję wam."
+        },
+        "wy": {
+          "ru": "Wy это «вы»: wy jecie.",
+          "en": "Wy is “you” who act: wy jecie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-008",
+      "kind": "word",
+      "before": "Podoba ",
+      "after": " się ten film.",
+      "options": [
+        "mnie",
+        "mi",
+        "ja"
+      ],
+      "accepted": [
+        "mi"
+      ],
+      "translation": {
+        "ru": "Мне нравится этот фильм.",
+        "en": "I like this film."
+      },
+      "reason": {
+        "ru": "Нравится кому? Мне: mi.",
+        "en": "It pleases whom? Mi."
+      },
+      "mistakes": {
+        "mnie": {
+          "ru": "Mnie ставят в начало: mnie się podoba.",
+          "en": "Mnie would stand first: mnie się podoba."
+        },
+        "ja": {
+          "ru": "Ja это «я».",
+          "en": "Ja is “I”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-009",
+      "kind": "word",
+      "before": "Często z ",
+      "after": " rozmawiam.",
+      "options": [
+        "nim",
+        "go",
+        "nią"
+      ],
+      "accepted": [
+        "nim"
+      ],
+      "translation": {
+        "ru": "Я часто с ним разговариваю.",
+        "en": "I often talk with him."
+      },
+      "reason": {
+        "ru": "С ним: z nim, тоже на n-.",
+        "en": "With him: z nim, with an n-."
+      },
+      "mistakes": {
+        "go": {
+          "ru": "Go это «его»: znam go.",
+          "en": "Go is for “I know him”: znam go."
+        },
+        "nią": {
+          "ru": "Nią это «с ней».",
+          "en": "Nią is “with her”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-010",
+      "kind": "word",
+      "before": "Dziękuję ",
+      "after": " za pomoc!",
+      "options": [
+        "pan",
+        "pana",
+        "panu"
+      ],
+      "accepted": [
+        "panu"
+      ],
+      "translation": {
+        "ru": "Спасибо вам за помощь! (Мужчине.)",
+        "en": "Thank you for your help! (To a man.)"
+      },
+      "reason": {
+        "ru": "Спасибо кому? Panu.",
+        "en": "Thanks to whom? Panu."
+      },
+      "mistakes": {
+        "pan": {
+          "ru": "Pan только называет: pan mówi.",
+          "en": "Pan is for the man who acts: pan mówi."
+        },
+        "pana": {
+          "ru": "Pana это «вас»: znam pana.",
+          "en": "Pana is for “I know you”: znam pana."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-011",
+      "kind": "order",
+      "accepted": [
+        "Mama kupiła mi kurtkę.",
+        "Mama mi kupiła kurtkę.",
+        "Kurtkę kupiła mi mama.",
+        "Kurtkę mama mi kupiła.",
+        "Kupiła mi mama kurtkę."
+      ],
+      "extra": [
+        "mnie"
+      ],
+      "translation": {
+        "ru": "Мама купила мне куртку.",
+        "en": "Mum bought me a jacket."
+      },
+      "reason": {
+        "ru": "Купила кому? Мне: mi.",
+        "en": "Bought for whom? Mi."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-012",
+      "kind": "order",
+      "accepted": [
+        "Mieszkam z nimi od roku.",
+        "Od roku mieszkam z nimi.",
+        "Od roku z nimi mieszkam.",
+        "Z nimi mieszkam od roku.",
+        "Mieszkam od roku z nimi."
+      ],
+      "extra": [
+        "ich"
+      ],
+      "translation": {
+        "ru": "Я живу с ними год.",
+        "en": "I have lived with them for a year."
+      },
+      "reason": {
+        "ru": "С ними: z nimi.",
+        "en": "With them: z nimi."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-013",
+      "kind": "correct",
+      "accepted": [
+        "Widzę ją codziennie."
+      ],
+      "wrong": "Widzę jej codziennie.",
+      "translation": {
+        "ru": "Я вижу её каждый день.",
+        "en": "I see her every day."
+      },
+      "reason": {
+        "ru": "Вижу кого? Её: ją.",
+        "en": "I see whom? Her: ją."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prb-014",
+      "kind": "translate",
+      "accepted": [
+        "Czy możesz mi pomóc?",
+        "Możesz mi pomóc?",
+        "Czy możesz pomóc mi?",
+        "Czy mi możesz pomóc?"
+      ],
+      "hint": "czy, móc, ja, pomóc",
+      "translation": {
+        "ru": "Ты можешь мне помочь?",
+        "en": "Can you help me?"
+      },
+      "reason": {
+        "ru": "Помочь кому? Мне: mi.",
+        "en": "Pomóc asks “to whom”: mi."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

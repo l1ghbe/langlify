@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.restaurant",
+  "sources": [
+    "https://en.wiktionary.org/wiki/menu",
+    "https://en.wiktionary.org/wiki/kelner",
+    "https://en.wiktionary.org/wiki/stolik",
+    "https://en.wiktionary.org/wiki/danie",
+    "https://en.wiktionary.org/wiki/deser",
+    "https://en.wiktionary.org/wiki/sałatka",
+    "https://en.wiktionary.org/wiki/rachunek",
+    "https://en.wiktionary.org/wiki/napiwek",
+    "https://en.wiktionary.org/wiki/talerz",
+    "https://en.wiktionary.org/wiki/widelec",
+    "https://en.wiktionary.org/wiki/nóż",
+    "https://en.wiktionary.org/wiki/łyżka"
+  ],
+  "exercises": [
+    {
+      "id": "pl-rst-001",
+      "kind": "word",
+      "before": "Poproszę ",
+      "after": ".",
+      "options": [
+        "talerz",
+        "deser",
+        "rachunek"
+      ],
+      "accepted": [
+        "rachunek"
+      ],
+      "translation": {
+        "ru": "Счёт, пожалуйста.",
+        "en": "The bill, please."
+      },
+      "reason": {
+        "ru": "Rachunek это счёт в ресторане.",
+        "en": "Rachunek is the bill."
+      },
+      "mistakes": {
+        "talerz": {
+          "ru": "Talerz это тарелка.",
+          "en": "Talerz means: plate."
+        },
+        "deser": {
+          "ru": "Deser это десерт.",
+          "en": "Deser means: dessert."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-002",
+      "kind": "word",
+      "before": "Poproszę ",
+      "after": " dla dwóch osób.",
+      "options": [
+        "nóż",
+        "stolik",
+        "widelec"
+      ],
+      "accepted": [
+        "stolik"
+      ],
+      "translation": {
+        "ru": "Столик на двоих, пожалуйста.",
+        "en": "A table for two, please."
+      },
+      "reason": {
+        "ru": "Дома stół, в кафе stolik.",
+        "en": "At home it is stół, in a café stolik."
+      },
+      "mistakes": {
+        "nóż": {
+          "ru": "Nóż это нож.",
+          "en": "Nóż means: knife."
+        },
+        "widelec": {
+          "ru": "Widelec это вилка.",
+          "en": "Widelec means: fork."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-003",
+      "kind": "word",
+      "before": "Zupę jemy ",
+      "after": ".",
+      "options": [
+        "łyżką",
+        "sałatką",
+        "szklanką"
+      ],
+      "accepted": [
+        "łyżką"
+      ],
+      "translation": {
+        "ru": "Суп едят ложкой.",
+        "en": "You eat soup with a spoon."
+      },
+      "reason": {
+        "ru": "Łyżka это ложка.",
+        "en": "Łyżka is a spoon."
+      },
+      "mistakes": {
+        "sałatką": {
+          "ru": "Sałatką это салат (блюдо).",
+          "en": "Sałatką means: salad."
+        },
+        "szklanką": {
+          "ru": "Szklanką это стакан.",
+          "en": "Szklanką means: a glass."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-004",
+      "kind": "word",
+      "before": "Mięso kroję ",
+      "after": ".",
+      "options": [
+        "widelcem",
+        "talerzem",
+        "nożem"
+      ],
+      "accepted": [
+        "nożem"
+      ],
+      "translation": {
+        "ru": "Мясо я режу ножом.",
+        "en": "I cut meat with a knife."
+      },
+      "reason": {
+        "ru": "Nóż, но nożem: ó меняется на o.",
+        "en": "Nóż, but nożem: ó turns into o."
+      },
+      "mistakes": {
+        "widelcem": {
+          "ru": "Widelcem это вилка.",
+          "en": "Widelcem means: fork."
+        },
+        "talerzem": {
+          "ru": "Talerzem это тарелка.",
+          "en": "Talerzem means: plate."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-005",
+      "kind": "word",
+      "before": "",
+      "after": " jest bardzo miły.",
+      "options": [
+        "Napiwek",
+        "Kelner",
+        "Rachunek"
+      ],
+      "accepted": [
+        "Kelner"
+      ],
+      "translation": {
+        "ru": "Официант очень приятный.",
+        "en": "The waiter is very nice."
+      },
+      "reason": {
+        "ru": "Kelner это официант.",
+        "en": "Kelner is a waiter."
+      },
+      "mistakes": {
+        "Napiwek": {
+          "ru": "Napiwek это чаевые.",
+          "en": "Napiwek means: tip."
+        },
+        "Rachunek": {
+          "ru": "Rachunek это счёт.",
+          "en": "Rachunek means: bill."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-006",
+      "kind": "word",
+      "before": "Na ",
+      "after": " jest ciasto z jabłkami.",
+      "options": [
+        "deser",
+        "talerz",
+        "stolik"
+      ],
+      "accepted": [
+        "deser"
+      ],
+      "translation": {
+        "ru": "На десерт пирог с яблоками.",
+        "en": "There is apple cake for dessert."
+      },
+      "reason": {
+        "ru": "Deser пишется с одной s.",
+        "en": "Deser is dessert."
+      },
+      "mistakes": {
+        "talerz": {
+          "ru": "Talerz это тарелка.",
+          "en": "Talerz means: plate."
+        },
+        "stolik": {
+          "ru": "Stolik это столик.",
+          "en": "Stolik means: table (in a café)."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-007",
+      "kind": "word",
+      "before": "Jakie ",
+      "after": " pan poleca?",
+      "options": [
+        "krzesło",
+        "menu",
+        "danie"
+      ],
+      "accepted": [
+        "danie"
+      ],
+      "translation": {
+        "ru": "Какое блюдо вы рекомендуете?",
+        "en": "Which dish do you recommend?"
+      },
+      "reason": {
+        "ru": "Danie это блюдо: то, что подают, dać.",
+        "en": "Danie comes from dać, to give: what is served."
+      },
+      "mistakes": {
+        "krzesło": {
+          "ru": "Krzesło это стул.",
+          "en": "Krzesło means: a chair."
+        },
+        "menu": {
+          "ru": "Menu это меню.",
+          "en": "Menu means: menu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-008",
+      "kind": "word",
+      "before": "Zostawiliśmy ",
+      "after": ".",
+      "options": [
+        "widelec",
+        "napiwek",
+        "rachunek"
+      ],
+      "accepted": [
+        "napiwek"
+      ],
+      "translation": {
+        "ru": "Мы оставили чаевые.",
+        "en": "We left a tip."
+      },
+      "reason": {
+        "ru": "Napiwek: «на пиво», как «на чай».",
+        "en": "Napiwek: money “for a beer”."
+      },
+      "mistakes": {
+        "widelec": {
+          "ru": "Widelec это вилка.",
+          "en": "Widelec means: fork."
+        },
+        "rachunek": {
+          "ru": "Rachunek это счёт.",
+          "en": "Rachunek means: bill."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-009",
+      "kind": "word",
+      "before": "Wezmę ",
+      "after": ".",
+      "options": [
+        "sałatkę",
+        "łyżkę",
+        "zupę"
+      ],
+      "accepted": [
+        "sałatkę"
+      ],
+      "translation": {
+        "ru": "Я возьму салат.",
+        "en": "I will have a salad."
+      },
+      "reason": {
+        "ru": "Sałatka это готовый салат.",
+        "en": "Sałatka is a salad on a plate."
+      },
+      "mistakes": {
+        "łyżkę": {
+          "ru": "Łyżkę это ложка.",
+          "en": "Łyżkę means: spoon."
+        },
+        "zupę": {
+          "ru": "Zupę это суп.",
+          "en": "Zupę means: soup."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-010",
+      "kind": "word",
+      "before": "",
+      "after": " jest gorący.",
+      "options": [
+        "Deser",
+        "Widelec",
+        "Talerz"
+      ],
+      "accepted": [
+        "Talerz"
+      ],
+      "translation": {
+        "ru": "Тарелка горячая.",
+        "en": "The plate is hot."
+      },
+      "reason": {
+        "ru": "Talerz это тарелка, и слово мужского рода.",
+        "en": "Talerz is a plate."
+      },
+      "mistakes": {
+        "Deser": {
+          "ru": "Deser это десерт.",
+          "en": "Deser means: dessert."
+        },
+        "Widelec": {
+          "ru": "Widelec это вилка.",
+          "en": "Widelec means: fork."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

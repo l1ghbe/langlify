@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.nature",
+  "sources": [
+    "https://en.wiktionary.org/wiki/las",
+    "https://en.wiktionary.org/wiki/drzewo",
+    "https://en.wiktionary.org/wiki/jezioro",
+    "https://en.wiktionary.org/wiki/rzeka",
+    "https://en.wiktionary.org/wiki/morze",
+    "https://en.wiktionary.org/wiki/plaża",
+    "https://en.wiktionary.org/wiki/trawa",
+    "https://en.wiktionary.org/wiki/wieś",
+    "https://en.wiktionary.org/wiki/pies",
+    "https://en.wiktionary.org/wiki/ptak",
+    "https://en.wiktionary.org/wiki/koń",
+    "https://en.wiktionary.org/wiki/krowa"
+  ],
+  "exercises": [
+    {
+      "id": "pl-ntr-001",
+      "kind": "word",
+      "before": "Latem jedziemy nad ",
+      "after": ".",
+      "options": [
+        "drzewo",
+        "niebo",
+        "morze"
+      ],
+      "accepted": [
+        "morze"
+      ],
+      "translation": {
+        "ru": "Летом мы едем на море.",
+        "en": "In summer we go to the seaside."
+      },
+      "reason": {
+        "ru": "«На море» по-польски nad morze, «над море».",
+        "en": "To the seaside is nad morze."
+      },
+      "mistakes": {
+        "drzewo": {
+          "ru": "Drzewo это дерево.",
+          "en": "Drzewo means: tree."
+        },
+        "niebo": {
+          "ru": "Niebo это небо.",
+          "en": "Niebo means: the sky."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ntr-002",
+      "kind": "word",
+      "before": "Zbieramy grzyby w ",
+      "after": ".",
+      "options": [
+        "koniu",
+        "lesie",
+        "śniegu"
+      ],
+      "accepted": [
+        "lesie"
+      ],
+      "translation": {
+        "ru": "Мы собираем грибы в лесу.",
+        "en": "We pick mushrooms in the forest."
+      },
+      "reason": {
+        "ru": "Las, но w lesie: a меняется на e.",
+        "en": "Las, but w lesie: a turns into e."
+      },
+      "mistakes": {
+        "koniu": {
+          "ru": "Koniu это лошадь.",
+          "en": "Koniu means: horse."
+        },
+        "śniegu": {
+          "ru": "Śniegu это снег.",
+          "en": "Śniegu means: snow."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ntr-003",
+      "kind": "word",
+      "before": "Moja babcia mieszka na ",
+      "after": ".",
+      "options": [
+        "wsi",
+        "plaży",
+        "trawie"
+      ],
+      "accepted": [
+        "wsi"
+      ],
+      "translation": {
+        "ru": "Моя бабушка живёт в деревне.",
+        "en": "My grandma lives in the country."
+      },
+      "reason": {
+        "ru": "Wieś это деревня, «в деревне» na wsi.",
+        "en": "In the country is na wsi."
+      },
+      "mistakes": {
+        "plaży": {
+          "ru": "Plaży это пляж.",
+          "en": "Plaży means: beach."
+        },
+        "trawie": {
+          "ru": "Trawie это трава.",
+          "en": "Trawie means: grass."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ntr-004",
+      "kind": "word",
+      "before": "Przez miasto płynie ",
+      "after": ".",
+      "options": [
+        "trawa",
+        "krowa",
+        "rzeka"
+      ],
+      "accepted": [
+        "rzeka"
+      ],
+      "translation": {
+        "ru": "Через город течёт река.",
+        "en": "A river flows through the city."
+      },
+      "reason": {
+        "ru": "Rzeka: rz на месте «р».",
+        "en": "Rzeka is a river."
+      },
+      "mistakes": {
+        "trawa": {
+          "ru": "Trawa это трава.",
+          "en": "Trawa means: grass."
+        },
+        "krowa": {
+          "ru": "Krowa это корова.",
+          "en": "Krowa means: cow."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ntr-005",
+      "kind": "word",
+      "before": "",
+      "after": " śpiewa rano.",
+      "options": [
+        "Koń",
+        "Ptak",
+        "Las"
+      ],
+      "accepted": [
+        "Ptak"
+      ],
+      "translation": {
+        "ru": "Птица поёт утром.",
+        "en": "The bird sings in the morning."
+      },
+      "reason": {
+        "ru": "Ptak это птица, и слово мужского рода.",
+        "en": "Ptak is a bird."
+      },
+      "mistakes": {
+        "Koń": {
+          "ru": "Koń это лошадь.",
+          "en": "Koń means: horse."
+        },
+        "Las": {
+          "ru": "Las это лес.",
+          "en": "Las means: forest."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ntr-006",
+      "kind": "word",
+      "before": "Idę na spacer z ",
+      "after": ".",
+      "options": [
+        "psem",
+        "ptakiem",
+        "koniem"
+      ],
+      "accepted": [
+        "psem"
+      ],
+      "translation": {
+        "ru": "Я гуляю с собакой.",
+        "en": "I am walking the dog."
+      },
+      "reason": {
+        "ru": "Pies теряет ie: z psem.",
+        "en": "Pies loses its ie: z psem."
+      },
+      "mistakes": {
+        "ptakiem": {
+          "ru": "Ptakiem это птица.",
+          "en": "Ptakiem means: bird."
+        },
+        "koniem": {
+          "ru": "Koniem это лошадь.",
+          "en": "Koniem means: horse."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ntr-007",
+      "kind": "word",
+      "before": "Pod ",
+      "after": " siedzi kot.",
+      "options": [
+        "morzem",
+        "jeziorem",
+        "drzewem"
+      ],
+      "accepted": [
+        "drzewem"
+      ],
+      "translation": {
+        "ru": "Под деревом сидит кот.",
+        "en": "A cat is sitting under the tree."
+      },
+      "reason": {
+        "ru": "Drzewo это дерево.",
+        "en": "Drzewo is a tree."
+      },
+      "mistakes": {
+        "morzem": {
+          "ru": "Morzem это море.",
+          "en": "Morzem means: sea."
+        },
+        "jeziorem": {
+          "ru": "Jeziorem это озеро.",
+          "en": "Jeziorem means: lake."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ntr-008",
+      "kind": "word",
+      "before": "",
+      "after": " jest małe, ale czyste.",
+      "options": [
+        "Drzewo",
+        "Jezioro",
+        "Morze"
+      ],
+      "accepted": [
+        "Jezioro"
+      ],
+      "translation": {
+        "ru": "Озеро маленькое, но чистое.",
+        "en": "The lake is small but clean."
+      },
+      "reason": {
+        "ru": "Jezioro это озеро: je- на месте «о».",
+        "en": "Jezioro is a lake."
+      },
+      "mistakes": {
+        "Drzewo": {
+          "ru": "Drzewo это дерево.",
+          "en": "Drzewo means: tree."
+        },
+        "Morze": {
+          "ru": "Morze это море.",
+          "en": "Morze means: sea."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ntr-009",
+      "kind": "word",
+      "before": "Leżymy na ",
+      "after": ".",
+      "options": [
+        "plaży",
+        "rzece",
+        "krowie"
+      ],
+      "accepted": [
+        "plaży"
+      ],
+      "translation": {
+        "ru": "Мы лежим на пляже.",
+        "en": "We are lying on the beach."
+      },
+      "reason": {
+        "ru": "Plaża это пляж, и слово женского рода.",
+        "en": "Plaża is a beach."
+      },
+      "mistakes": {
+        "rzece": {
+          "ru": "Rzece это река.",
+          "en": "Rzece means: river."
+        },
+        "krowie": {
+          "ru": "Krowie это корова.",
+          "en": "Krowie means: cow."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ntr-010",
+      "kind": "word",
+      "before": "",
+      "after": " jest szybszy niż krowa.",
+      "options": [
+        "Ptak",
+        "Pies",
+        "Koń"
+      ],
+      "accepted": [
+        "Koń"
+      ],
+      "translation": {
+        "ru": "Лошадь быстрее, чем корова.",
+        "en": "A horse is faster than a cow."
+      },
+      "reason": {
+        "ru": "Koń это «конь», обычное слово о лошади.",
+        "en": "Koń is a horse."
+      },
+      "mistakes": {
+        "Ptak": {
+          "ru": "Ptak это птица.",
+          "en": "Ptak means: bird."
+        },
+        "Pies": {
+          "ru": "Pies это собака.",
+          "en": "Pies means: dog."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "skill": "pl.sentence.men",
+  "name": "oni, one",
+  "title": {
+    "ru": "Мужчины и все остальные",
+    "en": "Men and everybody else"
+  },
+  "idea": {
+    "text": {
+      "ru": "Польский спрашивает о любой группе: есть ли в ней мужчина? Если да, формы особые.",
+      "en": "Polish asks one question about any group: is there a man in it? If so, it has forms of its own."
+    },
+    "example": {
+      "text": "To są mil[i] panowie.",
+      "translation": {
+        "ru": "Это приятные мужчины.",
+        "en": "These are nice men."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Есть хотя бы один мужчина: oni.",
+        "en": "At least one man: oni."
+      },
+      "example": {
+        "text": "Jan i Anna? [Oni] są w domu.",
+        "translation": {
+          "ru": "Ян и Анна? Они дома.",
+          "en": "Jan and Anna? They are at home."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Только женщины, дети, животные или вещи: one.",
+        "en": "Only women, children, animals or things: one."
+      },
+      "example": {
+        "text": "Moje siostry? [One] są w pracy.",
+        "translation": {
+          "ru": "Мои сёстры? Они на работе.",
+          "en": "My sisters? They are at work."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Рассказать, что было.",
+        "en": "To say what happened."
+      },
+      "example": {
+        "text": "Moi bracia [byli] w kinie.",
+        "translation": {
+          "ru": "Мои братья были в кино.",
+          "en": "My brothers were at the cinema."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Одна группа, две формы",
+        "en": "One group, two forms"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "они",
+            "en": "they"
+          },
+          "form": "[oni], [one]"
+        },
+        {
+          "who": {
+            "ru": "эти",
+            "en": "these"
+          },
+          "form": "[ci] panowie, [te] panie"
+        },
+        {
+          "who": {
+            "ru": "мои",
+            "en": "my"
+          },
+          "form": "[moi] bracia, [moje] siostry"
+        },
+        {
+          "who": {
+            "ru": "были",
+            "en": "were"
+          },
+          "form": "[byli], [były]"
+        },
+        {
+          "who": {
+            "ru": "жили",
+            "en": "lived"
+          },
+          "form": "mieszka[li], mieszka[ły]"
+        }
+      ],
+      "note": {
+        "ru": "Первой стоит форма для группы с мужчиной.",
+        "en": "The first form is for a group with a man."
+      }
+    },
+    {
+      "title": {
+        "ru": "Какие? Буква перед концом меняется",
+        "en": "The letter before the ending changes"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "приятные",
+            "en": "nice"
+          },
+          "form": "[mili], [miłe]",
+          "base": "miły",
+          "note": {
+            "ru": "ł и l.",
+            "en": "ł and l."
+          }
+        },
+        {
+          "who": {
+            "ru": "хорошие",
+            "en": "good"
+          },
+          "form": "[dobrzy], [dobre]",
+          "base": "dobry",
+          "note": {
+            "ru": "r и rz.",
+            "en": "r and rz."
+          }
+        },
+        {
+          "who": {
+            "ru": "высокие",
+            "en": "tall"
+          },
+          "form": "[wysocy], [wysokie]",
+          "base": "wysoki",
+          "note": {
+            "ru": "k и c.",
+            "en": "k and c."
+          }
+        },
+        {
+          "who": {
+            "ru": "молодые",
+            "en": "young"
+          },
+          "form": "[młodzi], [młode]",
+          "base": "młody",
+          "note": {
+            "ru": "d и dz.",
+            "en": "d and dz."
+          }
+        },
+        {
+          "who": {
+            "ru": "большие",
+            "en": "big"
+          },
+          "form": "[duzi], [duże]",
+          "base": "duży",
+          "note": {
+            "ru": "ż и z.",
+            "en": "ż and z."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Одного мужчины достаточно, даже если женщин десять.",
+        "en": "One man is enough, even with ten women."
+      },
+      "example": {
+        "text": "Anna, Ewa i Jan [byli] na kawie.",
+        "translation": {
+          "ru": "Анна, Эва и Ян пили кофе.",
+          "en": "Anna, Ewa and Jan were out for coffee."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Дети по-польски «one»: в слове dziecko мужчины нет.",
+        "en": "Children are one: dziecko is an it."
+      },
+      "example": {
+        "text": "Dzieci [były] w szkole.",
+        "translation": {
+          "ru": "Дети были в школе.",
+          "en": "The children were at school."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/pronouns/personal/oni-vs-one",
+    "https://elon.io/grammar/polish/adjectives/agreement-overview",
+    "https://elon.io/grammar/polish/pronouns/demonstrative/ten-ta-to",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

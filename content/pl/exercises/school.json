@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.school",
+  "sources": [
+    "https://en.wiktionary.org/wiki/lekcja",
+    "https://en.wiktionary.org/wiki/zadanie",
+    "https://en.wiktionary.org/wiki/ocena",
+    "https://en.wiktionary.org/wiki/przedmiot",
+    "https://en.wiktionary.org/wiki/matematyka",
+    "https://en.wiktionary.org/wiki/historia",
+    "https://en.wiktionary.org/wiki/zeszyt",
+    "https://en.wiktionary.org/wiki/słownik",
+    "https://en.wiktionary.org/wiki/długopis",
+    "https://en.wiktionary.org/wiki/egzamin",
+    "https://en.wiktionary.org/wiki/kurs",
+    "https://en.wiktionary.org/wiki/studia"
+  ],
+  "exercises": [
+    {
+      "id": "pl-sch-001",
+      "kind": "word",
+      "before": "Zdałam ",
+      "after": "!",
+      "options": [
+        "zeszyt",
+        "kurs",
+        "egzamin"
+      ],
+      "accepted": [
+        "egzamin"
+      ],
+      "translation": {
+        "ru": "Я сдала экзамен! (Говорит женщина.)",
+        "en": "I passed the exam! (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Zdać egzamin это сдать. Сдавать, без результата, zdawać.",
+        "en": "Zdać is to pass, zdawać is only to take it."
+      },
+      "mistakes": {
+        "zeszyt": {
+          "ru": "Zeszyt это тетрадь.",
+          "en": "Zeszyt means: exercise book."
+        },
+        "kurs": {
+          "ru": "Kurs это курс.",
+          "en": "Kurs means: course."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-002",
+      "kind": "word",
+      "before": "To słowo jest w ",
+      "after": ".",
+      "options": [
+        "długopisie",
+        "słowniku",
+        "przedmiocie"
+      ],
+      "accepted": [
+        "słowniku"
+      ],
+      "translation": {
+        "ru": "Слово есть в словаре.",
+        "en": "The word is in the dictionary."
+      },
+      "reason": {
+        "ru": "Słownik от słowo, «слово».",
+        "en": "Słownik comes from słowo, a word."
+      },
+      "mistakes": {
+        "długopisie": {
+          "ru": "Długopisie это шариковая ручка.",
+          "en": "Długopisie means: pen."
+        },
+        "przedmiocie": {
+          "ru": "Przedmiocie это предмет.",
+          "en": "Przedmiocie means: school subject."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-003",
+      "kind": "word",
+      "before": "Chodzę na ",
+      "after": " angielskiego.",
+      "options": [
+        "kurs",
+        "zeszyt",
+        "słownik"
+      ],
+      "accepted": [
+        "kurs"
+      ],
+      "translation": {
+        "ru": "Я хожу на курс английского.",
+        "en": "I go to an English course."
+      },
+      "reason": {
+        "ru": "Kurs это курс.",
+        "en": "Kurs is a course."
+      },
+      "mistakes": {
+        "zeszyt": {
+          "ru": "Zeszyt это тетрадь.",
+          "en": "Zeszyt means: exercise book."
+        },
+        "słownik": {
+          "ru": "Słownik это словарь.",
+          "en": "Słownik means: dictionary."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-004",
+      "kind": "word",
+      "before": "Masz ",
+      "after": "? Nie mam czym pisać.",
+      "options": [
+        "zeszyt",
+        "egzamin",
+        "długopis"
+      ],
+      "accepted": [
+        "długopis"
+      ],
+      "translation": {
+        "ru": "У тебя есть ручка? Мне нечем писать.",
+        "en": "Do you have a pen? I have nothing to write with."
+      },
+      "reason": {
+        "ru": "Długopis: długo pisze, «долго пишет».",
+        "en": "Długopis: długo pisze, “writes for long”."
+      },
+      "mistakes": {
+        "zeszyt": {
+          "ru": "Zeszyt это тетрадь.",
+          "en": "Zeszyt means: exercise book."
+        },
+        "egzamin": {
+          "ru": "Egzamin это экзамен.",
+          "en": "Egzamin means: exam."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-005",
+      "kind": "word",
+      "before": "Zrób ",
+      "after": " domowe.",
+      "options": [
+        "ciasto",
+        "zadanie",
+        "pytanie"
+      ],
+      "accepted": [
+        "zadanie"
+      ],
+      "translation": {
+        "ru": "Сделай домашнее задание.",
+        "en": "Do your homework."
+      },
+      "reason": {
+        "ru": "Zadanie domowe это домашнее задание.",
+        "en": "Zadanie domowe is homework."
+      },
+      "mistakes": {
+        "ciasto": {
+          "ru": "Ciasto это пирог.",
+          "en": "Ciasto means: a cake."
+        },
+        "pytanie": {
+          "ru": "Pytanie это вопрос.",
+          "en": "Pytanie means: a question."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-006",
+      "kind": "word",
+      "before": "Mój ulubiony ",
+      "after": " to historia.",
+      "options": [
+        "przedmiot",
+        "egzamin",
+        "słownik"
+      ],
+      "accepted": [
+        "przedmiot"
+      ],
+      "translation": {
+        "ru": "Мой любимый предмет это история.",
+        "en": "My favourite subject is history."
+      },
+      "reason": {
+        "ru": "Przedmiot это и вещь, и школьный предмет.",
+        "en": "Przedmiot is an object and a school subject."
+      },
+      "mistakes": {
+        "egzamin": {
+          "ru": "Egzamin это экзамен.",
+          "en": "Egzamin means: exam."
+        },
+        "słownik": {
+          "ru": "Słownik это словарь.",
+          "en": "Słownik means: dictionary."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-007",
+      "kind": "word",
+      "before": "Nauczyciel dał mi złą ",
+      "after": ".",
+      "options": [
+        "lekcję",
+        "historię",
+        "ocenę"
+      ],
+      "accepted": [
+        "ocenę"
+      ],
+      "translation": {
+        "ru": "Учитель поставил мне плохую оценку.",
+        "en": "The teacher gave me a bad mark."
+      },
+      "reason": {
+        "ru": "Ocena это оценка.",
+        "en": "Ocena is a mark."
+      },
+      "mistakes": {
+        "lekcję": {
+          "ru": "Lekcję это урок.",
+          "en": "Lekcję means: lesson."
+        },
+        "historię": {
+          "ru": "Historię это история.",
+          "en": "Historię means: history, story."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-008",
+      "kind": "word",
+      "before": "On skończył ",
+      "after": ".",
+      "options": [
+        "zadania",
+        "studia",
+        "oceny"
+      ],
+      "accepted": [
+        "studia"
+      ],
+      "translation": {
+        "ru": "Он закончил университет.",
+        "en": "He finished university."
+      },
+      "reason": {
+        "ru": "Studia это учёба в вузе, а не студия.",
+        "en": "Studia is university, not a studio."
+      },
+      "mistakes": {
+        "zadania": {
+          "ru": "Zadania это задание.",
+          "en": "Zadania means: task, exercise."
+        },
+        "oceny": {
+          "ru": "Oceny это оценка.",
+          "en": "Oceny means: mark."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-009",
+      "kind": "word",
+      "before": "Dzisiaj nie ma ",
+      "after": ".",
+      "options": [
+        "lekcji",
+        "matematyki",
+        "szkoły"
+      ],
+      "accepted": [
+        "lekcji"
+      ],
+      "translation": {
+        "ru": "Сегодня нет урока.",
+        "en": "There is no lesson today."
+      },
+      "reason": {
+        "ru": "Lekcja это урок, не только лекция.",
+        "en": "Lekcja is a lesson."
+      },
+      "mistakes": {
+        "matematyki": {
+          "ru": "Matematyki это математика.",
+          "en": "Matematyki means: mathematics."
+        },
+        "szkoły": {
+          "ru": "Szkoły это школа.",
+          "en": "Szkoły means: a school."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-010",
+      "kind": "word",
+      "before": "Napisz to w ",
+      "after": ".",
+      "options": [
+        "egzaminie",
+        "kursie",
+        "zeszycie"
+      ],
+      "accepted": [
+        "zeszycie"
+      ],
+      "translation": {
+        "ru": "Напиши это в тетради.",
+        "en": "Write it in your exercise book."
+      },
+      "reason": {
+        "ru": "Zeszyt это тетрадь.",
+        "en": "Zeszyt is an exercise book."
+      },
+      "mistakes": {
+        "egzaminie": {
+          "ru": "Egzaminie это экзамен.",
+          "en": "Egzaminie means: exam."
+        },
+        "kursie": {
+          "ru": "Kursie это курс.",
+          "en": "Kursie means: course."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

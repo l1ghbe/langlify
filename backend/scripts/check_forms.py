@@ -218,6 +218,9 @@ PHRASES = {
     "pl.words.ask",
     "pl.words.day",
     "pl.words.messages",
+    "pl.words.phone",
+    "pl.words.invite",
+    "pl.words.feelings",
 }
 
 
