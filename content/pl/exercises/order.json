@@ -1,0 +1,495 @@
+{
+  "skill": "pl.number.order",
+  "sources": [
+    "https://elon.io/grammar/polish/numbers/ordinals/forms-and-use"
+  ],
+  "exercises": [
+    {
+      "id": "pl-order-001",
+      "kind": "ending",
+      "before": "To jest pierwsz",
+      "after": " dzień.",
+      "options": [
+        "a",
+        "y",
+        "e"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "form": "sg:nom:m3",
+      "translation": {
+        "ru": "Это первый день.",
+        "en": "This is the first day."
+      },
+      "reason": {
+        "ru": "Dzień – он, поэтому pierwszy.",
+        "en": "Dzień is masculine, so it is pierwszy."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Pierwsza подходит к женскому роду: pierwsza kawa.",
+          "en": "Pierwsza goes with feminine words: pierwsza kawa."
+        },
+        "e": {
+          "ru": "Pierwsze подходит к среднему роду: pierwsze piętro.",
+          "en": "Pierwsze goes with neuter words: pierwsze piętro."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-002",
+      "kind": "word",
+      "before": "To moja ",
+      "after": " kawa dzisiaj.",
+      "options": [
+        "trzecia",
+        "trzeci",
+        "trzecie"
+      ],
+      "accepted": [
+        "trzecia"
+      ],
+      "form": "sg:nom:f",
+      "translation": {
+        "ru": "Это мой третий кофе сегодня.",
+        "en": "This is my third coffee today."
+      },
+      "reason": {
+        "ru": "Kawa – она, поэтому trzecia.",
+        "en": "Kawa is feminine, so it is trzecia."
+      },
+      "mistakes": {
+        "trzeci": {
+          "ru": "По-русски кофе «он», а kawa «она».",
+          "en": "Trzeci goes with masculine words."
+        },
+        "trzecie": {
+          "ru": "Trzecie подходит к среднему роду: trzecie pytanie.",
+          "en": "Trzecie goes with neuter words: trzecie pytanie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-003",
+      "kind": "word",
+      "before": "To jest ",
+      "after": " pytanie.",
+      "options": [
+        "piąty",
+        "piąta",
+        "piąte"
+      ],
+      "accepted": [
+        "piąte"
+      ],
+      "form": "sg:nom:n",
+      "translation": {
+        "ru": "Это пятый вопрос.",
+        "en": "This is the fifth question."
+      },
+      "reason": {
+        "ru": "Pytanie – оно, поэтому piąte.",
+        "en": "Pytanie is neuter, so it is piąte."
+      },
+      "mistakes": {
+        "piąty": {
+          "ru": "Вопрос «он», а pytanie «оно».",
+          "en": "Piąty goes with masculine words."
+        },
+        "piąta": {
+          "ru": "Piąta подходит к женскому роду.",
+          "en": "Piąta goes with feminine words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-004",
+      "kind": "ending",
+      "before": "Pociąg stoi na drug",
+      "after": " peronie.",
+      "options": [
+        "i",
+        "im",
+        "iego"
+      ],
+      "accepted": [
+        "im"
+      ],
+      "form": "sg:loc:m3",
+      "translation": {
+        "ru": "Поезд стоит на второй платформе.",
+        "en": "The train is at platform two."
+      },
+      "reason": {
+        "ru": "Где? После na окончание -im.",
+        "en": "Where? After na the ending is -im."
+      },
+      "mistakes": {
+        "i": {
+          "ru": "Drugi peron просто называет платформу. На вопрос «где» нужно -im.",
+          "en": "Drugi only names the platform. Where? needs -im."
+        },
+        "iego": {
+          "ru": "Drugiego нужно после do и z: do drugiego peronu.",
+          "en": "Drugiego comes after do and z: do drugiego peronu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-005",
+      "kind": "word",
+      "before": "Siedzimy w ",
+      "after": " rzędzie.",
+      "options": [
+        "dziesiątym",
+        "dziesiąty",
+        "dziesięć"
+      ],
+      "accepted": [
+        "dziesiątym"
+      ],
+      "form": "sg:loc:m3",
+      "translation": {
+        "ru": "Мы сидим в десятом ряду.",
+        "en": "We are sitting in row ten."
+      },
+      "reason": {
+        "ru": "Где? W dziesiątym rzędzie.",
+        "en": "Where? W dziesiątym rzędzie."
+      },
+      "mistakes": {
+        "dziesiąty": {
+          "ru": "Так ряд называется. После w нужно -ym.",
+          "en": "This is the plain form. After w it ends in -ym."
+        },
+        "dziesięć": {
+          "ru": "Dziesięć это «десять», а нужен «десятый».",
+          "en": "Dziesięć is ten, and here you need tenth."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-006",
+      "kind": "ending",
+      "before": "Jestem w piąt",
+      "after": " klasie.",
+      "options": [
+        "a",
+        "ym",
+        "ej"
+      ],
+      "accepted": [
+        "ej"
+      ],
+      "form": "sg:loc:f",
+      "translation": {
+        "ru": "Я в пятом классе.",
+        "en": "I am in the fifth class."
+      },
+      "reason": {
+        "ru": "Klasa – она. Где? W piątej klasie.",
+        "en": "Klasa is feminine. Where? W piątej klasie."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Piąta klasa просто называет класс.",
+          "en": "Piąta only names the class."
+        },
+        "ym": {
+          "ru": "-ym для мужского и среднего рода, а klasa «она».",
+          "en": "-ym is for masculine and neuter words, and klasa is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-007",
+      "kind": "ending",
+      "before": "Skręć w drug",
+      "after": " ulicę.",
+      "options": [
+        "a",
+        "ą",
+        "iej"
+      ],
+      "accepted": [
+        "ą"
+      ],
+      "form": "sg:acc:f",
+      "translation": {
+        "ru": "Сверни на вторую улицу.",
+        "en": "Turn into the second street."
+      },
+      "reason": {
+        "ru": "Куда? Окончания похожи: drugą ulicę.",
+        "en": "Where to? The endings go together: drugą ulicę."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Druga ulica просто называет улицу.",
+          "en": "Druga only names the street."
+        },
+        "iej": {
+          "ru": "Drugiej отвечает на вопрос «где»: na drugiej ulicy.",
+          "en": "Drugiej answers where: na drugiej ulicy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-008",
+      "kind": "word",
+      "before": "Wysiadam na ",
+      "after": " przystanku.",
+      "options": [
+        "trzecim",
+        "trzeci",
+        "trzecią"
+      ],
+      "accepted": [
+        "trzecim"
+      ],
+      "form": "sg:loc:m3",
+      "translation": {
+        "ru": "Я выхожу на третьей остановке.",
+        "en": "I get off at the third stop."
+      },
+      "reason": {
+        "ru": "Где? Trzeci получает -im: trzecim.",
+        "en": "Where? Trzeci takes -im: trzecim."
+      },
+      "mistakes": {
+        "trzeci": {
+          "ru": "Так остановка называется. После na здесь нужно -im.",
+          "en": "This is the plain form. After na it takes -im here."
+        },
+        "trzecią": {
+          "ru": "Остановка «она», а przystanek «он».",
+          "en": "Trzecią goes with feminine words, and przystanek is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-009",
+      "kind": "word",
+      "before": "Mieszkamy na ",
+      "after": ".",
+      "options": [
+        "pierwszym piętrze",
+        "drugim piętrze",
+        "parterze"
+      ],
+      "accepted": [
+        "parterze"
+      ],
+      "form": null,
+      "translation": {
+        "ru": "Мы живём на первом этаже.",
+        "en": "We live on the ground floor."
+      },
+      "reason": {
+        "ru": "Первый этаж дома это parter.",
+        "en": "The ground floor is parter."
+      },
+      "mistakes": {
+        "pierwszym piętrze": {
+          "ru": "Это русский второй этаж: счёт начинается над parter.",
+          "en": "This is one floor up: counting starts above parter."
+        },
+        "drugim piętrze": {
+          "ru": "Это русский третий этаж.",
+          "en": "This is two floors up."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-010",
+      "kind": "word",
+      "before": "Autobus stoi na stanowisku ",
+      "after": " piątym.",
+      "options": [
+        "dwadzieścia",
+        "dwudziestym",
+        "dwudziesty"
+      ],
+      "accepted": [
+        "dwudziestym"
+      ],
+      "form": "sg:loc:n",
+      "translation": {
+        "ru": "Автобус стоит на двадцать пятой площадке.",
+        "en": "The bus is at bay twenty-five."
+      },
+      "reason": {
+        "ru": "Меняются оба слова: dwudziestym piątym.",
+        "en": "Both words change: dwudziestym piątym."
+      },
+      "mistakes": {
+        "dwadzieścia": {
+          "ru": "По-русски «двадцать» не меняется, а в польском меняется.",
+          "en": "In English twenty stays as it is. In Polish it changes too."
+        },
+        "dwudziesty": {
+          "ru": "Слово верное, но на вопрос «где» нужно -ym.",
+          "en": "The right word, but where? needs -ym."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-011",
+      "kind": "order",
+      "accepted": [
+        "Mój pociąg stoi na piątym peronie.",
+        "Na piątym peronie stoi mój pociąg."
+      ],
+      "extra": [
+        "piąty",
+        "pięć"
+      ],
+      "translation": {
+        "ru": "Мой поезд стоит на пятой платформе.",
+        "en": "My train is at platform five."
+      },
+      "reason": {
+        "ru": "Где? Na piątym peronie.",
+        "en": "Where? Na piątym peronie."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-012",
+      "kind": "order",
+      "accepted": [
+        "To jest nasze drugie spotkanie."
+      ],
+      "extra": [
+        "drugi",
+        "dwa"
+      ],
+      "translation": {
+        "ru": "Это наша вторая встреча.",
+        "en": "This is our second meeting."
+      },
+      "reason": {
+        "ru": "Spotkanie – оно: drugie.",
+        "en": "Spotkanie is neuter: drugie."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-013",
+      "kind": "correct",
+      "accepted": [
+        "Czekam na trzecim peronie."
+      ],
+      "wrong": "Czekam na trzeci peronie.",
+      "translation": {
+        "ru": "Я жду на третьей платформе.",
+        "en": "I am waiting at platform three."
+      },
+      "reason": {
+        "ru": "Где? Меняются оба слова: trzecim peronie.",
+        "en": "Where? Both words change: trzecim peronie."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-order-014",
+      "kind": "translate",
+      "accepted": [
+        "Siedzimy w pierwszym rzędzie.",
+        "My siedzimy w pierwszym rzędzie.",
+        "W pierwszym rzędzie siedzimy."
+      ],
+      "hint": "siedzieć, pierwszy, rząd",
+      "translation": {
+        "ru": "Мы сидим в первом ряду.",
+        "en": "We are sitting in the first row."
+      },
+      "reason": {
+        "ru": "Где? W pierwszym rzędzie.",
+        "en": "Where? W pierwszym rzędzie."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

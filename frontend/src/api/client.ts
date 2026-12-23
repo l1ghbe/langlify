@@ -345,6 +345,12 @@ export interface VerbTable {
   rows: EndingRow[];
 }
 
+export interface RuleTable {
+  title: string;
+  note: string | null;
+  rows: { who: string; base: string | null; form: string; note: string | null }[];
+}
+
 export interface Rule {
   kind: "rule";
   name: string;
@@ -357,6 +363,8 @@ export interface Rule {
   plural: EndingRow[];
   /** Empty for a noun. */
   verbs: VerbTable[];
+  /** Empty for both: numbers, hours, months. */
+  tables: RuleTable[];
   traps: RulePoint[];
 }
 

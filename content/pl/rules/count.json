@@ -1,0 +1,604 @@
+{
+  "kind": "rule",
+  "skill": "pl.number.count",
+  "name": "liczby",
+  "title": {
+    "ru": "Сколько?",
+    "en": "How many?"
+  },
+  "idea": {
+    "text": {
+      "ru": "После 2, 3 и 4 слово стоит во множественном числе. С пяти окончание другое, и граница там же, где в русском.",
+      "en": "After 2, 3 and 4 the word is a plain plural. From 5 on it takes another ending, as if you said “five of cats”."
+    },
+    "example": {
+      "text": "Dwa kot[y], pięć kot[ów].",
+      "translation": {
+        "ru": "Два кота, пять котов.",
+        "en": "Two cats, five cats."
+      },
+      "case": null
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Один. Слово меняется по роду: jeden, jedna, jedno.",
+        "en": "One. It has three forms: jeden, jedna, jedno."
+      },
+      "example": {
+        "text": "Poproszę [jedną] kawę.",
+        "translation": {
+          "ru": "Один кофе, пожалуйста.",
+          "en": "One coffee, please."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Два. С женским родом dwie, с остальными dwa.",
+        "en": "Two. Feminine words take dwie, the others dwa."
+      },
+      "example": {
+        "text": "Poproszę [dwie] kawy i dwa soki.",
+        "translation": {
+          "ru": "Два кофе и два сока, пожалуйста.",
+          "en": "Two coffees and two juices, please."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Три и четыре. Слово во множественном числе.",
+        "en": "Three and four. The word is a plain plural."
+      },
+      "example": {
+        "text": "To kosztuje trzy [złote].",
+        "translation": {
+          "ru": "Это стоит три злотых.",
+          "en": "It costs three zlotys."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Пять и больше. Окончание как после «нет»: чего?",
+        "en": "Five and more. The same ending as after “there are no”."
+      },
+      "example": {
+        "text": "To kosztuje pięć [złotych].",
+        "translation": {
+          "ru": "Это стоит пять злотых.",
+          "en": "It costs five zlotys."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "В длинном числе всё решает последнее слово: 22 как 2, 25 как 5.",
+        "en": "In a long number the last word decides: 22 is like 2, and 25 is like 5."
+      },
+      "example": {
+        "text": "To kosztuje dwadzieścia dwa [złote].",
+        "translation": {
+          "ru": "Это стоит двадцать два злотых.",
+          "en": "It costs twenty-two zlotys."
+        },
+        "case": null
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "От 0 до 10",
+        "en": "From 0 to 10"
+      },
+      "note": null,
+      "rows": [
+        {
+          "who": {
+            "ru": "0",
+            "en": "0"
+          },
+          "base": null,
+          "form": "zero",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "1",
+            "en": "1"
+          },
+          "base": null,
+          "form": "jeden",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "2",
+            "en": "2"
+          },
+          "base": null,
+          "form": "dwa",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "3",
+            "en": "3"
+          },
+          "base": null,
+          "form": "trzy",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "4",
+            "en": "4"
+          },
+          "base": null,
+          "form": "cztery",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "5",
+            "en": "5"
+          },
+          "base": null,
+          "form": "pięć",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "6",
+            "en": "6"
+          },
+          "base": null,
+          "form": "sześć",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "7",
+            "en": "7"
+          },
+          "base": null,
+          "form": "siedem",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "8",
+            "en": "8"
+          },
+          "base": null,
+          "form": "osiem",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "9",
+            "en": "9"
+          },
+          "base": null,
+          "form": "dziewięć",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "10",
+            "en": "10"
+          },
+          "base": null,
+          "form": "dziesięć",
+          "note": null
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "От 11 до 19",
+        "en": "From 11 to 19"
+      },
+      "note": {
+        "ru": "Везде -naście, как русское «-надцать».",
+        "en": "Always -naście, like the English -teen."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "11",
+            "en": "11"
+          },
+          "base": null,
+          "form": "jede[naście]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "12",
+            "en": "12"
+          },
+          "base": null,
+          "form": "dwa[naście]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "13",
+            "en": "13"
+          },
+          "base": null,
+          "form": "trzy[naście]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "14",
+            "en": "14"
+          },
+          "base": null,
+          "form": "czter[naście]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "15",
+            "en": "15"
+          },
+          "base": null,
+          "form": "pięt[naście]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "16",
+            "en": "16"
+          },
+          "base": null,
+          "form": "szes[naście]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "17",
+            "en": "17"
+          },
+          "base": null,
+          "form": "siedem[naście]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "18",
+            "en": "18"
+          },
+          "base": null,
+          "form": "osiem[naście]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "19",
+            "en": "19"
+          },
+          "base": null,
+          "form": "dziewięt[naście]",
+          "note": null
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Десятки",
+        "en": "Tens"
+      },
+      "note": {
+        "ru": "С 50 конец всегда один: -dziesiąt.",
+        "en": "From 50 on it is always -dziesiąt."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "20",
+            "en": "20"
+          },
+          "base": null,
+          "form": "dwa[dzieścia]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "30",
+            "en": "30"
+          },
+          "base": null,
+          "form": "trzy[dzieści]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "40",
+            "en": "40"
+          },
+          "base": null,
+          "form": "czter[dzieści]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "50",
+            "en": "50"
+          },
+          "base": null,
+          "form": "pięć[dziesiąt]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "60",
+            "en": "60"
+          },
+          "base": null,
+          "form": "sześć[dziesiąt]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "70",
+            "en": "70"
+          },
+          "base": null,
+          "form": "siedem[dziesiąt]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "80",
+            "en": "80"
+          },
+          "base": null,
+          "form": "osiem[dziesiąt]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "90",
+            "en": "90"
+          },
+          "base": null,
+          "form": "dziewięć[dziesiąt]",
+          "note": null
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Сотни и тысячи",
+        "en": "Hundreds and thousands"
+      },
+      "note": null,
+      "rows": [
+        {
+          "who": {
+            "ru": "100",
+            "en": "100"
+          },
+          "base": null,
+          "form": "sto",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "200",
+            "en": "200"
+          },
+          "base": null,
+          "form": "dwie[ście]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "300",
+            "en": "300"
+          },
+          "base": null,
+          "form": "trzy[sta]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "400",
+            "en": "400"
+          },
+          "base": null,
+          "form": "czter[ysta]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "500",
+            "en": "500"
+          },
+          "base": null,
+          "form": "pięć[set]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "900",
+            "en": "900"
+          },
+          "base": null,
+          "form": "dziewięć[set]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "1000",
+            "en": "1000"
+          },
+          "base": null,
+          "form": "tysiąc",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "2000",
+            "en": "2000"
+          },
+          "base": null,
+          "form": "dwa tysiąc[e]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "5000",
+            "en": "5000"
+          },
+          "base": null,
+          "form": "pięć tysi[ęcy]",
+          "note": null
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Слово после числа",
+        "en": "The word after a number"
+      },
+      "note": null,
+      "rows": [
+        {
+          "who": {
+            "ru": "1",
+            "en": "1"
+          },
+          "base": null,
+          "form": "jeden złot[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "2, 3, 4",
+            "en": "2, 3, 4"
+          },
+          "base": null,
+          "form": "dwa złot[e]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "5–20",
+            "en": "5–20"
+          },
+          "base": null,
+          "form": "pięć złot[ych]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "21",
+            "en": "21"
+          },
+          "base": null,
+          "form": "dwadzieścia jeden złot[ych]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "22, 23, 24",
+            "en": "22, 23, 24"
+          },
+          "base": null,
+          "form": "dwadzieścia dwa złot[e]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "25–30",
+            "en": "25–30"
+          },
+          "base": null,
+          "form": "trzydzieści złot[ych]",
+          "note": null
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "21. По-русски «двадцать один злотый», а в польском слово стоит как после пяти, и jeden не меняется.",
+        "en": "21 does not behave like 1. The word is the same as after five, and jeden never changes here."
+      },
+      "example": {
+        "text": "Mam dwadzieścia jeden [złotych].",
+        "translation": {
+          "ru": "У меня двадцать один злотый.",
+          "en": "I have twenty-one zlotys."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "12, 13 и 14 не похожи на 2, 3 и 4. После них всегда как после пяти.",
+        "en": "12, 13 and 14 are not like 2, 3 and 4. They always work like five."
+      },
+      "example": {
+        "text": "Mam dwanaście [książek].",
+        "translation": {
+          "ru": "У меня двенадцать книг.",
+          "en": "I have twelve books."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Если среди людей есть мужчина, число другое: dwóch, trzech, pięciu.",
+        "en": "If there is a man among the people you count, the number itself changes: dwóch, trzech, pięciu."
+      },
+      "example": {
+        "text": "Mam [dwóch] braci.",
+        "translation": {
+          "ru": "У меня два брата.",
+          "en": "I have two brothers."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "На слух легко спутать 15 и 50. Слушай конец: -naście или -dziesiąt.",
+        "en": "15 and 50 sound alike. Listen to the end: -naście or -dziesiąt."
+      },
+      "example": {
+        "text": "To kosztuje [piętnaście] złotych.",
+        "translation": {
+          "ru": "Это стоит пятнадцать злотых.",
+          "en": "It costs fifteen zlotys."
+        },
+        "case": null
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/numbers/grammar/case-government",
+    "https://elon.io/grammar/polish/cases/genitive/after-numbers"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

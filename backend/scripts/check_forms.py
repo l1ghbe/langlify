@@ -34,6 +34,7 @@ CASE_TAGS = {
 }
 
 VERBS = "pl.verb."
+NUMBERS_AND_TIME = "pl.number."
 # The dictionary also has a rare "kupić", "to pile up". Everybody understands "to buy".
 RARE_VERBS = {("kupić", "imperf")}
 
@@ -185,6 +186,8 @@ def check_course(course: Course) -> None:
             check_example(topic.name, topic.example.text, case)
         elif topic.code.startswith(VERBS):
             check_verb_example(topic.name, topic.example.text)
+        else:
+            check_known(topic.name, topic.example.text)
 
 
 def readings(word: str) -> set[str]:
@@ -234,6 +237,27 @@ def check_words(page: WordPage) -> None:
             report("pl:nom" in readings(item.word), page.name, item.word, "plural")
         for word in marked_words(item.example.text):
             report(bool(readings(word)), page.name, word)
+
+
+def check_number_exercises(file: SkillFile) -> None:
+    """An option is right exactly when it has the form from the file. Without a form, for example
+    for a preposition or a plain number, the words only have to exist."""
+    for exercise in file.choices:
+        stem = exercise.before.split()[-1] if exercise.kind == "ending" else ""
+        for option in exercise.options:
+            check_known(exercise.id, stem + option)
+            if exercise.form:
+                found = readings(stem + option)
+                is_right = exercise.form in found
+                ok = is_right == (option in exercise.accepted)
+                report(ok, exercise.id, stem + option, exercise.form, sorted(found))
+
+
+def check_number_rule(rule: RulePage) -> None:
+    for example in rule.examples:
+        check_known(rule.name, example.text)
+    for row in (row for table in rule.tables for row in table.rows):
+        check_known(rule.name, f"{row.base or ''} {row.form}")
 
 
 def check_word_exercises(file: SkillFile) -> None:
@@ -348,12 +372,16 @@ def main() -> int:
             check_exercises(file, CASE_TAGS[file.skill])
         elif file.skill.startswith(VERBS):
             check_verb_exercises(file)
+        elif file.skill.startswith(NUMBERS_AND_TIME):
+            check_number_exercises(file)
         else:
             check_word_exercises(file)
         check_sentences(file)
     for rule in content.rules:
         if rule.skill.startswith(VERBS):
             check_verb_rule(rule)
+        elif rule.skill.startswith(NUMBERS_AND_TIME):
+            check_number_rule(rule)
         else:
             check_rule(rule, CASE_TAGS[rule.skill])
     for page in content.words:
