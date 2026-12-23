@@ -24,7 +24,7 @@ import { SectionScreen, TopicScreen } from "./components/SectionScreen";
 import { Select } from "./components/Select";
 import { SettingsScreen } from "./components/SettingsScreen";
 import { SheetScreen } from "./components/SheetScreen";
-import { HomeSkeleton, Skeleton } from "./components/Skeleton";
+import { HomeSkeleton, mayHaveTabs, Skeleton, TabsSkeleton } from "./components/Skeleton";
 import { Stories, StoryScreen } from "./components/Stories";
 import { Tabs } from "./components/Tabs";
 import { TopicStart } from "./components/TopicStart";
@@ -230,6 +230,7 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
           </p>
         )}
         {hasTabs && <Tabs tabs={tabs} current={tab} />}
+        {home.isPending && me.level !== null && mayHaveTabs(path) && <TabsSkeleton />}
         <main ref={main} tabIndex={-1} data-from={direction}>
           {home.isError ? (
             <Notice
@@ -247,7 +248,7 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
               onChange={change.mutateAsync}
               onDeleted={onSignedOut}
             />
-          ) : path === HOME ? (
+          ) : mayHaveTabs(path) ? (
             <HomeSkeleton />
           ) : (
             <Skeleton />
