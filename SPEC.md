@@ -355,13 +355,32 @@ The words are reused in grammar topics: `kawa` learned in drinks is the `kawę` 
 
 ### German, the first steps
 
-`content/de` has A0 (special letters, how to read, greetings) and the first of A1: the articles, the
-present tense, the accusative, family, food. Nouns are always shown with their article. The themes and
-words follow the word list of the Goethe-Institut for A1; the sentences are our own. The dative and the
-numbers are in the course as "soon". There is no exam, no stories and no level test yet.
+**What a beginner needs first.** Seven things block the first real talk in German, so A1 starts with them,
+and not with a full table of cases:
 
-Before publishing, every German word is looked up in the LibreOffice dictionary, and the gender of
-every noun in `german-nouns`, made from Wiktionary. No native speaker has read the texts yet.
+1. **The article is a part of the word.** `der Tisch`, never `Tisch`. Every word list shows it.
+2. **The verb is always second.** Without this rule even a simple "today I am..." is wrong.
+3. **Two verbs make brackets:** `Ich möchte einen Tee trinken`. The listener has to wait for the end.
+4. **Two kinds of "not":** `nicht` and `kein`.
+5. **Phrases that save a talk:** "once more, please", "slowly, please", "what does it mean?".
+6. **Numbers are said backwards:** `einundzwanzig` is "one and twenty", and `halb acht` is 7:30.
+7. **Only two changed cases at first:** `den` for what you see or buy, `dem` for with whom and where.
+
+**What the page shows.** The way through A1 is made of things to do, not of grammar: meet people, talk about
+the family, order and buy, make plans and get there. Each stage mixes words with the one rule that they need.
+Every word and phrase can be heard, and every word topic ends with short talks.
+
+`content/de` has A0 (special letters, how to read, greetings) and these A1 topics. Nouns are always shown
+with their article. The themes and words follow the word list of the Goethe-Institut for A1; the sentences
+are our own.
+
+**Next, in this order:** verbs that split (`aufstehen`), `mein` and `dein`, the past with `haben`
+(`ich habe gekauft`), the themes home, health, work and shopping, a page and a test of A0 and A1, three
+stories, one word in every case. The Perfekt comes before the A2 themes, because people tell about their day
+with it.
+
+Before publishing, LanguageTool checks the spelling and the grammar of all German texts, and the gender of every
+noun is compared with Wiktionary. LanguageTool misses some wrong endings, so it is not enough. No native speaker has read the texts yet.
 
 ### Checking the Polish without a native speaker
 

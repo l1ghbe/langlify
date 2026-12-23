@@ -1,0 +1,163 @@
+{
+  "skill": "de.sentence.order",
+  "name": "Wortstellung",
+  "title": {
+    "ru": "Порядок слов",
+    "en": "Word order"
+  },
+  "idea": {
+    "text": {
+      "ru": "Представь, что у глагола забронировано второе место. Первым может быть кто угодно: я, сегодня, в Берлине. Глагол не двигается, а «я» пересаживается за него.",
+      "en": "Imagine that the verb has a reserved seat: number two. Anything can sit first: I, today, in Berlin. The verb does not move, so “I” goes behind it."
+    },
+    "example": {
+      "text": "Heute [trinke] ich Tee.",
+      "translation": {
+        "ru": "Сегодня я пью чай.",
+        "en": "Today I am drinking tea."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Начинаешь с «кто»: порядок обычный.",
+        "en": "You start with who: the order is the usual one."
+      },
+      "example": {
+        "text": "Ich [trinke] heute Tee.",
+        "translation": {
+          "ru": "Я пью сегодня чай.",
+          "en": "I am drinking tea today."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Начинаешь со времени или места: сразу глагол, потом «кто».",
+        "en": "You start with a time or a place: the verb comes next, then who."
+      },
+      "example": {
+        "text": "Morgen [fahren] wir nach Berlin.",
+        "translation": {
+          "ru": "Завтра мы едем в Берлин.",
+          "en": "Tomorrow we are going to Berlin."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Спрашиваешь с вопросительным словом: оно первое, глагол второй.",
+        "en": "A question with a question word: the word is first, the verb is second."
+      },
+      "example": {
+        "text": "Wo [wohnst] du?",
+        "translation": {
+          "ru": "Где ты живёшь?",
+          "en": "Where do you live?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ответ «да» или «нет»: глагол выходит вперёд.",
+        "en": "The answer is yes or no: the verb comes first."
+      },
+      "example": {
+        "text": "[Trinkst] du Kaffee?",
+        "translation": {
+          "ru": "Ты пьёшь кофе?",
+          "en": "Do you drink coffee?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Кто где сидит",
+        "en": "Who sits where"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сначала «кто»",
+            "en": "who first"
+          },
+          "base": "Ich",
+          "form": "Ich [lerne] heute Deutsch."
+        },
+        {
+          "who": {
+            "ru": "сначала «когда»",
+            "en": "when first"
+          },
+          "base": "Heute",
+          "form": "Heute [lerne] ich Deutsch.",
+          "note": {
+            "ru": "«Я» переехало за глагол.",
+            "en": "“I” has moved behind the verb."
+          }
+        },
+        {
+          "who": {
+            "ru": "вопросительное слово",
+            "en": "a question word"
+          },
+          "base": "Wann",
+          "form": "Wann [lernst] du Deutsch?"
+        },
+        {
+          "who": {
+            "ru": "вопрос «да или нет»",
+            "en": "a yes or no question"
+          },
+          "base": null,
+          "form": "[Lernst] du Deutsch?",
+          "note": {
+            "ru": "Первое место пустое.",
+            "en": "The first place is empty."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Второе место это не второе слово. «Mein Bruder» вместе занимает одно место.",
+        "en": "Second place is not the second word. “Mein Bruder” takes one place together."
+      },
+      "example": {
+        "text": "Mein Bruder [wohnt] in Köln.",
+        "translation": {
+          "ru": "Мой брат живёт в Кёльне.",
+          "en": "My brother lives in Cologne."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Und и aber места не занимают: после них всё начинается заново.",
+        "en": "Und and aber take no place: after them you start counting again."
+      },
+      "example": {
+        "text": "Ich bin müde und ich [gehe] nach Hause.",
+        "translation": {
+          "ru": "Я устал и иду домой.",
+          "en": "I am tired and I am going home."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/syntax/v2-word-order",
+    "https://elon.io/grammar/german/errors/word-order-verb-position"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

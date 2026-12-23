@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.about",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-abt-001",
+      "kind": "word",
+      "before": "Ich ",
+      "after": " Olga.",
+      "options": [
+        "komme",
+        "wohne",
+        "heiße"
+      ],
+      "accepted": [
+        "heiße"
+      ],
+      "translation": {
+        "ru": "Меня зовут Ольга.",
+        "en": "My name is Olga."
+      },
+      "reason": {
+        "ru": "Имя называют с heiße.",
+        "en": "You give your name with heiße."
+      },
+      "mistakes": {
+        "komme": {
+          "ru": "Komme говорит, откуда ты: ich komme aus.",
+          "en": "Komme tells where you are from: ich komme aus."
+        },
+        "wohne": {
+          "ru": "Wohne говорит, где ты живёшь.",
+          "en": "Wohne tells where you live."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-002",
+      "kind": "word",
+      "before": "Ich ",
+      "after": " aus Polen.",
+      "options": [
+        "wohne",
+        "komme",
+        "heiße"
+      ],
+      "accepted": [
+        "komme"
+      ],
+      "translation": {
+        "ru": "Я из Польши.",
+        "en": "I am from Poland."
+      },
+      "reason": {
+        "ru": "Откуда: ich komme aus.",
+        "en": "Where from: ich komme aus."
+      },
+      "mistakes": {
+        "wohne": {
+          "ru": "Wohnen идёт с in: ich wohne in Polen.",
+          "en": "Wohnen goes with in: ich wohne in Polen."
+        },
+        "heiße": {
+          "ru": "После heiße идёт имя.",
+          "en": "A name follows heiße."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-003",
+      "kind": "word",
+      "before": "Ich ",
+      "after": " in Hamburg.",
+      "options": [
+        "wohne",
+        "heiße",
+        "spreche"
+      ],
+      "accepted": [
+        "wohne"
+      ],
+      "translation": {
+        "ru": "Я живу в Гамбурге.",
+        "en": "I live in Hamburg."
+      },
+      "reason": {
+        "ru": "Где живёшь: ich wohne in.",
+        "en": "Where you live: ich wohne in."
+      },
+      "mistakes": {
+        "heiße": {
+          "ru": "После heiße идёт имя.",
+          "en": "A name follows heiße."
+        },
+        "spreche": {
+          "ru": "Spreche это «говорю на языке».",
+          "en": "Spreche is about a language."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-004",
+      "kind": "word",
+      "before": "Ich spreche ein ",
+      "after": " Deutsch.",
+      "options": [
+        "Jahr",
+        "Hobby",
+        "bisschen"
+      ],
+      "accepted": [
+        "bisschen"
+      ],
+      "translation": {
+        "ru": "Я немного говорю по-немецки.",
+        "en": "I speak a little German."
+      },
+      "reason": {
+        "ru": "Ein bisschen это «немного».",
+        "en": "Ein bisschen means “a little”."
+      },
+      "mistakes": {
+        "Jahr": {
+          "ru": "Jahr это «год».",
+          "en": "Jahr is a year."
+        },
+        "Hobby": {
+          "ru": "Hobby это увлечение.",
+          "en": "Hobby is a hobby."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-005",
+      "kind": "word",
+      "before": "Ich arbeite ",
+      "after": " Ärztin.",
+      "options": [
+        "aus",
+        "als",
+        "in"
+      ],
+      "accepted": [
+        "als"
+      ],
+      "translation": {
+        "ru": "Я работаю врачом.",
+        "en": "I work as a doctor."
+      },
+      "reason": {
+        "ru": "Кем работаешь: als, и без артикля.",
+        "en": "Your job comes after als, with no article."
+      },
+      "mistakes": {
+        "aus": {
+          "ru": "Aus это «из».",
+          "en": "Aus means “from”."
+        },
+        "in": {
+          "ru": "In говорит где, а здесь кем.",
+          "en": "In tells where, not as what."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-006",
+      "kind": "word",
+      "before": "Wie ",
+      "after": " bist du?",
+      "options": [
+        "alt",
+        "ledig",
+        "Jahre"
+      ],
+      "accepted": [
+        "alt"
+      ],
+      "translation": {
+        "ru": "Сколько тебе лет?",
+        "en": "How old are you?"
+      },
+      "reason": {
+        "ru": "Дословно «как стар ты?», как в английском.",
+        "en": "It works just like English: how old."
+      },
+      "mistakes": {
+        "ledig": {
+          "ru": "Ledig это «не женат, не замужем».",
+          "en": "Ledig means “single”."
+        },
+        "Jahre": {
+          "ru": "Jahre это «лет». Спрашивают wie alt.",
+          "en": "Jahre means “years”. The question is wie alt."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-007",
+      "kind": "word",
+      "before": "Meine Tochter ist fünf ",
+      "after": " alt.",
+      "options": [
+        "Uhr",
+        "Euro",
+        "Jahre"
+      ],
+      "accepted": [
+        "Jahre"
+      ],
+      "translation": {
+        "ru": "Моей дочери пять лет.",
+        "en": "My daughter is five years old."
+      },
+      "reason": {
+        "ru": "Возраст считают в Jahre.",
+        "en": "Age is counted in Jahre."
+      },
+      "mistakes": {
+        "Uhr": {
+          "ru": "Uhr это время на часах.",
+          "en": "Uhr is the time on a clock."
+        },
+        "Euro": {
+          "ru": "Euro это деньги.",
+          "en": "Euro is money."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-008",
+      "kind": "word",
+      "before": "Deutsch ist eine schöne ",
+      "after": ".",
+      "options": [
+        "Stadt",
+        "Sprache",
+        "Schule"
+      ],
+      "accepted": [
+        "Sprache"
+      ],
+      "translation": {
+        "ru": "Немецкий красивый язык.",
+        "en": "German is a beautiful language."
+      },
+      "reason": {
+        "ru": "Die Sprache это «язык». Глагол рядом: sprechen.",
+        "en": "Die Sprache is a language. The verb is close: sprechen, to speak."
+      },
+      "mistakes": {
+        "Stadt": {
+          "ru": "Stadt это «город».",
+          "en": "Stadt is a city."
+        },
+        "Schule": {
+          "ru": "Schule это «школа».",
+          "en": "Schule is a school."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-009",
+      "kind": "word",
+      "before": "Mein ",
+      "after": " ist Musik.",
+      "options": [
+        "Hobby",
+        "Nachname",
+        "Jahr"
+      ],
+      "accepted": [
+        "Hobby"
+      ],
+      "translation": {
+        "ru": "Моё хобби музыка.",
+        "en": "My hobby is music."
+      },
+      "reason": {
+        "ru": "Слово то же, только с большой буквы.",
+        "en": "The same word, with a capital letter."
+      },
+      "mistakes": {
+        "Nachname": {
+          "ru": "Nachname это «фамилия».",
+          "en": "Nachname is a surname."
+        },
+        "Jahr": {
+          "ru": "Jahr это «год».",
+          "en": "Jahr is a year."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-010",
+      "kind": "word",
+      "before": "Ich bin nicht verheiratet, ich bin ",
+      "after": ".",
+      "options": [
+        "alt",
+        "müde",
+        "ledig"
+      ],
+      "accepted": [
+        "ledig"
+      ],
+      "translation": {
+        "ru": "Я не женат, я холост.",
+        "en": "I am not married, I am single."
+      },
+      "reason": {
+        "ru": "Ledig противоположно verheiratet.",
+        "en": "Ledig is the opposite of verheiratet."
+      },
+      "mistakes": {
+        "alt": {
+          "ru": "Alt это «старый».",
+          "en": "Alt means “old”."
+        },
+        "müde": {
+          "ru": "Müde это «уставший».",
+          "en": "Müde means “tired”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ich bin vierzig.",
+        "Ich arbeite als Koch.",
+        "Ich heiße Peter Braun."
+      ],
+      "accepted": [
+        "Ich heiße Peter Braun."
+      ],
+      "say": "Wie heißen Sie?",
+      "translation": {
+        "ru": "Как вас зовут?",
+        "en": "What is your name?"
+      },
+      "reason": {
+        "ru": "«Меня зовут Петер Браун.» Спросили, как зовут: heißen.",
+        "en": "“My name is Peter Braun.” They asked for a name: heißen."
+      },
+      "mistakes": {
+        "Ich bin vierzig.": {
+          "ru": "Это «Мне сорок.» Спросили, как зовут: heißen.",
+          "en": "This says “I am forty.” They asked for a name: heißen."
+        },
+        "Ich arbeite als Koch.": {
+          "ru": "Это «Я работаю поваром.» Спросили, как зовут: heißen.",
+          "en": "This says “I work as a cook.” They asked for a name: heißen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ich bin verheiratet.",
+        "Ich bin Lehrerin.",
+        "Ich komme aus Polen."
+      ],
+      "accepted": [
+        "Ich bin Lehrerin."
+      ],
+      "say": "Was sind Sie von Beruf?",
+      "translation": {
+        "ru": "Кто вы по профессии?",
+        "en": "What is your job?"
+      },
+      "reason": {
+        "ru": "«Я учительница.» Beruf это профессия.",
+        "en": "“I am a teacher.” Beruf is a job."
+      },
+      "mistakes": {
+        "Ich bin verheiratet.": {
+          "ru": "Это «Я замужем.» Beruf это профессия.",
+          "en": "This says “I am married.” Beruf is a job."
+        },
+        "Ich komme aus Polen.": {
+          "ru": "Это «Я из Польши.» Beruf это профессия.",
+          "en": "This says “I am from Poland.” Beruf is a job."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-013",
+      "kind": "listen",
+      "accepted": [
+        "Ich bin dreißig Jahre alt."
+      ],
+      "extra": [
+        "spreche",
+        "wohne"
+      ],
+      "translation": {
+        "ru": "Мне тридцать лет.",
+        "en": "I am thirty years old."
+      },
+      "reason": {
+        "ru": "das Jahr: год.",
+        "en": "das Jahr: year."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-abt-014",
+      "kind": "listen",
+      "accepted": [
+        "Wie ist Ihr Nachname?"
+      ],
+      "extra": [
+        "ledig",
+        "bin"
+      ],
+      "translation": {
+        "ru": "Как ваша фамилия?",
+        "en": "What is your surname?"
+      },
+      "reason": {
+        "ru": "der Nachname: фамилия.",
+        "en": "der Nachname: surname."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

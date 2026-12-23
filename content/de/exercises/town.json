@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.town",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-twn-001",
+      "kind": "word",
+      "before": "Der Zug steht am ",
+      "after": ".",
+      "options": [
+        "Supermarkt",
+        "Eingang",
+        "Bahnhof"
+      ],
+      "accepted": [
+        "Bahnhof"
+      ],
+      "translation": {
+        "ru": "Поезд стоит на вокзале.",
+        "en": "The train is at the station."
+      },
+      "reason": {
+        "ru": "Поезда приходят на Bahnhof.",
+        "en": "Trains come to the Bahnhof."
+      },
+      "mistakes": {
+        "Supermarkt": {
+          "ru": "В супермаркете покупают еду.",
+          "en": "A supermarket sells food."
+        },
+        "Eingang": {
+          "ru": "Eingang это «вход».",
+          "en": "Eingang is an entrance."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-002",
+      "kind": "word",
+      "before": "Tabletten kaufe ich in der ",
+      "after": ".",
+      "options": [
+        "Straße",
+        "Apotheke",
+        "Schule"
+      ],
+      "accepted": [
+        "Apotheke"
+      ],
+      "translation": {
+        "ru": "Таблетки я покупаю в аптеке.",
+        "en": "I buy tablets at the pharmacy."
+      },
+      "reason": {
+        "ru": "Die Apotheke это «аптека».",
+        "en": "Die Apotheke is a pharmacy."
+      },
+      "mistakes": {
+        "Straße": {
+          "ru": "Straße это «улица».",
+          "en": "Straße is a street."
+        },
+        "Schule": {
+          "ru": "Schule это «школа».",
+          "en": "Schule is a school."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-003",
+      "kind": "word",
+      "before": "Der Bus hält an der ",
+      "after": ".",
+      "options": [
+        "Haltestelle",
+        "Apotheke",
+        "Toilette"
+      ],
+      "accepted": [
+        "Haltestelle"
+      ],
+      "translation": {
+        "ru": "Автобус останавливается на остановке.",
+        "en": "The bus stops at the bus stop."
+      },
+      "reason": {
+        "ru": "Halten, поэтому Haltestelle.",
+        "en": "Halten, so Haltestelle."
+      },
+      "mistakes": {
+        "Apotheke": {
+          "ru": "Apotheke это «аптека».",
+          "en": "Apotheke is a pharmacy."
+        },
+        "Toilette": {
+          "ru": "Toilette это «туалет».",
+          "en": "Toilette is a toilet."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-004",
+      "kind": "word",
+      "before": "Nicht links, sondern ",
+      "after": ".",
+      "options": [
+        "weit",
+        "heute",
+        "rechts"
+      ],
+      "accepted": [
+        "rechts"
+      ],
+      "translation": {
+        "ru": "Не налево, а направо.",
+        "en": "Not left but right."
+      },
+      "reason": {
+        "ru": "Links и rechts противоположны.",
+        "en": "Links and rechts are opposites."
+      },
+      "mistakes": {
+        "weit": {
+          "ru": "Weit это «далеко».",
+          "en": "Weit means “far”."
+        },
+        "heute": {
+          "ru": "Heute это «сегодня».",
+          "en": "Heute means “today”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-005",
+      "kind": "word",
+      "before": "Brot und Milch kaufe ich im ",
+      "after": ".",
+      "options": [
+        "Krankenhaus",
+        "Supermarkt",
+        "Bus"
+      ],
+      "accepted": [
+        "Supermarkt"
+      ],
+      "translation": {
+        "ru": "Хлеб и молоко я покупаю в супермаркете.",
+        "en": "I buy bread and milk at the supermarket."
+      },
+      "reason": {
+        "ru": "Der Supermarkt это «супермаркет».",
+        "en": "Der Supermarkt is a supermarket."
+      },
+      "mistakes": {
+        "Krankenhaus": {
+          "ru": "Krankenhaus это «больница».",
+          "en": "Krankenhaus is a hospital."
+        },
+        "Bus": {
+          "ru": "В автобусе еду не продают.",
+          "en": "A bus does not sell food."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-006",
+      "kind": "word",
+      "before": "Der Arzt arbeitet im ",
+      "after": ".",
+      "options": [
+        "Krankenhaus",
+        "Supermarkt",
+        "Kino"
+      ],
+      "accepted": [
+        "Krankenhaus"
+      ],
+      "translation": {
+        "ru": "Врач работает в больнице.",
+        "en": "The doctor works at the hospital."
+      },
+      "reason": {
+        "ru": "Krank + Haus: дом для больных.",
+        "en": "Krank + Haus: a house for the ill."
+      },
+      "mistakes": {
+        "Supermarkt": {
+          "ru": "Supermarkt это магазин.",
+          "en": "Supermarkt is a shop."
+        },
+        "Kino": {
+          "ru": "Kino это «кино».",
+          "en": "Kino is a cinema."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-007",
+      "kind": "word",
+      "before": "Hier ist der ",
+      "after": ", dort ist der Ausgang.",
+      "options": [
+        "Bahnhof",
+        "Supermarkt",
+        "Eingang"
+      ],
+      "accepted": [
+        "Eingang"
+      ],
+      "translation": {
+        "ru": "Здесь вход, там выход.",
+        "en": "Here is the entrance, there is the exit."
+      },
+      "reason": {
+        "ru": "Ein- внутрь, aus- наружу.",
+        "en": "Ein- is in, aus- is out."
+      },
+      "mistakes": {
+        "Bahnhof": {
+          "ru": "Рядом сказано «выход», значит нужен «вход».",
+          "en": "The exit is named, so you need the entrance."
+        },
+        "Supermarkt": {
+          "ru": "Рядом сказано «выход», значит нужен «вход».",
+          "en": "The exit is named, so you need the entrance."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-008",
+      "kind": "word",
+      "before": "Nur fünf Minuten, es ist nicht ",
+      "after": ".",
+      "options": [
+        "rechts",
+        "weit",
+        "links"
+      ],
+      "accepted": [
+        "weit"
+      ],
+      "translation": {
+        "ru": "Всего пять минут, это недалеко.",
+        "en": "Only five minutes, it is not far."
+      },
+      "reason": {
+        "ru": "Weit это «далеко».",
+        "en": "Weit means “far”."
+      },
+      "mistakes": {
+        "rechts": {
+          "ru": "Rechts это «справа».",
+          "en": "Rechts is “on the right”."
+        },
+        "links": {
+          "ru": "Links это «слева».",
+          "en": "Links is “on the left”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-009",
+      "kind": "word",
+      "before": "Nicht links und nicht rechts. Gehen Sie ",
+      "after": ".",
+      "options": [
+        "geradeaus",
+        "spät",
+        "weit"
+      ],
+      "accepted": [
+        "geradeaus"
+      ],
+      "translation": {
+        "ru": "Не налево и не направо. Идите прямо.",
+        "en": "Not left and not right. Go straight on."
+      },
+      "reason": {
+        "ru": "Geradeaus это «прямо».",
+        "en": "Geradeaus means “straight on”."
+      },
+      "mistakes": {
+        "spät": {
+          "ru": "Spät это «поздно».",
+          "en": "Spät means “late”."
+        },
+        "weit": {
+          "ru": "Weit говорит о расстоянии, а не о направлении.",
+          "en": "Weit is about distance, not direction."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-010",
+      "kind": "word",
+      "before": "Ich kaufe ein ",
+      "after": " nach Berlin.",
+      "options": [
+        "Hotel",
+        "Krankenhaus",
+        "Ticket"
+      ],
+      "accepted": [
+        "Ticket"
+      ],
+      "translation": {
+        "ru": "Я покупаю билет до Берлина.",
+        "en": "I am buying a ticket to Berlin."
+      },
+      "reason": {
+        "ru": "Das Ticket это «билет».",
+        "en": "Das Ticket is a ticket."
+      },
+      "mistakes": {
+        "Hotel": {
+          "ru": "Отель «до Берлина» не покупают.",
+          "en": "You do not buy a hotel to Berlin."
+        },
+        "Krankenhaus": {
+          "ru": "Krankenhaus это «больница».",
+          "en": "Krankenhaus is a hospital."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Um zehn Uhr.",
+        "Ja, ein Ticket, bitte.",
+        "Gehen Sie immer geradeaus."
+      ],
+      "accepted": [
+        "Gehen Sie immer geradeaus."
+      ],
+      "say": "Entschuldigung, wo ist der Bahnhof?",
+      "translation": {
+        "ru": "Извините, где вокзал?",
+        "en": "Excuse me, where is the station?"
+      },
+      "reason": {
+        "ru": "«Идите всё время прямо.» Wo это где, значит в ответе дорога.",
+        "en": "“Keep going straight on.” Wo is where, so the answer is the way."
+      },
+      "mistakes": {
+        "Um zehn Uhr.": {
+          "ru": "Это «В десять часов.» Wo это где, значит в ответе дорога.",
+          "en": "This says “At ten o'clock.” Wo is where, so the answer is the way."
+        },
+        "Ja, ein Ticket, bitte.": {
+          "ru": "Это «Да, один билет, пожалуйста.» Wo это где, значит в ответе дорога.",
+          "en": "This says “Yes, one ticket, please.” Wo is where, so the answer is the way."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nein, danke, kein Brot.",
+        "Ja, sie ist neu.",
+        "Nein, nur zwei Minuten."
+      ],
+      "accepted": [
+        "Nein, nur zwei Minuten."
+      ],
+      "say": "Ist die Apotheke weit?",
+      "translation": {
+        "ru": "Аптека далеко?",
+        "en": "Is the pharmacy far?"
+      },
+      "reason": {
+        "ru": "«Нет, всего две минуты.» Weit это далеко.",
+        "en": "“No, only two minutes.” Weit is far."
+      },
+      "mistakes": {
+        "Nein, danke, kein Brot.": {
+          "ru": "Это «Нет, спасибо, хлеба не нужно.» Weit это далеко.",
+          "en": "This says “No, thank you, no bread.” Weit is far."
+        },
+        "Ja, sie ist neu.": {
+          "ru": "Это «Да, она новая.» Weit это далеко.",
+          "en": "This says “Yes, it is new.” Weit is far."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-013",
+      "kind": "listen",
+      "accepted": [
+        "Wo ist hier eine Apotheke?"
+      ],
+      "extra": [
+        "brauche",
+        "rechts"
+      ],
+      "translation": {
+        "ru": "Где здесь аптека?",
+        "en": "Where is there a pharmacy here?"
+      },
+      "reason": {
+        "ru": "die Apotheke: аптека.",
+        "en": "die Apotheke: pharmacy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-twn-014",
+      "kind": "listen",
+      "accepted": [
+        "Das Hotel ist nicht weit."
+      ],
+      "extra": [
+        "arbeitet",
+        "links"
+      ],
+      "translation": {
+        "ru": "Отель недалеко.",
+        "en": "The hotel is not far."
+      },
+      "reason": {
+        "ru": "weit: далеко.",
+        "en": "weit: far."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
