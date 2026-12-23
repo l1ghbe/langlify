@@ -88,6 +88,9 @@ recommended order: a case, then words to use it with, then a verb. It is the sam
 sections, in another order.
 
 - Each level says in plain words what the user will be able to do after it.
+- A level is a few **stages** of three to six parts. A stage has the name of what it teaches to do:
+  "Order and buy", "Agree on a time". Only the stage with the next step is open, so the way ahead is
+  short even when a level has thirty parts.
 - One level is on the screen, first the chosen one. The others stand in a row above it with their
   progress, and open with one press. Nothing is locked: any part can be opened.
 - "Continue" and "Start" stay at the chosen level or above it. A topic below it is offered only when
@@ -497,7 +500,8 @@ Under the header there is one row of tabs, the same on every main screen:
 
 - **A theme is not a tab.** Drinks and colours are inside Words. Themes will grow to dozens and
   tabs will not, so the row stays short. A new tab appears only for a new kind of content.
-- On a phone the tabs take two rows, so that all of them are in sight.
+- On a phone there are four links at the bottom, under the thumb: Path, Topics, Stories, Exam.
+  Topics is a list of all sections. The bar is hidden during practice, as the tabs are.
 - A screen without tabs has one link back at the top, the same everywhere.
 - A button that opens a topic says what it is about in plain words ("Who is it? What is it?"). The
   name from the grammar books stands under it, smaller.
@@ -506,16 +510,19 @@ Under the header there is one row of tabs, the same on every main screen:
 - Tabs come from `course.json`, so German shows its own.
 - Each tab has an address, for example `/pl/cases`. They are links: the back button, bookmarks and
   opening in a new browser tab work. During practice the tabs are hidden, so that nothing distracts.
-- On a phone the row scrolls sideways, and the open tab is always fully visible.
 
 **Today**, at the top of the home screen: how many mistakes are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
 roadmap. **The next step is the title** ("Who is it? What is it?"), with one example: the largest words on
-the screen say what to do. The week appears after the first answers.
+the screen say what to do. After the first answers there is a week: yesterday, today and five days ahead,
+with the number of phrases that come back. It is a reason to return and never a streak.
 
 **A section** shows its topics as large rows on a phone and as a grid on a desktop. Each topic has its
 name, the plain question it answers, one example with the changing part on a block, its levels, and
 its state in words: "4 of 10" or the number of mistakes to repeat. Colour is never the only sign.
+
+A section with more than twelve topics has a filter by level and opens on the level of the user. Its rows
+are compact: only a topic in progress shows its example.
 
 **A topic** shows its parts by level. If there is only one, it opens at once, without an extra step.
 

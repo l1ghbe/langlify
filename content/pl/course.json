@@ -16,14 +16,30 @@
         "ru": "Начинаю с нуля",
         "en": "I am starting from zero"
       },
-      "parts": [
-        "pl.sounds.alphabet",
-        "pl.sounds.marks",
-        "pl.sounds.pairs",
-        "pl.words.start",
-        "pl.sounds.reading",
-        "pl.words.first",
-        "pl.words.signs"
+      "stages": [
+        {
+          "title": {
+            "ru": "Буквы и звуки",
+            "en": "Letters and sounds"
+          },
+          "parts": [
+            "pl.sounds.alphabet",
+            "pl.sounds.marks",
+            "pl.sounds.pairs",
+            "pl.sounds.reading"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Первые слова и вывески",
+            "en": "First words and signs"
+          },
+          "parts": [
+            "pl.words.start",
+            "pl.words.first",
+            "pl.words.signs"
+          ]
+        }
       ]
     },
     {
@@ -40,39 +56,87 @@
         "ru": "Знаю несколько слов",
         "en": "I know a few words"
       },
-      "parts": [
-        "pl.case.nominative",
-        "pl.words.about",
-        "pl.words.ask",
-        "pl.words.drinks",
-        "pl.case.accusative",
-        "pl.verb.present",
-        "pl.sentence.pronouns.a1",
-        "pl.words.food",
-        "pl.case.genitive",
-        "pl.words.family",
-        "pl.sentence.adjectives.a1",
-        "pl.words.looks",
-        "pl.number.count",
-        "pl.words.shopping",
-        "pl.case.instrumental",
-        "pl.sentence.linking.a1",
-        "pl.words.day",
-        "pl.number.time",
-        "pl.words.week",
-        "pl.case.locative",
-        "pl.words.home.a1",
-        "pl.words.town",
-        "pl.words.travel.a1",
-        "pl.words.colours",
-        "pl.verb.past",
-        "pl.words.leisure",
-        "pl.words.health.a1",
-        "pl.words.months",
-        "pl.words.weather",
-        "pl.verb.future",
-        "pl.words.holidays",
-        "pl.words.messages"
+      "stages": [
+        {
+          "title": {
+            "ru": "Познакомиться",
+            "en": "Meet someone"
+          },
+          "parts": [
+            "pl.case.nominative",
+            "pl.words.about",
+            "pl.words.ask",
+            "pl.verb.present"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Заказать и купить",
+            "en": "Order and buy"
+          },
+          "parts": [
+            "pl.words.drinks",
+            "pl.case.accusative",
+            "pl.words.food",
+            "pl.case.genitive",
+            "pl.number.count",
+            "pl.words.shopping"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Рассказать о близких",
+            "en": "Talk about people close to you"
+          },
+          "parts": [
+            "pl.sentence.pronouns.a1",
+            "pl.words.family",
+            "pl.sentence.adjectives.a1",
+            "pl.words.looks",
+            "pl.case.instrumental",
+            "pl.sentence.linking.a1"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Договориться о времени",
+            "en": "Agree on a time"
+          },
+          "parts": [
+            "pl.words.day",
+            "pl.number.time",
+            "pl.words.week",
+            "pl.words.months",
+            "pl.verb.future"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Найти дорогу и дом",
+            "en": "Find the way and a home"
+          },
+          "parts": [
+            "pl.case.locative",
+            "pl.words.home.a1",
+            "pl.words.town",
+            "pl.words.travel.a1",
+            "pl.words.colours"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Рассказать, что было",
+            "en": "Say what happened"
+          },
+          "parts": [
+            "pl.verb.past",
+            "pl.words.leisure",
+            "pl.words.health.a1",
+            "pl.words.weather",
+            "pl.words.holidays",
+            "pl.words.messages"
+          ]
+        }
       ]
     },
     {
@@ -89,34 +153,82 @@
         "ru": "Могу немного поговорить",
         "en": "I can talk a little"
       },
-      "parts": [
-        "pl.case.dative",
-        "pl.sentence.pronouns.a2",
-        "pl.words.clothes",
-        "pl.sentence.comparison",
-        "pl.verb.aspect",
-        "pl.words.invite",
-        "pl.number.order",
-        "pl.number.date",
-        "pl.words.phone",
-        "pl.verb.conditional",
-        "pl.sentence.linking.a2",
-        "pl.words.home",
-        "pl.words.restaurant",
-        "pl.sentence.adjectives",
-        "pl.verb.imperative",
-        "pl.words.health",
-        "pl.words.feelings",
-        "pl.sentence.men",
-        "pl.words.services",
-        "pl.case.genitive.a2",
-        "pl.words.travel",
-        "pl.words.sights",
-        "pl.case.vocative",
-        "pl.words.nature",
-        "pl.words.school",
-        "pl.words.media",
-        "pl.words.colours.a2"
+      "stages": [
+        {
+          "title": {
+            "ru": "Позвать в гости",
+            "en": "Invite someone"
+          },
+          "parts": [
+            "pl.case.dative",
+            "pl.sentence.pronouns.a2",
+            "pl.words.invite",
+            "pl.words.phone",
+            "pl.verb.conditional"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Выбрать и сравнить",
+            "en": "Choose and compare"
+          },
+          "parts": [
+            "pl.words.clothes",
+            "pl.sentence.comparison",
+            "pl.sentence.adjectives",
+            "pl.words.restaurant",
+            "pl.sentence.linking.a2"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Снять жильё и сходить на почту",
+            "en": "Rent a flat and go to the post office"
+          },
+          "parts": [
+            "pl.verb.aspect",
+            "pl.words.home",
+            "pl.words.services",
+            "pl.number.order",
+            "pl.number.date"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Попросить о помощи",
+            "en": "Ask for help"
+          },
+          "parts": [
+            "pl.verb.imperative",
+            "pl.words.health",
+            "pl.words.feelings",
+            "pl.case.vocative",
+            "pl.sentence.men"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Поехать в путешествие",
+            "en": "Go on a trip"
+          },
+          "parts": [
+            "pl.case.genitive.a2",
+            "pl.words.travel",
+            "pl.words.sights",
+            "pl.words.nature"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Учёба и новости",
+            "en": "Studies and news"
+          },
+          "parts": [
+            "pl.words.school",
+            "pl.words.media",
+            "pl.words.colours.a2"
+          ]
+        }
       ]
     },
     {
@@ -133,27 +245,67 @@
         "ru": "Говорю на знакомые темы",
         "en": "I can talk about familiar things"
       },
-      "parts": [
-        "pl.sentence.linking",
-        "pl.words.discussion",
-        "pl.sentence.pronouns",
-        "pl.words.work",
-        "pl.verb.motion",
-        "pl.words.story",
-        "pl.sentence.reported",
-        "pl.words.relations",
-        "pl.case.genitive.b1",
-        "pl.words.money",
-        "pl.sentence.conditions",
-        "pl.words.repair",
-        "pl.sentence.which",
-        "pl.words.letter",
-        "pl.number.people",
-        "pl.words.culture",
-        "pl.verb.aspect.b1",
-        "pl.words.environment",
-        "pl.words.society",
-        "pl.words.colours.b1"
+      "stages": [
+        {
+          "title": {
+            "ru": "Высказать мнение",
+            "en": "Give your opinion"
+          },
+          "parts": [
+            "pl.sentence.linking",
+            "pl.words.discussion",
+            "pl.sentence.pronouns",
+            "pl.words.work"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Рассказать историю",
+            "en": "Tell a story"
+          },
+          "parts": [
+            "pl.verb.motion",
+            "pl.verb.aspect.b1",
+            "pl.words.story",
+            "pl.sentence.reported",
+            "pl.words.relations"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Решить проблему",
+            "en": "Solve a problem"
+          },
+          "parts": [
+            "pl.case.genitive.b1",
+            "pl.words.money",
+            "pl.sentence.conditions",
+            "pl.words.repair"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Написать официально",
+            "en": "Write formally"
+          },
+          "parts": [
+            "pl.sentence.which",
+            "pl.words.letter",
+            "pl.number.people"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Обсудить жизнь вокруг",
+            "en": "Discuss life around you"
+          },
+          "parts": [
+            "pl.words.culture",
+            "pl.words.environment",
+            "pl.words.society",
+            "pl.words.colours.b1"
+          ]
+        }
       ]
     }
   ],

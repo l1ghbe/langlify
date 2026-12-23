@@ -75,6 +75,8 @@ class Level(Base):
     title: Mapped[dict[str, Any]]
     about: Mapped[dict[str, Any]]
     start: Mapped[dict[str, Any]]
+    # Titles and codes of parts, in order.
+    stages: Mapped[list[dict[str, Any]]] = mapped_column(JSONB)
     # What the level means and its test, as in Rule. None: not written yet.
     page: Mapped[dict[str, Any] | None]
 

@@ -1,8 +1,9 @@
-import { type CSSProperties, useMemo, useState } from "react";
+import { type CSSProperties, useLayoutEffect, useMemo, useRef, useState } from "react";
 import type { HomeData, Me, Start } from "../api/client";
 import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
 import { keysPath, levelPath, partPath, type Place, placesByCode, practicePath } from "../map";
+import { flyMarks } from "../motion";
 import { codePath, Link, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { Example } from "./Example";
@@ -77,6 +78,72 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
   );
 }
 
+interface StagesProps {
+  stages: { title: string; steps: Place[] }[];
+  /** The code of the part to take now. */
+  next: string | undefined;
+}
+
+/** A few steps for one thing to learn to do. One stage is open, and its squares become the marks. */
+function Stages({ stages, next }: StagesProps) {
+  const { t } = useI18n();
+  const withNext = stages.findIndex(({ steps }) => steps.some(({ part }) => part.code === next));
+  const [open, setOpen] = useState(Math.max(withNext, 0));
+  const list = useRef<HTMLOListElement>(null);
+  const wasOpen = useRef(open);
+  useLayoutEffect(() => {
+    if (wasOpen.current === open || !list.current) return;
+    wasOpen.current = open;
+    const item = list.current.children[open];
+    if (item) flyMarks([...item.querySelectorAll(".stage-strip i")], [...item.querySelectorAll(".step-mark")]);
+  }, [open]);
+  return (
+    <ol className="stages" ref={list} style={{ "--stages": stages.length } as CSSProperties}>
+      {stages.map(({ title, steps }, index) => {
+        const done = steps.filter(({ part }) => isDone(part)).length;
+        const isOpen = index === open;
+        return (
+          <li key={title}>
+            <button
+              type="button"
+              className="stage"
+              aria-expanded={isOpen}
+              onClick={() => setOpen(index)}
+            >
+              <span className="stage-name">{title}</span>
+              <span className="stage-count">
+                {t("stageProgress", { done, total: steps.length })}
+              </span>
+              <span className="stage-strip" aria-hidden="true">
+                {steps.map(({ part }) => (
+                  <i
+                    key={part.code}
+                    data-state={isDone(part) ? "done" : part.answered ? "started" : "new"}
+                  />
+                ))}
+              </span>
+            </button>
+            {isOpen && (
+              <ol className="steps">
+                {steps.map(({ topic, part }) => (
+                  <Step
+                    key={part.code}
+                    name={topic.name}
+                    question={part.title ?? topic.title}
+                    counts={part}
+                    href={part.total ? partPath(topic, part) : null}
+                    isNext={part.code === next}
+                  />
+                ))}
+              </ol>
+            )}
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
 interface RoadmapProps {
   home: HomeData;
   places: Map<string, Place>;
@@ -89,8 +156,12 @@ function Roadmap({ home, places, level }: RoadmapProps) {
   const { t } = useI18n();
   const [shown, setShown] = useState(level);
   const levels = home.levels.map((item) => {
-    const steps = item.parts.flatMap((code) => places.get(code) ?? []);
-    return { ...item, steps, done: steps.filter(({ part }) => isDone(part)).length };
+    const stages = item.stages.map(({ title, parts }) => ({
+      title,
+      steps: parts.flatMap((code) => places.get(code) ?? []),
+    }));
+    const steps = stages.flatMap((stage) => stage.steps);
+    return { ...item, roadmap: stages, steps, done: steps.filter(({ part }) => isDone(part)).length };
   });
   const open = levels.find((item) => item.code === shown) ?? levels[0];
   if (!open) return null;
@@ -122,17 +193,7 @@ function Roadmap({ home, places, level }: RoadmapProps) {
       <div key={open.code} className="level">
         <h3 className="level-title">{open.title}</h3>
         <p className="level-about">{open.about}</p>
-        <ol className="steps">
-          {open.steps.map(({ topic, part }) => (
-            <Step
-              key={part.code}
-              name={topic.name}
-              question={part.title ?? topic.title}
-              counts={part}
-              href={part.total ? partPath(topic, part) : null}
-            />
-          ))}
-        </ol>
+        <Stages stages={open.roadmap} next={home.next_topic?.code} />
         {open.has_page && (
           <Link className="secondary level-open" href={levelPath(home, open)}>
             {t("levelOpen", { level: open.code })}

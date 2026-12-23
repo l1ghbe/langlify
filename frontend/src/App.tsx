@@ -23,17 +23,18 @@ import { LevelTest } from "./components/LevelTest";
 import { Notice } from "./components/Notice";
 import { Practice } from "./components/Practice";
 import { ProfileScreen } from "./components/ProfileScreen";
-import { SectionScreen, TopicScreen } from "./components/SectionScreen";
+import { SectionScreen, TopicScreen, TopicsScreen } from "./components/SectionScreen";
 import { Select } from "./components/Select";
 import { SettingsScreen } from "./components/SettingsScreen";
 import { SheetScreen } from "./components/SheetScreen";
 import { HomeSkeleton, mayHaveTabs, Skeleton, TabsSkeleton } from "./components/Skeleton";
 import { Stories, StoryScreen } from "./components/Stories";
-import { Tabs } from "./components/Tabs";
+import { type Tab, Tabs } from "./components/Tabs";
 import { TopicStart } from "./components/TopicStart";
 import { createTranslator, I18nContext, type Language, useI18n } from "./i18n";
 import { guessLanguage, LANGUAGES } from "./languages";
-import { findScreen, partPath, placesByCode, type Screen, storiesPath } from "./map";
+import { findScreen, partPath, placesByCode, type Screen, storiesPath, topicsPath } from "./map";
+import { useIsPhone } from "./phone";
 import { codePath, HOME, Link, navigate, usePath } from "./router";
 import { LettersContext, TargetLanguageContext } from "./targetLanguage";
 
@@ -63,11 +64,21 @@ interface ContentProps {
 
 function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: ContentProps) {
   const { t } = useI18n();
+  const isPhone = useIsPhone();
   switch (screen.kind) {
     case "home":
       return <Home home={home} me={me} onStart={onStart} />;
     case "section":
-      return <SectionScreen section={screen.section} />;
+      return (
+        <SectionScreen
+          key={screen.section.code}
+          section={screen.section}
+          level={me.level}
+          back={isPhone ? { href: topicsPath(home), title: t("topics") } : undefined}
+        />
+      );
+    case "topics":
+      return <TopicsScreen home={home} />;
     case "comparison":
       return <ComparisonScreen section={screen.section} />;
     case "sheet":
@@ -126,7 +137,9 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: Con
 }
 
 /** The tab that an address belongs to. A topic is inside its section. */
-function openTab(home: HomeData, screen: Screen): string | null {
+function openTab(home: HomeData, screen: Screen, isPhone: boolean): string | null {
+  if (screen.kind === "topics") return topicsPath(home);
+  if (isPhone && ["section", "comparison", "topic"].includes(screen.kind)) return topicsPath(home);
   if (screen.kind === "home") return HOME;
   if (screen.kind === "section" || screen.kind === "comparison")
     return codePath(screen.section.code);
@@ -135,6 +148,21 @@ function openTab(home: HomeData, screen: Screen): string | null {
   if (screen.kind !== "topic") return null;
   const section = home.sections.find((item) => item.topics.includes(screen.topic));
   return section ? codePath(section.code) : null;
+}
+
+/** A phone has four links under the thumb. A wider screen has a tab for every section. */
+function tabsOf(home: HomeData, isPhone: boolean, names: Record<"way" | "topics" | "stories" | "exam", string>): Tab[] {
+  const stories = home.stories.length ? [{ href: storiesPath(home), title: names.stories }] : [];
+  const sections = home.sections.map(({ code, title }) => ({ href: codePath(code), title }));
+  return [
+    { href: HOME, title: names.way },
+    ...(isPhone ? [{ href: topicsPath(home), title: names.topics }] : sections),
+    ...stories,
+    ...home.exams.map(({ code, title }) => ({
+      href: codePath(code),
+      title: isPhone ? names.exam : title,
+    })),
+  ];
 }
 
 /** Which side the content comes from: the same as the tab that was pressed. */
@@ -175,10 +203,11 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
     placeholderData: keepPreviousData,
   });
 
+  const isPhone = useIsPhone();
   const productName = me.product_name;
   const screen: Screen = home.data ? findScreen(home.data, path) : { kind: "unknown" };
   const screenName =
-    screen.kind === "today" || screen.kind === "profile" || screen.kind === "settings" || screen.kind === "keys"
+    screen.kind === "today" || screen.kind === "topics" || screen.kind === "profile" || screen.kind === "settings" || screen.kind === "keys"
       ? t(screen.kind)
       : "section" in screen
         ? screen.section.title
@@ -198,14 +227,14 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
   }, [productName, screenName]);
 
   const tabs = home.data
-    ? [
-        { href: HOME, title: t("myWay") },
-        ...home.data.sections.map(({ code, title }) => ({ href: codePath(code), title })),
-        ...(home.data.stories.length > 0 ? [{ href: storiesPath(home.data), title: t("stories") }] : []),
-        ...home.data.exams.map(({ code, title }) => ({ href: codePath(code), title })),
-      ]
+    ? tabsOf(home.data, isPhone, {
+        way: t(isPhone ? "wayShort" : "myWay"),
+        topics: t("topics"),
+        stories: t("stories"),
+        exam: t("examShort"),
+      })
     : [];
-  const tab = home.data ? openTab(home.data, screen) : null;
+  const tab = home.data ? openTab(home.data, screen, isPhone) : null;
   // The first question has the screen to itself, and so has practice.
   const isFirstVisit = me.level === null && screen.kind === "home";
   const hasTabs = tab !== null && !isFirstVisit;
@@ -240,7 +269,7 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
             {t("signOutFailed")}
           </p>
         )}
-        {hasTabs && <Tabs tabs={tabs} current={tab} />}
+        {hasTabs && <Tabs key={String(isPhone)} tabs={tabs} current={tab} isBar={isPhone} />}
         {home.isPending && me.level !== null && mayHaveTabs(path) && <TabsSkeleton />}
         <main ref={main} tabIndex={-1} data-from={direction}>
           {home.isError ? (

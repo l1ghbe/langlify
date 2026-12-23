@@ -12,13 +12,16 @@ interface StepProps {
   href: string | null;
   /** By default, when every exercise is answered. */
   done?: boolean;
+  /** The step to take now. */
+  isNext?: boolean;
 }
 
 const stateOf = (counts: Counts, done: boolean) =>
   !counts.total ? "soon" : done ? "done" : counts.answered ? "started" : "new";
 
 /** One row of a list of things to learn, with a mark for its state. */
-export function Step({ name, question, counts, href, done = isDone(counts) }: StepProps) {
+export function Step({ name, question, counts, href, done = isDone(counts), isNext = false }: StepProps) {
+  const { t } = useI18n();
   const language = useTargetLanguage();
   const content = (
     <>
@@ -28,6 +31,7 @@ export function Step({ name, question, counts, href, done = isDone(counts) }: St
       </span>
       <span className="step-question">{question}</span>
       <span className="topic-state">
+        {isNext && <span className="step-now">{t("stepNow")}</span>}
         <Progress of={counts} />
       </span>
     </>
@@ -35,7 +39,7 @@ export function Step({ name, question, counts, href, done = isDone(counts) }: St
   return (
     <li>
       {href ? (
-        <Link className="step" href={href} opens={{ name, lang: language }}>
+        <Link className={isNext ? "step step-next" : "step"} href={href} opens={{ name, lang: language }}>
           {content}
         </Link>
       ) : (

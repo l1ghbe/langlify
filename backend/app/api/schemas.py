@@ -168,13 +168,18 @@ class TopicOut(BaseModel):
     due: int
 
 
+class StageOut(BaseModel):
+    title: str
+    # Codes of parts, in the recommended order.
+    parts: list[str]
+
+
 class LevelOut(BaseModel):
     code: str
     title: str
     about: str
     start: str
-    # Codes of parts, in the recommended order.
-    parts: list[str]
+    stages: list[StageOut]
     has_page: bool
 
 
@@ -374,6 +379,8 @@ class StoryStepIn(BaseModel):
 class DayOut(BaseModel):
     date: dt.date
     answers: int
+    # Phrases to repeat on this day. What is late belongs to today.
+    due: int
 
 
 class FoundKeyOut(BaseModel):

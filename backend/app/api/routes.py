@@ -40,6 +40,7 @@ from app.api.schemas import (
     RuleOut,
     SectionOut,
     SkillOut,
+    StageOut,
     StoryAnswerIn,
     StoryAnswerOut,
     StoryCardOut,
@@ -68,7 +69,7 @@ from app.services.exams import (
     save_draft,
     set_goal,
 )
-from app.services.home import PartProgress, count_answers, is_level, read_comparison, read_home
+from app.services.home import PartProgress, is_level, read_comparison, read_days, read_home
 from app.services.keys import find_key, list_keys
 from app.services.levels import finish_level_test, read_level
 from app.services.mock_exam import (
@@ -131,9 +132,9 @@ def read_activity(
     now: NowDep,
     offset: Annotated[int, Query(ge=-14 * 60, le=14 * 60)] = 0,
 ) -> list[DayOut]:
-    """Answers in each of the last seven days. `offset`: minutes from the user's time to UTC."""
-    days = count_answers(session, user, now, timedelta(minutes=offset))
-    return [DayOut(date=day, answers=answers) for day, answers in days]
+    """Yesterday, today and five days ahead. `offset`: minutes from the user's time to UTC."""
+    days = read_days(session, user, now, timedelta(minutes=offset))
+    return [DayOut(date=day, answers=answers, due=due) for day, answers, due in days]
 
 
 @router.get("/home")
@@ -184,10 +185,13 @@ def read_home_screen(
                 title=level.title[language],
                 about=level.about[language],
                 start=level.start[language],
-                parts=[item.skill.code for item in parts],
+                stages=[
+                    StageOut(title=stage["title"][language], parts=stage["parts"])
+                    for stage in level.stages
+                ],
                 has_page=level.page is not None,
             )
-            for level, parts in home.levels
+            for level in home.levels
         ],
         exams=[
             ExamOut(

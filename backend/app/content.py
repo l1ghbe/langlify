@@ -416,6 +416,14 @@ class CourseTopic(StrictModel):
         return self
 
 
+class CourseStage(StrictModel):
+    """A few parts that together let the user do one thing, for example order in a café."""
+
+    title: LocalizedText
+    # Codes of topic parts, in the recommended order.
+    parts: list[str] = Field(min_length=1)
+
+
 class CourseLevel(StrictModel):
     """A step of the roadmap."""
 
@@ -425,8 +433,11 @@ class CourseLevel(StrictModel):
     about: LocalizedText
     # The answer to "Where do you start?" that opens this level.
     start: LocalizedText
-    # Codes of topic parts, in the recommended order.
-    parts: list[str] = Field(min_length=1)
+    stages: list[CourseStage] = Field(min_length=1)
+
+    @property
+    def parts(self) -> list[str]:
+        return [part for stage in self.stages for part in stage.parts]
 
 
 class CourseExam(StrictModel):
@@ -1096,6 +1107,7 @@ def _load_course(
             title=level.title.model_dump(),
             about=level.about.model_dump(),
             start=level.start.model_dump(),
+            stages=[stage.model_dump() for stage in level.stages],
             page=level_pages[level.code].model_dump() if level.code in level_pages else None,
         )
         for position, level in enumerate(course.levels)

@@ -75,8 +75,8 @@ export interface Level {
   about: string;
   /** The answer to "Where do you start?" */
   start: string;
-  /** Codes of parts, in the recommended order. */
-  parts: string[];
+  /** A few parts that together let the user do one thing. Codes, in the recommended order. */
+  stages: { title: string; parts: string[] }[];
   /** What the level means, and a test of it. */
   has_page: boolean;
 }
@@ -557,7 +557,7 @@ export const api = {
   dropTest: (code: string) => request<ExamTest>(`/exams/${code}/test`, "DELETE"),
   home: () => request<HomeData>("/home"),
   activity: () =>
-    request<{ date: string; answers: number }[]>(
+    request<{ date: string; answers: number; due: number }[]>(
       `/activity?offset=${new Date().getTimezoneOffset()}`,
     ),
   due: () => request<Exercise[]>("/reviews/due"),

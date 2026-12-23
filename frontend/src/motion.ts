@@ -135,6 +135,25 @@ export function placeAtRest(element: Element) {
   };
 }
 
+/** The small squares of a closed stage grow into the marks of its steps. */
+export function flyMarks(from: Element[], to: Element[]) {
+  if (!isMotionOn()) return;
+  to.forEach((mark, index) => {
+    const start = from[index]?.getBoundingClientRect();
+    if (!start) return;
+    const end = mark.getBoundingClientRect();
+    const x = start.x + start.width / 2 - end.x - end.width / 2;
+    const y = start.y + start.height / 2 - end.y - end.height / 2;
+    mark.animate(
+      [
+        { transform: `translate(${x}px, ${y}px) scale(${start.width / end.width})` },
+        { transform: "none" },
+      ],
+      { duration: 560, delay: index * 35, easing: spring() || "ease-out", fill: "backwards" },
+    );
+  });
+}
+
 /** Small blocks fly out of a right answer and fall. */
 export function burst(from: Element | null, delay = 0) {
   if (!from || !isMotionOn()) return;

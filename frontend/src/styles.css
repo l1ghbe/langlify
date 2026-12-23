@@ -392,6 +392,230 @@ main {
   }
 }
 
+/* A phone: four links under the thumb instead of three rows of tabs. */
+.tabs.bar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 5;
+  flex-wrap: nowrap;
+  gap: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
+  border-top: 3px solid var(--pink);
+  background: var(--green);
+}
+
+.bar .tab {
+  flex: 1 1 auto;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 8px 2px;
+  font-size: 17px;
+}
+
+.page:has(> .bar) {
+  padding-bottom: calc(88px + env(safe-area-inset-bottom));
+}
+
+.section-list {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.section-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 2px 16px;
+  padding: 14px 0 16px;
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+}
+
+.section-row-name {
+  font-family: var(--display);
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 48px;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+}
+
+.section-row-count {
+  font-size: 17px;
+  color: var(--mint);
+}
+
+.section-row-about {
+  grid-column: 1 / -1;
+}
+
+/* A long list of topics. */
+.level-filter {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 12px;
+  padding: 8px 0;
+  background: var(--green);
+}
+
+.level-filter button {
+  min-width: 52px;
+  min-height: 44px;
+  padding: 2px 12px 5px;
+  border: 3px solid rgb(255 176 208 / 0.65);
+  background: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  transition:
+    background-color var(--time-control),
+    border-color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.level-filter button:active {
+  transform: scale(0.95);
+}
+
+.level-filter button[aria-pressed="true"] {
+  border-color: var(--pink);
+  background: var(--pink);
+  color: var(--green);
+}
+
+.topics-compact .topic-item {
+  padding-block: 12px 14px;
+}
+
+.topics-compact .topic-levels {
+  margin-top: 6px;
+}
+
+/* A stage: one thing to learn to do. */
+.stages {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  align-content: center;
+  gap: 6px 16px;
+  width: calc(100% + 2 * var(--row-space));
+  min-height: 72px;
+  margin-inline: calc(-1 * var(--row-space));
+  padding: 10px var(--row-space) 14px;
+  border: 0;
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+  background: none;
+  color: white;
+  text-align: left;
+  transition: background-color var(--time-control);
+}
+
+.stage:focus-visible {
+  outline-offset: -3px;
+}
+
+.stage-name {
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+}
+
+.stage[aria-expanded="true"] .stage-name {
+  color: var(--pink);
+}
+
+.stage-count {
+  font-size: 17px;
+  color: var(--mint);
+}
+
+.stage-strip {
+  grid-column: 1 / -1;
+  display: flex;
+  gap: 6px;
+}
+
+.stage-strip i {
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--pink);
+}
+
+.stage-strip i[data-state="done"] {
+  background: var(--pink);
+}
+
+.stage-strip i[data-state="started"] {
+  background: linear-gradient(to top, var(--pink) 50%, transparent 50%);
+}
+
+.stages .steps {
+  padding-bottom: 16px;
+}
+
+.step-next .step-name {
+  color: var(--pink);
+}
+
+.step-now {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 1px 9px 3px;
+  background: var(--pink);
+  color: var(--green);
+  font-weight: 700;
+}
+
+@media (hover: hover) {
+  .stage:not([aria-expanded="true"]):hover,
+  .section-row:hover {
+    background: rgb(255 176 208 / 0.14);
+  }
+}
+
+@media (min-width: 900px) {
+  /* The stages on the left, the steps of the open one on the right. */
+  .stages {
+    display: grid;
+    grid-template-columns: minmax(300px, 1fr) 2fr;
+    grid-template-rows: repeat(var(--stages), auto) 1fr;
+    column-gap: 64px;
+  }
+
+  .stages > li {
+    display: contents;
+  }
+
+  .stage {
+    grid-column: 1;
+  }
+
+  .stage[aria-expanded="true"] {
+    background: rgb(255 176 208 / 0.14);
+  }
+
+  .stages .steps {
+    grid-column: 2;
+    grid-row: 1 / -1;
+  }
+
+  .stages .step {
+    grid-template-columns: 20px minmax(180px, 1fr) 1.4fr auto;
+  }
+}
+
 /* A short phone: the phrase and the answers need the place of the header. The way back stays. */
 @media (max-width: 899px) and (max-height: 780px) {
   .page:has(.practice-head) > header {
@@ -482,31 +706,38 @@ main {
 
 .week li {
   display: grid;
-  place-items: center;
-  height: 44px;
+  place-content: center;
+  justify-items: center;
+  height: 60px;
   border: 3px solid rgb(255 176 208 / 0.35);
   font-size: 17px;
   font-weight: 700;
 }
 
-/* More answers, more colour. The number is in the text for a screen reader. */
-.week li[data-size="1"] {
-  background: rgb(255 176 208 / 0.3);
-}
-
-.week li[data-size="2"] {
-  background: rgb(255 176 208 / 0.65);
-  color: var(--green);
-}
-
-.week li[data-size="3"] {
-  background: var(--pink);
+/* What is done is filled. What comes back has a number. */
+.week li[data-kind="done"] {
   border-color: var(--pink);
+  background: var(--pink);
   color: var(--green);
+}
+
+.week li[data-kind="due"] {
+  border-color: var(--pink);
+}
+
+.week li b {
+  font-family: var(--display);
+  font-size: 26px;
+  line-height: 24px;
+  color: var(--pink);
+}
+
+.week li[aria-current] {
+  box-shadow: 0 7px 0 -3px white;
 }
 
 .today .week p {
-  margin: 8px 0 0;
+  margin: 14px 0 0;
   font-size: 17px;
   line-height: 24px;
 }
@@ -1098,6 +1329,17 @@ html[data-motion="off"] .finish::before {
   outline-offset: -3px;
 }
 
+/* The first name stands in line with the title under it. */
+.tabs:not(.bar) {
+  margin-inline: -14px;
+}
+
+@media (max-width: 899px) {
+  .tabs:not(.bar) {
+    margin-inline: -11px;
+  }
+}
+
 /* One pixel wide and stretched, so that only the transform moves. */
 .tab-block {
   position: absolute;
@@ -1116,7 +1358,11 @@ html[data-motion="off"] .finish::before {
 @media (max-width: 599px) {
   .tabs {
     gap: 2px 0;
-    min-height: 98px;
+  }
+
+  /* The bar at the bottom takes no place here. */
+  .tabs-loading {
+    display: none;
   }
 
   .tab {
@@ -1124,9 +1370,6 @@ html[data-motion="off"] .finish::before {
     font-size: 18px;
   }
 
-  .tabs-loading {
-    max-height: 98px;
-  }
 }
 
 .map,

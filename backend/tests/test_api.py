@@ -143,7 +143,11 @@ def test_home_shows_all_sections_and_progress(client: TestClient, clock: Clock) 
         for part in topic["parts"]
     }
     first = next(
-        parts[code] for level in home["levels"] for code in level["parts"] if parts[code]["total"]
+        parts[code]
+        for level in home["levels"]
+        for stage in level["stages"]
+        for code in stage["parts"]
+        if parts[code]["total"]
     )
     assert home["next_topic"] == {
         "code": first["code"],
@@ -205,7 +209,7 @@ def test_a_topic_has_parts_and_the_roadmap_has_the_same_ones(client: TestClient)
         ("pl.case.genitive.a2", "A2"),
         ("pl.case.genitive.b1", "B1"),
     ]
-    assert "pl.case.genitive.a2" in home["levels"][2]["parts"]
+    assert "pl.case.genitive.a2" in home["levels"][2]["stages"][4]["parts"]
 
 
 def test_the_next_topic_follows_the_chosen_level(client: TestClient) -> None:
@@ -289,6 +293,9 @@ def test_the_week_follows_the_calendar_of_the_user(client: TestClient, clock: Cl
 
     assert days(0) == [("2027-01-01", 2)]
     assert days(-60) == [("2027-01-01", 1), ("2027-01-02", 1)]
+    # Two wrong answers to one phrase are one phrase tomorrow.
+    ahead = client.get("/api/activity").json()
+    assert [day["due"] for day in ahead] == [0, 0, 1, 0, 0, 0, 0]
     assert client.get("/api/activity?offset=9999").status_code == 422
     assert client.get("/api/home").json()["letters"] == "ąćęłńóśźż"
 
