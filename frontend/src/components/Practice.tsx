@@ -7,7 +7,6 @@ import { useTargetLanguage } from "../targetLanguage";
 import { EndingExercise } from "./EndingExercise";
 import { Notice } from "./Notice";
 import { RuleDialog } from "./RuleDialog";
-import { RulePage } from "./RulePage";
 import { SentenceExercise } from "./SentenceExercise";
 import { Skeleton } from "./Skeleton";
 
@@ -44,7 +43,6 @@ export function Practice({ skillCode }: Props) {
     exercises: Exercise[];
   } | null>(null);
 
-  const [isIntroRead, setIsIntroRead] = useState(false);
   const [openRule, setOpenRule] = useState<string | null>(null);
   const ruleDialog = openRule && (
     <RuleDialog skillCode={openRule} onClose={() => setOpenRule(null)} />
@@ -52,7 +50,10 @@ export function Practice({ skillCode }: Props) {
 
   if (practice.data && !started) {
     const { exercises } = practice.data;
-    setStarted({ queue: buildQueue(exercises), index: 0, exercises });
+    const queue = buildQueue(exercises);
+    // Somebody opens a finished topic to go through it once more.
+    const all = skillCode && queue.length === 0 ? exercises.map((exercise) => exercise.id) : queue;
+    setStarted({ queue: all, index: 0, exercises });
   }
 
   if (practice.isPending || (practice.data && !started)) return <Skeleton />;
@@ -69,20 +70,6 @@ export function Practice({ skillCode }: Props) {
       {t("toHome")}
     </Link>
   );
-
-  // The first visit to a topic starts with its rule.
-  if (skillCode && !isIntroRead && exercises.every((exercise) => exercise.state === "new")) {
-    return (
-      <>
-        <RulePage skillCode={skillCode} />
-        <div className="rule-start">
-          <button type="button" className="primary" onClick={() => setIsIntroRead(true)}>
-            {t("startPractice")}
-          </button>
-        </div>
-      </>
-    );
-  }
 
   // A mistake that has just been corrected is not due any more, so a new list may not have it.
   const isCurrent = (exercise: Exercise) => exercise.id === queue[index];

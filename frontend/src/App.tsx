@@ -25,6 +25,7 @@ import { SettingsScreen } from "./components/SettingsScreen";
 import { HomeSkeleton, Skeleton } from "./components/Skeleton";
 import { Stories, StoryScreen } from "./components/Stories";
 import { Tabs } from "./components/Tabs";
+import { TopicStart } from "./components/TopicStart";
 import { createTranslator, I18nContext, type Language, useI18n } from "./i18n";
 import { guessLanguage, LANGUAGES } from "./languages";
 import { findScreen, type Screen, storiesPath } from "./map";
@@ -65,6 +66,8 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: Con
     case "today":
       return <Practice key="today" skillCode={null} />;
     case "part":
+      return <TopicStart key={screen.part.code} topic={screen.topic} part={screen.part} />;
+    case "practice":
       return <Practice key={screen.part.code} skillCode={screen.part.code} />;
     case "profile":
       return <ProfileScreen me={me} home={home} onStart={onStart} />;
@@ -163,6 +166,8 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
   // The first question has the screen to itself, and so has practice.
   const isFirstVisit = me.level === null && screen.kind === "home";
   const hasTabs = tab !== null && !isFirstVisit;
+  // The button under a rule counts the phrases that are left.
+  const showsProgress = screen.kind === "part";
   const direction = useDirection(tabs.findIndex((item) => item.href === tab));
 
   // The link that was pressed is gone with its screen, so the keyboard goes on from the new one.
@@ -174,8 +179,8 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
     // A tab is still there after it was pressed, and keeps the focus.
     if (document.activeElement === document.body) main.current?.focus({ preventScroll: true });
     // Answers given on the last screen have changed the progress.
-    if (hasTabs) void queryClient.invalidateQueries({ queryKey: ["home"] });
-  }, [path, hasTabs, queryClient]);
+    if (hasTabs || showsProgress) void queryClient.invalidateQueries({ queryKey: ["home"] });
+  }, [path, hasTabs, showsProgress, queryClient]);
 
   return (
     <TargetLanguageContext value={home.data?.language}>

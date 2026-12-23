@@ -195,7 +195,12 @@ pronouns, and other frequent verbs that change in the same way. Part 3 is left o
 depend on another word.
 A page does not try to list every word: it gives models and the most frequent words.
 
-The page opens from the topic before practice, and from the feedback after a mistake. Opening it
+A topic always opens with this page, also when it is finished: the same press never leads to two
+different screens. The button to the phrases stays at the bottom of the screen, so whoever wants only
+the quiz is one press away from it. "Continue" on the home screen goes straight to the phrases. They
+have their own address, `…/practice`, and "back" leads from them to the rule.
+
+The page also opens from the feedback after a mistake. Opening it
 during practice does not lose the current phrase, and it is not available before the answer, so
 that the exercise stays an exercise. Rules follow the same language principle as reasons: written
 separately for Russian and English.

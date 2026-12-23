@@ -5,6 +5,9 @@ import { HOME, PROFILE, SETTINGS, TODAY, codePath } from "./router";
 export const partPath = (topic: Topic, part: Part) =>
   topic.parts.length > 1 ? `${codePath(topic.code)}/${part.level.toLowerCase()}` : codePath(topic.code);
 
+/** The phrases have their own address, so the same link always opens the same screen. */
+export const practicePath = (topic: Topic, part: Part) => `${partPath(topic, part)}/practice`;
+
 export const topicsOf = (home: HomeData) => home.sections.flatMap((section) => section.topics);
 
 export interface Place {
@@ -32,6 +35,7 @@ export type Screen =
   | { kind: "examPart"; exam: Exam; part: string; task: string | null }
   | { kind: "topic"; topic: Topic }
   | { kind: "part"; topic: Topic; part: Part }
+  | { kind: "practice"; topic: Topic; part: Part }
   | { kind: "unknown" };
 
 export const testPath = (exam: { code: string }) => `${codePath(exam.code)}/test`;
@@ -69,6 +73,10 @@ export function findScreen(home: HomeData, path: string): Screen {
       return { kind: "topic", topic };
     const part = topic.parts.find((item) => item.total > 0 && partPath(topic, item) === path);
     if (part) return { kind: "part", topic, part };
+    const practised = topic.parts.find(
+      (item) => item.total > 0 && practicePath(topic, item) === path,
+    );
+    if (practised) return { kind: "practice", topic, part: practised };
   }
   return { kind: "unknown" };
 }

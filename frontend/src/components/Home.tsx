@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import type { HomeData, Me, Start } from "../api/client";
 import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
-import { partPath, type Place, placesByCode } from "../map";
+import { partPath, type Place, placesByCode, practicePath } from "../map";
 import { codePath, Link, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { isDone } from "./Progress";
@@ -24,7 +24,11 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
           </Link>
         ) : (
           next && (
-            <Link className="primary" href={partPath(next.topic, next.part)}>
+            <Link
+              className="primary"
+              // Nobody needs the rule again in the middle of a topic.
+              href={(home.next_topic?.is_started ? practicePath : partPath)(next.topic, next.part)}
+            >
               {t(home.next_topic?.is_started ? "continueTopic" : "startTopic")}{" "}
               <span lang={language}>{next.topic.name}</span>
             </Link>
