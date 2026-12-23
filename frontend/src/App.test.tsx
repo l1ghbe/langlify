@@ -448,6 +448,7 @@ test("a key is guessed from three pairs, and the rule comes after the guess", as
     answer,
     rule: "Почему",
     limit: "Где не работает",
+    exceptions: [{ word: "b[łą]d", meaning: "ошибка" }],
     opens: [{ word: "d[ą]b", meaning: "д[у]б" }],
   });
   const key = (code: string) => ({

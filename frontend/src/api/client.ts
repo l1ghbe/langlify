@@ -332,6 +332,8 @@ export interface FoundKey {
   answer: string;
   rule: string;
   limit: string;
+  /** Words that do not follow the pattern. */
+  exceptions: KeyPair[];
   opens: KeyPair[];
 }
 

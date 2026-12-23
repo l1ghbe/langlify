@@ -97,7 +97,6 @@ function KeyGame({ item, known, next, onFound, onNext }: KeyGameProps) {
           )}
           <h2>{found.title}</h2>
           <p>{found.rule}</p>
-          <p className="key-limit">{found.limit}</p>
           <h3>{t("keyOpens")}</h3>
           <ul className="key-opens">
             {found.opens.map((pair) => (
@@ -106,6 +105,17 @@ function KeyGame({ item, known, next, onFound, onNext }: KeyGameProps) {
               </li>
             ))}
           </ul>
+          <h3>{t("keyExceptions")}</h3>
+          <p className="key-limit">{found.limit}</p>
+          {found.exceptions.length > 0 && (
+            <ul className="key-opens key-exceptions">
+              {found.exceptions.map((pair) => (
+                <li key={pair.word}>
+                  <Pair pair={pair} known={known} />
+                </li>
+              ))}
+            </ul>
+          )}
           {next ? (
             <button type="button" className="primary" onClick={() => onNext(next.code)}>
               {t("keyNext")}
