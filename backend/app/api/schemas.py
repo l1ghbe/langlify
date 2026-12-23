@@ -470,6 +470,19 @@ class VerbTableOut(BaseModel):
     rows: list[EndingRowOut]
 
 
+class TableRowOut(BaseModel):
+    who: str
+    base: str | None
+    form: str
+    note: str | None
+
+
+class RuleTableOut(BaseModel):
+    title: str
+    note: str | None
+    rows: list[TableRowOut]
+
+
 class RuleOut(BaseModel):
     kind: Literal["rule"] = "rule"
     name: str
@@ -482,6 +495,8 @@ class RuleOut(BaseModel):
     plural: list[EndingRowOut]
     # Empty for a noun.
     verbs: list[VerbTableOut]
+    # Empty for both: numbers, hours, months.
+    tables: list[RuleTableOut]
     traps: list[RulePointOut]
 
     @classmethod
@@ -534,6 +549,22 @@ class RuleOut(BaseModel):
                 )
                 for conjugation in rule.conjugations
                 for table in conjugation.verbs
+            ],
+            tables=[
+                RuleTableOut(
+                    title=table.title.in_language(language),
+                    note=table.note.in_language(language) if table.note else None,
+                    rows=[
+                        TableRowOut(
+                            who=row.who.in_language(language),
+                            base=row.base,
+                            form=row.form,
+                            note=row.note.in_language(language) if row.note else None,
+                        )
+                        for row in table.rows
+                    ],
+                )
+                for table in rule.tables
             ],
             traps=[point(item) for item in rule.traps],
         )

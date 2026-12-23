@@ -3,6 +3,7 @@
 from collections.abc import Awaitable, Callable
 
 from fastapi import FastAPI, Request, Response
+from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.middleware.trustedhost import TrustedHostMiddleware
 from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
@@ -23,12 +24,23 @@ SECURITY_HEADERS = {
     "Referrer-Policy": "same-origin",
 }
 
+ASSET_CACHE = "public, max-age=31536000, immutable"
+
 
 class InterfaceFiles(StaticFiles):
     """The built interface. An address of a screen, like /pl/case/genitive, is not a file: the
-    page itself decides what to show there."""
+    page itself decides what to show there.
+
+    The name of a file in assets/ changes with its content, so a browser may keep it for ever. The
+    page names those files, so a browser asks for it every time and gets a new version at once."""
 
     async def get_response(self, path: str, scope: Scope) -> Response:
+        response = await self.find(path, scope)
+        is_asset = path.startswith("assets/")
+        response.headers["Cache-Control"] = ASSET_CACHE if is_asset else "no-cache"
+        return response
+
+    async def find(self, path: str, scope: Scope) -> Response:
         try:
             return await super().get_response(path, scope)
         except HTTPException as error:
@@ -44,6 +56,7 @@ def create_app() -> FastAPI:
     app = FastAPI(title=settings.product_name, docs_url=None, redoc_url=None)
     # Rejects requests that reach the local app through somebody else's domain name.
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=settings.allowed_hosts)
+    app.add_middleware(GZipMiddleware, minimum_size=1000, compresslevel=6)
 
     @app.middleware("http")
     async def add_security_headers(

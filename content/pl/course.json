@@ -42,8 +42,10 @@
         "pl.words.food",
         "pl.case.genitive",
         "pl.words.family",
+        "pl.number.count",
         "pl.case.instrumental",
         "pl.case.locative",
+        "pl.number.time",
         "pl.words.colours",
         "pl.verb.past",
         "pl.verb.future"
@@ -65,6 +67,8 @@
       },
       "parts": [
         "pl.case.dative",
+        "pl.number.order",
+        "pl.number.date",
         "pl.verb.aspect",
         "pl.case.genitive.a2",
         "pl.case.vocative",
@@ -573,6 +577,103 @@
             {
               "code": "pl.words.family",
               "level": "A1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "pl.numbers",
+      "title": {
+        "ru": "Числа",
+        "en": "Numbers"
+      },
+      "about": {
+        "ru": "Цены, время, этажи и даты.",
+        "en": "Prices, time, floors and dates."
+      },
+      "topics": [
+        {
+          "code": "pl.number.count",
+          "name": "liczby",
+          "title": {
+            "ru": "Сколько?",
+            "en": "How many?"
+          },
+          "example": {
+            "text": "Pięć kot[ów].",
+            "translation": {
+              "ru": "Пять котов.",
+              "en": "Five cats."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.number.count",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.number.time",
+          "name": "godzina",
+          "title": {
+            "ru": "Который час? Во сколько?",
+            "en": "What time is it? At what time?"
+          },
+          "example": {
+            "text": "Film jest o ósm[ej].",
+            "translation": {
+              "ru": "Фильм в восемь.",
+              "en": "The film is at eight."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.number.time",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.number.order",
+          "name": "liczebniki porządkowe",
+          "title": {
+            "ru": "Какой по счёту?",
+            "en": "Which one in a row?"
+          },
+          "example": {
+            "text": "Na drug[im] peronie.",
+            "translation": {
+              "ru": "На второй платформе.",
+              "en": "At platform two."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.number.order",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.number.date",
+          "name": "data",
+          "title": {
+            "ru": "Какое число? В каком году?",
+            "en": "What date? In which year?"
+          },
+          "example": {
+            "text": "Piąt[ego] maja.",
+            "translation": {
+              "ru": "Пятого мая.",
+              "en": "On the fifth of May."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.number.date",
+              "level": "A2"
             }
           ]
         }
