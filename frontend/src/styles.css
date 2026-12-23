@@ -3391,8 +3391,8 @@ li:not(:last-child) > .step::before {
   position: relative;
 }
 
-/* The word is heard next to where it is read, and long words do not run under the button. */
-.words li:has(.listen) > :is(h2, .word-gender) {
+/* The word is heard next to where it is read, and no text runs under the button. */
+.words li:has(.listen) > :not(.word-listen) {
   padding-right: 76px;
 }
 
