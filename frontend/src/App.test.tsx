@@ -313,6 +313,11 @@ test("the week is shown without judging, and practice leads on to the next topic
   expect((await screen.findByRole("link", { name: "← Падежи" })).getAttribute("href")).toBe(
     "/pl/cases",
   );
+  await userEvent.click(screen.getByRole("link", { name: /Продолжить: / }));
+  // From the phrases, back is the rule.
+  expect((await screen.findByRole("link", { name: "← Правило" })).getAttribute("href")).toBe(
+    "/pl/case/accusative",
+  );
   vi.spyOn(api, "answer").mockResolvedValue({
     verdict: "correct",
     accepted: "ę",
