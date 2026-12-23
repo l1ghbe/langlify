@@ -13,6 +13,7 @@ from sqlalchemy.orm import Session
 from app.config import get_settings
 from app.db.models import Exam, Exercise, Level, Rule, Section, Skill, Topic, User
 from app.db.session import get_engine
+from app.domain.answers import check_answer
 
 BaseLanguage = Literal["ru", "en"]
 Check = Literal["dictionary", "sources", "second_reading"]
@@ -332,16 +333,24 @@ class ExamLine(StrictModel):
 class ExamQuestion(StrictModel):
     id: str
     text: str
-    options: list[str] = Field(min_length=2)
+    # Empty: the answer is typed.
+    options: list[str]
     answer: str
+    # Other right answers. Only for a typed one.
+    also: list[str] = []
     # Why it is right, with the words of the text that show it.
     why: LocalizedText
 
     @model_validator(mode="after")
     def answer_is_an_option(self) -> Self:
-        if self.answer not in self.options or _has_repeats(self.options):
+        if self.options and (self.answer not in self.options or _has_repeats(self.options)):
             raise ValueError(f"{self.id}: the answer must be one of different options")
+        if len(self.options) == 1 or (self.options and self.also):
+            raise ValueError(f"{self.id}: either several options, or a typed answer")
         return self
+
+    def is_right(self, answer: str) -> bool:
+        return check_answer(answer, [self.answer, *self.also], self.options).is_correct
 
 
 class ExamTask(StrictModel):
@@ -403,6 +412,37 @@ class ExamPractice(StrictModel):
         return self
 
 
+class ExamTestPart(StrictModel):
+    part: str
+    # Our tasks are fewer than at the exam, so the time is shorter too.
+    minutes: int = Field(gt=0)
+    tasks: list[ExamTask] = Field(min_length=1)
+
+    @property
+    def questions(self) -> dict[str, ExamQuestion]:
+        """Every question under a key that is unique in this part."""
+        return {f"{task.id}/{item.id}": item for task in self.tasks for item in task.questions}
+
+
+class ExamTest(StrictModel):
+    """A mock exam: only the parts that a program can check, in the order of the exam."""
+
+    exam: str
+    id: str
+    parts: list[ExamTestPart] = Field(min_length=1)
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def parts_differ(self) -> Self:
+        if _has_repeats([part.part for part in self.parts]):
+            raise ValueError(f"{self.id}: parts repeat")
+        for part in self.parts:
+            if _has_repeats([task.id for task in part.tasks]):
+                raise ValueError(f"{self.id}: ids of tasks repeat in {part.part}")
+        return self
+
+
 class ExamPage(StrictModel):
     """What is asked and what to know. The parts are described in SPEC, "Exam B1"."""
 
@@ -421,6 +461,8 @@ class ExamPage(StrictModel):
     links: list[ExamLink] = Field(min_length=1)
     # Kept in files of their own, exams/practice.
     practice: list[ExamPractice] = []
+    # In exams/tests, one or none for now.
+    test: ExamTest | None = None
 
     @property
     def topics(self) -> list[str]:
@@ -491,8 +533,14 @@ def read_content(content_dir: Path) -> Content:
     rules = _read(content_dir, "*/rules/*.json", RulePage)
     words = _read(content_dir, "*/words/*.json", WordPage)
     practice = _read(content_dir, "*/exams/practice/*.json", ExamPractice)
+    tests = _read(content_dir, "*/exams/tests/*.json", ExamTest)
     exams = [
-        page.model_copy(update={"practice": [item for item in practice if item.exam == page.exam]})
+        page.model_copy(
+            update={
+                "practice": [item for item in practice if item.exam == page.exam],
+                "test": next((item for item in tests if item.exam == page.exam), None),
+            }
+        )
         for page in _read(content_dir, "*/exams/*.json", ExamPage)
     ]
     content = Content(courses, skills, rules, words, exams)
@@ -516,6 +564,11 @@ def read_content(content_dir: Path) -> Content:
     practised = [(item.exam, item.part) for item in practice]
     if set(practised) - set(exam_parts) or len(set(practised)) != len(practised):
         raise ValueError("practice needs a part of an exam, and only one file for each")
+    if _has_repeats([test.exam for test in tests]):
+        raise ValueError("an exam has only one mock test")
+    tested = {(test.exam, part.part) for test in tests for part in test.parts}
+    if tested - set(exam_parts):
+        raise ValueError("a mock test needs an exam with the same parts")
     if unknown := {code for page in exams for code in page.topics} - set(topics):
         raise ValueError(f"an exam asks for topics missing from course.json: {sorted(unknown)}")
     return content

@@ -1,9 +1,11 @@
 """HTTP routes: translate requests into use cases, and results into JSON."""
 
+from datetime import datetime
 from typing import cast
 
 from fastapi import APIRouter, HTTPException
 from sqlalchemy import text
+from sqlalchemy.orm import Session
 
 from app.api.deps import BaseLanguageDep, NowDep, SessionDep, SettingsDep, UserDep
 from app.api.schemas import (
@@ -16,6 +18,7 @@ from app.api.schemas import (
     ExamPageOut,
     ExampleOut,
     ExamPracticeOut,
+    ExamTestOut,
     ExerciseOut,
     HomeOut,
     LevelOut,
@@ -26,6 +29,7 @@ from app.api.schemas import (
     RuleOut,
     SectionOut,
     SkillOut,
+    TestAnswersIn,
     TopicOut,
     WordListOut,
 )
@@ -42,6 +46,13 @@ from app.services.exams import (
     set_goal,
 )
 from app.services.home import PartProgress, is_level, read_home
+from app.services.mock_exam import (
+    WrongMomentError,
+    drop_test,
+    read_test,
+    save_answers,
+    start_part,
+)
 from app.services.practice import PracticeItem, answer_exercise, list_due, list_practice
 from app.services.rules import read_page
 
@@ -152,6 +163,7 @@ def read_home_screen(
                 title=exam.title[language],
                 start=exam.start[language],
                 practice=[item["part"] for item in exam.page["practice"]],
+                has_test=exam.page["test"] is not None,
             )
             for exam in home.exams
         ],
@@ -284,11 +296,65 @@ def check_exam_task(
     if set(sent.answers) != {question.id for question in questions}:
         raise HTTPException(status_code=422, detail="Answer every question")
     return [
-        ExamAnswerOut(
-            id=question.id,
-            is_right=sent.answers[question.id] == question.answer,
-            answer=question.answer,
-            why=question.why.in_language(language),
-        )
+        ExamAnswerOut.of(question.id, question, sent.answers[question.id], language)
         for question in questions
     ]
+
+
+def _test(
+    session: Session, user: User, code: str, now: datetime, language: BaseLanguage
+) -> ExamTestOut:
+    exam, _ = read_exam(session, user, code)
+    return ExamTestOut.of(exam.title[language], *read_test(session, user, code, now), now, language)
+
+
+@router.get("/exams/{code}/test")
+def read_mock_exam(
+    code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
+) -> ExamTestOut:
+    return _test(session, user, code, now, language)
+
+
+@router.post("/exams/{code}/test/parts/{part}/start")
+def start_mock_exam_part(
+    code: str,
+    part: str,
+    session: SessionDep,
+    user: UserDep,
+    language: BaseLanguageDep,
+    now: NowDep,
+) -> ExamTestOut:
+    """The first part starts a new try. The server keeps the time, so a reload does not stop it."""
+    try:
+        start_part(session, user, code, part, now)
+    except WrongMomentError as error:
+        raise HTTPException(status_code=409, detail=str(error)) from error
+    session.flush()
+    return _test(session, user, code, now, language)
+
+
+@router.put("/exams/{code}/test/parts/{part}/answers")
+def save_mock_exam_answers(
+    code: str,
+    part: str,
+    sent: TestAnswersIn,
+    session: SessionDep,
+    user: UserDep,
+    language: BaseLanguageDep,
+    now: NowDep,
+) -> ExamTestOut:
+    try:
+        save_answers(session, user, code, part, sent.answers, sent.is_finished, now)
+    except WrongMomentError as error:
+        raise HTTPException(status_code=409, detail=str(error)) from error
+    session.flush()
+    return _test(session, user, code, now, language)
+
+
+@router.delete("/exams/{code}/test")
+def drop_mock_exam(
+    code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
+) -> ExamTestOut:
+    drop_test(session, user, code, now)
+    session.flush()
+    return _test(session, user, code, now, language)
