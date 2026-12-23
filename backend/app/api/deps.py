@@ -15,7 +15,9 @@ from app.security import read_access_token
 ACCESS_COOKIE = "access"
 
 SettingsDep = Annotated[Settings, Depends(get_settings)]
-SessionDep = Annotated[Session, Depends(get_session)]
+# "function": the data is saved before the answer is sent. By default it would be saved after that,
+# and the next request could come too early to see it.
+SessionDep = Annotated[Session, Depends(get_session, scope="function")]
 
 
 def get_now(settings: SettingsDep) -> datetime:
