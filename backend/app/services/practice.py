@@ -7,7 +7,7 @@ from typing import Literal
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.content import ChoiceExercise
+from app.content import ChoiceExercise, SentenceExercise, read_exercise
 from app.db.models import Attempt, Exercise, ReviewCard, Rule, Skill, Topic, User
 from app.domain.answers import Verdict, check_answer
 from app.domain.schedule import Card, after_answer
@@ -28,14 +28,14 @@ class NotFoundError(Exception):
 class PracticeItem:
     skill: Skill
     topic: Topic
-    exercise: ChoiceExercise
+    exercise: ChoiceExercise | SentenceExercise
     state: State
     page: PageKind
 
 
 @dataclass(frozen=True, slots=True)
 class AnswerResult:
-    exercise: ChoiceExercise
+    exercise: ChoiceExercise | SentenceExercise
     verdict: Verdict
     returns_at: datetime | None
 
@@ -78,7 +78,7 @@ def list_practice(
         PracticeItem(
             skill=skill,
             topic=topic,
-            exercise=ChoiceExercise.model_validate(row.payload),
+            exercise=read_exercise(row.payload),
             state=_state(_to_card(cards.get(row.id)), answered=row.id in answered, now=now),
             page=page,
         )
@@ -108,7 +108,7 @@ def list_due(session: Session, user: User, now: datetime) -> list[PracticeItem]:
         PracticeItem(
             skill=skill,
             topic=topic,
-            exercise=ChoiceExercise.model_validate(exercise.payload),
+            exercise=read_exercise(exercise.payload),
             state="due",
             page=_page_kind(page),
         )
@@ -123,8 +123,11 @@ def answer_exercise(
     row = session.get(Exercise, exercise_id)
     if row is None or not row.is_active:
         raise NotFoundError(exercise_id)
-    exercise = ChoiceExercise.model_validate(row.payload)
-    verdict = check_answer(answer, exercise.accepted, exercise.options)
+    exercise = read_exercise(row.payload)
+    if isinstance(exercise, SentenceExercise):
+        verdict = exercise.check(answer)
+    else:
+        verdict = check_answer(answer, exercise.accepted, exercise.options)
 
     # Two quick answers must not overwrite each other's card, so they take turns.
     session.refresh(user, with_for_update=True)

@@ -26,7 +26,7 @@ The MVP runs on a laptop, costs nothing and needs no external service.
 
 ### Not in the MVP
 
-Accounts, AI features, voice recording, cloud deployment, payments, ads, a second language, native apps.
+Signing in with Google, AI features, voice recording, cloud deployment, payments, ads, a second language, native apps.
 Section 10 says how each of them can be added later.
 
 ## 2. What the user can do
@@ -83,12 +83,15 @@ own ten exercises:
 
 ### The roadmap
 
-The roadmap shows the levels one under another, and inside a level the parts of all topics in the
+The roadmap shows one level at a time, and inside a level the parts of all topics in the
 recommended order: a case, then words to use it with, then a verb. It is the same content as in the
 sections, in another order.
 
 - Each level says in plain words what the user will be able to do after it.
-- The chosen level is open, and so is the one with the next topic. The others are folded. Nothing is locked: any part can be opened.
+- One level is on the screen, first the chosen one. The others stand in a row above it with their
+  progress, and open with one press. Nothing is locked: any part can be opened.
+- "Continue" and "Start" stay at the chosen level or above it. A topic below it is offered only when
+  nothing else is left.
 - The first visit asks where to start, with one plain answer for each level: from zero, I know a few
   words, I can talk a little, I can talk about familiar things. It only chooses which level is open.
 - An exam is a goal, not a level, so it is a separate answer: a user can be at B1 without an exam.
@@ -160,7 +163,7 @@ are not shown.
 | Word topics | 4: drinks, food, colours, family; about 12 words in each part |
 | Rule pages | 1 per case or verb topic, 11 in total |
 | Word lists | 1 per word topic, 4 in total |
-| Exercises | 10 per topic, 150 in total |
+| Exercises | 10 choices per topic, and 4 whole sentences in every grammar topic |
 | First steps (A0) | 1: letters, sounds, greetings |
 | Listening texts | 3 |
 | Reading texts | 3 |
@@ -192,10 +195,26 @@ pronouns, and other frequent verbs that change in the same way. Part 3 is left o
 depend on another word.
 A page does not try to list every word: it gives models and the most frequent words.
 
-The page opens from the topic before practice, and from the feedback after a mistake. Opening it
+A topic always opens with this page, also when it is finished: the same press never leads to two
+different screens. The button to the phrases stays at the bottom of the screen, so whoever wants only
+the quiz is one press away from it. "Continue" on the home screen goes straight to the phrases. They
+have their own address, `…/practice`, and "back" leads from them to the rule.
+
+The page also opens from the feedback after a mistake. Opening it
 during practice does not lose the current phrase, and it is not available before the answer, so
 that the exercise stays an exercise. Rules follow the same language principle as reasons: written
 separately for Russian and English.
+
+### The cheat sheet
+
+`/pl/cases/endings` shows the endings of all cases at once, to look through in a few minutes before an
+exam. It opens from the section and from the exam page.
+
+- One model word for each gender: `kawa`, `student`, `sklep`, `okno`. Singular or plural.
+- Under each case: the words that ask for it, and the exceptions that are met most often.
+- "Test yourself" covers the endings. A press shows one of them. Nothing is counted or saved.
+- It is a part of the comparison file of a section, so another language can have one too, for example
+  the articles in German.
 
 ### One word in every case
 
@@ -203,6 +222,29 @@ separately for Russian and English.
 screen, its ending stands on a block, and pressing a case changes only the ending. Under it: a
 sentence, its translation and, where there is something to notice, a short note. The code does not
 know about cases, so German can compare its own four in the same way.
+
+### Stories
+
+A story is a list of steps: a line of the story or of a person, or an answer of the user. An answer
+is an ending to press or a word to type. After it the right phrase stays in the conversation, with a
+short reason, and the story goes on: a mistake never stops it and is not repeated later. The place is
+saved after every step. The user is never "he" or "she" in the text.
+
+### Whole sentences
+
+Choosing an ending is easier than speaking. So every grammar topic goes from easy to hard: ten
+choices, then four sentences.
+
+| Kind | What the user does |
+| --- | --- |
+| `order`, two | Puts mixed words together. One or two of them may be wrong forms of the same word |
+| `correct` | Finds the one wrong word in a sentence and writes the right one. The new word is shown in the sentence while it is typed. The right form counts even if another word was pressed |
+| `translate` | Writes the whole sentence. The words to use are given in their dictionary form |
+
+- Word order in Polish is free, so a sentence has a list of accepted answers. Capital letters,
+  commas and full stops do not matter.
+- An answer that is right but missing from the list is a mistake in the content, not of the user.
+- Word topics have no such sentences: there a word that comes back is typed.
 
 ### Word topics
 
@@ -234,7 +276,9 @@ No fluent reviewer is available yet, so every item, rule pages included, goes th
    phrasing and for a second answer that would also be correct.
 
 Each item stores `checks` (which of these it passed) and `human_reviewed`, which stays `false` until
-a fluent speaker has read it. A "report a mistake" button saves the item id and a comment locally.
+a fluent speaker has read it. After every
+answer there is a "report a mistake" button. It saves the exercise and a comment in the database of
+the app, and `python -m app.reports` prints them.
 
 ## 4. Architecture
 
@@ -310,7 +354,8 @@ The user sees a choice of target language only when there is more than one.
 | `rules` | skill_id, payload (JSONB), content_version, checks, human_reviewed | The page of a topic: a rule or a word list, loaded from `content/` |
 | `attempts` | id, user_id, exercise_id, answer, verdict, created_at | Append-only history |
 | `review_cards` | user_id, exercise_id, stage, due_at, learned_at | What comes back, and when |
-| `story_progress` | user_id, story_id, step, completed_at | Where the user stopped |
+| `stories` | code, language, position, payload (JSONB) | Loaded from `content/` |
+| `story_progress` | user_id, story, step, completed_at | Where the user stopped. `completed_at` stays when a story is read again |
 | `test_sessions` | id, user_id, exam, test, started_at, parts (JSONB) | Tries of the mock test: when each part started, whether it is finished, the answers. The result is counted when it is read |
 | `writing_drafts` | user_id, prompt, text, checked (JSONB), updated_at | Writing practice. `prompt` is the exam, the part and the id |
 | `content_reports` | id, user_id, exercise_id, comment, created_at | "Report a mistake" |
@@ -345,8 +390,9 @@ An attempt and its review card are saved in one transaction.
 | `GET /api/exams/{code}` | The parts of the exam, its dates and the topics it requires. The progress of topics comes from `GET /api/home` |
 | `GET /api/exams/{code}/parts/{part}` | How to approach a part of the exam, and its texts with questions, without the answers |
 | `POST /api/exams/{code}/parts/{part}/tasks/{task}/check` | Checks all answers to one text and explains them. Nothing is saved |
-| `GET /api/stories/{id}` | A story and the saved step |
-| `PUT /api/stories/{id}/progress` | Save the step |
+| `GET /api/stories/{code}` | A story and the saved step. An answer is hidden until its step is behind |
+| `POST /api/stories/{code}/steps/{number}/answer` | Check an answer; nothing is saved |
+| `PUT /api/stories/{code}/progress` | Save the step |
 | `GET /api/skills/{code}` | A skill and its exercises, without the answers |
 | `GET /api/skills/{code}/rule` | The rule page of a topic |
 | `POST /api/exercises/{id}/attempts` | Check an answer and save it |
@@ -405,27 +451,28 @@ its state in words: new, "4 of 10", or the number of mistakes to repeat. Colour 
 
 ### Motion
 
-The app should feel alive and pleasant to return to. Motion is built together with each screen,
-not added at the end. It shows what has changed; it never makes the user wait.
+The app teaches how the end of a word changes, so the letters themselves move. This is its own
+language of motion, not a set of fades:
 
 | Moment | What moves |
 | --- | --- |
-| A screen or a phrase appears | The phrase first, then the answers, one after another |
-| Another tab | The block under the tab slides to the new one. The content comes from the same side |
-| A section opens | Topics rise one after another, all within 300 ms |
-| A topic under the pointer | The ending in its example lands on the block, as in practice |
-| Hover, focus, press | The control answers at once; nothing important is visible only on hover |
-| An ending is chosen | The ending lands on its block. This is the main animation of the app |
-| Right and wrong answers | Two different movements, both calm: a mistake is not punished |
-| Loading | A placeholder in the shape of the coming content. It appears only if waiting is noticeable |
-| The language changes | The old text gives way to the new one, without a jump of the layout |
+| A screen opens | The letters of its title grow from thin to heavy, one after another |
+| The pointer over a title | Letters near it become thin, and heavy again when it leaves |
+| Something from a list is opened | Its row grows into a pink curtain with its name. The screen changes behind it, and the curtain leaves in columns |
+| A list of topics | The ending in every example turns through other endings, like a reel, and stops on its own. Again under the pointer |
+| An ending is chosen | It flies from its button into the word and lands with a spring |
+| A right answer | Small blocks fly out of the ending. After a mistake nothing flies: it is not punished |
+| Another tab | The block under the tab springs to the new one |
+| Loading | A placeholder in the shape of the coming content, only if waiting is noticeable |
 
-- Durations and curves are shared CSS variables: about 150 ms for controls, 300 ms for content,
-  up to 500 ms for the ending.
-- Input is never blocked by an animation: a quick user can answer before it ends.
-- Only `transform` and `opacity` are animated where possible, so that it stays smooth on a phone.
-- With reduced motion turned on, things change without movement.
-- CSS first. A library is added only for something that CSS cannot do.
+- Clicks go through the curtain. The new screen can be used about 0.4 s after the press; the rest
+  of the motion does not block anything.
+- Going back is quick and has no curtain.
+- A title keeps its size while its letters change, so nothing below it jumps.
+- Screen readers get whole words, never single letters.
+- The setting is "like the system", on or off. It is kept on the device, not in the account: it is
+  about the battery. `/?motion=on` and `/?motion=off` change it too.
+- No library: the browser's own animations and one variable font are enough.
 
 ### Controls
 
@@ -482,7 +529,7 @@ The MVP is done when Ivan can:
 
 | Step | What it adds | Why the MVP does not block it |
 | --- | --- | --- |
-| Accounts | Sign-up, sign-in, profile, settings, sign-out: see "Accounts" below. The first step after the MVP | Data already belongs to a user, and one function knows who it is |
+| Accounts | Sign-up, sign-in, profile, settings, sign-out: see "Accounts" below. Email and password are done, Google is next | Data already belongs to a user, and one function knows who it is |
 | AI | Free text feedback, open dialogue, retrieval, evals | Services call checking through one interface |
 | More levels | B2, C1, C2, and more parts of every topic | A level is a field of a part |
 | Placement test | Finds the level to start from | The roadmap already opens at a chosen level |
@@ -537,7 +584,7 @@ comes right after sign-up.
 | --- | --- |
 | Sign-up | Name, email, password. The language of explanations can be chosen here, because nothing is known about the user yet |
 | Sign-in | Email and password. A wrong email and a wrong password give the same message |
-| Profile | Name, picture or first letter, level and goal, what has been learned |
+| Profile | Name, first letter, level and goal, what has been learned |
 | Settings | Language of explanations, language of buttons, motion (as the system, on, off), password, delete the account |
 
 **The header.** An icon and the name of the user take the place of the language select. They open a
@@ -546,7 +593,7 @@ decided with the user when this step starts.
 
 Two steps, each with its own pull requests:
 
-1. **Email and password with JWT.**
+1. **Email and password with JWT.** Done.
    - The access token lives for 15 minutes. The refresh token lives for 30 days, is replaced each time
      it is used, and only its hash is stored. Using an old one closes that session.
    - Both are in `HttpOnly`, `Secure`, `SameSite=Lax` cookies: a script on the page cannot read them.
@@ -559,8 +606,9 @@ Two steps, each with its own pull requests:
 
 | Table | Key fields | Purpose |
 | --- | --- | --- |
-| `users` | + email (unique, ignoring case), password_hash (empty for Google only), created_at | The account |
-| `refresh_tokens` | id, user_id, token_hash, expires_at, revoked_at, created_at | Open sessions |
+| `users` | + email (unique, kept in lower case), password_hash (empty for Google only), created_at | The account |
+| `refresh_tokens` | token_hash, session_id, user_id, expires_at, used_at | Open sessions. Tokens of one session share `session_id` |
+| `failed_sign_ins` | email, created_at | Five failures in 15 minutes stop attempts for that email |
 | `oauth_accounts` | provider, subject, user_id | Step 2 |
 
 - `get_user` in `backend/app/api/deps.py` is the only code that has to learn who the user is.
@@ -581,8 +629,8 @@ Two steps, each with its own pull requests:
    3. writing and speaking.
 6. Verbs: present, past, future, aspect. Then the parts that the B1 list still needs.
 7. The mock test: it needs the verbs. Done.
-8. A0. Done. The screen that compares all cases of one word. Done. Stories.
+8. A0. Done. The screen that compares all cases of one word. Done. Stories. Done.
 9. Phone, desktop and motion polish, full run-through, fixes.
-10. After the MVP, before everything else in section 10: accounts.
+10. Accounts with email and password. Done. Google comes later.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.

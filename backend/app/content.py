@@ -2,18 +2,20 @@
 
 import re
 from datetime import date
+from functools import lru_cache
+from hashlib import sha256
 from pathlib import Path
-from typing import Annotated, Literal, NamedTuple, Self
+from typing import Annotated, Any, Literal, NamedTuple, Self
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
-from sqlalchemy import delete, select, update
+from pydantic import BaseModel, ConfigDict, Field, TypeAdapter, model_validator
+from sqlalchemy import delete, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from app.config import get_settings
-from app.db.models import Exam, Exercise, Level, Rule, Section, Skill, Topic, User
+from app.db.models import Exam, Exercise, Level, Rule, Section, Skill, Story, Topic
 from app.db.session import get_engine
-from app.domain.answers import check_answer
+from app.domain.answers import Verdict, check_answer, check_sentence, words_of
 
 BaseLanguage = Literal["ru", "en"]
 Check = Literal["dictionary", "sources", "second_reading"]
@@ -71,10 +73,114 @@ class ChoiceExercise(StrictModel):
         return f"{self.before}{self.accepted[0]}{self.after}"
 
 
+class SentenceExercise(StrictModel):
+    """The whole sentence is the answer. Harder than a choice, so these come last in a topic.
+
+    order: put the words together; correct: find the wrong word and replace it; translate.
+    """
+
+    id: str
+    kind: Literal["order", "correct", "translate"]
+    # The first one is shown. The others are different orders or words that are right as well.
+    accepted: list[str] = Field(min_length=1)
+    # order: words that do not belong to the sentence.
+    extra: list[str] = []
+    # correct: the sentence with one wrong word.
+    wrong: str | None = None
+    # translate: the words to use, in the form that a dictionary has.
+    hint: str | None = None
+    translation: LocalizedText
+    reason: LocalizedText
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def task_makes_sense(self) -> Self:
+        if (self.wrong is not None) != (self.kind == "correct"):
+            raise ValueError(f"{self.id}: only a sentence to correct has a wrong word")
+        if (self.hint is not None) != (self.kind == "translate"):
+            raise ValueError(f"{self.id}: only a translation has a hint")
+        if self.wrong is not None:
+            if self.check(self.wrong) is not Verdict.WRONG:
+                raise ValueError(f"{self.id}: the wrong sentence is right")
+            pairs = zip(self.wrong.split(), self.accepted[0].split(), strict=True)
+            if sum(shown != right for shown, right in pairs) != 1:
+                raise ValueError(f"{self.id}: exactly one word has to be wrong")
+        if self.kind == "order":
+            tiles = [word.lower() for word in self.tiles]
+            for sentence in self.accepted:
+                if not {word.lower() for word in words_of(sentence)} <= set(tiles):
+                    raise ValueError(f"{self.id}: no words for {sentence!r}")
+        elif self.extra:
+            raise ValueError(f"{self.id}: only words to order can have extra ones")
+        return self
+
+    def check(self, answer: str) -> Verdict:
+        verdict = check_sentence(answer, self.accepted)
+        # A tile is picked, not typed: "kawa" there is another form, not a forgotten mark.
+        if self.kind == "order" and verdict is Verdict.MISSING_MARKS:
+            return Verdict.WRONG
+        if self.kind == "correct" and verdict is Verdict.WRONG:
+            return self._check_word_elsewhere(answer)
+        return verdict
+
+    def _check_word_elsewhere(self, answer: str) -> Verdict:
+        """The right word was written in place of another one. It is the form that is learned here,
+        so the word is checked where it belongs."""
+        shown, right, given = (
+            words_of(text) for text in (self.wrong or "", self.accepted[0], answer)
+        )
+        if len(given) != len(shown):
+            return Verdict.WRONG
+        written = [new for old, new in zip(shown, given, strict=True) if old != new]
+        if len(written) != 1:
+            return Verdict.WRONG
+        pairs = zip(shown, right, strict=True)
+        fixed = [word if word == form else written[0] for word, form in pairs]
+        return check_sentence(" ".join(fixed), self.accepted)
+
+    @property
+    def tiles(self) -> list[str]:
+        """The words in an order that is always the same and tells nothing."""
+        if self.kind != "order":
+            return []
+        first, *rest = words_of(self.accepted[0])
+        # A capital letter would show where the sentence starts.
+        words = [first.lower(), *rest, *self.extra]
+        right = {tuple(word.lower() for word in words_of(text)) for text in self.accepted}
+        for attempt in range(100):
+            keys = [sha256(f"{self.id}:{attempt}:{i}".encode()).digest() for i in range(len(words))]
+            mixed = [word for _, word in sorted(zip(keys, words, strict=True))]
+            shown = [word.lower() for word in mixed]
+            if not any(tuple(shown[: len(text)]) == text for text in right):
+                return mixed
+        raise ValueError(f"{self.id}: these words cannot be mixed")
+
+    @property
+    def solution(self) -> str:
+        return self.accepted[0]
+
+
+AnyExercise = Annotated[ChoiceExercise | SentenceExercise, Field(discriminator="kind")]
+_any_exercise: TypeAdapter[ChoiceExercise | SentenceExercise] = TypeAdapter(AnyExercise)
+
+
+def read_exercise(payload: dict[str, Any]) -> ChoiceExercise | SentenceExercise:
+    return _any_exercise.validate_python(payload)
+
+
 class SkillFile(StrictModel):
     skill: str
     sources: list[str]
-    exercises: list[ChoiceExercise] = Field(min_length=1)
+    exercises: list[AnyExercise] = Field(min_length=1)
+
+    @property
+    def choices(self) -> list[ChoiceExercise]:
+        return [item for item in self.exercises if isinstance(item, ChoiceExercise)]
+
+    @property
+    def sentences(self) -> list[SentenceExercise]:
+        return [item for item in self.exercises if isinstance(item, SentenceExercise)]
 
 
 # The part that changes is in brackets, wherever it is: "Piję kaw[ę].", "[Będę] czytać."
@@ -469,6 +575,55 @@ class ExamPage(StrictModel):
         return [code for group in self.groups for item in group.items for code in item.all_topics]
 
 
+class StoryLine(StrictModel):
+    kind: Literal["line"]
+    # None: the story itself is telling.
+    speaker: str | None
+    text: str
+    translation: LocalizedText
+
+
+class StoryAnswer(StrictModel):
+    """What the user says: "Poproszę kaw" and an ending, or a typed word."""
+
+    kind: Literal["answer"]
+    prompt: LocalizedText
+    before: str
+    after: str
+    # Empty: the answer is typed. An empty option means "no ending".
+    options: list[str]
+    # The first one is shown.
+    accepted: list[str] = Field(min_length=1)
+    translation: LocalizedText
+    why: LocalizedText
+
+    @model_validator(mode="after")
+    def can_be_answered(self) -> Self:
+        if self.options:
+            if _has_repeats(self.options) or not set(self.accepted) < set(self.options):
+                raise ValueError(f"{self.before}: right and wrong options are needed")
+        elif not all(self.accepted):
+            raise ValueError(f"{self.before}: a typed answer cannot be empty")
+        return self
+
+    @property
+    def text(self) -> str:
+        return self.before + self.accepted[0] + self.after
+
+
+class StoryFile(StrictModel):
+    story: str
+    level: str
+    position: int
+    title: LocalizedText
+    about: LocalizedText
+    steps: list[Annotated[StoryLine | StoryAnswer, Field(discriminator="kind")]] = Field(
+        min_length=1
+    )
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+
 class Cue(StrictModel):
     """What stands next to a topic in a comparison: "with whom?"."""
 
@@ -491,6 +646,33 @@ class ComparedWord(StrictModel):
     forms: list[ComparedForm]
 
 
+class SheetRow(StrictModel):
+    """One topic of a cheat sheet: a form in every column, and what the table does not show."""
+
+    topic: str
+    # Words of the language after which this row is needed.
+    signals: str
+    singular: list[MarkedText]
+    plural: list[MarkedText]
+    tip: LocalizedText
+
+
+class Sheet(StrictModel):
+    """All endings of a section on one screen."""
+
+    title: LocalizedText
+    about: LocalizedText
+    columns: list[LocalizedText] = Field(min_length=1)
+    rows: list[SheetRow] = Field(min_length=2)
+
+    @model_validator(mode="after")
+    def table_is_full(self) -> Self:
+        for row in self.rows:
+            if not len(row.singular) == len(row.plural) == len(self.columns):
+                raise ValueError(f"{row.topic}: one form for each column")
+        return self
+
+
 class Comparison(StrictModel):
     """One word in every topic of a section, for example in all cases."""
 
@@ -499,8 +681,16 @@ class Comparison(StrictModel):
     about: LocalizedText
     cues: list[Cue] = Field(min_length=2)
     words: list[ComparedWord] = Field(min_length=1)
+    sheet: Sheet | None = None
     checks: list[Check] = []
     human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def sheet_has_the_same_topics(self) -> Self:
+        topics = [cue.topic for cue in self.cues]
+        if self.sheet and [row.topic for row in self.sheet.rows] != topics:
+            raise ValueError(f"{self.section}: the sheet needs every topic, in the same order")
+        return self
 
     @model_validator(mode="after")
     def every_word_has_every_form(self) -> Self:
@@ -523,6 +713,8 @@ class Course(StrictModel):
     """The map of one language: the same parts of topics, by level and by section."""
 
     language: str
+    # What a usual keyboard does not have. Shown under a field where an answer is typed.
+    letters: str = ""
     levels: list[CourseLevel] = Field(min_length=1)
     exams: list[CourseExam] = []
     sections: list[CourseSection] = Field(min_length=1)
@@ -559,6 +751,7 @@ class Content(NamedTuple):
     words: list[WordPage]
     exams: list[ExamPage]
     comparisons: list[Comparison]
+    stories: list[StoryFile]
 
     @property
     def pages(self) -> list[Page]:
@@ -587,8 +780,9 @@ def read_content(content_dir: Path) -> Content:
         )
         for page in _read(content_dir, "*/exams/*.json", ExamPage)
     ]
+    stories = _read(content_dir, "*/stories/*.json", StoryFile)
     comparisons = _read(content_dir, "*/comparisons/*.json", Comparison)
-    content = Content(courses, skills, rules, words, exams, comparisons)
+    content = Content(courses, skills, rules, words, exams, comparisons, stories)
 
     parts = [part.code for course in courses for part in course.parts]
     topics = [topic.code for course in courses for topic in course.topics]
@@ -615,6 +809,11 @@ def read_content(content_dir: Path) -> Content:
     for item in comparisons:
         if [cue.topic for cue in item.cues] != topics_of.get(item.section):
             raise ValueError(f"{item.section}: a comparison needs every topic, in the same order")
+    if _has_repeats([story.story for story in stories]):
+        raise ValueError("codes of stories must be unique")
+    known_levels = {(course.language, level.code) for course in courses for level in course.levels}
+    if {(story.story.split(".")[0], story.level) for story in stories} - known_levels:
+        raise ValueError("a story needs a level of its language")
     exam_parts = [(page.exam, part.code) for page in exams for part in page.parts]
     practised = [(item.exam, item.part) for item in practice]
     if set(practised) - set(exam_parts) or len(set(practised)) != len(practised):
@@ -638,6 +837,7 @@ def load_content(session: Session, content: Content) -> None:
     session.execute(delete(Section))
     session.execute(delete(Level))
     session.execute(delete(Exam))
+    session.execute(delete(Story))
     exam_pages = {page.exam: page for page in content.exams}
     comparisons = {item.section: item for item in content.comparisons}
     for course in content.courses:
@@ -655,6 +855,15 @@ def load_content(session: Session, content: Content) -> None:
             session.execute(
                 insert(Exercise).values(row).on_conflict_do_update(index_elements=["id"], set_=row)
             )
+    session.add_all(
+        Story(
+            code=story.story,
+            language=story.story.split(".")[0],
+            position=story.position,
+            payload=story.model_dump(),
+        )
+        for story in content.stories
+    )
     session.add_all(
         Rule(skill_code=page.skill, payload=page.model_dump()) for page in content.pages
     )
@@ -732,26 +941,18 @@ def _load_course(
             )
 
 
-def ensure_local_user(session: Session) -> None:
-    """There is no sign-in yet, so the app works with one local user."""
-    if session.scalar(select(User).limit(1)) is None:
-        session.add(
-            User(
-                display_name="Local user",
-                target_language="pl",
-                base_language="ru",
-                ui_language=None,
-                level=None,
-                exam=None,
-                exam_date=None,
-            )
-        )
+@lru_cache
+def letters_of(language: str) -> str:
+    """Read from the file: one line of text does not need a table."""
+    path = get_settings().content_dir / language / "course.json"
+    if not path.is_file():
+        return ""
+    return Course.model_validate_json(path.read_text(encoding="utf-8")).letters
 
 
 def main() -> None:
     with Session(get_engine()) as session, session.begin():
         load_content(session, read_content(get_settings().content_dir))
-        ensure_local_user(session)
 
 
 if __name__ == "__main__":

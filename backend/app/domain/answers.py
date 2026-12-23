@@ -31,6 +31,16 @@ def without_marks(text: str) -> str:
     return "".join(c for c in letters if not unicodedata.combining(c)).translate(_WITHOUT_STROKE)
 
 
+def words_of(sentence: str) -> list[str]:
+    """The words without the signs around them: "Kasiu, gdzie jesteś?" has three."""
+    return re.findall(r"[\w'’-]+", sentence)
+
+
+def check_sentence(answer: str, accepted: Iterable[str]) -> Verdict:
+    """The same check for a whole sentence. Commas and full stops are not what is learned here."""
+    return check_answer(" ".join(words_of(answer)), [" ".join(words_of(x)) for x in accepted])
+
+
 def check_answer(answer: str, accepted: Iterable[str], options: Iterable[str] = ()) -> Verdict:
     """Compare an answer with the accepted ones.
 

@@ -4,7 +4,7 @@ from datetime import date, datetime
 from typing import Any, ClassVar
 from uuid import UUID, uuid4
 
-from sqlalchemy import DateTime, ForeignKey, Index, func
+from sqlalchemy import BigInteger, DateTime, ForeignKey, Identity, Index, UniqueConstraint, func
 from sqlalchemy.dialects.postgresql import JSONB
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
@@ -18,6 +18,7 @@ class Base(DeclarativeBase):
 
 class User(Base):
     __tablename__ = "users"
+    __table_args__ = (UniqueConstraint("email", name="uq_users_email"),)
 
     id: Mapped[UUID] = mapped_column(primary_key=True, default=uuid4)
     display_name: Mapped[str]
@@ -32,6 +33,35 @@ class User(Base):
     exam: Mapped[str | None]
     # The first day of an official session.
     exam_date: Mapped[date | None]
+    # In lower case. None: this user was here before accounts, see sign_up.
+    email: Mapped[str | None]
+    # None: signs in some other way, not with a password.
+    password_hash: Mapped[str | None]
+    created_at: Mapped[datetime] = mapped_column(server_default=func.now())
+
+
+class RefreshToken(Base):
+    """Keeps a session open. Every use replaces it with a new one of the same session."""
+
+    __tablename__ = "refresh_tokens"
+
+    # Only the hash: a copy of the database does not let anybody in.
+    token_hash: Mapped[str] = mapped_column(primary_key=True)
+    session_id: Mapped[UUID] = mapped_column(index=True)
+    user_id: Mapped[UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    expires_at: Mapped[datetime]
+    used_at: Mapped[datetime | None]
+
+
+class FailedSignIn(Base):
+    """Slows down guessing. The email may belong to nobody."""
+
+    __tablename__ = "failed_sign_ins"
+    __table_args__ = (Index("ix_failed_sign_ins_email", "email", "created_at"),)
+
+    id: Mapped[int] = mapped_column(BigInteger, Identity(), primary_key=True)
+    email: Mapped[str]
+    created_at: Mapped[datetime]
 
 
 class Level(Base):
@@ -154,6 +184,30 @@ class ReviewCard(Base):
     exercise: Mapped[Exercise] = relationship()
 
 
+class Story(Base):
+    __tablename__ = "stories"
+
+    code: Mapped[str] = mapped_column(primary_key=True)
+    language: Mapped[str]
+    position: Mapped[int]
+    # The validated file of the story, as in Rule.
+    payload: Mapped[dict[str, Any]]
+
+
+class StoryProgress(Base):
+    __tablename__ = "story_progress"
+
+    user_id: Mapped[UUID] = mapped_column(
+        ForeignKey("users.id", ondelete="CASCADE"), primary_key=True
+    )
+    # Stories are loaded again at every start, so there is no foreign key.
+    story: Mapped[str] = mapped_column(primary_key=True)
+    # How many steps are behind.
+    step: Mapped[int]
+    # The first time. Reading it again changes only the step.
+    completed_at: Mapped[datetime | None]
+
+
 class TestSession(Base):
     """One try of a mock exam. The result is counted from the answers when it is read."""
 
@@ -186,3 +240,18 @@ class WritingDraft(Base):
     # Numbers of the points of the checklist that the user has ticked.
     checked: Mapped[list[int]] = mapped_column(JSONB)
     updated_at: Mapped[datetime]
+
+
+class ContentReport(Base):
+    """A mistake in the content that a user has found."""
+
+    __tablename__ = "content_reports"
+    __table_args__ = (
+        UniqueConstraint("user_id", "exercise_id", name="uq_content_reports_user_exercise"),
+    )
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
+    exercise_id: Mapped[str] = mapped_column(ForeignKey("exercises.id"))
+    comment: Mapped[str]
+    created_at: Mapped[datetime] = mapped_column(server_default=func.now())

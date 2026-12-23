@@ -399,6 +399,108 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-011",
+      "kind": "order",
+      "accepted": [
+        "Czy mówisz po polsku?",
+        "Czy po polsku mówisz?"
+      ],
+      "extra": [
+        "mówi"
+      ],
+      "translation": {
+        "ru": "Ты говоришь по-польски?",
+        "en": "Do you speak Polish?"
+      },
+      "reason": {
+        "ru": "Ты: mówisz. А mówi говорят про него, про неё и вежливо про pan и pani.",
+        "en": "For “you” it is mówisz. Mówi is for he, she, pan and pani."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-012",
+      "kind": "order",
+      "accepted": [
+        "Oni nie pracują w sobotę.",
+        "W sobotę oni nie pracują.",
+        "Oni w sobotę nie pracują.",
+        "Nie pracują w sobotę.",
+        "W sobotę nie pracują."
+      ],
+      "extra": [
+        "pracuje"
+      ],
+      "translation": {
+        "ru": "Они не работают в субботу.",
+        "en": "They do not work on Saturday."
+      },
+      "reason": {
+        "ru": "Они: pracują, с ą на конце.",
+        "en": "They: pracują, with ą at the end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-013",
+      "kind": "correct",
+      "accepted": [
+        "Moi rodzice mieszkają w Polsce."
+      ],
+      "wrong": "Moi rodzice mieszka w Polsce.",
+      "translation": {
+        "ru": "Мои родители живут в Польше.",
+        "en": "My parents live in Poland."
+      },
+      "reason": {
+        "ru": "Родителей двое, поэтому mieszkają.",
+        "en": "There are two of them, so mieszkają."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prs-014",
+      "kind": "translate",
+      "accepted": [
+        "Uczymy się polskiego.",
+        "My uczymy się polskiego.",
+        "Uczymy się języka polskiego.",
+        "My się uczymy polskiego.",
+        "My uczymy się języka polskiego.",
+        "Polskiego się uczymy."
+      ],
+      "hint": "uczyć się, polski",
+      "translation": {
+        "ru": "Мы учим польский.",
+        "en": "We are learning Polish."
+      },
+      "reason": {
+        "ru": "По-русски «учим что», а по-польски uczyć się чего: polskiego.",
+        "en": "Uczyć się asks for this form: polskiego."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

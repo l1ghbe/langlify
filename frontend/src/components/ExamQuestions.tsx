@@ -1,6 +1,7 @@
 import type { ExamAnswer, ExamTask } from "../api/client";
 import { useI18n } from "../i18n";
 import { useTargetLanguage } from "../targetLanguage";
+import { TypedInput } from "./TypedInput";
 
 interface Props {
   questions: ExamTask["questions"];
@@ -46,18 +47,13 @@ export function ExamQuestions({ questions, answers, onAnswer, results, disabled,
           </label>
         ))}
         {question.options.length === 0 && (
-          <input
+          <TypedInput
             className="exam-input"
             aria-label={t("examTyped")}
-            lang={language}
-            autoCapitalize="none"
-            autoComplete="off"
-            autoCorrect="off"
-            spellCheck={false}
             maxLength={200}
             value={answer ?? ""}
             data-result={result && (result.is_right ? "right" : "wrong")}
-            onChange={(event) => onAnswer(question.id, event.target.value)}
+            onChange={(value) => onAnswer(question.id, value)}
           />
         )}
         {result && (

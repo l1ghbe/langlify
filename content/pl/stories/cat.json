@@ -1,0 +1,218 @@
+{
+  "story": "pl.story.cat",
+  "level": "A1",
+  "position": 2,
+  "title": {
+    "ru": "Чёрный кот",
+    "en": "The black cat"
+  },
+  "about": {
+    "ru": "Вечером в дверь стучит соседка. Она кого-то ищет.",
+    "en": "A neighbour knocks in the evening. She is looking for somebody."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Jest wieczór. Ktoś puka do drzwi.",
+      "translation": {
+        "ru": "Вечер. Кто-то стучит в дверь.",
+        "en": "It is evening. Somebody knocks at the door."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiadka",
+      "text": "Dobry wieczór! Szukam kota.",
+      "translation": {
+        "ru": "Добрый вечер! Я ищу кота.",
+        "en": "Good evening! I am looking for my cat."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, как выглядит кот",
+        "en": "Ask what the cat looks like"
+      },
+      "before": "Jak wygląda",
+      "after": " ten kot?",
+      "options": [
+        "m",
+        "",
+        "sz"
+      ],
+      "accepted": [
+        ""
+      ],
+      "translation": {
+        "ru": "Как выглядит этот кот?",
+        "en": "What does this cat look like?"
+      },
+      "why": {
+        "ru": "Кот это «он», а у «он» здесь нет окончания: wygląda.",
+        "en": "The cat is “he”, and “he” has no ending here: wygląda."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiadka",
+      "text": "Jest czarny i ma białe łapy. Nazywa się Kawa.",
+      "translation": {
+        "ru": "Он чёрный, и у него белые лапы. Его зовут Кофе.",
+        "en": "He is black and has white paws. His name is Coffee."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что кота тут нет",
+        "en": "Say that there is no cat here"
+      },
+      "before": "Tu nie ma kot",
+      "after": ".",
+      "options": [
+        "",
+        "a",
+        "em"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Здесь нет кота.",
+        "en": "There is no cat here."
+      },
+      "why": {
+        "ru": "Nie ma требует dopełniacz: kot → kota.",
+        "en": "Nie ma needs the genitive: kot → kota."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "W kuchni coś spada.",
+      "translation": {
+        "ru": "На кухне что-то падает.",
+        "en": "Something falls in the kitchen."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Na stole siedzi czarny kot i pije mleko.",
+      "translation": {
+        "ru": "На столе сидит чёрный кот и пьёт молоко.",
+        "en": "A black cat is sitting on the table, drinking milk."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, где он. Слово: kuchnia",
+        "en": "Say where he is. The word: kuchnia"
+      },
+      "before": "On jest w ",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "kuchni"
+      ],
+      "translation": {
+        "ru": "Он на кухне!",
+        "en": "He is in the kitchen!"
+      },
+      "why": {
+        "ru": "W со значением «где» требует miejscownik: w kuchni.",
+        "en": "W meaning “where” needs the locative: w kuchni."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiadka",
+      "text": "Kawo, chodź tu!",
+      "translation": {
+        "ru": "Кофе, иди сюда!",
+        "en": "Coffee, come here!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Kot nie słucha. Kot pije.",
+      "translation": {
+        "ru": "Кот не слушает. Кот пьёт.",
+        "en": "The cat is not listening. The cat is drinking."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что он любит молоко",
+        "en": "Say that he likes milk"
+      },
+      "before": "On bardzo lubi mlek",
+      "after": ".",
+      "options": [
+        "a",
+        "iem",
+        "o"
+      ],
+      "accepted": [
+        "o"
+      ],
+      "translation": {
+        "ru": "Он очень любит молоко.",
+        "en": "He likes milk very much."
+      },
+      "why": {
+        "ru": "Lubić требует biernik, а средний род в нём не меняется: mleko.",
+        "en": "Lubić needs the accusative, and neuter words do not change in it: mleko."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiadka",
+      "text": "Przepraszam! Jutro zapraszam na ciasto.",
+      "translation": {
+        "ru": "Извините! Приглашаю завтра на пирог.",
+        "en": "I am sorry! Come and have some cake tomorrow."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попрощайся до завтра. Слово: jutro",
+        "en": "Say “see you tomorrow”. The word: jutro"
+      },
+      "before": "Dziękuję! Do ",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "jutra"
+      ],
+      "translation": {
+        "ru": "Спасибо! До завтра!",
+        "en": "Thank you! See you tomorrow!"
+      },
+      "why": {
+        "ru": "После do всегда dopełniacz: jutro → do jutra.",
+        "en": "After do it is always the genitive: jutro → do jutra."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Rano na stole znowu siedzi czarny kot.",
+      "translation": {
+        "ru": "Утром на столе снова сидит чёрный кот.",
+        "en": "In the morning the black cat is sitting on the table again."
+      }
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

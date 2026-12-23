@@ -396,6 +396,114 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-fut-011",
+      "kind": "order",
+      "accepted": [
+        "Jutro będę pracować w domu.",
+        "Będę jutro pracować w domu.",
+        "Będę pracować jutro w domu.",
+        "Będę pracować w domu jutro.",
+        "Jutro w domu będę pracować.",
+        "W domu będę pracować jutro.",
+        "Jutro będę w domu pracować."
+      ],
+      "extra": [
+        "pracuję",
+        "będzie"
+      ],
+      "translation": {
+        "ru": "Завтра я буду работать дома.",
+        "en": "I will be working at home tomorrow."
+      },
+      "reason": {
+        "ru": "Я буду: będę, а потом глагол целиком: pracować.",
+        "en": "I will: będę, and then the whole verb: pracować."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-fut-012",
+      "kind": "order",
+      "accepted": [
+        "Kiedy do mnie zadzwonisz?",
+        "Kiedy zadzwonisz do mnie?"
+      ],
+      "extra": [
+        "zadzwoni"
+      ],
+      "translation": {
+        "ru": "Когда ты мне позвонишь?",
+        "en": "When will you call me?"
+      },
+      "reason": {
+        "ru": "Ты: zadzwonisz. И звонят не «кому», а do кого: do mnie.",
+        "en": "You: zadzwonisz. And you call do somebody: do mnie."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-fut-013",
+      "kind": "correct",
+      "accepted": [
+        "Wieczorem będę pisać list.",
+        "Wieczorem będę pisał list.",
+        "Wieczorem będę pisała list."
+      ],
+      "wrong": "Wieczorem będę napisać list.",
+      "translation": {
+        "ru": "Вечером я буду писать письмо.",
+        "en": "I will be writing a letter in the evening."
+      },
+      "reason": {
+        "ru": "После będę бывает только «что делать»: pisać. Napisać значит «написать» и живёт без będę: napiszę.",
+        "en": "After będę only an unfinished action fits: pisać. For a finished one say napiszę."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-fut-014",
+      "kind": "translate",
+      "accepted": [
+        "Jutro będziemy w domu.",
+        "Będziemy jutro w domu.",
+        "Jutro my będziemy w domu.",
+        "My jutro będziemy w domu.",
+        "My będziemy jutro w domu.",
+        "Będziemy w domu jutro.",
+        "W domu będziemy jutro."
+      ],
+      "hint": "jutro, być, dom",
+      "translation": {
+        "ru": "Завтра мы будем дома.",
+        "en": "We will be at home tomorrow."
+      },
+      "reason": {
+        "ru": "Мы будем: będziemy. Дома: w domu.",
+        "en": "We will be: będziemy. At home: w domu."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

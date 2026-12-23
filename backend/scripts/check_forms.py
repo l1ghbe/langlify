@@ -9,7 +9,17 @@ import sys
 import morfeusz2
 
 from app.config import get_settings
-from app.content import Content, Course, RulePage, SkillFile, WordPage, marked_words, read_content
+from app.content import (
+    Content,
+    Course,
+    RulePage,
+    SkillFile,
+    StoryAnswer,
+    WordPage,
+    marked_words,
+    read_content,
+)
+from app.domain.answers import words_of
 
 CASE_TAGS = {
     "pl.case.nominative": "nom",
@@ -52,7 +62,7 @@ def cases_of(word: str, number: str, kinds: tuple[str, ...] = ("subst",)) -> dic
 
 
 def check_exercises(file: SkillFile, case: str) -> None:
-    for exercise in file.exercises:
+    for exercise in file.choices:
         stem = exercise.before.split()[-1] if exercise.kind == "ending" else ""
         for ending in exercise.options:
             word = stem + ending
@@ -124,7 +134,7 @@ def check_verb_exercises(file: SkillFile) -> None:
 
     Endings must also belong to one verb. Whole words may differ: "robić" and "zrobić".
     """
-    for exercise in file.exercises:
+    for exercise in file.choices:
         stem = exercise.before.split()[-1] if exercise.kind == "ending" else ""
         entries = {option: verb_forms(stem + option) for option in exercise.options}
         if exercise.kind == "ending":
@@ -228,7 +238,7 @@ def check_words(page: WordPage) -> None:
 
 def check_word_exercises(file: SkillFile) -> None:
     """All options must fit the phrase, so that only the meaning decides."""
-    for exercise in file.exercises:
+    for exercise in file.choices:
         if file.skill == PHRASES:
             # A wrong ending is a wrong spelling here, so only the right one is a word.
             check_known(exercise.id, exercise.solution)
@@ -294,6 +304,41 @@ def check_comparisons(content: Content) -> None:
                 report(case in cases, "compare", word.word, form.text, case, sorted(cases))
 
 
+def check_sheets(content: Content) -> None:
+    for item in content.comparisons:
+        for row in item.sheet.rows if item.sheet else []:
+            check_text(f"sheet {row.topic}", [row.signals])
+            for number, forms in (("sg", row.singular), ("pl", row.plural)):
+                for form in forms:
+                    found = cases_of(re.sub(r"[\[\]]", "", form), number)
+                    case = CASE_TAGS[row.topic]
+                    cases = set().union(*found.values())
+                    report(case in cases, "sheet", number, form, case, sorted(cases))
+
+
+def check_stories(content: Content) -> None:
+    for story in content.stories:
+        check_text(story.story, [step.text for step in story.steps])
+        for step in story.steps:
+            if isinstance(step, StoryAnswer) and step.options:
+                stem = step.before.split(" ")[-1]
+                check_text(f"{story.story} options", [stem + option for option in step.options])
+
+
+def check_sentences(file: SkillFile) -> None:
+    case = CASE_TAGS.get(file.skill)
+    for exercise in file.sentences:
+        texts = [*exercise.accepted, *exercise.extra, exercise.wrong or "", exercise.hint or ""]
+        check_text(exercise.id, texts)
+        if case is None or exercise.wrong is None:
+            continue
+        # The corrected word is in the case of the topic, and the wrong one is not.
+        words = zip(words_of(exercise.wrong), words_of(exercise.solution), strict=True)
+        [(shown, right)] = [pair for pair in words if pair[0] != pair[1]]
+        cases = [{reading.split(":")[1] for reading in readings(word)} for word in (shown, right)]
+        report(case not in cases[0] and case in cases[1], exercise.id, shown, "->", right, case)
+
+
 def main() -> int:
     content = read_content(get_settings().content_dir)
     for course in content.courses:
@@ -305,6 +350,7 @@ def main() -> int:
             check_verb_exercises(file)
         else:
             check_word_exercises(file)
+        check_sentences(file)
     for rule in content.rules:
         if rule.skill.startswith(VERBS):
             check_verb_rule(rule)
@@ -314,6 +360,8 @@ def main() -> int:
         check_words(page)
     check_exam_texts(content)
     check_comparisons(content)
+    check_sheets(content)
+    check_stories(content)
     return 1 if problems else 0
 
 

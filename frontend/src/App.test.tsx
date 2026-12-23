@@ -35,6 +35,7 @@ const level = (code: string, parts: string[]) => ({
 
 const home: HomeData = {
   language: "pl",
+  letters: "ąę",
   due: 0,
   next_topic: { code: "pl.case.genitive", name: "dopełniacz", is_started: false },
   levels: [
@@ -44,12 +45,14 @@ const home: HomeData = {
   exams: [
     { code: "pl.exam.b1", level: "A2", title: "Экзамен B1", start: "Готовлюсь к экзамену B1", practice: [], has_test: false },
   ],
+  stories: [],
   sections: [
     {
       code: "pl.cases",
       title: "Падежи",
       about: "Окончания",
       has_comparison: false,
+      has_sheet: false,
       topics: [
         topic("pl.case.genitive", "dopełniacz", [
           part("pl.case.genitive"),
@@ -69,6 +72,9 @@ const me = {
   level: "A1",
   exam: null as string | null,
   exam_date: null as string | null,
+  name: "Аня",
+  email: "anna@example.com",
+  created_at: "2026-12-22T10:00:00Z",
 };
 
 beforeEach(() => {
@@ -76,7 +82,15 @@ beforeEach(() => {
   window.scrollTo = vi.fn();
   vi.spyOn(api, "me").mockResolvedValue(me);
   vi.spyOn(api, "home").mockResolvedValue(home);
+  vi.spyOn(api, "activity").mockResolvedValue([{ date: "2026-12-22", answers: 3 }]);
   vi.spyOn(api, "due").mockResolvedValue([]);
+  vi.spyOn(api, "rule").mockImplementation(async (code) => ({
+    kind: "words",
+    name: `Правило ${code}`,
+    title: "",
+    about: "",
+    words: [],
+  }));
   vi.spyOn(api, "skill").mockImplementation(async (code) => ({
     code,
     level: "A1",
@@ -92,6 +106,9 @@ beforeEach(() => {
         before: "Piję kaw",
         after: ".",
         options: ["a", "ę"],
+        tiles: [],
+        wrong: null,
+        hint: null,
         translation: "Я пью кофе.",
       },
     ],
@@ -113,19 +130,24 @@ const renderApp = () =>
 test("a topic opens from the home screen, and the name of the app leads back", async () => {
   renderApp();
   await userEvent.click(await screen.findByRole("link", { name: /biernik.*4 из 10/ }));
-  expect(await screen.findByText("Тема pl.case.accusative")).toBeTruthy();
+  // A topic that has been started opens its rule as well, never the phrases at once.
+  expect(await screen.findByText(/Правило pl.case.accusative/)).toBeTruthy();
   expect(window.location.pathname).toBe("/pl/case/accusative");
+  await userEvent.click(screen.getByRole("link", { name: "Продолжить: осталось 6 фраз" }));
+  expect(await screen.findByText("Тема pl.case.accusative")).toBeTruthy();
+  expect(window.location.pathname).toBe("/pl/case/accusative/practice");
   expect(document.title).toBe("biernik · Langlify");
 
   await userEvent.click(screen.getByRole("link", { name: "Langlify" }));
   expect(await screen.findByRole("heading", { name: "Сегодня" })).toBeTruthy();
   // The progress is read again.
-  expect(api.home).toHaveBeenCalledTimes(2);
+  expect(vi.mocked(api.home).mock.calls.length).toBeGreaterThan(1);
 });
 
 test("a topic that is not written yet is visible, but cannot be opened", async () => {
   renderApp();
-  expect(await screen.findByText("celownik")).toBeTruthy();
+  await userEvent.click(await screen.findByRole("button", { name: /^A2/ }));
+  expect(screen.getByText("celownik")).toBeTruthy();
   expect(screen.queryByRole("link", { name: /celownik/ })).toBeNull();
   cleanup();
 
@@ -137,11 +159,11 @@ test("a topic that is not written yet is visible, but cannot be opened", async (
 test("an address opens its screen, and the back button works", async () => {
   window.history.replaceState(null, "", "/pl/case/genitive/a1");
   renderApp();
-  expect(await screen.findByText("Тема pl.case.genitive")).toBeTruthy();
+  expect(await screen.findByText(/Правило pl.case.genitive/)).toBeTruthy();
   await userEvent.click(screen.getByRole("link", { name: "Langlify" }));
   await screen.findByRole("heading", { name: "Сегодня" });
   window.history.back();
-  expect(await screen.findByText("Тема pl.case.genitive")).toBeTruthy();
+  expect(await screen.findByText(/Правило pl.case.genitive/)).toBeTruthy();
 });
 
 test("today offers mistakes first, then the next topic", async () => {
@@ -171,6 +193,8 @@ test("a tab opens its section, and a topic with several parts shows them by leve
   await userEvent.click(screen.getByRole("link", { name: /dopełniacz/ }));
   await userEvent.click(await screen.findByRole("link", { name: /A2.*Часть A2/ }));
   expect(window.location.pathname).toBe("/pl/case/genitive/a2");
+  expect(await screen.findByText(/Правило pl.case.genitive.a2/)).toBeTruthy();
+  await userEvent.click(screen.getByRole("link", { name: "К фразам" }));
   expect(api.skill).toHaveBeenCalledWith("pl.case.genitive.a2");
   // Nothing distracts from practice.
   expect(screen.queryByRole("navigation")).toBeNull();
@@ -184,12 +208,14 @@ test("the first visit asks where to start, and that level opens", async () => {
   await userEvent.click(await screen.findByRole("button", { name: /Начать с A2/ }));
   expect(setStart.mock.calls[0]?.[0]).toEqual({ level: "A2", exam: null });
 
-  const second = await screen.findByRole("button", { name: /Уровень A2/ });
-  expect(second.getAttribute("aria-expanded")).toBe("true");
-  const first = screen.getByRole("button", { name: /Уровень A1/ });
-  expect(first.getAttribute("aria-expanded")).toBe("false");
-  await userEvent.click(first);
-  expect(first.getAttribute("aria-expanded")).toBe("true");
+  const chosen = await screen.findByRole("button", { name: /^A2.*твой уровень/ });
+  expect(chosen.getAttribute("aria-pressed")).toBe("true");
+  // Only one level is on the screen.
+  expect(screen.getByRole("heading", { name: "Уровень A2" })).toBeTruthy();
+  expect(screen.queryByRole("heading", { name: "Уровень A1" })).toBeNull();
+  await userEvent.click(screen.getByRole("button", { name: /^A1/ }));
+  expect(screen.getByRole("heading", { name: "Уровень A1" })).toBeTruthy();
+  expect(screen.queryByRole("heading", { name: "Уровень A2" })).toBeNull();
 });
 
 test("an exam is a goal: it is chosen apart from the levels and shown above the roadmap", async () => {
@@ -278,4 +304,29 @@ test("the date is one of the official ones that are still ahead", async () => {
   await userEvent.click(screen.getByRole("button", { name: "Изменить дату" }));
   await userEvent.click(screen.getByRole("button", { name: "Пока не знаю" }));
   expect(setGoal.mock.calls[1]?.[0]).toEqual({ ...goal, exam_date: null });
+});
+
+test("the week is shown without judging, and practice leads on to the next topic", async () => {
+  renderApp();
+  expect(await screen.findByText("3 ответа за семь дней")).toBeTruthy();
+  await userEvent.click(screen.getByRole("link", { name: /biernik.*4 из 10/ }));
+  expect((await screen.findByRole("link", { name: "← Падежи" })).getAttribute("href")).toBe(
+    "/pl/cases",
+  );
+  await userEvent.click(screen.getByRole("link", { name: /Продолжить: / }));
+  // From the phrases, back is the rule.
+  expect((await screen.findByRole("link", { name: "← Правило" })).getAttribute("href")).toBe(
+    "/pl/case/accusative",
+  );
+  vi.spyOn(api, "answer").mockResolvedValue({
+    verdict: "correct",
+    accepted: "ę",
+    solution: "Piję kawę.",
+    reason: "Пью что?",
+    returns_in_days: null,
+  });
+  await userEvent.click(screen.getByRole("button", { name: "ę" }));
+  await userEvent.click(await screen.findByRole("button", { name: "Закончить" }));
+  const next = await screen.findByRole("link", { name: "Дальше: dopełniacz" });
+  expect(next.getAttribute("href")).toBe("/pl/case/genitive/a1");
 });

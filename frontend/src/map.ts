@@ -1,9 +1,12 @@
-import type { Exam, HomeData, Part, Section, Topic } from "./api/client";
-import { HOME, TODAY, codePath } from "./router";
+import type { Exam, HomeData, Part, Section, StoryCard, Topic } from "./api/client";
+import { HOME, PROFILE, SETTINGS, TODAY, codePath } from "./router";
 
 /** A topic with one part opens it at once, so both have the same address. */
 export const partPath = (topic: Topic, part: Part) =>
   topic.parts.length > 1 ? `${codePath(topic.code)}/${part.level.toLowerCase()}` : codePath(topic.code);
+
+/** The phrases have their own address, so the same link always opens the same screen. */
+export const practicePath = (topic: Topic, part: Part) => `${partPath(topic, part)}/practice`;
 
 export const topicsOf = (home: HomeData) => home.sections.flatMap((section) => section.topics);
 
@@ -21,27 +24,44 @@ export const placesByCode = (home: HomeData) =>
 export type Screen =
   | { kind: "home" }
   | { kind: "today" }
+  | { kind: "profile" }
+  | { kind: "settings" }
   | { kind: "section"; section: Section }
   | { kind: "comparison"; section: Section }
+  | { kind: "sheet"; section: Section }
+  | { kind: "stories" }
+  | { kind: "story"; story: StoryCard }
   | { kind: "exam"; exam: Exam }
   | { kind: "examTest"; exam: Exam }
   | { kind: "examPart"; exam: Exam; part: string; task: string | null }
   | { kind: "topic"; topic: Topic }
   | { kind: "part"; topic: Topic; part: Part }
+  | { kind: "practice"; topic: Topic; part: Part }
   | { kind: "unknown" };
 
 export const testPath = (exam: { code: string }) => `${codePath(exam.code)}/test`;
 
 export const comparisonPath = (section: { code: string }) => `${codePath(section.code)}/compare`;
 
+export const sheetPath = (section: { code: string }) => `${codePath(section.code)}/endings`;
+
+export const storiesPath = (home: HomeData) => codePath(`${home.language}.stories`);
+
 /** Which screen an address means. The addresses come from the content of the language. */
 export function findScreen(home: HomeData, path: string): Screen {
   if (path === HOME) return { kind: "home" };
   if (path === TODAY) return { kind: "today" };
+  if (path === PROFILE) return { kind: "profile" };
+  if (path === SETTINGS) return { kind: "settings" };
   const section = home.sections.find((item) => codePath(item.code) === path);
   if (section) return { kind: "section", section };
+  if (home.stories.length > 0 && path === storiesPath(home)) return { kind: "stories" };
+  const story = home.stories.find((item) => codePath(item.code) === path);
+  if (story) return { kind: "story", story };
   const compared = home.sections.find((item) => item.has_comparison && comparisonPath(item) === path);
   if (compared) return { kind: "comparison", section: compared };
+  const withSheet = home.sections.find((item) => item.has_sheet && sheetPath(item) === path);
+  if (withSheet) return { kind: "sheet", section: withSheet };
   const exam = home.exams.find((item) => codePath(item.code) === path);
   if (exam) return { kind: "exam", exam };
   const tested = home.exams.find((item) => item.has_test && testPath(item) === path);
@@ -58,6 +78,10 @@ export function findScreen(home: HomeData, path: string): Screen {
       return { kind: "topic", topic };
     const part = topic.parts.find((item) => item.total > 0 && partPath(topic, item) === path);
     if (part) return { kind: "part", topic, part };
+    const practised = topic.parts.find(
+      (item) => item.total > 0 && practicePath(topic, item) === path,
+    );
+    if (practised) return { kind: "practice", topic, part: practised };
   }
   return { kind: "unknown" };
 }

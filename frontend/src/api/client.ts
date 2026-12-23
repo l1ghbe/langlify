@@ -10,18 +10,34 @@ export interface Me {
   exam: string | null;
   /** The first day of a session, "2027-03-06". null: not decided yet. */
   exam_date: string | null;
+  name: string;
+  email: string | null;
+  created_at: string;
 }
+
+export type MeChanges = Partial<
+  Pick<Me, "name" | "base_language" | "level" | "exam" | "exam_date"> & {
+    /** null: the same as the language of explanations. */
+    ui_language: Language | null;
+  }
+>;
 
 export interface Exercise {
   id: string;
   /** The code and the name of its topic. */
   skill: string;
   topic: string;
-  /** What is chosen: the ending of a word, or the word itself. */
-  kind: "ending" | "word";
+  /** What is chosen, the ending of a word or the word itself, or what is done with a sentence. */
+  kind: "ending" | "word" | "order" | "correct" | "translate";
   before: string;
   after: string;
   options: string[];
+  /** order: the words, mixed. */
+  tiles: string[];
+  /** correct: the sentence with one wrong word. */
+  wrong: string | null;
+  /** translate: the words to use. */
+  hint: string | null;
   translation: string;
   state: "new" | "due" | "waiting" | "done";
   /** What its topic has to read. */
@@ -160,6 +176,48 @@ export interface ExamAnswer {
   why: string;
 }
 
+export interface StoryCard {
+  code: string;
+  level: string;
+  title: string;
+  about: string;
+  /** How many steps are behind. */
+  step: number;
+  total: number;
+  is_completed: boolean;
+}
+
+export interface StoryStep {
+  kind: "line" | "answer";
+  speaker: string | null;
+  /** null: not answered yet. */
+  text: string | null;
+  translation: string;
+  prompt: string | null;
+  before: string;
+  after: string;
+  /** Without options the answer is typed. An empty one means "no ending". */
+  options: string[];
+}
+
+export interface Story extends StoryCard {
+  steps: StoryStep[];
+}
+
+export interface StoryResult {
+  verdict: "correct" | "missing_marks" | "wrong";
+  text: string;
+  why: string;
+}
+
+/** All endings of a section. The forms are in the order of the columns. */
+export interface EndingsSheet {
+  title: string;
+  about: string;
+  columns: string[];
+  rows: { code: string; signals: string; singular: string[]; plural: string[]; tip: string }[];
+}
+
 /** One word in every topic of a section. */
 export interface Comparison {
   title: string;
@@ -171,6 +229,7 @@ export interface Comparison {
     /** In the order of the topics. */
     forms: { text: string; translation: string; note: string | null }[];
   }[];
+  sheet: EndingsSheet | null;
 }
 
 export interface TestPart {
@@ -209,17 +268,20 @@ export interface Section {
   title: string;
   about: string;
   has_comparison: boolean;
+  has_sheet: boolean;
   topics: Topic[];
 }
 
 export interface HomeData {
   language: string;
+  letters: string;
   due: number;
   /** The code of a part. */
   next_topic: { code: string; name: string; is_started: boolean } | null;
   levels: Level[];
   exams: Exam[];
   sections: Section[];
+  stories: StoryCard[];
 }
 
 export interface Skill {
@@ -306,21 +368,78 @@ export interface AttemptResult {
   returns_in_days: number | null;
 }
 
+export class ApiError extends Error {
+  constructor(
+    message: string,
+    readonly status: number,
+    /** A word for the program, like "email_taken". */
+    readonly code: string | null,
+  ) {
+    super(message);
+  }
+}
+
+/** The session is over: nothing can be read until the user signs in again. */
+export const SIGNED_OUT = "signed-out";
+
+let refreshing: Promise<boolean> | null = null;
+
+/** Asks for new tokens. Requests that fail together wait for one answer. */
+function refresh(): Promise<boolean> {
+  refreshing ??= fetch("/api/auth/refresh", { method: "POST" })
+    .then((response) => {
+      // No answer or a broken server does not mean that the session is over.
+      if (response.status >= 500) throw new Error(`refresh: ${response.status}`);
+      return response.ok;
+    })
+    .finally(() => {
+      refreshing = null;
+    });
+  return refreshing;
+}
+
 async function request<Result>(path: string, method = "GET", body?: unknown): Promise<Result> {
-  const response = await fetch(`/api${path}`, {
-    method,
-    ...(body === undefined
-      ? {}
-      : { headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }),
-  });
-  if (!response.ok) throw new Error(`${method} ${path}: ${response.status}`);
+  const send = () =>
+    fetch(`/api${path}`, {
+      method,
+      ...(body === undefined
+        ? {}
+        : { headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }),
+    });
+  let response = await send();
+  // The access token lives for a few minutes. A wrong password is also 401, but only at sign-in.
+  if (response.status === 401 && path !== "/auth/sign-in") {
+    if (await refresh()) response = await send();
+    if (response.status === 401) window.dispatchEvent(new Event(SIGNED_OUT));
+  }
+  if (!response.ok) {
+    const answer = (await response.json().catch(() => null)) as { detail?: unknown } | null;
+    const code = typeof answer?.detail === "string" ? answer.detail : null;
+    throw new ApiError(`${method} ${path}: ${response.status}`, response.status, code);
+  }
+  // 204: saved, and there is nothing to read.
+  if (response.status === 204) return undefined as Result;
   return response.json() as Promise<Result>;
 }
 
 export const api = {
-  me: () => request<Me>("/me"),
-  setLanguage: (language: Language) =>
-    request<Me>("/me", "PATCH", { base_language: language, ui_language: null }),
+  /** The name of the app: the only thing to know before signing in. */
+  app: () => request<{ product_name: string }>("/app"),
+  /** null: nobody has signed in. */
+  me: () =>
+    request<Me>("/me").catch((error: unknown) => {
+      if (error instanceof ApiError && error.status === 401) return null;
+      throw error;
+    }),
+  signUp: (sent: { name: string; email: string; password: string; base_language: Language }) =>
+    request<Me>("/auth/sign-up", "POST", sent),
+  signIn: (sent: { email: string; password: string }) =>
+    request<Me>("/auth/sign-in", "POST", sent),
+  signOut: () => request<void>("/auth/sign-out", "POST"),
+  changePassword: (current: string, next: string) =>
+    request<void>("/auth/password", "POST", { current, new: next }),
+  deleteAccount: (password: string) => request<void>("/auth/delete-account", "POST", { password }),
+  setMe: (changes: MeChanges) => request<Me>("/me", "PATCH", changes),
   setStart: (start: Start) => request<Me>("/me", "PATCH", start),
   setGoal: (goal: ExamGoal) => request<Me>("/me", "PATCH", goal),
   exam: (code: string) => request<ExamPage>(`/exams/${code}`),
@@ -330,6 +449,11 @@ export const api = {
     request<ExamDraft>(`/exams/${code}/parts/${part}/prompts/${prompt}/draft`, "PUT", draft),
   checkExamTask: (code: string, part: string, task: string, answers: Record<string, string>) =>
     request<ExamAnswer[]>(`/exams/${code}/parts/${part}/tasks/${task}/check`, "POST", { answers }),
+  story: (code: string) => request<Story>(`/stories/${code}`),
+  answerStory: (code: string, step: number, answer: string) =>
+    request<StoryResult>(`/stories/${code}/steps/${step}/answer`, "POST", { answer }),
+  saveStory: (code: string, step: number) =>
+    request<void>(`/stories/${code}/progress`, "PUT", { step }),
   comparison: (section: string) => request<Comparison>(`/sections/${section}/comparison`),
   examTest: (code: string) => request<ExamTest>(`/exams/${code}/test`),
   startTestPart: (code: string, part: string) =>
@@ -341,9 +465,15 @@ export const api = {
   ) => request<ExamTest>(`/exams/${code}/test/parts/${part}/answers`, "PUT", sent),
   dropTest: (code: string) => request<ExamTest>(`/exams/${code}/test`, "DELETE"),
   home: () => request<HomeData>("/home"),
+  activity: () =>
+    request<{ date: string; answers: number }[]>(
+      `/activity?offset=${new Date().getTimezoneOffset()}`,
+    ),
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
   rule: (code: string) => request<Rule | WordList>(`/skills/${encodeURIComponent(code)}/rule`),
+  report: (exercise_id: string, comment: string) =>
+    request<void>("/reports", "POST", { exercise_id, comment }),
   answer: (id: string, answer: string) =>
     request<AttemptResult>(`/exercises/${encodeURIComponent(id)}/attempts`, "POST", { answer }),
 };

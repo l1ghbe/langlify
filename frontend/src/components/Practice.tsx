@@ -7,7 +7,7 @@ import { useTargetLanguage } from "../targetLanguage";
 import { EndingExercise } from "./EndingExercise";
 import { Notice } from "./Notice";
 import { RuleDialog } from "./RuleDialog";
-import { RulePage } from "./RulePage";
+import { SentenceExercise } from "./SentenceExercise";
 import { Skeleton } from "./Skeleton";
 
 /** Mistakes that are due come first, then the phrases not seen yet. */
@@ -20,9 +20,11 @@ export function buildQueue(exercises: Exercise[]): string[] {
 interface Props {
   /** null: mistakes that are due, from all topics. */
   skillCode: string | null;
+  back?: { href: string; title: string } | undefined;
+  following?: { href: string; name: string } | undefined;
 }
 
-export function Practice({ skillCode }: Props) {
+export function Practice({ skillCode, back, following }: Props) {
   const { t, plural, language } = useI18n();
   const targetLanguage = useTargetLanguage();
   const queryClient = useQueryClient();
@@ -43,7 +45,6 @@ export function Practice({ skillCode }: Props) {
     exercises: Exercise[];
   } | null>(null);
 
-  const [isIntroRead, setIsIntroRead] = useState(false);
   const [openRule, setOpenRule] = useState<string | null>(null);
   const ruleDialog = openRule && (
     <RuleDialog skillCode={openRule} onClose={() => setOpenRule(null)} />
@@ -51,7 +52,10 @@ export function Practice({ skillCode }: Props) {
 
   if (practice.data && !started) {
     const { exercises } = practice.data;
-    setStarted({ queue: buildQueue(exercises), index: 0, exercises });
+    const queue = buildQueue(exercises);
+    // Somebody opens a finished topic to go through it once more.
+    const all = skillCode && queue.length === 0 ? exercises.map((exercise) => exercise.id) : queue;
+    setStarted({ queue: all, index: 0, exercises });
   }
 
   if (practice.isPending || (practice.data && !started)) return <Skeleton />;
@@ -68,20 +72,6 @@ export function Practice({ skillCode }: Props) {
       {t("toHome")}
     </Link>
   );
-
-  // The first visit to a topic starts with its rule.
-  if (skillCode && !isIntroRead && exercises.every((exercise) => exercise.state === "new")) {
-    return (
-      <>
-        <RulePage skillCode={skillCode} />
-        <div className="rule-start">
-          <button type="button" className="primary" onClick={() => setIsIntroRead(true)}>
-            {t("startPractice")}
-          </button>
-        </div>
-      </>
-    );
-  }
 
   // A mistake that has just been corrected is not due any more, so a new list may not have it.
   const isCurrent = (exercise: Exercise) => exercise.id === queue[index];
@@ -100,7 +90,13 @@ export function Practice({ skillCode }: Props) {
     return (
       <>
         <Notice title={t("doneTitle")} text={waiting ? plural("waiting", waiting) : t("doneClean")}>
-          {toHome("primary")}
+          {following ? (
+            <Link className="primary" href={following.href}>
+              {t("nextTopic")} <span lang={targetLanguage}>{following.name}</span>
+            </Link>
+          ) : (
+            toHome("primary")
+          )}
           <button
             type="button"
             className="secondary"
@@ -122,12 +118,37 @@ export function Practice({ skillCode }: Props) {
   const next = async (isCorrect: boolean) => {
     const nextQueue = isCorrect ? queue : [...queue, current.id];
     const isDone = index + 1 === nextQueue.length;
-    if (isDone) await queryClient.invalidateQueries({ queryKey: ["practice", skillCode] });
+    if (isDone) {
+      await queryClient.invalidateQueries({ queryKey: ["practice", skillCode] });
+      // The next topic depends on what has just been finished.
+      void queryClient.invalidateQueries({ queryKey: ["home"] });
+    }
     setStarted({ queue: nextQueue, index: index + 1, exercises: atStart });
+  };
+
+  const key = `${current.id}-${index}`;
+  const shared = {
+    exercise: current,
+    isLast: index + 1 === queue.length,
+    onNext: next,
+    onOpenRule: () => setOpenRule(current.skill),
   };
 
   return (
     <>
+      {back && (
+        <div className="practice-head">
+          <Link className="practice-back" href={back.href}>
+            ← {back.title}
+          </Link>
+          <progress
+            className="story-progress"
+            aria-label={plural("left", queue.length - index)}
+            value={index}
+            max={queue.length}
+          />
+        </div>
+      )}
       <div className="topic">
         {title ? (
           <span key={title} className="swap">
@@ -142,17 +163,19 @@ export function Practice({ skillCode }: Props) {
           {plural("left", queue.length - index)}
         </span>
       </div>
-      <EndingExercise
-        key={`${current.id}-${index}`}
-        exercise={current}
-        // A word is chosen the first time. When it comes back, it has to be remembered.
-        isTyped={
-          current.kind === "word" && (current.state !== "new" || queue.indexOf(current.id) < index)
-        }
-        isLast={index + 1 === queue.length}
-        onNext={next}
-        onOpenRule={() => setOpenRule(current.skill)}
-      />
+      {current.kind === "ending" || current.kind === "word" ? (
+        <EndingExercise
+          {...shared}
+          key={key}
+          // A word is chosen the first time. When it comes back, it has to be remembered.
+          isTyped={
+            current.kind === "word" &&
+            (current.state !== "new" || queue.indexOf(current.id) < index)
+          }
+        />
+      ) : (
+        <SentenceExercise {...shared} key={key} />
+      )}
       {ruleDialog}
     </>
   );

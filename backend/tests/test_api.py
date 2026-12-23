@@ -2,7 +2,10 @@ from datetime import timedelta
 from typing import Any
 
 from fastapi.testclient import TestClient
+from sqlalchemy import Connection
+from sqlalchemy.orm import Session
 
+from app.services.reports import list_reports
 from tests.conftest import Clock
 
 SKILL = "/api/skills/pl.case.accusative"
@@ -31,6 +34,9 @@ def test_solution_is_not_sent_before_the_answer(client: TestClient) -> None:
         "before",
         "after",
         "options",
+        "tiles",
+        "wrong",
+        "hint",
         "translation",
         "state",
         "page",
@@ -130,7 +136,7 @@ def test_home_shows_all_sections_and_progress(client: TestClient, clock: Clock) 
     home = client.get("/api/home").json()
     topics = {topic["code"]: topic for topic in home["sections"][0]["topics"]}
     accusative = topics["pl.case.accusative"]
-    assert (accusative["answered"], accusative["total"], accusative["due"]) == (1, 10, 0)
+    assert (accusative["answered"], accusative["total"], accusative["due"]) == (1, 14, 0)
     # The topic left in the middle is offered before a new one.
     assert home["next_topic"]["name"] == "biernik"
     assert home["next_topic"]["is_started"]
@@ -191,6 +197,9 @@ def test_the_next_topic_follows_the_chosen_level(client: TestClient) -> None:
     # Changing something else does not reset it.
     assert client.patch("/api/me", json={"base_language": "en"}).json()["level"] == "A2"
     assert client.patch("/api/me", json={"level": "Z9"}).status_code == 422
+    # A topic that was started below the chosen level does not pull the user back.
+    client.post(f"/api/exercises/{FIRST}/attempts", json={"answer": "ę"})
+    assert client.get("/api/home").json()["next_topic"]["code"] == "pl.case.dative"
 
 
 def test_an_exam_is_a_goal_apart_from_the_level(client: TestClient) -> None:
@@ -219,3 +228,63 @@ def test_a_whole_word_in_a_verb_topic_still_has_a_rule(client: TestClient) -> No
     drinks = client.get("/api/skills/pl.words.drinks").json()["exercises"][0]
     assert (aspect["kind"], aspect["page"]) == ("word", "rule")
     assert (drinks["kind"], drinks["page"]) == ("word", "words")
+
+
+def test_a_whole_sentence_is_the_answer(client: TestClient) -> None:
+    items = client.get("/api/skills/pl.case.genitive").json()["exercises"][10:]
+    assert [item["kind"] for item in items] == ["order", "order", "correct", "translate"]
+    order, _, correct, translate = items
+    assert "czasu" in order["tiles"] and "czas" in order["tiles"]
+    assert correct["wrong"] == "Idę do lekarz."
+    assert translate["hint"]
+    # Nothing that is sent before the answer gives it away.
+    assert "lekarza" not in str(correct) and "mojej" not in str(translate)
+
+    def answer(item: dict[str, object], text: str) -> dict[str, object]:
+        response = client.post(f"/api/exercises/{item['id']}/attempts", json={"answer": text})
+        assert response.status_code == 201
+        result: dict[str, object] = response.json()
+        return result
+
+    # Another order, no capital letter and no full stop.
+    right = answer(order, "dzisiaj nie mam czasu")
+    assert (right["verdict"], right["solution"]) == ("correct", "Nie mam dzisiaj czasu.")
+    assert answer(order, "nie mam dzisiaj czas")["verdict"] == "wrong"
+    assert answer(correct, "Idę do lekarza.")["verdict"] == "correct"
+    assert answer(translate, "To samochod mojej siostry")["verdict"] == "missing_marks"
+
+
+def test_the_week_follows_the_calendar_of_the_user(client: TestClient, clock: Clock) -> None:
+    exercise = client.get(SKILL).json()["exercises"][0]
+    url = f"/api/exercises/{exercise['id']}/attempts"
+    client.post(url, json={"answer": "a"})
+    # 23:30 in UTC is already tomorrow in Warsaw.
+    clock.now = clock.now.replace(hour=23, minute=30)
+    client.post(url, json={"answer": "a"})
+
+    def days(offset: int) -> list[tuple[str, int]]:
+        week = client.get(f"/api/activity?offset={offset}").json()
+        assert len(week) == 7
+        return [(day["date"], day["answers"]) for day in week if day["answers"]]
+
+    assert days(0) == [("2027-01-01", 2)]
+    assert days(-60) == [("2027-01-01", 1), ("2027-01-02", 1)]
+    assert client.get("/api/activity?offset=9999").status_code == 422
+    assert client.get("/api/home").json()["letters"] == "ąćęłńóśźż"
+
+
+def test_a_mistake_in_the_content_is_reported_once(
+    client: TestClient, connection: Connection
+) -> None:
+    exercise = client.get(SKILL).json()["exercises"][0]["id"]
+    for comment in ("first", "  second "):
+        sent = {"exercise_id": exercise, "comment": comment}
+        assert client.post("/api/reports", json=sent).status_code == 204
+    with Session(connection) as session:
+        assert [(item.exercise_id, item.comment) for item in list_reports(session)] == [
+            (exercise, "second")
+        ]
+    unknown = {"exercise_id": "nope", "comment": "text"}
+    assert client.post("/api/reports", json=unknown).status_code == 404
+    empty = {"exercise_id": exercise, "comment": "  "}
+    assert client.post("/api/reports", json=empty).status_code == 422

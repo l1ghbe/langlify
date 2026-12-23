@@ -387,6 +387,104 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-011",
+      "kind": "order",
+      "accepted": [
+        "Moja siostra jest nauczycielką.",
+        "Nauczycielką jest moja siostra."
+      ],
+      "extra": [
+        "nauczycielka"
+      ],
+      "translation": {
+        "ru": "Моя сестра учительница.",
+        "en": "My sister is a teacher."
+      },
+      "reason": {
+        "ru": "После jest профессия получает окончание: nauczycielką.",
+        "en": "After jest a profession changes: nauczycielką."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-012",
+      "kind": "order",
+      "accepted": [
+        "Jadę do pracy tramwajem.",
+        "Do pracy jadę tramwajem.",
+        "Jadę tramwajem do pracy.",
+        "Tramwajem jadę do pracy.",
+        "Do pracy tramwajem jadę."
+      ],
+      "extra": [
+        "tramwaj"
+      ],
+      "translation": {
+        "ru": "Я еду на работу на трамвае.",
+        "en": "I go to work by tram."
+      },
+      "reason": {
+        "ru": "По-русски «на трамвае», а по-польски без на: просто tramwajem.",
+        "en": "For transport Polish needs no preposition: just tramwajem."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-013",
+      "kind": "correct",
+      "accepted": [
+        "Rozmawiam z bratem."
+      ],
+      "wrong": "Rozmawiam z brat.",
+      "translation": {
+        "ru": "Я разговариваю с братом.",
+        "en": "I am talking to my brother."
+      },
+      "reason": {
+        "ru": "С кем? После z: bratem.",
+        "en": "With whom? After z: bratem."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-014",
+      "kind": "translate",
+      "accepted": [
+        "Piję herbatę z cytryną.",
+        "Ja piję herbatę z cytryną."
+      ],
+      "hint": "pić, herbata, cytryna",
+      "translation": {
+        "ru": "Я пью чай с лимоном.",
+        "en": "I drink tea with lemon."
+      },
+      "reason": {
+        "ru": "Пью что? Herbatę. С чем? Z cytryną.",
+        "en": "Drink what? Herbatę. With what? Z cytryną."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

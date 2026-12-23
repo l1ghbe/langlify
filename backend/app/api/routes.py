@@ -1,9 +1,9 @@
 """HTTP routes: translate requests into use cases, and results into JSON."""
 
-from datetime import datetime
-from typing import cast
+from datetime import datetime, timedelta
+from typing import Annotated, Any
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Query
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 
@@ -12,6 +12,7 @@ from app.api.schemas import (
     AttemptIn,
     AttemptOut,
     ComparisonOut,
+    DayOut,
     ExamAnswerOut,
     ExamAnswersIn,
     ExamDraft,
@@ -27,14 +28,20 @@ from app.api.schemas import (
     MeUpdate,
     NextTopicOut,
     PartOut,
+    ReportIn,
     RuleOut,
     SectionOut,
     SkillOut,
+    StoryAnswerIn,
+    StoryAnswerOut,
+    StoryCardOut,
+    StoryOut,
+    StoryStepIn,
     TestAnswersIn,
     TopicOut,
     WordListOut,
 )
-from app.content import BaseLanguage, WordPage
+from app.content import BaseLanguage, ChoiceExercise, SentenceExercise, WordPage, letters_of
 from app.db.models import Topic, User
 from app.domain.schedule import days_until
 from app.services.exams import (
@@ -46,7 +53,7 @@ from app.services.exams import (
     save_draft,
     set_goal,
 )
-from app.services.home import PartProgress, is_level, read_comparison, read_home
+from app.services.home import PartProgress, count_answers, is_level, read_comparison, read_home
 from app.services.mock_exam import (
     WrongMomentError,
     drop_test,
@@ -55,7 +62,9 @@ from app.services.mock_exam import (
     start_part,
 )
 from app.services.practice import PracticeItem, answer_exercise, list_due, list_practice
+from app.services.reports import report_mistake
 from app.services.rules import read_page
+from app.services.stories import answer_step, list_stories, read_story, save_step
 
 router = APIRouter(prefix="/api")
 
@@ -66,20 +75,9 @@ def health(session: SessionDep) -> dict[str, str]:
     return {"status": "ok"}
 
 
-def _me(user: User, product_name: str) -> MeOut:
-    return MeOut(
-        product_name=product_name,
-        base_language=cast(BaseLanguage, user.base_language),
-        ui_language=cast(BaseLanguage, user.ui_language or user.base_language),
-        level=user.level,
-        exam=user.exam,
-        exam_date=user.exam_date,
-    )
-
-
 @router.get("/me")
 def read_me(user: UserDep, settings: SettingsDep) -> MeOut:
-    return _me(user, settings.product_name)
+    return MeOut.of(user, settings.product_name)
 
 
 @router.patch("/me")
@@ -98,13 +96,27 @@ def update_me(
             set_goal(session, user, exam, day)
         except WrongGoalError as error:
             raise HTTPException(status_code=422, detail=str(error)) from error
+    if changes.name is not None:
+        user.display_name = changes.name
     if changes.base_language is not None:
         user.base_language = changes.base_language
     if "ui_language" in sent:
         user.ui_language = changes.ui_language
     if changes.level is not None:
         user.level = changes.level
-    return _me(user, settings.product_name)
+    return MeOut.of(user, settings.product_name)
+
+
+@router.get("/activity")
+def read_activity(
+    session: SessionDep,
+    user: UserDep,
+    now: NowDep,
+    offset: Annotated[int, Query(ge=-14 * 60, le=14 * 60)] = 0,
+) -> list[DayOut]:
+    """Answers in each of the last seven days. `offset`: minutes from the user's time to UTC."""
+    days = count_answers(session, user, now, timedelta(minutes=offset))
+    return [DayOut(date=day, answers=answers) for day, answers in days]
 
 
 @router.get("/home")
@@ -139,6 +151,7 @@ def read_home_screen(
     following = home.next_part
     return HomeOut(
         language=user.target_language,
+        letters=letters_of(user.target_language),
         due=home.due,
         next_topic=NextTopicOut(
             code=following.skill.code,
@@ -174,11 +187,40 @@ def read_home_screen(
                 title=section.title[language],
                 about=section.about[language],
                 has_comparison=section.comparison is not None,
+                has_sheet=bool(section.comparison and section.comparison.get("sheet")),
                 topics=[topic(item, parts) for item, parts in topics],
             )
             for section, topics in home.sections
         ],
+        stories=[StoryCardOut.of(item, language) for item in list_stories(session, user)],
     )
+
+
+@router.get("/stories/{code}")
+def read_one_story(
+    code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
+) -> StoryOut:
+    return StoryOut.of(read_story(session, user, code), language)
+
+
+@router.post("/stories/{code}/steps/{number}/answer")
+def answer_in_story(
+    code: str,
+    number: int,
+    sent: StoryAnswerIn,
+    session: SessionDep,
+    user: UserDep,
+    language: BaseLanguageDep,
+) -> StoryAnswerOut:
+    verdict, step = answer_step(session, user, code, number, sent.answer)
+    return StoryAnswerOut(verdict=verdict, text=step.text, why=step.why.in_language(language))
+
+
+@router.put("/stories/{code}/progress", status_code=204)
+def save_story_step(
+    code: str, sent: StoryStepIn, session: SessionDep, user: UserDep, now: NowDep
+) -> None:
+    save_step(session, user, code, sent.step, now)
 
 
 @router.get("/sections/{code}/comparison")
@@ -198,15 +240,19 @@ def read_exam_page(
 
 
 def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
+    exercise = item.exercise
+    task: dict[str, Any] = (
+        {"tiles": exercise.tiles, "wrong": exercise.wrong, "hint": exercise.hint}
+        if isinstance(exercise, SentenceExercise)
+        else {"before": exercise.before, "after": exercise.after, "options": exercise.options}
+    )
     return ExerciseOut(
-        id=item.exercise.id,
+        **task,
+        id=exercise.id,
         skill=item.skill.code,
         topic=item.topic.name,
-        kind=item.exercise.kind,
-        before=item.exercise.before,
-        after=item.exercise.after,
-        options=item.exercise.options,
-        translation=item.exercise.translation.in_language(language),
+        kind=exercise.kind,
+        translation=exercise.translation.in_language(language),
         state=item.state,
         page=item.page,
     )
@@ -253,7 +299,9 @@ def create_attempt(
 ) -> AttemptOut:
     result = answer_exercise(session, user, exercise_id, body.answer, now)
     exercise = result.exercise
-    reason = exercise.mistakes.get(body.answer, exercise.reason)
+    reason = exercise.reason
+    if isinstance(exercise, ChoiceExercise):
+        reason = exercise.mistakes.get(body.answer, reason)
     return AttemptOut(
         verdict=result.verdict,
         accepted=exercise.accepted[0],
@@ -261,6 +309,11 @@ def create_attempt(
         reason=reason.in_language(language),
         returns_in_days=days_until(result.returns_at, now) if result.returns_at else None,
     )
+
+
+@router.post("/reports", status_code=204)
+def create_report(body: ReportIn, session: SessionDep, user: UserDep) -> None:
+    report_mistake(session, user, body.exercise_id, body.comment)
 
 
 @router.get("/exams/{code}/parts/{part}")

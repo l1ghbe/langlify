@@ -396,6 +396,110 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-aspb-011",
+      "kind": "order",
+      "accepted": [
+        "Nagle ktoś otworzył drzwi.",
+        "Ktoś nagle otworzył drzwi.",
+        "Nagle drzwi ktoś otworzył.",
+        "Nagle otworzył ktoś drzwi."
+      ],
+      "extra": [
+        "otwierał"
+      ],
+      "translation": {
+        "ru": "Вдруг кто-то открыл дверь.",
+        "en": "Suddenly somebody opened the door."
+      },
+      "reason": {
+        "ru": "Вдруг, один раз: otworzył. Otwierał значит «открывал».",
+        "en": "Suddenly, once: otworzył."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-aspb-012",
+      "kind": "order",
+      "accepted": [
+        "Przestałam pić kawę wieczorem.",
+        "Wieczorem przestałam pić kawę.",
+        "Przestałam wieczorem pić kawę.",
+        "Przestałam pić wieczorem kawę."
+      ],
+      "extra": [
+        "wypić"
+      ],
+      "translation": {
+        "ru": "Я перестала пить кофе вечером.",
+        "en": "I stopped drinking coffee in the evening. (a woman speaks)"
+      },
+      "reason": {
+        "ru": "После «начать» и «перестать» всегда «что делать»: pić.",
+        "en": "After “start” and “stop” comes the unfinished verb: pić."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-aspb-013",
+      "kind": "correct",
+      "accepted": [
+        "Zacząłem uczyć się polskiego."
+      ],
+      "wrong": "Zacząłem nauczyć się polskiego.",
+      "translation": {
+        "ru": "Я начал учить польский.",
+        "en": "I started learning Polish."
+      },
+      "reason": {
+        "ru": "После zacząłem нужно «что делать»: uczyć się.",
+        "en": "After zacząłem comes the unfinished verb: uczyć się."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-aspb-014",
+      "kind": "translate",
+      "accepted": [
+        "Codziennie wstaję o siódmej.",
+        "Wstaję codziennie o siódmej.",
+        "Ja codziennie wstaję o siódmej.",
+        "Wstaję o siódmej codziennie.",
+        "Każdego dnia wstaję o siódmej.",
+        "Ja wstaję codziennie o siódmej.",
+        "Codziennie o siódmej wstaję."
+      ],
+      "hint": "codziennie, wstawać, siódma",
+      "translation": {
+        "ru": "Я каждый день встаю в семь.",
+        "en": "I get up at seven every day."
+      },
+      "reason": {
+        "ru": "Каждый день: wstaję. Время: o siódmej, дословно «в седьмой».",
+        "en": "Every day: wstaję. The time: o siódmej."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

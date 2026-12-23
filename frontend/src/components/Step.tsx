@@ -32,7 +32,7 @@ export function Step({ name, question, counts, href, done = isDone(counts) }: St
   return (
     <li>
       {href ? (
-        <Link className="step" href={href}>
+        <Link className="step" href={href} opens={{ name, lang: language }}>
           {content}
         </Link>
       ) : (

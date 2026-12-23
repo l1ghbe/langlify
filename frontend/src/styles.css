@@ -10,7 +10,9 @@
   --time-ending: 500ms;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
   --bounce: cubic-bezier(0.3, 1.45, 0.5, 1);
-  --display: "Sofia Sans Extra Condensed", sans-serif;
+  /* A real spring: it goes a little too far and comes back. */
+  --spring: linear(0, 0.083, 0.271, 0.49, 0.693, 0.856, 0.971, 1.042, 1.076, 1.083, 1.075, 1.059, 1.041, 1.024, 1.011, 1.002, 0.996, 0.994, 0.993, 0.994, 0.995, 0.997, 0.998, 0.999, 1, 1, 1.001, 1.001, 1.001, 1, 1);
+  --display: "Sofia Sans Extra Condensed Variable", sans-serif;
   font-family: "Sofia Sans Variable", sans-serif;
   color: white;
   background: var(--green);
@@ -228,7 +230,8 @@ main {
 }
 
 .slot-right {
-  animation-timing-function: var(--bounce);
+  animation-duration: 800ms;
+  animation-timing-function: var(--spring);
 }
 
 .answer-side {
@@ -324,6 +327,277 @@ main {
 
 .typed .primary:disabled {
   opacity: 0.6;
+}
+
+/* The way out of practice, and how much is behind. */
+.practice-head {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 16px;
+}
+
+.practice-head + .topic {
+  margin-top: 0;
+}
+
+.actions:has(.listen) {
+  grid-template-columns: auto auto 1fr;
+}
+
+/* The buttons stay on the screen of a phone, with the way back above the phrase. */
+@media (max-width: 899px) {
+  .practice-head ~ .exercise {
+    gap: 8px;
+    padding-top: 10px;
+  }
+
+  .practice-head ~ .exercise .answer-side {
+    gap: 10px;
+  }
+
+  .practice-head ~ .exercise .feedback {
+    min-height: 120px;
+  }
+}
+
+.practice-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-self: start;
+  min-height: 44px;
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.practice-head .story-progress {
+  margin: 0;
+}
+
+.letters {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 52px);
+  gap: 4px;
+  width: 100%;
+}
+
+.letters button {
+  min-height: 44px;
+  padding: 0 0 4px;
+  border: 0;
+  background: rgb(255 176 208 / 0.18);
+  font-size: 22px;
+  font-weight: 700;
+  transition: background-color var(--time-control);
+}
+
+.letters button:active {
+  background: var(--pink);
+  color: var(--green);
+}
+
+.secondary.listen {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 60px;
+  padding: 0;
+}
+
+.listen[data-playing="true"] .listen-waves {
+  animation: waves 900ms ease-in-out infinite alternate;
+}
+
+@keyframes waves {
+  from {
+    opacity: 0.25;
+  }
+}
+
+.week {
+  min-height: 78px;
+  margin-top: 28px;
+}
+
+.week ol {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 48px));
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.week li {
+  display: grid;
+  place-items: center;
+  height: 44px;
+  border: 3px solid rgb(255 176 208 / 0.35);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+/* More answers, more colour. The number is in the text for a screen reader. */
+.week li[data-size="1"] {
+  background: rgb(255 176 208 / 0.3);
+}
+
+.week li[data-size="2"] {
+  background: rgb(255 176 208 / 0.65);
+  color: var(--green);
+}
+
+.week li[data-size="3"] {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--green);
+}
+
+.today .week p {
+  margin: 8px 0 0;
+  font-size: 17px;
+  line-height: 24px;
+}
+
+/* Whole sentences: words to put together, a mistake to find, a translation to write. */
+.sentence-task {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(46px, 11vw, 92px);
+  line-height: 0.98;
+  letter-spacing: -0.01em;
+  color: var(--pink);
+}
+
+h1.translation {
+  font-weight: inherit;
+}
+
+h1.sentence-task {
+  font-weight: 900;
+}
+
+.sentence-right {
+  margin-top: 12px;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(46px, 11vw, 92px);
+  line-height: 0.98;
+  color: var(--pink);
+}
+
+.sentence-given {
+  margin-top: 16px;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.sentence-given [data-wrong="true"] {
+  text-decoration: line-through;
+}
+
+.sentence-work {
+  display: grid;
+  gap: 16px;
+  justify-items: start;
+}
+
+.sentence-work .typed {
+  width: 100%;
+}
+
+.sentence-work .primary:disabled {
+  opacity: 0.6;
+}
+
+.fix {
+  font-size: 30px;
+  line-height: 48px;
+  font-weight: 700;
+}
+
+.fix-word {
+  min-height: 44px;
+  padding: 0 2px;
+  border: 0;
+  border-bottom: 3px dotted var(--pink);
+  background: none;
+  line-height: 38px;
+  transition: color var(--time-control);
+}
+
+.fix-word:hover {
+  color: var(--pink);
+}
+
+.fix-word[aria-pressed="true"] {
+  border-bottom-color: transparent;
+  color: var(--mint);
+  text-decoration: line-through;
+}
+
+.fix-new {
+  margin-left: 8px;
+  padding: 0 8px 3px;
+  background: white;
+  color: var(--green);
+}
+
+.built,
+.tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* The place for the sentence is there before the first word, so nothing jumps. */
+.built {
+  align-content: flex-start;
+  min-height: 68px;
+  padding: 8px 0;
+  border-bottom: 3px solid var(--mint);
+}
+
+.tile {
+  min-height: 48px;
+  padding: 2px 16px 6px;
+  border: 3px solid var(--pink);
+  background: transparent;
+  font-size: 22px;
+  font-weight: 700;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.built .tile,
+.tile[aria-pressed="true"] {
+  background: var(--pink);
+  color: var(--green);
+}
+
+/* The word has moved up. Its place stays, so the others do not move under the finger. */
+.tile:disabled {
+  opacity: 0.25;
+}
+
+.hint {
+  width: 100%;
+  font-size: 19px;
+  line-height: 26px;
+}
+
+.hint span {
+  font-weight: 700;
+  color: var(--pink);
 }
 
 .endings-words .ending {
@@ -442,7 +716,7 @@ a.primary {
   background: var(--pink);
   transform: translateX(var(--x)) scaleX(var(--width));
   transform-origin: left;
-  transition: transform var(--time-content) var(--ease);
+  transition: transform 700ms var(--spring);
 }
 
 .map,
@@ -459,6 +733,96 @@ a.primary {
   line-height: 0.95;
   letter-spacing: -0.02em;
   color: var(--pink);
+}
+
+/* Titles are made of letters, so that each one can move: components/Title.tsx. */
+.word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.letter {
+  display: inline-grid;
+  justify-items: center;
+  transform-origin: 50% 85%;
+  transition: font-variation-settings 260ms;
+}
+
+/* The heavy form of the letter, unseen. It keeps the place, so a thin letter moves nothing. */
+.letter::after {
+  content: attr(data-letter);
+  height: 0;
+  overflow: hidden;
+  font-variation-settings: "wght" 900;
+  visibility: hidden;
+}
+
+.reel {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: inherit;
+}
+
+.reel > span,
+.reel > span > span {
+  display: block;
+  height: 100%;
+  padding: inherit;
+  text-align: center;
+}
+
+.reel > span {
+  padding: 0;
+}
+
+.curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.curtain > i {
+  /* One pixel more: no lines between the columns. */
+  margin-right: -1px;
+  background: var(--pink);
+}
+
+.curtain > p {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 0 0.22em;
+  padding: 0 clamp(20px, 4vw, 48px);
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: min(230px, calc((100vw - 48px) / (var(--letters) * 0.44)));
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  color: var(--green);
+}
+
+.burst {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.burst > i {
+  position: absolute;
+  background: white;
+}
+
+.burst > i:nth-child(odd) {
+  background: var(--pink);
 }
 
 .screen-about {
@@ -1081,7 +1445,6 @@ fieldset:disabled .exam-option {
   text-underline-offset: 4px;
 }
 
-.roadmap,
 .steps,
 .parts {
   margin: 0;
@@ -1089,89 +1452,122 @@ fieldset:disabled .exam-option {
   list-style: none;
 }
 
-.level,
 .parts > li {
   border-top: 1px solid rgb(255 176 208 / 0.35);
 }
 
-.level {
-  padding: 8px 0 20px;
-}
-
-.level h3 {
-  margin: 0;
-  font-weight: inherit;
-  font-size: inherit;
+.level-picker {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(76px, 1fr));
+  gap: 8px;
 }
 
 .level-button {
   position: relative;
   display: grid;
-  grid-template-columns: 72px 1fr;
-  align-items: center;
-  gap: 0 8px;
-  width: 100%;
-  min-height: 72px;
-  padding: 8px 32px 8px 0;
-  border: 0;
+  align-content: start;
+  min-height: 124px;
+  padding: 8px 10px 16px;
+  border: 3px solid rgb(255 176 208 / 0.45);
   background: none;
   text-align: left;
+  transition:
+    background-color var(--time-control),
+    border-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.level-button:hover {
+  border-color: var(--pink);
+}
+
+.level-button:active {
+  transform: scale(0.96);
 }
 
 .level-code {
-  grid-row: 1 / 3;
-  font-size: 64px;
+  font-size: clamp(40px, 11vw, 64px);
 }
 
-.level-title {
-  align-self: end;
-  font-size: 24px;
-  line-height: 28px;
-  font-weight: 700;
-}
-
-.level-progress {
-  align-self: start;
+.level-count {
   font-size: 17px;
-  line-height: 24px;
+  line-height: 20px;
   color: var(--mint);
 }
 
-/* The arrow. It turns over when the level opens. */
-.level-button::after {
-  content: "";
-  position: absolute;
-  right: 6px;
-  top: 50%;
-  width: 11px;
-  height: 11px;
-  margin-top: -9px;
-  border: solid var(--pink);
-  border-width: 0 3px 3px 0;
-  transform: rotate(45deg);
-  transition: transform var(--time-content) var(--ease);
+.level-mine {
+  font-size: 15px;
+  line-height: 18px;
+  font-weight: 700;
 }
 
-.level-button[aria-expanded="true"]::after {
-  transform: translateY(6px) rotate(225deg);
+.level-button progress {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  border: 0;
+  appearance: none;
+  background: rgb(255 176 208 / 0.2);
+}
+
+.level-button progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+.level-button progress::-webkit-progress-value {
+  background: var(--pink);
+}
+
+.level-button progress::-moz-progress-bar {
+  background: var(--pink);
+}
+
+.level-button[aria-pressed="true"] {
+  border-color: var(--pink);
+  background: var(--pink);
+  color: var(--green);
+}
+
+.level-button[aria-pressed="true"] :is(.level-code, .level-count) {
+  color: var(--green);
+}
+
+.level-button[aria-pressed="true"] progress {
+  background: rgb(12 70 52 / 0.25);
+}
+
+.level-button[aria-pressed="true"] progress::-webkit-progress-value {
+  background: var(--green);
+}
+
+.level-button[aria-pressed="true"] progress::-moz-progress-bar {
+  background: var(--green);
+}
+
+.level {
+  padding: 24px 0 20px;
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.level-title {
+  margin: 0 0 4px;
+  font-size: 26px;
+  line-height: 32px;
 }
 
 .level-about {
   max-width: 34em;
 }
 
-.level-steps {
-  display: grid;
-  grid-template-rows: 0fr;
-  opacity: 0;
-  transition:
-    grid-template-rows var(--time-content) var(--ease),
-    opacity var(--time-content);
-}
-
-.level-steps[data-open="true"] {
-  grid-template-rows: 1fr;
-  opacity: 1;
+/* The exam page counts its topics as well. */
+.level-progress {
+  font-size: 17px;
+  line-height: 24px;
+  color: var(--mint);
 }
 
 .steps {
@@ -1290,16 +1686,160 @@ li:not(:last-child) > .step::before {
   color: var(--mint);
 }
 
+.exam-sheet {
+  display: inline-flex;
+  align-items: center;
+  margin: 12px 0 20px;
+}
+
+/* Tools of a section, above its topics. */
+.section-tools,
+.sheet-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.section-tools .secondary {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* All endings on one screen. */
+.sheet-title {
+  font-size: clamp(56px, 13vw, 120px);
+}
+
+.sheet-numbers {
+  display: flex;
+}
+
+.sheet-numbers button {
+  min-height: 60px;
+  padding: 0 14px;
+  border: 3px solid var(--pink);
+  background: none;
+  font-size: 18px;
+  font-weight: 700;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control);
+}
+
+.sheet-numbers button + button {
+  border-left: 0;
+}
+
+.sheet-numbers button[aria-pressed="true"] {
+  background: var(--pink);
+  color: var(--green);
+}
+
+.sheet-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+/* The genders stay in sight while the cases are scrolled. */
+.sheet-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 8px 6px 8px 0;
+  vertical-align: bottom;
+  background: var(--green);
+  font-size: 15px;
+  line-height: 18px;
+  color: var(--mint);
+}
+
+.sheet-table tbody {
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+}
+
+.sheet-table tbody th {
+  padding: 12px 0 4px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: var(--mint);
+}
+
+.sheet-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+}
+
+.sheet-table td {
+  height: 74px;
+  padding: 0 6px 0 0;
+  vertical-align: top;
+}
+
+.sheet-form {
+  display: grid;
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.sheet-form strong {
+  font-family: var(--display);
+  font-size: clamp(38px, 10vw, 52px);
+  font-weight: 900;
+  line-height: 1;
+  color: var(--pink);
+}
+
+.sheet-form > span {
+  font-size: clamp(15px, 4vw, 20px);
+  line-height: 24px;
+}
+
+.sheet-form .mark {
+  margin: 0;
+  padding: 0;
+  line-height: inherit;
+  background: none;
+  color: var(--pink);
+}
+
+.sheet-hidden {
+  width: 100%;
+  max-width: 120px;
+  height: 62px;
+  border: 0;
+  background: var(--pink);
+  color: var(--green);
+  font-family: var(--display);
+  font-size: 38px;
+  font-weight: 900;
+  transition: transform var(--time-control) var(--ease);
+}
+
+.sheet-hidden:active {
+  transform: scale(0.94);
+}
+
+.sheet-table .sheet-notes {
+  height: auto;
+  padding: 2px 0 16px;
+  font-size: 17px;
+  line-height: 24px;
+  color: var(--mint);
+}
+
+.sheet-notes p:first-child {
+  color: white;
+}
+
 /* One word in all cases. */
-.compare-link,
 .compare-practice {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-}
-
-.compare-link {
-  margin-bottom: 28px;
 }
 
 .compare-title {
@@ -1464,6 +2004,172 @@ li:not(:last-child) > .step::before {
   .compare-practice {
     justify-self: start;
   }
+}
+
+/* Stories: a conversation that grows downwards. */
+.story-title {
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.story {
+  max-width: 720px;
+}
+
+.story-progress {
+  display: block;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  margin-top: 20px;
+  border: 0;
+  background: rgb(255 176 208 / 0.25);
+}
+
+.story-progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+.story-progress::-webkit-progress-value {
+  background: var(--pink);
+  transition: inline-size var(--time-content) var(--ease);
+}
+
+.story-progress::-moz-progress-bar {
+  background: var(--pink);
+}
+
+.story-lines {
+  display: grid;
+  gap: 18px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.story-line {
+  display: grid;
+  justify-self: start;
+  max-width: min(88%, 32em);
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.story-line[data-by="other"] {
+  padding: 10px 16px 14px;
+  border: 3px solid rgb(255 176 208 / 0.45);
+}
+
+.story-line[data-by="me"] {
+  justify-self: end;
+  padding: 10px 16px 14px;
+  background: var(--pink);
+  color: var(--green);
+}
+
+.story-speaker {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.story-line[data-by="me"] .story-speaker,
+.story-line[data-by="me"] .story-translation {
+  color: inherit;
+}
+
+.story-text {
+  font-size: 22px;
+  line-height: 29px;
+  font-weight: 700;
+}
+
+.story-translation {
+  font-size: 16px;
+  line-height: 22px;
+  color: var(--mint);
+}
+
+.story-go,
+.story-answer > .primary {
+  margin-top: 24px;
+  scroll-margin-bottom: 24px;
+}
+
+.story-answer {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 3px solid var(--pink);
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.story-prompt {
+  color: var(--mint);
+}
+
+.story-mine {
+  margin: 6px 0 16px;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(40px, 11vw, 60px);
+  line-height: 1.12;
+  color: var(--pink);
+}
+
+.story-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  gap: 10px;
+}
+
+.story-options button {
+  min-height: 64px;
+  padding: 0 10px 6px;
+  border: 3px solid var(--pink);
+  background: transparent;
+  color: var(--pink);
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 34px;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.story-options button[aria-pressed="true"] {
+  background: var(--pink);
+  color: var(--green);
+}
+
+.story-options button[data-right="true"] {
+  border-color: white;
+  background: white;
+  color: var(--green);
+}
+
+.story-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.story-form .exam-input {
+  flex: 1 1 200px;
+}
+
+.story-why {
+  margin-top: 16px;
+}
+
+.story-end {
+  margin-top: 36px;
+}
+
+.story-bottom {
+  height: 32px;
 }
 
 /* Today and the roadmap. */
@@ -1655,6 +2361,7 @@ li:not(:last-child) > .step::before {
 }
 
 .mark {
+  position: relative;
   display: inline-block;
   margin: 0 0.03em;
   padding: 0 0.07em 0.06em;
@@ -1762,6 +2469,47 @@ li:not(:last-child) > .step::before {
 }
 
 /* One under another on a phone, side by side on a wide screen. */
+.report {
+  margin: -10px 0 -8px;
+  font-size: 17px;
+  color: var(--mint);
+}
+
+.report > p {
+  min-height: 44px;
+  align-content: center;
+}
+
+.report-dialog {
+  width: min(520px, 100vw - 32px);
+  padding: 24px;
+  border: 3px solid var(--pink);
+  background: var(--green);
+  color: white;
+}
+
+.report-dialog::backdrop {
+  background: rgb(4 28 21 / 0.75);
+}
+
+.report-dialog label {
+  display: grid;
+  gap: 10px;
+  font-size: 19px;
+  line-height: 26px;
+}
+
+.report-dialog textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 3px solid var(--mint);
+  border-radius: 0;
+  background: white;
+  color: var(--green);
+  font: inherit;
+  resize: vertical;
+}
+
 .forms {
   display: grid;
   gap: 4px 20px;
@@ -1885,11 +2633,6 @@ html:has(.rule-dialog[open]) {
 
   .start-exam h2 {
     margin: 0;
-  }
-
-  .level-about,
-  .level-steps {
-    padding-left: 80px;
   }
 
   .step {
@@ -2050,9 +2793,287 @@ main[data-from="left"] > :is(.map, .home) {
 .start-answer:active,
 .exam-session:active,
 .compare button:active,
+.story-options button:active:not(:disabled),
 .primary:active,
+.tile:active:not(:disabled),
 .secondary:active {
   transform: scale(0.96);
+}
+
+/* Accounts: sign-in, the menu in the header, profile, settings. */
+.auth {
+  display: grid;
+  gap: 8px clamp(32px, 8vw, 120px);
+  margin: auto 0;
+  padding: 24px 0;
+}
+
+.form {
+  display: grid;
+  gap: 18px;
+  width: 100%;
+  max-width: 460px;
+}
+
+.form .primary,
+.form .secondary {
+  justify-self: start;
+}
+
+.form > p:empty,
+.form-error:empty {
+  display: none;
+}
+
+.form-error {
+  font-size: 19px;
+  line-height: 26px;
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.form .secondary:disabled {
+  opacity: 0.6;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 19px;
+  line-height: 26px;
+  font-weight: 700;
+}
+
+.field-row {
+  display: flex;
+  border: 3px solid var(--mint);
+  background: white;
+  color: var(--green);
+  transition: border-color var(--time-control);
+}
+
+.field-row:focus-within {
+  border-color: var(--pink);
+}
+
+.field-row:has(input:focus-visible) {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+.field-row:has([aria-invalid="true"]) {
+  border-color: var(--pink);
+}
+
+.field-row input {
+  flex: 1;
+  min-width: 0;
+  min-height: 54px;
+  padding: 4px 14px 6px;
+  border: 0;
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 20px;
+}
+
+.field-show {
+  min-width: 44px;
+  padding: 0 14px;
+  border: 0;
+  background: transparent;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.field-show:focus-visible {
+  outline-color: var(--green);
+  outline-offset: -5px;
+}
+
+.field-hint,
+.field-error {
+  margin-top: 6px;
+  font-size: 17px;
+  line-height: 24px;
+  color: var(--mint);
+}
+
+.field-error {
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.auth-other {
+  font-size: 19px;
+}
+
+.auth-other .quiet {
+  font-size: inherit;
+  font-weight: 700;
+  color: var(--pink);
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  background: var(--pink);
+  color: var(--green);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.account {
+  min-width: 0;
+}
+
+.account .select-button {
+  max-width: min(52vw, 320px);
+}
+
+.account-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.account .chevron {
+  flex: none;
+}
+
+.account .option {
+  width: 100%;
+  border: 0;
+  background: transparent;
+}
+
+.account .option:hover,
+.account .option:focus-visible {
+  background: white;
+  outline: none;
+}
+
+.account-page {
+  display: grid;
+  gap: 44px;
+  padding: 36px 0 48px;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.account-page h2 {
+  margin-bottom: 14px;
+  font-size: 30px;
+  line-height: 36px;
+  color: var(--pink);
+}
+
+.account-page h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.account-page section > p + .form,
+.account-page section > p + .secondary {
+  margin-top: 18px;
+}
+
+.account-page > .quiet {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+}
+
+.profile-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 28px;
+}
+
+.profile-head > div {
+  min-width: 0;
+}
+
+.profile-head .screen-title {
+  overflow-wrap: anywhere;
+  font-size: clamp(52px, 9vw, 104px);
+}
+
+.profile-head .avatar {
+  width: 112px;
+  height: 112px;
+  font-family: var(--display);
+  font-size: 92px;
+  font-weight: 900;
+}
+
+.done-list {
+  max-width: 720px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.done-list a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 60px;
+  border-bottom: 3px solid rgb(255 255 255 / 0.18);
+  font-weight: 700;
+}
+
+.done-line {
+  position: absolute;
+  inset: auto 0 -3px;
+  height: 3px;
+  background: var(--pink);
+  transform-origin: left;
+}
+
+.setting {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 720px;
+  min-height: 76px;
+  padding: 10px 0 12px;
+  border-bottom: 3px solid rgb(255 255 255 / 0.18);
+}
+
+.setting .select-button {
+  margin-right: 0;
+}
+
+.setting .select-list {
+  right: 0;
+}
+
+/* The upper list lies over the lower button. */
+.setting .select:has([aria-expanded="true"]) {
+  z-index: 2;
+}
+
+@media (min-width: 900px) {
+  .auth {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+    align-items: center;
+  }
 }
 
 @media (hover: hover) {
@@ -2067,10 +3088,6 @@ main[data-from="left"] > :is(.map, .home) {
   }
 
   /* The ending lands on its block again, as in practice. */
-  a.topic-item:hover .mark {
-    animation: drop var(--time-content) var(--bounce);
-  }
-
   a.step:hover .step-mark {
     transform: scale(1.25);
   }
@@ -2083,6 +3100,11 @@ main[data-from="left"] > :is(.map, .home) {
     background: rgb(255 176 208 / 0.14);
   }
 
+  .tiles .tile:hover:not(:disabled, [aria-pressed="true"]) {
+    background: rgb(255 176 208 / 0.14);
+  }
+
+  .story-options button:hover:not(:disabled),
   .compare :is(.compare-words, .compare-topics) button:not([aria-pressed="true"]):hover {
     border-color: var(--pink);
     background: rgb(255 176 208 / 0.14);
@@ -2163,12 +3185,6 @@ main[data-from="left"] > :is(.map, .home) {
   }
 }
 
-@keyframes drop {
-  from {
-    transform: translateY(-14px) scale(1.12);
-  }
-}
-
 @keyframes fade {
   from {
     opacity: 0;
@@ -2196,7 +3212,7 @@ main[data-from="left"] > :is(.map, .home) {
 }
 
 /* Things still change, but nothing moves. The placeholder keeps its delay, so it does not flash. */
-@media (prefers-reduced-motion: reduce) {
+html[data-motion="off"] {
   *:not(.skeleton),
   *::after {
     animation: none !important;
@@ -2206,6 +3222,7 @@ main[data-from="left"] > :is(.map, .home) {
   .ending:active:not(:disabled),
   .ending:hover:not(:disabled),
   .primary:active,
+  .tile:active,
   .secondary:active,
   .start-answer:active,
   .exam-session:active,

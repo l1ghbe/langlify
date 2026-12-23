@@ -386,6 +386,110 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-acc-011",
+      "kind": "order",
+      "accepted": [
+        "Jutro kupię nową książkę.",
+        "Kupię jutro nową książkę.",
+        "Kupię nową książkę jutro.",
+        "Nową książkę kupię jutro.",
+        "Jutro nową książkę kupię."
+      ],
+      "extra": [
+        "nowa",
+        "książka"
+      ],
+      "translation": {
+        "ru": "Завтра я куплю новую книгу.",
+        "en": "I will buy a new book tomorrow."
+      },
+      "reason": {
+        "ru": "Kupię что? Меняется и предмет, и слово о нём: nową książkę.",
+        "en": "After kupię both words change: nową książkę."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-acc-012",
+      "kind": "order",
+      "accepted": [
+        "Czy widzisz tego psa?",
+        "Czy tego psa widzisz?"
+      ],
+      "extra": [
+        "ten",
+        "pies"
+      ],
+      "translation": {
+        "ru": "Ты видишь эту собаку?",
+        "en": "Can you see this dog?"
+      },
+      "reason": {
+        "ru": "Собака живая, а слово pies мужского рода, поэтому tego psa.",
+        "en": "A dog is alive and pies is masculine, so it is tego psa."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-acc-013",
+      "kind": "correct",
+      "accepted": [
+        "Mam nowego kolegę."
+      ],
+      "wrong": "Mam nowego kolega.",
+      "translation": {
+        "ru": "У меня новый приятель.",
+        "en": "I have a new friend."
+      },
+      "reason": {
+        "ru": "После mam слово kolega меняется: kolegę. По-русски тут «у меня есть», поэтому легко забыть.",
+        "en": "After mam the word kolega changes: kolegę."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-acc-014",
+      "kind": "translate",
+      "accepted": [
+        "Czekam na siostrę i brata.",
+        "Czekam na siostrę i na brata.",
+        "Ja czekam na siostrę i brata.",
+        "Ja czekam na siostrę i na brata.",
+        "Czekam na brata i siostrę.",
+        "Czekam na brata i na siostrę."
+      ],
+      "hint": "czekać na, siostra, brat",
+      "translation": {
+        "ru": "Я жду сестру и брата.",
+        "en": "I am waiting for my sister and brother."
+      },
+      "reason": {
+        "ru": "Czekam всегда с na, а после него: siostrę, brata.",
+        "en": "Czekam always takes na, and after it: siostrę, brata."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

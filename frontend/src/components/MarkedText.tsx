@@ -1,17 +1,55 @@
+import { useEffect, useRef } from "react";
+import { spin } from "../motion";
 import { useTargetLanguage } from "../targetLanguage";
 
+/** The brackets split a text into: plain, marked, plain, marked, plain. */
+const partsOf = (text: string) => text.split(/\[([^\]]*)\]/);
+
+export const marksOf = (text: string) => partsOf(text).filter((part, index) => index % 2 && part);
+
+/** A mark that turns through other endings when it is first seen and under the pointer. */
+function ReelMark({ text, reel }: { text: string; reel: string[] }) {
+  const mark = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    const element = mark.current;
+    if (!element) return;
+    const again = () => spin(element, reel);
+    const link = element.closest("a");
+    link?.addEventListener("pointerenter", again);
+    if (typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry?.isIntersecting) return;
+      observer.disconnect();
+      // Marks that are seen together stop one after another, from left to right.
+      spin(element, reel, 150 + entry.boundingClientRect.left / 6 + entry.boundingClientRect.top / 8);
+    });
+    observer.observe(element);
+    return () => {
+      observer.disconnect();
+      link?.removeEventListener("pointerenter", again);
+    };
+  }, [reel, text]);
+  return (
+    <span ref={mark} className="mark">
+      {text}
+    </span>
+  );
+}
+
 /** A text with the part that changes on a solid block: "Piję kaw[ę]." An empty mark means that nothing is added. */
-export function MarkedText({ text }: { text: string }) {
+export function MarkedText({ text, reel }: { text: string; reel?: string[] }) {
   const language = useTargetLanguage();
-  // The brackets split the text into: plain, marked, plain, marked, plain.
-  const parts = text.split(/\[([^\]]*)\]/);
   return (
     <span lang={language}>
-      {parts.map((part, index) =>
+      {partsOf(text).map((part, index) =>
         index % 2 && part ? (
-          <span key={index} className="mark">
-            {part}
-          </span>
+          reel ? (
+            <ReelMark key={index} text={part} reel={reel} />
+          ) : (
+            <span key={index} className="mark">
+              {part}
+            </span>
+          )
         ) : (
           part
         ),

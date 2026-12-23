@@ -387,6 +387,110 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-011",
+      "kind": "order",
+      "accepted": [
+        "Dziękuję pani za pomoc.",
+        "Za pomoc dziękuję pani.",
+        "Pani dziękuję za pomoc.",
+        "Dziękuję za pomoc pani."
+      ],
+      "extra": [
+        "panią"
+      ],
+      "translation": {
+        "ru": "Спасибо вам за помощь. (женщине)",
+        "en": "Thank you for your help. (to a woman)"
+      },
+      "reason": {
+        "ru": "Dziękuję кому? Pani. Форма panią нужна для «вижу вас».",
+        "en": "Dziękuję takes pani. Panią is for “I see you”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-012",
+      "kind": "order",
+      "accepted": [
+        "Kupię mamie kwiaty.",
+        "Mamie kupię kwiaty.",
+        "Kupię kwiaty mamie.",
+        "Kwiaty kupię mamie.",
+        "Mamie kwiaty kupię."
+      ],
+      "extra": [
+        "mama",
+        "mamę"
+      ],
+      "translation": {
+        "ru": "Я куплю маме цветы.",
+        "en": "I will buy flowers for my mum."
+      },
+      "reason": {
+        "ru": "Куплю кому? Mamie. Предлог не нужен.",
+        "en": "For whom? Mamie, without a preposition."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-013",
+      "kind": "correct",
+      "accepted": [
+        "Pomagam mojej siostrze."
+      ],
+      "wrong": "Pomagam mojej siostrą.",
+      "translation": {
+        "ru": "Я помогаю моей сестре.",
+        "en": "I help my sister."
+      },
+      "reason": {
+        "ru": "Помогаю кому? Siostrze.",
+        "en": "Pomagam asks “to whom?”: siostrze."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-014",
+      "kind": "translate",
+      "accepted": [
+        "Pomagam tacie.",
+        "Ja pomagam tacie.",
+        "Pomagam ojcu.",
+        "Ja pomagam ojcu.",
+        "Tacie pomagam."
+      ],
+      "hint": "pomagać, tata",
+      "translation": {
+        "ru": "Я помогаю папе.",
+        "en": "I help my dad."
+      },
+      "reason": {
+        "ru": "Tata кончается на -a, поэтому меняется как mama, и ещё t становится ci: tacie.",
+        "en": "Tata ends in -a, so it changes like mama, and t becomes ci: tacie."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

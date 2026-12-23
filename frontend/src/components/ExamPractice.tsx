@@ -9,6 +9,7 @@ import { Prompt } from "./ExamPrompt";
 import { ExamQuestions } from "./ExamQuestions";
 import { Recording, TaskText } from "./ExamTexts";
 import { HomeSkeleton } from "./Skeleton";
+import { Title } from "./Title";
 
 const LISTENING = "listening";
 
@@ -118,9 +119,7 @@ export function ExamPractice({ exam, part, taskId }: Props) {
       <Link className="exam-back" href={opened ? path : codePath(exam.code)}>
         ← {opened ? title : exam.title}
       </Link>
-      <h1 id="screen-title" className="screen-title">
-        {opened ? opened.title : title}
-      </h1>
+      <Title id="screen-title" className="screen-title" text={opened ? opened.title : title} />
       {task ? (
         <Task
           key={task.id}

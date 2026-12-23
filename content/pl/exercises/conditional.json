@@ -397,6 +397,108 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-con-011",
+      "kind": "order",
+      "accepted": [
+        "Chciałabym zamówić zupę.",
+        "Zupę chciałabym zamówić.",
+        "Chciałabym zupę zamówić."
+      ],
+      "extra": [
+        "chciałbym",
+        "zupa"
+      ],
+      "translation": {
+        "ru": "Я бы хотела заказать суп.",
+        "en": "I would like to order soup. (a woman speaks)"
+      },
+      "reason": {
+        "ru": "Говорит женщина: chciałabym. Мужчина сказал бы chciałbym.",
+        "en": "A woman says chciałabym, a man chciałbym."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-con-012",
+      "kind": "order",
+      "accepted": [
+        "Czy mógłbyś mi pomóc?",
+        "Mógłbyś mi pomóc?",
+        "Czy mógłbyś pomóc mi?"
+      ],
+      "extra": [
+        "mogłabyś",
+        "mnie"
+      ],
+      "translation": {
+        "ru": "Ты мог бы мне помочь?",
+        "en": "Could you help me? (to a man)"
+      },
+      "reason": {
+        "ru": "Мужчине: mógłbyś. Помочь кому? Mi.",
+        "en": "To a man: mógłbyś. To help “to me”: mi."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-con-013",
+      "kind": "correct",
+      "accepted": [
+        "Anna chciałaby mieszkać w Gdańsku."
+      ],
+      "wrong": "Anna chciałbym mieszkać w Gdańsku.",
+      "translation": {
+        "ru": "Анна хотела бы жить в Гданьске.",
+        "en": "Anna would like to live in Gdańsk."
+      },
+      "reason": {
+        "ru": "Анна, она: chciałaby. Chciałbym говорит мужчина о себе.",
+        "en": "Anna is “she”: chciałaby."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-con-014",
+      "kind": "translate",
+      "accepted": [
+        "Chcielibyśmy zamówić kawę.",
+        "Chciałybyśmy zamówić kawę.",
+        "My chcielibyśmy zamówić kawę.",
+        "My chciałybyśmy zamówić kawę.",
+        "Chcielibyśmy zamówić kawy."
+      ],
+      "hint": "chcieć, zamówić, kawa",
+      "translation": {
+        "ru": "Мы хотели бы заказать кофе.",
+        "en": "We would like to order coffee."
+      },
+      "reason": {
+        "ru": "Мы бы хотели: chcielibyśmy, а если все женщины, chciałybyśmy.",
+        "en": "We would like: chcielibyśmy, or chciałybyśmy if all are women."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

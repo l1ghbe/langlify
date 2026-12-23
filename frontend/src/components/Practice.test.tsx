@@ -5,6 +5,7 @@ import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { api, type Exercise, type Rule } from "../api/client";
 import { createTranslator, I18nContext, type Language } from "../i18n";
 import { buildQueue, Practice } from "./Practice";
+import { RulePage } from "./RulePage";
 
 const rule: Rule = {
   kind: "rule",
@@ -46,6 +47,9 @@ const exercise = (id: string, state: Exercise["state"]): Exercise => ({
   before: "Poproszę kaw",
   after: ".",
   options: ["a", "ę"],
+  tiles: [],
+  wrong: null,
+  hint: null,
   translation: "Кофе, пожалуйста.",
 });
 
@@ -82,7 +86,6 @@ test("explains a mistake, repeats it, and finishes after the right answer", asyn
     .mockResolvedValue(skill(exercise("1", "waiting")));
   mockAnswers();
   renderPractice();
-  await press("К фразам");
 
   await press("a");
   expect(await screen.findByText("Ты её просишь.")).toBeTruthy();
@@ -105,7 +108,6 @@ test("a mistake waits for the other phrases, and repeats until it is right", asy
   vi.spyOn(api, "skill").mockResolvedValue(skill(exercise("1", "new"), exercise("2", "new")));
   const answer = mockAnswers();
   renderPractice();
-  await press("К фразам");
 
   for (const [ending, button] of [
     ["a", "Дальше"],
@@ -138,7 +140,6 @@ test("changing the language keeps the answered phrase on the screen", async () =
     </I18nContext>
   );
   const { rerender } = render(inLanguage("ru"));
-  await press("К фразам");
   await press("a");
   await screen.findByText("Не то окончание");
 
@@ -148,17 +149,11 @@ test("changing the language keeps the answered phrase on the screen", async () =
   expect(screen.getByRole("heading", { level: 1 }).textContent).toContain("kawę");
 });
 
-test("the first visit starts with the rule, the next ones with a phrase", async () => {
-  vi.spyOn(api, "skill").mockResolvedValue(skill(exercise("1", "new")));
+test("a finished topic is repeated from the start", async () => {
+  vi.spyOn(api, "skill").mockResolvedValue(skill(exercise("1", "done"), exercise("2", "waiting")));
   renderPractice();
-  expect((await screen.findByRole("heading", { level: 1 })).textContent).toContain("biernik");
-  expect(screen.getByRole("row", { name: /Предметы/ }).textContent).toContain("dom dom");
-  expect(screen.queryByRole("button", { name: "ę" })).toBeNull();
-  cleanup();
-
-  vi.spyOn(api, "skill").mockResolvedValue(skill(exercise("1", "done"), exercise("2", "new")));
-  renderPractice();
-  expect(await screen.findByRole("button", { name: "ę" })).toBeTruthy();
+  expect(await screen.findByText("Осталось 2 фразы")).toBeTruthy();
+  expect(screen.getByRole("button", { name: "ę" })).toBeTruthy();
 });
 
 test("the rule opens only after an answer and does not lose the phrase", async () => {
@@ -258,9 +253,16 @@ test("a word topic starts with its words and asks for a word", async () => {
   vi.spyOn(api, "skill").mockResolvedValue(
     skill({ ...exercise("1", "new"), kind: "word", page: "words", before: "Poproszę ", options: ["kawę", "wodę"] }),
   );
-  renderPractice();
+  render(
+    <QueryClientProvider client={new QueryClient()}>
+      <RulePage skillCode="x" />
+    </QueryClientProvider>,
+  );
   expect(await screen.findByText("женский род")).toBeTruthy();
-  await press("К фразам");
+  cleanup();
+
+  renderPractice();
+  expect(await screen.findByRole("button", { name: "wodę" })).toBeTruthy();
   expect(screen.getByText("Выбери слово")).toBeTruthy();
   expect(screen.getByRole("button", { name: "wodę" })).toBeTruthy();
   expect(screen.getByRole("button", { name: "Слова", hidden: true })).toBeTruthy();
@@ -292,4 +294,45 @@ test("a word that comes back is typed, and the options are one press away", asyn
   // Both were wrong. This time each has to be remembered.
   await press("Показать варианты");
   expect(screen.getByRole("button", { name: "kawę" })).toBeTruthy();
+});
+
+test("a sentence is put together, corrected and translated", async () => {
+  vi.spyOn(api, "skill").mockResolvedValue(
+    skill(
+      { ...exercise("1", "due"), kind: "order", tiles: ["kawa", "piję", "kawę"] },
+      { ...exercise("2", "due"), kind: "correct", wrong: "Piję kawa." },
+      { ...exercise("3", "due"), kind: "translate", hint: "pić, kawa" },
+    ),
+  );
+  const answer = vi.spyOn(api, "answer").mockImplementation(async (_id, text) => ({
+    verdict: /piję kawę/i.test(text) ? "correct" : "wrong",
+    accepted: "Piję kawę.",
+    solution: "Piję kawę.",
+    reason: "Пью что?",
+    returns_in_days: null,
+  }));
+  renderPractice();
+  await screen.findByText(/Собери фразу/);
+  await press("kawa");
+  await press("piję");
+  expect((screen.getByRole("button", { name: "kawa" }) as HTMLButtonElement).disabled).toBe(true);
+  await press("Убрать: kawa");
+  await press("kawę");
+  await press("Проверить");
+  expect(await screen.findByText("Piję kawę.")).toBeTruthy();
+  expect(answer).toHaveBeenLastCalledWith("1", "piję kawę");
+  await press("Дальше");
+
+  await press("kawa.");
+  await userEvent.type(screen.getByLabelText(/^Верная форма вместо/), "kawą{Enter}");
+  expect(await screen.findByText("Правильно вот так")).toBeTruthy();
+  expect(screen.getByText("Piję kawą")).toBeTruthy();
+  await press("Дальше");
+
+  expect(screen.getByText("pić, kawa")).toBeTruthy();
+  await userEvent.type(screen.getByLabelText("Перевод"), "Piję kawę{Enter}");
+  expect(answer).toHaveBeenLastCalledWith("3", "Piję kawę");
+  await press("Дальше");
+  // The mistake is back.
+  expect(screen.getByText(/в неправильной форме/)).toBeTruthy();
 });

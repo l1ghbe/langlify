@@ -400,6 +400,115 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-011",
+      "kind": "order",
+      "accepted": [
+        "Codziennie piszę do mamy.",
+        "Piszę codziennie do mamy.",
+        "Piszę do mamy codziennie.",
+        "Codziennie do mamy piszę.",
+        "Do mamy piszę codziennie."
+      ],
+      "extra": [
+        "napiszę"
+      ],
+      "translation": {
+        "ru": "Я каждый день пишу маме.",
+        "en": "I write to my mum every day."
+      },
+      "reason": {
+        "ru": "Каждый день, снова и снова: piszę. Napiszę значит «напишу один раз».",
+        "en": "Every day, again and again: piszę. Napiszę is once, in the future."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-012",
+      "kind": "order",
+      "accepted": [
+        "Wczoraj przeczytałam całą książkę.",
+        "Przeczytałam wczoraj całą książkę.",
+        "Całą książkę przeczytałam wczoraj.",
+        "Wczoraj całą książkę przeczytałam.",
+        "Przeczytałam całą książkę wczoraj."
+      ],
+      "extra": [
+        "czytałam"
+      ],
+      "translation": {
+        "ru": "Вчера я прочитала всю книгу.",
+        "en": "I read the whole book yesterday. (a woman speaks)"
+      },
+      "reason": {
+        "ru": "Всю, до конца: przeczytałam. Czytałam значит только «читала».",
+        "en": "The whole book, to the end: przeczytałam."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-013",
+      "kind": "correct",
+      "accepted": [
+        "Zawsze kupowałem tu chleb.",
+        "Zawsze kupowałam tu chleb.",
+        "Zawsze kupuję tu chleb."
+      ],
+      "wrong": "Zawsze kupiłem tu chleb.",
+      "translation": {
+        "ru": "Я всегда покупал тут хлеб.",
+        "en": "I always used to buy bread here."
+      },
+      "reason": {
+        "ru": "Всегда, много раз: kupowałem.",
+        "en": "Always means many times: kupowałem."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-asp-014",
+      "kind": "translate",
+      "accepted": [
+        "Już to zrobiliśmy.",
+        "Już to zrobiłyśmy.",
+        "My już to zrobiliśmy.",
+        "My już to zrobiłyśmy.",
+        "Zrobiliśmy to już.",
+        "My to już zrobiliśmy.",
+        "To już zrobiliśmy.",
+        "Zrobiłyśmy to już."
+      ],
+      "hint": "już, to, zrobić",
+      "translation": {
+        "ru": "Мы уже это сделали.",
+        "en": "We have already done it."
+      },
+      "reason": {
+        "ru": "Уже, и всё готово: zrobiliśmy. Без z- было бы «делали».",
+        "en": "Already done: zrobiliśmy, with z-."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

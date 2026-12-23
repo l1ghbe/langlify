@@ -1,10 +1,11 @@
 """What the API receives and returns."""
 
+import datetime as dt
 from collections.abc import Mapping
 from datetime import date, datetime
-from typing import Annotated, Literal, Self
+from typing import Annotated, Literal, Self, cast
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, StringConstraints
 
 from app.content import (
     BaseLanguage,
@@ -18,11 +19,54 @@ from app.content import (
     RuleExample,
     RulePage,
     RulePoint,
+    Sheet,
+    StoryAnswer,
+    StoryLine,
     WordPage,
 )
+from app.db.models import User
 from app.domain.answers import Verdict
 from app.services.mock_exam import PartState, TestProgress
 from app.services.practice import PageKind, State
+from app.services.stories import ReadStory
+
+
+class AppOut(BaseModel):
+    product_name: str
+
+
+Name = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=60)]
+# Whether the address exists only a letter can tell, so just the shape is checked.
+Email = Annotated[
+    str,
+    StringConstraints(
+        strip_whitespace=True, to_lower=True, max_length=254, pattern=r"^[^@\s]+@[^@\s]+\.[^@\s]+$"
+    ),
+]
+# Length helps more than rules about signs. The upper limit keeps hashing cheap.
+NewPassword = Annotated[str, Field(min_length=8, max_length=128)]
+OldPassword = Annotated[str, Field(max_length=128)]
+
+
+class SignUpIn(BaseModel):
+    name: Name
+    email: Email
+    password: NewPassword
+    base_language: BaseLanguage
+
+
+class SignInIn(BaseModel):
+    email: Email
+    password: OldPassword
+
+
+class PasswordIn(BaseModel):
+    current: OldPassword
+    new: NewPassword
+
+
+class DeleteIn(BaseModel):
+    password: OldPassword
 
 
 class MeOut(BaseModel):
@@ -33,9 +77,27 @@ class MeOut(BaseModel):
     level: str | None
     exam: str | None
     exam_date: date | None
+    name: str
+    email: str | None
+    created_at: datetime
+
+    @classmethod
+    def of(cls, user: User, product_name: str) -> Self:
+        return cls(
+            product_name=product_name,
+            base_language=cast(BaseLanguage, user.base_language),
+            ui_language=cast(BaseLanguage, user.ui_language or user.base_language),
+            level=user.level,
+            exam=user.exam,
+            exam_date=user.exam_date,
+            name=user.display_name,
+            email=user.email,
+            created_at=user.created_at,
+        )
 
 
 class MeUpdate(BaseModel):
+    name: Name | None = None
     base_language: BaseLanguage | None = None
     ui_language: BaseLanguage | None = None
     level: str | None = None
@@ -51,10 +113,17 @@ class ExerciseOut(BaseModel):
     id: str
     skill: str
     topic: str
-    kind: Literal["ending", "word"]
-    before: str
-    after: str
-    options: list[str]
+    kind: Literal["ending", "word", "order", "correct", "translate"]
+    # ending, word: the phrase around the gap, and what to choose from.
+    before: str = ""
+    after: str = ""
+    options: list[str] = []
+    # order: the words, mixed.
+    tiles: list[str] = []
+    # correct: the sentence with one wrong word.
+    wrong: str | None = None
+    # translate: the words to use.
+    hint: str | None = None
     translation: str
     state: State
     # What its topic has to read: a rule or a list of words.
@@ -106,6 +175,7 @@ class SectionOut(BaseModel):
     title: str
     about: str
     has_comparison: bool
+    has_sheet: bool
     topics: list[TopicOut]
 
 
@@ -127,17 +197,52 @@ class ComparedWordOut(BaseModel):
     forms: list[ComparedFormOut]
 
 
+class SheetRowOut(BaseModel):
+    code: str
+    signals: str
+    singular: list[str]
+    plural: list[str]
+    tip: str
+
+
+class SheetOut(BaseModel):
+    title: str
+    about: str
+    columns: list[str]
+    rows: list[SheetRowOut]
+
+    @classmethod
+    def of(cls, sheet: Sheet, language: BaseLanguage) -> Self:
+        return cls(
+            title=sheet.title.in_language(language),
+            about=sheet.about.in_language(language),
+            columns=[column.in_language(language) for column in sheet.columns],
+            rows=[
+                SheetRowOut(
+                    code=row.topic,
+                    signals=row.signals,
+                    singular=row.singular,
+                    plural=row.plural,
+                    tip=row.tip.in_language(language),
+                )
+                for row in sheet.rows
+            ],
+        )
+
+
 class ComparisonOut(BaseModel):
     title: str
     about: str
     topics: list[ComparedTopicOut]
     words: list[ComparedWordOut]
+    sheet: SheetOut | None
 
     @classmethod
     def of(cls, item: Comparison, language: BaseLanguage) -> Self:
         return cls(
             title=item.title.in_language(language),
             about=item.about.in_language(language),
+            sheet=SheetOut.of(item.sheet, language) if item.sheet else None,
             topics=[
                 ComparedTopicOut(code=cue.topic, cue=cue.text.in_language(language))
                 for cue in item.cues
@@ -176,13 +281,102 @@ class ExamOut(BaseModel):
     has_test: bool
 
 
+class StoryCardOut(BaseModel):
+    code: str
+    level: str
+    title: str
+    about: str
+    step: int
+    total: int
+    is_completed: bool
+
+    @classmethod
+    def of(cls, item: ReadStory, language: BaseLanguage) -> Self:
+        return cls(
+            code=item.story.story,
+            level=item.story.level,
+            title=item.story.title.in_language(language),
+            about=item.story.about.in_language(language),
+            step=item.step,
+            total=len(item.story.steps),
+            is_completed=item.is_completed,
+        )
+
+
+class StoryStepOut(BaseModel):
+    kind: Literal["line", "answer"]
+    speaker: str | None = None
+    # None: the user has not answered yet.
+    text: str | None
+    translation: str
+    # Only for an answer.
+    prompt: str | None = None
+    before: str = ""
+    after: str = ""
+    options: list[str] = []
+
+    @classmethod
+    def of(cls, step: StoryLine | StoryAnswer, is_behind: bool, language: BaseLanguage) -> Self:
+        translation = step.translation.in_language(language)
+        if isinstance(step, StoryLine):
+            return cls(
+                kind=step.kind, speaker=step.speaker, text=step.text, translation=translation
+            )
+        return cls(
+            kind=step.kind,
+            text=step.text if is_behind else None,
+            translation=translation,
+            prompt=step.prompt.in_language(language),
+            before=step.before,
+            after=step.after,
+            options=step.options,
+        )
+
+
+class StoryOut(StoryCardOut):
+    steps: list[StoryStepOut]
+
+    @classmethod
+    def of(cls, item: ReadStory, language: BaseLanguage) -> Self:
+        card = StoryCardOut.of(item, language)
+        return cls(
+            **card.model_dump(),
+            steps=[
+                StoryStepOut.of(step, number < item.step, language)
+                for number, step in enumerate(item.story.steps)
+            ],
+        )
+
+
+class StoryAnswerIn(BaseModel):
+    answer: str = Field(max_length=200)
+
+
+class StoryAnswerOut(BaseModel):
+    verdict: Verdict
+    # The whole phrase as it should be.
+    text: str
+    why: str
+
+
+class StoryStepIn(BaseModel):
+    step: int = Field(ge=0)
+
+
+class DayOut(BaseModel):
+    date: dt.date
+    answers: int
+
+
 class HomeOut(BaseModel):
     language: str
+    letters: str
     due: int
     next_topic: NextTopicOut | None
     levels: list[LevelOut]
     exams: list[ExamOut]
     sections: list[SectionOut]
+    stories: list[StoryCardOut]
 
 
 class SkillOut(BaseModel):
@@ -331,6 +525,11 @@ class WordListOut(BaseModel):
 
 class AttemptIn(BaseModel):
     answer: str = Field(min_length=1, max_length=200)
+
+
+class ReportIn(BaseModel):
+    exercise_id: str = Field(max_length=100)
+    comment: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=500)]
 
 
 class AttemptOut(BaseModel):

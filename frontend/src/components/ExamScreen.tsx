@@ -12,13 +12,14 @@ import {
 } from "../api/client";
 import { daysLeft, formatDates } from "../dates";
 import { useI18n } from "../i18n";
-import { testPath, topicsOf } from "../map";
+import { sheetPath, testPath, topicsOf } from "../map";
 import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { Notice } from "./Notice";
 import { isDone } from "./Progress";
 import { HomeSkeleton } from "./Skeleton";
 import { MissingStep, Step } from "./Step";
+import { Title } from "./Title";
 
 interface DateProps {
   sessions: ExamPage["sessions"];
@@ -174,9 +175,7 @@ export function ExamScreen({ exam, home, me, onGoal }: Props) {
 
   return (
     <article className="map exam" aria-labelledby="screen-title">
-      <h1 id="screen-title" className="screen-title">
-        {page.title}
-      </h1>
+      <Title id="screen-title" className="screen-title" text={page.title} />
       <p className="screen-about">{page.about}</p>
 
       <ExamDate
@@ -236,6 +235,11 @@ export function ExamScreen({ exam, home, me, onGoal }: Props) {
       <section>
         <h2>{t("examKnow")}</h2>
         <p>{t("examKnowAbout")}</p>
+        {home.sections.filter((section) => section.has_sheet).map((section) => (
+          <Link key={section.code} className="secondary exam-sheet" href={sheetPath(section)}>
+            {t("sheet")}: {section.title}
+          </Link>
+        ))}
         {page.groups.map((group) => (
           <Group key={group.title} group={group} topics={topics} levels={levels} />
         ))}

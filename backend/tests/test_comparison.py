@@ -19,3 +19,13 @@ def test_one_word_goes_through_every_case(client: TestClient) -> None:
 def test_a_section_may_have_nothing_to_compare(client: TestClient) -> None:
     assert client.get("/api/sections/pl.verbs/comparison").status_code == 404
     assert client.get("/api/sections/nope/comparison").status_code == 404
+
+
+def test_all_endings_are_on_one_sheet(client: TestClient) -> None:
+    cases, *others = client.get("/api/home").json()["sections"]
+    assert cases["has_sheet"]
+    assert not any(section["has_sheet"] for section in others)
+
+    sheet = client.get("/api/sections/pl.cases/comparison").json()["sheet"]
+    assert [row["code"] for row in sheet["rows"]] == [topic["code"] for topic in cases["topics"]]
+    assert sheet["rows"][3]["singular"] == ["kaw[ę]", "student[a]", "sklep[]", "okn[o]"]
