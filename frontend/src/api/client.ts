@@ -39,19 +39,21 @@ export interface Exercise {
   skill: string;
   topic: string;
   /** What is chosen, the ending of a word or the word itself, or what is done with a sentence. */
-  kind: "ending" | "word" | "sound" | "order" | "correct" | "translate";
+  kind: "ending" | "word" | "sound" | "reply" | "order" | "correct" | "translate" | "listen";
   before: string;
   after: string;
   options: string[];
-  /** sound: what is read aloud before the answer. */
+  /** sound, reply: what is read aloud before the answer. */
   say: string | null;
-  /** order: the words, mixed. */
+  /** order, listen: the words, mixed. */
   tiles: string[];
   /** correct: the sentence with one wrong word. */
   wrong: string | null;
   /** translate: the words to use. */
   hint: string | null;
   translation: string;
+  /** The translation would answer the question, so it opens only on request. */
+  is_translation_hidden: boolean;
   state: "new" | "due" | "again" | "waiting" | "done";
   /** What its topic has to read. */
   page: "rule" | "words" | "letters";

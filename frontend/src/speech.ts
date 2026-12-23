@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import type { ExamLine } from "./api/client";
 
 /** Only voices of the device: a voice from the network would send the text away. */
 const localVoices = (language: string) =>
@@ -14,12 +13,19 @@ export function warmUpVoices() {
   if ("speechSynthesis" in window) speechSynthesis.getVoices();
 }
 
+interface SpokenLine {
+  speaker: string | null;
+  text: string;
+  /** Set when the text itself is a secret until the answer. */
+  src?: string | undefined;
+}
+
 const recordingOf = (language: string, text: string) =>
   `/api/speech/${language}?text=${encodeURIComponent(text)}`;
 
 /** Reads the lines aloud: a recording, or a voice of the device if there is none.
  * `hasVoice` becomes false when there is neither. */
-export function useSpeech(language: string, lines: Pick<ExamLine, "speaker" | "text">[]) {
+export function useSpeech(language: string, lines: SpokenLine[]) {
   const [hasVoice, setHasVoice] = useState(Boolean(language));
   const [isPlaying, setIsPlaying] = useState(false);
   // What is being played now. Events of a reading that was stopped must not end the next one.
@@ -49,7 +55,7 @@ export function useSpeech(language: string, lines: Pick<ExamLine, "speaker" | "t
       const line = lines[index];
       if (!line) return stop();
       const next = () => say(index + 1);
-      const audio = new Audio(recordingOf(language, line.text));
+      const audio = new Audio(line.src ?? recordingOf(language, line.text));
       current.audio = audio;
       audio.playbackRate = rate;
       audio.onended = next;
@@ -57,7 +63,7 @@ export function useSpeech(language: string, lines: Pick<ExamLine, "speaker" | "t
       const useDevice = () => {
         if (hasFailed || reading.current !== current) return;
         hasFailed = true;
-        const voices = localVoices(language);
+        const voices = line.text ? localVoices(language) : [];
         if (!voices.length) {
           stop();
           setHasVoice(false);

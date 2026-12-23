@@ -54,10 +54,11 @@ class ChoiceExercise(StrictModel):
     """Choose what is missing: an ending ("Poproszę kaw" + "ę") or a word ("Poproszę " + "kawę").
 
     sound: choose how something is written or read, for the first steps ("" + "rz" + "eka").
+    reply: somebody says `say`, and the options are whole answers to it.
     """
 
     id: str
-    kind: Literal["ending", "word", "sound"]
+    kind: Literal["ending", "word", "sound", "reply"]
     before: str
     after: str
     options: list[str] = Field(min_length=2)
@@ -70,8 +71,8 @@ class ChoiceExercise(StrictModel):
     translation: LocalizedText
     reason: LocalizedText
     mistakes: dict[str, LocalizedText] = {}
-    # sound: what can be heard before the answer. The question has to make sense without it,
-    # because not every device has a voice.
+    # sound: what can be heard before the answer. The question has to make sense without it.
+    # reply: what the other person says. It can be read as well.
     say: str | None = None
     checks: list[Check] = []
     human_reviewed: bool = False
@@ -85,8 +86,10 @@ class ChoiceExercise(StrictModel):
             raise ValueError(f"{self.id}: an accepted ending is missing from the options")
         if set(self.mistakes) != set(self.options) - set(self.accepted):
             raise ValueError(f"{self.id}: every wrong option needs its own explanation")
-        if self.say and self.kind != "sound":
-            raise ValueError(f"{self.id}: only a question about a sound is read aloud first")
+        if self.say and self.kind not in ("sound", "reply"):
+            raise ValueError(f"{self.id}: only a sound or a reply starts with something to hear")
+        if self.kind == "reply" and (not self.say or self.before or self.after):
+            raise ValueError(f"{self.id}: a reply needs what was said, and nothing around it")
         return self
 
     @property
@@ -97,14 +100,15 @@ class ChoiceExercise(StrictModel):
 class SentenceExercise(StrictModel):
     """The whole sentence is the answer. Harder than a choice, so these come last in a topic.
 
-    order: put the words together; correct: find the wrong word and replace it; translate.
+    order: put the words together; correct: find the wrong word and replace it; translate;
+    listen: hear the sentence and put it together.
     """
 
     id: str
-    kind: Literal["order", "correct", "translate"]
+    kind: Literal["order", "correct", "translate", "listen"]
     # The first one is shown. The others are different orders or words that are right as well.
     accepted: list[str] = Field(min_length=1)
-    # order: words that do not belong to the sentence.
+    # order, listen: words that do not belong to the sentence.
     extra: list[str] = []
     # correct: the sentence with one wrong word.
     wrong: str | None = None
@@ -127,7 +131,9 @@ class SentenceExercise(StrictModel):
             pairs = zip(self.wrong.split(), self.accepted[0].split(), strict=True)
             if sum(shown != right for shown, right in pairs) != 1:
                 raise ValueError(f"{self.id}: exactly one word has to be wrong")
-        if self.kind == "order":
+        if self.kind == "listen" and len(self.accepted) != 1:
+            raise ValueError(f"{self.id}: only one sentence can be heard")
+        if self.has_tiles:
             tiles = [word.lower() for word in self.tiles]
             for sentence in self.accepted:
                 if not {word.lower() for word in words_of(sentence)} <= set(tiles):
@@ -139,7 +145,7 @@ class SentenceExercise(StrictModel):
     def check(self, answer: str) -> Verdict:
         verdict = check_sentence(answer, self.accepted)
         # A tile is picked, not typed: "kawa" there is another form, not a forgotten mark.
-        if self.kind == "order" and verdict is Verdict.MISSING_MARKS:
+        if self.has_tiles and verdict is Verdict.MISSING_MARKS:
             return Verdict.WRONG
         if self.kind == "correct" and verdict is Verdict.WRONG:
             return self._check_word_elsewhere(answer)
@@ -161,9 +167,13 @@ class SentenceExercise(StrictModel):
         return check_sentence(" ".join(fixed), self.accepted)
 
     @property
+    def has_tiles(self) -> bool:
+        return self.kind in ("order", "listen")
+
+    @property
     def tiles(self) -> list[str]:
         """The words in an order that is always the same and tells nothing."""
-        if self.kind != "order":
+        if not self.has_tiles:
             return []
         first, *rest = words_of(self.accepted[0])
         # A capital letter would show where the sentence starts.

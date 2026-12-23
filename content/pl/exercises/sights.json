@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "O dziesiątej.",
+        "Trzydzieści złotych.",
+        "Przy rynku."
+      ],
+      "accepted": [
+        "O dziesiątej."
+      ],
+      "say": "O której otwierają muzeum?",
+      "translation": {
+        "ru": "Во сколько открывается музей?",
+        "en": "What time does the museum open?"
+      },
+      "reason": {
+        "ru": "«В десять.» O której это «во сколько».",
+        "en": "“At ten.” O której is “at what time”."
+      },
+      "mistakes": {
+        "Trzydzieści złotych.": {
+          "ru": "Это «Тридцать злотых.» O której это «во сколько».",
+          "en": "This says “Thirty zlotys.” O której is “at what time”."
+        },
+        "Przy rynku.": {
+          "ru": "Это «У рыночной площади.» O której это «во сколько».",
+          "en": "This says “By the market square.” O której is “at what time”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Sto schodów.",
+        "Widok jest piękny.",
+        "Piętnaście złotych."
+      ],
+      "accepted": [
+        "Piętnaście złotych."
+      ],
+      "say": "Ile kosztuje wejście na wieżę?",
+      "translation": {
+        "ru": "Сколько стоит вход на башню?",
+        "en": "How much is it to go up the tower?"
+      },
+      "reason": {
+        "ru": "«Пятнадцать злотых.» Kosztuje спрашивает о цене.",
+        "en": "“Fifteen zlotys.” Kosztuje asks about the price."
+      },
+      "mistakes": {
+        "Sto schodów.": {
+          "ru": "Это «Сто ступенек.» Kosztuje спрашивает о цене.",
+          "en": "This says “A hundred steps.” Kosztuje asks about the price."
+        },
+        "Widok jest piękny.": {
+          "ru": "Это «Вид прекрасный.» Kosztuje спрашивает о цене.",
+          "en": "This says “The view is beautiful.” Kosztuje asks about the price."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-013",
+      "kind": "listen",
+      "accepted": [
+        "Z wieży widać całe miasto."
+      ],
+      "extra": [
+        "rynku",
+        "mówi"
+      ],
+      "translation": {
+        "ru": "С башни виден весь город.",
+        "en": "You can see the whole city from the tower."
+      },
+      "reason": {
+        "ru": "wieża: башня.",
+        "en": "wieża: tower."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgt-014",
+      "kind": "listen",
+      "accepted": [
+        "Wieczorem idziemy do teatru."
+      ],
+      "extra": [
+        "rynku",
+        "piękny"
+      ],
+      "translation": {
+        "ru": "Вечером мы идём в театр.",
+        "en": "We are going to the theatre tonight."
+      },
+      "reason": {
+        "ru": "teatr: театр.",
+        "en": "teatr: theatre."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

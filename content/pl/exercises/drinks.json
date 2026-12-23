@@ -385,6 +385,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Poproszę herbatę.",
+        "Herbata jest gorąca.",
+        "Smacznego!"
+      ],
+      "accepted": [
+        "Poproszę herbatę."
+      ],
+      "say": "Co podać?",
+      "translation": {
+        "ru": "Что вам принести?",
+        "en": "What can I get you?"
+      },
+      "reason": {
+        "ru": "«Чай, пожалуйста.» Так официант спрашивает о заказе. Просят словом poproszę.",
+        "en": "“Tea, please.” This is how a waiter asks for your order. You order with poproszę."
+      },
+      "mistakes": {
+        "Herbata jest gorąca.": {
+          "ru": "Это «Чай горячий.» Так официант спрашивает о заказе. Просят словом poproszę.",
+          "en": "This says “The tea is hot.” This is how a waiter asks for your order. You order with poproszę."
+        },
+        "Smacznego!": {
+          "ru": "Это «Приятного аппетита!» Так официант спрашивает о заказе. Просят словом poproszę.",
+          "en": "This says “Enjoy your meal!” This is how a waiter asks for your order. You order with poproszę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nie, bez kawy.",
+        "Nie, bez mleka.",
+        "Tak, dwie butelki."
+      ],
+      "accepted": [
+        "Nie, bez mleka."
+      ],
+      "say": "Kawa z mlekiem?",
+      "translation": {
+        "ru": "Кофе с молоком?",
+        "en": "Coffee with milk?"
+      },
+      "reason": {
+        "ru": "«Нет, без молока.» Спрашивают о молоке, поэтому и отвечают о нём.",
+        "en": "“No, without milk.” The question is about the milk, and so is the answer."
+      },
+      "mistakes": {
+        "Nie, bez kawy.": {
+          "ru": "Это «Нет, без кофе.» Спрашивают о молоке, поэтому и отвечают о нём.",
+          "en": "This says “No, without coffee.” The question is about the milk, and so is the answer."
+        },
+        "Tak, dwie butelki.": {
+          "ru": "Это «Да, две бутылки.» Спрашивают о молоке, поэтому и отвечают о нём.",
+          "en": "This says “Yes, two bottles.” The question is about the milk, and so is the answer."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-013",
+      "kind": "listen",
+      "accepted": [
+        "To jest zimne piwo."
+      ],
+      "extra": [
+        "butelkę",
+        "wina"
+      ],
+      "translation": {
+        "ru": "Это холодное пиво.",
+        "en": "This is a cold beer."
+      },
+      "reason": {
+        "ru": "piwo: пиво.",
+        "en": "piwo: beer."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-drinks-014",
+      "kind": "listen",
+      "accepted": [
+        "Herbata jest gorąca."
+      ],
+      "extra": [
+        "wina",
+        "wody"
+      ],
+      "translation": {
+        "ru": "Чай горячий.",
+        "en": "The tea is hot."
+      },
+      "reason": {
+        "ru": "herbata: чай.",
+        "en": "herbata: tea."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

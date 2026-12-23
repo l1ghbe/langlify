@@ -386,6 +386,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-col3-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, jest całkiem przezroczysty.",
+        "Może trochę, wolę spokojniejszy.",
+        "Nie, jest za krótki."
+      ],
+      "accepted": [
+        "Może trochę, wolę spokojniejszy."
+      ],
+      "say": "Czy ten materiał nie jest zbyt jaskrawy?",
+      "translation": {
+        "ru": "Эта ткань не слишком яркая?",
+        "en": "Is this fabric not too bright?"
+      },
+      "reason": {
+        "ru": "«Может, немного, мне нравится спокойнее.» Jaskrawy это «кричаще яркий», ответ о том же.",
+        "en": "“Maybe a little, I prefer a calmer one.” Jaskrawy means glaringly bright, and the answer stays with that."
+      },
+      "mistakes": {
+        "Tak, jest całkiem przezroczysty.": {
+          "ru": "Это «Да, она совсем прозрачная.» Jaskrawy это «кричаще яркий», ответ о том же.",
+          "en": "This says “Yes, it is quite see-through.” Jaskrawy means glaringly bright, and the answer stays with that."
+        },
+        "Nie, jest za krótki.": {
+          "ru": "Это «Нет, она слишком короткая.» Jaskrawy это «кричаще яркий», ответ о том же.",
+          "en": "This says “No, it is too short.” Jaskrawy means glaringly bright, and the answer stays with that."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-col3-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Czuje się dobrze.",
+        "Jest matowy i gładki.",
+        "Jest wysoki i siwy."
+      ],
+      "accepted": [
+        "Jest wysoki i siwy."
+      ],
+      "say": "Jak wygląda twój dziadek?",
+      "translation": {
+        "ru": "Как выглядит твой дедушка?",
+        "en": "What does your grandfather look like?"
+      },
+      "reason": {
+        "ru": "«Он высокий и седой.» Jak wygląda спрашивает о внешности.",
+        "en": "“He is tall and grey-haired.” Jak wygląda asks about looks."
+      },
+      "mistakes": {
+        "Czuje się dobrze.": {
+          "ru": "Это «Он хорошо себя чувствует.» Jak wygląda спрашивает о внешности.",
+          "en": "This says “He is feeling well.” Jak wygląda asks about looks."
+        },
+        "Jest matowy i gładki.": {
+          "ru": "Это «Он матовый и гладкий.» Jak wygląda спрашивает о внешности.",
+          "en": "This says “He is matt and smooth.” Jak wygląda asks about looks."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-col3-013",
+      "kind": "listen",
+      "accepted": [
+        "To jest zbyt jaskrawy kolor."
+      ],
+      "extra": [
+        "kota",
+        "brodę"
+      ],
+      "translation": {
+        "ru": "Это слишком яркий цвет.",
+        "en": "This colour is too bright."
+      },
+      "reason": {
+        "ru": "jaskrawy: яркий, кричащий.",
+        "en": "jaskrawy: very bright, loud."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-col3-014",
+      "kind": "listen",
+      "accepted": [
+        "Babcia ma pstrokaty fartuch."
+      ],
+      "extra": [
+        "jest",
+        "dżinsy"
+      ],
+      "translation": {
+        "ru": "У бабушки пёстрый фартук.",
+        "en": "Grandma has a multicoloured apron."
+      },
+      "reason": {
+        "ru": "pstrokaty: пёстрый.",
+        "en": "pstrokaty: in too many colours."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

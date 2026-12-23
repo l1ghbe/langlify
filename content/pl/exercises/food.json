@@ -384,6 +384,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-food-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "O ósmej rano.",
+        "W domu, z rodziną.",
+        "Chleb z serem."
+      ],
+      "accepted": [
+        "Chleb z serem."
+      ],
+      "say": "Co jesz na śniadanie?",
+      "translation": {
+        "ru": "Что ты ешь на завтрак?",
+        "en": "What do you eat for breakfast?"
+      },
+      "reason": {
+        "ru": "«Хлеб с сыром.» Co спрашивает «что», а не «когда» и не «где».",
+        "en": "“Bread and cheese.” Co asks what, not when or where."
+      },
+      "mistakes": {
+        "O ósmej rano.": {
+          "ru": "Это «В восемь утра.» Co спрашивает «что», а не «когда» и не «где».",
+          "en": "This says “At eight in the morning.” Co asks what, not when or where."
+        },
+        "W domu, z rodziną.": {
+          "ru": "Это «Дома, с семьёй.» Co спрашивает «что», а не «когда» и не «где».",
+          "en": "This says “At home, with my family.” Co asks what, not when or where."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-food-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, lubię ziemniaki.",
+        "Dwa, proszę.",
+        "Zupa z pomidorów."
+      ],
+      "accepted": [
+        "Dwa, proszę."
+      ],
+      "say": "Ile kilogramów ziemniaków?",
+      "translation": {
+        "ru": "Сколько килограммов картошки?",
+        "en": "How many kilograms of potatoes?"
+      },
+      "reason": {
+        "ru": "«Два, пожалуйста.» Ile ждёт число.",
+        "en": "“Two, please.” Ile wants a number."
+      },
+      "mistakes": {
+        "Tak, lubię ziemniaki.": {
+          "ru": "Это «Да, я люблю картошку.» Ile ждёт число.",
+          "en": "This says “Yes, I like potatoes.” Ile wants a number."
+        },
+        "Zupa z pomidorów.": {
+          "ru": "Это «Томатный суп.» Ile ждёт число.",
+          "en": "This says “Tomato soup.” Ile wants a number."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-food-013",
+      "kind": "listen",
+      "accepted": [
+        "Ryż z kurczakiem."
+      ],
+      "extra": [
+        "masłem",
+        "chleb"
+      ],
+      "translation": {
+        "ru": "Рис с курицей.",
+        "en": "Rice with chicken."
+      },
+      "reason": {
+        "ru": "kurczak: курица.",
+        "en": "kurczak: chicken."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-food-014",
+      "kind": "listen",
+      "accepted": [
+        "Chleb z masłem."
+      ],
+      "extra": [
+        "bułkę",
+        "jest"
+      ],
+      "translation": {
+        "ru": "Хлеб с маслом.",
+        "en": "Bread with butter."
+      },
+      "reason": {
+        "ru": "masło: масло.",
+        "en": "masło: butter."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

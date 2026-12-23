@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Stoi w łazience.",
+        "Kosztowała tysiąc złotych.",
+        "Nie działa od wczoraj."
+      ],
+      "accepted": [
+        "Nie działa od wczoraj."
+      ],
+      "say": "Co się stało z pralką?",
+      "translation": {
+        "ru": "Что случилось со стиральной машиной?",
+        "en": "What happened to the washing machine?"
+      },
+      "reason": {
+        "ru": "«Со вчерашнего дня не работает.» Co się stało спрашивает о поломке.",
+        "en": "“It has not worked since yesterday.” Co się stało asks what went wrong."
+      },
+      "mistakes": {
+        "Stoi w łazience.": {
+          "ru": "Это «Она стоит в ванной.» Co się stało спрашивает о поломке.",
+          "en": "This says “It is in the bathroom.” Co się stało asks what went wrong."
+        },
+        "Kosztowała tysiąc złotych.": {
+          "ru": "Это «Она стоила тысячу злотых.» Co się stało спрашивает о поломке.",
+          "en": "This says “It cost a thousand zlotys.” Co się stało asks what went wrong."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, pralka jest biała.",
+        "Tak, i jeszcze jest gwarancja.",
+        "Nie, gniazdko jest w ścianie."
+      ],
+      "accepted": [
+        "Tak, i jeszcze jest gwarancja."
+      ],
+      "say": "Czy ma pan paragon?",
+      "translation": {
+        "ru": "У вас есть чек?",
+        "en": "Do you have the receipt?"
+      },
+      "reason": {
+        "ru": "«Да, и гарантия ещё действует.» Для ремонта по гарантии нужен чек.",
+        "en": "“Yes, and it is still under guarantee.” You need the receipt for a repair under guarantee."
+      },
+      "mistakes": {
+        "Tak, pralka jest biała.": {
+          "ru": "Это «Да, стиральная машина белая.» Для ремонта по гарантии нужен чек.",
+          "en": "This says “Yes, the washing machine is white.” You need the receipt for a repair under guarantee."
+        },
+        "Nie, gniazdko jest w ścianie.": {
+          "ru": "Это «Нет, розетка в стене.» Для ремонта по гарантии нужен чек.",
+          "en": "This says “No, the socket is in the wall.” You need the receipt for a repair under guarantee."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-013",
+      "kind": "listen",
+      "accepted": [
+        "W bloku jest awaria windy."
+      ],
+      "extra": [
+        "działa",
+        "nie"
+      ],
+      "translation": {
+        "ru": "В доме сломался лифт.",
+        "en": "The lift in the building has broken down."
+      },
+      "reason": {
+        "ru": "awaria: поломка, авария.",
+        "en": "awaria: breakdown."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-014",
+      "kind": "listen",
+      "accepted": [
+        "Samochód stoi w warsztacie."
+      ],
+      "extra": [
+        "gwarancji",
+        "bloku"
+      ],
+      "translation": {
+        "ru": "Машина стоит в мастерской.",
+        "en": "The car is at the garage."
+      },
+      "reason": {
+        "ru": "warsztat: мастерская.",
+        "en": "warsztat: workshop, garage."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

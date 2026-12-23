@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-mon-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "We wtorek o szóstej wstaję.",
+        "Mam trzydzieści lat.",
+        "W kwietniu."
+      ],
+      "accepted": [
+        "W kwietniu."
+      ],
+      "say": "Kiedy masz urodziny?",
+      "translation": {
+        "ru": "Когда у тебя день рождения?",
+        "en": "When is your birthday?"
+      },
+      "reason": {
+        "ru": "«В апреле.» День рождения бывает в каком-то месяце.",
+        "en": "“In April.” A birthday is in some month."
+      },
+      "mistakes": {
+        "We wtorek o szóstej wstaję.": {
+          "ru": "Это «Во вторник я встаю в шесть.» День рождения бывает в каком-то месяце.",
+          "en": "This says “On Tuesday I get up at six.” A birthday is in some month."
+        },
+        "Mam trzydzieści lat.": {
+          "ru": "Это «Мне тридцать лет.» День рождения бывает в каком-то месяце.",
+          "en": "This says “I am thirty.” A birthday is in some month."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mon-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "W styczniu.",
+        "W lipcu.",
+        "Trzydzieści stopni."
+      ],
+      "accepted": [
+        "W lipcu."
+      ],
+      "say": "Kiedy jest najcieplej?",
+      "translation": {
+        "ru": "Когда теплее всего?",
+        "en": "When is it warmest?"
+      },
+      "reason": {
+        "ru": "«В июле.» Lipiec это июль, середина лета.",
+        "en": "“In July.” Lipiec is July, the middle of summer."
+      },
+      "mistakes": {
+        "W styczniu.": {
+          "ru": "Это «В январе.» Lipiec это июль, середина лета.",
+          "en": "This says “In January.” Lipiec is July, the middle of summer."
+        },
+        "Trzydzieści stopni.": {
+          "ru": "Это «Тридцать градусов.» Lipiec это июль, середина лета.",
+          "en": "This says “Thirty degrees.” Lipiec is July, the middle of summer."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mon-013",
+      "kind": "listen",
+      "accepted": [
+        "Styczeń to pierwszy miesiąc roku."
+      ],
+      "extra": [
+        "gorący",
+        "krótki"
+      ],
+      "translation": {
+        "ru": "Январь первый месяц года.",
+        "en": "January is the first month of the year."
+      },
+      "reason": {
+        "ru": "styczeń: январь.",
+        "en": "styczeń: January."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mon-014",
+      "kind": "listen",
+      "accepted": [
+        "Sierpień to czas wakacji."
+      ],
+      "extra": [
+        "gorący",
+        "jest"
+      ],
+      "translation": {
+        "ru": "Август время каникул.",
+        "en": "August is holiday time."
+      },
+      "reason": {
+        "ru": "sierpień: август.",
+        "en": "sierpień: August."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

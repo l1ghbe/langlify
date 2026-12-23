@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, płacę podatki.",
+        "Tak, te wybory są ważne.",
+        "Nie, wojna się skończyła."
+      ],
+      "accepted": [
+        "Tak, te wybory są ważne."
+      ],
+      "say": "Idziesz głosować w niedzielę?",
+      "translation": {
+        "ru": "Ты идёшь голосовать в воскресенье?",
+        "en": "Are you going to vote on Sunday?"
+      },
+      "reason": {
+        "ru": "«Да, это важные выборы.» Голосуют на выборах: wybory.",
+        "en": "“Yes, these elections matter.” You vote in elections: wybory."
+      },
+      "mistakes": {
+        "Tak, płacę podatki.": {
+          "ru": "Это «Да, я плачу налоги.» Голосуют на выборах: wybory.",
+          "en": "This says “Yes, I pay taxes.” You vote in elections: wybory."
+        },
+        "Nie, wojna się skończyła.": {
+          "ru": "Это «Нет, война закончилась.» Голосуют на выборах: wybory.",
+          "en": "This says “No, the war is over.” You vote in elections: wybory."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Na szkoły i szpitale.",
+        "Do końca kwietnia.",
+        "Rząd jest w Warszawie."
+      ],
+      "accepted": [
+        "Na szkoły i szpitale."
+      ],
+      "say": "Na co idą nasze podatki?",
+      "translation": {
+        "ru": "На что идут наши налоги?",
+        "en": "What are our taxes spent on?"
+      },
+      "reason": {
+        "ru": "«На школы и больницы.» Na co это «на что», а не «до какого числа».",
+        "en": "“On schools and hospitals.” Na co is “on what”, not “until when”."
+      },
+      "mistakes": {
+        "Do końca kwietnia.": {
+          "ru": "Это «До конца апреля.» Na co это «на что», а не «до какого числа».",
+          "en": "This says “Until the end of April.” Na co is “on what”, not “until when”."
+        },
+        "Rząd jest w Warszawie.": {
+          "ru": "Это «Правительство в Варшаве.» Na co это «на что», а не «до какого числа».",
+          "en": "This says “The government is in Warsaw.” Na co is “on what”, not “until when”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-013",
+      "kind": "listen",
+      "accepted": [
+        "Każdy ma prawo do pomocy."
+      ],
+      "extra": [
+        "szuka",
+        "przestępstwa"
+      ],
+      "translation": {
+        "ru": "Каждый имеет право на помощь.",
+        "en": "Everybody has a right to help."
+      },
+      "reason": {
+        "ru": "prawo: закон, право.",
+        "en": "prawo: law, a right."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-014",
+      "kind": "listen",
+      "accepted": [
+        "Wojna skończyła się w maju."
+      ],
+      "extra": [
+        "podatki",
+        "zmienia"
+      ],
+      "translation": {
+        "ru": "Война закончилась в мае.",
+        "en": "The war ended in May."
+      },
+      "reason": {
+        "ru": "wojna: война.",
+        "en": "wojna: war."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Reżyser jest z Łodzi.",
+        "Świetny, polecam.",
+        "Zaczął się o ósmej."
+      ],
+      "accepted": [
+        "Świetny, polecam."
+      ],
+      "say": "Jak ci się podobał film?",
+      "translation": {
+        "ru": "Как тебе фильм?",
+        "en": "How did you like the film?"
+      },
+      "reason": {
+        "ru": "«Отличный, советую.» Спрашивают мнение: jak ci się podobał.",
+        "en": "“Great, I recommend it.” They ask for your opinion: jak ci się podobał."
+      },
+      "mistakes": {
+        "Reżyser jest z Łodzi.": {
+          "ru": "Это «Режиссёр из Лодзи.» Спрашивают мнение: jak ci się podobał.",
+          "en": "This says “The director is from Łódź.” They ask for your opinion: jak ci się podobał."
+        },
+        "Zaczął się o ósmej.": {
+          "ru": "Это «Он начался в восемь.» Спрашивают мнение: jak ci się podobał.",
+          "en": "This says “It started at eight.” They ask for your opinion: jak ci się podobał."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "O miłości i wojnie.",
+        "O osiemnastej w teatrze.",
+        "Ma trzysta stron."
+      ],
+      "accepted": [
+        "O miłości i wojnie."
+      ],
+      "say": "O czym jest ta powieść?",
+      "translation": {
+        "ru": "О чём этот роман?",
+        "en": "What is this novel about?"
+      },
+      "reason": {
+        "ru": "«О любви и войне.» O czym это «о чём». O osiemnastej говорит о времени.",
+        "en": "“About love and war.” O czym is “about what”. O osiemnastej is a time."
+      },
+      "mistakes": {
+        "O osiemnastej w teatrze.": {
+          "ru": "Это «В восемнадцать в театре.» O czym это «о чём». O osiemnastej говорит о времени.",
+          "en": "This says “At six in the evening at the theatre.” O czym is “about what”. O osiemnastej is a time."
+        },
+        "Ma trzysta stron.": {
+          "ru": "Это «В нём триста страниц.» O czym это «о чём». O osiemnastej говорит о времени.",
+          "en": "This says “It has three hundred pages.” O czym is “about what”. O osiemnastej is a time."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-013",
+      "kind": "listen",
+      "accepted": [
+        "Znam ten wiersz na pamięć."
+      ],
+      "extra": [
+        "recenzje",
+        "polski"
+      ],
+      "translation": {
+        "ru": "Я знаю это стихотворение наизусть.",
+        "en": "I know this poem by heart."
+      },
+      "reason": {
+        "ru": "wiersz: стихотворение.",
+        "en": "wiersz: poem."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-014",
+      "kind": "listen",
+      "accepted": [
+        "Wystawa jest czynna do maja."
+      ],
+      "extra": [
+        "tego",
+        "bohater"
+      ],
+      "translation": {
+        "ru": "Выставка открыта до мая.",
+        "en": "The exhibition is open until May."
+      },
+      "reason": {
+        "ru": "wystawa: выставка.",
+        "en": "wystawa: exhibition."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

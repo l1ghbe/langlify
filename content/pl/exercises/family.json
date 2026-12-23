@@ -384,6 +384,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-family-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, mam siostrę.",
+        "Tak, mam syna.",
+        "Tak, mam żonę."
+      ],
+      "accepted": [
+        "Tak, mam siostrę."
+      ],
+      "say": "Masz rodzeństwo?",
+      "translation": {
+        "ru": "У тебя есть братья или сёстры?",
+        "en": "Do you have any brothers or sisters?"
+      },
+      "reason": {
+        "ru": "«Да, у меня есть сестра.» Rodzeństwo это братья и сёстры вместе.",
+        "en": "“Yes, I have a sister.” Rodzeństwo means brothers and sisters together."
+      },
+      "mistakes": {
+        "Tak, mam syna.": {
+          "ru": "Это «Да, у меня есть сын.» Rodzeństwo это братья и сёстры вместе.",
+          "en": "This says “Yes, I have a son.” Rodzeństwo means brothers and sisters together."
+        },
+        "Tak, mam żonę.": {
+          "ru": "Это «Да, у меня есть жена.» Rodzeństwo это братья и сёстры вместе.",
+          "en": "This says “Yes, I have a wife.” Rodzeństwo means brothers and sisters together."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-family-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "To mój dom.",
+        "To było latem.",
+        "To moja babcia."
+      ],
+      "accepted": [
+        "To moja babcia."
+      ],
+      "say": "Kto to jest na zdjęciu?",
+      "translation": {
+        "ru": "Кто это на фото?",
+        "en": "Who is this in the photo?"
+      },
+      "reason": {
+        "ru": "«Это моя бабушка.» Kto спрашивает о человеке.",
+        "en": "“That is my grandma.” Kto asks about a person."
+      },
+      "mistakes": {
+        "To mój dom.": {
+          "ru": "Это «Это мой дом.» Kto спрашивает о человеке.",
+          "en": "This says “That is my house.” Kto asks about a person."
+        },
+        "To było latem.": {
+          "ru": "Это «Это было летом.» Kto спрашивает о человеке.",
+          "en": "This says “That was in summer.” Kto asks about a person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-family-013",
+      "kind": "listen",
+      "accepted": [
+        "Mój syn ma pięć lat."
+      ],
+      "extra": [
+        "dziadkiem",
+        "jest"
+      ],
+      "translation": {
+        "ru": "Моему сыну пять лет.",
+        "en": "My son is five years old."
+      },
+      "reason": {
+        "ru": "syn: сын.",
+        "en": "syn: a son."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-family-014",
+      "kind": "listen",
+      "accepted": [
+        "Czekam na mamę."
+      ],
+      "extra": [
+        "brata",
+        "babci"
+      ],
+      "translation": {
+        "ru": "Я жду маму.",
+        "en": "I am waiting for my mum."
+      },
+      "reason": {
+        "ru": "mama: мама.",
+        "en": "mama: mum."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

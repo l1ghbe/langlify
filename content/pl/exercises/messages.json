@@ -389,6 +389,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nic się nie stało.",
+        "Dzięki, to bardzo miłe!",
+        "Spóźnię się."
+      ],
+      "accepted": [
+        "Dzięki, to bardzo miłe!"
+      ],
+      "say": "Hej! Wszystkiego najlepszego!",
+      "translation": {
+        "ru": "Привет! Всего самого лучшего!",
+        "en": "Hi! Happy birthday!"
+      },
+      "reason": {
+        "ru": "«Спасибо, очень приятно!» За поздравление благодарят.",
+        "en": "“Thanks, that is very kind!” You say thank you for good wishes."
+      },
+      "mistakes": {
+        "Nic się nie stało.": {
+          "ru": "Это «Ничего страшного.» За поздравление благодарят.",
+          "en": "This says “No harm done.” You say thank you for good wishes."
+        },
+        "Spóźnię się.": {
+          "ru": "Это «Я опоздаю.» За поздравление благодарят.",
+          "en": "This says “I will be late.” You say thank you for good wishes."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Dobrze, czekam.",
+        "Wszystkiego najlepszego!",
+        "Data urodzenia."
+      ],
+      "accepted": [
+        "Dobrze, czekam."
+      ],
+      "say": "Spóźnię się dziesięć minut.",
+      "translation": {
+        "ru": "Я опоздаю на десять минут.",
+        "en": "I will be ten minutes late."
+      },
+      "reason": {
+        "ru": "«Хорошо, жду.» Человек предупредил об опоздании.",
+        "en": "“Fine, I am waiting.” The person is telling you about a delay."
+      },
+      "mistakes": {
+        "Wszystkiego najlepszego!": {
+          "ru": "Это «Всего самого лучшего!» Человек предупредил об опоздании.",
+          "en": "This says “Best wishes!” The person is telling you about a delay."
+        },
+        "Data urodzenia.": {
+          "ru": "Это «Дата рождения.» Человек предупредил об опоздании.",
+          "en": "This says “Date of birth.” The person is telling you about a delay."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-013",
+      "kind": "listen",
+      "accepted": [
+        "Spóźnię się dziesięć minut."
+      ],
+      "extra": [
+        "urodzenia",
+        "maja"
+      ],
+      "translation": {
+        "ru": "Я опоздаю на десять минут.",
+        "en": "I will be ten minutes late."
+      },
+      "reason": {
+        "ru": "spóźnię się: я опоздаю.",
+        "en": "spóźnię się: I will be late."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-014",
+      "kind": "listen",
+      "accepted": [
+        "Do zobaczenia w sobotę!"
+      ],
+      "extra": [
+        "podać",
+        "wypełnić"
+      ],
+      "translation": {
+        "ru": "Увидимся в субботу!",
+        "en": "See you on Saturday!"
+      },
+      "reason": {
+        "ru": "do zobaczenia: увидимся.",
+        "en": "do zobaczenia: see you."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

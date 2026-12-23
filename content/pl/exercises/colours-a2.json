@@ -385,6 +385,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-col2-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, poproszę.",
+        "Bardzo ładna.",
+        "Raczej ciemny."
+      ],
+      "accepted": [
+        "Raczej ciemny."
+      ],
+      "say": "Woli pani jasny czy ciemny kolor?",
+      "translation": {
+        "ru": "Вам больше нравится светлый или тёмный цвет?",
+        "en": "Would you prefer a light or a dark colour?"
+      },
+      "reason": {
+        "ru": "«Скорее тёмный.» Czy между двумя словами это «или». Нужно выбрать.",
+        "en": "“A dark one, I think.” Czy between two words is “or”. You have to choose."
+      },
+      "mistakes": {
+        "Tak, poproszę.": {
+          "ru": "Это «Да, пожалуйста.» Czy между двумя словами это «или». Нужно выбрать.",
+          "en": "This says “Yes, please.” Czy between two words is “or”. You have to choose."
+        },
+        "Bardzo ładna.": {
+          "ru": "Это «Очень красивая.» Czy между двумя словами это «или». Нужно выбрать.",
+          "en": "This says “Very pretty.” Czy between two words is “or”. You have to choose."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-col2-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Jest za drogi.",
+        "Jest granatowy.",
+        "Jest z wełny."
+      ],
+      "accepted": [
+        "Jest granatowy."
+      ],
+      "say": "Jakiego koloru jest ten płaszcz?",
+      "translation": {
+        "ru": "Какого цвета это пальто?",
+        "en": "What colour is this coat?"
+      },
+      "reason": {
+        "ru": "«Оно тёмно-синее.» Jakiego koloru это «какого цвета».",
+        "en": "“It is navy blue.” Jakiego koloru means “what colour”."
+      },
+      "mistakes": {
+        "Jest za drogi.": {
+          "ru": "Это «Оно слишком дорогое.» Jakiego koloru это «какого цвета».",
+          "en": "This says “It is too expensive.” Jakiego koloru means “what colour”."
+        },
+        "Jest z wełny.": {
+          "ru": "Это «Оно из шерсти.» Jakiego koloru это «какого цвета».",
+          "en": "This says “It is made of wool.” Jakiego koloru means “what colour”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-col2-013",
+      "kind": "listen",
+      "accepted": [
+        "To jest bordowa szminka."
+      ],
+      "extra": [
+        "złoty",
+        "pokój"
+      ],
+      "translation": {
+        "ru": "Это бордовая помада.",
+        "en": "This is a burgundy lipstick."
+      },
+      "reason": {
+        "ru": "bordowy: бордовый.",
+        "en": "bordowy: burgundy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-col2-014",
+      "kind": "listen",
+      "accepted": [
+        "To jest jasnozielona ściana."
+      ],
+      "extra": [
+        "pokój",
+        "chleb"
+      ],
+      "translation": {
+        "ru": "Это светло-зелёная стена.",
+        "en": "This is a light green wall."
+      },
+      "reason": {
+        "ru": "jasnozielony: светло-зелёный.",
+        "en": "jasnozielony: light green."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

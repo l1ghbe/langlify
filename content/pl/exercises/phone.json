@@ -390,6 +390,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-pho-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Pomyłka, jestem Nowak.",
+        "Do usłyszenia!",
+        "Przy telefonie."
+      ],
+      "accepted": [
+        "Przy telefonie."
+      ],
+      "say": "Dzień dobry, czy mogę rozmawiać z panem Nowakiem?",
+      "translation": {
+        "ru": "Здравствуйте, можно поговорить с паном Новаком?",
+        "en": "Hello, may I speak to Mr Nowak?"
+      },
+      "reason": {
+        "ru": "«Слушаю, это я.» Przy telefonie говорит тот, кого искали.",
+        "en": "“Speaking.” Przy telefonie is said by the person who was asked for."
+      },
+      "mistakes": {
+        "Pomyłka, jestem Nowak.": {
+          "ru": "Это «Вы ошиблись, я Новак.» Przy telefonie говорит тот, кого искали.",
+          "en": "This says “Wrong number, I am Nowak.” Przy telefonie is said by the person who was asked for."
+        },
+        "Do usłyszenia!": {
+          "ru": "Это «До связи!» Przy telefonie говорит тот, кого искали.",
+          "en": "This says “Talk to you soon!” Przy telefonie is said by the person who was asked for."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pho-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, słyszę bardzo dobrze.",
+        "Chwileczkę, już szukam.",
+        "Proszę powiedzieć, że oddzwonię."
+      ],
+      "accepted": [
+        "Proszę powiedzieć, że oddzwonię."
+      ],
+      "say": "Szefa nie ma. Coś przekazać?",
+      "translation": {
+        "ru": "Начальника нет. Что-нибудь передать?",
+        "en": "The boss is not in. Can I take a message?"
+      },
+      "reason": {
+        "ru": "«Скажите, что я перезвоню.» Przekazać это передать, нужна новость для начальника.",
+        "en": "“Please say that I will call back.” Przekazać is to pass on, so they need a message for the boss."
+      },
+      "mistakes": {
+        "Tak, słyszę bardzo dobrze.": {
+          "ru": "Это «Да, я очень хорошо слышу.» Przekazać это передать, нужна новость для начальника.",
+          "en": "This says “Yes, I can hear very well.” Przekazać is to pass on, so they need a message for the boss."
+        },
+        "Chwileczkę, już szukam.": {
+          "ru": "Это «Минутку, уже ищу.» Przekazać это передать, нужна новость для начальника.",
+          "en": "This says “One moment, I am looking.” Przekazać is to pass on, so they need a message for the boss."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pho-013",
+      "kind": "listen",
+      "accepted": [
+        "Dzwonię w sprawie mieszkania."
+      ],
+      "extra": [
+        "zadzwonić",
+        "mogę"
+      ],
+      "translation": {
+        "ru": "Я звоню по поводу квартиры.",
+        "en": "I am calling about the flat."
+      },
+      "reason": {
+        "ru": "dzwonię w sprawie: звоню по поводу.",
+        "en": "dzwonię w sprawie: I am calling about."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pho-014",
+      "kind": "listen",
+      "accepted": [
+        "Czy mogę rozmawiać z panem Markiem?"
+      ],
+      "extra": [
+        "proszę",
+        "słyszę"
+      ],
+      "translation": {
+        "ru": "Можно поговорить с паном Мареком?",
+        "en": "May I speak to Marek, please?"
+      },
+      "reason": {
+        "ru": "czy mogę rozmawiać z: можно поговорить с.",
+        "en": "czy mogę rozmawiać z: may I speak to."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

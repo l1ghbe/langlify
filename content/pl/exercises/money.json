@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Na czynsz i rachunki.",
+        "Dwa razy w miesiącu.",
+        "Mam małe oszczędności."
+      ],
+      "accepted": [
+        "Na czynsz i rachunki."
+      ],
+      "say": "Na co wydajesz najwięcej?",
+      "translation": {
+        "ru": "На что ты тратишь больше всего?",
+        "en": "What do you spend the most on?"
+      },
+      "reason": {
+        "ru": "«На жильё и счета.» Na co это «на что».",
+        "en": "“On rent and bills.” Na co asks “on what”."
+      },
+      "mistakes": {
+        "Dwa razy w miesiącu.": {
+          "ru": "Это «Два раза в месяц.» Na co это «на что».",
+          "en": "This says “Twice a month.” Na co asks “on what”."
+        },
+        "Mam małe oszczędności.": {
+          "ru": "Это «У меня небольшие сбережения.» Na co это «на что».",
+          "en": "This says “I have some small savings.” Na co asks “on what”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, mam dług w banku.",
+        "Tak, dwadzieścia procent.",
+        "Nie, pensja jest w piątek."
+      ],
+      "accepted": [
+        "Tak, dwadzieścia procent."
+      ],
+      "say": "Czy jest zniżka dla studentów?",
+      "translation": {
+        "ru": "Есть скидка для студентов?",
+        "en": "Is there a student discount?"
+      },
+      "reason": {
+        "ru": "«Да, двадцать процентов.» Zniżka это скидка.",
+        "en": "“Yes, twenty per cent.” Zniżka is a discount."
+      },
+      "mistakes": {
+        "Tak, mam dług w banku.": {
+          "ru": "Это «Да, у меня долг в банке.» Zniżka это скидка.",
+          "en": "This says “Yes, I owe money to the bank.” Zniżka is a discount."
+        },
+        "Nie, pensja jest w piątek.": {
+          "ru": "Это «Нет, зарплата в пятницу.» Zniżka это скидка.",
+          "en": "This says “No, payday is on Friday.” Zniżka is a discount."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-013",
+      "kind": "listen",
+      "accepted": [
+        "Opłata za wodę jest wysoka."
+      ],
+      "extra": [
+        "małe",
+        "zniżkę"
+      ],
+      "translation": {
+        "ru": "Плата за воду высокая.",
+        "en": "The charge for water is high."
+      },
+      "reason": {
+        "ru": "opłata: плата, взнос.",
+        "en": "opłata: fee, charge."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-014",
+      "kind": "listen",
+      "accepted": [
+        "Babcia jest na emeryturze."
+      ],
+      "extra": [
+        "rachunek",
+        "pensję"
+      ],
+      "translation": {
+        "ru": "Бабушка на пенсии.",
+        "en": "Grandma is retired."
+      },
+      "reason": {
+        "ru": "emerytura: пенсия.",
+        "en": "emerytura: pension."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

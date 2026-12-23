@@ -59,8 +59,9 @@ from app.content import (
     SentenceExercise,
     WordPage,
     letters_of,
+    read_exercise,
 )
-from app.db.models import Topic, User
+from app.db.models import Exercise, Topic, User
 from app.domain.schedule import days_until
 from app.services.exams import (
     WrongGoalError,
@@ -337,6 +338,12 @@ def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
         topic=item.topic.name,
         kind=exercise.kind,
         translation=exercise.translation.in_language(language),
+        is_translation_hidden=exercise.kind in ("listen", "reply")
+        # "Mówię, ___ jestem zmęczony": the translation names the missing word, and here the phrase
+        # itself says enough. At A0 and A1 the phrase is not clear without it.
+        or (
+            exercise.kind == "word" and item.page == "rule" and item.skill.level not in ("A0", "A1")
+        ),
         state=item.state,
         page=item.page,
     )
@@ -355,6 +362,18 @@ def read_speech(
     return FileResponse(
         path, media_type="audio/mp4", headers={"Cache-Control": "public, max-age=604800"}
     )
+
+
+@router.get("/exercises/{exercise_id}/speech")
+def read_exercise_speech(
+    exercise_id: str, session: SessionDep, settings: SettingsDep
+) -> FileResponse:
+    """What is heard in a "listen" exercise. The page never gets its text before the answer."""
+    row = session.get(Exercise, exercise_id)
+    if row is None or not row.is_active or row.payload["kind"] != "listen":
+        raise HTTPException(status_code=404, detail="Nothing to hear")
+    text = read_exercise(row.payload).solution
+    return read_speech(row.skill_code.split(".")[0], text, settings)
 
 
 @router.get("/reviews/due")

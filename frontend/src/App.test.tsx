@@ -113,6 +113,7 @@ beforeEach(() => {
         topic: code,
         kind: "ending",
         page: "rule",
+        is_translation_hidden: false,
         state: "due",
         before: "Piję kaw",
         after: ".",

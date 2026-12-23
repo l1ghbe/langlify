@@ -133,20 +133,22 @@ class ExerciseOut(BaseModel):
     id: str
     skill: str
     topic: str
-    kind: Literal["ending", "word", "sound", "order", "correct", "translate"]
+    kind: Literal["ending", "word", "sound", "reply", "order", "correct", "translate", "listen"]
     # ending, word, sound: the phrase around the gap, and what to choose from.
     before: str = ""
     after: str = ""
     options: list[str] = []
-    # sound: what is read aloud. Hearing it is the question itself.
+    # sound, reply: what is read aloud first.
     say: str | None = None
-    # order: the words, mixed.
+    # order, listen: the words, mixed.
     tiles: list[str] = []
     # correct: the sentence with one wrong word.
     wrong: str | None = None
     # translate: the words to use.
     hint: str | None = None
     translation: str
+    # The translation would answer the question, so it is shown only when the user asks for it.
+    is_translation_hidden: bool
     state: State
     # What its topic has to read: a rule or a list of words.
     page: PageKind

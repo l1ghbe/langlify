@@ -385,6 +385,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-colours-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Lubię herbatę.",
+        "Lubię zielony.",
+        "Tak, bardzo."
+      ],
+      "accepted": [
+        "Lubię zielony."
+      ],
+      "say": "Jaki kolor lubisz?",
+      "translation": {
+        "ru": "Какой цвет тебе нравится?",
+        "en": "What colour do you like?"
+      },
+      "reason": {
+        "ru": "«Мне нравится зелёный.» Kolor это цвет, вот и ответ о цвете.",
+        "en": "“I like green.” Kolor is a colour, so the answer names one."
+      },
+      "mistakes": {
+        "Lubię herbatę.": {
+          "ru": "Это «Я люблю чай.» Kolor это цвет, вот и ответ о цвете.",
+          "en": "This says “I like tea.” Kolor is a colour, so the answer names one."
+        },
+        "Tak, bardzo.": {
+          "ru": "Это «Да, очень.» Kolor это цвет, вот и ответ о цвете.",
+          "en": "This says “Yes, very much.” Kolor is a colour, so the answer names one."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-colours-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nie, jest brązowa.",
+        "Nie, to jest torba.",
+        "Tak, jest biała."
+      ],
+      "accepted": [
+        "Nie, jest brązowa."
+      ],
+      "say": "Czy ta torba jest czarna?",
+      "translation": {
+        "ru": "Эта сумка чёрная?",
+        "en": "Is this bag black?"
+      },
+      "reason": {
+        "ru": "«Нет, она коричневая.» Спросили про чёрный, а сумка другого цвета.",
+        "en": "“No, it is brown.” The question was about black, but the bag has another colour."
+      },
+      "mistakes": {
+        "Nie, to jest torba.": {
+          "ru": "Это «Нет, это сумка.» Спросили про чёрный, а сумка другого цвета.",
+          "en": "This says “No, this is a bag.” The question was about black, but the bag has another colour."
+        },
+        "Tak, jest biała.": {
+          "ru": "Это «Да, она белая.» Спросили про чёрный, а сумка другого цвета.",
+          "en": "This says “Yes, it is white.” The question was about black, but the bag has another colour."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-colours-013",
+      "kind": "listen",
+      "accepted": [
+        "To jest czerwony dom."
+      ],
+      "extra": [
+        "biały",
+        "żółte"
+      ],
+      "translation": {
+        "ru": "Это красный дом.",
+        "en": "This is a red house."
+      },
+      "reason": {
+        "ru": "czerwony: красный.",
+        "en": "czerwony: red."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-colours-014",
+      "kind": "listen",
+      "accepted": [
+        "To jest kolorowy sweter."
+      ],
+      "extra": [
+        "pomarańczową",
+        "żółte"
+      ],
+      "translation": {
+        "ru": "Это разноцветный свитер.",
+        "en": "This is a colourful sweater."
+      },
+      "reason": {
+        "ru": "kolorowy: разноцветный.",
+        "en": "kolorowy: colourful."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

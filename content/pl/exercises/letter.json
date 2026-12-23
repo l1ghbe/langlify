@@ -385,6 +385,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-let-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Hej, co słychać?",
+        "Do usłyszenia!",
+        "Szanowni Państwo!"
+      ],
+      "accepted": [
+        "Szanowni Państwo!"
+      ],
+      "say": "Jak zacząć list do urzędu?",
+      "translation": {
+        "ru": "Как начать письмо в учреждение?",
+        "en": "How do I start a letter to an office?"
+      },
+      "reason": {
+        "ru": "«Уважаемые дамы и господа!» В официальном письме начало вежливое.",
+        "en": "“Dear Sir or Madam,” An official letter has a polite start."
+      },
+      "mistakes": {
+        "Hej, co słychać?": {
+          "ru": "Это «Привет, как дела?» В официальном письме начало вежливое.",
+          "en": "This says “Hi, how are things?” An official letter has a polite start."
+        },
+        "Do usłyszenia!": {
+          "ru": "Это «До связи!» В официальном письме начало вежливое.",
+          "en": "This says “Talk to you soon!” An official letter has a polite start."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-let-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Buziaki i do jutra.",
+        "W odpowiedzi na list.",
+        "Z poważaniem i podpis."
+      ],
+      "accepted": [
+        "Z poważaniem i podpis."
+      ],
+      "say": "A jak go skończyć?",
+      "translation": {
+        "ru": "А как его закончить?",
+        "en": "And how do I end it?"
+      },
+      "reason": {
+        "ru": "««С уважением» и подпись.» Z poważaniem это «с уважением».",
+        "en": "““Yours faithfully” and your signature.” Z poważaniem is “yours faithfully”."
+      },
+      "mistakes": {
+        "Buziaki i do jutra.": {
+          "ru": "Это «Целую и до завтра.» Z poważaniem это «с уважением».",
+          "en": "This says “Kisses and see you tomorrow.” Z poważaniem is “yours faithfully”."
+        },
+        "W odpowiedzi na list.": {
+          "ru": "Это «В ответ на письмо.» Z poważaniem это «с уважением».",
+          "en": "This says “In reply to the letter.” Z poważaniem is “yours faithfully”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-let-013",
+      "kind": "listen",
+      "accepted": [
+        "Z góry dziękuję za pomoc."
+      ],
+      "extra": [
+        "szybką",
+        "ponieważ"
+      ],
+      "translation": {
+        "ru": "Заранее спасибо за помощь.",
+        "en": "Thank you in advance for your help."
+      },
+      "reason": {
+        "ru": "z góry dziękuję: заранее спасибо.",
+        "en": "z góry dziękuję: thank you in advance."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-let-014",
+      "kind": "listen",
+      "accepted": [
+        "Chcę poinformować, że zmieniłam adres."
+      ],
+      "extra": [
+        "podanie",
+        "przeprowadzam"
+      ],
+      "translation": {
+        "ru": "Хочу сообщить, что я сменила адрес.",
+        "en": "I would like to inform you that I have changed my address. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "chcę poinformować, że: хочу сообщить, что.",
+        "en": "chcę poinformować, że: I would like to inform you that."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

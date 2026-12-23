@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "W sobotę i niedzielę.",
+        "Jadę na rowerze do parku.",
+        "Tak, to dobry film."
+      ],
+      "accepted": [
+        "Jadę na rowerze do parku."
+      ],
+      "say": "Co robisz w weekend?",
+      "translation": {
+        "ru": "Что ты делаешь в выходные?",
+        "en": "What are you doing at the weekend?"
+      },
+      "reason": {
+        "ru": "«Еду на велосипеде в парк.» Co robisz ждёт занятие, а не дни.",
+        "en": "“I am cycling to the park.” Co robisz wants an activity, not days."
+      },
+      "mistakes": {
+        "W sobotę i niedzielę.": {
+          "ru": "Это «В субботу и воскресенье.» Co robisz ждёт занятие, а не дни.",
+          "en": "This says “On Saturday and Sunday.” Co robisz wants an activity, not days."
+        },
+        "Tak, to dobry film.": {
+          "ru": "Это «Да, это хороший фильм.» Co robisz ждёт занятие, а не дни.",
+          "en": "This says “Yes, it is a good film.” Co robisz wants an activity, not days."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, chodzę do kina.",
+        "Tak, chodzę na basen.",
+        "Nie, nie mam książki."
+      ],
+      "accepted": [
+        "Tak, chodzę na basen."
+      ],
+      "say": "Lubisz pływać?",
+      "translation": {
+        "ru": "Ты любишь плавать?",
+        "en": "Do you like swimming?"
+      },
+      "reason": {
+        "ru": "«Да, я хожу в бассейн.» Плавают в бассейне: basen.",
+        "en": "“Yes, I go to the pool.” You swim in a pool: basen."
+      },
+      "mistakes": {
+        "Tak, chodzę do kina.": {
+          "ru": "Это «Да, я хожу в кино.» Плавают в бассейне: basen.",
+          "en": "This says “Yes, I go to the cinema.” You swim in a pool: basen."
+        },
+        "Nie, nie mam książki.": {
+          "ru": "Это «Нет, у меня нет книги.» Плавают в бассейне: basen.",
+          "en": "This says “No, I do not have a book.” You swim in a pool: basen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-013",
+      "kind": "listen",
+      "accepted": [
+        "We wtorek chodzę na basen."
+      ],
+      "extra": [
+        "dużo",
+        "ważny"
+      ],
+      "translation": {
+        "ru": "По вторникам я хожу в бассейн.",
+        "en": "On Tuesdays I go to the pool."
+      },
+      "reason": {
+        "ru": "basen: бассейн.",
+        "en": "basen: swimming pool."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-014",
+      "kind": "listen",
+      "accepted": [
+        "Latem jeżdżę w góry."
+      ],
+      "extra": [
+        "dużo",
+        "gra"
+      ],
+      "translation": {
+        "ru": "Летом я езжу в горы.",
+        "en": "In summer I go to the mountains."
+      },
+      "reason": {
+        "ru": "góry: горы.",
+        "en": "góry: mountains."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

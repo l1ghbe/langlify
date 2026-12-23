@@ -32,3 +32,29 @@ def test_other_texts_and_languages_are_not_found(visitor: TestClient) -> None:
     assert visitor.get("/api/speech/pl", params={"text": "../course.json"}).status_code == 404
     assert visitor.get("/api/speech/..", params={"text": "sklep"}).status_code in (404, 422)
     assert visitor.get("/api/speech/PL", params={"text": "sklep"}).status_code == 422
+
+
+def test_a_sentence_to_hear_is_not_shown_before_the_answer(client: TestClient) -> None:
+    items = client.get("/api/skills/pl.words.shopping").json()["exercises"]
+    reply, heard = items[10], items[12]
+    assert (reply["kind"], heard["kind"]) == ("reply", "listen")
+    assert reply["is_translation_hidden"] and heard["is_translation_hidden"]
+    assert not items[0]["is_translation_hidden"]
+    sound = client.get(f"/api/exercises/{heard['id']}/speech")
+    assert sound.headers["content-type"] == "audio/mp4"
+    solution = next(
+        file.sentences[0].solution
+        for file in read_content(CONTENT, "pl").skills
+        if file.skill == "pl.words.shopping"
+    )
+    assert solution not in str(items)
+    # The text of a translation is a secret too, so other exercises have no sound.
+    assert client.get(f"/api/exercises/{items[0]['id']}/speech").status_code == 404
+
+
+def test_a_reply_is_checked(client: TestClient) -> None:
+    item = client.get("/api/skills/pl.words.shopping").json()["exercises"][10]
+    path = f"/api/exercises/{item['id']}/attempts"
+    assert client.post(path, json={"answer": "Kartą, proszę."}).json()["verdict"] == "correct"
+    wrong = client.post(path, json={"answer": "Tak, jest tani."}).json()
+    assert (wrong["verdict"], wrong["solution"]) == ("wrong", "Kartą, proszę.")

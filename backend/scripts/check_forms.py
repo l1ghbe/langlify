@@ -233,7 +233,8 @@ PHRASES = {
 
 
 def check_known(name: str, text: str) -> None:
-    text = re.sub(r"[\[\]]", "", text)
+    # A name that the dictionary does not have.
+    text = re.sub(r"[\[\]]", "", text).replace("Wi-Fi", "internet")
     ok = all(tag != "ign" for _, _, (_, _, tag, _, _) in dictionary.analyse(text))
     report(ok, name, text)
 
@@ -300,6 +301,10 @@ def check_number_rule(rule: RulePage) -> None:
 def check_word_exercises(file: SkillFile) -> None:
     """All options must fit the phrase, so that only the meaning decides."""
     for exercise in file.choices:
+        if exercise.kind == "reply":
+            for text in (exercise.say or "", *exercise.options):
+                check_known(exercise.id, text)
+            continue
         if file.skill in PHRASES:
             # A wrong ending is a wrong spelling here, so only the right one is a word.
             check_known(exercise.id, exercise.solution)

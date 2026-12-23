@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Od wczoraj wieczorem.",
+        "Trzydzieści osiem i pół.",
+        "Dwa razy dziennie."
+      ],
+      "accepted": [
+        "Od wczoraj wieczorem."
+      ],
+      "say": "Od kiedy ma pani gorączkę?",
+      "translation": {
+        "ru": "С какого дня у вас температура?",
+        "en": "How long have you had a fever?"
+      },
+      "reason": {
+        "ru": "«Со вчерашнего вечера.» Od kiedy это «с какого времени», а не «сколько градусов».",
+        "en": "“Since yesterday evening.” Od kiedy is “since when”, not “how high”."
+      },
+      "mistakes": {
+        "Trzydzieści osiem i pół.": {
+          "ru": "Это «Тридцать восемь и пять.» Od kiedy это «с какого времени», а не «сколько градусов».",
+          "en": "This says “Thirty-eight and a half.” Od kiedy is “since when”, not “how high”."
+        },
+        "Dwa razy dziennie.": {
+          "ru": "Это «Два раза в день.» Od kiedy это «с какого времени», а не «сколько градусов».",
+          "en": "This says “Twice a day.” Od kiedy is “since when”, not “how high”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Przez katar i kaszel.",
+        "W aptece na rogu.",
+        "Trzy razy dziennie po jedzeniu."
+      ],
+      "accepted": [
+        "Trzy razy dziennie po jedzeniu."
+      ],
+      "say": "Jak często brać ten lek?",
+      "translation": {
+        "ru": "Как часто принимать это лекарство?",
+        "en": "How often should I take this medicine?"
+      },
+      "reason": {
+        "ru": "«Три раза в день после еды.» Jak często это «как часто».",
+        "en": "“Three times a day after meals.” Jak często is “how often”."
+      },
+      "mistakes": {
+        "Przez katar i kaszel.": {
+          "ru": "Это «Из-за насморка и кашля.» Jak często это «как часто».",
+          "en": "This says “Because of a runny nose and a cough.” Jak często is “how often”."
+        },
+        "W aptece na rogu.": {
+          "ru": "Это «В аптеке на углу.» Jak często это «как часто».",
+          "en": "This says “At the pharmacy on the corner.” Jak często is “how often”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-013",
+      "kind": "listen",
+      "accepted": [
+        "Przychodnia jest otwarta od ósmej."
+      ],
+      "extra": [
+        "gorączkę",
+        "ten"
+      ],
+      "translation": {
+        "ru": "Поликлиника открыта с восьми.",
+        "en": "The clinic is open from eight."
+      },
+      "reason": {
+        "ru": "przychodnia: поликлиника.",
+        "en": "przychodnia: clinic."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-014",
+      "kind": "listen",
+      "accepted": [
+        "Ten lek jest na receptę."
+      ],
+      "extra": [
+        "silny",
+        "mam"
+      ],
+      "translation": {
+        "ru": "Это лекарство по рецепту.",
+        "en": "You need a prescription for this medicine."
+      },
+      "reason": {
+        "ru": "recepta: рецепт на лекарство.",
+        "en": "recepta: prescription."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

@@ -383,6 +383,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "de-foo-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Einen Tee, bitte.",
+        "Ein Brot, bitte.",
+        "Danke, gut."
+      ],
+      "accepted": [
+        "Einen Tee, bitte."
+      ],
+      "say": "Was möchten Sie trinken?",
+      "translation": {
+        "ru": "Что вы хотите пить?",
+        "en": "What would you like to drink?"
+      },
+      "reason": {
+        "ru": "«Чай, пожалуйста.» Trinken это пить, хлеб не пьют.",
+        "en": "“A tea, please.” Trinken is to drink, and you do not drink bread."
+      },
+      "mistakes": {
+        "Ein Brot, bitte.": {
+          "ru": "Это «Хлеб, пожалуйста.» Trinken это пить, хлеб не пьют.",
+          "en": "This says “A loaf of bread, please.” Trinken is to drink, and you do not drink bread."
+        },
+        "Danke, gut.": {
+          "ru": "Это «Спасибо, хорошо.» Trinken это пить, хлеб не пьют.",
+          "en": "This says “Fine, thank you.” Trinken is to drink, and you do not drink bread."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-foo-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nein, ohne Milch.",
+        "Nein, aber ich esse Fisch.",
+        "Ja, ich trinke Wasser."
+      ],
+      "accepted": [
+        "Nein, aber ich esse Fisch."
+      ],
+      "say": "Isst du Fleisch?",
+      "translation": {
+        "ru": "Ты ешь мясо?",
+        "en": "Do you eat meat?"
+      },
+      "reason": {
+        "ru": "«Нет, но я ем рыбу.» Спрашивают о мясе и о еде: isst.",
+        "en": "“No, but I eat fish.” The question is about meat and eating: isst."
+      },
+      "mistakes": {
+        "Nein, ohne Milch.": {
+          "ru": "Это «Нет, без молока.» Спрашивают о мясе и о еде: isst.",
+          "en": "This says “No, without milk.” The question is about meat and eating: isst."
+        },
+        "Ja, ich trinke Wasser.": {
+          "ru": "Это «Да, я пью воду.» Спрашивают о мясе и о еде: isst.",
+          "en": "This says “Yes, I drink water.” The question is about meat and eating: isst."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-foo-013",
+      "kind": "listen",
+      "accepted": [
+        "Ich trinke Kaffee mit Milch."
+      ],
+      "extra": [
+        "vom",
+        "kein"
+      ],
+      "translation": {
+        "ru": "Я пью кофе с молоком.",
+        "en": "I drink coffee with milk."
+      },
+      "reason": {
+        "ru": "der Kaffee: кофе.",
+        "en": "der Kaffee: coffee."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-foo-014",
+      "kind": "listen",
+      "accepted": [
+        "Das Gemüse ist vom Markt."
+      ],
+      "extra": [
+        "kommt",
+        "gut"
+      ],
+      "translation": {
+        "ru": "Овощи с рынка.",
+        "en": "The vegetables are from the market."
+      },
+      "reason": {
+        "ru": "das Gemüse: овощи.",
+        "en": "das Gemüse: vegetables."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

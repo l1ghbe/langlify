@@ -224,7 +224,7 @@ are not shown.
 | Word topics | 39 after the three of A0; the list for A1 is in "What a level means"; about 12 words in each part |
 | Rule pages | 1 per grammar topic |
 | Word lists | 1 per word topic |
-| Exercises | 10 choices per topic, and 4 whole sentences in every grammar topic |
+| Exercises | 10 choices per topic; then 4 whole sentences in a grammar topic, or 2 replies and 2 sentences to hear in a word topic |
 | First steps (A0) | 7: the alphabet, letters with marks, pairs of letters, greetings, reading, first sentences, signs |
 | Listening texts | 3 |
 | Reading texts | 3 |
@@ -233,6 +233,15 @@ are not shown.
 | Mock test | 1: listening, reading and grammar |
 
 All content is original. Official exam texts are not copied into the repository.
+
+**From easy to hard inside a word topic.** Seven words are chosen, the last three are written from memory
+(the options stay one press away). Then the words are used: two short talks, "what do you say back?", and
+two sentences to hear and put together. The text of a sentence to hear is never sent before the answer.
+
+**The translation must not be the answer.** It is hidden behind a button where the phrase itself says
+enough: in replies, in sentences to hear, and in grammar topics from A2 where a whole word is chosen ("___
+jestem zmęczony": `bo` or `ale`). In a word topic it stays, because it is the question: only the meaning
+decides between "chleb" and "ser".
 
 The table counts the first part of each topic. More parts are added where the B1 list needs them, one
 pull request each.

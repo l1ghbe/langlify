@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Bankomat jest za rogiem.",
+        "Książka jest wypożyczona.",
+        "Proszę wypełnić ten formularz."
+      ],
+      "accepted": [
+        "Proszę wypełnić ten formularz."
+      ],
+      "say": "Chcę wysłać paczkę do Niemiec.",
+      "translation": {
+        "ru": "Я хочу отправить посылку в Германию.",
+        "en": "I want to send a parcel to Germany."
+      },
+      "reason": {
+        "ru": "«Заполните этот бланк.» На почте для посылки заполняют бланк.",
+        "en": "“Please fill in this form.” At the post office you fill in a form for a parcel."
+      },
+      "mistakes": {
+        "Bankomat jest za rogiem.": {
+          "ru": "Это «Банкомат за углом.» На почте для посылки заполняют бланк.",
+          "en": "This says “The cash machine is round the corner.” At the post office you fill in a form for a parcel."
+        },
+        "Książka jest wypożyczona.": {
+          "ru": "Это «Книга на руках.» На почте для посылки заполняют бланк.",
+          "en": "This says “The book is on loan.” At the post office you fill in a form for a parcel."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "To jest pierwsze okienko.",
+        "Ja, proszę stanąć za mną.",
+        "Kolejka jest długa."
+      ],
+      "accepted": [
+        "Ja, proszę stanąć za mną."
+      ],
+      "say": "Kto jest ostatni w kolejce?",
+      "translation": {
+        "ru": "Кто последний в очереди?",
+        "en": "Who is last in the queue?"
+      },
+      "reason": {
+        "ru": "«Я, вставайте за мной.» Kto это «кто», отвечает человек.",
+        "en": "“I am, please stand behind me.” Kto is “who”, so a person answers."
+      },
+      "mistakes": {
+        "To jest pierwsze okienko.": {
+          "ru": "Это «Это первое окошко.» Kto это «кто», отвечает человек.",
+          "en": "This says “This is the first window.” Kto is “who”, so a person answers."
+        },
+        "Kolejka jest długa.": {
+          "ru": "Это «Очередь длинная.» Kto это «кто», отвечает человек.",
+          "en": "This says “The queue is long.” Kto is “who”, so a person answers."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-013",
+      "kind": "listen",
+      "accepted": [
+        "Na poczcie jest długa kolejka."
+      ],
+      "extra": [
+        "wysłać",
+        "zamknięta"
+      ],
+      "translation": {
+        "ru": "На почте длинная очередь.",
+        "en": "There is a long queue at the post office."
+      },
+      "reason": {
+        "ru": "kolejka: очередь.",
+        "en": "kolejka: queue."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-014",
+      "kind": "listen",
+      "accepted": [
+        "Biblioteka jest zamknięta w poniedziałek."
+      ],
+      "extra": [
+        "kolejka",
+        "list"
+      ],
+      "translation": {
+        "ru": "Библиотека закрыта в понедельник.",
+        "en": "The library is closed on Monday."
+      },
+      "reason": {
+        "ru": "biblioteka: библиотека.",
+        "en": "biblioteka: library."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

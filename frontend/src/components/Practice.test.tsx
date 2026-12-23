@@ -4,7 +4,8 @@ import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { api, type Exercise, type Rule } from "../api/client";
 import { createTranslator, I18nContext, type Language } from "../i18n";
-import { buildQueue, learnedFrom, Practice } from "./Practice";
+import { TargetLanguageContext } from "../targetLanguage";
+import { buildQueue, isFromMemory, learnedFrom, Practice } from "./Practice";
 import { RulePage } from "./RulePage";
 
 const rule: Rule = {
@@ -44,6 +45,7 @@ const exercise = (id: string, state: Exercise["state"]): Exercise => ({
   topic: "biernik",
   kind: "ending",
   page: "rule",
+  is_translation_hidden: false,
   state,
   before: "Poproszę kaw",
   after: ".",
@@ -84,7 +86,9 @@ function mockAnswers() {
 const renderPractice = () =>
   render(
     <QueryClientProvider client={new QueryClient()}>
-      <Practice skillCode="x" />
+      <TargetLanguageContext value="pl">
+        <Practice skillCode="x" />
+      </TargetLanguageContext>
     </QueryClientProvider>,
   );
 
@@ -356,4 +360,70 @@ test("a sentence is put together, corrected and translated", async () => {
   await press("Дальше");
   // The mistake is back.
   expect(screen.getByText(/не подходит/)).toBeTruthy();
+});
+
+test("the last words of a topic are written from memory", () => {
+  const words = Array.from({ length: 10 }, (_, index) => ({
+    ...exercise(String(index), "new"),
+    kind: "word" as const,
+    page: "words" as const,
+  }));
+  expect(words.map((item) => isFromMemory(item, words, false)).lastIndexOf(false)).toBe(6);
+  const [first] = words;
+  if (!first) throw new Error("no words");
+  expect(isFromMemory(first, words, true)).toBe(true);
+  expect(isFromMemory({ ...first, kind: "reply" }, words, true)).toBe(false);
+});
+
+test("a reply is chosen, and the translation opens on request", async () => {
+  const reply = {
+    ...exercise("1", "new"),
+    kind: "reply" as const,
+    before: "",
+    after: "",
+    say: "Kartą czy gotówką?",
+    options: ["Kartą.", "Paragon."],
+    translation: "Картой или наличными?",
+    is_translation_hidden: true,
+  };
+  vi.spyOn(api, "skill").mockResolvedValue(skill(reply));
+  const answer = vi.spyOn(api, "answer").mockResolvedValue({
+    verdict: "correct",
+    solution: "Kartą.",
+    accepted: "Kartą.",
+    reason: "Нужно выбрать",
+    returns_in_days: null,
+  });
+  renderPractice();
+  expect(await screen.findByText("Kartą czy gotówką?")).toBeTruthy();
+  expect(screen.queryByText("Картой или наличными?")).toBeNull();
+  await userEvent.click(screen.getByRole("button", { name: "Показать перевод" }));
+  expect(screen.getByText("Картой или наличными?")).toBeTruthy();
+  await userEvent.click(screen.getByRole("button", { name: "Kartą." }));
+  expect(answer).toHaveBeenCalledWith("1", "Kartą.");
+  expect(await screen.findByText("Нужно выбрать")).toBeTruthy();
+});
+
+test("a sentence is heard and put together", async () => {
+  const played: string[] = [];
+  vi.stubGlobal(
+    "Audio",
+    class {
+      constructor(src: string) {
+        played.push(src);
+      }
+      play() {
+        return Promise.resolve();
+      }
+      pause() {}
+    },
+  );
+  const heard = { ...exercise("7", "new"), kind: "listen" as const, tiles: ["jest", "to", "kawa"], is_translation_hidden: true };
+  vi.spyOn(api, "skill").mockResolvedValue(skill(heard));
+  renderPractice();
+  await userEvent.click(await screen.findByRole("button", { name: "Слушать" }));
+  expect(played).toEqual(["/api/exercises/7/speech"]);
+  expect(screen.queryByText(heard.translation)).toBeNull();
+  expect(screen.getByRole("button", { name: "kawa" })).toBeTruthy();
+  vi.unstubAllGlobals();
 });
