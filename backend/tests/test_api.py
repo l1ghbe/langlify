@@ -5,6 +5,8 @@ from fastapi.testclient import TestClient
 from sqlalchemy import Connection
 from sqlalchemy.orm import Session
 
+from app.config import get_settings
+from app.content import read_content
 from app.services.reports import list_reports
 from tests.conftest import Clock
 
@@ -34,6 +36,7 @@ def test_solution_is_not_sent_before_the_answer(client: TestClient) -> None:
         "before",
         "after",
         "options",
+        "say",
         "tiles",
         "wrong",
         "hint",
@@ -41,6 +44,19 @@ def test_solution_is_not_sent_before_the_answer(client: TestClient) -> None:
         "state",
         "page",
     }
+    assert exercise["say"] is None
+
+
+def test_the_first_steps_can_be_heard(client: TestClient) -> None:
+    code = "pl.sounds.alphabet"
+    page = client.get(f"/api/skills/{code}/rule").json()
+    assert page["kind"] == "letters"
+    # 32 letters, and three that only foreign words have.
+    assert [len(group["letters"]) for group in page["groups"]] == [32, 3]
+    [first, *_] = client.get(f"/api/skills/{code}").json()["exercises"]
+    assert (first["kind"], first["say"], first["page"]) == ("sound", "woda", "letters")
+    result = client.post(f"/api/exercises/{first['id']}/attempts", json={"answer": "w"}).json()
+    assert result["solution"] == "woda"
 
 
 def test_correct_answer(client: TestClient) -> None:
@@ -116,7 +132,10 @@ def test_rule_page_follows_the_language(client: TestClient) -> None:
 
 def test_home_shows_all_sections_and_progress(client: TestClient, clock: Clock) -> None:
     home = client.get("/api/home").json()
-    assert [len(section["topics"]) for section in home["sections"]] == [7, 6, 5, 4]
+    [course] = read_content(get_settings().content_dir).courses
+    assert [(section["code"], len(section["topics"])) for section in home["sections"]] == [
+        (section.code, len(section.topics)) for section in course.sections
+    ]
     parts = {
         part["code"]: {**part, "name": topic["name"]}
         for section in home["sections"]
@@ -134,7 +153,7 @@ def test_home_shows_all_sections_and_progress(client: TestClient, clock: Clock) 
 
     answer(client, "a")
     home = client.get("/api/home").json()
-    topics = {topic["code"]: topic for topic in home["sections"][0]["topics"]}
+    topics = {topic["code"]: topic for section in home["sections"] for topic in section["topics"]}
     accusative = topics["pl.case.accusative"]
     assert (accusative["answered"], accusative["total"], accusative["due"]) == (1, 14, 0)
     # The topic left in the middle is offered before a new one.
@@ -179,7 +198,8 @@ def test_a_colour_has_three_forms_and_a_square_instead_of_a_gender(client: TestC
 def test_a_topic_has_parts_and_the_roadmap_has_the_same_ones(client: TestClient) -> None:
     home = client.get("/api/home").json()
     assert [level["code"] for level in home["levels"]] == ["A0", "A1", "A2", "B1"]
-    genitive = home["sections"][0]["topics"][1]
+    topics = {topic["code"]: topic for section in home["sections"] for topic in section["topics"]}
+    genitive = topics["pl.case.genitive"]
     assert [(part["code"], part["level"]) for part in genitive["parts"]] == [
         ("pl.case.genitive", "A1"),
         ("pl.case.genitive.a2", "A2"),
@@ -190,7 +210,7 @@ def test_a_topic_has_parts_and_the_roadmap_has_the_same_ones(client: TestClient)
 
 def test_the_next_topic_follows_the_chosen_level(client: TestClient) -> None:
     assert client.get("/api/me").json()["level"] is None
-    assert client.get("/api/home").json()["next_topic"]["code"] == "pl.words.start"
+    assert client.get("/api/home").json()["next_topic"]["code"] == "pl.sounds.alphabet"
 
     assert client.patch("/api/me", json={"level": "A2"}).json()["level"] == "A2"
     assert client.get("/api/home").json()["next_topic"]["code"] == "pl.case.dative"

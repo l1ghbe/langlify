@@ -1,0 +1,259 @@
+{
+  "skill": "pl.sentence.adjectives",
+  "name": "przymiotnik",
+  "title": {
+    "ru": "Какой, какого, каким",
+    "en": "Describing things in any phrase"
+  },
+  "idea": {
+    "text": {
+      "ru": "Слово «какой» меняется вместе с предметом, как и по-русски.",
+      "en": "The describing word changes together with the thing it describes."
+    },
+    "example": {
+      "text": "Szukam dobr[ego] lekarza.",
+      "translation": {
+        "ru": "Я ищу хорошего врача.",
+        "en": "I am looking for a good doctor."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Рассказать, что у тебя есть или чего нет.",
+        "en": "To say what you have or do not have."
+      },
+      "example": {
+        "text": "Nie mam duż[ej] torby.",
+        "translation": {
+          "ru": "У меня нет большой сумки.",
+          "en": "I do not have a big bag."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Описать место.",
+        "en": "To describe a place."
+      },
+      "example": {
+        "text": "Mieszkam w now[ym] domu.",
+        "translation": {
+          "ru": "Я живу в новом доме.",
+          "en": "I live in a new house."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Рассказать о людях.",
+        "en": "To talk about people."
+      },
+      "example": {
+        "text": "To są mil[i] ludzie.",
+        "translation": {
+          "ru": "Это приятные люди.",
+          "en": "They are nice people."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Он и оно",
+        "en": "A “he” or “it” word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "какой?",
+            "en": "which?"
+          },
+          "form": "now[y] dom, now[e] okno"
+        },
+        {
+          "who": {
+            "ru": "нет какого?",
+            "en": "none of which?"
+          },
+          "form": "now[ego] domu"
+        },
+        {
+          "who": {
+            "ru": "помогаю какому?",
+            "en": "helping which?"
+          },
+          "form": "now[emu] sąsiadowi"
+        },
+        {
+          "who": {
+            "ru": "вижу какого? (люди, животные)",
+            "en": "seeing which? (people, animals)"
+          },
+          "form": "now[ego] sąsiada"
+        },
+        {
+          "who": {
+            "ru": "вижу какой? (предметы)",
+            "en": "seeing which? (things)"
+          },
+          "form": "now[y] dom",
+          "note": {
+            "ru": "Предмет не меняется.",
+            "en": "A thing does not change."
+          }
+        },
+        {
+          "who": {
+            "ru": "с каким?",
+            "en": "with which?"
+          },
+          "form": "z now[ym] sąsiadem"
+        },
+        {
+          "who": {
+            "ru": "в каком?",
+            "en": "in which?"
+          },
+          "form": "w now[ym] domu",
+          "note": {
+            "ru": "По-русски «-ым» и «-ом», а здесь одно -ym.",
+            "en": "The same -ym as after “with”."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Она",
+        "en": "A “she” word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "какая?",
+            "en": "which?"
+          },
+          "form": "now[a] praca"
+        },
+        {
+          "who": {
+            "ru": "нет какой?",
+            "en": "none of which?"
+          },
+          "form": "now[ej] pracy"
+        },
+        {
+          "who": {
+            "ru": "вижу какую?",
+            "en": "seeing which?"
+          },
+          "form": "now[ą] pracę"
+        },
+        {
+          "who": {
+            "ru": "с какой?",
+            "en": "with which?"
+          },
+          "form": "z now[ą] pracą",
+          "note": {
+            "ru": "Одно и то же -ą.",
+            "en": "The same -ą."
+          }
+        },
+        {
+          "who": {
+            "ru": "в какой?",
+            "en": "in which?"
+          },
+          "form": "w now[ej] pracy"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Они",
+        "en": "Many"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "какие? (есть мужчина)",
+            "en": "which? (with a man among them)"
+          },
+          "form": "now[i] sąsiedzi"
+        },
+        {
+          "who": {
+            "ru": "какие? (все остальные)",
+            "en": "which? (all the rest)"
+          },
+          "form": "now[e] domy"
+        },
+        {
+          "who": {
+            "ru": "нет каких? в каких?",
+            "en": "none of which? in which?"
+          },
+          "form": "now[ych] domów"
+        },
+        {
+          "who": {
+            "ru": "помогаю каким?",
+            "en": "helping which?"
+          },
+          "form": "now[ym] sąsiadom"
+        },
+        {
+          "who": {
+            "ru": "с какими?",
+            "en": "with which?"
+          },
+          "form": "z now[ymi] sąsiadami"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "После k и g вместо y пишут i, а вместо e пишут ie.",
+        "en": "After k and g, y turns into i, and e into ie."
+      },
+      "example": {
+        "text": "Lubię polsk[ie] filmy.",
+        "translation": {
+          "ru": "Я люблю польские фильмы.",
+          "en": "I like Polish films."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "О группе, где есть мужчина, форма другая, и буква перед концом может смениться: dobry, dobrzy.",
+        "en": "For a group with a man the form is different, and the letter before it may change: dobry, dobrzy."
+      },
+      "example": {
+        "text": "To są dobrz[y] lekarze.",
+        "translation": {
+          "ru": "Это хорошие врачи.",
+          "en": "They are good doctors."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/adjectives/full-declension",
+    "https://elon.io/grammar/polish/adjectives/agreement-overview",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

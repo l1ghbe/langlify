@@ -9,15 +9,21 @@
         "en": "First steps"
       },
       "about": {
-        "ru": "Прочитаешь вывеску и поздороваешься.",
-        "en": "Read a sign and say hello."
+        "ru": "Узнаешь буквы и звуки, прочитаешь вывеску, поздороваешься и спросишь «что это?».",
+        "en": "Learn the letters and sounds, read a sign, say hello and ask “what is this?”."
       },
       "start": {
         "ru": "Начинаю с нуля",
         "en": "I am starting from zero"
       },
       "parts": [
-        "pl.words.start"
+        "pl.sounds.alphabet",
+        "pl.sounds.marks",
+        "pl.sounds.pairs",
+        "pl.words.start",
+        "pl.sounds.reading",
+        "pl.words.first",
+        "pl.words.signs"
       ]
     },
     {
@@ -92,8 +98,17 @@
         "en": "I can talk about familiar things"
       },
       "parts": [
+        "pl.sentence.linking",
+        "pl.words.home",
+        "pl.sentence.adjectives",
+        "pl.words.work",
+        "pl.sentence.comparison",
         "pl.case.genitive.b1",
+        "pl.words.health",
+        "pl.sentence.pronouns",
         "pl.verb.aspect.b1",
+        "pl.words.travel",
+        "pl.sentence.which",
         "pl.words.colours.b1"
       ]
     }
@@ -113,6 +128,103 @@
     }
   ],
   "sections": [
+    {
+      "code": "pl.sounds",
+      "title": {
+        "ru": "Звуки",
+        "en": "Sounds"
+      },
+      "about": {
+        "ru": "С нуля: какая буква как звучит и как прочитать слово.",
+        "en": "From zero: what each letter sounds like and how to read a word."
+      },
+      "topics": [
+        {
+          "code": "pl.sounds.alphabet",
+          "name": "alfabet",
+          "title": {
+            "ru": "Алфавит",
+            "en": "The alphabet"
+          },
+          "example": {
+            "text": "[ł]adny",
+            "translation": {
+              "ru": "красивый",
+              "en": "pretty"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sounds.alphabet",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "pl.sounds.marks",
+          "name": "ą, ę, ł, ó",
+          "title": {
+            "ru": "Буквы со значками",
+            "en": "Letters with marks"
+          },
+          "example": {
+            "text": "r[ę]ka",
+            "translation": {
+              "ru": "рука",
+              "en": "hand"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sounds.marks",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "pl.sounds.pairs",
+          "name": "sz, cz, rz",
+          "title": {
+            "ru": "Две буквы, один звук",
+            "en": "Two letters, one sound"
+          },
+          "example": {
+            "text": "[sz]koła",
+            "translation": {
+              "ru": "школа",
+              "en": "school"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sounds.pairs",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "pl.sounds.reading",
+          "name": "czytamy",
+          "title": {
+            "ru": "Читаем слова целиком",
+            "en": "Reading whole words"
+          },
+          "example": {
+            "text": "[Dziękuję]!",
+            "translation": {
+              "ru": "Спасибо!",
+              "en": "Thank you!"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sounds.reading",
+              "level": "A0"
+            }
+          ]
+        }
+      ]
+    },
     {
       "code": "pl.cases",
       "title": {
@@ -457,10 +569,10 @@
       "topics": [
         {
           "code": "pl.words.start",
-          "name": "pierwsze kroki",
+          "name": "na początek",
           "title": {
-            "ru": "Буквы, звуки, приветствия",
-            "en": "Letters, sounds, greetings"
+            "ru": "Приветствия и вежливые слова",
+            "en": "Greetings and polite words"
           },
           "example": {
             "text": "[Dzień] dobry!",
@@ -472,6 +584,48 @@
           "parts": [
             {
               "code": "pl.words.start",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.first",
+          "name": "pierwsze zdania",
+          "title": {
+            "ru": "Первые фразы",
+            "en": "First sentences"
+          },
+          "example": {
+            "text": "[Co] to jest?",
+            "translation": {
+              "ru": "Что это?",
+              "en": "What is this?"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.first",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.signs",
+          "name": "napisy",
+          "title": {
+            "ru": "Вывески и таблички",
+            "en": "Signs"
+          },
+          "example": {
+            "text": "Gdzie jest [wyjście]?",
+            "translation": {
+              "ru": "Где выход?",
+              "en": "Where is the exit?"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.signs",
               "level": "A0"
             }
           ]
@@ -579,6 +733,90 @@
               "level": "A1"
             }
           ]
+        },
+        {
+          "code": "pl.words.home",
+          "name": "mieszkanie",
+          "title": {
+            "ru": "Дом и квартира",
+            "en": "Home"
+          },
+          "example": {
+            "text": "Szukam [mieszkania].",
+            "translation": {
+              "ru": "Я ищу квартиру.",
+              "en": "I am looking for a flat."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.home",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.work",
+          "name": "praca",
+          "title": {
+            "ru": "Работа",
+            "en": "Work"
+          },
+          "example": {
+            "text": "Mam [umowę] na rok.",
+            "translation": {
+              "ru": "У меня договор на год.",
+              "en": "I have a contract for a year."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.work",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.health",
+          "name": "zdrowie",
+          "title": {
+            "ru": "Здоровье",
+            "en": "Health"
+          },
+          "example": {
+            "text": "Boli mnie [ząb].",
+            "translation": {
+              "ru": "У меня болит зуб.",
+              "en": "I have a toothache."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.health",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.travel",
+          "name": "podróże",
+          "title": {
+            "ru": "Путешествия",
+            "en": "Travel"
+          },
+          "example": {
+            "text": "Mam [bilet] do Gdańska.",
+            "translation": {
+              "ru": "У меня билет до Гданьска.",
+              "en": "I have a ticket to Gdańsk."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.travel",
+              "level": "B1"
+            }
+          ]
         }
       ]
     },
@@ -674,6 +912,124 @@
             {
               "code": "pl.number.date",
               "level": "A2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "pl.sentences",
+      "title": {
+        "ru": "Фразы",
+        "en": "Sentences"
+      },
+      "about": {
+        "ru": "Описать, сравнить и связать две мысли в одну.",
+        "en": "Describe, compare and join two thoughts into one."
+      },
+      "topics": [
+        {
+          "code": "pl.sentence.adjectives",
+          "name": "przymiotnik",
+          "title": {
+            "ru": "Какой, какого, каким",
+            "en": "Describing things"
+          },
+          "example": {
+            "text": "Szukam dobr[ego] lekarza.",
+            "translation": {
+              "ru": "Я ищу хорошего врача.",
+              "en": "I am looking for a good doctor."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sentence.adjectives",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.sentence.comparison",
+          "name": "stopniowanie",
+          "title": {
+            "ru": "Больше, лучше, самый",
+            "en": "Bigger, better, the best"
+          },
+          "example": {
+            "text": "Ten pokój jest tań[szy].",
+            "translation": {
+              "ru": "Эта комната дешевле.",
+              "en": "This room is cheaper."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sentence.comparison",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.sentence.pronouns",
+          "name": "zaimki",
+          "title": {
+            "ru": "Его, ему, никто, свой",
+            "en": "Him, to him, nobody, my own"
+          },
+          "example": {
+            "text": "[Nikt] nic nie powiedział.",
+            "translation": {
+              "ru": "Никто ничего не сказал.",
+              "en": "Nobody said anything."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sentence.pronouns",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.sentence.linking",
+          "name": "spójniki",
+          "title": {
+            "ru": "Что, чтобы, потому что",
+            "en": "That, so that, because"
+          },
+          "example": {
+            "text": "Chcę, [żebyś] mi pomógł.",
+            "translation": {
+              "ru": "Я хочу, чтобы ты мне помог.",
+              "en": "I want you to help me."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sentence.linking",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.sentence.which",
+          "name": "który",
+          "title": {
+            "ru": "Который, которую, с которым",
+            "en": "Who, which, that"
+          },
+          "example": {
+            "text": "To książka, któr[ą] czytam.",
+            "translation": {
+              "ru": "Это книга, которую я читаю.",
+              "en": "This is the book I am reading."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sentence.which",
+              "level": "B1"
             }
           ]
         }

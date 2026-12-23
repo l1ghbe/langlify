@@ -322,7 +322,7 @@ main {
 /* Whole words are too long for a row on a phone, so they stand one under another. */
 .endings-words {
   grid-template-columns: 1fr;
-  gap: 8px;
+  gap: 14px;
 }
 
 /* A word that comes back is typed. */
@@ -615,7 +615,7 @@ main {
 .key-options {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 14px;
   margin-top: 16px;
 }
 .key-options button {
@@ -872,8 +872,8 @@ h1.sentence-task {
 }
 
 .endings-words .ending {
-  height: 52px;
-  padding-bottom: 4px;
+  height: 68px;
+  padding: 0 16px 6px;
   font-size: 42px;
 }
 
@@ -903,7 +903,8 @@ h1.sentence-task {
     transform var(--time-control) var(--ease);
 }
 
-a.primary {
+a.primary,
+a.secondary {
   display: inline-flex;
   align-items: center;
   gap: 0.3em;
@@ -1151,7 +1152,7 @@ a.primary {
 
 .start-answers {
   display: grid;
-  gap: 10px;
+  gap: 14px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -2506,7 +2507,7 @@ li:not(:last-child) > .step::before {
 .story-options {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
-  gap: 10px;
+  gap: 14px;
 }
 
 .story-options button {
@@ -2709,11 +2710,15 @@ li:not(:last-child) > .step::before {
   display: block;
   font-family: var(--display);
   font-weight: 900;
-  /* The longest name, "miejscownik", has to fit on a phone. */
   font-size: clamp(72px, 23vw, 190px);
   line-height: 0.95;
   letter-spacing: var(--tracking);
   color: var(--pink);
+}
+
+/* The longest word, "stopniowanie", has to fit on a phone. */
+.rule-name[data-long="true"] {
+  font-size: clamp(64px, 19vw, 190px);
 }
 
 .rule-title {
@@ -2797,6 +2802,69 @@ li:not(:last-child) > .step::before {
 
 .words .signal {
   font-size: 30px;
+}
+
+/* The first steps: the sign is the picture. */
+.letter-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 36px 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Next to the title of the group on a desktop there is no room for so many. */
+.rule section > .letter-list {
+  grid-column: 1 / -1;
+}
+
+.rule section:has(> .letter-list) {
+  row-gap: 24px;
+}
+
+/* The word to listen to, before the answer. */
+.phrase-side > .listen {
+  margin-top: 20px;
+}
+
+.letters-about {
+  max-width: 34em;
+  margin-bottom: 24px;
+}
+
+.letter-list li {
+  padding-top: 14px;
+  border-top: 3px solid rgb(255 176 208 / 0.45);
+}
+
+.rule .letter-sign {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 84px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+}
+
+/* A whole word: the longest one has to fit a narrow phone. */
+.rule .letter-sign[data-word="true"] {
+  font-size: 58px;
+}
+
+.letter-sound {
+  margin-top: 4px;
+  font-size: 19px;
+  line-height: 26px;
+}
+
+.letter-word {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 8px;
 }
 
 /* The outline keeps dark colours visible on the green background. */

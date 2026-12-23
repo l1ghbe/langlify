@@ -107,6 +107,7 @@ beforeEach(() => {
         before: "Piję kaw",
         after: ".",
         options: ["a", "ę"],
+        say: null,
         tiles: [],
         wrong: null,
         hint: null,
@@ -349,6 +350,8 @@ test("the week is shown without judging, and practice leads on to the next topic
   await userEvent.click(screen.getByRole("button", { name: "ę" }));
   await userEvent.click(await screen.findByRole("button", { name: "Закончить" }));
   const next = await screen.findByRole("link", { name: "Дальше: Часть A1 dopełniacz" });
+  // The next topic is an offer, not the only way out.
+  expect(screen.getByRole("link", { name: "На главный экран" }).getAttribute("href")).toBe("/");
   expect(next.getAttribute("href")).toBe("/pl/case/genitive/a1");
 });
 

@@ -12,6 +12,7 @@ from app.config import get_settings
 from app.content import (
     Content,
     Course,
+    LetterPage,
     RulePage,
     SkillFile,
     StoryAnswer,
@@ -35,6 +36,8 @@ CASE_TAGS = {
 
 VERBS = "pl.verb."
 NUMBERS_AND_TIME = "pl.number."
+# Their rule pages have tables of any kind, like the ones about numbers.
+WITH_TABLES = (NUMBERS_AND_TIME, "pl.sentence.")
 # The dictionary also has a rare "kupić", "to pile up". Everybody understands "to buy".
 RARE_VERBS = {("kupić", "imperf")}
 
@@ -206,8 +209,9 @@ def readings(word: str) -> set[str]:
     return found
 
 
-# Greetings and spelling: the dictionary only has to know the words.
-PHRASES = "pl.words.start"
+# Letters, and words of any kind: the dictionary only has to know them.
+SOUNDS = "pl.sounds."
+PHRASES = {"pl.words.start", "pl.words.first", "pl.words.signs"}
 
 
 def check_known(name: str, text: str) -> None:
@@ -217,7 +221,7 @@ def check_known(name: str, text: str) -> None:
 
 
 def check_words(page: WordPage) -> None:
-    if page.skill == PHRASES:
+    if page.skill in PHRASES:
         for item in page.words:
             check_known(page.name, item.word)
             check_known(page.name, item.example.text)
@@ -237,6 +241,21 @@ def check_words(page: WordPage) -> None:
             report("pl:nom" in readings(item.word), page.name, item.word, "plural")
         for word in marked_words(item.example.text):
             report(bool(readings(word)), page.name, word)
+
+
+def check_letters(page: LetterPage) -> None:
+    for group in page.groups:
+        for item in group.letters:
+            check_known(page.name, item.example.text)
+
+
+def check_sounds(file: SkillFile) -> None:
+    """A wrong option is often a wrong spelling, so only the right one has to be a word."""
+    for exercise in file.choices:
+        if len(exercise.solution) > 1:
+            check_known(exercise.id, exercise.solution)
+        if exercise.say:
+            check_known(exercise.id, exercise.say)
 
 
 def check_number_exercises(file: SkillFile) -> None:
@@ -263,7 +282,7 @@ def check_number_rule(rule: RulePage) -> None:
 def check_word_exercises(file: SkillFile) -> None:
     """All options must fit the phrase, so that only the meaning decides."""
     for exercise in file.choices:
-        if file.skill == PHRASES:
+        if file.skill in PHRASES:
             # A wrong ending is a wrong spelling here, so only the right one is a word.
             check_known(exercise.id, exercise.solution)
             if exercise.kind == "word":
@@ -384,20 +403,24 @@ def main() -> int:
             check_exercises(file, CASE_TAGS[file.skill])
         elif file.skill.startswith(VERBS):
             check_verb_exercises(file)
-        elif file.skill.startswith(NUMBERS_AND_TIME):
+        elif file.skill.startswith(WITH_TABLES):
             check_number_exercises(file)
+        elif file.skill.startswith(SOUNDS):
+            check_sounds(file)
         else:
             check_word_exercises(file)
         check_sentences(file)
     for rule in content.rules:
         if rule.skill.startswith(VERBS):
             check_verb_rule(rule)
-        elif rule.skill.startswith(NUMBERS_AND_TIME):
+        elif rule.skill.startswith(WITH_TABLES):
             check_number_rule(rule)
         else:
             check_rule(rule, CASE_TAGS[rule.skill])
     for page in content.words:
         check_words(page)
+    for letters in content.letters:
+        check_letters(letters)
     check_exam_texts(content)
     check_comparisons(content)
     check_sheets(content)

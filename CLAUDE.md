@@ -24,7 +24,7 @@ starting a step: it is the source of truth for scope, rules, data model and orde
   compare it with the new regulation when it is published.
 - A topic has parts, one for each level; the code of a part is the `skill` of its files. All planned
   parts are already in `content/<language>/course.json`, in a section and in a level. To write one, add
-  `exercises/<topic>.json` and `rules/<topic>.json` or `words/<topic>.json`, and "soon" goes away by itself.
+  `exercises/<topic>.json` and `rules/`, `words/` or `letters/<topic>.json`, and "soon" goes away by itself.
 
 ## Commands
 
@@ -48,7 +48,8 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
 - `domain/` is pure: no FastAPI, no SQLAlchemy, no reading of the clock. Time is a parameter.
 - `api/` holds no business rules. `services/` holds use cases.
 - An attempt and its review card are saved in one transaction.
-- The solution is never sent to the browser before an answer.
+- The solution is never sent to the browser before an answer. The only exception is `say` of a `sound`
+  exercise: there the word is heard first (SPEC, "The first steps").
 - The code knows nothing about a particular language: sections, topics and rules come from
   `content/<language>/` (SPEC, "Many languages, one app"). No `if language == "pl"` in screens or
   services.
@@ -68,8 +69,10 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
   correct answer. Example of a trap: "Lubię muzyka" is correct Polish ("I like the musician").
 - `check_forms` handles nouns, adjectives and verbs. A new case is one line in `CASE_TAGS`. A verb
   exercise needs `form`, for example `past:sg:f:1`; the names are described in `verb_forms`.
-- Topics of `pl.numbers` have `tables` on the rule page: any rows, for example the hours. Their
+- Topics of `pl.numbers` and `pl.sentences` have `tables` on the rule page: any rows, for example the hours. Their
   exercises set `form` when the case matters: `sg:loc:f`. The rest is only checked for existing words.
+- Topics of `<language>.sounds` (A0) have a page in `letters/` and exercises of the kind `sound`. The question
+  must make sense without the voice.
 - In rule pages the ending is in brackets: `Piję kaw[ę].` An example of another case sets `case`.
 - `human_reviewed` stays `false` until a fluent speaker has read the item.
 - Never copy texts from official exams.
