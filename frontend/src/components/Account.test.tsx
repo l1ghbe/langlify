@@ -19,6 +19,7 @@ const anna: Me = {
 const home: HomeData = {
   language: "pl",
   letters: "",
+  keys: { found: 0, total: 0 },
   due: 0,
   next_topic: null,
   levels: [{ code: "A1", title: "Первые фразы", about: "", start: "Знаю слова", parts: [] }],

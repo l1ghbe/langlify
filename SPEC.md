@@ -543,7 +543,7 @@ Accounts must be finished before the app is available to anyone else.
 
 ### Keys to a language
 
-A proposal, not approved yet. Every language has a few patterns that open hundreds of words at once to
+Done for Polish. Every language has a few patterns that open hundreds of words at once to
 somebody who already knows another one. They are the first thing to show at A0: ten minutes, and the
 new language stops looking foreign.
 
