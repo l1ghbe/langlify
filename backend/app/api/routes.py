@@ -22,7 +22,12 @@ from app.api.schemas import (
     ExamPracticeOut,
     ExamTestOut,
     ExerciseOut,
+    FoundKeyOut,
     HomeOut,
+    KeyGuessIn,
+    KeyGuessOut,
+    KeyOut,
+    KeysProgressOut,
     LevelOut,
     MeOut,
     MeUpdate,
@@ -54,6 +59,7 @@ from app.services.exams import (
     set_goal,
 )
 from app.services.home import PartProgress, count_answers, is_level, read_comparison, read_home
+from app.services.keys import find_key, list_keys
 from app.services.mock_exam import (
     WrongMomentError,
     drop_test,
@@ -124,6 +130,7 @@ def read_home_screen(
     session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
 ) -> HomeOut:
     home = read_home(session, user, now)
+    keys = list_keys(session, user)
 
     def part(item: PartProgress) -> PartOut:
         return PartOut(
@@ -193,7 +200,21 @@ def read_home_screen(
             for section, topics in home.sections
         ],
         stories=[StoryCardOut.of(item, language) for item in list_stories(session, user)],
+        keys=KeysProgressOut(found=sum(is_found for _, is_found in keys), total=len(keys)),
     )
+
+
+@router.get("/keys")
+def read_keys(session: SessionDep, user: UserDep) -> list[KeyOut]:
+    return [KeyOut.of(key, is_found) for key, is_found in list_keys(session, user)]
+
+
+@router.post("/keys/{code}/guess")
+def guess_key(
+    code: str, sent: KeyGuessIn, session: SessionDep, user: UserDep, now: NowDep
+) -> KeyGuessOut:
+    key = find_key(session, user, code, now)
+    return KeyGuessOut(is_right=sent.answer == key.guess.answer, found=FoundKeyOut.of(key))
 
 
 @router.get("/stories/{code}")

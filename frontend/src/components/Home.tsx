@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import type { HomeData, Me, Start } from "../api/client";
 import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
-import { partPath, type Place, placesByCode, practicePath } from "../map";
+import { keysPath, partPath, type Place, placesByCode, practicePath } from "../map";
 import { codePath, Link, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { isDone } from "./Progress";
@@ -154,6 +154,25 @@ interface HomeProps {
   onStart: (start: Start) => void;
 }
 
+/** Patterns to guess. Once they are all found, the shelf is still one press away. */
+function KeysLink({ home }: { home: HomeData }) {
+  const { t } = useI18n();
+  const { found, total } = home.keys;
+  if (!total) return null;
+  return (
+    <Link className="keys-link" href={keysPath(home)} opens={{ name: t("keys") }}>
+      <span className="keys-link-name">{t("keys")}</span>
+      <span className="keys-link-about">{t("keysTeaser")}</span>
+      <span className="keys-link-count">
+        <span aria-hidden="true">
+          {found}/{total}
+        </span>
+        <span className="visually-hidden">{t("keysFound", { found, total })}</span>
+      </span>
+    </Link>
+  );
+}
+
 /** What to do today, and the whole way from the first letters. */
 export function Home({ home, me, onStart }: HomeProps) {
   const { t, plural } = useI18n();
@@ -181,6 +200,7 @@ export function Home({ home, me, onStart }: HomeProps) {
   return (
     <div className="home">
       <Today home={home} places={places} />
+      <KeysLink home={home} />
       <section aria-labelledby="roadmap">
         <div className="roadmap-head">
           <div>

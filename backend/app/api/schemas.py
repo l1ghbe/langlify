@@ -16,6 +16,8 @@ from app.content import (
     ExamPractice,
     ExamQuestion,
     ExamTask,
+    Key,
+    KeyPair,
     RuleExample,
     RulePage,
     RulePoint,
@@ -368,6 +370,60 @@ class DayOut(BaseModel):
     answers: int
 
 
+class FoundKeyOut(BaseModel):
+    """What is told only after a guess."""
+
+    sign: str
+    title: str
+    answer: str
+    rule: str
+    limit: str
+    opens: list[KeyPair]
+
+    @classmethod
+    def of(cls, key: Key) -> Self:
+        return cls(
+            sign=key.sign,
+            title=key.title,
+            answer=key.guess.answer,
+            rule=key.rule,
+            limit=key.limit,
+            opens=key.opens,
+        )
+
+
+class KeyOut(BaseModel):
+    code: str
+    pairs: list[KeyPair]
+    word: str
+    options: list[str]
+    found: FoundKeyOut | None
+
+    @classmethod
+    def of(cls, key: Key, is_found: bool) -> Self:
+        return cls(
+            code=key.code,
+            pairs=key.pairs,
+            word=key.guess.word,
+            options=key.guess.options,
+            found=FoundKeyOut.of(key) if is_found else None,
+        )
+
+
+class KeyGuessIn(BaseModel):
+    answer: str = Field(max_length=200)
+
+
+class KeyGuessOut(BaseModel):
+    is_right: bool
+    found: FoundKeyOut
+
+
+class KeysProgressOut(BaseModel):
+    found: int
+    total: int
+
+
 class HomeOut(BaseModel):
     language: str
     letters: str
@@ -377,6 +433,7 @@ class HomeOut(BaseModel):
     exams: list[ExamOut]
     sections: list[SectionOut]
     stories: list[StoryCardOut]
+    keys: KeysProgressOut
 
 
 class SkillOut(BaseModel):

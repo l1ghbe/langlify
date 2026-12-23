@@ -1,0 +1,311 @@
+{
+  "language": "pl",
+  "known": "en",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Polish_orthography",
+    "https://en.wikipedia.org/wiki/Polish_phonology"
+  ],
+  "keys": [
+    {
+      "code": "pl.key.en.w",
+      "sign": "w",
+      "title": "The letter w sounds like v",
+      "pairs": [
+        {
+          "word": "[w]izyta",
+          "meaning": "[v]isit"
+        },
+        {
+          "word": "[w]ulkan",
+          "meaning": "[v]olcano"
+        },
+        {
+          "word": "[w]anilia",
+          "meaning": "[v]anilla"
+        }
+      ],
+      "guess": {
+        "word": "[w]illa",
+        "options": [
+          "wall",
+          "will",
+          "villa"
+        ],
+        "answer": "villa"
+      },
+      "rule": "Polish has no letter v in its own words. Read w as v, and many words turn into ones you know.",
+      "limit": "At the end of a word it sounds like f: Kraków. The English w sound has its own letter, ł.",
+      "opens": [
+        {
+          "word": "[w]iza",
+          "meaning": "[v]isa"
+        },
+        {
+          "word": "[w]itamina",
+          "meaning": "[v]itamin"
+        },
+        {
+          "word": "[w]eranda",
+          "meaning": "[v]eranda"
+        },
+        {
+          "word": "[w]ideo",
+          "meaning": "[v]ideo"
+        }
+      ]
+    },
+    {
+      "code": "pl.key.en.k",
+      "sign": "k",
+      "title": "Where English writes c, Polish writes k",
+      "pairs": [
+        {
+          "word": "[k]lub",
+          "meaning": "[c]lub"
+        },
+        {
+          "word": "do[k]tor",
+          "meaning": "do[c]tor"
+        },
+        {
+          "word": "[k]oncert",
+          "meaning": "[c]oncert"
+        }
+      ],
+      "guess": {
+        "word": "[k]olor",
+        "options": [
+          "colour",
+          "corner",
+          "collar"
+        ],
+        "answer": "colour"
+      },
+      "rule": "The k sound is always written with the same letter, and it is never silent.",
+      "limit": "The letter c is a different sound, ts: cukier, sugar.",
+      "opens": [
+        {
+          "word": "[k]lasa",
+          "meaning": "[c]lass"
+        },
+        {
+          "word": "se[k]ret",
+          "meaning": "se[c]ret"
+        },
+        {
+          "word": "[k]rem",
+          "meaning": "[c]ream"
+        },
+        {
+          "word": "[k]ultura",
+          "meaning": "[c]ulture"
+        },
+        {
+          "word": "[k]akao",
+          "meaning": "[c]ocoa"
+        }
+      ]
+    },
+    {
+      "code": "pl.key.en.cja",
+      "sign": "-cja",
+      "title": "Where English has -tion, Polish has -cja",
+      "pairs": [
+        {
+          "word": "sta[cja]",
+          "meaning": "sta[tion]"
+        },
+        {
+          "word": "trady[cja]",
+          "meaning": "tradi[tion]"
+        },
+        {
+          "word": "sytua[cja]",
+          "meaning": "situa[tion]"
+        }
+      ],
+      "guess": {
+        "word": "emo[cja]",
+        "options": [
+          "mission",
+          "emotion",
+          "motion"
+        ],
+        "answer": "emotion"
+      },
+      "rule": "Hundreds of international words follow this. Read -cja as tsya.",
+      "limit": "The meaning can be different: restauracja is a restaurant, and lekcja is a lesson.",
+      "opens": [
+        {
+          "word": "informa[cja]",
+          "meaning": "informa[tion]"
+        },
+        {
+          "word": "reak[cja]",
+          "meaning": "reac[tion]"
+        },
+        {
+          "word": "opera[cja]",
+          "meaning": "opera[tion]"
+        },
+        {
+          "word": "pozy[cja]",
+          "meaning": "posi[tion]"
+        }
+      ]
+    },
+    {
+      "code": "pl.key.en.czny",
+      "sign": "-czny",
+      "title": "Where English has -ic, Polish has -yczny",
+      "pairs": [
+        {
+          "word": "elektr[yczny]",
+          "meaning": "electr[ic]"
+        },
+        {
+          "word": "klas[yczny]",
+          "meaning": "class[ic]"
+        },
+        {
+          "word": "histor[yczny]",
+          "meaning": "histor[ic]"
+        }
+      ],
+      "guess": {
+        "word": "romant[yczny]",
+        "options": [
+          "romantic",
+          "rhythmic",
+          "Roman"
+        ],
+        "answer": "romantic"
+      },
+      "rule": "This is how Polish makes a describing word. After g, k and l it is -iczny.",
+      "limit": "Sympatyczny looks like sympathetic, but it means nice, friendly.",
+      "opens": [
+        {
+          "word": "fantast[yczny]",
+          "meaning": "fantast[ic]"
+        },
+        {
+          "word": "mag[iczny]",
+          "meaning": "mag[ic]"
+        },
+        {
+          "word": "publ[iczny]",
+          "meaning": "publ[ic]"
+        },
+        {
+          "word": "prakt[yczny]",
+          "meaning": "pract[ical]"
+        }
+      ]
+    },
+    {
+      "code": "pl.key.en.sz",
+      "sign": "sz cz",
+      "title": "Two letters, one sound: sz is sh, cz is ch",
+      "pairs": [
+        {
+          "word": "[sz]ampon",
+          "meaning": "[sh]ampoo"
+        },
+        {
+          "word": "[sz]eryf",
+          "meaning": "[sh]eriff"
+        },
+        {
+          "word": "[cz]ek",
+          "meaning": "[ch]eque"
+        }
+      ],
+      "guess": {
+        "word": "[sz]ok",
+        "options": [
+          "sock",
+          "shock",
+          "shop"
+        ],
+        "answer": "shock"
+      },
+      "rule": "Long rows of consonants look frightening, but sz and cz are only one sound each.",
+      "limit": "The pair rz is different: it sounds like the s in pleasure.",
+      "opens": [
+        {
+          "word": "[cz]ekolada",
+          "meaning": "[ch]ocolate"
+        },
+        {
+          "word": "[sz]al",
+          "meaning": "[sh]awl"
+        },
+        {
+          "word": "[sz]orty",
+          "meaning": "[sh]orts"
+        },
+        {
+          "word": "fini[sz]",
+          "meaning": "fini[sh]"
+        }
+      ]
+    },
+    {
+      "code": "pl.key.en.false",
+      "sign": "!",
+      "title": "A familiar word can mislead you",
+      "pairs": [
+        {
+          "word": "[but]",
+          "meaning": "shoe"
+        },
+        {
+          "word": "[list]",
+          "meaning": "letter"
+        },
+        {
+          "word": "[hazard]",
+          "meaning": "gambling"
+        }
+      ],
+      "guess": {
+        "word": "[fabryka]",
+        "options": [
+          "fabric",
+          "factory",
+          "fable"
+        ],
+        "answer": "factory"
+      },
+      "rule": "Some words look English and mean something else. If a sentence makes no sense, check the most familiar word in it.",
+      "limit": "There are far fewer of these than of words that do match. Learn the common ones at once.",
+      "opens": [
+        {
+          "word": "[data]",
+          "meaning": "date"
+        },
+        {
+          "word": "[ten]",
+          "meaning": "this"
+        },
+        {
+          "word": "[on]",
+          "meaning": "he"
+        },
+        {
+          "word": "[pan]",
+          "meaning": "sir, gentleman"
+        },
+        {
+          "word": "[aktualny]",
+          "meaning": "current"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

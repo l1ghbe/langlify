@@ -208,6 +208,29 @@ class StoryProgress(Base):
     completed_at: Mapped[datetime | None]
 
 
+class LanguageKey(Base):
+    """A pattern that opens many words at once, for people who know a particular language."""
+
+    __tablename__ = "language_keys"
+
+    code: Mapped[str] = mapped_column(primary_key=True)
+    language: Mapped[str]
+    known: Mapped[str]
+    position: Mapped[int]
+    payload: Mapped[dict[str, Any]]
+
+
+class FoundKey(Base):
+    __tablename__ = "found_keys"
+
+    user_id: Mapped[UUID] = mapped_column(
+        ForeignKey("users.id", ondelete="CASCADE"), primary_key=True
+    )
+    # Keys are loaded again at every start, so there is no foreign key.
+    key: Mapped[str] = mapped_column(primary_key=True)
+    found_at: Mapped[datetime]
+
+
 class TestSession(Base):
     """One try of a mock exam. The result is counted from the answers when it is read."""
 
