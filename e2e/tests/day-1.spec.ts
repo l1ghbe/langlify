@@ -15,7 +15,7 @@ test("from the first question to a mistake", async ({ page }) => {
 
   await expect(page.getByRole("heading", { name: "С чего начнём?" })).toBeVisible();
   await page.getByRole("button", { name: "Знаю несколько слов" }).click();
-  await expect(page.getByText("Повторять пока нечего. Можно идти дальше.")).toBeVisible();
+  await expect(page.getByText("Сегодня повторять нечего. Можно идти дальше.")).toBeVisible();
 
   await page.getByRole("link", { name: "Падежи", exact: true }).click();
   await page.getByRole("link", { name: /^biernik/ }).click();
@@ -32,5 +32,5 @@ test("from the first question to a mistake", async ({ page }) => {
 
   await page.getByRole("link", { name: "Langlify" }).click();
   // It comes back tomorrow, not today.
-  await expect(page.getByText("Повторять пока нечего. Можно идти дальше.")).toBeVisible();
+  await expect(page.getByText("Сегодня повторять нечего. Можно идти дальше.")).toBeVisible();
 });
