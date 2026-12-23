@@ -34,10 +34,7 @@ function useCountdown(seconds: number) {
   useEffect(() => {
     // A background tab is slowed down, so the time comes from the clock, not from the ticks.
     const end = Date.now() + seconds * 1000;
-    const id = setInterval(
-      () => setLeft(Math.max(0, Math.ceil((end - Date.now()) / 1000))),
-      250,
-    );
+    const id = setInterval(() => setLeft(Math.max(0, Math.ceil((end - Date.now()) / 1000))), 250);
     return () => clearInterval(id);
     // Every save brings a newer number. The first one is enough, and the clock does not jump.
     // oxlint-disable-next-line react-hooks/exhaustive-deps
@@ -121,24 +118,28 @@ function RunningPart({ exam, part, onChange }: RunningProps) {
       {part.tasks.map((task) => (
         <section key={task.id} className="test-task">
           <h2>{task.title}</h2>
-          {part.code === LISTENING ? (
-            <Recording
-              task={task}
-              isChecked={false}
-              playsLeft={PLAYS - (plays[task.id] ?? 0)}
-              onPlay={() => setPlays({ ...plays, [task.id]: (plays[task.id] ?? 0) + 1 })}
-            />
-          ) : (
-            <TaskText task={task} />
-          )}
-          <div className="exam-questions">
-            <ExamQuestions
-              name={`${task.id}/`}
-              questions={task.questions}
-              answers={ofTask(task, answers)}
-              onAnswer={(id, value) => answer(`${task.id}/${id}`, value)}
-              disabled={isOver}
-            />
+          <div className="exam-work">
+            <div className="exam-source">
+              {part.code === LISTENING ? (
+                <Recording
+                  task={task}
+                  isChecked={false}
+                  playsLeft={PLAYS - (plays[task.id] ?? 0)}
+                  onPlay={() => setPlays({ ...plays, [task.id]: (plays[task.id] ?? 0) + 1 })}
+                />
+              ) : (
+                <TaskText task={task} />
+              )}
+            </div>
+            <div className="exam-questions">
+              <ExamQuestions
+                name={`${task.id}/`}
+                questions={task.questions}
+                answers={ofTask(task, answers)}
+                onAnswer={(id, value) => answer(`${task.id}/${id}`, value)}
+                disabled={isOver}
+              />
+            </div>
           </div>
         </section>
       ))}
@@ -148,7 +149,12 @@ function RunningPart({ exam, part, onChange }: RunningProps) {
         </p>
       )}
       <div className="exam-player">
-        <button type="button" className="primary" onClick={finish} disabled={save.isPending && isOver}>
+        <button
+          type="button"
+          className="primary"
+          onClick={finish}
+          disabled={save.isPending && isOver}
+        >
           {t(answered < part.questions ? "testFinishEarly" : "testFinish")}
         </button>
       </div>
@@ -174,18 +180,22 @@ function Review({ part, passPercent }: { part: TestPart; passPercent: number }) 
         {part.tasks.map((task) => (
           <section key={task.id} className="test-task">
             <h3>{task.title}</h3>
-            <TaskText task={task} />
-            <div className="exam-questions">
-              <ExamQuestions
-                name={`${part.code}/${task.id}/`}
-                questions={task.questions}
-                answers={ofTask(task, part.answers)}
-                onAnswer={() => {}}
-                results={part.results
-                  .filter((item) => item.id.startsWith(`${task.id}/`))
-                  .map((item) => ({ ...item, id: item.id.slice(task.id.length + 1) }))}
-                disabled
-              />
+            <div className="exam-work">
+              <div className="exam-source">
+                <TaskText task={task} />
+              </div>
+              <div className="exam-questions">
+                <ExamQuestions
+                  name={`${part.code}/${task.id}/`}
+                  questions={task.questions}
+                  answers={ofTask(task, part.answers)}
+                  onAnswer={() => {}}
+                  results={part.results
+                    .filter((item) => item.id.startsWith(`${task.id}/`))
+                    .map((item) => ({ ...item, id: item.id.slice(task.id.length + 1) }))}
+                  disabled
+                />
+              </div>
             </div>
           </section>
         ))}
@@ -229,10 +239,12 @@ export function ExamTest({ exam }: { exam: Exam }) {
 
   return (
     <article className="map exam" aria-labelledby="screen-title">
-      {!running && (
-        <BackLink href={codePath(exam.code)} title={exam.title} />
-      )}
-      <Title id="screen-title" className="screen-title" text={running ? running.title : t(test.is_finished ? "testResult" : "test")} />
+      {!running && <BackLink href={codePath(exam.code)} title={exam.title} />}
+      <Title
+        id="screen-title"
+        className="screen-title"
+        text={running ? running.title : t(test.is_finished ? "testResult" : "test")}
+      />
       {running ? (
         <RunningPart
           key={running.code}

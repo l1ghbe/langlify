@@ -162,6 +162,11 @@ main:focus {
   background: white;
 }
 
+/* No single word alone on the last line, where the browser can help it. */
+p {
+  text-wrap: pretty;
+}
+
 main {
   outline: none;
   flex: 1;
@@ -538,7 +543,7 @@ main {
 .key-shelf button {
   min-height: 60px;
   padding: 0 2px 5px;
-  border: 3px solid rgb(255 176 208 / 0.45);
+  border: 3px solid rgb(255 176 208 / 0.65);
   background: transparent;
   color: var(--pink);
   font-family: var(--display);
@@ -1028,7 +1033,8 @@ a.primary {
 .screen-title {
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(72px, 20vw, 150px);
+  /* The longest word has to fit: --letters is set in Title.tsx. */
+  font-size: min(clamp(72px, 20vw, 150px), calc((100vw - 48px) / (var(--letters, 1) * 0.48)));
   line-height: 0.95;
   letter-spacing: var(--tracking);
   color: var(--pink);
@@ -1172,6 +1178,22 @@ a.primary {
 /* The exam: when, what is asked, what to know. */
 .exam > section {
   margin-top: 48px;
+}
+
+.exam-pair,
+.exam-answer {
+  margin-top: 40px;
+}
+
+:is(.exam-pair, .exam-source, .exam-answer) > section + section,
+.exam-source > .prompt-task + section,
+.exam-answer > .prompt-timer + section {
+  margin-top: 40px;
+}
+
+:is(.exam-pair, .exam-source, .exam-answer) > section > p,
+.exam-split > div > p {
+  max-width: 34em;
 }
 
 .exam h2 {
@@ -1380,7 +1402,7 @@ a.primary {
   min-height: 52px;
   margin-top: 8px;
   padding: 8px 16px 10px;
-  border: 3px solid rgb(255 176 208 / 0.45);
+  border: 3px solid rgb(255 176 208 / 0.65);
   cursor: pointer;
   transition:
     background-color var(--time-control),
@@ -1777,7 +1799,7 @@ fieldset:disabled .exam-option {
   align-content: start;
   min-height: 124px;
   padding: 8px 10px 16px;
-  border: 3px solid rgb(255 176 208 / 0.45);
+  border: 3px solid rgb(255 176 208 / 0.65);
   background: none;
   text-align: left;
   transition:
@@ -1806,7 +1828,7 @@ fieldset:disabled .exam-option {
 }
 
 .level-mine {
-  font-size: 15px;
+  font-size: 16px;
   line-height: 18px;
   font-weight: 700;
 }
@@ -1984,8 +2006,8 @@ li:not(:last-child) > .step::before {
 .level-chip {
   padding: 0 7px 2px;
   border: 2px solid var(--pink);
-  font-size: 15px;
-  line-height: 20px;
+  font-size: 17px;
+  line-height: 22px;
   font-weight: 700;
   color: var(--pink);
 }
@@ -2060,8 +2082,8 @@ li:not(:last-child) > .step::before {
   padding: 8px 6px 8px 0;
   vertical-align: bottom;
   background: var(--green);
-  font-size: 15px;
-  line-height: 18px;
+  font-size: 16px;
+  line-height: 19px;
   color: var(--mint);
 }
 
@@ -2078,6 +2100,9 @@ li:not(:last-child) > .step::before {
 }
 
 .sheet-name {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   font-size: 22px;
   font-weight: 700;
   color: white;
@@ -2103,7 +2128,7 @@ li:not(:last-child) > .step::before {
 }
 
 .sheet-form > span {
-  font-size: clamp(15px, 4vw, 20px);
+  font-size: clamp(16px, 4vw, 20px);
   line-height: 24px;
 }
 
@@ -2171,7 +2196,7 @@ li:not(:last-child) > .step::before {
 .compare-words button,
 .compare-topics button {
   min-height: 44px;
-  border: 3px solid rgb(255 176 208 / 0.45);
+  border: 3px solid rgb(255 176 208 / 0.65);
   background: transparent;
   color: white;
   text-align: left;
@@ -2274,7 +2299,7 @@ li:not(:last-child) > .step::before {
 }
 
 .compare-topics button > :last-child {
-  font-size: 15px;
+  font-size: 16px;
 }
 
 .compare-topics > :last-child:nth-child(odd) {
@@ -2367,7 +2392,7 @@ li:not(:last-child) > .step::before {
 
 .story-line[data-by="other"] {
   padding: 10px 16px 14px;
-  border: 3px solid rgb(255 176 208 / 0.45);
+  border: 3px solid rgb(255 176 208 / 0.65);
 }
 
 .story-line[data-by="me"] {
@@ -2520,7 +2545,10 @@ li:not(:last-child) > .step::before {
 .today h1 {
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(96px, 27vw, 220px);
+  /* --letters is set in Home.tsx. */
+  --fit: calc((100vw - 48px) / (var(--letters, 1) * 0.48));
+  font-size: min(clamp(60px, 17.5vw, 130px), var(--fit));
+  text-wrap: balance;
   line-height: 0.95;
   letter-spacing: var(--tracking);
   color: var(--pink);
@@ -2530,6 +2558,24 @@ li:not(:last-child) > .step::before {
   margin: 8px 0 20px;
   font-size: 22px;
   line-height: 30px;
+}
+
+.today .today-name {
+  margin-bottom: 0;
+  font-weight: 700;
+  color: var(--mint);
+}
+
+.today-side {
+  margin-top: 36px;
+}
+
+.today-side:empty {
+  display: none;
+}
+
+.today .example-text {
+  font-size: clamp(44px, 12vw, 64px);
 }
 
 .home h2 {
@@ -2908,6 +2954,9 @@ li:not(:last-child) > .step::before {
 
 .rule-start .primary {
   flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   max-width: 420px;
 }
 
@@ -2944,14 +2993,17 @@ html:has(.rule-dialog[open]) {
     gap: 80px;
   }
 
-  /* The week needs its place next to the title. */
+  .today-side {
+    margin-top: 0;
+  }
+
   .today h1 {
-    font-size: min(17vw, 220px);
+    --fit: calc(54vw / (var(--letters, 1) * 0.48));
   }
 
   .today {
     display: grid;
-    grid-template-columns: auto minmax(320px, 1fr);
+    grid-template-columns: minmax(0, 1.7fr) minmax(320px, 1fr);
     align-items: end;
     gap: clamp(32px, 6vw, 96px);
     padding-bottom: 8px;
@@ -2972,7 +3024,7 @@ html:has(.rule-dialog[open]) {
   }
 
   .exam-parts > li {
-    grid-template-columns: minmax(260px, 1fr) 2fr auto;
+    grid-template-columns: minmax(180px, 1fr) 2fr auto;
   }
 
   .exam-part-size {
@@ -3030,23 +3082,84 @@ html:has(.rule-dialog[open]) {
     --row-space: 16px;
   }
 
-  .rule > section,
-  .rule-idea {
+  /* The idea on the left, the same thing in one large phrase on the right. */
+  .rule-idea > div {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    align-items: center;
     gap: clamp(32px, 6vw, 96px);
   }
 
-  .rule-idea {
-    row-gap: 0;
+  .rule-idea .example {
+    margin: 0;
   }
 
-  .rule-idea h1 {
-    grid-column: 1 / -1;
+  .rule-idea .example-text {
+    font-size: clamp(56px, 6vw, 84px);
+    line-height: 1.05;
   }
 
-  .rule-idea > div {
-    grid-column: 2;
+  /* Examples and tables stand next to each other, so the rule is seen and not only scrolled. */
+  .points {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 40px 56px;
+  }
+
+  .points[data-long="true"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rule > section > div:has(> .endings-table) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+    align-items: start;
+    gap: 40px 64px;
+  }
+
+  .rule .endings-table {
+    margin-top: 0;
+  }
+
+  /* What it is on the left, what to do on the right. */
+  .exam-split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
+    gap: clamp(32px, 6vw, 80px);
+  }
+
+  .exam-pair > section + section,
+  .exam-split > :last-child > :first-child {
+    margin-top: 0;
+  }
+
+  .exam-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(32px, 6vw, 96px);
+  }
+
+  /* The text stays in sight while the questions are answered. */
+  .exam-work {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(32px, 6vw, 96px);
+    margin-top: 28px;
+  }
+
+  .exam-source {
+    position: sticky;
+    top: 80px;
+    max-height: calc(100vh - 96px);
+    overflow-y: auto;
+  }
+
+  .exam-work > * > :first-child,
+  .exam-work > .exam-answer,
+  .exam-work > .exam-questions,
+  .test-task .exam-work > .exam-questions {
+    margin-top: 0;
   }
 
   .forms {

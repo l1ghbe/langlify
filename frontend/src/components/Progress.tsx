@@ -11,7 +11,7 @@ export function Progress({ of }: { of: Counts }) {
   const { t, plural } = useI18n();
   if (!of.total) return t("soon");
   if (of.due) return <strong>{plural("topicDue", of.due)}</strong>;
-  if (!of.answered) return t("newTopic");
+  if (!of.answered) return null;
   return t("progress", { answered: of.answered, total: of.total });
 }
 

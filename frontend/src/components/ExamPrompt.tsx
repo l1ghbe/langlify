@@ -12,7 +12,8 @@ import { useTargetLanguage } from "../targetLanguage";
 
 const SAVE_AFTER = 800;
 
-const countWords = (text: string) => text.match(/[\p{L}\p{N}]+(?:[-'’][\p{L}\p{N}]+)*/gu)?.length ?? 0;
+const countWords = (text: string) =>
+  text.match(/[\p{L}\p{N}]+(?:[-'’][\p{L}\p{N}]+)*/gu)?.length ?? 0;
 
 /** Counts down only while it runs. When it is over, nothing is taken away. */
 function Timer({ minutes }: { minutes: number }) {
@@ -125,79 +126,83 @@ export function Prompt({ exam, part, prompt }: Props) {
   };
 
   return (
-    <>
-      <p className="prompt-task" lang={targetLanguage}>
-        {prompt.task}
-      </p>
-      <section>
-        <h2>{t("promptPoints")}</h2>
-        <ul className="exam-how" lang={targetLanguage}>
-          {prompt.points.map((point) => (
-            <li key={point}>{point}</li>
-          ))}
-        </ul>
-      </section>
-      <section>
-        <h2>{t("promptPhrases")}</h2>
-        <ul className="prompt-phrases">
-          {prompt.phrases.map((phrase) => (
-            <li key={phrase.text}>
-              <strong lang={targetLanguage}>{phrase.text}</strong>
-              {phrase.translation}
-            </li>
-          ))}
-        </ul>
-      </section>
-      <Timer minutes={prompt.minutes} />
-      {prompt.words !== null && (
+    <div className="exam-work">
+      <div className="exam-source">
+        <p className="prompt-task" lang={targetLanguage}>
+          {prompt.task}
+        </p>
         <section>
-          <h2 id="prompt-text">{t("promptText")}</h2>
-          <textarea
-            className="prompt-text"
-            aria-labelledby="prompt-text"
-            aria-describedby="prompt-count"
-            lang={targetLanguage}
-            spellCheck={false}
-            maxLength={10_000}
-            value={draft.text}
-            onChange={(event) => change({ ...draft, text: event.target.value })}
-            onBlur={flush}
-          />
-          <p className="prompt-count">
-            <span id="prompt-count">
-              {t("promptWords", { count: countWords(draft.text), goal: prompt.words })}
-            </span>
-            <span role="status">
-              {save.isError ? t("draftFailed") : save.isSuccess ? t("draftSaved") : ""}
-            </span>
-          </p>
-          <p>{t("promptWordsAbout")}</p>
-        </section>
-      )}
-      <section>
-        <h2>{t("promptCheck")}</h2>
-        {prompt.checklist.map((text, index) => (
-          <label key={text} className="prompt-check">
-            <input
-              type="checkbox"
-              checked={checked.includes(index)}
-              onChange={() => toggle(index)}
-            />
-            {text}
-          </label>
-        ))}
-      </section>
-      <section>
-        <details className="prompt-sample">
-          <summary>{t("promptSample")}</summary>
-          <p>{t("promptSampleAbout")}</p>
-          <div className="exam-text" lang={targetLanguage}>
-            {prompt.sample.map((text) => (
-              <p key={text}>{text}</p>
+          <h2>{t("promptPoints")}</h2>
+          <ul className="exam-how" lang={targetLanguage}>
+            {prompt.points.map((point) => (
+              <li key={point}>{point}</li>
             ))}
-          </div>
-        </details>
-      </section>
-    </>
+          </ul>
+        </section>
+        <section>
+          <h2>{t("promptPhrases")}</h2>
+          <ul className="prompt-phrases">
+            {prompt.phrases.map((phrase) => (
+              <li key={phrase.text}>
+                <strong lang={targetLanguage}>{phrase.text}</strong>
+                {phrase.translation}
+              </li>
+            ))}
+          </ul>
+        </section>
+      </div>
+      <div className="exam-answer">
+        <Timer minutes={prompt.minutes} />
+        {prompt.words !== null && (
+          <section>
+            <h2 id="prompt-text">{t("promptText")}</h2>
+            <textarea
+              className="prompt-text"
+              aria-labelledby="prompt-text"
+              aria-describedby="prompt-count"
+              lang={targetLanguage}
+              spellCheck={false}
+              maxLength={10_000}
+              value={draft.text}
+              onChange={(event) => change({ ...draft, text: event.target.value })}
+              onBlur={flush}
+            />
+            <p className="prompt-count">
+              <span id="prompt-count">
+                {t("promptWords", { count: countWords(draft.text), goal: prompt.words })}
+              </span>
+              <span role="status">
+                {save.isError ? t("draftFailed") : save.isSuccess ? t("draftSaved") : ""}
+              </span>
+            </p>
+            <p>{t("promptWordsAbout")}</p>
+          </section>
+        )}
+        <section>
+          <h2>{t("promptCheck")}</h2>
+          {prompt.checklist.map((text, index) => (
+            <label key={text} className="prompt-check">
+              <input
+                type="checkbox"
+                checked={checked.includes(index)}
+                onChange={() => toggle(index)}
+              />
+              {text}
+            </label>
+          ))}
+        </section>
+        <section>
+          <details className="prompt-sample">
+            <summary>{t("promptSample")}</summary>
+            <p>{t("promptSampleAbout")}</p>
+            <div className="exam-text" lang={targetLanguage}>
+              {prompt.sample.map((text) => (
+                <p key={text}>{text}</p>
+              ))}
+            </div>
+          </details>
+        </section>
+      </div>
+    </div>
   );
 }
