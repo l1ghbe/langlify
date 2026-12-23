@@ -16,6 +16,8 @@ from app.content import (
     ExamPractice,
     ExamQuestion,
     ExamTask,
+    Key,
+    KeyPair,
     RuleExample,
     RulePage,
     RulePoint,
@@ -368,6 +370,60 @@ class DayOut(BaseModel):
     answers: int
 
 
+class FoundKeyOut(BaseModel):
+    """What is told only after a guess."""
+
+    sign: str
+    title: str
+    answer: str
+    rule: str
+    limit: str
+    opens: list[KeyPair]
+
+    @classmethod
+    def of(cls, key: Key) -> Self:
+        return cls(
+            sign=key.sign,
+            title=key.title,
+            answer=key.guess.answer,
+            rule=key.rule,
+            limit=key.limit,
+            opens=key.opens,
+        )
+
+
+class KeyOut(BaseModel):
+    code: str
+    pairs: list[KeyPair]
+    word: str
+    options: list[str]
+    found: FoundKeyOut | None
+
+    @classmethod
+    def of(cls, key: Key, is_found: bool) -> Self:
+        return cls(
+            code=key.code,
+            pairs=key.pairs,
+            word=key.guess.word,
+            options=key.guess.options,
+            found=FoundKeyOut.of(key) if is_found else None,
+        )
+
+
+class KeyGuessIn(BaseModel):
+    answer: str = Field(max_length=200)
+
+
+class KeyGuessOut(BaseModel):
+    is_right: bool
+    found: FoundKeyOut
+
+
+class KeysProgressOut(BaseModel):
+    found: int
+    total: int
+
+
 class HomeOut(BaseModel):
     language: str
     letters: str
@@ -377,6 +433,7 @@ class HomeOut(BaseModel):
     exams: list[ExamOut]
     sections: list[SectionOut]
     stories: list[StoryCardOut]
+    keys: KeysProgressOut
 
 
 class SkillOut(BaseModel):
@@ -413,6 +470,19 @@ class VerbTableOut(BaseModel):
     rows: list[EndingRowOut]
 
 
+class TableRowOut(BaseModel):
+    who: str
+    base: str | None
+    form: str
+    note: str | None
+
+
+class RuleTableOut(BaseModel):
+    title: str
+    note: str | None
+    rows: list[TableRowOut]
+
+
 class RuleOut(BaseModel):
     kind: Literal["rule"] = "rule"
     name: str
@@ -425,6 +495,8 @@ class RuleOut(BaseModel):
     plural: list[EndingRowOut]
     # Empty for a noun.
     verbs: list[VerbTableOut]
+    # Empty for both: numbers, hours, months.
+    tables: list[RuleTableOut]
     traps: list[RulePointOut]
 
     @classmethod
@@ -477,6 +549,22 @@ class RuleOut(BaseModel):
                 )
                 for conjugation in rule.conjugations
                 for table in conjugation.verbs
+            ],
+            tables=[
+                RuleTableOut(
+                    title=table.title.in_language(language),
+                    note=table.note.in_language(language) if table.note else None,
+                    rows=[
+                        TableRowOut(
+                            who=row.who.in_language(language),
+                            base=row.base,
+                            form=row.form,
+                            note=row.note.in_language(language) if row.note else None,
+                        )
+                        for row in table.rows
+                    ],
+                )
+                for table in rule.tables
             ],
             traps=[point(item) for item in rule.traps],
         )

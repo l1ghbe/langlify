@@ -17,6 +17,7 @@ import { ExamPractice } from "./components/ExamPractice";
 import { ExamScreen } from "./components/ExamScreen";
 import { ExamTest } from "./components/ExamTest";
 import { Home } from "./components/Home";
+import { KeysScreen } from "./components/KeysScreen";
 import { Notice } from "./components/Notice";
 import { Practice } from "./components/Practice";
 import { ProfileScreen } from "./components/ProfileScreen";
@@ -69,6 +70,8 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: Con
       return <ComparisonScreen section={screen.section} />;
     case "sheet":
       return <SheetScreen section={screen.section} />;
+    case "keys":
+      return <KeysScreen key={me.base_language} known={me.base_language} />;
     case "stories":
       return <Stories stories={home.stories} />;
     case "story":
@@ -169,7 +172,7 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
   const productName = me.product_name;
   const screen: Screen = home.data ? findScreen(home.data, path) : { kind: "unknown" };
   const screenName =
-    screen.kind === "today" || screen.kind === "profile" || screen.kind === "settings"
+    screen.kind === "today" || screen.kind === "profile" || screen.kind === "settings" || screen.kind === "keys"
       ? t(screen.kind)
       : "section" in screen
         ? screen.section.title

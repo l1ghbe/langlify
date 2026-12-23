@@ -1,0 +1,328 @@
+{
+  "language": "pl",
+  "known": "ru",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Slavic_liquid_metathesis_and_pleophony",
+    "https://en.wikipedia.org/wiki/History_of_Polish",
+    "https://en.wikipedia.org/wiki/Polish_orthography"
+  ],
+  "keys": [
+    {
+      "code": "pl.key.ru.nasal",
+      "sign": "ą ę",
+      "title": "Где ą и ę, там у или я",
+      "pairs": [
+        {
+          "word": "r[ę]ka",
+          "meaning": "р[у]ка"
+        },
+        {
+          "word": "z[ą]b",
+          "meaning": "з[у]б"
+        },
+        {
+          "word": "pi[ę]ć",
+          "meaning": "п[я]ть"
+        }
+      ],
+      "guess": {
+        "word": "m[ą]ż",
+        "options": [
+          "мышь",
+          "муж",
+          "мёд"
+        ],
+        "answer": "муж"
+      },
+      "rule": "Когда-то эти звуки были общими. В русском они стали «у» и «я», а в польском остались носовыми.",
+      "limit": "Это работает, если слово есть в обоих языках. Błąd похож на «блуд», но значит «ошибка».",
+      "opens": [
+        {
+          "word": "d[ą]b",
+          "meaning": "д[у]б"
+        },
+        {
+          "word": "g[ę]ś",
+          "meaning": "г[у]сь"
+        },
+        {
+          "word": "miesi[ą]c",
+          "meaning": "мес[я]ц"
+        },
+        {
+          "word": "pami[ę]ć",
+          "meaning": "пам[я]ть"
+        },
+        {
+          "word": "dziesi[ę]ć",
+          "meaning": "дес[я]ть"
+        }
+      ]
+    },
+    {
+      "code": "pl.key.ru.rz",
+      "sign": "rz",
+      "title": "Где rz, там р",
+      "pairs": [
+        {
+          "word": "[rz]eka",
+          "meaning": "[р]ека"
+        },
+        {
+          "word": "mo[rz]e",
+          "meaning": "мо[р]е"
+        },
+        {
+          "word": "g[rz]yb",
+          "meaning": "г[р]иб"
+        }
+      ],
+      "guess": {
+        "word": "bu[rz]a",
+        "options": [
+          "буря",
+          "берёза",
+          "борода"
+        ],
+        "answer": "буря"
+      },
+      "rule": "Мягкое «р» в польском превратилось в rz. Читается оно как «ж», а после p, t, k и ch как «ш».",
+      "limit": "Буква ż звучит так же, но ей отвечает русское «ж»: żona – жена.",
+      "opens": [
+        {
+          "word": "t[rz]y",
+          "meaning": "т[р]и"
+        },
+        {
+          "word": "d[rz]ewo",
+          "meaning": "де[р]ево"
+        },
+        {
+          "word": "k[rz]yk",
+          "meaning": "к[р]ик"
+        },
+        {
+          "word": "o[rz]ech",
+          "meaning": "о[р]ех"
+        },
+        {
+          "word": "b[rz]eg",
+          "meaning": "бе[р]ег"
+        }
+      ]
+    },
+    {
+      "code": "pl.key.ru.vowels",
+      "sign": "ło ro",
+      "title": "В русском гласных две, в польском одна",
+      "pairs": [
+        {
+          "word": "g[ło]wa",
+          "meaning": "г[оло]ва"
+        },
+        {
+          "word": "k[ro]wa",
+          "meaning": "к[оро]ва"
+        },
+        {
+          "word": "z[ło]to",
+          "meaning": "з[оло]то"
+        }
+      ],
+      "guess": {
+        "word": "b[ro]da",
+        "options": [
+          "бревно",
+          "дорога",
+          "борода"
+        ],
+        "answer": "борода"
+      },
+      "rule": "Русские «оло» и «оро» в польском короче: ło и ro. Иногда там стоит ó, которое читается как «у»: mróz – мороз.",
+      "limit": "Błoto похоже на «болото», но это грязь.",
+      "opens": [
+        {
+          "word": "w[ro]na",
+          "meaning": "в[оро]на"
+        },
+        {
+          "word": "d[ro]ga",
+          "meaning": "д[оро]га"
+        },
+        {
+          "word": "m[ło]dy",
+          "meaning": "м[оло]дой"
+        },
+        {
+          "word": "s[ło]ma",
+          "meaning": "с[оло]ма"
+        },
+        {
+          "word": "m[ró]z",
+          "meaning": "м[оро]з"
+        }
+      ]
+    },
+    {
+      "code": "pl.key.ru.soft-t",
+      "sign": "-ć",
+      "title": "Где в конце ć, там ть",
+      "pairs": [
+        {
+          "word": "pi[ć]",
+          "meaning": "пи[ть]"
+        },
+        {
+          "word": "my[ć]",
+          "meaning": "мы[ть]"
+        },
+        {
+          "word": "by[ć]",
+          "meaning": "бы[ть]"
+        }
+      ],
+      "guess": {
+        "word": "ży[ć]",
+        "options": [
+          "жать",
+          "жить",
+          "шить"
+        ],
+        "answer": "жить"
+      },
+      "rule": "Так заканчиваются почти все глаголы в словаре: ć на месте «ть». И многие слова на «-сть» тоже.",
+      "limit": "Не все глаголы общие. Robić – делать, mówić – говорить.",
+      "opens": [
+        {
+          "word": "spa[ć]",
+          "meaning": "спа[ть]"
+        },
+        {
+          "word": "czyta[ć]",
+          "meaning": "чита[ть]"
+        },
+        {
+          "word": "goś[ć]",
+          "meaning": "гос[ть]"
+        },
+        {
+          "word": "radoś[ć]",
+          "meaning": "радос[ть]"
+        },
+        {
+          "word": "sześ[ć]",
+          "meaning": "шес[ть]"
+        }
+      ]
+    },
+    {
+      "code": "pl.key.ru.cja",
+      "sign": "-cja",
+      "title": "Где -cja, там -ция",
+      "pairs": [
+        {
+          "word": "informa[cja]",
+          "meaning": "информа[ция]"
+        },
+        {
+          "word": "poli[cja]",
+          "meaning": "поли[ция]"
+        },
+        {
+          "word": "kolek[cja]",
+          "meaning": "коллек[ция]"
+        }
+      ],
+      "guess": {
+        "word": "sytua[cja]",
+        "options": [
+          "станция",
+          "ситуация",
+          "секция"
+        ],
+        "answer": "ситуация"
+      },
+      "rule": "Международные слова ты уже знаешь. Нужно только привыкнуть к записи: c читается как «ц», j как «й».",
+      "limit": "Иногда смысл другой: lekcja – урок, restauracja – ресторан.",
+      "opens": [
+        {
+          "word": "trady[cja]",
+          "meaning": "тради[ция]"
+        },
+        {
+          "word": "opera[cja]",
+          "meaning": "опера[ция]"
+        },
+        {
+          "word": "emo[cja]",
+          "meaning": "эмо[ция]"
+        },
+        {
+          "word": "sta[cja]",
+          "meaning": "стан[ция]"
+        },
+        {
+          "word": "reak[cja]",
+          "meaning": "реак[ция]"
+        }
+      ]
+    },
+    {
+      "code": "pl.key.ru.false",
+      "sign": "!",
+      "title": "Знакомое слово может обмануть",
+      "pairs": [
+        {
+          "word": "[dywan]",
+          "meaning": "ковёр"
+        },
+        {
+          "word": "[krzesło]",
+          "meaning": "стул"
+        },
+        {
+          "word": "[sklep]",
+          "meaning": "магазин"
+        }
+      ],
+      "guess": {
+        "word": "[owoce]",
+        "options": [
+          "овощи",
+          "отцы",
+          "фрукты"
+        ],
+        "answer": "фрукты"
+      },
+      "rule": "Слово звучит по-русски, а значит другое. Если фраза вышла странной, проверь самое знакомое слово в ней.",
+      "limit": "Таких слов немного по сравнению с теми, что совпадают. Самые частые проще сразу запомнить.",
+      "opens": [
+        {
+          "word": "[lustro]",
+          "meaning": "зеркало"
+        },
+        {
+          "word": "[uroda]",
+          "meaning": "красота"
+        },
+        {
+          "word": "[rok]",
+          "meaning": "год"
+        },
+        {
+          "word": "[czas]",
+          "meaning": "время"
+        },
+        {
+          "word": "[zapomnieć]",
+          "meaning": "забыть"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

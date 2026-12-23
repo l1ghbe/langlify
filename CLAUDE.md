@@ -16,6 +16,8 @@ starting a step: it is the source of truth for scope, rules, data model and orde
   Four parts can be practised (`exams/practice/`): reading, listening, writing, speaking.
   The mock test is in `exams/tests/`; its texts must not repeat the ones for practice.
   `comparisons/cases.json` shows one word in all cases.
+  Keys to the language are in `keys/`, one file for each language that the user may know; a file is
+  written in that language only, so nothing is translated.
   Three A1 stories are in `stories/`, one file for each.
   Next: SPEC, "Order of work".
 - The exam rules change on 1 January 2027. `content/pl/exams/b1.json` keeps the day of the last check:
@@ -66,6 +68,8 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
   correct answer. Example of a trap: "Lubię muzyka" is correct Polish ("I like the musician").
 - `check_forms` handles nouns, adjectives and verbs. A new case is one line in `CASE_TAGS`. A verb
   exercise needs `form`, for example `past:sg:f:1`; the names are described in `verb_forms`.
+- Topics of `pl.numbers` have `tables` on the rule page: any rows, for example the hours. Their
+  exercises set `form` when the case matters: `sg:loc:f`. The rest is only checked for existing words.
 - In rule pages the ending is in brackets: `Piję kaw[ę].` An example of another case sets `case`.
 - `human_reviewed` stays `false` until a fluent speaker has read the item.
 - Never copy texts from official exams.

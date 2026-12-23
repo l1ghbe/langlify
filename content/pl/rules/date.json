@@ -1,0 +1,320 @@
+{
+  "kind": "rule",
+  "skill": "pl.number.date",
+  "name": "data",
+  "title": {
+    "ru": "Какое число? В каком году?",
+    "en": "What date? In which year?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Чтобы сказать «когда», поменяй окончание у числа. Предлог не нужен.",
+      "en": "To say when, change the ending of the day. There is no word for “on”."
+    },
+    "example": {
+      "text": "Mam urodziny [piątego] maja.",
+      "translation": {
+        "ru": "У меня день рождения пятого мая.",
+        "en": "My birthday is on the fifth of May."
+      },
+      "case": null
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Какое сегодня число. Обычная форма: -y.",
+        "en": "What the date is today. The plain form: -y."
+      },
+      "example": {
+        "text": "Dzisiaj jest [piąty] maja.",
+        "translation": {
+          "ru": "Сегодня пятое мая.",
+          "en": "Today is the fifth of May."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Когда. Окончание -ego, как русское «пятого».",
+        "en": "When. The ending is -ego."
+      },
+      "example": {
+        "text": "Egzamin jest [szóstego] marca.",
+        "translation": {
+          "ru": "Экзамен шестого марта.",
+          "en": "The exam is on the sixth of March."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "В каком году: w, и меняются два последних слова.",
+        "en": "In which year: w, and the last two words change."
+      },
+      "example": {
+        "text": "Ślub był w dwa tysiące [dwudziestym] [szóstym] roku.",
+        "translation": {
+          "ru": "Свадьба была в две тысячи двадцать шестом году.",
+          "en": "The wedding was in 2026."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Полная дата. Год тоже получает -ego, а w уже не нужно.",
+        "en": "The full date. The year takes -ego too, and w is gone."
+      },
+      "example": {
+        "text": "Egzamin jest szóstego marca dwa tysiące [dwudziestego] [siódmego] roku.",
+        "translation": {
+          "ru": "Экзамен шестого марта две тысячи двадцать седьмого года.",
+          "en": "The exam is on the sixth of March 2027."
+        },
+        "case": null
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Месяцы в дате",
+        "en": "Months in a date"
+      },
+      "note": {
+        "ru": "С маленькой буквы, как в русском.",
+        "en": "Months have no capital letter."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "1",
+            "en": "1"
+          },
+          "base": "styczeń",
+          "form": "styczni[a]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "2",
+            "en": "2"
+          },
+          "base": "luty",
+          "form": "lut[ego]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "3",
+            "en": "3"
+          },
+          "base": "marzec",
+          "form": "marc[a]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "4",
+            "en": "4"
+          },
+          "base": "kwiecień",
+          "form": "kwietni[a]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "5",
+            "en": "5"
+          },
+          "base": "maj",
+          "form": "maj[a]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "6",
+            "en": "6"
+          },
+          "base": "czerwiec",
+          "form": "czerwc[a]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "7",
+            "en": "7"
+          },
+          "base": "lipiec",
+          "form": "lipc[a]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "8",
+            "en": "8"
+          },
+          "base": "sierpień",
+          "form": "sierpni[a]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "9",
+            "en": "9"
+          },
+          "base": "wrzesień",
+          "form": "wrześni[a]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "10",
+            "en": "10"
+          },
+          "base": "październik",
+          "form": "październik[a]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "11",
+            "en": "11"
+          },
+          "base": "listopad",
+          "form": "listopad[a]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "12",
+            "en": "12"
+          },
+          "base": "grudzień",
+          "form": "grudni[a]",
+          "note": null
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "В каком году",
+        "en": "In which year"
+      },
+      "note": {
+        "ru": "Тысячи и сотни всегда одинаковые.",
+        "en": "Thousands and hundreds never change."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "1998",
+            "en": "1998"
+          },
+          "base": null,
+          "form": "w tysiąc dziewięćset dziewięćdziesiąt[ym] ósm[ym] roku",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "2000",
+            "en": "2000"
+          },
+          "base": null,
+          "form": "w dwutysięczn[ym] roku",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "2005",
+            "en": "2005"
+          },
+          "base": null,
+          "form": "w dwa tysiące piąt[ym] roku",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "2026",
+            "en": "2026"
+          },
+          "base": null,
+          "form": "w dwa tysiące dwudziest[ym] szóst[ym] roku",
+          "note": null
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "По-русски «в двадцать шестом»: меняется одно слово. По-польски меняются оба: и 20, и 6.",
+        "en": "Both the tens and the ones change, not only the last word."
+      },
+      "example": {
+        "text": "w dwa tysiące [dwudziestym] [szóstym] roku",
+        "translation": {
+          "ru": "в две тысячи двадцать шестом году",
+          "en": "in 2026"
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Dwa tysiące не меняется. Особое слово есть только для самого 2000 года.",
+        "en": "Dwa tysiące never changes. Only the year 2000 itself has a word of its own."
+      },
+      "example": {
+        "text": "To było w dwa tysiące [piątym] roku.",
+        "translation": {
+          "ru": "Это было в две тысячи пятом году.",
+          "en": "It was in 2005."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Luty меняется как прилагательное: lutego.",
+        "en": "Luty changes like a describing word: lutego."
+      },
+      "example": {
+        "text": "Dzisiaj jest drugi [lutego].",
+        "translation": {
+          "ru": "Сегодня второе февраля.",
+          "en": "Today is the second of February."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Без числа месяц другой: w maju, w lipcu.",
+        "en": "Without a day the month is different: w maju, w lipcu."
+      },
+      "example": {
+        "text": "Urlop mam w [lipcu].",
+        "translation": {
+          "ru": "Отпуск у меня в июле.",
+          "en": "My holiday is in July."
+        },
+        "case": null
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/cases/genitive/dates-and-time",
+    "https://elon.io/grammar/polish/numbers/ordinals/dates-practice"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

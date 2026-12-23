@@ -1,0 +1,460 @@
+{
+  "kind": "rule",
+  "skill": "pl.number.time",
+  "name": "godzina",
+  "title": {
+    "ru": "Который час? Во сколько?",
+    "en": "What time is it? At what time?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Час по-польски «восьмая», а не «восемь». Маленькое слово перед ним подсказывает окончание.",
+      "en": "In Polish it is “the eighth hour”, not “eight”. The small word before it decides the ending."
+    },
+    "example": {
+      "text": "Jest [ósma]. Film jest o [ósmej].",
+      "translation": {
+        "ru": "Сейчас восемь. Фильм в восемь.",
+        "en": "It is eight. The film is at eight."
+      },
+      "case": null
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Который час. Просто назови его.",
+        "en": "What time it is. Just name the hour."
+      },
+      "example": {
+        "text": "Jest [ósma].",
+        "translation": {
+          "ru": "Сейчас восемь.",
+          "en": "It is eight."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Во сколько: o и окончание -ej.",
+        "en": "At what time: o, and the ending -ej."
+      },
+      "example": {
+        "text": "Spotkajmy się o [dwunastej].",
+        "translation": {
+          "ru": "Давай встретимся в двенадцать.",
+          "en": "Let's meet at twelve."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Минуты уже прошли: po и час, который был.",
+        "en": "Some minutes have passed: po, and the hour that was."
+      },
+      "example": {
+        "text": "Jest dziesięć po [ósmej].",
+        "translation": {
+          "ru": "Сейчас 8:10.",
+          "en": "It is ten past eight."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Минут не хватает: za и час, который будет. Он не меняется.",
+        "en": "Some minutes are left: za, and the hour that comes. It does not change."
+      },
+      "example": {
+        "text": "Jest za dziesięć [ósma].",
+        "translation": {
+          "ru": "Без десяти восемь, 7:50.",
+          "en": "It is ten to eight."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Половина: wpół do и час, который будет, как «половина восьмого».",
+        "en": "Half past: wpół do, and the hour that comes. It is “halfway to eight”."
+      },
+      "example": {
+        "text": "Jest wpół do [ósmej].",
+        "translation": {
+          "ru": "Половина восьмого, 7:30.",
+          "en": "It is half past seven."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "С какого и до какого: od и do, оба раза -ej.",
+        "en": "From and until: od and do, with -ej both times."
+      },
+      "example": {
+        "text": "Pracuję od [ósmej] do [szesnastej].",
+        "translation": {
+          "ru": "Я работаю с восьми до четырёх.",
+          "en": "I work from eight to four."
+        },
+        "case": null
+      }
+    }
+  ],
+  "signals": [
+    {
+      "word": "około",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "примерно в",
+        "en": "at about"
+      },
+      "example": {
+        "text": "Będę około [ósmej].",
+        "translation": {
+          "ru": "Буду примерно в восемь.",
+          "en": "I will be there at about eight."
+        },
+        "case": null
+      }
+    },
+    {
+      "word": "przed",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "до, раньше",
+        "en": "before"
+      },
+      "example": {
+        "text": "Zadzwoń przed [ósmą].",
+        "translation": {
+          "ru": "Позвони до восьми.",
+          "en": "Call before eight."
+        },
+        "case": null
+      }
+    },
+    {
+      "word": "po",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "после, если минут не называют",
+        "en": "after, when no minutes are named"
+      },
+      "example": {
+        "text": "Zadzwoń po [ósmej].",
+        "translation": {
+          "ru": "Позвони после восьми.",
+          "en": "Call after eight."
+        },
+        "case": null
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что на часах",
+        "en": "What the clock says"
+      },
+      "note": {
+        "ru": "Kwadrans это четверть часа.",
+        "en": "Kwadrans is a quarter of an hour."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "8:00",
+            "en": "8:00"
+          },
+          "base": null,
+          "form": "[ósma]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "8:10",
+            "en": "8:10"
+          },
+          "base": null,
+          "form": "dziesięć po [ósmej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "8:15",
+            "en": "8:15"
+          },
+          "base": null,
+          "form": "kwadrans po [ósmej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "8:30",
+            "en": "8:30"
+          },
+          "base": null,
+          "form": "wpół do [dziewiątej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "8:45",
+            "en": "8:45"
+          },
+          "base": null,
+          "form": "za kwadrans [dziewiąta]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "8:50",
+            "en": "8:50"
+          },
+          "base": null,
+          "form": "za dziesięć [dziewiąta]",
+          "note": null
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Который час и во сколько",
+        "en": "What time and at what time"
+      },
+      "note": null,
+      "rows": [
+        {
+          "who": {
+            "ru": "1",
+            "en": "1"
+          },
+          "base": "pierwsza",
+          "form": "o pierwsz[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "2",
+            "en": "2"
+          },
+          "base": "druga",
+          "form": "o drugi[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "3",
+            "en": "3"
+          },
+          "base": "trzecia",
+          "form": "o trzeci[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "4",
+            "en": "4"
+          },
+          "base": "czwarta",
+          "form": "o czwart[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "5",
+            "en": "5"
+          },
+          "base": "piąta",
+          "form": "o piąt[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "6",
+            "en": "6"
+          },
+          "base": "szósta",
+          "form": "o szóst[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "7",
+            "en": "7"
+          },
+          "base": "siódma",
+          "form": "o siódm[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "8",
+            "en": "8"
+          },
+          "base": "ósma",
+          "form": "o ósm[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "9",
+            "en": "9"
+          },
+          "base": "dziewiąta",
+          "form": "o dziewiąt[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "10",
+            "en": "10"
+          },
+          "base": "dziesiąta",
+          "form": "o dziesiąt[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "11",
+            "en": "11"
+          },
+          "base": "jedenasta",
+          "form": "o jedenast[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "12",
+            "en": "12"
+          },
+          "base": "dwunasta",
+          "form": "o dwunast[ej]",
+          "note": null
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "В расписании",
+        "en": "In a timetable"
+      },
+      "note": {
+        "ru": "На вокзале и в афише считают до 24, а минуты просто называют.",
+        "en": "Stations and cinemas count to 24 and simply read the minutes."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "14:00",
+            "en": "14:00"
+          },
+          "base": null,
+          "form": "o czternast[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "14:30",
+            "en": "14:30"
+          },
+          "base": null,
+          "form": "o czternast[ej] trzydzieści",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "20:00",
+            "en": "20:00"
+          },
+          "base": null,
+          "form": "o dwudziest[ej]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "21:15",
+            "en": "21:15"
+          },
+          "base": null,
+          "form": "o dwudziest[ej] pierwsz[ej] piętnaście",
+          "note": null
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "8:10 по-русски «десять минут девятого», а по-польски час, который уже был: восьмой.",
+        "en": "“Ten past eight” works as in English. Only the half hour looks forward."
+      },
+      "example": {
+        "text": "Jest dziesięć po [ósmej].",
+        "translation": {
+          "ru": "Сейчас 8:10.",
+          "en": "It is ten past eight."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "8:30 это wpół do dziewiątej. Тут как в русском: половина девятого.",
+        "en": "8:30 is wpół do dziewiątej, not ósmej. Name the hour that comes."
+      },
+      "example": {
+        "text": "Film jest o wpół do [dziewiątej].",
+        "translation": {
+          "ru": "Фильм в половине девятого, в 8:30.",
+          "en": "The film is at half past eight."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Pięć godzin это не «пять часов на часах», а сколько времени прошло.",
+        "en": "Pięć godzin is not a time on the clock. It is how long something takes."
+      },
+      "example": {
+        "text": "Śpię osiem [godzin].",
+        "translation": {
+          "ru": "Я сплю восемь часов.",
+          "en": "I sleep eight hours."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "В полдень w południe, в полночь o północy.",
+        "en": "At noon is w południe, and at midnight is o północy."
+      },
+      "example": {
+        "text": "Spotkajmy się w [południe].",
+        "translation": {
+          "ru": "Давай встретимся в полдень.",
+          "en": "Let's meet at noon."
+        },
+        "case": null
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/numbers/ordinals/telling-time",
+    "https://elon.io/grammar/polish/cases/genitive/dates-and-time"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -49,16 +49,18 @@ function Signals({ signals }: { signals: SignalWord[] }) {
 
 interface EndingsProps {
   caption: ReactNode;
-  rows: EndingRow[];
+  rows: (Omit<EndingRow, "note"> & { note: string | null })[];
   /** Set when the notes are words of the language that is learned. */
   noteLang?: string;
+  /** Rows of any length: a year in words does not fit on one line. */
+  isWide?: boolean;
 }
 
-function Endings({ caption, rows, noteLang }: EndingsProps) {
+function Endings({ caption, rows, noteLang, isWide }: EndingsProps) {
   const { t } = useI18n();
   const language = useTargetLanguage();
   return (
-    <table className="endings-table">
+    <table className={isWide ? "endings-table wide-table" : "endings-table"}>
       <caption>{caption}</caption>
       <thead className="visually-hidden">
         <tr>
@@ -71,7 +73,11 @@ function Endings({ caption, rows, noteLang }: EndingsProps) {
           <tr key={row.form}>
             <th scope="row">
               {keepEndings(row.who)}
-              <span className="row-note" lang={noteLang}>{keepEndings(row.note)}</span>
+              {row.note && (
+                <span className="row-note" lang={noteLang}>
+                  {keepEndings(row.note)}
+                </span>
+              )}
             </th>
             <td>
               <span className="forms">
@@ -133,6 +139,21 @@ function RuleArticle({ rule }: { rule: Rule }) {
               }
               rows={table.rows}
               noteLang={language}
+            />
+          ))}
+          {rule.tables.map((table) => (
+            <Endings
+              key={table.title}
+              caption={
+                <>
+                  {table.title}
+                  {table.note && (
+                    <span className="caption-note">{keepEndings(table.note)}</span>
+                  )}
+                </>
+              }
+              rows={table.rows}
+              isWide
             />
           ))}
         </div>

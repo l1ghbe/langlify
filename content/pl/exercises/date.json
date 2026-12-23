@@ -1,0 +1,497 @@
+{
+  "skill": "pl.number.date",
+  "sources": [
+    "https://elon.io/grammar/polish/cases/genitive/dates-and-time",
+    "https://elon.io/grammar/polish/numbers/ordinals/dates-practice"
+  ],
+  "exercises": [
+    {
+      "id": "pl-date-001",
+      "kind": "ending",
+      "before": "Dzisiaj jest piąt",
+      "after": " maja.",
+      "options": [
+        "ego",
+        "y",
+        "ym"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "form": "sg:nom:m3",
+      "translation": {
+        "ru": "Сегодня пятое мая.",
+        "en": "Today is the fifth of May."
+      },
+      "reason": {
+        "ru": "Называем число: piąty.",
+        "en": "You name the day: piąty."
+      },
+      "mistakes": {
+        "ego": {
+          "ru": "Piątego отвечает на вопрос «когда».",
+          "en": "Piątego answers when."
+        },
+        "ym": {
+          "ru": "Piątym нужно после w: w piątym roku.",
+          "en": "Piątym comes after w: w piątym roku."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-002",
+      "kind": "ending",
+      "before": "Mam urodziny piąt",
+      "after": " maja.",
+      "options": [
+        "ego",
+        "y",
+        "ym"
+      ],
+      "accepted": [
+        "ego"
+      ],
+      "form": "sg:gen:m3",
+      "translation": {
+        "ru": "У меня день рождения пятого мая.",
+        "en": "My birthday is on the fifth of May."
+      },
+      "reason": {
+        "ru": "Когда? Piątego, и предлог не нужен.",
+        "en": "When? Piątego, with no word for “on”."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Piąty это «сегодня пятое».",
+          "en": "Piąty only names the day: today is the fifth."
+        },
+        "ym": {
+          "ru": "Piątym нужно после w: w piątym roku.",
+          "en": "Piątym comes after w: w piątym roku."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-003",
+      "kind": "word",
+      "before": "Egzamin jest szóstego ",
+      "after": ".",
+      "options": [
+        "marzec",
+        "marcu",
+        "marca"
+      ],
+      "accepted": [
+        "marca"
+      ],
+      "form": "sg:gen",
+      "translation": {
+        "ru": "Экзамен шестого марта.",
+        "en": "The exam is on the sixth of March."
+      },
+      "reason": {
+        "ru": "Шестого «чего?»: marca.",
+        "en": "The sixth of March: marca."
+      },
+      "mistakes": {
+        "marzec": {
+          "ru": "Marzec это просто название месяца.",
+          "en": "Marzec is only the name of the month."
+        },
+        "marcu": {
+          "ru": "Marcu говорят без числа: w marcu.",
+          "en": "Marcu is used without a day: w marcu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-004",
+      "kind": "word",
+      "before": "Wracamy pierwszego ",
+      "after": ".",
+      "options": [
+        "luty",
+        "lutego",
+        "lutym"
+      ],
+      "accepted": [
+        "lutego"
+      ],
+      "form": "sg:gen",
+      "translation": {
+        "ru": "Мы возвращаемся первого февраля.",
+        "en": "We come back on the first of February."
+      },
+      "reason": {
+        "ru": "Luty меняется как прилагательное: lutego.",
+        "en": "Luty changes like a describing word: lutego."
+      },
+      "mistakes": {
+        "luty": {
+          "ru": "Luty это просто название месяца.",
+          "en": "Luty is only the name of the month."
+        },
+        "lutym": {
+          "ru": "Lutym говорят без числа: w lutym.",
+          "en": "Lutym is used without a day: w lutym."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-005",
+      "kind": "word",
+      "before": "",
+      "after": " dzisiaj jest?",
+      "options": [
+        "Który",
+        "Kiedy",
+        "Ile"
+      ],
+      "accepted": [
+        "Który"
+      ],
+      "form": null,
+      "translation": {
+        "ru": "Какое сегодня число?",
+        "en": "What is the date today?"
+      },
+      "reason": {
+        "ru": "По-польски спрашивают «который сегодня».",
+        "en": "In Polish you ask “which one is today”."
+      },
+      "mistakes": {
+        "Kiedy": {
+          "ru": "Kiedy это «когда».",
+          "en": "Kiedy is when."
+        },
+        "Ile": {
+          "ru": "Ile это «сколько».",
+          "en": "Ile is how many."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-006",
+      "kind": "word",
+      "before": "Urlop mam w ",
+      "after": ".",
+      "options": [
+        "lipca",
+        "lipiec",
+        "lipcu"
+      ],
+      "accepted": [
+        "lipcu"
+      ],
+      "form": "sg:loc",
+      "translation": {
+        "ru": "Отпуск у меня в июле.",
+        "en": "My holiday is in July."
+      },
+      "reason": {
+        "ru": "Месяц без числа: w lipcu.",
+        "en": "A month without a day: w lipcu."
+      },
+      "mistakes": {
+        "lipca": {
+          "ru": "Lipca нужно после числа: piątego lipca.",
+          "en": "Lipca comes after a day: piątego lipca."
+        },
+        "lipiec": {
+          "ru": "Lipiec это просто название месяца.",
+          "en": "Lipiec is only the name of the month."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-007",
+      "kind": "word",
+      "before": "W ",
+      "after": " roku to było?",
+      "options": [
+        "który",
+        "którym",
+        "którego"
+      ],
+      "accepted": [
+        "którym"
+      ],
+      "form": "sg:loc:m3",
+      "translation": {
+        "ru": "В каком году это было?",
+        "en": "In which year was it?"
+      },
+      "reason": {
+        "ru": "После w нужно -ym: którym roku.",
+        "en": "After w it ends in -ym: którym roku."
+      },
+      "mistakes": {
+        "który": {
+          "ru": "Który подошло бы без w: który to rok?",
+          "en": "Który works without w: który to rok?"
+        },
+        "którego": {
+          "ru": "Którego спрашивает о числе: którego maja?",
+          "en": "Którego asks about the day: którego maja?"
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-008",
+      "kind": "ending",
+      "before": "To było w dwa tysiące piąt",
+      "after": " roku.",
+      "options": [
+        "ym",
+        "y",
+        "ego"
+      ],
+      "accepted": [
+        "ym"
+      ],
+      "form": "sg:loc:m3",
+      "translation": {
+        "ru": "Это было в две тысячи пятом году.",
+        "en": "It was in 2005."
+      },
+      "reason": {
+        "ru": "После w год получает -ym.",
+        "en": "After w the year takes -ym."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Piąty просто называет год. После w нужно -ym.",
+          "en": "Piąty only names the year. After w it is -ym."
+        },
+        "ego": {
+          "ru": "Piątego стоит в полной дате: maja dwa tysiące piątego roku.",
+          "en": "Piątego is for a full date: maja dwa tysiące piątego roku."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-009",
+      "kind": "word",
+      "before": "Ślub był w dwa tysiące ",
+      "after": " szóstym roku.",
+      "options": [
+        "dwadzieścia",
+        "dwudziesty",
+        "dwudziestym"
+      ],
+      "accepted": [
+        "dwudziestym"
+      ],
+      "form": "sg:loc:m3",
+      "translation": {
+        "ru": "Свадьба была в две тысячи двадцать шестом году.",
+        "en": "The wedding was in 2026."
+      },
+      "reason": {
+        "ru": "Меняются оба слова: dwudziestym szóstym.",
+        "en": "Both words change: dwudziestym szóstym."
+      },
+      "mistakes": {
+        "dwadzieścia": {
+          "ru": "По-русски «двадцать» не меняется, а в польском меняется.",
+          "en": "In English twenty stays as it is. In Polish it changes too."
+        },
+        "dwudziesty": {
+          "ru": "Слово верное, но после w нужно -ym.",
+          "en": "The right word, but after w it ends in -ym."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-010",
+      "kind": "word",
+      "before": "Egzamin jest szóstego marca dwa tysiące dwudziestego ",
+      "after": " roku.",
+      "options": [
+        "siódmym",
+        "siódmego",
+        "siedem"
+      ],
+      "accepted": [
+        "siódmego"
+      ],
+      "form": "sg:gen:m3",
+      "translation": {
+        "ru": "Экзамен шестого марта 2027 года.",
+        "en": "The exam is on 6 March 2027."
+      },
+      "reason": {
+        "ru": "В полной дате год тоже на -ego.",
+        "en": "In a full date the year ends in -ego too."
+      },
+      "mistakes": {
+        "siódmym": {
+          "ru": "Siódmym нужно после w: w dwudziestym siódmym.",
+          "en": "Siódmym comes after w: w dwudziestym siódmym."
+        },
+        "siedem": {
+          "ru": "Siedem это «семь», а нужен «седьмой».",
+          "en": "Siedem is seven, and here you need seventh."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-011",
+      "kind": "order",
+      "accepted": [
+        "Moje urodziny są trzeciego czerwca.",
+        "Trzeciego czerwca są moje urodziny."
+      ],
+      "extra": [
+        "trzeci",
+        "czerwiec"
+      ],
+      "translation": {
+        "ru": "Мой день рождения третьего июня.",
+        "en": "My birthday is on the third of June."
+      },
+      "reason": {
+        "ru": "Когда? Trzeciego czerwca.",
+        "en": "When? Trzeciego czerwca."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-012",
+      "kind": "order",
+      "accepted": [
+        "Dzisiaj jest dwudziesty pierwszy grudnia.",
+        "Jest dzisiaj dwudziesty pierwszy grudnia."
+      ],
+      "extra": [
+        "grudzień",
+        "pierwszego"
+      ],
+      "translation": {
+        "ru": "Сегодня двадцать первое декабря.",
+        "en": "Today is the twenty-first of December."
+      },
+      "reason": {
+        "ru": "Называем число: dwudziesty pierwszy.",
+        "en": "You name the day: dwudziesty pierwszy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-013",
+      "kind": "correct",
+      "accepted": [
+        "Spotkanie jest dziesiątego maja."
+      ],
+      "wrong": "Spotkanie jest dziesiąty maja.",
+      "translation": {
+        "ru": "Встреча десятого мая.",
+        "en": "The meeting is on the tenth of May."
+      },
+      "reason": {
+        "ru": "Когда? Dziesiątego.",
+        "en": "When? Dziesiątego."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-date-014",
+      "kind": "translate",
+      "accepted": [
+        "Egzamin jest siódmego marca.",
+        "Siódmego marca jest egzamin.",
+        "Egzamin siódmego marca."
+      ],
+      "hint": "egzamin, siódmy, marzec",
+      "translation": {
+        "ru": "Экзамен седьмого марта.",
+        "en": "The exam is on the seventh of March."
+      },
+      "reason": {
+        "ru": "Когда? Siódmego marca, без предлога.",
+        "en": "When? Siódmego marca, with no word for “on”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

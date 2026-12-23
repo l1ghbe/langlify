@@ -46,6 +46,7 @@ const home: HomeData = {
     { code: "pl.exam.b1", level: "A2", title: "Экзамен B1", start: "Готовлюсь к экзамену B1", practice: [], has_test: false },
   ],
   stories: [],
+  keys: { found: 0, total: 2 },
   sections: [
     {
       code: "pl.cases",
@@ -329,4 +330,40 @@ test("the week is shown without judging, and practice leads on to the next topic
   await userEvent.click(await screen.findByRole("button", { name: "Закончить" }));
   const next = await screen.findByRole("link", { name: "Дальше: dopełniacz" });
   expect(next.getAttribute("href")).toBe("/pl/case/genitive/a1");
+});
+
+test("a key is guessed from three pairs, and the rule comes after the guess", async () => {
+  const found = (sign: string, answer: string) => ({
+    sign,
+    title: `Правило ${sign}`,
+    answer,
+    rule: "Почему",
+    limit: "Где не работает",
+    opens: [{ word: "d[ą]b", meaning: "д[у]б" }],
+  });
+  const key = (code: string) => ({
+    code,
+    pairs: [{ word: "r[ę]ka", meaning: "р[у]ка" }],
+    word: `m[ą]ż${code}`,
+    options: ["муж", "мышь"],
+    found: null,
+  });
+  vi.spyOn(api, "keys").mockResolvedValue([key("1"), key("2")]);
+  const guess = vi
+    .spyOn(api, "guessKey")
+    .mockResolvedValue({ is_right: false, found: found("ą", "муж") });
+  renderApp();
+  const user = userEvent.setup();
+  await user.click(await screen.findByRole("link", { name: /Ключи языка/ }));
+  expect(window.location.pathname).toBe("/pl/keys");
+  expect(screen.queryByText("Почему")).toBeNull();
+  await user.click(await screen.findByRole("button", { name: "мышь" }));
+  expect(guess).toHaveBeenCalledWith("1", "мышь");
+  await screen.findByText("Почему");
+  expect(screen.getByRole("status").textContent).toContain("муж");
+  // The shelf keeps what was found.
+  screen.getByRole("button", { name: "Правило ą" });
+  await user.click(screen.getByRole("button", { name: "Следующий ключ" }));
+  expect(screen.queryByText("Почему")).toBeNull();
+  expect(screen.getByRole("button", { name: "мышь" }).hasAttribute("disabled")).toBe(false);
 });

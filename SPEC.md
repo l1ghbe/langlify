@@ -543,7 +543,7 @@ Accounts must be finished before the app is available to anyone else.
 
 ### Keys to a language
 
-A proposal, not approved yet. Every language has a few patterns that open hundreds of words at once to
+Done for Polish. Every language has a few patterns that open hundreds of words at once to
 somebody who already knows another one. They are the first thing to show at A0: ten minutes, and the
 new language stops looking foreign.
 
@@ -630,7 +630,9 @@ Two steps, each with its own pull requests:
 6. Verbs: present, past, future, aspect. Then the parts that the B1 list still needs.
 7. The mock test: it needs the verbs. Done.
 8. A0. Done. The screen that compares all cases of one word. Done. Stories. Done.
-9. Phone, desktop and motion polish, full run-through, fixes.
-10. Accounts with email and password. Done. Google comes later.
+9. Numbers and time: how many, what time, which one, dates and years. Every language gets this
+   section, with its own traps: French counts 97 as 4 × 20 + 17. Done for Polish.
+10. Phone, desktop and motion polish, full run-through, fixes.
+11. Accounts with email and password. Done. Google comes later.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.

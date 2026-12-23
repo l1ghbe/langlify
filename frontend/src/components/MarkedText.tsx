@@ -36,24 +36,38 @@ function ReelMark({ text, reel }: { text: string; reel: string[] }) {
   );
 }
 
+/** Words and the spaces between them. The brackets belong to their word: "kaw[ę].", " ", "Proszę". */
+const wordsOf = (text: string) => text.match(/(?:[^\s[]|\[[^\]]*\])+|\s+/g) ?? [];
+
 /** A text with the part that changes on a solid block: "Piję kaw[ę]." An empty mark means that nothing is added. */
-export function MarkedText({ text, reel }: { text: string; reel?: string[] }) {
-  const language = useTargetLanguage();
+export function MarkedText({ text, reel, lang }: { text: string; reel?: string[]; lang?: string }) {
+  const learned = useTargetLanguage();
+  const language = lang ?? learned;
   return (
     <span lang={language}>
-      {partsOf(text).map((part, index) =>
-        index % 2 && part ? (
-          reel ? (
-            <ReelMark key={index} text={part} reel={reel} />
+      {wordsOf(text).map((word, place) => {
+        if (!word.includes("[")) return word;
+        const parts = partsOf(word).map((part, index) =>
+          index % 2 && part ? (
+            reel ? (
+              <ReelMark key={index} text={part} reel={reel} />
+            ) : (
+              <span key={index} className="mark">
+                {part}
+              </span>
+            )
           ) : (
-            <span key={index} className="mark">
-              {part}
-            </span>
-          )
-        ) : (
-          part
-        ),
-      )}
+            part
+          ),
+        );
+        // An ending and a full stop never go to the next line without their word.
+        return (
+          // oxlint-disable-next-line react/no-array-index-key -- the same word comes twice
+          <span key={place} className="marked-word">
+            {parts}
+          </span>
+        );
+      })}
     </span>
   );
 }

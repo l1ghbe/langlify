@@ -13,7 +13,7 @@ from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from app.config import get_settings
-from app.db.models import Exam, Exercise, Level, Rule, Section, Skill, Story, Topic
+from app.db.models import Exam, Exercise, LanguageKey, Level, Rule, Section, Skill, Story, Topic
 from app.db.session import get_engine
 from app.domain.answers import Verdict, check_answer, check_sentence, words_of
 
@@ -263,6 +263,23 @@ class Conjugation(StrictModel):
         return self
 
 
+class TableRow(StrictModel):
+    who: LocalizedText
+    # What the form is made from: "piąta" for "o piąt[ej]".
+    base: str | None = None
+    # The part to notice is in brackets, if there is one.
+    form: str = Field(pattern=r"^[^\[\]]*(\[[^\[\]]*\][^\[\]]*)*$")
+    note: LocalizedText | None = None
+
+
+class RuleTable(StrictModel):
+    """Any other table: the hours, the months, the numbers from 11 to 19."""
+
+    title: LocalizedText
+    note: LocalizedText | None = None
+    rows: list[TableRow] = Field(min_length=2)
+
+
 class RulePage(StrictModel):
     """When do I need this, and what do I change? The parts are described in SPEC, "Rule pages"."""
 
@@ -278,6 +295,8 @@ class RulePage(StrictModel):
     endings: EndingTables | None = None
     # Several when verbs are shown with different persons: one in full, the others in short.
     conjugations: list[Conjugation] = []
+    # For topics that are neither nouns by gender nor verbs by person.
+    tables: list[RuleTable] = []
     traps: list[RulePoint] = Field(min_length=1)
     sources: list[str] = Field(min_length=1)
     checks: list[Check] = []
@@ -285,8 +304,9 @@ class RulePage(StrictModel):
 
     @model_validator(mode="after")
     def has_one_kind_of_table(self) -> Self:
-        if (self.endings is None) == (not self.conjugations):
-            raise ValueError(f"{self.skill}: a rule needs endings or conjugations")
+        kinds = [self.endings is not None, bool(self.conjugations), bool(self.tables)]
+        if sum(kinds) != 1:
+            raise ValueError(f"{self.skill}: a rule needs endings, conjugations or tables")
         return self
 
     @property
@@ -624,6 +644,53 @@ class StoryFile(StrictModel):
     human_reviewed: bool = False
 
 
+class KeyPair(StrictModel):
+    """A word and what it means. The parts that match are marked in both."""
+
+    word: MarkedText
+    # In the known language. Nothing is marked if the two words do not look alike.
+    meaning: str = Field(min_length=1)
+
+
+class KeyGuess(StrictModel):
+    word: MarkedText
+    options: list[str] = Field(min_length=2)
+    answer: str
+
+    @model_validator(mode="after")
+    def answer_is_an_option(self) -> Self:
+        if self.answer not in self.options or _has_repeats(self.options):
+            raise ValueError(f"{self.word}: the answer must be one of different options")
+        return self
+
+
+class Key(StrictModel):
+    """One pattern: three pairs, a guess, and only then the rule."""
+
+    code: str
+    # What stays on the shelf: "rz".
+    sign: str = Field(min_length=1, max_length=6)
+    title: str
+    pairs: list[KeyPair] = Field(min_length=3, max_length=3)
+    guess: KeyGuess
+    rule: str
+    # Where the pattern does not work.
+    limit: str
+    # Other words that can be understood now.
+    opens: list[KeyPair] = Field(min_length=3)
+
+
+class KeyFile(StrictModel):
+    """Written for people who know one particular language, so there is nothing to translate."""
+
+    language: str
+    known: BaseLanguage
+    sources: list[str] = Field(min_length=1)
+    keys: list[Key] = Field(min_length=1)
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+
 class Cue(StrictModel):
     """What stands next to a topic in a comparison: "with whom?"."""
 
@@ -752,6 +819,7 @@ class Content(NamedTuple):
     exams: list[ExamPage]
     comparisons: list[Comparison]
     stories: list[StoryFile]
+    keys: list[KeyFile]
 
     @property
     def pages(self) -> list[Page]:
@@ -782,7 +850,8 @@ def read_content(content_dir: Path) -> Content:
     ]
     stories = _read(content_dir, "*/stories/*.json", StoryFile)
     comparisons = _read(content_dir, "*/comparisons/*.json", Comparison)
-    content = Content(courses, skills, rules, words, exams, comparisons, stories)
+    keys = _read(content_dir, "*/keys/*.json", KeyFile)
+    content = Content(courses, skills, rules, words, exams, comparisons, stories, keys)
 
     parts = [part.code for course in courses for part in course.parts]
     topics = [topic.code for course in courses for topic in course.topics]
@@ -811,6 +880,8 @@ def read_content(content_dir: Path) -> Content:
             raise ValueError(f"{item.section}: a comparison needs every topic, in the same order")
     if _has_repeats([story.story for story in stories]):
         raise ValueError("codes of stories must be unique")
+    if _has_repeats([key.code for file in keys for key in file.keys]):
+        raise ValueError("codes of keys must be unique")
     known_levels = {(course.language, level.code) for course in courses for level in course.levels}
     if {(story.story.split(".")[0], story.level) for story in stories} - known_levels:
         raise ValueError("a story needs a level of its language")
@@ -838,6 +909,7 @@ def load_content(session: Session, content: Content) -> None:
     session.execute(delete(Level))
     session.execute(delete(Exam))
     session.execute(delete(Story))
+    session.execute(delete(LanguageKey))
     exam_pages = {page.exam: page for page in content.exams}
     comparisons = {item.section: item for item in content.comparisons}
     for course in content.courses:
@@ -863,6 +935,17 @@ def load_content(session: Session, content: Content) -> None:
             payload=story.model_dump(),
         )
         for story in content.stories
+    )
+    session.add_all(
+        LanguageKey(
+            code=key.code,
+            language=file.language,
+            known=file.known,
+            position=position,
+            payload=key.model_dump(),
+        )
+        for file in content.keys
+        for position, key in enumerate(file.keys)
     )
     session.add_all(
         Rule(skill_code=page.skill, payload=page.model_dump()) for page in content.pages

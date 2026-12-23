@@ -22,15 +22,17 @@ Choose an ending and it flies into the word. Then you see why it is right.
 | | |
 | --- | --- |
 | **Roadmap** | Levels A0, A1, A2 and B1. Say where you are and see what to learn next. Nothing is locked. |
+| **Language keys** | Three pairs, a guess, and a pattern that opens dozens of words: `ręka – рука`, `stacja – station`. |
 | **Cases** | All seven Polish cases: when you need each one, the endings, and where it is easy to slip. |
 | **One word, seven cases** | Press a case and watch only the ending change. |
 | **Verbs** | Present, past and future, aspect, requests and “I would like”. |
+| **Numbers** | How many, what time, which floor and which year: `w dwa tysiące dwudziestym szóstym roku`. |
 | **Words** | Greetings, drinks, food, family and colours. A theme grows with your level. |
 | **Stories** | Three short stories for beginners. You answer in them: press an ending or type a word. |
 | **B1 exam** | Dates, parts and what to know for the state certificate, with practice in reading, listening, writing and speaking, and a timed mock exam. |
 | **Today** | Mistakes from every topic in one place: they return after 1, 7 and 30 days. |
 
-So far there are 230 exercises, 16 rule pages, 84 words with examples, and 15 exam practice tasks.
+So far there are 350 exercises, 20 rule pages, 84 words with examples, and 15 exam practice tasks.
 
 ![The home screen: what to do today and the roadmap by level](docs/images/home.png)
 

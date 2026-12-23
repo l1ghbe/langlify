@@ -1,0 +1,403 @@
+{
+  "kind": "rule",
+  "skill": "pl.number.order",
+  "name": "liczebniki porządkowe",
+  "title": {
+    "ru": "Какой по счёту?",
+    "en": "Which one in a row?"
+  },
+  "idea": {
+    "text": {
+      "ru": "«Первый», «второй», «третий» меняются вместе со словом рядом, как прилагательные.",
+      "en": "First, second and third change together with the word next to them, like any describing word."
+    },
+    "example": {
+      "text": "Pociąg stoi na [drugim] peronie.",
+      "translation": {
+        "ru": "Поезд стоит на второй платформе.",
+        "en": "The train is at platform two."
+      },
+      "case": null
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Что это. Окончание по роду: -y, -a или -e.",
+        "en": "What it is. The ending follows the gender: -y, -a or -e."
+      },
+      "example": {
+        "text": "To mój [pierwszy] dzień.",
+        "translation": {
+          "ru": "Это мой первый день.",
+          "en": "This is my first day."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Где. После na и w: -ym, а с женским родом -ej.",
+        "en": "Where. After na and w: -ym, or -ej with a feminine word."
+      },
+      "example": {
+        "text": "Siedzimy w [piątym] rzędzie.",
+        "translation": {
+          "ru": "Мы сидим в пятом ряду.",
+          "en": "We are sitting in row five."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Куда. Мужской и средний род не меняются, а женский получает -ą.",
+        "en": "Where to. Masculine and neuter stay the same, feminine takes -ą."
+      },
+      "example": {
+        "text": "Skręć w [drugą] ulicę.",
+        "translation": {
+          "ru": "Сверни на вторую улицу.",
+          "en": "Turn into the second street."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Длинное число. Меняются десятки и единицы, оба слова.",
+        "en": "A long number. The tens and the ones both change."
+      },
+      "example": {
+        "text": "Autobus stoi na stanowisku [dwudziestym] [piątym].",
+        "translation": {
+          "ru": "Автобус стоит на двадцать пятой площадке.",
+          "en": "The bus is at bay twenty-five."
+        },
+        "case": null
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "По порядку",
+        "en": "In order"
+      },
+      "note": null,
+      "rows": [
+        {
+          "who": {
+            "ru": "1",
+            "en": "1"
+          },
+          "base": null,
+          "form": "pierwsz[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "2",
+            "en": "2"
+          },
+          "base": null,
+          "form": "drug[i]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "3",
+            "en": "3"
+          },
+          "base": null,
+          "form": "trzec[i]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "4",
+            "en": "4"
+          },
+          "base": null,
+          "form": "czwart[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "5",
+            "en": "5"
+          },
+          "base": null,
+          "form": "piąt[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "6",
+            "en": "6"
+          },
+          "base": null,
+          "form": "szóst[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "7",
+            "en": "7"
+          },
+          "base": null,
+          "form": "siódm[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "8",
+            "en": "8"
+          },
+          "base": null,
+          "form": "ósm[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "9",
+            "en": "9"
+          },
+          "base": null,
+          "form": "dziewiąt[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "10",
+            "en": "10"
+          },
+          "base": null,
+          "form": "dziesiąt[y]",
+          "note": null
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Дальше",
+        "en": "Further"
+      },
+      "note": null,
+      "rows": [
+        {
+          "who": {
+            "ru": "11",
+            "en": "11"
+          },
+          "base": null,
+          "form": "jedenast[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "12",
+            "en": "12"
+          },
+          "base": null,
+          "form": "dwunast[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "15",
+            "en": "15"
+          },
+          "base": null,
+          "form": "piętnast[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "20",
+            "en": "20"
+          },
+          "base": null,
+          "form": "dwudziest[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "25",
+            "en": "25"
+          },
+          "base": null,
+          "form": "dwudziest[y] piąt[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "30",
+            "en": "30"
+          },
+          "base": null,
+          "form": "trzydziest[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "40",
+            "en": "40"
+          },
+          "base": null,
+          "form": "czterdziest[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "50",
+            "en": "50"
+          },
+          "base": null,
+          "form": "pięćdziesiąt[y]",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "100",
+            "en": "100"
+          },
+          "base": null,
+          "form": "setn[y]",
+          "note": null
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Вместе со словом",
+        "en": "Together with the word"
+      },
+      "note": null,
+      "rows": [
+        {
+          "who": {
+            "ru": "он",
+            "en": "masculine"
+          },
+          "base": null,
+          "form": "piąt[y] peron",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "feminine"
+          },
+          "base": null,
+          "form": "piąt[a] ulica",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "оно",
+            "en": "neuter"
+          },
+          "base": null,
+          "form": "piąt[e] piętro",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "где? он и оно",
+            "en": "where? masculine and neuter"
+          },
+          "base": null,
+          "form": "na piąt[ym] peronie",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "где? она",
+            "en": "where? feminine"
+          },
+          "base": null,
+          "form": "w piąt[ej] klasie",
+          "note": null
+        },
+        {
+          "who": {
+            "ru": "куда? она",
+            "en": "where to? feminine"
+          },
+          "base": null,
+          "form": "w piąt[ą] ulicę",
+          "note": null
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Pierwsze piętro это русский второй этаж. Первый этаж по-польски parter.",
+        "en": "Pierwsze piętro is one floor above the ground, as in British English. The ground floor is parter."
+      },
+      "example": {
+        "text": "Mieszkam na [parterze].",
+        "translation": {
+          "ru": "Я живу на первом этаже.",
+          "en": "I live on the ground floor."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "По-русски «на двадцать пятой»: меняется одно слово. По-польски меняются два.",
+        "en": "In twenty-fifth English changes one word. Polish changes both."
+      },
+      "example": {
+        "text": "Siedzę na miejscu [dwudziestym] [piątym].",
+        "translation": {
+          "ru": "Я сижу на двадцать пятом месте.",
+          "en": "I am in seat twenty-five."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Drugi и trzeci мягче остальных: -im вместо -ym.",
+        "en": "Drugi and trzeci take -im instead of -ym."
+      },
+      "example": {
+        "text": "Wysiadam na [trzecim] przystanku.",
+        "translation": {
+          "ru": "Я выхожу на третьей остановке.",
+          "en": "I get off at the third stop."
+        },
+        "case": null
+      }
+    },
+    {
+      "text": {
+        "ru": "Drugi похож на «другой», но чаще это «второй». Другой по-польски inny.",
+        "en": "Drugi is second. Another, a different one, is inny."
+      },
+      "example": {
+        "text": "To już [druga] kawa.",
+        "translation": {
+          "ru": "Это уже второй кофе.",
+          "en": "This is already the second coffee."
+        },
+        "case": null
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/numbers/ordinals/forms-and-use"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

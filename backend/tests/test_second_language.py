@@ -30,6 +30,8 @@ def test_a_made_up_language_works(
     home = client.get("/api/home").json()
     assert home["language"] == "xx"
     assert [topic["total"] for topic in home["sections"][0]["topics"]] == [1, 0]
+    # No keys were written for it, so the home screen does not show them.
+    assert home["keys"] == {"found": 0, "total": 0}
     assert [level["code"] for level in home["levels"]] == ["one", "two"]
     assert client.get("/api/skills/xx.start.mi/rule").json()["singular"][0]["form"] == "[mi]tano"
 
