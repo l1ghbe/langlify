@@ -11,7 +11,7 @@ import { WordList } from "./WordList";
 
 function Points({ points }: { points: RulePoint[] }) {
   return (
-    <ul className="points">
+    <ul className="points" data-long={points.some(({ example }) => example.text.length > 34)}>
       {points.map((point) => (
         <li key={point.example.text}>
           <p>{keepEndings(point.text)}</p>

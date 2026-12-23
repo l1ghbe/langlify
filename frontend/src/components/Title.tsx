@@ -1,4 +1,4 @@
-import { type HTMLAttributes, type PointerEvent, useLayoutEffect, useRef } from "react";
+import { type CSSProperties, type HTMLAttributes, type PointerEvent, useLayoutEffect, useRef } from "react";
 import { isMotionOn, swell } from "../motion";
 
 type Props = Omit<HTMLAttributes<HTMLHeadingElement>, "children"> & { text: string };
@@ -38,8 +38,10 @@ export function Title({ text, ...heading }: Props) {
   };
 
   const words = text.split(" ");
+  const letters = Math.max(...words.map((word) => word.length));
   return (
     <h1
+      style={{ "--letters": letters } as CSSProperties}
       {...heading}
       ref={title}
       aria-label={text}
