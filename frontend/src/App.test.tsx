@@ -169,7 +169,7 @@ test("an address opens its screen, and the back button works", async () => {
 
 test("today offers mistakes first, then the next topic", async () => {
   renderApp();
-  const next = await screen.findByRole("link", { name: "Начать: dopełniacz" });
+  const next = await screen.findByRole("link", { name: "Начать: Часть A1 dopełniacz" });
   expect(next.getAttribute("href")).toBe("/pl/case/genitive/a1");
   cleanup();
 
@@ -328,7 +328,7 @@ test("the week is shown without judging, and practice leads on to the next topic
   });
   await userEvent.click(screen.getByRole("button", { name: "ę" }));
   await userEvent.click(await screen.findByRole("button", { name: "Закончить" }));
-  const next = await screen.findByRole("link", { name: "Дальше: dopełniacz" });
+  const next = await screen.findByRole("link", { name: "Дальше: Часть A1 dopełniacz" });
   expect(next.getAttribute("href")).toBe("/pl/case/genitive/a1");
 });
 

@@ -90,6 +90,9 @@ test("explains a mistake, repeats it, and finishes after the right answer", asyn
 
   await press("a");
   expect(await screen.findByText("Ты её просишь.")).toBeTruthy();
+  // A wrong button does not look like a chosen one, and the right one is marked.
+  expect(screen.getByRole("button", { name: "a" }).dataset.result).toBe("wrong");
+  expect(screen.getByRole("button", { name: "ę" }).dataset.result).toBe("right");
   expect(screen.getByText("Повторим ещё раз в конце занятия")).toBeTruthy();
   expect(screen.getByText("Вернётся через 1 день")).toBeTruthy();
   expect(screen.getByRole("heading", { level: 1 }).textContent).toContain("kawę");

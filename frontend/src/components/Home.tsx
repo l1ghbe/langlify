@@ -4,15 +4,14 @@ import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
 import { keysPath, partPath, type Place, placesByCode, practicePath } from "../map";
 import { codePath, Link, TODAY } from "../router";
-import { useTargetLanguage } from "../targetLanguage";
 import { isDone } from "./Progress";
 import { Step } from "./Step";
 import { Title } from "./Title";
+import { TopicButton } from "./TopicButton";
 import { Week } from "./Week";
 
 function Today({ home, places }: { home: HomeData; places: Map<string, Place> }) {
   const { t, plural } = useI18n();
-  const language = useTargetLanguage();
   const next = home.next_topic && places.get(home.next_topic.code);
   return (
     <section className="today">
@@ -25,14 +24,13 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
           </Link>
         ) : (
           next && (
-            <Link
-              className="primary"
+            <TopicButton
               // Nobody needs the rule again in the middle of a topic.
               href={(home.next_topic?.is_started ? practicePath : partPath)(next.topic, next.part)}
-            >
-              {t(home.next_topic?.is_started ? "continueTopic" : "startTopic")}{" "}
-              <span lang={language}>{next.topic.name}</span>
-            </Link>
+              action={t(home.next_topic?.is_started ? "continueTopic" : "startTopic")}
+              title={next.part.title ?? next.topic.title}
+              name={next.topic.name}
+            />
           )
         )}
         <Week />

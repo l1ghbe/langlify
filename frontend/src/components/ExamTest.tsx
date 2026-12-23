@@ -4,6 +4,7 @@ import { api, type Exam, type ExamTask, type ExamTest as Test, type TestPart } f
 import { formatDates } from "../dates";
 import { useI18n } from "../i18n";
 import { codePath, Link } from "../router";
+import { BackLink } from "./BackLink";
 import { ExamQuestions } from "./ExamQuestions";
 import { Recording, TaskText } from "./ExamTexts";
 import { Notice } from "./Notice";
@@ -229,9 +230,7 @@ export function ExamTest({ exam }: { exam: Exam }) {
   return (
     <article className="map exam" aria-labelledby="screen-title">
       {!running && (
-        <Link className="exam-back" href={codePath(exam.code)}>
-          ← {exam.title}
-        </Link>
+        <BackLink href={codePath(exam.code)} title={exam.title} />
       )}
       <Title id="screen-title" className="screen-title" text={running ? running.title : t(test.is_finished ? "testResult" : "test")} />
       {running ? (

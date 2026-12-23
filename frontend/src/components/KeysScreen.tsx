@@ -5,6 +5,7 @@ import { useI18n } from "../i18n";
 import { burst } from "../motion";
 import { HOME, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
+import { BackLink } from "./BackLink";
 import { MarkedText } from "./MarkedText";
 import { Notice } from "./Notice";
 import { HomeSkeleton } from "./Skeleton";
@@ -73,7 +74,7 @@ function KeyGame({ item, known, next, onFound, onNext }: KeyGameProps) {
               type="button"
               lang={known}
               aria-pressed={guess.variables === option && !guess.isError}
-              data-right={found?.answer === option}
+              data-result={found && (found.answer === option ? "right" : guess.variables === option ? "wrong" : "other")}
               disabled={guess.isPending || found !== null}
               onClick={() => guess.mutate(option)}
             >
@@ -136,9 +137,7 @@ function Keys({ keys, known }: { keys: LanguageKey[]; known: string }) {
   };
   return (
     <section className="map keys" aria-labelledby="screen-title">
-      <Link className="exam-back" href={HOME}>
-        ← {t("myWay")}
-      </Link>
+      <BackLink href={HOME} title={t("myWay")} />
       <Title id="screen-title" className="screen-title" text={t("keys")} />
       <p className="screen-about">{t("keysAbout")}</p>
       <div className="key-shelf" role="group" aria-label={t("keys")}>

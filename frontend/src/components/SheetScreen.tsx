@@ -4,6 +4,7 @@ import { api, type EndingsSheet, type Section } from "../api/client";
 import { useI18n } from "../i18n";
 import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
+import { BackLink } from "./BackLink";
 import { MarkedText } from "./MarkedText";
 import { Notice } from "./Notice";
 import { HomeSkeleton } from "./Skeleton";
@@ -35,6 +36,7 @@ function Sheet({ sheet, section }: { sheet: EndingsSheet; section: Section }) {
   const [opened, setOpened] = useState<ReadonlySet<string>>(new Set());
   return (
     <section className="map sheet" aria-labelledby="screen-title">
+      <BackLink href={codePath(section.code)} title={section.title} />
       <Title id="screen-title" className="screen-title sheet-title" text={sheet.title} />
       <p className="screen-about">{sheet.about}</p>
       <div className="sheet-tools">

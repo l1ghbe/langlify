@@ -2,6 +2,7 @@ import type { Part, Topic } from "../api/client";
 import { useI18n } from "../i18n";
 import { practicePath } from "../map";
 import { Link } from "../router";
+import { BackLink } from "./BackLink";
 import { isDone } from "./Progress";
 import { RulePage } from "./RulePage";
 
@@ -19,9 +20,7 @@ export function TopicStart({ topic, part, back }: Props) {
     <>
       {back && (
         <div className="practice-head">
-          <Link className="practice-back" href={back.href}>
-            ← {back.title}
-          </Link>
+          <BackLink href={back.href} title={back.title} />
         </div>
       )}
       <RulePage skillCode={part.code} />

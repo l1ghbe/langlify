@@ -46,7 +46,7 @@ function backFrom(home: HomeData, topic: Topic) {
 function following(home: HomeData, code: string) {
   const next = home.next_topic?.code === code ? null : home.next_topic;
   const place = next && placesByCode(home).get(next.code);
-  return place ? { href: partPath(place.topic, place.part), name: place.topic.name } : undefined;
+  return place ? { href: partPath(place.topic, place.part), title: place.part.title ?? place.topic.title, name: place.topic.name } : undefined;
 }
 
 interface ContentProps {
