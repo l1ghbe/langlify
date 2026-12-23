@@ -263,6 +263,23 @@ class Conjugation(StrictModel):
         return self
 
 
+class TableRow(StrictModel):
+    who: LocalizedText
+    # What the form is made from: "piąta" for "o piąt[ej]".
+    base: str | None = None
+    # The part to notice is in brackets, if there is one.
+    form: str = Field(pattern=r"^[^\[\]]*(\[[^\[\]]*\][^\[\]]*)*$")
+    note: LocalizedText | None = None
+
+
+class RuleTable(StrictModel):
+    """Any other table: the hours, the months, the numbers from 11 to 19."""
+
+    title: LocalizedText
+    note: LocalizedText | None = None
+    rows: list[TableRow] = Field(min_length=2)
+
+
 class RulePage(StrictModel):
     """When do I need this, and what do I change? The parts are described in SPEC, "Rule pages"."""
 
@@ -278,6 +295,8 @@ class RulePage(StrictModel):
     endings: EndingTables | None = None
     # Several when verbs are shown with different persons: one in full, the others in short.
     conjugations: list[Conjugation] = []
+    # For topics that are neither nouns by gender nor verbs by person.
+    tables: list[RuleTable] = []
     traps: list[RulePoint] = Field(min_length=1)
     sources: list[str] = Field(min_length=1)
     checks: list[Check] = []
@@ -285,8 +304,9 @@ class RulePage(StrictModel):
 
     @model_validator(mode="after")
     def has_one_kind_of_table(self) -> Self:
-        if (self.endings is None) == (not self.conjugations):
-            raise ValueError(f"{self.skill}: a rule needs endings or conjugations")
+        kinds = [self.endings is not None, bool(self.conjugations), bool(self.tables)]
+        if sum(kinds) != 1:
+            raise ValueError(f"{self.skill}: a rule needs endings, conjugations or tables")
         return self
 
     @property

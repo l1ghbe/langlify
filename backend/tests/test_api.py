@@ -116,7 +116,7 @@ def test_rule_page_follows_the_language(client: TestClient) -> None:
 
 def test_home_shows_all_sections_and_progress(client: TestClient, clock: Clock) -> None:
     home = client.get("/api/home").json()
-    assert [len(section["topics"]) for section in home["sections"]] == [7, 6, 5]
+    assert [len(section["topics"]) for section in home["sections"]] == [7, 6, 5, 4]
     parts = {
         part["code"]: {**part, "name": topic["name"]}
         for section in home["sections"]

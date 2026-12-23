@@ -1,0 +1,497 @@
+{
+  "skill": "pl.number.count",
+  "sources": [
+    "https://elon.io/grammar/polish/numbers/grammar/case-government",
+    "https://elon.io/grammar/polish/cases/genitive/after-numbers"
+  ],
+  "exercises": [
+    {
+      "id": "pl-count-001",
+      "kind": "word",
+      "before": "Mam ",
+      "after": " koty.",
+      "options": [
+        "dwie",
+        "dwa",
+        "pięć"
+      ],
+      "accepted": [
+        "dwa"
+      ],
+      "form": null,
+      "translation": {
+        "ru": "У меня два кота.",
+        "en": "I have two cats."
+      },
+      "reason": {
+        "ru": "Kot – он, поэтому dwa.",
+        "en": "Kot is masculine, so it is dwa."
+      },
+      "mistakes": {
+        "dwie": {
+          "ru": "Dwie говорят со словами женского рода: dwie kawy.",
+          "en": "Dwie goes with feminine words: dwie kawy."
+        },
+        "pięć": {
+          "ru": "Pięć это пять, и слово было бы другим: pięć kotów.",
+          "en": "Pięć is five, and the word would change: pięć kotów."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-002",
+      "kind": "word",
+      "before": "Poproszę ",
+      "after": " kawy.",
+      "options": [
+        "dwie",
+        "dwa",
+        "pięć"
+      ],
+      "accepted": [
+        "dwie"
+      ],
+      "form": null,
+      "translation": {
+        "ru": "Два кофе, пожалуйста.",
+        "en": "Two coffees, please."
+      },
+      "reason": {
+        "ru": "Kawa – она, поэтому dwie.",
+        "en": "Kawa is feminine, so it is dwie."
+      },
+      "mistakes": {
+        "dwa": {
+          "ru": "Dwa подходит к kot или sok. Kawa женского рода: dwie.",
+          "en": "Dwa goes with kot or sok. Kawa is feminine: dwie."
+        },
+        "pięć": {
+          "ru": "Pięć это пять: pięć kaw.",
+          "en": "Pięć is five: pięć kaw."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-003",
+      "kind": "ending",
+      "before": "Mam pięć kot",
+      "after": ".",
+      "options": [
+        "y",
+        "a",
+        "ów"
+      ],
+      "accepted": [
+        "ów"
+      ],
+      "form": "pl:gen",
+      "translation": {
+        "ru": "У меня пять котов.",
+        "en": "I have five cats."
+      },
+      "reason": {
+        "ru": "После пяти нужно «чего?»: kotów.",
+        "en": "After five the word takes -ów: kotów."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Koty подходит к двум, трём и четырём.",
+          "en": "Koty goes with two, three and four."
+        },
+        "a": {
+          "ru": "Kota это один кот: widzę kota.",
+          "en": "Kota is one cat: widzę kota, I see a cat."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-004",
+      "kind": "ending",
+      "before": "To kosztuje trzy złot",
+      "after": ".",
+      "options": [
+        "ych",
+        "e",
+        "y"
+      ],
+      "accepted": [
+        "e"
+      ],
+      "form": "pl:nom",
+      "translation": {
+        "ru": "Это стоит три злотых.",
+        "en": "It costs three zlotys."
+      },
+      "reason": {
+        "ru": "После 2, 3 и 4 говорят złote.",
+        "en": "After 2, 3 and 4 it is złote."
+      },
+      "mistakes": {
+        "ych": {
+          "ru": "Złotych нужно с пяти: pięć złotych.",
+          "en": "Złotych starts from five: pięć złotych."
+        },
+        "y": {
+          "ru": "Złoty бывает только один: jeden złoty.",
+          "en": "Złoty is for one: jeden złoty."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-005",
+      "kind": "ending",
+      "before": "To kosztuje dwadzieścia pięć złot",
+      "after": ".",
+      "options": [
+        "ych",
+        "e",
+        "y"
+      ],
+      "accepted": [
+        "ych"
+      ],
+      "form": "pl:gen",
+      "translation": {
+        "ru": "Это стоит двадцать пять злотых.",
+        "en": "It costs twenty-five zlotys."
+      },
+      "reason": {
+        "ru": "Последнее слово «пять», значит złotych.",
+        "en": "The last word is five, so it is złotych."
+      },
+      "mistakes": {
+        "e": {
+          "ru": "Złote было бы после 22, 23 и 24.",
+          "en": "Złote would follow 22, 23 and 24."
+        },
+        "y": {
+          "ru": "Złoty бывает только один: jeden złoty.",
+          "en": "Złoty is for one: jeden złoty."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-006",
+      "kind": "word",
+      "before": "To kosztuje ",
+      "after": " złotych.",
+      "options": [
+        "pięćdziesiąt",
+        "pięć",
+        "piętnaście"
+      ],
+      "accepted": [
+        "piętnaście"
+      ],
+      "form": null,
+      "translation": {
+        "ru": "Это стоит пятнадцать злотых.",
+        "en": "It costs fifteen zlotys."
+      },
+      "reason": {
+        "ru": "15 кончается на -naście, как «-надцать».",
+        "en": "15 ends in -naście, like -teen."
+      },
+      "mistakes": {
+        "pięćdziesiąt": {
+          "ru": "-dziesiąt это десятки: 50.",
+          "en": "-dziesiąt means tens: 50."
+        },
+        "pięć": {
+          "ru": "Pięć это просто 5.",
+          "en": "Pięć is only 5."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-007",
+      "kind": "word",
+      "before": "Mam dwanaście ",
+      "after": ".",
+      "options": [
+        "książki",
+        "książek",
+        "książkę"
+      ],
+      "accepted": [
+        "książek"
+      ],
+      "form": "pl:gen",
+      "translation": {
+        "ru": "У меня двенадцать книг.",
+        "en": "I have twelve books."
+      },
+      "reason": {
+        "ru": "12 работает как 5: książek.",
+        "en": "12 works like 5: książek."
+      },
+      "mistakes": {
+        "książki": {
+          "ru": "Książki подходит к 2, но не к 12.",
+          "en": "Książki goes with 2, but not with 12."
+        },
+        "książkę": {
+          "ru": "Książkę это одна книга.",
+          "en": "Książkę is one book."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-008",
+      "kind": "word",
+      "before": "Bilet kosztuje ",
+      "after": " złotych.",
+      "options": [
+        "dwieście",
+        "dwanaście",
+        "dwadzieścia"
+      ],
+      "accepted": [
+        "dwieście"
+      ],
+      "form": null,
+      "translation": {
+        "ru": "Билет стоит двести злотых.",
+        "en": "The ticket costs two hundred zlotys."
+      },
+      "reason": {
+        "ru": "200 это dwieście, похоже на «двести».",
+        "en": "200 is dwieście. Hundreds have their own ending here."
+      },
+      "mistakes": {
+        "dwanaście": {
+          "ru": "-naście это «-надцать»: 12.",
+          "en": "-naście is like -teen: 12."
+        },
+        "dwadzieścia": {
+          "ru": "Dwadzieścia это 20.",
+          "en": "Dwadzieścia is 20."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-009",
+      "kind": "word",
+      "before": "Tu jest dwadzieścia jeden ",
+      "after": ".",
+      "options": [
+        "krzesło",
+        "krzesła",
+        "krzeseł"
+      ],
+      "accepted": [
+        "krzeseł"
+      ],
+      "form": "pl:gen",
+      "translation": {
+        "ru": "Здесь двадцать один стул.",
+        "en": "There are twenty-one chairs here."
+      },
+      "reason": {
+        "ru": "После 21 слово стоит как после пяти: krzeseł.",
+        "en": "After 21 the word is the same as after five: krzeseł."
+      },
+      "mistakes": {
+        "krzesło": {
+          "ru": "По-русски «один стул», но в польском после 21 как после пяти.",
+          "en": "Krzesło is for one chair. 21 does not work like 1."
+        },
+        "krzesła": {
+          "ru": "Krzesła подходит к 22, 23 и 24.",
+          "en": "Krzesła goes with 22, 23 and 24."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-010",
+      "kind": "word",
+      "before": "Mam ",
+      "after": " braci.",
+      "options": [
+        "dwa",
+        "dwóch",
+        "dwie"
+      ],
+      "accepted": [
+        "dwóch"
+      ],
+      "form": null,
+      "translation": {
+        "ru": "У меня два брата.",
+        "en": "I have two brothers."
+      },
+      "reason": {
+        "ru": "О мужчинах говорят dwóch.",
+        "en": "For men it is dwóch."
+      },
+      "mistakes": {
+        "dwa": {
+          "ru": "Dwa подходит к котам и вещам: dwa koty.",
+          "en": "Dwa is for cats and things: dwa koty."
+        },
+        "dwie": {
+          "ru": "Dwie подходит к сёстрам: dwie siostry.",
+          "en": "Dwie is for sisters: dwie siostry."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-011",
+      "kind": "order",
+      "accepted": [
+        "Poproszę dwie kawy i wodę.",
+        "Poproszę wodę i dwie kawy."
+      ],
+      "extra": [
+        "dwa",
+        "woda"
+      ],
+      "translation": {
+        "ru": "Два кофе и воду, пожалуйста.",
+        "en": "Two coffees and a water, please."
+      },
+      "reason": {
+        "ru": "Kawa женского рода: dwie kawy. Просим воду: wodę.",
+        "en": "Kawa is feminine: dwie kawy. You ask for water: wodę."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-012",
+      "kind": "order",
+      "accepted": [
+        "Moja siostra ma trzy koty.",
+        "Trzy koty ma moja siostra."
+      ],
+      "extra": [
+        "kotów",
+        "trzech"
+      ],
+      "translation": {
+        "ru": "У моей сестры три кота.",
+        "en": "My sister has three cats."
+      },
+      "reason": {
+        "ru": "После трёх слово во множественном числе: koty.",
+        "en": "After three it is a plain plural: koty."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-013",
+      "kind": "correct",
+      "accepted": [
+        "Mam sześć książek."
+      ],
+      "wrong": "Mam sześć książki.",
+      "translation": {
+        "ru": "У меня шесть книг.",
+        "en": "I have six books."
+      },
+      "reason": {
+        "ru": "Шесть больше четырёх, поэтому książek.",
+        "en": "Six is more than four, so it is książek."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-count-014",
+      "kind": "translate",
+      "accepted": [
+        "To kosztuje trzydzieści dwa złote.",
+        "Kosztuje trzydzieści dwa złote.",
+        "Kosztuje to trzydzieści dwa złote."
+      ],
+      "hint": "kosztować, trzydzieści dwa, złoty",
+      "translation": {
+        "ru": "Это стоит тридцать два злотых.",
+        "en": "It costs thirty-two zlotys."
+      },
+      "reason": {
+        "ru": "Последнее слово «два», значит złote.",
+        "en": "The last word is two, so it is złote."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
