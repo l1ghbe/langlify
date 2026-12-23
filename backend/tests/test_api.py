@@ -68,11 +68,23 @@ def test_correct_answer(client: TestClient) -> None:
     assert state(client) == "done"
 
 
+def test_a_typed_word_may_be_another_right_one(client: TestClient) -> None:
+    url = "/api/exercises/pl-lna-005/attempts"
+    verdicts = [
+        client.post(url, json={"answer": word}).json()["verdict"]
+        for word in ("bo", "Ponieważ", "więc")
+    ]
+    assert verdicts == ["correct", "correct", "wrong"]
+
+
 def test_mistake_is_explained_and_comes_back(client: TestClient, clock: Clock) -> None:
     result = answer(client, "a")
     assert result["verdict"] == "wrong"
     assert "как в словаре" in result["reason"]
     assert result["returns_in_days"] == 1
+    # Repeated at the end of this practice, even when the page was loaded again.
+    assert state(client) == "again"
+    answer(client, "ę")
     assert state(client) == "waiting"
 
     clock.now += timedelta(days=1)

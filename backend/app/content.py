@@ -50,6 +50,7 @@ class ChoiceExercise(StrictModel):
     before: str
     after: str
     options: list[str] = Field(min_length=2)
+    # The first one is shown. A word that is typed may be another right one: "ponieważ" for "bo".
     accepted: list[str] = Field(min_length=1)
     # One or many. Only the dictionary check needs it.
     number: Literal["sg", "pl"] = "sg"
@@ -68,7 +69,8 @@ class ChoiceExercise(StrictModel):
     def options_make_sense(self) -> Self:
         if len(set(self.options)) != len(self.options):
             raise ValueError(f"{self.id}: options repeat")
-        if not set(self.accepted) <= set(self.options):
+        shown = set(self.accepted[:1] if self.kind == "word" else self.accepted)
+        if not shown <= set(self.options):
             raise ValueError(f"{self.id}: an accepted ending is missing from the options")
         if set(self.mistakes) != set(self.options) - set(self.accepted):
             raise ValueError(f"{self.id}: every wrong option needs its own explanation")

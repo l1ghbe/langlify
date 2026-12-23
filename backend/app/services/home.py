@@ -132,9 +132,7 @@ def read_days(
             select(answered, func.count())
             .where(Attempt.user_id == user.id, answered >= days[0])
             .group_by(answered)
-        )
-        .tuples()
-        .all()
+        ).all()
     )
     # What is late is waiting today.
     returns = func.greatest(func.date(func.timezone("UTC", ReviewCard.due_at) - offset), today)
@@ -151,8 +149,6 @@ def read_days(
                 returns <= days[-1],
             )
             .group_by(returns)
-        )
-        .tuples()
-        .all()
+        ).all()
     )
     return [(day, answers.get(day, 0), due.get(day, 0)) for day in days]

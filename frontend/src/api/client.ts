@@ -41,7 +41,7 @@ export interface Exercise {
   /** translate: the words to use. */
   hint: string | null;
   translation: string;
-  state: "new" | "due" | "waiting" | "done";
+  state: "new" | "due" | "again" | "waiting" | "done";
   /** What its topic has to read. */
   page: "rule" | "words" | "letters";
 }
@@ -483,10 +483,16 @@ function refresh(): Promise<boolean> {
   return refreshing;
 }
 
-async function request<Result>(path: string, method = "GET", body?: unknown): Promise<Result> {
+async function request<Result>(
+  path: string,
+  method = "GET",
+  body?: unknown,
+  keepalive = false,
+): Promise<Result> {
   const send = () =>
     fetch(`/api${path}`, {
       method,
+      keepalive,
       ...(body === undefined
         ? {}
         : { headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }),
@@ -553,7 +559,9 @@ export const api = {
     code: string,
     part: string,
     sent: { answers: Record<string, string>; is_finished: boolean },
-  ) => request<ExamTest>(`/exams/${code}/test/parts/${part}/answers`, "PUT", sent),
+    /** The page is closing, and the answers still have to arrive. */
+    isLeaving = false,
+  ) => request<ExamTest>(`/exams/${code}/test/parts/${part}/answers`, "PUT", sent, isLeaving),
   dropTest: (code: string) => request<ExamTest>(`/exams/${code}/test`, "DELETE"),
   home: () => request<HomeData>("/home"),
   activity: () =>

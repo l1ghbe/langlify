@@ -94,12 +94,25 @@ function RunningPart({ exam, part, onChange }: RunningProps) {
   }, [isOver]);
   // An answer given just before the screen was closed.
   useEffect(
-    () => () => {
-      clearTimeout(timer.current);
-      if (!isClosed.current && latest.current !== part.answers)
-        void api
-          .saveTestAnswers(exam.code, part.code, { answers: latest.current, is_finished: false })
-          .catch(() => {});
+    () => {
+      const saveNow = () => {
+        clearTimeout(timer.current);
+        if (!isClosed.current && latest.current !== part.answers)
+          void api
+            .saveTestAnswers(
+              exam.code,
+              part.code,
+              { answers: latest.current, is_finished: false },
+              true,
+            )
+            .catch(() => {});
+      };
+      // A reload does not unmount the screen.
+      window.addEventListener("pagehide", saveNow);
+      return () => {
+        window.removeEventListener("pagehide", saveNow);
+        saveNow();
+      };
     },
     // oxlint-disable-next-line react-hooks/exhaustive-deps
     [],

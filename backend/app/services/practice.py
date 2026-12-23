@@ -5,6 +5,7 @@ from datetime import datetime
 from typing import Literal
 
 from sqlalchemy import select
+from sqlalchemy.dialects.postgresql import distinct_on
 from sqlalchemy.orm import Session
 
 from app.content import ChoiceExercise, SentenceExercise, read_exercise
@@ -12,9 +13,10 @@ from app.db.models import Attempt, Exercise, ReviewCard, Rule, Skill, Topic, Use
 from app.domain.answers import Verdict, check_answer
 from app.domain.schedule import Card, after_answer
 
-# new: not answered yet; due: a mistake to repeat now; waiting: it will come back later;
+# new: not answered yet; due: a mistake to repeat now; again: the last answer was wrong, so it is
+# repeated at the end of this practice, even after a reload; waiting: it will come back later;
 # done: answered correctly, nothing to repeat.
-State = Literal["new", "due", "waiting", "done"]
+State = Literal["new", "due", "again", "waiting", "done"]
 
 # What the page of the topic is, so that the button to it has the right name.
 PageKind = Literal["rule", "words", "letters"]
@@ -44,10 +46,12 @@ def _to_card(row: ReviewCard | None) -> Card | None:
     return Card(row.stage, row.due_at, row.learned_at) if row else None
 
 
-def _state(card: Card | None, *, answered: bool, now: datetime) -> State:
+def _state(card: Card | None, last: str | None, now: datetime) -> State:
     if card is not None and card.learned_at is None:
-        return "due" if card.is_due(now) else "waiting"
-    return "done" if answered else "new"
+        if card.is_due(now):
+            return "due"
+        return "waiting" if last == Verdict.CORRECT else "again"
+    return "done" if last else "new"
 
 
 def _page_kind(page: Rule | None) -> PageKind:
@@ -71,8 +75,13 @@ def list_practice(
         row.exercise_id: row
         for row in session.scalars(select(ReviewCard).where(ReviewCard.user_id == user.id))
     }
-    answered = set(
-        session.scalars(select(Attempt.exercise_id).where(Attempt.user_id == user.id).distinct())
+    last_verdicts: dict[str, str] = dict(
+        session.execute(
+            select(Attempt.exercise_id, Attempt.verdict)
+            .where(Attempt.user_id == user.id)
+            .ext(distinct_on(Attempt.exercise_id))
+            .order_by(Attempt.exercise_id, Attempt.id.desc())
+        ).all()
     )
     page = _page_kind(session.get(Rule, skill_code))
     items = [
@@ -80,7 +89,7 @@ def list_practice(
             skill=skill,
             topic=topic,
             exercise=read_exercise(row.payload),
-            state=_state(_to_card(cards.get(row.id)), answered=row.id in answered, now=now),
+            state=_state(_to_card(cards.get(row.id)), last_verdicts.get(row.id), now),
             page=page,
         )
         for row in exercises

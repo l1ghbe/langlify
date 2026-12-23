@@ -56,8 +56,9 @@ const exercise = (id: string, state: Exercise["state"]): Exercise => ({
 });
 
 test("mistakes come before new phrases", () => {
-  const all = [exercise("1", "new"), exercise("2", "waiting"), exercise("3", "due"), exercise("4", "done")];
-  expect(buildQueue(all)).toEqual(["3", "1"]);
+  const all = [exercise("1", "new"), exercise("2", "waiting"), exercise("3", "due"), exercise("4", "done"), exercise("5", "again")];
+  // A mistake of today waits at the end, also after a reload.
+  expect(buildQueue([...all].reverse())).toEqual(["3", "1", "5"]);
 });
 
 test("the finish marks the learned part of a phrase", () => {
@@ -354,5 +355,5 @@ test("a sentence is put together, corrected and translated", async () => {
   expect(answer).toHaveBeenLastCalledWith("3", "Piję kawę");
   await press("Дальше");
   // The mistake is back.
-  expect(screen.getByText(/в неправильной форме/)).toBeTruthy();
+  expect(screen.getByText(/не подходит/)).toBeTruthy();
 });
