@@ -162,7 +162,7 @@ the official sample tests and can differ a little between sessions.
 
 | Part | Time | Points | In the MVP |
 | --- | --- | --- | --- |
-| Listening | 25 min | 30 | Original texts read aloud by the voice of the device, with questions, checked by code |
+| Listening | 25 min | 30 | Original texts read aloud by a recorded voice, with questions, checked by code |
 | Reading | 45 min | 30 | Texts with questions, checked by code |
 | Grammar | 45 min | 30 | Topic practice and the mock test, checked by code |
 | Writing | 75 min | 30 | Prompt, timer, word count, checklist and a sample answer; the user assesses it |
@@ -185,12 +185,19 @@ The exam tab has, in this order:
 The app never shows a predicted exam result. It reports only what it measured: listening, reading
 and grammar.
 
-**Listening without recordings.** The MVP uses speech built into the browser and only a Polish voice
-installed on the device, so nothing is sent anywhere and nothing costs money. If there is no such voice,
-the app says so and explains how to install one. A synthetic voice is slower and cleaner than a
-real exam, and the page says that too, next to the link to official recordings. Audio files made with a
-free voice were considered: the licence of the Polish voices of Piper is unclear for a public
-product. Recordings by real people come after the MVP.
+**Recorded speech.** Every text with a button to listen has a file in `content/<language>/audio/`. They are
+made once, on a laptop, with the free program Piper (`tools/record_speech.py`), so listening sends nothing
+to other services, costs nothing and sounds the same on every device. Each language has a woman's and a
+man's voice, and people in a dialogue get the one that fits. If a file is missing, the voice of the device
+reads the text; if there is none either, the text is open for reading.
+
+- The name of a file is a hash of its text. A phrase that was edited has no recording until it is made, and
+  a test fails, so an old recording can never be played with a new text.
+- Only voices with a free origin are used, and that includes the voice each was trained from. `gosia` and
+  `kerstin` start from Hi-Fi TTS (CC BY 4.0), `darkman` and `thorsten` (medium) from `rdh` (CC0). The voice
+  `thorsten` (high) and the low ones start from data for research or non-commercial use, so they are not.
+- A synthetic voice is slower and cleaner than a real exam, and the page says so next to the link to
+  official recordings. Recordings by real people come later.
 
 **The rules are about to change.** The amended law on the Polish language
 ([Dz.U. 2026 poz. 676](https://eli.gov.pl/eli/DU/2026/676/ogl)) applies from 1 January 2027, and the
@@ -201,7 +208,7 @@ table above and the levels are compared with it, and the notice is removed.
 
 **Our own texts.** `content/<language>/exams/practice/` has one file for each part that can be
 practised: how to approach it, texts and questions. Official tasks are never copied. The text of a
-recording is shown after the answers are checked, or at once if the device has no voice.
+recording is shown after the answers are checked, or at once if nothing can read it.
 
 The user chooses the exam date from the official sessions, which are content too. Sessions in the past
 are not shown.

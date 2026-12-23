@@ -3334,6 +3334,31 @@ li:not(:last-child) > .step::before {
   font-size: 30px;
 }
 
+.words li {
+  position: relative;
+}
+
+/* The word is heard next to where it is read, and long words do not run under the button. */
+.words li:has(.listen) > :is(h2, .word-gender) {
+  padding-right: 76px;
+}
+
+.word-listen {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.story-line > .listen {
+  justify-self: start;
+  margin-top: 10px;
+}
+
+.story-line[data-by="me"] > .listen {
+  border-color: currentcolor;
+  color: inherit;
+}
+
 /* The first steps: the sign is the picture. */
 .letter-list {
   display: grid;

@@ -2,6 +2,7 @@ import type { WordList as WordListData } from "../api/client";
 import { useI18n } from "../i18n";
 import { useTargetLanguage } from "../targetLanguage";
 import { Example, keepEndings } from "./Example";
+import { ListenButton } from "./ListenButton";
 import { widestWord } from "./Title";
 
 const GENDERS = { m: "masculine", f: "feminine", n: "neuter" } as const;
@@ -24,6 +25,9 @@ export function WordList({ list }: { list: WordListData }) {
       <ul className="words">
         {list.words.map((item) => (
           <li key={item.word}>
+            <div className="word-listen">
+              <ListenButton text={item.word} />
+            </div>
             <h2>
               {item.swatch && (
                 <span className="swatch" style={{ backgroundColor: item.swatch }} aria-hidden />

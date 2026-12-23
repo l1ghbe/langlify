@@ -6,6 +6,7 @@ import { storiesPath } from "../map";
 import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { BackLink } from "./BackLink";
+import { ListenButton } from "./ListenButton";
 import { Notice } from "./Notice";
 import { HomeSkeleton } from "./Skeleton";
 import { Title } from "./Title";
@@ -60,6 +61,7 @@ function Phrase({ step, isNow }: { step: StoryStep; isNow: boolean }) {
         {step.text}
       </span>
       <span className="story-translation">{step.translation}</span>
+      {step.text && <ListenButton text={step.text} />}
     </li>
   );
 }

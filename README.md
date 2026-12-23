@@ -73,6 +73,7 @@ backend/app/services/   use cases
 backend/app/api/        HTTP
 backend/app/db/         tables
 content/pl/             rules, words, exercises and exam practice
+tools/                  records the texts that are read aloud
 frontend/src/           interface
 docs/python/            notes about the backend (in Russian)
 docs/ci-cd.md           the pipeline, step by step (in Russian)

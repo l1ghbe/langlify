@@ -3,7 +3,8 @@
 from datetime import datetime, timedelta
 from typing import Annotated, Any
 
-from fastapi import APIRouter, HTTPException, Query
+from fastapi import APIRouter, HTTPException, Path, Query
+from fastapi.responses import FileResponse
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 
@@ -85,6 +86,7 @@ from app.services.practice import PracticeItem, answer_exercise, list_due, list_
 from app.services.reports import report_mistake
 from app.services.rules import read_page
 from app.services.stories import answer_step, list_stories, read_story, save_step
+from app.speech import recording
 
 router = APIRouter(prefix="/api")
 
@@ -337,6 +339,21 @@ def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
         translation=exercise.translation.in_language(language),
         state=item.state,
         page=item.page,
+    )
+
+
+@router.get("/speech/{language}")
+def read_speech(
+    language: Annotated[str, Path(pattern="^[a-z]{2}$")],
+    text: Annotated[str, Query(max_length=2000)],
+    settings: SettingsDep,
+) -> FileResponse:
+    """A recording of a text from the content. 404: nobody has read this text aloud."""
+    path = recording(settings.content_dir, language, text)
+    if not path.is_file():
+        raise HTTPException(status_code=404, detail="No recording")
+    return FileResponse(
+        path, media_type="audio/mp4", headers={"Cache-Control": "public, max-age=604800"}
     )
 
 

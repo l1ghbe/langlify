@@ -57,7 +57,8 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
   this file). Folders, tables and containers keep neutral names, because the name may change.
 - Schema changes go through Alembic migrations.
 - Keep it light: two containers, 256 MB each. Do not add Redis, queues or local models.
-- No paid or external service in the MVP. AI, voice and cloud come later.
+- No paid or external service in the MVP. AI and cloud come later. Speech is recorded once into files with a
+  free program; the running app contains no voice model.
 
 ## Rules of the content
 
@@ -74,6 +75,8 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
 - Topics of `<language>.sounds` (A0) have a page in `letters/` and exercises of the kind `sound`. The question
   must make sense without the voice.
 - In rule pages the ending is in brackets: `Piję kaw[ę].` An example of another case sets `case`.
+- Every new or changed text that is read aloud needs a recording: run `tools/record_speech.py` (how: at the
+  top of the file). `test_speech.py` fails without it.
 - `human_reviewed` stays `false` until a fluent speaker has read the item.
 - Never copy texts from official exams.
 

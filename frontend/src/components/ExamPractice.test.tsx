@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { api } from "../api/client";
 import { TargetLanguageContext } from "../targetLanguage";
@@ -65,7 +65,40 @@ test("answers are checked together and explained", async () => {
   });
 });
 
+/** jsdom plays nothing, so the test says what happens to a recording. */
+const stubAudio = (opens: boolean) => {
+  const played: string[] = [];
+  vi.stubGlobal(
+    "Audio",
+    class {
+      playbackRate = 1;
+      onended: (() => void) | null = null;
+      constructor(public src: string) {
+        played.push(src);
+      }
+      play() {
+        return opens ? Promise.resolve() : Promise.reject(new Error("no recording"));
+      }
+      pause() {}
+    },
+  );
+  return played;
+};
+
 test("a recording hides its text until the answers are checked", async () => {
+  const played = stubAudio(true);
+  show("listening");
+  fireEvent.click(await screen.findByRole("button", { name: "Слушать" }));
+  expect(played).toEqual(["/api/speech/pl?text=Winda%20nie%20dzia%C5%82a."]);
+  expect(await screen.findByRole("button", { name: "Остановить" })).toBeTruthy();
+  expect(screen.queryByText("Winda nie działa.")).toBeNull();
+  fireEvent.click(screen.getByLabelText("Winda."));
+  fireEvent.click(screen.getByRole("button", { name: "Проверить" }));
+  expect(await screen.findByText("Winda nie działa.")).toBeTruthy();
+});
+
+test("a voice of the device reads what has no recording", async () => {
+  stubAudio(false);
   const speak = vi.fn();
   vi.stubGlobal("SpeechSynthesisUtterance", class {
     constructor(public text: string) {}
@@ -75,25 +108,23 @@ test("a recording hides its text until the answers are checked", async () => {
       { lang: "pl-PL", localService: false, name: "network" },
       { lang: "pl-PL", localService: true, name: "device" },
     ],
-    addEventListener: vi.fn(),
-    removeEventListener: vi.fn(),
     cancel: vi.fn(),
     speak,
   });
   show("listening");
   fireEvent.click(await screen.findByRole("button", { name: "Слушать" }));
-  expect(speak.mock.calls[0]?.[0]).toMatchObject({
-    text: "Winda nie działa.",
-    voice: { name: "device" },
-  });
-  expect(screen.queryByText("Winda nie działa.")).toBeNull();
-  fireEvent.click(screen.getByLabelText("Winda."));
-  fireEvent.click(screen.getByRole("button", { name: "Проверить" }));
-  expect(await screen.findByText("Winda nie działa.")).toBeTruthy();
+  await waitFor(() =>
+    expect(speak.mock.calls[0]?.[0]).toMatchObject({
+      text: "Winda nie działa.",
+      voice: { name: "device" },
+    }),
+  );
 });
 
-test("without a voice the text can be read", async () => {
+test("if nothing can read it, the text can be read", async () => {
+  stubAudio(false);
   show("listening");
+  fireEvent.click(await screen.findByRole("button", { name: "Слушать" }));
   expect(await screen.findByText("Winda nie działa.")).toBeTruthy();
   expect(screen.queryByRole("button", { name: "Слушать" })).toBeNull();
 });
