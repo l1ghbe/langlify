@@ -2,11 +2,13 @@ import { type CSSProperties, useLayoutEffect, useMemo, useRef, useState } from "
 import type { HomeData, Me, Start } from "../api/client";
 import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
-import { keysPath, levelPath, partPath, type Place, placesByCode, practicePath } from "../map";
+import { keysPath, languagePath, levelPath, partPath, type Place, placesByCode, practicePath } from "../map";
 import { flyMarks } from "../motion";
 import { codePath, Link, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { Example } from "./Example";
+import { Flag } from "./Flag";
+import { useLanguages } from "./LanguageChoice";
 import { isDone } from "./Progress";
 import { Step } from "./Step";
 import { Title } from "./Title";
@@ -302,6 +304,24 @@ function KeysLink({ home }: { home: HomeData }) {
   );
 }
 
+/** The way to the facts about the language. */
+function LanguageLink({ home }: { home: HomeData }) {
+  const { t, language } = useI18n();
+  const item = useLanguages().data?.find(({ code }) => code === home.language);
+  if (!item) return null;
+  return (
+    <Link
+      className="keys-link language-link"
+      href={languagePath(home)}
+      opens={{ name: item.name, lang: item.code }}
+    >
+      <span className="keys-link-name">{t("languageAbout")}</span>
+      <span className="keys-link-about">{item.fact[language]}</span>
+      <Flag flag={item.flag} />
+    </Link>
+  );
+}
+
 /** What to do today, and the whole way from the first letters. */
 export function Home({ home, me, onStart }: HomeProps) {
   const { t, plural } = useI18n();
@@ -335,7 +355,10 @@ export function Home({ home, me, onStart }: HomeProps) {
   return (
     <div className="home">
       <Today home={home} places={places} />
-      <KeysLink home={home} />
+      <div className="home-links">
+        <KeysLink home={home} />
+        <LanguageLink home={home} />
+      </div>
       <section aria-labelledby="roadmap">
         <div className="roadmap-head">
           <div>

@@ -8,7 +8,33 @@ export interface LearnedLanguage {
   title: Record<Language, string>;
   hello: string;
   about: Record<Language, string>;
+  flag: Flag;
+  /** One line that makes the language interesting. */
+  fact: Record<Language, string>;
 }
+
+export interface Flag {
+  direction: "rows" | "columns";
+  bands: { color: string; size: number }[];
+}
+
+/** Short facts about a language. */
+export interface LanguagePage {
+  code: string;
+  name: string;
+  title: string;
+  hello: string;
+  flag: Flag;
+  lead: string;
+  numbers: { value: string; label: string }[];
+  places: { name: string; note: string }[];
+  words: { word: string; meaning: string; note: string }[];
+  history: { when: string; text: string }[];
+  famous: { title: string; text: string }[];
+  links: { title: string; url: string }[];
+  checked_on: string;
+}
+
 export interface Me {
   product_name: string;
   base_language: Language;
@@ -530,6 +556,7 @@ export const api = {
   /** The name of the app: the only thing to know before signing in. */
   app: () => request<{ product_name: string }>("/app"),
   languages: () => request<LearnedLanguage[]>("/languages"),
+  language: (code: string) => request<LanguagePage>(`/languages/${encodeURIComponent(code)}`),
   /** Everything else follows the language, so it goes alone. */
   learn: (code: string) => request<Me>("/me", "PATCH", { target_language: code }),
   /** null: nobody has signed in. */

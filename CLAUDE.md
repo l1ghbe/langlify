@@ -71,6 +71,7 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
   exercise needs `form`, for example `past:sg:f:1`; the names are described in `verb_forms`.
 - Topics of `pl.numbers` and `pl.sentences` have `tables` on the rule page: any rows, for example the hours. Their
   exercises set `form` when the case matters: `sg:loc:f`. The rest is only checked for existing words.
+- Every language needs `about.json`: the flag and short facts, each with a source.
 - Topics of `<language>.sounds` (A0) have a page in `letters/` and exercises of the kind `sound`. The question
   must make sense without the voice.
 - In rule pages the ending is in brackets: `Piję kaw[ę].` An example of another case sets `case`.

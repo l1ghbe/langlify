@@ -29,6 +29,7 @@ from app.api.schemas import (
     KeyOut,
     KeysProgressOut,
     LanguageOut,
+    LanguagePageOut,
     LetterPageOut,
     LevelAnswersIn,
     LevelOut,
@@ -59,7 +60,7 @@ from app.content import (
     WordPage,
     letters_of,
 )
-from app.db.models import Topic, User
+from app.db.models import LearnedLanguage, Topic, User
 from app.domain.schedule import days_until
 from app.services.exams import (
     WrongGoalError,
@@ -137,10 +138,26 @@ def read_languages(session: SessionDep) -> list[LanguageOut]:
     """What can be learned here. Open to everybody."""
     return [
         LanguageOut(
-            code=item.code, name=item.name, title=item.title, hello=item.hello, about=item.about
+            code=item.code,
+            name=item.name,
+            title=item.title,
+            hello=item.hello,
+            about=item.about,
+            flag=item.page["flag"],
+            fact=item.page["fact"],
         )
         for item in list_languages(session)
     ]
+
+
+@router.get("/languages/{code}")
+def read_language_page(
+    code: str, session: SessionDep, language: BaseLanguageDep
+) -> LanguagePageOut:
+    item = session.get(LearnedLanguage, code)
+    if item is None:
+        raise HTTPException(status_code=404, detail="Unknown language")
+    return LanguagePageOut.of(item, language)
 
 
 @router.get("/activity")

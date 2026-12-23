@@ -16,8 +16,10 @@ from app.content import (
     ExamPractice,
     ExamQuestion,
     ExamTask,
+    Flag,
     Key,
     KeyPair,
+    LanguagePage,
     LetterPage,
     LevelPage,
     RuleExample,
@@ -28,7 +30,7 @@ from app.content import (
     StoryLine,
     WordPage,
 )
-from app.db.models import Level, User
+from app.db.models import LearnedLanguage, Level, User
 from app.domain.answers import Verdict
 from app.services.levels import LevelTry
 from app.services.mock_exam import PartState, TestProgress
@@ -125,6 +127,105 @@ class LanguageOut(BaseModel):
     title: dict[str, str]
     hello: str
     about: dict[str, str]
+    flag: Flag
+    fact: dict[str, str]
+
+
+class LanguageNumberOut(BaseModel):
+    value: str
+    label: str
+
+
+class LanguagePlaceOut(BaseModel):
+    name: str
+    note: str
+
+
+class FamiliarWordOut(BaseModel):
+    word: str
+    meaning: str
+    note: str
+
+
+class LanguageMomentOut(BaseModel):
+    when: str
+    text: str
+
+
+class LanguageStoryOut(BaseModel):
+    title: str
+    text: str
+
+
+class LanguageLinkOut(BaseModel):
+    title: str
+    url: str
+
+
+class LanguagePageOut(BaseModel):
+    code: str
+    name: str
+    title: str
+    hello: str
+    flag: Flag
+    lead: str
+    numbers: list[LanguageNumberOut]
+    places: list[LanguagePlaceOut]
+    words: list[FamiliarWordOut]
+    history: list[LanguageMomentOut]
+    famous: list[LanguageStoryOut]
+    links: list[LanguageLinkOut]
+    checked_on: date
+
+    @classmethod
+    def of(cls, item: LearnedLanguage, language: BaseLanguage) -> Self:
+        page = LanguagePage.model_validate(item.page)
+        return cls(
+            code=item.code,
+            name=item.name,
+            title=item.title[language],
+            hello=item.hello,
+            flag=page.flag,
+            lead=page.lead.in_language(language),
+            numbers=[
+                LanguageNumberOut(
+                    value=number.value.in_language(language),
+                    label=number.label.in_language(language),
+                )
+                for number in page.numbers
+            ],
+            places=[
+                LanguagePlaceOut(
+                    name=place.name.in_language(language), note=place.note.in_language(language)
+                )
+                for place in page.places
+            ],
+            words=[
+                FamiliarWordOut(
+                    word=word.word,
+                    meaning=word.meaning.in_language(language),
+                    note=word.note.in_language(language),
+                )
+                for word in page.words
+            ],
+            history=[
+                LanguageMomentOut(
+                    when=moment.when.in_language(language), text=moment.text.in_language(language)
+                )
+                for moment in page.history
+            ],
+            famous=[
+                LanguageStoryOut(
+                    title=story.title.in_language(language), text=story.text.in_language(language)
+                )
+                for story in page.famous
+            ],
+            links=[
+                LanguageLinkOut(title=link.title.in_language(language), url=link.url)
+                for link in page.links
+            ],
+            checked_on=page.checked_on,
+        )
 
 
 class ExerciseOut(BaseModel):

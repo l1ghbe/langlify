@@ -230,6 +230,16 @@ All content is original. Official exam texts are not copied into the repository.
 The table counts the first part of each topic. More parts are added where the B1 list needs them, one
 pull request each.
 
+### A page about the language
+
+`content/<language>/about.json` is required for every language. It has a flag, one line for the list of
+languages, three numbers, familiar words, places, four dates, what the language is famous for, and sources.
+Every fact needs a source, and the page shows the day when we checked them. The texts are short and
+friendly: this is a reason to like the language, not an article.
+
+A flag is made of bands with a colour and a size, in rows or in columns. It is drawn next to the name of the
+language and never instead of it, because a flag means a country, and many countries share a language.
+
 ### Rule pages
 
 A rule page answers "when do I need this, and what do I change?" for someone who starts from zero.

@@ -18,6 +18,7 @@ import { ExamScreen } from "./components/ExamScreen";
 import { ExamTest } from "./components/ExamTest";
 import { Home } from "./components/Home";
 import { LanguageChoice, useLanguages } from "./components/LanguageChoice";
+import { LanguageScreen } from "./components/LanguageScreen";
 import { KeysScreen } from "./components/KeysScreen";
 import { LevelScreen } from "./components/LevelScreen";
 import { LevelTest } from "./components/LevelTest";
@@ -87,6 +88,8 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted, onLea
       return <SheetScreen section={screen.section} />;
     case "keys":
       return <KeysScreen key={me.base_language} known={me.base_language} />;
+    case "language":
+      return <LanguageScreen code={home.language} />;
     case "stories":
       return <Stories stories={home.stories} />;
     case "story":
@@ -277,7 +280,7 @@ function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
           </Link>
           <AccountMenu
             name={me.name}
-            learned={learned?.title[me.ui_language]}
+            learned={learned && { title: learned.title[me.ui_language], flag: learned.flag }}
             onSignOut={() => signOut.mutate()}
           />
         </header>

@@ -32,6 +32,7 @@ export type Screen =
   | { kind: "comparison"; section: Section }
   | { kind: "sheet"; section: Section }
   | { kind: "keys" }
+  | { kind: "language" }
   | { kind: "stories" }
   | { kind: "story"; story: StoryCard }
   | { kind: "level"; level: Level }
@@ -60,6 +61,9 @@ export const storiesPath = (home: HomeData) => codePath(`${home.language}.storie
 /** All sections on one screen: a phone has no place for a tab for each. */
 export const topicsPath = (home: HomeData) => codePath(`${home.language}.topics`);
 
+/** Facts about the language itself. */
+export const languagePath = (home: HomeData) => codePath(`${home.language}.about`);
+
 export const keysPath = (home: HomeData) => codePath(`${home.language}.keys`);
 
 /** Which screen an address means. The addresses come from the content of the language. */
@@ -70,6 +74,7 @@ export function findScreen(home: HomeData, path: string): Screen {
   if (path === SETTINGS) return { kind: "settings" };
   if (path === LEARN) return { kind: "learn" };
   if (path === topicsPath(home)) return { kind: "topics" };
+  if (path === languagePath(home)) return { kind: "language" };
   const section = home.sections.find((item) => codePath(item.code) === path);
   if (section) return { kind: "section", section };
   if (home.keys.total > 0 && path === keysPath(home)) return { kind: "keys" };

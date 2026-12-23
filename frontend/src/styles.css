@@ -421,6 +421,9 @@ main {
 }
 
 .learn-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   font-size: 24px;
   line-height: 30px;
   font-weight: 700;
@@ -437,6 +440,11 @@ main {
     transform var(--time-content) var(--bounce),
     color var(--time-control);
   transform-origin: left bottom;
+}
+
+.learn-fact {
+  font-size: 20px;
+  font-weight: 700;
 }
 
 .learn-now {
@@ -873,6 +881,163 @@ main {
 }
 .keys {
   max-width: 1200px;
+}
+
+.home-links {
+  display: grid;
+  gap: 16px;
+}
+
+.home-links .keys-link {
+  margin-top: 0;
+}
+
+@media (min-width: 900px) {
+  .home-links {
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  }
+}
+
+/* A flag. The thin line keeps its edges visible on any background. */
+.flag {
+  display: inline-flex;
+  flex: none;
+  flex-direction: column;
+  width: 42px;
+  height: 27px;
+  border: 2px solid white;
+  overflow: hidden;
+}
+
+.flag[data-direction="columns"] {
+  flex-direction: row;
+}
+
+.flag > span {
+  flex: 1 1 0;
+}
+
+.language-link .flag {
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  width: 66px;
+  height: 42px;
+}
+
+.option-learn .flag {
+  width: 27px;
+  height: 18px;
+  margin-left: auto;
+}
+
+/* The bands unroll one after another. */
+.flag-wide {
+  display: flex;
+  width: 100%;
+  height: clamp(84px, 14vw, 150px);
+  margin: 12px 0 24px;
+}
+
+.flag-wide > span {
+  transform-origin: left;
+  animation: unroll 700ms var(--ease) backwards;
+}
+
+.flag-wide > :nth-child(2) {
+  animation-delay: 110ms;
+}
+
+.flag-wide > :nth-child(3) {
+  animation-delay: 220ms;
+}
+
+@keyframes unroll {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.language-page {
+  font-size: 19px;
+  line-height: 28px;
+}
+
+.language-page ul,
+.language-page ol,
+.language-page dl {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.language-numbers {
+  display: grid;
+  gap: 24px 40px;
+}
+
+.language-numbers strong {
+  display: block;
+  font-family: var(--display);
+  font-size: clamp(76px, 9vw, 128px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+}
+
+.language-part {
+  display: grid;
+  gap: 16px;
+  margin-top: 56px;
+}
+
+.language-part dl > div + div,
+.language-words > li + li,
+.language-history > li + li {
+  margin-top: 22px;
+}
+
+.language-part dt,
+.language-words b {
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.language-part dd {
+  margin: 0;
+}
+
+.language-words strong,
+.language-history strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+}
+
+.language-part p,
+.language-part dd {
+  max-width: 34em;
+}
+
+@media (min-width: 900px) {
+  .language-numbers {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .language-part {
+    grid-template-columns: minmax(220px, 1fr) 2.4fr;
+    gap: 40px;
+  }
+
+  .language-history > li {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    align-items: start;
+  }
 }
 .key-shelf {
   display: grid;
