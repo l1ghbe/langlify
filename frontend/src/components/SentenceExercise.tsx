@@ -9,7 +9,7 @@ import { TypedInput } from "./TypedInput";
 interface Props {
   exercise: Exercise;
   isLast: boolean;
-  onNext: (isCorrect: boolean) => void;
+  onNext: (isCorrect: boolean, solution: string) => void;
   onOpenRule: () => void;
 }
 

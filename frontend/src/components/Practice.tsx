@@ -6,6 +6,7 @@ import { HOME, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { BackLink } from "./BackLink";
 import { EndingExercise } from "./EndingExercise";
+import { Finish, type Learned } from "./Finish";
 import { Notice } from "./Notice";
 import { RuleDialog } from "./RuleDialog";
 import { SentenceExercise } from "./SentenceExercise";
@@ -17,6 +18,15 @@ export function buildQueue(exercises: Exercise[]): string[] {
   const idsIn = (state: Exercise["state"]) =>
     exercises.filter((exercise) => exercise.state === state).map((exercise) => exercise.id);
   return [...idsIn("due"), ...idsIn("new")];
+}
+
+/** "Piję kaw", "ę", "." and the solution "Piję kawę." make "Piję kaw[ę]." */
+export function learnedFrom(exercise: Exercise, solution: string): Learned | null {
+  const { before, after, options, translation } = exercise;
+  const isPhrase = exercise.kind === "ending" || exercise.kind === "word";
+  if (!isPhrase || !solution.startsWith(before) || !solution.endsWith(after)) return null;
+  const right = solution.slice(before.length, solution.length - after.length);
+  return { text: `${before}[${right}]${after}`, translation, others: options };
 }
 
 interface Props {
@@ -47,6 +57,8 @@ export function Practice({ skillCode, back, following }: Props) {
     exercises: Exercise[];
   } | null>(null);
 
+  // For the finish: a mistake that was corrected is worth more than a phrase that was easy.
+  const [learned, setLearned] = useState<{ item: Learned; wasMistake: boolean } | null>(null);
   const [openRule, setOpenRule] = useState<string | null>(null);
   const ruleDialog = openRule && (
     <RuleDialog skillCode={openRule} onClose={() => setOpenRule(null)} />
@@ -79,41 +91,56 @@ export function Practice({ skillCode, back, following }: Props) {
   const isCurrent = (exercise: Exercise) => exercise.id === queue[index];
   const current = exercises.find(isCurrent) ?? atStart.find(isCurrent);
 
-  if (!current && !skillCode) {
+  if (!current && !skillCode && !queue.length) {
     return (
-      <Notice title={t("doneTitle")} text={t(queue.length ? "mistakesRepeated" : "doneClean")}>
+      <Notice title={t("doneTitle")} text={t("doneClean")}>
         {toHome("primary")}
       </Notice>
     );
   }
 
   if (!current) {
-    const waiting = exercises.filter((exercise) => exercise.state === "waiting").length;
+    // A phrase with a mistake is in the queue more than once.
+    const total = new Set(queue).size;
+    const mistakes = new Set(queue.filter((id, place) => queue.indexOf(id) !== place)).size;
     return (
       <>
-        <Notice title={t("doneTitle")} text={waiting ? plural("waiting", waiting) : t("doneClean")}>
+        <Finish
+          topic={title}
+          learned={learned?.item ?? null}
+          total={total}
+          mistakes={mistakes}
+        >
           {following && <TopicButton {...following} action={t("nextTopic")} />}
-          <button
-            type="button"
-            className="secondary"
-            onClick={() =>
-              setStarted({ queue: exercises.map((exercise) => exercise.id), index: 0, exercises })
-            }
-          >
-            {t("again")}
-          </button>
-          <button type="button" className="secondary" onClick={() => setOpenRule(skillCode)}>
-            {t(exercises[0]?.page ?? "rule")}
-          </button>
+          {skillCode && (
+            <>
+              <button
+                type="button"
+                className="quiet"
+                onClick={() => {
+                  setLearned(null);
+                  setStarted({ queue: exercises.map(({ id }) => id), index: 0, exercises });
+                }}
+              >
+                {t("again")}
+              </button>
+              <button type="button" className="quiet" onClick={() => setOpenRule(skillCode)}>
+                {t(exercises[0]?.page ?? "rule")}
+              </button>
+            </>
+          )}
           {/* Whatever comes next, there is always a way out. */}
-          {toHome(following ? "secondary" : "primary")}
-        </Notice>
+          {toHome(following ? "quiet" : "primary")}
+        </Finish>
         {ruleDialog}
       </>
     );
   }
 
-  const next = async (isCorrect: boolean) => {
+  const next = async (isCorrect: boolean, solution: string) => {
+    const item = isCorrect ? learnedFrom(current, solution) : null;
+    const wasMistake = queue.indexOf(current.id) < index;
+    if (item && (wasMistake || !learned?.wasMistake)) setLearned({ item, wasMistake });
     const nextQueue = isCorrect ? queue : [...queue, current.id];
     const isDone = index + 1 === nextQueue.length;
     if (isDone) {

@@ -27,7 +27,8 @@ export function ProfileScreen({ me, home, onStart }: Props) {
     return (
       <StartQuestion
         home={home}
-        isFirst={false}
+        me={me}
+        onKeep={() => setIsChoosing(false)}
         onStart={(start) => {
           setIsChoosing(false);
           onStart(start);

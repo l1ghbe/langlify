@@ -4,7 +4,7 @@ import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { api, type Exercise, type Rule } from "../api/client";
 import { createTranslator, I18nContext, type Language } from "../i18n";
-import { buildQueue, Practice } from "./Practice";
+import { buildQueue, learnedFrom, Practice } from "./Practice";
 import { RulePage } from "./RulePage";
 
 const rule: Rule = {
@@ -60,6 +60,13 @@ test("mistakes come before new phrases", () => {
   expect(buildQueue(all)).toEqual(["3", "1"]);
 });
 
+test("the finish marks the learned part of a phrase", () => {
+  expect(learnedFrom(exercise("1", "new"), "Poproszę kawę.")?.text).toBe("Poproszę kaw[ę].");
+  // A whole sentence has no such part, and a sound is not a phrase.
+  expect(learnedFrom({ ...exercise("1", "new"), kind: "order" }, "Piję kawę.")).toBeNull();
+  expect(learnedFrom({ ...exercise("1", "new"), before: "Mam " }, "Poproszę kawę.")).toBeNull();
+});
+
 const skill = (...exercises: Exercise[]) => ({ code: "x", level: "A1", title: "Тема", exercises });
 
 /** The server: "ę" is right, and a mistake comes back tomorrow. */
@@ -106,7 +113,12 @@ test("explains a mistake, repeats it, and finishes after the right answer", asyn
   expect(screen.queryByText("Повторим ещё раз в конце занятия")).toBeNull();
 
   await press("Закончить");
-  expect(await screen.findByText("1 фраза вернётся позже, чтобы запомниться.")).toBeTruthy();
+  // The finish shows the phrase that was learned, and only true numbers.
+  expect((await screen.findByRole("heading", { level: 1 })).textContent).toBe("Poproszę kawę.");
+  expect(screen.getByText("Пройдено: Тема")).toBeTruthy();
+  expect(
+    screen.getByText("1 фраза, верно с первого раза: 0. Завтра вернётся 1 фраза."),
+  ).toBeTruthy();
 });
 
 test("a mistake waits for the other phrases, and repeats until it is right", async () => {
@@ -124,7 +136,10 @@ test("a mistake waits for the other phrases, and repeats until it is right", asy
     await press(button);
   }
 
-  expect(await screen.findByText("На сегодня всё")).toBeTruthy();
+  // Two mistakes with the same phrase are still one phrase.
+  expect(
+    await screen.findByText("2 фразы, верно с первого раза: 1. Завтра вернётся 1 фраза."),
+  ).toBeTruthy();
   expect(answer.mock.calls.map(([id]) => id)).toEqual(["1", "2", "1", "1"]);
 });
 
@@ -197,7 +212,7 @@ test("mistakes of all topics are repeated without an intro, each with its own ru
   expect(api.rule).toHaveBeenCalledWith("y");
   await press("Закрыть");
   await press("Закончить");
-  expect(await screen.findByText("Ошибки повторены. Каждая вернётся в свой день.")).toBeTruthy();
+  expect(await screen.findByText("Ошибки повторены")).toBeTruthy();
 });
 
 test("a phrase stays on the screen when it leaves the list of mistakes", async () => {

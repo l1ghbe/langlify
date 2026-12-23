@@ -231,6 +231,26 @@ test("an exam is a goal: it is chosen apart from the levels and shown above the 
   expect(await screen.findByText("Цель:")).toBeTruthy();
 });
 
+test("another level keeps the exam, and the question can be left without an answer", async () => {
+  const goal = { ...me, level: "A2", exam: "pl.exam.b1", exam_date: "2999-03-06" };
+  vi.spyOn(api, "me").mockResolvedValue(goal);
+  const setStart = vi.spyOn(api, "setStart").mockResolvedValue({ ...goal, level: "A1" });
+  renderApp();
+  const change = { name: "Сменить уровень или цель" };
+  await userEvent.click(await screen.findByRole("button", change));
+  expect(screen.getByRole("button", { name: /^A2/ }).getAttribute("aria-pressed")).toBe("true");
+  await userEvent.click(screen.getByRole("button", { name: /Оставить как есть/ }));
+  expect(setStart).not.toHaveBeenCalled();
+
+  await userEvent.click(await screen.findByRole("button", change));
+  await userEvent.click(screen.getByRole("button", { name: /^A1/ }));
+  expect(setStart.mock.calls[0]?.[0]).toEqual({ level: "A1", exam: "pl.exam.b1" });
+
+  await userEvent.click(await screen.findByRole("button", change));
+  await userEvent.click(screen.getByRole("button", { name: "Убрать цель" }));
+  expect(setStart.mock.calls[1]?.[0]).toEqual({ level: "A1", exam: null });
+});
+
 const examPage: ExamPage = {
   title: "Экзамен B1",
   about: "Пять частей",

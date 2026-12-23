@@ -120,10 +120,25 @@ export function spin(mark: HTMLElement, others: string[], delay = 0) {
     .then(() => reel.remove());
 }
 
+/** Where an element will be when it has landed. While it flies, its rectangle is somewhere else. */
+export function placeAtRest(element: Element) {
+  const { x, y, width, height } = element.getBoundingClientRect();
+  const { a, e, f } = new DOMMatrix(getComputedStyle(element).transform);
+  const scale = a || 1;
+  const [ownWidth, ownHeight] = [width / scale, height / scale];
+  // It grows from its centre, so the centre only has to give back the shift.
+  return {
+    x: x + width / 2 - e - ownWidth / 2,
+    y: y + height / 2 - f - ownHeight / 2,
+    width: ownWidth,
+    height: ownHeight,
+  };
+}
+
 /** Small blocks fly out of a right answer and fall. */
 export function burst(from: Element | null, delay = 0) {
   if (!from || !isMotionOn()) return;
-  const { x, y, width, height } = from.getBoundingClientRect();
+  const { x, y, width, height } = placeAtRest(from);
   const layer = document.createElement("div");
   layer.className = "burst";
   layer.setAttribute("aria-hidden", "true");
