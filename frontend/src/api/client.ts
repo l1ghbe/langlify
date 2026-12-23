@@ -160,6 +160,19 @@ export interface ExamAnswer {
   why: string;
 }
 
+/** One word in every topic of a section. */
+export interface Comparison {
+  title: string;
+  about: string;
+  topics: { code: string; cue: string }[];
+  words: {
+    word: string;
+    translation: string;
+    /** In the order of the topics. */
+    forms: { text: string; translation: string; note: string | null }[];
+  }[];
+}
+
 export interface TestPart {
   code: string;
   title: string;
@@ -195,6 +208,7 @@ export interface Section {
   code: string;
   title: string;
   about: string;
+  has_comparison: boolean;
   topics: Topic[];
 }
 
@@ -316,6 +330,7 @@ export const api = {
     request<ExamDraft>(`/exams/${code}/parts/${part}/prompts/${prompt}/draft`, "PUT", draft),
   checkExamTask: (code: string, part: string, task: string, answers: Record<string, string>) =>
     request<ExamAnswer[]>(`/exams/${code}/parts/${part}/tasks/${task}/check`, "POST", { answers }),
+  comparison: (section: string) => request<Comparison>(`/sections/${section}/comparison`),
   examTest: (code: string) => request<ExamTest>(`/exams/${code}/test`),
   startTestPart: (code: string, part: string) =>
     request<ExamTest>(`/exams/${code}/test/parts/${part}/start`, "POST"),

@@ -11,6 +11,7 @@ from app.api.deps import BaseLanguageDep, NowDep, SessionDep, SettingsDep, UserD
 from app.api.schemas import (
     AttemptIn,
     AttemptOut,
+    ComparisonOut,
     ExamAnswerOut,
     ExamAnswersIn,
     ExamDraft,
@@ -45,7 +46,7 @@ from app.services.exams import (
     save_draft,
     set_goal,
 )
-from app.services.home import PartProgress, is_level, read_home
+from app.services.home import PartProgress, is_level, read_comparison, read_home
 from app.services.mock_exam import (
     WrongMomentError,
     drop_test,
@@ -172,11 +173,20 @@ def read_home_screen(
                 code=section.code,
                 title=section.title[language],
                 about=section.about[language],
+                has_comparison=section.comparison is not None,
                 topics=[topic(item, parts) for item, parts in topics],
             )
             for section, topics in home.sections
         ],
     )
+
+
+@router.get("/sections/{code}/comparison")
+def compare_topics(
+    code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
+) -> ComparisonOut:
+    """One word in every topic of a section."""
+    return ComparisonOut.of(read_comparison(session, user, code), language)
 
 
 @router.get("/exams/{code}")

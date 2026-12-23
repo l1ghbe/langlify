@@ -289,6 +289,41 @@ main {
   gap: 8px;
 }
 
+/* A word that comes back is typed. */
+.typed {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.typed input {
+  flex: 1 1 100%;
+  min-width: 0;
+  min-height: 64px;
+  padding: 6px 16px 10px;
+  border: 3px solid var(--pink);
+  border-radius: 0;
+  background: white;
+  color: var(--green);
+  font: inherit;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.typed input:disabled {
+  opacity: 1;
+}
+
+.typed input[data-wrong="true"] {
+  background: transparent;
+  color: white;
+  text-decoration: line-through;
+}
+
+.typed .primary:disabled {
+  opacity: 0.6;
+}
+
 .endings-words .ending {
   height: 52px;
   padding-bottom: 4px;
@@ -1250,6 +1285,182 @@ li:not(:last-child) > .step::before {
   color: var(--mint);
 }
 
+/* One word in all cases. */
+.compare-link,
+.compare-practice {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.compare-link {
+  margin-bottom: 28px;
+}
+
+.compare-title {
+  font-size: 24px;
+  line-height: 30px;
+}
+
+.compare-about {
+  color: var(--mint);
+  font-size: 16px;
+}
+
+.compare-words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.compare-words button,
+.compare-topics button {
+  min-height: 44px;
+  border: 3px solid rgb(255 176 208 / 0.45);
+  background: transparent;
+  color: white;
+  text-align: left;
+  transition:
+    background-color var(--time-control),
+    border-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.compare-words button {
+  padding: 4px 14px 7px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.compare :is(.compare-words, .compare-topics) button[aria-pressed="true"] {
+  border-color: var(--pink);
+  background: var(--pink);
+  color: var(--green);
+}
+
+.compare-word {
+  margin-top: 20px;
+  font-family: var(--display);
+  font-weight: 900;
+  --fit: calc((100vw - 60px) / (var(--letters) * 0.44));
+  font-size: min(132px, var(--fit));
+  line-height: 1;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  color: var(--pink);
+}
+
+.compare-ending {
+  display: inline-block;
+  min-width: 0.5em;
+  margin-left: 0.04em;
+  padding: 0 0.06em 0.08em;
+  background: var(--pink);
+  color: var(--green);
+  text-align: center;
+  animation: compare-ending var(--time-content) var(--ease) backwards;
+}
+
+.compare-ending[data-empty="true"] {
+  background: transparent;
+  box-shadow: inset 0 0 0 3px var(--pink);
+  color: var(--pink);
+}
+
+@keyframes compare-ending {
+  from {
+    opacity: 0;
+    transform: translateY(35%) rotate(-3deg);
+  }
+}
+
+.compare-sentence {
+  margin-top: 14px;
+  font-size: 24px;
+  line-height: 30px;
+}
+
+.compare-sentence strong {
+  color: var(--pink);
+}
+
+.compare-translation {
+  color: var(--mint);
+}
+
+/* The place is kept, so that the buttons below stay where they are. */
+.compare-note {
+  min-height: 54px;
+  margin-top: 6px;
+}
+
+/* Two columns on a phone: the word stays in sight while the cases are pressed. */
+.compare-topics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin: 14px 0 24px;
+}
+
+.compare-topics button {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 12px;
+  padding: 3px 10px 6px;
+  line-height: 22px;
+}
+
+.compare-topics button > :first-child {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.compare-topics button > :last-child {
+  font-size: 15px;
+}
+
+.compare-topics > :last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 900px) {
+  .compare {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    column-gap: 64px;
+    align-items: start;
+  }
+
+  .compare > :is(.compare-title, .compare-about, .compare-words) {
+    grid-column: 1 / -1;
+  }
+
+  .compare-word {
+    font-size: min(230px, calc(50vw / (var(--letters) * 0.44)));
+  }
+
+  .compare-shown {
+    grid-row: 4 / 6;
+  }
+
+  .compare-topics {
+    grid-template-columns: 1fr;
+    margin-top: 32px;
+  }
+
+  .compare-topics button {
+    padding: 8px 14px 11px;
+  }
+
+  .compare-practice {
+    justify-self: start;
+  }
+}
+
 /* Today and the roadmap. */
 .home {
   display: flex;
@@ -1830,6 +2041,7 @@ main[data-from="left"] > :is(.map, .home) {
 .ending:active:not(:disabled),
 .start-answer:active,
 .exam-session:active,
+.compare button:active,
 .primary:active,
 .secondary:active {
   transform: scale(0.96);
@@ -1860,6 +2072,11 @@ main[data-from="left"] > :is(.map, .home) {
   }
 
   .select-button:hover {
+    background: rgb(255 176 208 / 0.14);
+  }
+
+  .compare :is(.compare-words, .compare-topics) button:not([aria-pressed="true"]):hover {
+    border-color: var(--pink);
     background: rgb(255 176 208 / 0.14);
   }
 
