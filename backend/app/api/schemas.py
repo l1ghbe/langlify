@@ -381,6 +381,7 @@ class FoundKeyOut(BaseModel):
     answer: str
     rule: str
     limit: str
+    exceptions: list[KeyPair]
     opens: list[KeyPair]
 
     @classmethod
@@ -391,6 +392,7 @@ class FoundKeyOut(BaseModel):
             answer=key.guess.answer,
             rule=key.rule,
             limit=key.limit,
+            exceptions=key.exceptions,
             opens=key.opens,
         )
 

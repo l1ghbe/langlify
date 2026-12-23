@@ -657,7 +657,7 @@ main {
   color: var(--pink);
 }
 .key-limit {
-  margin-top: 8px;
+  margin: 0 0 12px;
   color: var(--mint);
 }
 .key-rule h3 {
@@ -681,6 +681,9 @@ main {
   column-gap: 0.35em;
   color: var(--pink);
   animation: rise var(--time-content) var(--ease) backwards;
+}
+.key-exceptions li {
+  color: white;
 }
 .key-opens li:nth-child(2) {
   animation-delay: 80ms;

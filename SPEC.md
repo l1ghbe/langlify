@@ -580,6 +580,8 @@ new language stops looking foreign.
    explained yet.
 2. A new word appears, and the user guesses its meaning from the pattern.
 3. Only then comes the rule in one sentence, with an honest limit: where the pattern does not work.
+   Three to five common words that break it follow under "Watch out", because exceptions are what
+   people remember.
 
 The keys that were found stay on a small shelf on the home screen. Later, when a word in any topic
 follows a key, the answer screen may remind of it.

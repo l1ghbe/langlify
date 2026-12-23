@@ -32,3 +32,10 @@ def test_the_right_answer_is_not_always_in_the_same_place() -> None:
     for file in read_content(get_settings().content_dir).keys:
         places = {key.guess.options.index(key.guess.answer) for key in file.keys}
         assert places == {0, 1, 2}, file.known
+
+
+def test_a_word_is_never_both_an_example_and_an_exception() -> None:
+    for file in read_content(get_settings().content_dir).keys:
+        for key in file.keys:
+            follows = {pair.word for pair in key.pairs + key.opens} | {key.guess.word}
+            assert not follows & {pair.word for pair in key.exceptions}, key.code

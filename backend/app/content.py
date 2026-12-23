@@ -714,6 +714,8 @@ class Key(StrictModel):
     rule: str
     # Where the pattern does not work.
     limit: str
+    # The words that do not follow it. The part that misleads is marked.
+    exceptions: list[KeyPair] = []
     # Other words that can be understood now.
     opens: list[KeyPair] = Field(min_length=3)
 

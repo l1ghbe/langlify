@@ -34,7 +34,7 @@
         "answer": "villa"
       },
       "rule": "Polish has no letter v in its own words. Read w as v, and many words turn into ones you know.",
-      "limit": "At the end of a word it sounds like f: Kraków. The English w sound has its own letter, ł.",
+      "limit": "At the end of a word and before a hushed sound it is f. The English w sound has its own letter, ł.",
       "opens": [
         {
           "word": "[w]iza",
@@ -51,6 +51,24 @@
         {
           "word": "[w]ideo",
           "meaning": "[v]ideo"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "kre[w]",
+          "meaning": "blood"
+        },
+        {
+          "word": "le[w]",
+          "meaning": "lion"
+        },
+        {
+          "word": "[w]torek",
+          "meaning": "Tuesday"
+        },
+        {
+          "word": "[ł]adny",
+          "meaning": "pretty"
         }
       ]
     },
@@ -82,7 +100,7 @@
         "answer": "colour"
       },
       "rule": "The k sound is always written with the same letter, and it is never silent.",
-      "limit": "The letter c is a different sound, ts: cukier, sugar.",
+      "limit": "The letter c is a different sound, ts.",
       "opens": [
         {
           "word": "[k]lasa",
@@ -103,6 +121,24 @@
         {
           "word": "[k]akao",
           "meaning": "[c]ocoa"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "[c]ukier",
+          "meaning": "sugar"
+        },
+        {
+          "word": "[c]ena",
+          "meaning": "price"
+        },
+        {
+          "word": "no[c]",
+          "meaning": "night"
+        },
+        {
+          "word": "[c]ytryna",
+          "meaning": "lemon"
         }
       ]
     },
@@ -134,7 +170,7 @@
         "answer": "emotion"
       },
       "rule": "Hundreds of international words follow this. Read -cja as tsya.",
-      "limit": "The meaning can be different: restauracja is a restaurant, and lekcja is a lesson.",
+      "limit": "The ending is the same, but the meaning can be different.",
       "opens": [
         {
           "word": "informa[cja]",
@@ -151,6 +187,24 @@
         {
           "word": "pozy[cja]",
           "meaning": "posi[tion]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "restaura[cja]",
+          "meaning": "restaurant"
+        },
+        {
+          "word": "lek[cja]",
+          "meaning": "lesson"
+        },
+        {
+          "word": "kola[cja]",
+          "meaning": "supper"
+        },
+        {
+          "word": "ra[cja]",
+          "meaning": "being right"
         }
       ]
     },
@@ -182,7 +236,7 @@
         "answer": "romantic"
       },
       "rule": "This is how Polish makes a describing word. After g, k and l it is -iczny.",
-      "limit": "Sympatyczny looks like sympathetic, but it means nice, friendly.",
+      "limit": "The ending fits, but the word means something else.",
       "opens": [
         {
           "word": "fantast[yczny]",
@@ -199,6 +253,20 @@
         {
           "word": "prakt[yczny]",
           "meaning": "pract[ical]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "sympat[yczny]",
+          "meaning": "nice, friendly"
+        },
+        {
+          "word": "l[iczny]",
+          "meaning": "numerous"
+        },
+        {
+          "word": "śl[iczny]",
+          "meaning": "lovely"
         }
       ]
     },
@@ -247,6 +315,24 @@
         {
           "word": "fini[sz]",
           "meaning": "fini[sh]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "mo[rz]e",
+          "meaning": "sea"
+        },
+        {
+          "word": "[rz]eka",
+          "meaning": "river"
+        },
+        {
+          "word": "ma[rz]ec",
+          "meaning": "March"
+        },
+        {
+          "word": "dob[rz]e",
+          "meaning": "well, good"
         }
       ]
     },
@@ -299,6 +385,26 @@
         {
           "word": "[aktualny]",
           "meaning": "current"
+        },
+        {
+          "word": "[lunatyk]",
+          "meaning": "sleepwalker"
+        },
+        {
+          "word": "[ordynarny]",
+          "meaning": "vulgar"
+        },
+        {
+          "word": "[fatalny]",
+          "meaning": "awful"
+        },
+        {
+          "word": "[transparent]",
+          "meaning": "banner"
+        },
+        {
+          "word": "[karawan]",
+          "meaning": "hearse"
         }
       ]
     }
