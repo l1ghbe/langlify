@@ -469,6 +469,49 @@ class ExamPage(StrictModel):
         return [code for group in self.groups for item in group.items for code in item.all_topics]
 
 
+class Cue(StrictModel):
+    """What stands next to a topic in a comparison: "with whom?"."""
+
+    topic: str
+    text: LocalizedText
+
+
+class ComparedForm(StrictModel):
+    # The ending is marked: "Piję wod[ę]." An empty mark means that there is none.
+    text: str = Field(pattern=r"^[^\[\]]*\[[^\[\]]*\][^\[\]]*$")
+    translation: LocalizedText
+    # Only if there is something to notice.
+    note: LocalizedText | None = None
+
+
+class ComparedWord(StrictModel):
+    word: str
+    translation: LocalizedText
+    # In the order of the cues.
+    forms: list[ComparedForm]
+
+
+class Comparison(StrictModel):
+    """One word in every topic of a section, for example in all cases."""
+
+    section: str
+    title: LocalizedText
+    about: LocalizedText
+    cues: list[Cue] = Field(min_length=2)
+    words: list[ComparedWord] = Field(min_length=1)
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def every_word_has_every_form(self) -> Self:
+        if _has_repeats([word.word for word in self.words]):
+            raise ValueError(f"{self.section}: words repeat")
+        for word in self.words:
+            if len(word.forms) != len(self.cues):
+                raise ValueError(f"{word.word}: one form for each topic")
+        return self
+
+
 class CourseSection(StrictModel):
     code: str
     title: LocalizedText
@@ -515,6 +558,7 @@ class Content(NamedTuple):
     rules: list[RulePage]
     words: list[WordPage]
     exams: list[ExamPage]
+    comparisons: list[Comparison]
 
     @property
     def pages(self) -> list[Page]:
@@ -543,7 +587,8 @@ def read_content(content_dir: Path) -> Content:
         )
         for page in _read(content_dir, "*/exams/*.json", ExamPage)
     ]
-    content = Content(courses, skills, rules, words, exams)
+    comparisons = _read(content_dir, "*/comparisons/*.json", Comparison)
+    content = Content(courses, skills, rules, words, exams, comparisons)
 
     parts = [part.code for course in courses for part in course.parts]
     topics = [topic.code for course in courses for topic in course.topics]
@@ -560,6 +605,16 @@ def read_content(content_dir: Path) -> Content:
         exam.code for course in courses for exam in course.exams
     ):
         raise ValueError("every exam in course.json needs exactly one page")
+    topics_of = {
+        section.code: [topic.code for topic in section.topics]
+        for course in courses
+        for section in course.sections
+    }
+    if _has_repeats([item.section for item in comparisons]):
+        raise ValueError("a section has only one comparison")
+    for item in comparisons:
+        if [cue.topic for cue in item.cues] != topics_of.get(item.section):
+            raise ValueError(f"{item.section}: a comparison needs every topic, in the same order")
     exam_parts = [(page.exam, part.code) for page in exams for part in page.parts]
     practised = [(item.exam, item.part) for item in practice]
     if set(practised) - set(exam_parts) or len(set(practised)) != len(practised):
@@ -584,8 +639,9 @@ def load_content(session: Session, content: Content) -> None:
     session.execute(delete(Level))
     session.execute(delete(Exam))
     exam_pages = {page.exam: page for page in content.exams}
+    comparisons = {item.section: item for item in content.comparisons}
     for course in content.courses:
-        _load_course(session, course, exam_pages)
+        _load_course(session, course, exam_pages, comparisons)
     for file in content.skills:
         for position, exercise in enumerate(file.exercises):
             row = {
@@ -604,7 +660,12 @@ def load_content(session: Session, content: Content) -> None:
     )
 
 
-def _load_course(session: Session, course: Course, exam_pages: dict[str, ExamPage]) -> None:
+def _load_course(
+    session: Session,
+    course: Course,
+    exam_pages: dict[str, ExamPage],
+    comparisons: dict[str, Comparison],
+) -> None:
     session.add_all(
         Level(
             language=course.language,
@@ -635,6 +696,9 @@ def _load_course(session: Session, course: Course, exam_pages: dict[str, ExamPag
             position=position,
             title=section.title.model_dump(),
             about=section.about.model_dump(),
+            comparison=comparisons[section.code].model_dump()
+            if section.code in comparisons
+            else None,
         )
         for position, section in enumerate(course.sections)
     )
