@@ -325,7 +325,7 @@ test("a sentence is put together, corrected and translated", async () => {
   await press("Дальше");
 
   await press("kawa.");
-  await userEvent.type(screen.getByLabelText("Как правильно?"), "kawą{Enter}");
+  await userEvent.type(screen.getByLabelText(/^Верная форма вместо/), "kawą{Enter}");
   expect(await screen.findByText("Правильно вот так")).toBeTruthy();
   expect(screen.getByText("Piję kawą")).toBeTruthy();
   await press("Дальше");
