@@ -451,8 +451,8 @@ Under the header there is one row of tabs, the same on every main screen:
 - A screen without tabs has one link back at the top, the same everywhere.
 - A button that opens a topic says what it is about in plain words ("Who is it? What is it?"). The
   name from the grammar books stands under it, smaller.
-- After an answer the right option is white and the wrong one is crossed out. Pink means "chosen"
-  and nothing else.
+- After an answer the right option is white and the wrong one is crossed out. Inside an
+  exercise pink means "chosen" and nothing else. A full pink field means that a practice is finished.
 - Tabs come from `course.json`, so German shows its own.
 - Each tab has an address, for example `/pl/cases`. They are links: the back button, bookmarks and
   opening in a new browser tab work. During practice the tabs are hidden, so that nothing distracts.
@@ -476,6 +476,10 @@ its state in words: "4 of 10" or the number of mistakes to repeat. Colour is nev
   keeps the saved answers.
 - Topics are not hidden in a select. A select is only for settings, such as the language.
 
+**The finish** of a practice shows what was learned, not only that it is over: one phrase from it in large
+type, a corrected mistake first. Under it are true numbers: how many phrases, how many were right at
+first try, how many come back tomorrow. Then one main button, the next topic, and quiet links.
+
 ### Motion
 
 The app teaches how the end of a word changes, so the letters themselves move. This is its own
@@ -489,6 +493,7 @@ language of motion, not a set of fades:
 | A list of topics | The ending in every example turns through other endings, like a reel, and stops on its own. Again under the pointer |
 | An ending is chosen | It flies from its button into the word and lands with a spring |
 | A right answer | Small blocks fly out of the ending. After a mistake nothing flies: it is not punished |
+| A practice is finished | A pink field rises over the whole screen, and the ending of the learned phrase turns like a reel once |
 | Another tab | The block under the tab springs to the new one |
 | Loading | A placeholder in the shape of the coming content, only if waiting is noticeable |
 
