@@ -186,7 +186,7 @@ export function Practice({ skillCode, back, following }: Props) {
           {plural("left", queue.length - index)}
         </span>
       </div>
-      {current.kind === "ending" || current.kind === "word" ? (
+      {current.kind === "ending" || current.kind === "word" || current.kind === "sound" ? (
         <EndingExercise
           {...shared}
           key={key}

@@ -1,0 +1,495 @@
+{
+  "skill": "pl.sentence.adjectives",
+  "sources": [
+    "https://elon.io/grammar/polish/adjectives/full-declension",
+    "https://elon.io/grammar/polish/adjectives/agreement-overview",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-adj-001",
+      "kind": "ending",
+      "before": "Szukam dobr",
+      "after": " lekarza.",
+      "options": [
+        "y",
+        "ym",
+        "ego"
+      ],
+      "accepted": [
+        "ego"
+      ],
+      "translation": {
+        "ru": "Я ищу хорошего врача.",
+        "en": "I am looking for a good doctor."
+      },
+      "reason": {
+        "ru": "Szukam кого? Lekarza. Слово «какого» получает -ego.",
+        "en": "After szukam the noun is lekarza, and its describing word takes -ego."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Dobry lekarz: так говорят, когда называют. После szukam нужно -ego.",
+          "en": "Dobry lekarz only names him. After szukam you need -ego."
+        },
+        "ym": {
+          "ru": "-ym нужно после «с» и «в».",
+          "en": "-ym is for “with” and “in”."
+        }
+      },
+      "form": "sg:gen:m1",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-002",
+      "kind": "ending",
+      "before": "Mieszkam w now",
+      "after": " domu.",
+      "options": [
+        "ego",
+        "ym",
+        "y"
+      ],
+      "accepted": [
+        "ym"
+      ],
+      "translation": {
+        "ru": "Я живу в новом доме.",
+        "en": "I live in a new house."
+      },
+      "reason": {
+        "ru": "«В каком» всегда -ym, хотя по-русски «-ом».",
+        "en": "“In which” takes -ym."
+      },
+      "mistakes": {
+        "ego": {
+          "ru": "-ego нужно, когда чего-то нет: nie ma nowego domu.",
+          "en": "-ego is for “there is no new house”."
+        },
+        "y": {
+          "ru": "Nowy dom только называет дом.",
+          "en": "Nowy dom only names the house."
+        }
+      },
+      "form": "sg:loc:m3",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-003",
+      "kind": "ending",
+      "before": "Mam now",
+      "after": " pracę.",
+      "options": [
+        "ą",
+        "a",
+        "ej"
+      ],
+      "accepted": [
+        "ą"
+      ],
+      "translation": {
+        "ru": "У меня новая работа.",
+        "en": "I have a new job."
+      },
+      "reason": {
+        "ru": "Praca меняется на pracę, а nowa на nową.",
+        "en": "Praca becomes pracę, and nowa becomes nową."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Nowa praca только называет работу. После mam нужно -ą.",
+          "en": "Nowa praca only names the job. After mam you need -ą."
+        },
+        "ej": {
+          "ru": "-ej нужно, когда работы нет: nie mam nowej pracy.",
+          "en": "-ej is for “I do not have a new job”."
+        }
+      },
+      "form": "sg:acc:f",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-004",
+      "kind": "ending",
+      "before": "Nie mam duż",
+      "after": " torby.",
+      "options": [
+        "ą",
+        "a",
+        "ej"
+      ],
+      "accepted": [
+        "ej"
+      ],
+      "translation": {
+        "ru": "У меня нет большой сумки.",
+        "en": "I do not have a big bag."
+      },
+      "reason": {
+        "ru": "После nie mam всё меняется: torby и dużej.",
+        "en": "After nie mam both words change: dużej torby."
+      },
+      "mistakes": {
+        "ą": {
+          "ru": "Так говорят, когда сумка есть: mam dużą torbę.",
+          "en": "That is for a bag you do have: mam dużą torbę."
+        },
+        "a": {
+          "ru": "Duża torba только называет сумку.",
+          "en": "Duża torba only names the bag."
+        }
+      },
+      "form": "sg:gen:f",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-005",
+      "kind": "ending",
+      "before": "Piję kawę z gorąc",
+      "after": " mlekiem.",
+      "options": [
+        "ego",
+        "ym",
+        "e"
+      ],
+      "accepted": [
+        "ym"
+      ],
+      "translation": {
+        "ru": "Я пью кофе с горячим молоком.",
+        "en": "I drink coffee with hot milk."
+      },
+      "reason": {
+        "ru": "После «с чем» слово «каким» получает -ym.",
+        "en": "After “with” you need -ym."
+      },
+      "mistakes": {
+        "ego": {
+          "ru": "-ego было бы без молока: bez gorącego mleka.",
+          "en": "-ego goes with “without”: bez gorącego mleka."
+        },
+        "e": {
+          "ru": "Gorące mleko только называет молоко.",
+          "en": "Gorące mleko only names the milk."
+        }
+      },
+      "form": "sg:inst:n",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-006",
+      "kind": "ending",
+      "before": "To są now",
+      "after": " sąsiedzi.",
+      "options": [
+        "i",
+        "e",
+        "ych"
+      ],
+      "accepted": [
+        "i"
+      ],
+      "translation": {
+        "ru": "Это новые соседи.",
+        "en": "These are the new neighbours."
+      },
+      "reason": {
+        "ru": "О группе, где есть мужчина, говорят nowi.",
+        "en": "For a group with a man in it you say nowi."
+      },
+      "mistakes": {
+        "e": {
+          "ru": "-e говорят о предметах и о женщинах: nowe sąsiadki.",
+          "en": "-e is for things and for women only: nowe sąsiadki."
+        },
+        "ych": {
+          "ru": "-ych нужно, когда их нет: nie ma nowych sąsiadów.",
+          "en": "-ych is for “there are no new neighbours”."
+        }
+      },
+      "form": "pl:nom:m1",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-007",
+      "kind": "ending",
+      "before": "Lubię polsk",
+      "after": " filmy.",
+      "options": [
+        "i",
+        "ich",
+        "ie"
+      ],
+      "accepted": [
+        "ie"
+      ],
+      "translation": {
+        "ru": "Я люблю польские фильмы.",
+        "en": "I like Polish films."
+      },
+      "reason": {
+        "ru": "После k пишут ie, а не просто e.",
+        "en": "After k you write ie, not just e."
+      },
+      "mistakes": {
+        "i": {
+          "ru": "Polski это один фильм.",
+          "en": "Polski is for one film."
+        },
+        "ich": {
+          "ru": "-ich нужно, когда их нет: nie lubię polskich filmów.",
+          "en": "-ich is for “I do not like Polish films”."
+        }
+      },
+      "form": "pl:acc:m3",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-008",
+      "kind": "ending",
+      "before": "Rozmawiam z now",
+      "after": " sąsiadami.",
+      "options": [
+        "ych",
+        "ymi",
+        "ym"
+      ],
+      "accepted": [
+        "ymi"
+      ],
+      "translation": {
+        "ru": "Я разговариваю с новыми соседями.",
+        "en": "I am talking with the new neighbours."
+      },
+      "reason": {
+        "ru": "«С какими» это -ymi, рядом с -ami.",
+        "en": "“With” and many people: -ymi next to -ami."
+      },
+      "mistakes": {
+        "ych": {
+          "ru": "-ych говорят «о новых соседях»: o nowych sąsiadach.",
+          "en": "-ych goes with “about”: o nowych sąsiadach."
+        },
+        "ym": {
+          "ru": "-ym это про одного соседа: z nowym sąsiadem.",
+          "en": "-ym is for one neighbour: z nowym sąsiadem."
+        }
+      },
+      "form": "pl:inst:m1",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-009",
+      "kind": "ending",
+      "before": "Pomagam star",
+      "after": " sąsiadowi.",
+      "options": [
+        "emu",
+        "ego",
+        "ym"
+      ],
+      "accepted": [
+        "emu"
+      ],
+      "translation": {
+        "ru": "Я помогаю старому соседу.",
+        "en": "I help an old neighbour."
+      },
+      "reason": {
+        "ru": "«Помогаю кому» даёт -emu, как русское «-ому».",
+        "en": "Pomagam needs “to whom”: -emu."
+      },
+      "mistakes": {
+        "ego": {
+          "ru": "По-русски слышно «-ого», но помогаю кому? Старому.",
+          "en": "Pomagam asks “to whom”, so you need -emu."
+        },
+        "ym": {
+          "ru": "-ym нужно после «с»: ze starym sąsiadem.",
+          "en": "-ym goes with “with”: ze starym sąsiadem."
+        }
+      },
+      "form": "sg:dat:m1",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-010",
+      "kind": "ending",
+      "before": "Nie znam tych now",
+      "after": " słów.",
+      "options": [
+        "e",
+        "ymi",
+        "ych"
+      ],
+      "accepted": [
+        "ych"
+      ],
+      "translation": {
+        "ru": "Я не знаю этих новых слов.",
+        "en": "I do not know these new words."
+      },
+      "reason": {
+        "ru": "После «не» всё меняется: tych nowych słów.",
+        "en": "After “not” all three words change: tych nowych słów."
+      },
+      "mistakes": {
+        "e": {
+          "ru": "Nowe słowa только называет слова.",
+          "en": "Nowe słowa only names the words."
+        },
+        "ymi": {
+          "ru": "-ymi нужно после «с»: z nowymi słowami.",
+          "en": "-ymi goes with “with”: z nowymi słowami."
+        }
+      },
+      "form": "pl:gen:n",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-011",
+      "kind": "order",
+      "accepted": [
+        "Mieszkamy w małym domu.",
+        "W małym domu mieszkamy."
+      ],
+      "extra": [
+        "mały"
+      ],
+      "translation": {
+        "ru": "Мы живём в маленьком доме.",
+        "en": "We live in a small house."
+      },
+      "reason": {
+        "ru": "«В каком доме»: w małym domu.",
+        "en": "“In” needs -ym: w małym domu."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-012",
+      "kind": "order",
+      "accepted": [
+        "Rozmawiam z nową sąsiadką.",
+        "Z nową sąsiadką rozmawiam."
+      ],
+      "extra": [
+        "nowa"
+      ],
+      "translation": {
+        "ru": "Я разговариваю с новой соседкой.",
+        "en": "I am talking with my new neighbour, a woman."
+      },
+      "reason": {
+        "ru": "«С какой» это -ą: z nową sąsiadką.",
+        "en": "“With” and a “she” word: -ą in both."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-013",
+      "kind": "correct",
+      "accepted": [
+        "Nie lubię zimnej kawy."
+      ],
+      "wrong": "Nie lubię zimna kawy.",
+      "translation": {
+        "ru": "Я не люблю холодный кофе.",
+        "en": "I do not like cold coffee."
+      },
+      "reason": {
+        "ru": "После nie lubię меняются оба слова: zimnej kawy.",
+        "en": "After nie lubię both words change: zimnej kawy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-adj-014",
+      "kind": "translate",
+      "accepted": [
+        "Szukam dobrego lekarza.",
+        "Ja szukam dobrego lekarza."
+      ],
+      "hint": "szukać, dobry, lekarz",
+      "translation": {
+        "ru": "Я ищу хорошего врача.",
+        "en": "I am looking for a good doctor."
+      },
+      "reason": {
+        "ru": "Szukam кого? Dobrego lekarza.",
+        "en": "After szukam: dobrego lekarza."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

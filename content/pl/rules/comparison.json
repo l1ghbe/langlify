@@ -1,0 +1,352 @@
+{
+  "skill": "pl.sentence.comparison",
+  "name": "stopniowanie",
+  "title": {
+    "ru": "Больше, лучше, самый",
+    "en": "Bigger, better, the best"
+  },
+  "idea": {
+    "text": {
+      "ru": "Чтобы сравнить, к слову добавляют -szy. Чтобы сказать «самый», ставят naj- в начало.",
+      "en": "To compare, add -szy. For “the most”, put naj- in front of that."
+    },
+    "example": {
+      "text": "Ten pokój jest tań[szy].",
+      "translation": {
+        "ru": "Эта комната дешевле.",
+        "en": "This room is cheaper."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Сравнить две вещи: слово niż это «чем».",
+        "en": "To compare two things: niż is “than”."
+      },
+      "example": {
+        "text": "Warszawa jest większa [niż] Kraków.",
+        "translation": {
+          "ru": "Варшава больше, чем Краков.",
+          "en": "Warsaw is bigger than Kraków."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказать «самый».",
+        "en": "To say “the most”."
+      },
+      "example": {
+        "text": "To [najlepsza] kawa w mieście.",
+        "translation": {
+          "ru": "Это лучший кофе в городе.",
+          "en": "This is the best coffee in town."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сравнить, как что-то делают.",
+        "en": "To compare how something is done."
+      },
+      "example": {
+        "text": "Mów [wolniej], proszę.",
+        "translation": {
+          "ru": "Говори медленнее, пожалуйста.",
+          "en": "Speak more slowly, please."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказать «чем…, тем…».",
+        "en": "To say “the…, the…”."
+      },
+      "example": {
+        "text": "Im [szybciej], tym lepiej.",
+        "translation": {
+          "ru": "Чем быстрее, тем лучше.",
+          "en": "The faster, the better."
+        }
+      }
+    }
+  ],
+  "signals": [
+    {
+      "word": "od",
+      "kind": "preposition",
+      "meaning": {
+        "ru": "чем",
+        "en": "than"
+      },
+      "example": {
+        "text": "Jest młodszy od [siostry].",
+        "translation": {
+          "ru": "Он младше сестры.",
+          "en": "He is younger than his sister."
+        }
+      },
+      "contrast": {
+        "text": {
+          "ru": "После niż слово не меняется.",
+          "en": "After niż the word does not change."
+        },
+        "example": {
+          "text": "Jest młodszy niż [siostra].",
+          "translation": {
+            "ru": "Он младше, чем сестра.",
+            "en": "He is younger than his sister."
+          }
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Обычные слова",
+        "en": "Regular words"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "новый",
+            "en": "new"
+          },
+          "form": "now[szy]",
+          "base": "nowy"
+        },
+        {
+          "who": {
+            "ru": "старый",
+            "en": "old"
+          },
+          "form": "star[szy]",
+          "base": "stary"
+        },
+        {
+          "who": {
+            "ru": "дешёвый",
+            "en": "cheap"
+          },
+          "form": "tań[szy]",
+          "base": "tani"
+        },
+        {
+          "who": {
+            "ru": "дорогой",
+            "en": "expensive"
+          },
+          "form": "droż[szy]",
+          "base": "drogi",
+          "note": {
+            "ru": "g меняется на ż.",
+            "en": "g turns into ż."
+          }
+        },
+        {
+          "who": {
+            "ru": "красивый",
+            "en": "pretty"
+          },
+          "form": "ładn[iejszy]",
+          "base": "ładny",
+          "note": {
+            "ru": "Если согласных много, вставляют -iej-.",
+            "en": "After several consonants you add -iej-."
+          }
+        },
+        {
+          "who": {
+            "ru": "трудный",
+            "en": "difficult"
+          },
+          "form": "trudn[iejszy]",
+          "base": "trudny"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Четыре особых",
+        "en": "Four special ones"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "хороший",
+            "en": "good"
+          },
+          "form": "[lepszy]",
+          "base": "dobry"
+        },
+        {
+          "who": {
+            "ru": "плохой",
+            "en": "bad"
+          },
+          "form": "[gorszy]",
+          "base": "zły"
+        },
+        {
+          "who": {
+            "ru": "большой",
+            "en": "big"
+          },
+          "form": "[większy]",
+          "base": "duży"
+        },
+        {
+          "who": {
+            "ru": "маленький",
+            "en": "small"
+          },
+          "form": "[mniejszy]",
+          "base": "mały"
+        }
+      ],
+      "note": {
+        "ru": "Самые частые, поэтому их просто запоминают.",
+        "en": "They are the most common ones, so just learn them."
+      }
+    },
+    {
+      "title": {
+        "ru": "Как?",
+        "en": "How?"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "быстро",
+            "en": "quickly"
+          },
+          "form": "szybc[iej]",
+          "base": "szybko"
+        },
+        {
+          "who": {
+            "ru": "дёшево",
+            "en": "cheaply"
+          },
+          "form": "tan[iej]",
+          "base": "tanio"
+        },
+        {
+          "who": {
+            "ru": "хорошо",
+            "en": "well"
+          },
+          "form": "[lepiej]",
+          "base": "dobrze"
+        },
+        {
+          "who": {
+            "ru": "плохо",
+            "en": "badly"
+          },
+          "form": "[gorzej]",
+          "base": "źle"
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "a lot"
+          },
+          "form": "[więcej]",
+          "base": "dużo"
+        },
+        {
+          "who": {
+            "ru": "мало",
+            "en": "little"
+          },
+          "form": "[mniej]",
+          "base": "mało"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Слова, к которым ничего не добавляют",
+        "en": "Words that stay as they are"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "более усталый",
+            "en": "more tired"
+          },
+          "form": "[bardziej] zmęczony",
+          "base": "zmęczony"
+        },
+        {
+          "who": {
+            "ru": "более больной",
+            "en": "more ill"
+          },
+          "form": "[bardziej] chory",
+          "base": "chory"
+        }
+      ],
+      "note": {
+        "ru": "Перед ними ставят bardziej, «более».",
+        "en": "Put bardziej, “more”, before them."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Более лучший» не говорят.",
+        "en": "Never use both ways at once: it is not “more better”."
+      },
+      "example": {
+        "text": "To jest [lepszy] film.",
+        "translation": {
+          "ru": "Это более хороший фильм.",
+          "en": "This is a better film."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Старше меня» это ode mnie, а не od mnie.",
+        "en": "“Than me” is ode mnie, with an extra e."
+      },
+      "example": {
+        "text": "Brat jest wyższy ode [mnie].",
+        "translation": {
+          "ru": "Брат выше меня.",
+          "en": "My brother is taller than me."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Слово на -szy меняется, как любое «какой».",
+        "en": "A word with -szy changes like any other describing word."
+      },
+      "example": {
+        "text": "Szukam [większego] mieszkania.",
+        "translation": {
+          "ru": "Я ищу квартиру побольше.",
+          "en": "I am looking for a bigger flat."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/adjectives/comparison/comparative",
+    "https://elon.io/grammar/polish/adjectives/comparison/niz-vs-od",
+    "https://elon.io/grammar/polish/adverbs/comparison",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -48,6 +48,7 @@ const exercise = (id: string, state: Exercise["state"]): Exercise => ({
   before: "Poproszę kaw",
   after: ".",
   options: ["a", "ę"],
+  say: null,
   tiles: [],
   wrong: null,
   hint: null,

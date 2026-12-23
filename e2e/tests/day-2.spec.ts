@@ -28,7 +28,7 @@ test("the mistake comes back, in any language", async ({ page }) => {
   await expect(page.getByText("Ошибки повторены", { exact: true })).toBeVisible();
 
   await page.getByRole("link", { name: "На главный экран" }).click();
-  await expect(page.getByText("Сегодня повторять нечего. Можно идти дальше.")).toBeVisible();
+  await expect(page.getByText("Осталось 13 фраз")).toBeVisible();
 
   await page.getByRole("button", { name: `Аккаунт: ${ANNA.name}` }).click();
   await page.getByRole("button", { name: "Выйти" }).click();

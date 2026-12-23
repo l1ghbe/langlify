@@ -18,6 +18,7 @@ from app.content import (
     ExamTask,
     Key,
     KeyPair,
+    LetterPage,
     RuleExample,
     RulePage,
     RulePoint,
@@ -115,11 +116,13 @@ class ExerciseOut(BaseModel):
     id: str
     skill: str
     topic: str
-    kind: Literal["ending", "word", "order", "correct", "translate"]
-    # ending, word: the phrase around the gap, and what to choose from.
+    kind: Literal["ending", "word", "sound", "order", "correct", "translate"]
+    # ending, word, sound: the phrase around the gap, and what to choose from.
     before: str = ""
     after: str = ""
     options: list[str] = []
+    # sound: what is read aloud. Hearing it is the question itself.
+    say: str | None = None
     # order: the words, mixed.
     tiles: list[str] = []
     # correct: the sentence with one wrong word.
@@ -607,6 +610,54 @@ class WordListOut(BaseModel):
                     ),
                 )
                 for item in page.words
+            ],
+        )
+
+
+class LetterOut(BaseModel):
+    sign: str
+    sound: str
+    example: ExampleOut
+    note: str | None
+
+
+class LetterGroupOut(BaseModel):
+    title: str
+    about: str | None
+    letters: list[LetterOut]
+
+
+class LetterPageOut(BaseModel):
+    kind: Literal["letters"] = "letters"
+    name: str
+    title: str
+    about: str
+    groups: list[LetterGroupOut]
+
+    @classmethod
+    def of(cls, page: LetterPage, language: BaseLanguage) -> Self:
+        return cls(
+            name=page.name,
+            title=page.title.in_language(language),
+            about=page.about.in_language(language),
+            groups=[
+                LetterGroupOut(
+                    title=group.title.in_language(language),
+                    about=group.about.in_language(language) if group.about else None,
+                    letters=[
+                        LetterOut(
+                            sign=item.sign,
+                            sound=item.sound.in_language(language),
+                            example=ExampleOut(
+                                text=item.example.text,
+                                translation=item.example.translation.in_language(language),
+                            ),
+                            note=item.note.in_language(language) if item.note else None,
+                        )
+                        for item in group.letters
+                    ],
+                )
+                for group in page.groups
             ],
         )
 

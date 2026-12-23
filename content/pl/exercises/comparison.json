@@ -1,0 +1,486 @@
+{
+  "skill": "pl.sentence.comparison",
+  "sources": [
+    "https://elon.io/grammar/polish/adjectives/comparison/comparative",
+    "https://elon.io/grammar/polish/adjectives/comparison/niz-vs-od",
+    "https://elon.io/grammar/polish/adverbs/comparison",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-cmp-001",
+      "kind": "word",
+      "before": "Ta kawa jest ",
+      "after": " niż tamta.",
+      "options": [
+        "dobra",
+        "lepiej",
+        "lepsza"
+      ],
+      "accepted": [
+        "lepsza"
+      ],
+      "translation": {
+        "ru": "Этот кофе лучше, чем тот.",
+        "en": "This coffee is better than that one."
+      },
+      "reason": {
+        "ru": "Dobra, lepsza: другое слово, как «хороший» и «лучше».",
+        "en": "Dobra, lepsza: a different word, like good and better."
+      },
+      "mistakes": {
+        "dobra": {
+          "ru": "Dobra значит «хорошая», без сравнения.",
+          "en": "Dobra is just “good”, with no comparison."
+        },
+        "lepiej": {
+          "ru": "Lepiej отвечает на вопрос «как?», а здесь «какая?».",
+          "en": "Lepiej says how something is done. Here you describe the coffee."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-002",
+      "kind": "word",
+      "before": "Warszawa jest ",
+      "after": " niż Kraków.",
+      "options": [
+        "duża",
+        "większa",
+        "więcej"
+      ],
+      "accepted": [
+        "większa"
+      ],
+      "translation": {
+        "ru": "Варшава больше, чем Краков.",
+        "en": "Warsaw is bigger than Kraków."
+      },
+      "reason": {
+        "ru": "О размере говорят większa, о количестве więcej.",
+        "en": "Size is większa, quantity is więcej."
+      },
+      "mistakes": {
+        "duża": {
+          "ru": "Duża значит просто «большая».",
+          "en": "Duża is just “big”."
+        },
+        "więcej": {
+          "ru": "Więcej это «больше» о количестве: więcej kawy.",
+          "en": "Więcej is “more” of something: więcej kawy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-003",
+      "kind": "word",
+      "before": "Mów ",
+      "after": ", proszę.",
+      "options": [
+        "wolniej",
+        "wolno",
+        "wolniejszy"
+      ],
+      "accepted": [
+        "wolniej"
+      ],
+      "translation": {
+        "ru": "Говори медленнее, пожалуйста.",
+        "en": "Speak more slowly, please."
+      },
+      "reason": {
+        "ru": "Говорить как? Wolniej, на -iej.",
+        "en": "How to speak? Wolniej, with -iej."
+      },
+      "mistakes": {
+        "wolno": {
+          "ru": "Wolno значит «медленно», без сравнения.",
+          "en": "Wolno is “slowly”, with no comparison."
+        },
+        "wolniejszy": {
+          "ru": "Wolniejszy описывает предмет: wolniejszy pociąg.",
+          "en": "Wolniejszy describes a thing: a slower train."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-004",
+      "kind": "word",
+      "before": "To jest ",
+      "after": " sklep w mieście.",
+      "options": [
+        "tańszy",
+        "tani",
+        "najtańszy"
+      ],
+      "accepted": [
+        "najtańszy"
+      ],
+      "translation": {
+        "ru": "Это самый дешёвый магазин в городе.",
+        "en": "This is the cheapest shop in town."
+      },
+      "reason": {
+        "ru": "naj- и форма для сравнения: naj + tańszy.",
+        "en": "naj- plus the comparing form: naj + tańszy."
+      },
+      "mistakes": {
+        "tańszy": {
+          "ru": "Tańszy значит «дешевле», а не «самый дешёвый».",
+          "en": "Tańszy is “cheaper”, not “the cheapest”."
+        },
+        "tani": {
+          "ru": "Tani значит просто «дешёвый».",
+          "en": "Tani is just “cheap”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-005",
+      "kind": "word",
+      "before": "Jestem starsza ",
+      "after": " brata.",
+      "options": [
+        "niż",
+        "od",
+        "z"
+      ],
+      "accepted": [
+        "od"
+      ],
+      "translation": {
+        "ru": "Я старше брата. (Говорит женщина.)",
+        "en": "I am older than my brother. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Brata стоит в другой форме, значит перед ним od.",
+        "en": "Brata has changed, so the word before it is od."
+      },
+      "mistakes": {
+        "niż": {
+          "ru": "После niż слово не меняется: niż brat.",
+          "en": "After niż the word stays the same: niż brat."
+        },
+        "z": {
+          "ru": "Z значит «с» или «из».",
+          "en": "Z is “with” or “from”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-006",
+      "kind": "word",
+      "before": "Ten film jest ciekawszy ",
+      "after": " książka.",
+      "options": [
+        "niż",
+        "od",
+        "jak"
+      ],
+      "accepted": [
+        "niż"
+      ],
+      "translation": {
+        "ru": "Этот фильм интереснее, чем книга.",
+        "en": "This film is more interesting than the book."
+      },
+      "reason": {
+        "ru": "Książka не изменилась, значит перед ней niż.",
+        "en": "Książka has not changed, so the word before it is niż."
+      },
+      "mistakes": {
+        "od": {
+          "ru": "После od слово меняется: od książki.",
+          "en": "After od the word changes: od książki."
+        },
+        "jak": {
+          "ru": "Jak говорят, когда одинаково: taki jak książka.",
+          "en": "Jak is for things that are the same: taki jak książka."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-007",
+      "kind": "word",
+      "before": "Dzisiaj czuję się ",
+      "after": ".",
+      "options": [
+        "gorszy",
+        "źle",
+        "gorzej"
+      ],
+      "accepted": [
+        "gorzej"
+      ],
+      "translation": {
+        "ru": "Сегодня я чувствую себя хуже.",
+        "en": "Today I feel worse."
+      },
+      "reason": {
+        "ru": "Чувствую себя как? Źle, а при сравнении gorzej.",
+        "en": "How do you feel? Źle, and when you compare, gorzej."
+      },
+      "mistakes": {
+        "gorszy": {
+          "ru": "Gorszy описывает предмет: gorszy film.",
+          "en": "Gorszy describes a thing: a worse film."
+        },
+        "źle": {
+          "ru": "Źle значит просто «плохо».",
+          "en": "Źle is just “badly”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-008",
+      "kind": "word",
+      "before": "Potrzebuję ",
+      "after": " czasu.",
+      "options": [
+        "większy",
+        "więcej",
+        "dużo"
+      ],
+      "accepted": [
+        "więcej"
+      ],
+      "translation": {
+        "ru": "Мне нужно больше времени.",
+        "en": "I need more time."
+      },
+      "reason": {
+        "ru": "О количестве говорят więcej.",
+        "en": "For quantity you say więcej."
+      },
+      "mistakes": {
+        "większy": {
+          "ru": "Większy говорят о размере: większy dom.",
+          "en": "Większy is about size: a bigger house."
+        },
+        "dużo": {
+          "ru": "Dużo значит просто «много».",
+          "en": "Dużo is just “a lot”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-009",
+      "kind": "word",
+      "before": "Im szybciej, tym ",
+      "after": ".",
+      "options": [
+        "lepiej",
+        "dobrze",
+        "najlepiej"
+      ],
+      "accepted": [
+        "lepiej"
+      ],
+      "translation": {
+        "ru": "Чем быстрее, тем лучше.",
+        "en": "The faster, the better."
+      },
+      "reason": {
+        "ru": "Im и tym работают парой, после каждого форма для сравнения.",
+        "en": "Im and tym work as a pair, each with a comparing form."
+      },
+      "mistakes": {
+        "dobrze": {
+          "ru": "После tym нужна форма для сравнения.",
+          "en": "After tym you need a comparing form."
+        },
+        "najlepiej": {
+          "ru": "Najlepiej значит «лучше всего».",
+          "en": "Najlepiej is “best of all”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-010",
+      "kind": "word",
+      "before": "Jestem dzisiaj ",
+      "after": " zmęczony niż wczoraj.",
+      "options": [
+        "bardzo",
+        "więcej",
+        "bardziej"
+      ],
+      "accepted": [
+        "bardziej"
+      ],
+      "translation": {
+        "ru": "Сегодня я более усталый, чем вчера. (Говорит мужчина.)",
+        "en": "I am more tired today than yesterday. (A man says this.)"
+      },
+      "reason": {
+        "ru": "К zmęczony ничего не добавляют, а ставят bardziej впереди.",
+        "en": "Zmęczony stays as it is, with bardziej before it."
+      },
+      "mistakes": {
+        "bardzo": {
+          "ru": "Bardzo значит «очень», это не сравнение.",
+          "en": "Bardzo is “very”, not a comparison."
+        },
+        "więcej": {
+          "ru": "Więcej говорят о количестве: więcej kawy.",
+          "en": "Więcej is about quantity: więcej kawy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-011",
+      "kind": "order",
+      "accepted": [
+        "Szukam większego mieszkania.",
+        "Większego mieszkania szukam."
+      ],
+      "extra": [
+        "większe"
+      ],
+      "translation": {
+        "ru": "Я ищу квартиру побольше.",
+        "en": "I am looking for a bigger flat."
+      },
+      "reason": {
+        "ru": "Większy меняется вместе с mieszkanie: większego mieszkania.",
+        "en": "Większy changes together with mieszkanie."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-012",
+      "kind": "order",
+      "accepted": [
+        "Moja siostra jest młodsza ode mnie.",
+        "Młodsza ode mnie jest moja siostra."
+      ],
+      "extra": [
+        "od"
+      ],
+      "translation": {
+        "ru": "Моя сестра младше меня.",
+        "en": "My sister is younger than me."
+      },
+      "reason": {
+        "ru": "Перед mnie говорят ode, чтобы было легче произнести.",
+        "en": "Before mnie you say ode, because it is easier to pronounce."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-013",
+      "kind": "correct",
+      "accepted": [
+        "Ten telefon jest lepszy niż mój."
+      ],
+      "wrong": "Ten telefon jest lepiej niż mój.",
+      "translation": {
+        "ru": "Этот телефон лучше, чем мой.",
+        "en": "This phone is better than mine."
+      },
+      "reason": {
+        "ru": "Телефон какой? Lepszy. Lepiej отвечает на вопрос «как?».",
+        "en": "You describe the phone, so you need lepszy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cmp-014",
+      "kind": "translate",
+      "accepted": [
+        "Ten dom jest większy niż mój.",
+        "Ten dom jest większy od mojego."
+      ],
+      "hint": "ten, dom, duży, mój",
+      "translation": {
+        "ru": "Этот дом больше, чем мой.",
+        "en": "This house is bigger than mine."
+      },
+      "reason": {
+        "ru": "Duży, większy. Потом niż mój или od mojego.",
+        "en": "Duży, większy. Then niż mój or od mojego."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

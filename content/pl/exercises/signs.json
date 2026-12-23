@@ -1,0 +1,397 @@
+{
+  "skill": "pl.words.signs",
+  "sources": [
+    "https://en.wiktionary.org/wiki/wejście",
+    "https://en.wiktionary.org/wiki/wyjście",
+    "https://en.wiktionary.org/wiki/otwarty",
+    "https://en.wiktionary.org/wiki/zamknięty",
+    "https://en.wiktionary.org/wiki/pchać",
+    "https://en.wiktionary.org/wiki/ciągnąć",
+    "https://en.wiktionary.org/wiki/kasa",
+    "https://en.wiktionary.org/wiki/przystanek",
+    "https://en.wiktionary.org/wiki/peron",
+    "https://en.wiktionary.org/wiki/uwaga"
+  ],
+  "exercises": [
+    {
+      "id": "pl-sgn-001",
+      "kind": "word",
+      "before": "Gdzie jest ",
+      "after": "?",
+      "options": [
+        "wejście",
+        "przystanek",
+        "wyjście"
+      ],
+      "accepted": [
+        "wyjście"
+      ],
+      "translation": {
+        "ru": "Где выход?",
+        "en": "Where is the exit?"
+      },
+      "reason": {
+        "ru": "wy- это наружу, как русское «вы-».",
+        "en": "wy- means out."
+      },
+      "mistakes": {
+        "wejście": {
+          "ru": "Wejście это вход: we- внутрь.",
+          "en": "Wejście is the way in."
+        },
+        "przystanek": {
+          "ru": "Przystanek это остановка.",
+          "en": "Przystanek is a stop."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-002",
+      "kind": "word",
+      "before": "",
+      "after": " jest tutaj.",
+      "options": [
+        "Wyjście",
+        "Wejście",
+        "Kasa"
+      ],
+      "accepted": [
+        "Wejście"
+      ],
+      "translation": {
+        "ru": "Вход здесь.",
+        "en": "The entrance is here."
+      },
+      "reason": {
+        "ru": "we- это внутрь.",
+        "en": "we- means in."
+      },
+      "mistakes": {
+        "Wyjście": {
+          "ru": "Wyjście это выход: wy- наружу.",
+          "en": "Wyjście is the way out."
+        },
+        "Kasa": {
+          "ru": "Kasa это касса.",
+          "en": "Kasa is a checkout."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-003",
+      "kind": "word",
+      "before": "Dzisiaj ",
+      "after": ".",
+      "options": [
+        "zamknięte",
+        "otwarte",
+        "wolne"
+      ],
+      "accepted": [
+        "zamknięte"
+      ],
+      "translation": {
+        "ru": "Сегодня закрыто.",
+        "en": "Closed today."
+      },
+      "reason": {
+        "ru": "Если видишь на двери zamknięte, приходи позже.",
+        "en": "If you see zamknięte on a door, come back later."
+      },
+      "mistakes": {
+        "otwarte": {
+          "ru": "Otwarte значит «открыто».",
+          "en": "Otwarte is “open”."
+        },
+        "wolne": {
+          "ru": "Wolne значит «свободно».",
+          "en": "Wolne is “free, not taken”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-004",
+      "kind": "word",
+      "before": "Muzeum jest ",
+      "after": ".",
+      "options": [
+        "zamknięte",
+        "drogie",
+        "otwarte"
+      ],
+      "accepted": [
+        "otwarte"
+      ],
+      "translation": {
+        "ru": "Музей открыт.",
+        "en": "The museum is open."
+      },
+      "reason": {
+        "ru": "Otwarte значит «открыто».",
+        "en": "Otwarte means “open”."
+      },
+      "mistakes": {
+        "zamknięte": {
+          "ru": "Zamknięte значит «закрыто».",
+          "en": "Zamknięte is “closed”."
+        },
+        "drogie": {
+          "ru": "Drogie значит «дорогое».",
+          "en": "Drogie is “expensive”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-005",
+      "kind": "word",
+      "before": "Trzeba ",
+      "after": ".",
+      "options": [
+        "ciągnąć",
+        "pchać",
+        "czekać"
+      ],
+      "accepted": [
+        "pchać"
+      ],
+      "translation": {
+        "ru": "Нужно толкать. (О двери.)",
+        "en": "You have to push. (A door.)"
+      },
+      "reason": {
+        "ru": "Pchać значит «толкать», дверь идёт от себя.",
+        "en": "Pchać means “push”."
+      },
+      "mistakes": {
+        "ciągnąć": {
+          "ru": "Ciągnąć значит «тянуть».",
+          "en": "Ciągnąć is “pull”."
+        },
+        "czekać": {
+          "ru": "Czekać значит «ждать».",
+          "en": "Czekać is “wait”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-006",
+      "kind": "word",
+      "before": "Trzeba ",
+      "after": ".",
+      "options": [
+        "ciągnąć",
+        "pchać",
+        "czekać"
+      ],
+      "accepted": [
+        "ciągnąć"
+      ],
+      "translation": {
+        "ru": "Нужно тянуть. (О двери.)",
+        "en": "You have to pull. (A door.)"
+      },
+      "reason": {
+        "ru": "Ciągnąć значит «тянуть», дверь идёт на себя.",
+        "en": "Ciągnąć means “pull”."
+      },
+      "mistakes": {
+        "pchać": {
+          "ru": "Pchać значит «толкать».",
+          "en": "Pchać is “push”."
+        },
+        "czekać": {
+          "ru": "Czekać значит «ждать».",
+          "en": "Czekać is “wait”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-007",
+      "kind": "word",
+      "before": "Gdzie jest ",
+      "after": "?",
+      "options": [
+        "toaleta",
+        "apteka",
+        "kasa"
+      ],
+      "accepted": [
+        "kasa"
+      ],
+      "translation": {
+        "ru": "Где касса?",
+        "en": "Where is the ticket office?"
+      },
+      "reason": {
+        "ru": "Kasa это и касса в магазине, и билетная касса.",
+        "en": "Kasa is both a checkout and a ticket office."
+      },
+      "mistakes": {
+        "toaleta": {
+          "ru": "Toaleta это туалет.",
+          "en": "Toaleta is a toilet."
+        },
+        "apteka": {
+          "ru": "Apteka это аптека.",
+          "en": "Apteka is a pharmacy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-008",
+      "kind": "word",
+      "before": "",
+      "after": " drugi.",
+      "options": [
+        "Przystanek",
+        "Peron",
+        "Pociąg"
+      ],
+      "accepted": [
+        "Peron"
+      ],
+      "translation": {
+        "ru": "Вторая платформа.",
+        "en": "Platform two."
+      },
+      "reason": {
+        "ru": "На вокзале поезд приходит на peron.",
+        "en": "At a station trains come to a peron."
+      },
+      "mistakes": {
+        "Przystanek": {
+          "ru": "Przystanek это остановка автобуса или трамвая.",
+          "en": "Przystanek is a bus or tram stop."
+        },
+        "Pociąg": {
+          "ru": "Pociąg это поезд.",
+          "en": "Pociąg is a train."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-009",
+      "kind": "word",
+      "before": "To jest mój ",
+      "after": ".",
+      "options": [
+        "przystanek",
+        "peron",
+        "bilet"
+      ],
+      "accepted": [
+        "przystanek"
+      ],
+      "translation": {
+        "ru": "Это моя остановка.",
+        "en": "This is my stop."
+      },
+      "reason": {
+        "ru": "Автобус и трамвай останавливаются на przystanek.",
+        "en": "Buses and trams stop at a przystanek."
+      },
+      "mistakes": {
+        "peron": {
+          "ru": "Peron это платформа на вокзале.",
+          "en": "Peron is a station platform."
+        },
+        "bilet": {
+          "ru": "Bilet это билет.",
+          "en": "Bilet is a ticket."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-010",
+      "kind": "word",
+      "before": "",
+      "after": ", pies!",
+      "options": [
+        "Dziękuję",
+        "Proszę",
+        "Uwaga"
+      ],
+      "accepted": [
+        "Uwaga"
+      ],
+      "translation": {
+        "ru": "Осторожно, собака!",
+        "en": "Beware of the dog!"
+      },
+      "reason": {
+        "ru": "Uwaga предупреждает. Её же говорят в метро и на вокзале.",
+        "en": "Uwaga is a warning. You also hear it at stations."
+      },
+      "mistakes": {
+        "Dziękuję": {
+          "ru": "Dziękuję значит «спасибо».",
+          "en": "Dziękuję is “thank you”."
+        },
+        "Proszę": {
+          "ru": "Proszę значит «пожалуйста».",
+          "en": "Proszę is “please”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

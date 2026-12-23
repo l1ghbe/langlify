@@ -1,0 +1,490 @@
+{
+  "skill": "pl.sentence.linking",
+  "sources": [
+    "https://elon.io/grammar/polish/conjunctions/subordinating-ze",
+    "https://elon.io/grammar/polish/verbs/conditional/zeby-purpose-and-wishes",
+    "https://elon.io/grammar/polish/conjunctions/cause-result",
+    "https://elon.io/grammar/polish/conjunctions/contrast-condition",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-lnk-001",
+      "kind": "word",
+      "before": "Wiem, ",
+      "after": " masz rację.",
+      "options": [
+        "żeby",
+        "co",
+        "że"
+      ],
+      "accepted": [
+        "że"
+      ],
+      "translation": {
+        "ru": "Я знаю, что ты прав.",
+        "en": "I know that you are right."
+      },
+      "reason": {
+        "ru": "Факт после «знаю, думаю, говорю» вводит że.",
+        "en": "After “know, think, say” a fact starts with że."
+      },
+      "mistakes": {
+        "żeby": {
+          "ru": "Żeby значит «чтобы». Здесь это факт, а не желание.",
+          "en": "Żeby is for a wish. This is a fact."
+        },
+        "co": {
+          "ru": "По-русски «что», но здесь оно соединяет две мысли: że.",
+          "en": "Co is the question “what?”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-002",
+      "kind": "word",
+      "before": "Chcę, ",
+      "after": " mi pomógł.",
+      "options": [
+        "że",
+        "żebyś",
+        "żebym"
+      ],
+      "accepted": [
+        "żebyś"
+      ],
+      "translation": {
+        "ru": "Я хочу, чтобы ты мне помог.",
+        "en": "I want you to help me. (To a man.)"
+      },
+      "reason": {
+        "ru": "«Чтобы ты» одно слово: żebyś.",
+        "en": "“That you” after a wish is one word: żebyś."
+      },
+      "mistakes": {
+        "że": {
+          "ru": "Że говорят о факте, а это желание.",
+          "en": "Że is for a fact, and this is a wish."
+        },
+        "żebym": {
+          "ru": "Żebym значит «чтобы я».",
+          "en": "Żebym is “so that I”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-003",
+      "kind": "word",
+      "before": "Uczę się polskiego, ",
+      "after": " pracować w Polsce.",
+      "options": [
+        "żeby",
+        "że",
+        "bo"
+      ],
+      "accepted": [
+        "żeby"
+      ],
+      "translation": {
+        "ru": "Я учу польский, чтобы работать в Польше.",
+        "en": "I am learning Polish to work in Poland."
+      },
+      "reason": {
+        "ru": "Цель вводит żeby. Человек один, поэтому дальше просто pracować.",
+        "en": "A purpose starts with żeby. It is the same person, so pracować follows."
+      },
+      "mistakes": {
+        "że": {
+          "ru": "Że значит «что», а здесь цель.",
+          "en": "Że is “that”, and this is a purpose."
+        },
+        "bo": {
+          "ru": "Bo значит «потому что», и после него нужен другой глагол: bo pracuję.",
+          "en": "Bo is “because”, and it needs a different verb: bo pracuję."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-004",
+      "kind": "word",
+      "before": "Zostaję w domu, ",
+      "after": " jestem chora.",
+      "options": [
+        "więc",
+        "żeby",
+        "bo"
+      ],
+      "accepted": [
+        "bo"
+      ],
+      "translation": {
+        "ru": "Я остаюсь дома, потому что болею.",
+        "en": "I am staying at home because I am ill."
+      },
+      "reason": {
+        "ru": "Bo самое частое «потому что» в разговоре.",
+        "en": "Bo is the everyday “because”."
+      },
+      "mistakes": {
+        "więc": {
+          "ru": "Więc значит «поэтому»: сначала причина, потом więc.",
+          "en": "Więc is “so”: the reason comes before it."
+        },
+        "żeby": {
+          "ru": "Żeby говорят о цели.",
+          "en": "Żeby is for a purpose."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-005",
+      "kind": "word",
+      "before": "",
+      "after": " jestem chora, zostaję w domu.",
+      "options": [
+        "Bo",
+        "Ponieważ",
+        "Dlatego"
+      ],
+      "accepted": [
+        "Ponieważ"
+      ],
+      "translation": {
+        "ru": "Так как я болею, я остаюсь дома.",
+        "en": "As I am ill, I am staying at home."
+      },
+      "reason": {
+        "ru": "В начале фразы причину вводит ponieważ.",
+        "en": "At the start of a sentence a reason needs ponieważ."
+      },
+      "mistakes": {
+        "Bo": {
+          "ru": "С bo фразу не начинают.",
+          "en": "You cannot start a sentence with bo."
+        },
+        "Dlatego": {
+          "ru": "Dlatego значит «поэтому», оно вводит следствие.",
+          "en": "Dlatego is “that is why”: it starts the result."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-006",
+      "kind": "word",
+      "before": "",
+      "after": " będzie padać, zostaniemy w domu.",
+      "options": [
+        "Jeśli",
+        "Gdyby",
+        "Chociaż"
+      ],
+      "accepted": [
+        "Jeśli"
+      ],
+      "translation": {
+        "ru": "Если будет дождь, мы останемся дома.",
+        "en": "If it rains, we will stay at home."
+      },
+      "reason": {
+        "ru": "Дождь правда может пойти, поэтому jeśli.",
+        "en": "It really can rain, so jeśli."
+      },
+      "mistakes": {
+        "Gdyby": {
+          "ru": "Gdyby значит «если бы», о том, чего нет.",
+          "en": "Gdyby is for something that is not so."
+        },
+        "Chociaż": {
+          "ru": "Chociaż значит «хотя».",
+          "en": "Chociaż is “although”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-007",
+      "kind": "word",
+      "before": "",
+      "after": " miałem czas, poszedłbym z tobą.",
+      "options": [
+        "Jeśli",
+        "Kiedy",
+        "Gdybym"
+      ],
+      "accepted": [
+        "Gdybym"
+      ],
+      "translation": {
+        "ru": "Если бы у меня было время, я бы пошёл с тобой. (Говорит мужчина.)",
+        "en": "If I had time, I would go with you. (A man says this.)"
+      },
+      "reason": {
+        "ru": "«Если бы я» одно слово: gdybym.",
+        "en": "“If I had” starts with one word: gdybym."
+      },
+      "mistakes": {
+        "Jeśli": {
+          "ru": "Jeśli говорят о том, что может случиться. Здесь времени нет.",
+          "en": "Jeśli is for what can happen. Here there is no time."
+        },
+        "Kiedy": {
+          "ru": "Kiedy значит «когда».",
+          "en": "Kiedy is “when”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-008",
+      "kind": "word",
+      "before": "",
+      "after": " padał deszcz, poszliśmy na spacer.",
+      "options": [
+        "Ponieważ",
+        "Chociaż",
+        "Żeby"
+      ],
+      "accepted": [
+        "Chociaż"
+      ],
+      "translation": {
+        "ru": "Хотя шёл дождь, мы пошли гулять.",
+        "en": "Although it was raining, we went for a walk."
+      },
+      "reason": {
+        "ru": "Дождь мешал, но не помешал: chociaż.",
+        "en": "The rain was an obstacle, but it did not stop us: chociaż."
+      },
+      "mistakes": {
+        "Ponieważ": {
+          "ru": "Из-за дождя не идут гулять: ponieważ это причина.",
+          "en": "Ponieważ gives a reason, and rain is not a reason to walk."
+        },
+        "Żeby": {
+          "ru": "Żeby говорят о цели.",
+          "en": "Żeby is for a purpose."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-009",
+      "kind": "word",
+      "before": "Byłem zmęczony, ",
+      "after": " poszedłem spać.",
+      "options": [
+        "więc",
+        "bo",
+        "że"
+      ],
+      "accepted": [
+        "więc"
+      ],
+      "translation": {
+        "ru": "Я устал, поэтому пошёл спать. (Говорит мужчина.)",
+        "en": "I was tired, so I went to bed. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Сначала причина, потом więc и следствие.",
+        "en": "First the reason, then więc and the result."
+      },
+      "mistakes": {
+        "bo": {
+          "ru": "Bo ввело бы причину, а «пошёл спать» это следствие.",
+          "en": "Bo starts a reason, but going to bed is the result."
+        },
+        "że": {
+          "ru": "Że значит «что».",
+          "en": "Że is “that”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-010",
+      "kind": "word",
+      "before": "Zadzwoń, ",
+      "after": " wrócisz do domu.",
+      "options": [
+        "że",
+        "bo",
+        "kiedy"
+      ],
+      "accepted": [
+        "kiedy"
+      ],
+      "translation": {
+        "ru": "Позвони, когда вернёшься домой.",
+        "en": "Call me when you get home."
+      },
+      "reason": {
+        "ru": "О времени говорят kiedy.",
+        "en": "For time you say kiedy."
+      },
+      "mistakes": {
+        "że": {
+          "ru": "Że значит «что».",
+          "en": "Że is “that”."
+        },
+        "bo": {
+          "ru": "Bo значит «потому что».",
+          "en": "Bo is “because”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-011",
+      "kind": "order",
+      "accepted": [
+        "Myślę, że masz rację."
+      ],
+      "extra": [
+        "żeby"
+      ],
+      "translation": {
+        "ru": "Я думаю, что ты прав.",
+        "en": "I think that you are right."
+      },
+      "reason": {
+        "ru": "Это мнение, а не желание, поэтому że.",
+        "en": "It is an opinion, not a wish, so że."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-012",
+      "kind": "order",
+      "accepted": [
+        "Chcę, żebyś zadzwoniła jutro.",
+        "Chcę, żebyś jutro zadzwoniła.",
+        "Jutro chcę, żebyś zadzwoniła."
+      ],
+      "extra": [
+        "że"
+      ],
+      "translation": {
+        "ru": "Я хочу, чтобы ты позвонила завтра.",
+        "en": "I want you to call tomorrow. (To a woman.)"
+      },
+      "reason": {
+        "ru": "Желание о другом человеке: żebyś и форма прошлого.",
+        "en": "A wish about another person: żebyś and the past form."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-013",
+      "kind": "correct",
+      "accepted": [
+        "Proszę, żeby pan poczekał."
+      ],
+      "wrong": "Proszę, że pan poczekał.",
+      "translation": {
+        "ru": "Я прошу, чтобы вы подождали.",
+        "en": "I am asking you to wait. (To a man.)"
+      },
+      "reason": {
+        "ru": "Просьба, как и желание, требует żeby.",
+        "en": "A request, like a wish, needs żeby."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnk-014",
+      "kind": "translate",
+      "accepted": [
+        "Myślę, że to dobry pomysł.",
+        "Myślę, że to jest dobry pomysł.",
+        "Uważam, że to dobry pomysł.",
+        "Uważam, że to jest dobry pomysł.",
+        "Ja myślę, że to dobry pomysł."
+      ],
+      "hint": "myśleć, to, dobry, pomysł",
+      "translation": {
+        "ru": "Я думаю, что это хорошая идея.",
+        "en": "I think that this is a good idea."
+      },
+      "reason": {
+        "ru": "Мнение вводит że, и его нельзя пропустить.",
+        "en": "An opinion starts with że, and you cannot leave it out."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

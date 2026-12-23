@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.travel",
+  "sources": [
+    "https://en.wiktionary.org/wiki/bilet",
+    "https://en.wiktionary.org/wiki/pociąg",
+    "https://en.wiktionary.org/wiki/przesiadka",
+    "https://en.wiktionary.org/wiki/opóźnienie",
+    "https://en.wiktionary.org/wiki/lotnisko",
+    "https://en.wiktionary.org/wiki/bagaż",
+    "https://en.wiktionary.org/wiki/walizka",
+    "https://en.wiktionary.org/wiki/paszport",
+    "https://en.wiktionary.org/wiki/granica",
+    "https://en.wiktionary.org/wiki/rezerwacja",
+    "https://en.wiktionary.org/wiki/nocleg",
+    "https://en.wiktionary.org/wiki/wycieczka"
+  ],
+  "exercises": [
+    {
+      "id": "pl-trv-001",
+      "kind": "word",
+      "before": "Poproszę ",
+      "after": " do Gdańska.",
+      "options": [
+        "bagaż",
+        "paszport",
+        "bilet"
+      ],
+      "accepted": [
+        "bilet"
+      ],
+      "translation": {
+        "ru": "Билет до Гданьска, пожалуйста.",
+        "en": "A ticket to Gdańsk, please."
+      },
+      "reason": {
+        "ru": "Билет до города это bilet do.",
+        "en": "A ticket to a city is bilet do."
+      },
+      "mistakes": {
+        "bagaż": {
+          "ru": "Bagaż это багаж.",
+          "en": "Bagaż is about: luggage."
+        },
+        "paszport": {
+          "ru": "Paszport это паспорт.",
+          "en": "Paszport is about: passport."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-002",
+      "kind": "word",
+      "before": "Pociąg ma godzinne ",
+      "after": ".",
+      "options": [
+        "lotnisko",
+        "opóźnienie",
+        "śniadanie"
+      ],
+      "accepted": [
+        "opóźnienie"
+      ],
+      "translation": {
+        "ru": "Поезд опаздывает на час.",
+        "en": "The train is an hour late."
+      },
+      "reason": {
+        "ru": "Поезд «имеет опоздание»: ma opóźnienie.",
+        "en": "A late train “has a delay”: ma opóźnienie."
+      },
+      "mistakes": {
+        "lotnisko": {
+          "ru": "Lotnisko это аэропорт.",
+          "en": "Lotnisko is about: airport."
+        },
+        "śniadanie": {
+          "ru": "Śniadanie это завтрак.",
+          "en": "Śniadanie is about: breakfast."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-003",
+      "kind": "word",
+      "before": "Mam ",
+      "after": " w Poznaniu.",
+      "options": [
+        "przesiadkę",
+        "walizkę",
+        "granicę"
+      ],
+      "accepted": [
+        "przesiadkę"
+      ],
+      "translation": {
+        "ru": "У меня пересадка в Познани.",
+        "en": "I change trains in Poznań."
+      },
+      "reason": {
+        "ru": "Przesiadka это пересадка, слова похожи.",
+        "en": "Przesiadka is when you change to another train."
+      },
+      "mistakes": {
+        "walizkę": {
+          "ru": "Walizkę это чемодан.",
+          "en": "Walizkę is about: suitcase."
+        },
+        "granicę": {
+          "ru": "Granicę это граница.",
+          "en": "Granicę is about: border."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-004",
+      "kind": "word",
+      "before": "Mam ",
+      "after": " na dwie noce.",
+      "options": [
+        "walizkę",
+        "granicę",
+        "rezerwację"
+      ],
+      "accepted": [
+        "rezerwację"
+      ],
+      "translation": {
+        "ru": "У меня бронь на две ночи.",
+        "en": "I have a booking for two nights."
+      },
+      "reason": {
+        "ru": "Так говорят на входе в отель.",
+        "en": "This is what you say when you arrive at a hotel."
+      },
+      "mistakes": {
+        "walizkę": {
+          "ru": "Walizkę это чемодан.",
+          "en": "Walizkę is about: suitcase."
+        },
+        "granicę": {
+          "ru": "Granicę это граница.",
+          "en": "Granicę is about: border."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-005",
+      "kind": "word",
+      "before": "Za dwie godziny musimy być na ",
+      "after": ".",
+      "options": [
+        "opóźnieniu",
+        "lotnisku",
+        "śniadaniu"
+      ],
+      "accepted": [
+        "lotnisku"
+      ],
+      "translation": {
+        "ru": "Через два часа нам нужно быть в аэропорту.",
+        "en": "We have to be at the airport in two hours."
+      },
+      "reason": {
+        "ru": "По-русски «в аэропорту», по-польски na lotnisku.",
+        "en": "At the airport is na lotnisku."
+      },
+      "mistakes": {
+        "opóźnieniu": {
+          "ru": "Opóźnieniu это опоздание.",
+          "en": "Opóźnieniu is about: delay."
+        },
+        "śniadaniu": {
+          "ru": "Śniadaniu это завтрак.",
+          "en": "Śniadaniu is about: breakfast."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-006",
+      "kind": "word",
+      "before": "Moja ",
+      "after": " jest bardzo ciężka.",
+      "options": [
+        "walizka",
+        "granica",
+        "wycieczka"
+      ],
+      "accepted": [
+        "walizka"
+      ],
+      "translation": {
+        "ru": "Мой чемодан очень тяжёлый.",
+        "en": "My suitcase is very heavy."
+      },
+      "reason": {
+        "ru": "Чемодан это walizka.",
+        "en": "A suitcase is walizka."
+      },
+      "mistakes": {
+        "granica": {
+          "ru": "Granica это граница.",
+          "en": "Granica is about: border."
+        },
+        "wycieczka": {
+          "ru": "Wycieczka это экскурсия, поездка.",
+          "en": "Wycieczka is about: trip, tour."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-007",
+      "kind": "word",
+      "before": "Szukamy taniego ",
+      "after": " w górach.",
+      "options": [
+        "pociągu",
+        "paszportu",
+        "noclegu"
+      ],
+      "accepted": [
+        "noclegu"
+      ],
+      "translation": {
+        "ru": "Мы ищем недорогой ночлег в горах.",
+        "en": "We are looking for a cheap place to stay in the mountains."
+      },
+      "reason": {
+        "ru": "Nocleg это место, где ночуют: noc значит «ночь».",
+        "en": "Nocleg has noc, “night”, in it."
+      },
+      "mistakes": {
+        "pociągu": {
+          "ru": "Pociągu это поезд.",
+          "en": "Pociągu is about: train."
+        },
+        "paszportu": {
+          "ru": "Paszportu это паспорт.",
+          "en": "Paszportu is about: passport."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-008",
+      "kind": "word",
+      "before": "Proszę pokazać ",
+      "after": " na granicy.",
+      "options": [
+        "nocleg",
+        "paszport",
+        "pociąg"
+      ],
+      "accepted": [
+        "paszport"
+      ],
+      "translation": {
+        "ru": "Покажите паспорт на границе.",
+        "en": "Show your passport at the border."
+      },
+      "reason": {
+        "ru": "На границе показывают paszport.",
+        "en": "At a border you show your paszport."
+      },
+      "mistakes": {
+        "nocleg": {
+          "ru": "Nocleg это ночлег.",
+          "en": "Nocleg is about: place to stay for the night."
+        },
+        "pociąg": {
+          "ru": "Pociąg это поезд.",
+          "en": "Pociąg is about: train."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-009",
+      "kind": "word",
+      "before": "W sobotę jedziemy na ",
+      "after": " do Krakowa.",
+      "options": [
+        "wycieczkę",
+        "walizkę",
+        "przesiadkę"
+      ],
+      "accepted": [
+        "wycieczkę"
+      ],
+      "translation": {
+        "ru": "В субботу мы едем на экскурсию в Краков.",
+        "en": "We are going on a trip to Kraków on Saturday."
+      },
+      "reason": {
+        "ru": "Короткая поездка ради отдыха это wycieczka.",
+        "en": "A short trip for fun is wycieczka."
+      },
+      "mistakes": {
+        "walizkę": {
+          "ru": "Walizkę это чемодан.",
+          "en": "Walizkę is about: suitcase."
+        },
+        "przesiadkę": {
+          "ru": "Przesiadkę это пересадка.",
+          "en": "Przesiadkę is about: change of trains."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-010",
+      "kind": "word",
+      "before": "",
+      "after": " odjeżdża za pięć minut.",
+      "options": [
+        "Bagaż",
+        "Nocleg",
+        "Pociąg"
+      ],
+      "accepted": [
+        "Pociąg"
+      ],
+      "translation": {
+        "ru": "Поезд отходит через пять минут.",
+        "en": "The train leaves in five minutes."
+      },
+      "reason": {
+        "ru": "Поезд тянет вагоны: ciągnąć это «тянуть».",
+        "en": "A train pulls its cars, and ciągnąć is “to pull”."
+      },
+      "mistakes": {
+        "Bagaż": {
+          "ru": "Bagaż это багаж.",
+          "en": "Bagaż is about: luggage."
+        },
+        "Nocleg": {
+          "ru": "Nocleg это ночлег.",
+          "en": "Nocleg is about: place to stay for the night."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
