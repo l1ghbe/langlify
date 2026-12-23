@@ -160,9 +160,10 @@ are not shown.
 | A1 stories | 3 |
 | Case topics | 7: nominative, genitive, dative, accusative, instrumental, locative, vocative |
 | Verb topics | 6: present, past and future tense, verb aspect, the imperative, the conditional. Aspect has a second part, how to form a pair |
-| Word topics | 4: drinks, food, colours, family; about 12 words in each part |
-| Rule pages | 1 per case or verb topic, 11 in total |
-| Word lists | 1 per word topic, 4 in total |
+| Sentence topics (B1) | 5: adjectives, comparing, pronouns, linking words, `który` |
+| Word topics | 8: drinks, food, colours, family; for B1 home, work, health, travel; about 12 words in each part |
+| Rule pages | 1 per grammar topic |
+| Word lists | 1 per word topic |
 | Exercises | 10 choices per topic, and 4 whole sentences in every grammar topic |
 | First steps (A0) | 1: letters, sounds, greetings |
 | Listening texts | 3 |
@@ -542,7 +543,7 @@ The MVP is done when Ivan can:
 | Voice | Recordings by real people, spoken answers | An exercise `kind` can be added |
 | Google Cloud | Public release | The app already runs in containers |
 | Second target language | German A1: its own sections, rules, words and [keys](#keys-to-a-language) | A language is a content folder, and a test proves it |
-| More word topics | Numbers, clothes, home, city, travel, work | A topic is data, not code |
+| More word topics | The themes of the B1 list that are still open: daily life, free time, education, shopping, services, the city, nature, holidays, society, culture | A topic is data, not code |
 | More base languages | Ukrainian, Belarusian and others | Reasons are stored per language |
 
 Accounts must be finished before the app is available to anyone else.
@@ -640,5 +641,7 @@ Two steps, each with its own pull requests:
    section, with its own traps: French counts 97 as 4 × 20 + 17. Done for Polish.
 10. Phone, desktop and motion polish, full run-through, fixes.
 11. Accounts with email and password. Done. Google comes later.
+12. B1 grammar beyond cases and verbs, in its own section "Sentences", and the first four B1 themes.
+    Done. Then the other themes, one pull request for two or three of them.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.

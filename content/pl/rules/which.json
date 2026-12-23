@@ -1,0 +1,239 @@
+{
+  "skill": "pl.sentence.which",
+  "name": "który",
+  "title": {
+    "ru": "Который, которую, с которым",
+    "en": "Who, which, that"
+  },
+  "idea": {
+    "text": {
+      "ru": "Работает как русское «который»: смотри, о ком речь, и какую роль он играет во второй части.",
+      "en": "One word for who, which and that. It looks back at the thing you mean, and its end shows its role in the second part."
+    },
+    "example": {
+      "text": "To książka, któr[ą] czytam.",
+      "translation": {
+        "ru": "Это книга, которую я читаю.",
+        "en": "This is the book that I am reading."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Уточнить, о каком человеке речь.",
+        "en": "To say which person you mean."
+      },
+      "example": {
+        "text": "Mam kolegę, któr[y] mówi po polsku.",
+        "translation": {
+          "ru": "У меня есть друг, который говорит по-польски.",
+          "en": "I have a friend who speaks Polish."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Уточнить, о какой вещи речь.",
+        "en": "To say which thing you mean."
+      },
+      "example": {
+        "text": "Kawa, któr[ą] piję, jest zimna.",
+        "translation": {
+          "ru": "Кофе, который я пью, холодный.",
+          "en": "The coffee that I am drinking is cold."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Рассказать о месте.",
+        "en": "To talk about a place."
+      },
+      "example": {
+        "text": "To dom, w któr[ym] mieszkam.",
+        "translation": {
+          "ru": "Это дом, в котором я живу.",
+          "en": "This is the house that I live in."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Рассказать о многих людях.",
+        "en": "To talk about several people."
+      },
+      "example": {
+        "text": "Ludzie, którz[y] tu pracują, są mili.",
+        "translation": {
+          "ru": "Люди, которые тут работают, приятные.",
+          "en": "The people who work here are nice."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Он",
+        "en": "A “he” word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "который",
+            "en": "who"
+          },
+          "form": "któr[y]"
+        },
+        {
+          "who": {
+            "ru": "которого (люди)",
+            "en": "whom (people)"
+          },
+          "form": "któr[ego]"
+        },
+        {
+          "who": {
+            "ru": "который (вижу предмет)",
+            "en": "which (seeing a thing)"
+          },
+          "form": "któr[y]"
+        },
+        {
+          "who": {
+            "ru": "которому",
+            "en": "to whom"
+          },
+          "form": "któr[emu]"
+        },
+        {
+          "who": {
+            "ru": "с которым, в котором",
+            "en": "with whom, in which"
+          },
+          "form": "z któr[ym], w któr[ym]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Она",
+        "en": "A “she” word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "которая",
+            "en": "who"
+          },
+          "form": "któr[a]"
+        },
+        {
+          "who": {
+            "ru": "которую",
+            "en": "whom, which"
+          },
+          "form": "któr[ą]"
+        },
+        {
+          "who": {
+            "ru": "нет которой, в которой",
+            "en": "of which, in which"
+          },
+          "form": "któr[ej]"
+        },
+        {
+          "who": {
+            "ru": "с которой",
+            "en": "with whom"
+          },
+          "form": "z któr[ą]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Они",
+        "en": "Many"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "которые (есть мужчина)",
+            "en": "who (with a man)"
+          },
+          "form": "któr[zy]"
+        },
+        {
+          "who": {
+            "ru": "которые (остальные)",
+            "en": "who, which (all the rest)"
+          },
+          "form": "któr[e]"
+        },
+        {
+          "who": {
+            "ru": "которых",
+            "en": "whom, of which"
+          },
+          "form": "któr[ych]"
+        },
+        {
+          "who": {
+            "ru": "которым",
+            "en": "to whom"
+          },
+          "form": "któr[ym]"
+        },
+        {
+          "who": {
+            "ru": "с которыми",
+            "en": "with whom"
+          },
+          "form": "z któr[ymi]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Предлог стоит перед который, как и по-русски.",
+        "en": "A preposition goes before który. It cannot stay at the end."
+      },
+      "example": {
+        "text": "To kolega, z któr[ym] pracuję.",
+        "translation": {
+          "ru": "Это коллега, с которым я работаю.",
+          "en": "This is the colleague I work with."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Это слово нельзя пропустить, а перед ним всегда запятая.",
+        "en": "You can never leave this word out, and there is always a comma before it."
+      },
+      "example": {
+        "text": "Film, któr[y] oglądamy, jest długi.",
+        "translation": {
+          "ru": "Фильм, который мы смотрим, длинный.",
+          "en": "The film we are watching is long."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/pronouns/relative/ktory",
+    "https://elon.io/grammar/polish/syntax/relative-clauses",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

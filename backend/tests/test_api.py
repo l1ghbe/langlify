@@ -5,6 +5,8 @@ from fastapi.testclient import TestClient
 from sqlalchemy import Connection
 from sqlalchemy.orm import Session
 
+from app.config import get_settings
+from app.content import read_content
 from app.services.reports import list_reports
 from tests.conftest import Clock
 
@@ -116,7 +118,10 @@ def test_rule_page_follows_the_language(client: TestClient) -> None:
 
 def test_home_shows_all_sections_and_progress(client: TestClient, clock: Clock) -> None:
     home = client.get("/api/home").json()
-    assert [len(section["topics"]) for section in home["sections"]] == [7, 6, 5, 4]
+    [course] = read_content(get_settings().content_dir).courses
+    assert [(section["code"], len(section["topics"])) for section in home["sections"]] == [
+        (section.code, len(section.topics)) for section in course.sections
+    ]
     parts = {
         part["code"]: {**part, "name": topic["name"]}
         for section in home["sections"]

@@ -68,7 +68,7 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
   correct answer. Example of a trap: "Lubię muzyka" is correct Polish ("I like the musician").
 - `check_forms` handles nouns, adjectives and verbs. A new case is one line in `CASE_TAGS`. A verb
   exercise needs `form`, for example `past:sg:f:1`; the names are described in `verb_forms`.
-- Topics of `pl.numbers` have `tables` on the rule page: any rows, for example the hours. Their
+- Topics of `pl.numbers` and `pl.sentences` have `tables` on the rule page: any rows, for example the hours. Their
   exercises set `form` when the case matters: `sg:loc:f`. The rest is only checked for existing words.
 - In rule pages the ending is in brackets: `Piję kaw[ę].` An example of another case sets `case`.
 - `human_reviewed` stays `false` until a fluent speaker has read the item.

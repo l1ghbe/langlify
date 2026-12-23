@@ -13,7 +13,7 @@ export function WordList({ list }: { list: WordListData }) {
     <article className="rule">
       <header>
         <h1>
-          <span className="rule-name" lang={language}>
+          <span className="rule-name" lang={language} data-long={/\S{11}/.test(list.name)}>
             {list.name}
           </span>{" "}
           <span className="rule-title">{list.title}</span>

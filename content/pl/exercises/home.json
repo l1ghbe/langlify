@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.home",
+  "sources": [
+    "https://en.wiktionary.org/wiki/mieszkanie",
+    "https://en.wiktionary.org/wiki/pokój",
+    "https://en.wiktionary.org/wiki/kuchnia",
+    "https://en.wiktionary.org/wiki/łazienka",
+    "https://en.wiktionary.org/wiki/piętro",
+    "https://en.wiktionary.org/wiki/winda",
+    "https://en.wiktionary.org/wiki/klucz",
+    "https://en.wiktionary.org/wiki/meble",
+    "https://en.wiktionary.org/wiki/czynsz",
+    "https://en.wiktionary.org/wiki/właściciel",
+    "https://en.wiktionary.org/wiki/sąsiad",
+    "https://en.wiktionary.org/wiki/remont"
+  ],
+  "exercises": [
+    {
+      "id": "pl-hom-001",
+      "kind": "word",
+      "before": "Wynajmuję ",
+      "after": " w centrum.",
+      "options": [
+        "piętro",
+        "krzesło",
+        "mieszkanie"
+      ],
+      "accepted": [
+        "mieszkanie"
+      ],
+      "translation": {
+        "ru": "Я снимаю квартиру в центре.",
+        "en": "I rent a flat in the centre."
+      },
+      "reason": {
+        "ru": "Mieszkać это «жить», поэтому mieszkanie.",
+        "en": "Mieszkać is “to live”, and a flat is mieszkanie."
+      },
+      "mistakes": {
+        "piętro": {
+          "ru": "Piętro это этаж.",
+          "en": "Piętro is about: floor."
+        },
+        "krzesło": {
+          "ru": "Krzesło это стул.",
+          "en": "Krzesło is about: chair."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-002",
+      "kind": "word",
+      "before": "Mieszkam na trzecim ",
+      "after": ".",
+      "options": [
+        "mieszkaniu",
+        "piętrze",
+        "krześle"
+      ],
+      "accepted": [
+        "piętrze"
+      ],
+      "translation": {
+        "ru": "Я живу на четвёртом этаже. (Считаем по-русски.)",
+        "en": "I live on the third floor. (As in Britain.)"
+      },
+      "reason": {
+        "ru": "Счёт начинается после первого этажа, он называется parter.",
+        "en": "The ground floor is parter, and counting starts above it."
+      },
+      "mistakes": {
+        "mieszkaniu": {
+          "ru": "Mieszkaniu это квартира.",
+          "en": "Mieszkaniu is about: flat."
+        },
+        "krześle": {
+          "ru": "Krześle это стул.",
+          "en": "Krześle is about: chair."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-003",
+      "kind": "word",
+      "before": "",
+      "after": " nie działa, idziemy po schodach.",
+      "options": [
+        "Winda",
+        "Kuchnia",
+        "Łazienka"
+      ],
+      "accepted": [
+        "Winda"
+      ],
+      "translation": {
+        "ru": "Лифт не работает, идём по лестнице.",
+        "en": "The lift is out of order, we are taking the stairs."
+      },
+      "reason": {
+        "ru": "Лифт это winda.",
+        "en": "A lift is winda."
+      },
+      "mistakes": {
+        "Kuchnia": {
+          "ru": "Kuchnia это кухня.",
+          "en": "Kuchnia is about: kitchen."
+        },
+        "Łazienka": {
+          "ru": "Łazienka это ванная.",
+          "en": "Łazienka is about: bathroom."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-004",
+      "kind": "word",
+      "before": "Płacę ",
+      "after": " na początku miesiąca.",
+      "options": [
+        "klucz",
+        "remont",
+        "czynsz"
+      ],
+      "accepted": [
+        "czynsz"
+      ],
+      "translation": {
+        "ru": "Я плачу за аренду в начале месяца.",
+        "en": "I pay the rent at the beginning of the month."
+      },
+      "reason": {
+        "ru": "Плата за квартиру это czynsz.",
+        "en": "Rent is czynsz."
+      },
+      "mistakes": {
+        "klucz": {
+          "ru": "Klucz это ключ.",
+          "en": "Klucz is about: key."
+        },
+        "remont": {
+          "ru": "Remont это ремонт.",
+          "en": "Remont is about: renovation."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-005",
+      "kind": "word",
+      "before": "Zgubiłem ",
+      "after": " do domu.",
+      "options": [
+        "pokój",
+        "klucz",
+        "czynsz"
+      ],
+      "accepted": [
+        "klucz"
+      ],
+      "translation": {
+        "ru": "Я потерял ключ от дома. (Говорит мужчина.)",
+        "en": "I have lost my house key. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Ключ «к дому»: klucz do domu.",
+        "en": "A key “to” the house: klucz do domu."
+      },
+      "mistakes": {
+        "pokój": {
+          "ru": "Pokój это комната.",
+          "en": "Pokój is about: room."
+        },
+        "czynsz": {
+          "ru": "Czynsz это плата за квартиру.",
+          "en": "Czynsz is about: rent."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-006",
+      "kind": "word",
+      "before": "Gotuję obiad w ",
+      "after": ".",
+      "options": [
+        "kuchni",
+        "windzie",
+        "łazience"
+      ],
+      "accepted": [
+        "kuchni"
+      ],
+      "translation": {
+        "ru": "Я готовлю обед на кухне.",
+        "en": "I am cooking lunch in the kitchen."
+      },
+      "reason": {
+        "ru": "По-русски «на кухне», по-польски w kuchni.",
+        "en": "In the kitchen is w kuchni."
+      },
+      "mistakes": {
+        "windzie": {
+          "ru": "Windzie это лифт.",
+          "en": "Windzie is about: lift."
+        },
+        "łazience": {
+          "ru": "Łazience это ванная.",
+          "en": "Łazience is about: bathroom."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-007",
+      "kind": "word",
+      "before": "Mój ",
+      "after": " głośno słucha muzyki.",
+      "options": [
+        "pokój",
+        "klucz",
+        "sąsiad"
+      ],
+      "accepted": [
+        "sąsiad"
+      ],
+      "translation": {
+        "ru": "Мой сосед громко слушает музыку.",
+        "en": "My neighbour plays loud music."
+      },
+      "reason": {
+        "ru": "Сосед это sąsiad, соседка sąsiadka.",
+        "en": "A man is sąsiad, a woman is sąsiadka."
+      },
+      "mistakes": {
+        "pokój": {
+          "ru": "Pokój это комната.",
+          "en": "Pokój is about: room."
+        },
+        "klucz": {
+          "ru": "Klucz это ключ.",
+          "en": "Klucz is about: key."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-008",
+      "kind": "word",
+      "before": "Kupujemy nowe ",
+      "after": " do pokoju.",
+      "options": [
+        "klucze",
+        "meble",
+        "windy"
+      ],
+      "accepted": [
+        "meble"
+      ],
+      "translation": {
+        "ru": "Мы покупаем новую мебель в комнату.",
+        "en": "We are buying new furniture for the room."
+      },
+      "reason": {
+        "ru": "Мебель это meble, и о ней говорят «новые».",
+        "en": "Furniture is meble, and it is plural: nowe meble."
+      },
+      "mistakes": {
+        "klucze": {
+          "ru": "Klucze это ключ.",
+          "en": "Klucze is about: key."
+        },
+        "windy": {
+          "ru": "Windy это лифт.",
+          "en": "Windy is about: lift."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-009",
+      "kind": "word",
+      "before": "Umowę podpisuje ",
+      "after": " mieszkania.",
+      "options": [
+        "właściciel",
+        "klucz",
+        "remont"
+      ],
+      "accepted": [
+        "właściciel"
+      ],
+      "translation": {
+        "ru": "Договор подписывает хозяин квартиры.",
+        "en": "The owner of the flat signs the contract."
+      },
+      "reason": {
+        "ru": "Хозяин квартиры это właściciel.",
+        "en": "The owner of a flat is its właściciel."
+      },
+      "mistakes": {
+        "klucz": {
+          "ru": "Klucz это ключ.",
+          "en": "Klucz is about: key."
+        },
+        "remont": {
+          "ru": "Remont это ремонт.",
+          "en": "Remont is about: renovation."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-010",
+      "kind": "word",
+      "before": "Myję ręce w ",
+      "after": ".",
+      "options": [
+        "windzie",
+        "szafie",
+        "łazience"
+      ],
+      "accepted": [
+        "łazience"
+      ],
+      "translation": {
+        "ru": "Я мою руки в ванной.",
+        "en": "I wash my hands in the bathroom."
+      },
+      "reason": {
+        "ru": "Ванная комната это łazienka.",
+        "en": "A bathroom is łazienka."
+      },
+      "mistakes": {
+        "windzie": {
+          "ru": "Windzie это лифт.",
+          "en": "Windzie is about: lift."
+        },
+        "szafie": {
+          "ru": "Szafie это шкаф.",
+          "en": "Szafie is about: wardrobe."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "skill": "pl.sentence.linking",
+  "name": "spójniki",
+  "title": {
+    "ru": "Что, чтобы, потому что",
+    "en": "That, so that, because"
+  },
+  "idea": {
+    "text": {
+      "ru": "Эти слова соединяют две мысли. Самые нужные: że это «что», żeby это «чтобы».",
+      "en": "These words join two thoughts. The most useful ones: że is “that”, żeby is “so that”."
+    },
+    "example": {
+      "text": "Wiem, [że] masz rację.",
+      "translation": {
+        "ru": "Я знаю, что ты прав.",
+        "en": "I know that you are right."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Сказать, что ты думаешь или знаешь.",
+        "en": "To say what you think or know."
+      },
+      "example": {
+        "text": "Myślę, [że] to dobry pomysł.",
+        "translation": {
+          "ru": "Я думаю, что это хорошая идея.",
+          "en": "I think that this is a good idea."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказать, чего ты хочешь от другого.",
+        "en": "To say what you want somebody else to do."
+      },
+      "example": {
+        "text": "Chcę, [żebyś] mi pomógł.",
+        "translation": {
+          "ru": "Я хочу, чтобы ты мне помог.",
+          "en": "I want you to help me. (To a man.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказать, зачем.",
+        "en": "To say what for."
+      },
+      "example": {
+        "text": "Uczę się, [żeby] zdać egzamin.",
+        "translation": {
+          "ru": "Я учусь, чтобы сдать экзамен.",
+          "en": "I am studying to pass the exam."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Объяснить причину.",
+        "en": "To give a reason."
+      },
+      "example": {
+        "text": "Zostaję w domu, [bo] pada deszcz.",
+        "translation": {
+          "ru": "Я остаюсь дома, потому что идёт дождь.",
+          "en": "I am staying at home because it is raining."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Поставить условие.",
+        "en": "To set a condition."
+      },
+      "example": {
+        "text": "[Jeśli] będzie ciepło, pójdziemy na spacer.",
+        "translation": {
+          "ru": "Если будет тепло, мы пойдём гулять.",
+          "en": "If it is warm, we will go for a walk."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Чтобы я, чтобы ты",
+        "en": "So that I, so that you"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "чтобы я",
+            "en": "so that I"
+          },
+          "form": "żeby[m] wiedział"
+        },
+        {
+          "who": {
+            "ru": "чтобы ты",
+            "en": "so that you"
+          },
+          "form": "żeby[ś] wiedział"
+        },
+        {
+          "who": {
+            "ru": "чтобы он",
+            "en": "so that he"
+          },
+          "form": "żeby wiedział"
+        },
+        {
+          "who": {
+            "ru": "чтобы мы",
+            "en": "so that we"
+          },
+          "form": "żeby[śmy] wiedzieli"
+        },
+        {
+          "who": {
+            "ru": "чтобы вы",
+            "en": "so that you, several people"
+          },
+          "form": "żeby[ście] wiedzieli"
+        }
+      ],
+      "note": {
+        "ru": "Кто действует, видно по концу żeby. Женщина говорит żebym wiedziała.",
+        "en": "The end of żeby shows who acts. A woman says żebym wiedziała."
+      }
+    },
+    {
+      "title": {
+        "ru": "Причина и следствие",
+        "en": "Reason and result"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "потому что",
+            "en": "because"
+          },
+          "form": "bo",
+          "note": {
+            "ru": "Только в середине фразы.",
+            "en": "Only in the middle of a sentence."
+          }
+        },
+        {
+          "who": {
+            "ru": "потому что, так как",
+            "en": "because, as"
+          },
+          "form": "ponieważ",
+          "note": {
+            "ru": "Можно и в начале.",
+            "en": "It can also come first."
+          }
+        },
+        {
+          "who": {
+            "ru": "поэтому",
+            "en": "that is why"
+          },
+          "form": "dlatego"
+        },
+        {
+          "who": {
+            "ru": "так что, поэтому",
+            "en": "so"
+          },
+          "form": "więc"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Условие, время, помеха",
+        "en": "Condition, time, obstacle"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "если (может случиться)",
+            "en": "if (it can happen)"
+          },
+          "form": "jeśli"
+        },
+        {
+          "who": {
+            "ru": "если бы (этого нет)",
+            "en": "if (it is not so)"
+          },
+          "form": "gdyby"
+        },
+        {
+          "who": {
+            "ru": "когда",
+            "en": "when"
+          },
+          "form": "kiedy"
+        },
+        {
+          "who": {
+            "ru": "хотя",
+            "en": "although"
+          },
+          "form": "chociaż"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "С bo фразу не начинают. В начале ставят ponieważ.",
+        "en": "You cannot start a sentence with bo. Use ponieważ there."
+      },
+      "example": {
+        "text": "[Ponieważ] byłem chory, zostałem w domu.",
+        "translation": {
+          "ru": "Так как я болел, я остался дома.",
+          "en": "As I was ill, I stayed at home. (A man says this.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После żeby глагол как в прошлом, хотя речь о будущем. По-русски так же: «чтобы вы подождали».",
+        "en": "After żeby the verb looks like the past, although you mean the future."
+      },
+      "example": {
+        "text": "Proszę, żeby pani [poczekała].",
+        "translation": {
+          "ru": "Я прошу, чтобы вы подождали.",
+          "en": "I am asking you to wait. (To a woman.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если всё делаешь ты, после żeby стоит обычное «делать».",
+        "en": "If the same person does both things, use the plain “to do” form."
+      },
+      "example": {
+        "text": "Przyszłam, żeby [pomóc].",
+        "translation": {
+          "ru": "Я пришла, чтобы помочь.",
+          "en": "I came to help. (A woman says this.)"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/conjunctions/subordinating-ze",
+    "https://elon.io/grammar/polish/verbs/conditional/zeby-purpose-and-wishes",
+    "https://elon.io/grammar/polish/conjunctions/cause-result",
+    "https://elon.io/grammar/polish/conjunctions/contrast-condition",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
