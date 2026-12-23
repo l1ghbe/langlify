@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.looks",
+  "sources": [
+    "https://en.wiktionary.org/wiki/wysoki",
+    "https://en.wiktionary.org/wiki/niski",
+    "https://en.wiktionary.org/wiki/młody",
+    "https://en.wiktionary.org/wiki/stary",
+    "https://en.wiktionary.org/wiki/szczupły",
+    "https://en.wiktionary.org/wiki/ładny",
+    "https://en.wiktionary.org/wiki/miły",
+    "https://en.wiktionary.org/wiki/wesoły",
+    "https://en.wiktionary.org/wiki/smutny",
+    "https://en.wiktionary.org/wiki/spokojny",
+    "https://en.wiktionary.org/wiki/mądry",
+    "https://en.wiktionary.org/wiki/zmęczony"
+  ],
+  "exercises": [
+    {
+      "id": "pl-lok-001",
+      "kind": "word",
+      "before": "Mój tata jest ",
+      "after": ".",
+      "options": [
+        "niski",
+        "młody",
+        "wysoki"
+      ],
+      "accepted": [
+        "wysoki"
+      ],
+      "translation": {
+        "ru": "Мой папа высокий.",
+        "en": "My dad is tall."
+      },
+      "reason": {
+        "ru": "Wysoki это «высокий».",
+        "en": "Wysoki is tall. For things it is “high”."
+      },
+      "mistakes": {
+        "niski": {
+          "ru": "Niski это невысокий, низкий.",
+          "en": "Niski means: short, low."
+        },
+        "młody": {
+          "ru": "Młody это молодой.",
+          "en": "Młody means: young."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-002",
+      "kind": "word",
+      "before": "Moja siostra jest ",
+      "after": ".",
+      "options": [
+        "smutna",
+        "niska",
+        "szczupła"
+      ],
+      "accepted": [
+        "niska"
+      ],
+      "translation": {
+        "ru": "Моя сестра невысокая.",
+        "en": "My sister is short."
+      },
+      "reason": {
+        "ru": "О росте говорят wysoki и niski.",
+        "en": "For height say wysoki and niski."
+      },
+      "mistakes": {
+        "smutna": {
+          "ru": "Smutna это грустный.",
+          "en": "Smutna means: sad."
+        },
+        "szczupła": {
+          "ru": "Szczupła это стройный, худой.",
+          "en": "Szczupła means: slim."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-003",
+      "kind": "word",
+      "before": "Jestem ",
+      "after": ".",
+      "options": [
+        "zmęczona",
+        "wesoła",
+        "spokojna"
+      ],
+      "accepted": [
+        "zmęczona"
+      ],
+      "translation": {
+        "ru": "Я устала. (Говорит женщина.)",
+        "en": "I am tired. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Zmęczony связано с «мучиться». Женщина говорит zmęczona.",
+        "en": "A man says zmęczony, a woman says zmęczona."
+      },
+      "mistakes": {
+        "wesoła": {
+          "ru": "Wesoła это весёлый.",
+          "en": "Wesoła means: cheerful."
+        },
+        "spokojna": {
+          "ru": "Spokojna это спокойный.",
+          "en": "Spokojna means: calm."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-004",
+      "kind": "word",
+      "before": "Nasz nauczyciel jest bardzo ",
+      "after": ".",
+      "options": [
+        "stary",
+        "smutny",
+        "miły"
+      ],
+      "accepted": [
+        "miły"
+      ],
+      "translation": {
+        "ru": "Наш учитель очень приятный.",
+        "en": "Our teacher is very nice."
+      },
+      "reason": {
+        "ru": "Miły это приятный, любезный.",
+        "en": "Miły is nice and friendly."
+      },
+      "mistakes": {
+        "stary": {
+          "ru": "Stary это старый.",
+          "en": "Stary means: old."
+        },
+        "smutny": {
+          "ru": "Smutny это грустный.",
+          "en": "Smutny means: sad."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-005",
+      "kind": "word",
+      "before": "Dlaczego jesteś ",
+      "after": "?",
+      "options": [
+        "wesoły",
+        "smutny",
+        "mądry"
+      ],
+      "accepted": [
+        "smutny"
+      ],
+      "translation": {
+        "ru": "Почему ты грустный? (Вопрос мужчине.)",
+        "en": "Why are you sad? (To a man.)"
+      },
+      "reason": {
+        "ru": "Smutny это грустный, wesoły это весёлый.",
+        "en": "Smutny is sad, wesoły is cheerful."
+      },
+      "mistakes": {
+        "wesoły": {
+          "ru": "Wesoły это весёлый.",
+          "en": "Wesoły means: cheerful."
+        },
+        "mądry": {
+          "ru": "Mądry это умный.",
+          "en": "Mądry means: wise, clever."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-006",
+      "kind": "word",
+      "before": "To ",
+      "after": " dziewczynka.",
+      "options": [
+        "mądra",
+        "wysoka",
+        "ładna"
+      ],
+      "accepted": [
+        "mądra"
+      ],
+      "translation": {
+        "ru": "Это умная девочка.",
+        "en": "She is a clever girl."
+      },
+      "reason": {
+        "ru": "Mądry похоже на «мудрый».",
+        "en": "Mądry is wise or clever."
+      },
+      "mistakes": {
+        "wysoka": {
+          "ru": "Wysoka это высокий.",
+          "en": "Wysoka means: tall."
+        },
+        "ładna": {
+          "ru": "Ładna это красивый, симпатичный.",
+          "en": "Ładna means: pretty, nice."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-007",
+      "kind": "word",
+      "before": "Mój dziadek jest ",
+      "after": ", ale wesoły.",
+      "options": [
+        "młody",
+        "miły",
+        "stary"
+      ],
+      "accepted": [
+        "stary"
+      ],
+      "translation": {
+        "ru": "Мой дедушка старый, но весёлый.",
+        "en": "My grandpa is old but cheerful."
+      },
+      "reason": {
+        "ru": "Stary это «старый», młody это «молодой».",
+        "en": "Stary is old, młody is young."
+      },
+      "mistakes": {
+        "młody": {
+          "ru": "Młody это молодой.",
+          "en": "Młody means: young."
+        },
+        "miły": {
+          "ru": "Miły это приятный, любезный.",
+          "en": "Miły means: nice, kind."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-008",
+      "kind": "word",
+      "before": "Masz ",
+      "after": " siostrę.",
+      "options": [
+        "zmęczoną",
+        "ładną",
+        "starą"
+      ],
+      "accepted": [
+        "ładną"
+      ],
+      "translation": {
+        "ru": "У тебя красивая сестра.",
+        "en": "You have a pretty sister."
+      },
+      "reason": {
+        "ru": "Ładny говорят о людях, вещах и погоде.",
+        "en": "Ładny works for people, things and weather."
+      },
+      "mistakes": {
+        "zmęczoną": {
+          "ru": "Zmęczoną это уставший.",
+          "en": "Zmęczoną means: tired."
+        },
+        "starą": {
+          "ru": "Starą это старый.",
+          "en": "Starą means: old."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-009",
+      "kind": "word",
+      "before": "",
+      "after": " dziecko śpi.",
+      "options": [
+        "Spokojne",
+        "Wesołe",
+        "Wysokie"
+      ],
+      "accepted": [
+        "Spokojne"
+      ],
+      "translation": {
+        "ru": "Спокойный ребёнок спит.",
+        "en": "The calm child is asleep."
+      },
+      "reason": {
+        "ru": "Spokojny это «спокойный».",
+        "en": "Spokojny is calm."
+      },
+      "mistakes": {
+        "Wesołe": {
+          "ru": "Wesołe это весёлый.",
+          "en": "Wesołe means: cheerful."
+        },
+        "Wysokie": {
+          "ru": "Wysokie это высокий.",
+          "en": "Wysokie means: tall."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-010",
+      "kind": "word",
+      "before": "On jest młody i ",
+      "after": ".",
+      "options": [
+        "niski",
+        "zmęczony",
+        "szczupły"
+      ],
+      "accepted": [
+        "szczupły"
+      ],
+      "translation": {
+        "ru": "Он молодой и стройный.",
+        "en": "He is young and slim."
+      },
+      "reason": {
+        "ru": "Szczupły вежливо: стройный, худощавый.",
+        "en": "Szczupły is a polite word for thin."
+      },
+      "mistakes": {
+        "niski": {
+          "ru": "Niski это невысокий, низкий.",
+          "en": "Niski means: short, low."
+        },
+        "zmęczony": {
+          "ru": "Zmęczony это уставший.",
+          "en": "Zmęczony means: tired."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

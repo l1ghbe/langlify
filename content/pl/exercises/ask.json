@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.ask",
+  "sources": [
+    "https://en.wiktionary.org/wiki/jak",
+    "https://en.wiktionary.org/wiki/kiedy",
+    "https://en.wiktionary.org/wiki/dlaczego",
+    "https://en.wiktionary.org/wiki/ile",
+    "https://en.wiktionary.org/wiki/skąd",
+    "https://en.wiktionary.org/wiki/dokąd",
+    "https://en.wiktionary.org/wiki/czy",
+    "https://en.wiktionary.org/wiki/powtórzyć",
+    "https://en.wiktionary.org/wiki/wolniej",
+    "https://en.wiktionary.org/wiki/głośniej",
+    "https://en.wiktionary.org/wiki/napisać",
+    "https://en.wiktionary.org/wiki/znaczy"
+  ],
+  "exercises": [
+    {
+      "id": "pl-ask-001",
+      "kind": "word",
+      "before": "",
+      "after": " kosztuje ten bilet?",
+      "options": [
+        "Kiedy",
+        "Skąd",
+        "Ile"
+      ],
+      "accepted": [
+        "Ile"
+      ],
+      "translation": {
+        "ru": "Сколько стоит этот билет?",
+        "en": "How much is this ticket?"
+      },
+      "reason": {
+        "ru": "Ile спрашивает о числе и о цене.",
+        "en": "Ile asks about a number or a price."
+      },
+      "mistakes": {
+        "Kiedy": {
+          "ru": "Kiedy это когда.",
+          "en": "Kiedy means: when."
+        },
+        "Skąd": {
+          "ru": "Skąd это откуда.",
+          "en": "Skąd means: where from."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-002",
+      "kind": "word",
+      "before": "",
+      "after": " jesteś?",
+      "options": [
+        "Dokąd",
+        "Skąd",
+        "Kiedy"
+      ],
+      "accepted": [
+        "Skąd"
+      ],
+      "translation": {
+        "ru": "Откуда ты?",
+        "en": "Where are you from?"
+      },
+      "reason": {
+        "ru": "Skąd это «откуда», dokąd это «куда».",
+        "en": "Skąd is “from where”, dokąd is “to where”."
+      },
+      "mistakes": {
+        "Dokąd": {
+          "ru": "Dokąd это куда.",
+          "en": "Dokąd means: where to."
+        },
+        "Kiedy": {
+          "ru": "Kiedy это когда.",
+          "en": "Kiedy means: when."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-003",
+      "kind": "word",
+      "before": "",
+      "after": " jesteś smutny?",
+      "options": [
+        "Dlaczego",
+        "Ile",
+        "Dokąd"
+      ],
+      "accepted": [
+        "Dlaczego"
+      ],
+      "translation": {
+        "ru": "Почему ты грустный? (Вопрос мужчине.)",
+        "en": "Why are you sad? (To a man.)"
+      },
+      "reason": {
+        "ru": "Dlaczego складывается из dla czego, «для чего».",
+        "en": "Dlaczego is dla czego, “for what”."
+      },
+      "mistakes": {
+        "Ile": {
+          "ru": "Ile это сколько.",
+          "en": "Ile means: how much, how many."
+        },
+        "Dokąd": {
+          "ru": "Dokąd это куда.",
+          "en": "Dokąd means: where to."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-004",
+      "kind": "word",
+      "before": "",
+      "after": " zaczyna się film?",
+      "options": [
+        "Jak",
+        "Dlaczego",
+        "Kiedy"
+      ],
+      "accepted": [
+        "Kiedy"
+      ],
+      "translation": {
+        "ru": "Когда начинается фильм?",
+        "en": "When does the film start?"
+      },
+      "reason": {
+        "ru": "Kiedy это «когда».",
+        "en": "Kiedy is “when”."
+      },
+      "mistakes": {
+        "Jak": {
+          "ru": "Jak это как.",
+          "en": "Jak means: how."
+        },
+        "Dlaczego": {
+          "ru": "Dlaczego это почему.",
+          "en": "Dlaczego means: why."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-005",
+      "kind": "word",
+      "before": "Proszę mówić ",
+      "after": ".",
+      "options": [
+        "głośniej",
+        "wolniej",
+        "ciszej"
+      ],
+      "accepted": [
+        "wolniej"
+      ],
+      "translation": {
+        "ru": "Говорите медленнее, пожалуйста.",
+        "en": "Please speak more slowly."
+      },
+      "reason": {
+        "ru": "Wolniej от wolno, «медленно».",
+        "en": "Wolniej comes from wolno, slowly."
+      },
+      "mistakes": {
+        "głośniej": {
+          "ru": "Głośniej это громче.",
+          "en": "Głośniej means: louder."
+        },
+        "ciszej": {
+          "ru": "Ciszej это тише.",
+          "en": "Ciszej means: more quietly."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-006",
+      "kind": "word",
+      "before": "Proszę ",
+      "after": ".",
+      "options": [
+        "powtórzyć",
+        "napisać",
+        "zapłacić"
+      ],
+      "accepted": [
+        "powtórzyć"
+      ],
+      "translation": {
+        "ru": "Повторите, пожалуйста.",
+        "en": "Please repeat."
+      },
+      "reason": {
+        "ru": "Powtórzyć это «повторить».",
+        "en": "Powtórzyć is to repeat."
+      },
+      "mistakes": {
+        "napisać": {
+          "ru": "Napisać это написать.",
+          "en": "Napisać means: to write down."
+        },
+        "zapłacić": {
+          "ru": "Zapłacić это заплатить.",
+          "en": "Zapłacić means: to pay."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-007",
+      "kind": "word",
+      "before": "Co ",
+      "after": " to słowo?",
+      "options": [
+        "robi",
+        "mówi",
+        "znaczy"
+      ],
+      "accepted": [
+        "znaczy"
+      ],
+      "translation": {
+        "ru": "Что значит это слово?",
+        "en": "What does this word mean?"
+      },
+      "reason": {
+        "ru": "Znaczy это «значит».",
+        "en": "Znaczy is “means”."
+      },
+      "mistakes": {
+        "robi": {
+          "ru": "Robi это делает.",
+          "en": "Robi means: does."
+        },
+        "mówi": {
+          "ru": "Mówi это говорит.",
+          "en": "Mówi means: says."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-008",
+      "kind": "word",
+      "before": "",
+      "after": " mówi pani po rosyjsku?",
+      "options": [
+        "Jak",
+        "Czy",
+        "Skąd"
+      ],
+      "accepted": [
+        "Czy"
+      ],
+      "translation": {
+        "ru": "Вы говорите по-русски?",
+        "en": "Do you speak Russian?"
+      },
+      "reason": {
+        "ru": "Czy превращает фразу в вопрос. Порядок слов не меняется.",
+        "en": "Czy turns a sentence into a question. The word order stays."
+      },
+      "mistakes": {
+        "Jak": {
+          "ru": "Jak это как.",
+          "en": "Jak means: how."
+        },
+        "Skąd": {
+          "ru": "Skąd это откуда.",
+          "en": "Skąd means: where from."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-009",
+      "kind": "word",
+      "before": "",
+      "after": " jedzie ten autobus?",
+      "options": [
+        "Dokąd",
+        "Skąd",
+        "Dlaczego"
+      ],
+      "accepted": [
+        "Dokąd"
+      ],
+      "translation": {
+        "ru": "Куда едет этот автобус?",
+        "en": "Where is this bus going?"
+      },
+      "reason": {
+        "ru": "Do значит «до», поэтому dokąd это «куда».",
+        "en": "Do is “to”, so dokąd is “where to”."
+      },
+      "mistakes": {
+        "Skąd": {
+          "ru": "Skąd это откуда.",
+          "en": "Skąd means: where from."
+        },
+        "Dlaczego": {
+          "ru": "Dlaczego это почему.",
+          "en": "Dlaczego means: why."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-010",
+      "kind": "word",
+      "before": "Proszę to ",
+      "after": ".",
+      "options": [
+        "powtórzyć",
+        "otworzyć",
+        "napisać"
+      ],
+      "accepted": [
+        "napisać"
+      ],
+      "translation": {
+        "ru": "Напишите это, пожалуйста.",
+        "en": "Please write it down."
+      },
+      "reason": {
+        "ru": "Napisać это «написать».",
+        "en": "Napisać is to write down."
+      },
+      "mistakes": {
+        "powtórzyć": {
+          "ru": "Powtórzyć это повторить.",
+          "en": "Powtórzyć means: to repeat."
+        },
+        "otworzyć": {
+          "ru": "Otworzyć это открыть.",
+          "en": "Otworzyć means: to open."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

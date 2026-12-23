@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.about",
+  "sources": [
+    "https://en.wiktionary.org/wiki/nazwisko",
+    "https://en.wiktionary.org/wiki/adres",
+    "https://en.wiktionary.org/wiki/kraj",
+    "https://en.wiktionary.org/wiki/miasto",
+    "https://en.wiktionary.org/wiki/język",
+    "https://en.wiktionary.org/wiki/student",
+    "https://en.wiktionary.org/wiki/nauczyciel",
+    "https://en.wiktionary.org/wiki/kierowca",
+    "https://en.wiktionary.org/wiki/sprzedawca",
+    "https://en.wiktionary.org/wiki/kucharz",
+    "https://en.wiktionary.org/wiki/informatyk",
+    "https://en.wiktionary.org/wiki/pielęgniarka"
+  ],
+  "exercises": [
+    {
+      "id": "pl-abt-001",
+      "kind": "word",
+      "before": "Moje ",
+      "after": " to Kowalska.",
+      "options": [
+        "miasto",
+        "mieszkanie",
+        "nazwisko"
+      ],
+      "accepted": [
+        "nazwisko"
+      ],
+      "translation": {
+        "ru": "Моя фамилия Ковальская.",
+        "en": "My surname is Kowalska."
+      },
+      "reason": {
+        "ru": "Nazwisko это фамилия, imię это имя.",
+        "en": "Nazwisko is a surname, imię is a first name."
+      },
+      "mistakes": {
+        "miasto": {
+          "ru": "Miasto это город.",
+          "en": "Miasto means: town, city."
+        },
+        "mieszkanie": {
+          "ru": "Mieszkanie это квартира.",
+          "en": "Mieszkanie means: a flat."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-002",
+      "kind": "word",
+      "before": "Z jakiego ",
+      "after": " jesteś?",
+      "options": [
+        "adresu",
+        "kraju",
+        "języka"
+      ],
+      "accepted": [
+        "kraju"
+      ],
+      "translation": {
+        "ru": "Из какой ты страны?",
+        "en": "What country are you from?"
+      },
+      "reason": {
+        "ru": "Kraj это страна.",
+        "en": "Kraj is a country."
+      },
+      "mistakes": {
+        "adresu": {
+          "ru": "Adresu это адрес.",
+          "en": "Adresu means: address."
+        },
+        "języka": {
+          "ru": "Języka это язык.",
+          "en": "Języka means: language, tongue."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-003",
+      "kind": "word",
+      "before": "Warszawa to duże ",
+      "after": ".",
+      "options": [
+        "miasto",
+        "nazwisko",
+        "miejsce"
+      ],
+      "accepted": [
+        "miasto"
+      ],
+      "translation": {
+        "ru": "Варшава большой город.",
+        "en": "Warsaw is a big city."
+      },
+      "reason": {
+        "ru": "Miasto это город, а место это miejsce.",
+        "en": "Miasto is a city, miejsce is a place."
+      },
+      "mistakes": {
+        "nazwisko": {
+          "ru": "Nazwisko это фамилия.",
+          "en": "Nazwisko means: surname."
+        },
+        "miejsce": {
+          "ru": "Miejsce это место.",
+          "en": "Miejsce means: a place."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-004",
+      "kind": "word",
+      "before": "Jakie znasz ",
+      "after": "?",
+      "options": [
+        "kraje",
+        "adresy",
+        "języki"
+      ],
+      "accepted": [
+        "języki"
+      ],
+      "translation": {
+        "ru": "Какие языки ты знаешь?",
+        "en": "What languages do you know?"
+      },
+      "reason": {
+        "ru": "Język это и язык, на котором говорят, и язык во рту.",
+        "en": "Język is both a language and a tongue, as in “mother tongue”."
+      },
+      "mistakes": {
+        "kraje": {
+          "ru": "Kraje это страна.",
+          "en": "Kraje means: country."
+        },
+        "adresy": {
+          "ru": "Adresy это адрес.",
+          "en": "Adresy means: address."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-005",
+      "kind": "word",
+      "before": "Mój brat jest ",
+      "after": ".",
+      "options": [
+        "kucharzem",
+        "kierowcą",
+        "studentem"
+      ],
+      "accepted": [
+        "kierowcą"
+      ],
+      "translation": {
+        "ru": "Мой брат водит автобус, он водитель.",
+        "en": "My brother drives a bus, he is a driver."
+      },
+      "reason": {
+        "ru": "Kierowca от kierować, «управлять».",
+        "en": "Kierowca comes from kierować, to steer."
+      },
+      "mistakes": {
+        "kucharzem": {
+          "ru": "Kucharzem это повар.",
+          "en": "Kucharzem means: cook."
+        },
+        "studentem": {
+          "ru": "Studentem это студент.",
+          "en": "Studentem means: student."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-006",
+      "kind": "word",
+      "before": "Anna jest ",
+      "after": ".",
+      "options": [
+        "pielęgniarką",
+        "studentką",
+        "nauczycielką"
+      ],
+      "accepted": [
+        "pielęgniarką"
+      ],
+      "translation": {
+        "ru": "Анна работает в больнице, она медсестра.",
+        "en": "Anna works in a hospital, she is a nurse."
+      },
+      "reason": {
+        "ru": "Pielęgniarka от pielęgnować, «ухаживать».",
+        "en": "Pielęgniarka comes from pielęgnować, to care for."
+      },
+      "mistakes": {
+        "studentką": {
+          "ru": "Studentką это студентка.",
+          "en": "Studentką means: a student."
+        },
+        "nauczycielką": {
+          "ru": "Nauczycielką это учительница.",
+          "en": "Nauczycielką means: a teacher."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-007",
+      "kind": "word",
+      "before": "",
+      "after": " robi obiad.",
+      "options": [
+        "Kierowca",
+        "Informatyk",
+        "Kucharz"
+      ],
+      "accepted": [
+        "Kucharz"
+      ],
+      "translation": {
+        "ru": "Повар готовит обед.",
+        "en": "The cook is making lunch."
+      },
+      "reason": {
+        "ru": "Kucharz работает на кухне: kuchnia.",
+        "en": "A kucharz works in a kuchnia, a kitchen."
+      },
+      "mistakes": {
+        "Kierowca": {
+          "ru": "Kierowca это водитель.",
+          "en": "Kierowca means: driver."
+        },
+        "Informatyk": {
+          "ru": "Informatyk это айтишник.",
+          "en": "Informatyk means: IT specialist."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-008",
+      "kind": "word",
+      "before": "Zapytaj ",
+      "after": ".",
+      "options": [
+        "kierowcę",
+        "sprzedawcę",
+        "nauczyciela"
+      ],
+      "accepted": [
+        "sprzedawcę"
+      ],
+      "translation": {
+        "ru": "Спроси продавца.",
+        "en": "Ask the shop assistant."
+      },
+      "reason": {
+        "ru": "Sprzedawca тот, кто продаёт: sprzedawać.",
+        "en": "A sprzedawca is somebody who sells: sprzedawać."
+      },
+      "mistakes": {
+        "kierowcę": {
+          "ru": "Kierowcę это водитель.",
+          "en": "Kierowcę means: driver."
+        },
+        "nauczyciela": {
+          "ru": "Nauczyciela это учитель.",
+          "en": "Nauczyciela means: teacher."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-009",
+      "kind": "word",
+      "before": "Mój ",
+      "after": " jest z Krakowa.",
+      "options": [
+        "nauczyciel",
+        "kucharz",
+        "kierowca"
+      ],
+      "accepted": [
+        "nauczyciel"
+      ],
+      "translation": {
+        "ru": "Мой учитель из Кракова.",
+        "en": "My teacher is from Kraków."
+      },
+      "reason": {
+        "ru": "Nauczyciel учит: слышно «научить».",
+        "en": "Nauczyciel comes from uczyć, to teach."
+      },
+      "mistakes": {
+        "kucharz": {
+          "ru": "Kucharz это повар.",
+          "en": "Kucharz means: cook."
+        },
+        "kierowca": {
+          "ru": "Kierowca это водитель.",
+          "en": "Kierowca means: driver."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-010",
+      "kind": "word",
+      "before": "Proszę napisać ",
+      "after": ".",
+      "options": [
+        "kraj",
+        "język",
+        "adres"
+      ],
+      "accepted": [
+        "adres"
+      ],
+      "translation": {
+        "ru": "Напишите, пожалуйста, адрес.",
+        "en": "Please write the address."
+      },
+      "reason": {
+        "ru": "Adres пишется с одной s.",
+        "en": "In Polish it has one d and one s."
+      },
+      "mistakes": {
+        "kraj": {
+          "ru": "Kraj это страна.",
+          "en": "Kraj means: country."
+        },
+        "język": {
+          "ru": "Język это язык.",
+          "en": "Język means: language, tongue."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

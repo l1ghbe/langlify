@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.town",
+  "sources": [
+    "https://en.wiktionary.org/wiki/ulica",
+    "https://en.wiktionary.org/wiki/poczta",
+    "https://en.wiktionary.org/wiki/bank",
+    "https://en.wiktionary.org/wiki/szkoła",
+    "https://en.wiktionary.org/wiki/szpital",
+    "https://en.wiktionary.org/wiki/dworzec",
+    "https://en.wiktionary.org/wiki/restauracja",
+    "https://en.wiktionary.org/wiki/hotel",
+    "https://en.wiktionary.org/wiki/fryzjer",
+    "https://en.wiktionary.org/wiki/kościół",
+    "https://en.wiktionary.org/wiki/park",
+    "https://en.wiktionary.org/wiki/most"
+  ],
+  "exercises": [
+    {
+      "id": "pl-twn-001",
+      "kind": "word",
+      "before": "Gdzie jest najbliższa ",
+      "after": "?",
+      "options": [
+        "ulica",
+        "szkoła",
+        "poczta"
+      ],
+      "accepted": [
+        "poczta"
+      ],
+      "translation": {
+        "ru": "Где ближайшая почта?",
+        "en": "Where is the nearest post office?"
+      },
+      "reason": {
+        "ru": "Poczta это почта.",
+        "en": "Poczta: think of “post”."
+      },
+      "mistakes": {
+        "ulica": {
+          "ru": "Ulica это улица.",
+          "en": "Ulica means: street."
+        },
+        "szkoła": {
+          "ru": "Szkoła это школа.",
+          "en": "Szkoła means: school."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-002",
+      "kind": "word",
+      "before": "Mój pociąg jest już na ",
+      "after": ".",
+      "options": [
+        "moście",
+        "dworcu",
+        "rynku"
+      ],
+      "accepted": [
+        "dworcu"
+      ],
+      "translation": {
+        "ru": "Мой поезд уже на вокзале.",
+        "en": "My train is already at the station."
+      },
+      "reason": {
+        "ru": "Dworzec это вокзал.",
+        "en": "Dworzec is a station."
+      },
+      "mistakes": {
+        "moście": {
+          "ru": "Moście это мост.",
+          "en": "Moście means: bridge."
+        },
+        "rynku": {
+          "ru": "Rynku это рыночная площадь.",
+          "en": "Rynku means: a market square."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-003",
+      "kind": "word",
+      "before": "Mój dziadek jest w ",
+      "after": ".",
+      "options": [
+        "szpitalu",
+        "banku",
+        "parku"
+      ],
+      "accepted": [
+        "szpitalu"
+      ],
+      "translation": {
+        "ru": "Мой дедушка в больнице.",
+        "en": "My grandpa is in hospital."
+      },
+      "reason": {
+        "ru": "Szpital это больница.",
+        "en": "Szpital is a hospital."
+      },
+      "mistakes": {
+        "banku": {
+          "ru": "Banku это банк.",
+          "en": "Banku means: bank."
+        },
+        "parku": {
+          "ru": "Parku это парк.",
+          "en": "Parku means: park."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-004",
+      "kind": "word",
+      "before": "Idę do ",
+      "after": ".",
+      "options": [
+        "lekarza",
+        "kucharza",
+        "fryzjera"
+      ],
+      "accepted": [
+        "fryzjera"
+      ],
+      "translation": {
+        "ru": "Я иду к парикмахеру.",
+        "en": "I am going to the hairdresser."
+      },
+      "reason": {
+        "ru": "К человеку идут do: do fryzjera.",
+        "en": "You go do a person: do fryzjera."
+      },
+      "mistakes": {
+        "lekarza": {
+          "ru": "Lekarza это врач.",
+          "en": "Lekarza means: a doctor."
+        },
+        "kucharza": {
+          "ru": "Kucharza это повар.",
+          "en": "Kucharza means: a cook."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-005",
+      "kind": "word",
+      "before": "Jak się nazywa ta ",
+      "after": "?",
+      "options": [
+        "restauracja",
+        "ulica",
+        "poczta"
+      ],
+      "accepted": [
+        "ulica"
+      ],
+      "translation": {
+        "ru": "Как называется эта улица?",
+        "en": "What is this street called?"
+      },
+      "reason": {
+        "ru": "Ulica это «улица».",
+        "en": "Ulica is a street."
+      },
+      "mistakes": {
+        "restauracja": {
+          "ru": "Restauracja это ресторан.",
+          "en": "Restauracja means: restaurant."
+        },
+        "poczta": {
+          "ru": "Poczta это почта.",
+          "en": "Poczta means: post office."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-006",
+      "kind": "word",
+      "before": "Jemy kolację w ",
+      "after": ".",
+      "options": [
+        "restauracji",
+        "szkole",
+        "kuchni"
+      ],
+      "accepted": [
+        "restauracji"
+      ],
+      "translation": {
+        "ru": "Мы ужинаем в ресторане.",
+        "en": "We are having dinner in a restaurant."
+      },
+      "reason": {
+        "ru": "Restauracja это ресторан, а не реставрация.",
+        "en": "Restauracja is a restaurant."
+      },
+      "mistakes": {
+        "szkole": {
+          "ru": "Szkole это школа.",
+          "en": "Szkole means: school."
+        },
+        "kuchni": {
+          "ru": "Kuchni это кухня.",
+          "en": "Kuchni means: a kitchen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-007",
+      "kind": "word",
+      "before": "Spacerujemy w ",
+      "after": ".",
+      "options": [
+        "banku",
+        "hotelu",
+        "parku"
+      ],
+      "accepted": [
+        "parku"
+      ],
+      "translation": {
+        "ru": "Мы гуляем в парке.",
+        "en": "We are walking in the park."
+      },
+      "reason": {
+        "ru": "Park остаётся парком.",
+        "en": "Park is the same word."
+      },
+      "mistakes": {
+        "banku": {
+          "ru": "Banku это банк.",
+          "en": "Banku means: bank."
+        },
+        "hotelu": {
+          "ru": "Hotelu это гостиница.",
+          "en": "Hotelu means: hotel."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-008",
+      "kind": "word",
+      "before": "Muszę iść do ",
+      "after": " po pieniądze.",
+      "options": [
+        "kościoła",
+        "banku",
+        "szpitala"
+      ],
+      "accepted": [
+        "banku"
+      ],
+      "translation": {
+        "ru": "Мне нужно в банк за деньгами.",
+        "en": "I have to go to the bank for money."
+      },
+      "reason": {
+        "ru": "Bank это банк.",
+        "en": "Bank is the same word."
+      },
+      "mistakes": {
+        "kościoła": {
+          "ru": "Kościoła это костёл, церковь.",
+          "en": "Kościoła means: church."
+        },
+        "szpitala": {
+          "ru": "Szpitala это больница.",
+          "en": "Szpitala means: hospital."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-009",
+      "kind": "word",
+      "before": "Za ",
+      "after": " skręć w prawo.",
+      "options": [
+        "mostem",
+        "hotelem",
+        "kościołem"
+      ],
+      "accepted": [
+        "mostem"
+      ],
+      "translation": {
+        "ru": "За мостом поверни направо.",
+        "en": "Turn right after the bridge."
+      },
+      "reason": {
+        "ru": "Most это мост.",
+        "en": "Most is a bridge, not “the most”."
+      },
+      "mistakes": {
+        "hotelem": {
+          "ru": "Hotelem это гостиница.",
+          "en": "Hotelem means: hotel."
+        },
+        "kościołem": {
+          "ru": "Kościołem это костёл, церковь.",
+          "en": "Kościołem means: church."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-010",
+      "kind": "word",
+      "before": "Mój syn chodzi do ",
+      "after": ".",
+      "options": [
+        "poczty",
+        "restauracji",
+        "szkoły"
+      ],
+      "accepted": [
+        "szkoły"
+      ],
+      "translation": {
+        "ru": "Мой сын ходит в школу.",
+        "en": "My son goes to school."
+      },
+      "reason": {
+        "ru": "Szkoła это школа.",
+        "en": "Szkoła is a school."
+      },
+      "mistakes": {
+        "poczty": {
+          "ru": "Poczty это почта.",
+          "en": "Poczty means: post office."
+        },
+        "restauracji": {
+          "ru": "Restauracji это ресторан.",
+          "en": "Restauracji means: restaurant."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

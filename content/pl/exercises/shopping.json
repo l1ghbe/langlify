@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.shopping",
+  "sources": [
+    "https://en.wiktionary.org/wiki/sklep",
+    "https://en.wiktionary.org/wiki/cena",
+    "https://en.wiktionary.org/wiki/pieniądze",
+    "https://en.wiktionary.org/wiki/gotówka",
+    "https://en.wiktionary.org/wiki/karta",
+    "https://en.wiktionary.org/wiki/paragon",
+    "https://en.wiktionary.org/wiki/torba",
+    "https://en.wiktionary.org/wiki/kilogram",
+    "https://en.wiktionary.org/wiki/butelka",
+    "https://en.wiktionary.org/wiki/mydło",
+    "https://en.wiktionary.org/wiki/szampon",
+    "https://en.wiktionary.org/wiki/ubranie"
+  ],
+  "exercises": [
+    {
+      "id": "pl-shp-001",
+      "kind": "word",
+      "before": "Idę do ",
+      "after": ".",
+      "options": [
+        "paragonu",
+        "szamponu",
+        "sklepu"
+      ],
+      "accepted": [
+        "sklepu"
+      ],
+      "translation": {
+        "ru": "Я иду в магазин.",
+        "en": "I am going to the shop."
+      },
+      "reason": {
+        "ru": "Sklep это магазин.",
+        "en": "Sklep is a shop."
+      },
+      "mistakes": {
+        "paragonu": {
+          "ru": "Paragonu это чек.",
+          "en": "Paragonu means: receipt."
+        },
+        "szamponu": {
+          "ru": "Szamponu это шампунь.",
+          "en": "Szamponu means: shampoo."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-002",
+      "kind": "word",
+      "before": "Czy mogę zapłacić ",
+      "after": "?",
+      "options": [
+        "gotówką",
+        "kartą",
+        "torbą"
+      ],
+      "accepted": [
+        "kartą"
+      ],
+      "translation": {
+        "ru": "Можно заплатить картой?",
+        "en": "Can I pay by card?"
+      },
+      "reason": {
+        "ru": "Karta это карта.",
+        "en": "Karta is a card."
+      },
+      "mistakes": {
+        "gotówką": {
+          "ru": "Gotówką это наличные.",
+          "en": "Gotówką means: cash."
+        },
+        "torbą": {
+          "ru": "Torbą это сумка, пакет.",
+          "en": "Torbą means: bag."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-003",
+      "kind": "word",
+      "before": "Tutaj płacimy tylko ",
+      "after": ".",
+      "options": [
+        "gotówką",
+        "kartą",
+        "butelką"
+      ],
+      "accepted": [
+        "gotówką"
+      ],
+      "translation": {
+        "ru": "Здесь платят только наличными.",
+        "en": "You can only pay cash here."
+      },
+      "reason": {
+        "ru": "Gotówka от gotowy, «готовый»: деньги наготове.",
+        "en": "Gotówka comes from gotowy, ready: ready money."
+      },
+      "mistakes": {
+        "kartą": {
+          "ru": "Kartą это карта.",
+          "en": "Kartą means: card."
+        },
+        "butelką": {
+          "ru": "Butelką это бутылка.",
+          "en": "Butelką means: bottle."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-004",
+      "kind": "word",
+      "before": "Poproszę ",
+      "after": ".",
+      "options": [
+        "szampon",
+        "sklep",
+        "paragon"
+      ],
+      "accepted": [
+        "paragon"
+      ],
+      "translation": {
+        "ru": "Чек, пожалуйста.",
+        "en": "The receipt, please."
+      },
+      "reason": {
+        "ru": "Paragon это чек из магазина.",
+        "en": "Paragon is a shop receipt."
+      },
+      "mistakes": {
+        "szampon": {
+          "ru": "Szampon это шампунь.",
+          "en": "Szampon means: shampoo."
+        },
+        "sklep": {
+          "ru": "Sklep это магазин.",
+          "en": "Sklep means: shop."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-005",
+      "kind": "word",
+      "before": "To dobra ",
+      "after": ".",
+      "options": [
+        "torba",
+        "cena",
+        "karta"
+      ],
+      "accepted": [
+        "cena"
+      ],
+      "translation": {
+        "ru": "Это хорошая цена.",
+        "en": "It is a good price."
+      },
+      "reason": {
+        "ru": "Cena это «цена», c читается как «ц».",
+        "en": "Cena is the price."
+      },
+      "mistakes": {
+        "torba": {
+          "ru": "Torba это сумка, пакет.",
+          "en": "Torba means: bag."
+        },
+        "karta": {
+          "ru": "Karta это карта.",
+          "en": "Karta means: card."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-006",
+      "kind": "word",
+      "before": "Poproszę ",
+      "after": " mleka.",
+      "options": [
+        "butelkę",
+        "torbę",
+        "cenę"
+      ],
+      "accepted": [
+        "butelkę"
+      ],
+      "translation": {
+        "ru": "Бутылку молока, пожалуйста.",
+        "en": "A bottle of milk, please."
+      },
+      "reason": {
+        "ru": "Butelka это бутылка.",
+        "en": "Butelka and “bottle” are relatives."
+      },
+      "mistakes": {
+        "torbę": {
+          "ru": "Torbę это сумка, пакет.",
+          "en": "Torbę means: bag."
+        },
+        "cenę": {
+          "ru": "Cenę это цена.",
+          "en": "Cenę means: price."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-007",
+      "kind": "word",
+      "before": "Nie mam ",
+      "after": ".",
+      "options": [
+        "biletów",
+        "ubrań",
+        "pieniędzy"
+      ],
+      "accepted": [
+        "pieniędzy"
+      ],
+      "translation": {
+        "ru": "У меня нет денег.",
+        "en": "I have no money."
+      },
+      "reason": {
+        "ru": "Pieniądze похоже на «пенязи», старое слово о деньгах.",
+        "en": "Pieniądze is a distant relative of “penny”."
+      },
+      "mistakes": {
+        "biletów": {
+          "ru": "Biletów это билеты.",
+          "en": "Biletów means: tickets."
+        },
+        "ubrań": {
+          "ru": "Ubrań это одежда.",
+          "en": "Ubrań means: clothes."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-008",
+      "kind": "word",
+      "before": "Potrzebuję ",
+      "after": ".",
+      "options": [
+        "ubrania",
+        "mydła",
+        "masła"
+      ],
+      "accepted": [
+        "mydła"
+      ],
+      "translation": {
+        "ru": "Мне нужно мыло.",
+        "en": "I need soap."
+      },
+      "reason": {
+        "ru": "Mydło это мыло: им моются, myć się.",
+        "en": "Mydło comes from myć, to wash."
+      },
+      "mistakes": {
+        "ubrania": {
+          "ru": "Ubrania это одежда.",
+          "en": "Ubrania means: clothes."
+        },
+        "masła": {
+          "ru": "Masła это масло.",
+          "en": "Masła means: butter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-009",
+      "kind": "word",
+      "before": "Włóż to do ",
+      "after": ".",
+      "options": [
+        "torby",
+        "ceny",
+        "butelki"
+      ],
+      "accepted": [
+        "torby"
+      ],
+      "translation": {
+        "ru": "Положи это в сумку.",
+        "en": "Put it in the bag."
+      },
+      "reason": {
+        "ru": "Torba это сумка или пакет.",
+        "en": "Torba is a bag."
+      },
+      "mistakes": {
+        "ceny": {
+          "ru": "Ceny это цена.",
+          "en": "Ceny means: price."
+        },
+        "butelki": {
+          "ru": "Butelki это бутылка.",
+          "en": "Butelki means: bottle."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-010",
+      "kind": "word",
+      "before": "Poproszę dwa ",
+      "after": " ziemniaków.",
+      "options": [
+        "paragony",
+        "sklepy",
+        "kilogramy"
+      ],
+      "accepted": [
+        "kilogramy"
+      ],
+      "translation": {
+        "ru": "Два килограмма картошки, пожалуйста.",
+        "en": "Two kilograms of potatoes, please."
+      },
+      "reason": {
+        "ru": "После dwa форма kilogramy.",
+        "en": "After dwa it is kilogramy."
+      },
+      "mistakes": {
+        "paragony": {
+          "ru": "Paragony это чек.",
+          "en": "Paragony means: receipt."
+        },
+        "sklepy": {
+          "ru": "Sklepy это магазин.",
+          "en": "Sklepy means: shop."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "skill": "pl.words.messages",
+  "sources": [
+    "https://en.wiktionary.org/wiki/hej",
+    "https://en.wiktionary.org/wiki/dzięki",
+    "https://en.wiktionary.org/wiki/zapraszam",
+    "https://en.wiktionary.org/wiki/pozdrawiam",
+    "https://en.wiktionary.org/wiki/obywatelstwo",
+    "https://en.wiktionary.org/wiki/podpis",
+    "https://en.wiktionary.org/wiki/wypełnić"
+  ],
+  "exercises": [
+    {
+      "id": "pl-msg-001",
+      "kind": "word",
+      "before": "",
+      "after": " cię na imprezę.",
+      "options": [
+        "Pozdrawiam",
+        "Przepraszam",
+        "Zapraszam"
+      ],
+      "accepted": [
+        "Zapraszam"
+      ],
+      "translation": {
+        "ru": "Приглашаю тебя на вечеринку.",
+        "en": "I invite you to a party."
+      },
+      "reason": {
+        "ru": "Zapraszam и przepraszam похожи, смотри на начало.",
+        "en": "Zapraszam and przepraszam look alike: check the beginning."
+      },
+      "mistakes": {
+        "Pozdrawiam": {
+          "ru": "Pozdrawiam это с приветом.",
+          "en": "Pozdrawiam means: best regards."
+        },
+        "Przepraszam": {
+          "ru": "Przepraszam это прошу прощения.",
+          "en": "Przepraszam means: I am sorry."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-002",
+      "kind": "word",
+      "before": "",
+      "after": " najlepszego!",
+      "options": [
+        "Niczego",
+        "Wszystkiego",
+        "Dobrego"
+      ],
+      "accepted": [
+        "Wszystkiego"
+      ],
+      "translation": {
+        "ru": "Всего наилучшего!",
+        "en": "All the best!"
+      },
+      "reason": {
+        "ru": "Одно поздравление на все праздники.",
+        "en": "One wish for every celebration."
+      },
+      "mistakes": {
+        "Niczego": {
+          "ru": "Niczego это ничего.",
+          "en": "Niczego means: nothing."
+        },
+        "Dobrego": {
+          "ru": "Dobrego это доброго.",
+          "en": "Dobrego means: good."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-003",
+      "kind": "word",
+      "before": "",
+      "after": " się, przepraszam.",
+      "options": [
+        "Spóźnię",
+        "Nauczę",
+        "Umyję"
+      ],
+      "accepted": [
+        "Spóźnię"
+      ],
+      "translation": {
+        "ru": "Я опоздаю, извини.",
+        "en": "I will be late, sorry."
+      },
+      "reason": {
+        "ru": "Spóźnić się от późno, «поздно».",
+        "en": "Spóźnić się comes from późno, late."
+      },
+      "mistakes": {
+        "Nauczę": {
+          "ru": "Nauczę это научу.",
+          "en": "Nauczę means: I will teach."
+        },
+        "Umyję": {
+          "ru": "Umyję это помою.",
+          "en": "Umyję means: I will wash."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-004",
+      "kind": "word",
+      "before": "",
+      "after": " za prezent!",
+      "options": [
+        "Proszę",
+        "Hej",
+        "Dzięki"
+      ],
+      "accepted": [
+        "Dzięki"
+      ],
+      "translation": {
+        "ru": "Спасибо за подарок! (Другу.)",
+        "en": "Thanks for the present! (To a friend.)"
+      },
+      "reason": {
+        "ru": "Dzięki короче и проще, чем dziękuję.",
+        "en": "Dzięki is the short, friendly dziękuję."
+      },
+      "mistakes": {
+        "Proszę": {
+          "ru": "Proszę это пожалуйста.",
+          "en": "Proszę means: please."
+        },
+        "Hej": {
+          "ru": "Hej это привет.",
+          "en": "Hej means: hi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-005",
+      "kind": "word",
+      "before": "Do ",
+      "after": " jutro!",
+      "options": [
+        "domu",
+        "zobaczenia",
+        "pracy"
+      ],
+      "accepted": [
+        "zobaczenia"
+      ],
+      "translation": {
+        "ru": "Увидимся завтра!",
+        "en": "See you tomorrow!"
+      },
+      "reason": {
+        "ru": "Zobaczyć это «увидеть».",
+        "en": "Zobaczyć is to see."
+      },
+      "mistakes": {
+        "domu": {
+          "ru": "Domu это дома.",
+          "en": "Domu means: home."
+        },
+        "pracy": {
+          "ru": "Pracy это работы.",
+          "en": "Pracy means: work."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-006",
+      "kind": "word",
+      "before": "Data ",
+      "after": ": 12 marca 1995",
+      "options": [
+        "urodzenia",
+        "ważności",
+        "podpisu"
+      ],
+      "accepted": [
+        "urodzenia"
+      ],
+      "translation": {
+        "ru": "В бланке: когда ты родился.",
+        "en": "On a form: when you were born."
+      },
+      "reason": {
+        "ru": "Urodzenia связано с urodziny, «день рождения».",
+        "en": "Urodzenia is related to urodziny, a birthday."
+      },
+      "mistakes": {
+        "ważności": {
+          "ru": "Ważności это срок действия.",
+          "en": "Ważności means: expiry."
+        },
+        "podpisu": {
+          "ru": "Podpisu это подписи.",
+          "en": "Podpisu means: the signature."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-007",
+      "kind": "word",
+      "before": "",
+      "after": ": polskie",
+      "options": [
+        "Nazwisko",
+        "Miasto",
+        "Obywatelstwo"
+      ],
+      "accepted": [
+        "Obywatelstwo"
+      ],
+      "translation": {
+        "ru": "В бланке: гражданином какой страны ты являешься.",
+        "en": "On a form: the country whose citizen you are."
+      },
+      "reason": {
+        "ru": "Obywatelstwo это гражданство.",
+        "en": "Obywatelstwo is citizenship."
+      },
+      "mistakes": {
+        "Nazwisko": {
+          "ru": "Nazwisko это фамилия.",
+          "en": "Nazwisko means: surname."
+        },
+        "Miasto": {
+          "ru": "Miasto это город.",
+          "en": "Miasto means: city."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-008",
+      "kind": "word",
+      "before": "Proszę ",
+      "after": " formularz.",
+      "options": [
+        "wypić",
+        "wypełnić",
+        "kupić"
+      ],
+      "accepted": [
+        "wypełnić"
+      ],
+      "translation": {
+        "ru": "Заполните бланк, пожалуйста.",
+        "en": "Please fill in the form."
+      },
+      "reason": {
+        "ru": "Wypełnić: сделать полным, pełny.",
+        "en": "Wypełnić: make it full, pełny."
+      },
+      "mistakes": {
+        "wypić": {
+          "ru": "Wypić это выпить.",
+          "en": "Wypić means: to drink."
+        },
+        "kupić": {
+          "ru": "Kupić это купить.",
+          "en": "Kupić means: to buy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-009",
+      "kind": "word",
+      "before": "Proszę tu o ",
+      "after": ".",
+      "options": [
+        "podpis",
+        "adres",
+        "numer"
+      ],
+      "accepted": [
+        "podpis"
+      ],
+      "translation": {
+        "ru": "Поставьте здесь подпись.",
+        "en": "Please sign here."
+      },
+      "reason": {
+        "ru": "Podpis это подпись.",
+        "en": "Podpis: what you write, pis-, under, pod."
+      },
+      "mistakes": {
+        "adres": {
+          "ru": "Adres это адрес.",
+          "en": "Adres means: an address."
+        },
+        "numer": {
+          "ru": "Numer это номер.",
+          "en": "Numer means: a number."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-msg-010",
+      "kind": "word",
+      "before": "",
+      "after": ", Marek",
+      "options": [
+        "Zapraszam",
+        "Hej",
+        "Pozdrawiam"
+      ],
+      "accepted": [
+        "Pozdrawiam"
+      ],
+      "translation": {
+        "ru": "Конец письма: с приветом, Марек.",
+        "en": "The end of a letter: best regards, Marek."
+      },
+      "reason": {
+        "ru": "Письмо начинают Hej или Dzień dobry, а заканчивают Pozdrawiam.",
+        "en": "Start with Hej or Dzień dobry, end with Pozdrawiam."
+      },
+      "mistakes": {
+        "Zapraszam": {
+          "ru": "Zapraszam это приглашаю.",
+          "en": "Zapraszam means: I invite you."
+        },
+        "Hej": {
+          "ru": "Hej это привет.",
+          "en": "Hej means: hi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

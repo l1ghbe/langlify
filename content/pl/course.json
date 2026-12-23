@@ -42,19 +42,37 @@
       },
       "parts": [
         "pl.case.nominative",
+        "pl.words.about",
+        "pl.words.ask",
         "pl.words.drinks",
         "pl.case.accusative",
         "pl.verb.present",
+        "pl.sentence.pronouns.a1",
         "pl.words.food",
         "pl.case.genitive",
         "pl.words.family",
+        "pl.sentence.adjectives.a1",
+        "pl.words.looks",
         "pl.number.count",
+        "pl.words.shopping",
         "pl.case.instrumental",
-        "pl.case.locative",
+        "pl.sentence.linking.a1",
+        "pl.words.day",
         "pl.number.time",
+        "pl.words.week",
+        "pl.case.locative",
+        "pl.words.home.a1",
+        "pl.words.town",
+        "pl.words.travel.a1",
         "pl.words.colours",
         "pl.verb.past",
-        "pl.verb.future"
+        "pl.words.leisure",
+        "pl.words.health.a1",
+        "pl.words.months",
+        "pl.words.weather",
+        "pl.verb.future",
+        "pl.words.holidays",
+        "pl.words.messages"
       ]
     },
     {
@@ -714,6 +732,258 @@
           ]
         },
         {
+          "code": "pl.words.about",
+          "name": "o sobie",
+          "title": {
+            "ru": "О себе и о работе",
+            "en": "About me and my job"
+          },
+          "example": {
+            "text": "Jestem [kucharzem].",
+            "translation": {
+              "ru": "Я повар.",
+              "en": "I am a cook."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.about",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.ask",
+          "name": "pytania",
+          "title": {
+            "ru": "Вопросы и «повторите, пожалуйста»",
+            "en": "Questions and “please repeat”"
+          },
+          "example": {
+            "text": "Proszę mówić [wolniej].",
+            "translation": {
+              "ru": "Говорите медленнее, пожалуйста.",
+              "en": "Please speak more slowly."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.ask",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.messages",
+          "name": "wiadomości",
+          "title": {
+            "ru": "Сообщения и анкета",
+            "en": "Messages and forms"
+          },
+          "example": {
+            "text": "[Dzięki] za pomoc!",
+            "translation": {
+              "ru": "Спасибо за помощь!",
+              "en": "Thanks for the help!"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.messages",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.day",
+          "name": "mój dzień",
+          "title": {
+            "ru": "Мой день",
+            "en": "My day"
+          },
+          "example": {
+            "text": "[Wstaję] o siódmej.",
+            "translation": {
+              "ru": "Я встаю в семь.",
+              "en": "I get up at seven."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.day",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.week",
+          "name": "tydzień",
+          "title": {
+            "ru": "Дни недели",
+            "en": "Days of the week"
+          },
+          "example": {
+            "text": "W [piątek] idę do kina.",
+            "translation": {
+              "ru": "В пятницу я иду в кино.",
+              "en": "On Friday I am going to the cinema."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.week",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.months",
+          "name": "miesiące",
+          "title": {
+            "ru": "Месяцы",
+            "en": "Months"
+          },
+          "example": {
+            "text": "[Listopad] jest ciemny.",
+            "translation": {
+              "ru": "Ноябрь тёмный.",
+              "en": "November is dark."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.months",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.weather",
+          "name": "pogoda",
+          "title": {
+            "ru": "Погода и времена года",
+            "en": "Weather and seasons"
+          },
+          "example": {
+            "text": "Pada [deszcz].",
+            "translation": {
+              "ru": "Идёт дождь.",
+              "en": "It is raining."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.weather",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.looks",
+          "name": "wygląd i charakter",
+          "title": {
+            "ru": "Внешность и характер",
+            "en": "Looks and character"
+          },
+          "example": {
+            "text": "On jest bardzo [miły].",
+            "translation": {
+              "ru": "Он очень приятный.",
+              "en": "He is very nice."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.looks",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.shopping",
+          "name": "zakupy",
+          "title": {
+            "ru": "Покупки",
+            "en": "Shopping"
+          },
+          "example": {
+            "text": "Poproszę [paragon].",
+            "translation": {
+              "ru": "Чек, пожалуйста.",
+              "en": "The receipt, please."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.shopping",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.town",
+          "name": "miasto",
+          "title": {
+            "ru": "Город и услуги",
+            "en": "In town"
+          },
+          "example": {
+            "text": "Szukam [poczty].",
+            "translation": {
+              "ru": "Я ищу почту.",
+              "en": "I am looking for the post office."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.town",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.leisure",
+          "name": "czas wolny",
+          "title": {
+            "ru": "Свободное время и спорт",
+            "en": "Free time and sport"
+          },
+          "example": {
+            "text": "Chodźmy na [spacer].",
+            "translation": {
+              "ru": "Пойдём гулять.",
+              "en": "Let us go for a walk."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.leisure",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.holidays",
+          "name": "święta",
+          "title": {
+            "ru": "Праздники",
+            "en": "Holidays and wishes"
+          },
+          "example": {
+            "text": "Mam dla ciebie [prezent].",
+            "translation": {
+              "ru": "У меня для тебя подарок.",
+              "en": "I have a present for you."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.holidays",
+              "level": "A1"
+            }
+          ]
+        },
+        {
           "code": "pl.words.family",
           "name": "rodzina",
           "title": {
@@ -742,16 +1012,28 @@
             "en": "Home"
           },
           "example": {
-            "text": "Szukam [mieszkania].",
+            "text": "Kot śpi na [łóżku].",
             "translation": {
-              "ru": "Я ищу квартиру.",
-              "en": "I am looking for a flat."
+              "ru": "Кот спит на кровати.",
+              "en": "The cat is sleeping on the bed."
             }
           },
           "parts": [
             {
+              "code": "pl.words.home.a1",
+              "level": "A1",
+              "title": {
+                "ru": "Комнаты и мебель",
+                "en": "Rooms and furniture"
+              }
+            },
+            {
               "code": "pl.words.home",
-              "level": "B1"
+              "level": "B1",
+              "title": {
+                "ru": "Аренда и соседи",
+                "en": "Renting and neighbours"
+              }
             }
           ]
         },
@@ -784,16 +1066,28 @@
             "en": "Health"
           },
           "example": {
-            "text": "Boli mnie [ząb].",
+            "text": "Boli mnie [głowa].",
             "translation": {
-              "ru": "У меня болит зуб.",
-              "en": "I have a toothache."
+              "ru": "У меня болит голова.",
+              "en": "I have a headache."
             }
           },
           "parts": [
             {
+              "code": "pl.words.health.a1",
+              "level": "A1",
+              "title": {
+                "ru": "Тело и «у меня болит»",
+                "en": "The body and “it hurts”"
+              }
+            },
+            {
               "code": "pl.words.health",
-              "level": "B1"
+              "level": "B1",
+              "title": {
+                "ru": "У врача",
+                "en": "At the doctor’s"
+              }
             }
           ]
         },
@@ -805,16 +1099,28 @@
             "en": "Travel"
           },
           "example": {
-            "text": "Mam [bilet] do Gdańska.",
+            "text": "Czekam na [autobus].",
             "translation": {
-              "ru": "У меня билет до Гданьска.",
-              "en": "I have a ticket to Gdańsk."
+              "ru": "Я жду автобус.",
+              "en": "I am waiting for the bus."
             }
           },
           "parts": [
             {
+              "code": "pl.words.travel.a1",
+              "level": "A1",
+              "title": {
+                "ru": "Транспорт и дорога",
+                "en": "Getting around"
+              }
+            },
+            {
               "code": "pl.words.travel",
-              "level": "B1"
+              "level": "B1",
+              "title": {
+                "ru": "Поездка и багаж",
+                "en": "Trips and luggage"
+              }
             }
           ]
         }
@@ -936,16 +1242,28 @@
             "en": "Describing things"
           },
           "example": {
-            "text": "Szukam dobr[ego] lekarza.",
+            "text": "To jest now[y] dom.",
             "translation": {
-              "ru": "Я ищу хорошего врача.",
-              "en": "I am looking for a good doctor."
+              "ru": "Это новый дом.",
+              "en": "This is a new house."
             }
           },
           "parts": [
             {
+              "code": "pl.sentence.adjectives.a1",
+              "level": "A1",
+              "title": {
+                "ru": "Какой, какая, какое",
+                "en": "He, she or it"
+              }
+            },
+            {
               "code": "pl.sentence.adjectives",
-              "level": "B1"
+              "level": "B1",
+              "title": {
+                "ru": "Какого, какому, каким",
+                "en": "In every case"
+              }
             }
           ]
         },
@@ -974,20 +1292,32 @@
           "code": "pl.sentence.pronouns",
           "name": "zaimki",
           "title": {
-            "ru": "Его, ему, никто, свой",
-            "en": "Him, to him, nobody, my own"
+            "ru": "Мой, этот, его, никто",
+            "en": "My, this, him, nobody"
           },
           "example": {
-            "text": "[Nikt] nic nie powiedział.",
+            "text": "To jest [moja] mama.",
             "translation": {
-              "ru": "Никто ничего не сказал.",
-              "en": "Nobody said anything."
+              "ru": "Это моя мама.",
+              "en": "This is my mum."
             }
           },
           "parts": [
             {
+              "code": "pl.sentence.pronouns.a1",
+              "level": "A1",
+              "title": {
+                "ru": "Мой, твой, этот, его",
+                "en": "My, your, this, his"
+              }
+            },
+            {
               "code": "pl.sentence.pronouns",
-              "level": "B1"
+              "level": "B1",
+              "title": {
+                "ru": "Его, ему, никто, свой",
+                "en": "Him, to him, nobody, my own"
+              }
             }
           ]
         },
@@ -995,20 +1325,32 @@
           "code": "pl.sentence.linking",
           "name": "spójniki",
           "title": {
-            "ru": "Что, чтобы, потому что",
-            "en": "That, so that, because"
+            "ru": "И, но, что, чтобы",
+            "en": "And, but, that, so that"
           },
           "example": {
-            "text": "Chcę, [żebyś] mi pomógł.",
+            "text": "Lubię kawę [i] herbatę.",
             "translation": {
-              "ru": "Я хочу, чтобы ты мне помог.",
-              "en": "I want you to help me."
+              "ru": "Я люблю кофе и чай.",
+              "en": "I like coffee and tea."
             }
           },
           "parts": [
             {
+              "code": "pl.sentence.linking.a1",
+              "level": "A1",
+              "title": {
+                "ru": "И, а, но, потому что",
+                "en": "And, but, or, because"
+              }
+            },
+            {
               "code": "pl.sentence.linking",
-              "level": "B1"
+              "level": "B1",
+              "title": {
+                "ru": "Что, чтобы, если",
+                "en": "That, so that, if"
+              }
             }
           ]
         },

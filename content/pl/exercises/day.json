@@ -1,0 +1,394 @@
+{
+  "skill": "pl.words.day",
+  "sources": [
+    "https://en.wiktionary.org/wiki/wstaję",
+    "https://en.wiktionary.org/wiki/wychodzę",
+    "https://en.wiktionary.org/wiki/jadę",
+    "https://en.wiktionary.org/wiki/pracuję",
+    "https://en.wiktionary.org/wiki/wracam",
+    "https://en.wiktionary.org/wiki/gotuję",
+    "https://en.wiktionary.org/wiki/odpoczywam"
+  ],
+  "exercises": [
+    {
+      "id": "pl-day-001",
+      "kind": "word",
+      "before": "",
+      "after": " o szóstej.",
+      "options": [
+        "Wracam",
+        "Wychodzę",
+        "Wstaję"
+      ],
+      "accepted": [
+        "Wstaję"
+      ],
+      "translation": {
+        "ru": "Я встаю в шесть.",
+        "en": "I get up at six."
+      },
+      "reason": {
+        "ru": "Wstaję это «встаю».",
+        "en": "Wstaję: I stand up out of bed."
+      },
+      "mistakes": {
+        "Wracam": {
+          "ru": "Wracam это я возвращаюсь.",
+          "en": "Wracam means: I come back."
+        },
+        "Wychodzę": {
+          "ru": "Wychodzę это я выхожу.",
+          "en": "Wychodzę means: I leave the house."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-day-002",
+      "kind": "word",
+      "before": "",
+      "after": " do pracy tramwajem.",
+      "options": [
+        "Gotuję",
+        "Jadę",
+        "Jem"
+      ],
+      "accepted": [
+        "Jadę"
+      ],
+      "translation": {
+        "ru": "Я еду на работу на трамвае.",
+        "en": "I go to work by tram."
+      },
+      "reason": {
+        "ru": "Jadę, если едешь. Пешком говорят idę.",
+        "en": "Jadę is for transport. On foot it is idę."
+      },
+      "mistakes": {
+        "Gotuję": {
+          "ru": "Gotuję это я готовлю.",
+          "en": "Gotuję means: I cook."
+        },
+        "Jem": {
+          "ru": "Jem это я ем.",
+          "en": "Jem means: I eat."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-day-003",
+      "kind": "word",
+      "before": "Wieczorem ",
+      "after": ".",
+      "options": [
+        "odpoczywam",
+        "pracuję",
+        "wychodzę"
+      ],
+      "accepted": [
+        "odpoczywam"
+      ],
+      "translation": {
+        "ru": "Вечером я отдыхаю.",
+        "en": "In the evening I rest."
+      },
+      "reason": {
+        "ru": "Odpoczywać: слышно «почивать».",
+        "en": "Odpoczywać is to rest."
+      },
+      "mistakes": {
+        "pracuję": {
+          "ru": "Pracuję это я работаю.",
+          "en": "Pracuję means: I work."
+        },
+        "wychodzę": {
+          "ru": "Wychodzę это я выхожу.",
+          "en": "Wychodzę means: I leave the house."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-day-004",
+      "kind": "word",
+      "before": "",
+      "after": " do domu o piątej.",
+      "options": [
+        "Wstaję",
+        "Pracuję",
+        "Wracam"
+      ],
+      "accepted": [
+        "Wracam"
+      ],
+      "translation": {
+        "ru": "Я возвращаюсь домой в пять.",
+        "en": "I come home at five."
+      },
+      "reason": {
+        "ru": "Wracam это «возвращаюсь», но без «-сь».",
+        "en": "Wracam: I come back."
+      },
+      "mistakes": {
+        "Wstaję": {
+          "ru": "Wstaję это я встаю.",
+          "en": "Wstaję means: I get up."
+        },
+        "Pracuję": {
+          "ru": "Pracuję это я работаю.",
+          "en": "Pracuję means: I work."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-day-005",
+      "kind": "word",
+      "before": "Dzisiaj ",
+      "after": " zupę.",
+      "options": [
+        "jem",
+        "gotuję",
+        "kupuję"
+      ],
+      "accepted": [
+        "gotuję"
+      ],
+      "translation": {
+        "ru": "Сегодня я готовлю суп.",
+        "en": "Today I am making soup."
+      },
+      "reason": {
+        "ru": "Gotuję это «готовлю» о еде.",
+        "en": "Gotuję is for cooking food."
+      },
+      "mistakes": {
+        "jem": {
+          "ru": "Jem это я ем.",
+          "en": "Jem means: I eat."
+        },
+        "kupuję": {
+          "ru": "Kupuję это я покупаю.",
+          "en": "Kupuję means: I buy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-day-006",
+      "kind": "word",
+      "before": "",
+      "after": " się wcześnie.",
+      "options": [
+        "Budzę",
+        "Myję",
+        "Ubieram"
+      ],
+      "accepted": [
+        "Budzę"
+      ],
+      "translation": {
+        "ru": "Я просыпаюсь рано.",
+        "en": "I wake up early."
+      },
+      "reason": {
+        "ru": "Budzę się: просыпаюсь, «бужу себя».",
+        "en": "Budzę się: I wake myself up."
+      },
+      "mistakes": {
+        "Myję": {
+          "ru": "Myję это мою.",
+          "en": "Myję means: I wash."
+        },
+        "Ubieram": {
+          "ru": "Ubieram это одеваю.",
+          "en": "Ubieram means: I dress."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-day-007",
+      "kind": "word",
+      "before": "",
+      "after": " się i wychodzę.",
+      "options": [
+        "Budzę",
+        "Myję",
+        "Ubieram"
+      ],
+      "accepted": [
+        "Ubieram"
+      ],
+      "translation": {
+        "ru": "Я одеваюсь и выхожу.",
+        "en": "I get dressed and leave."
+      },
+      "reason": {
+        "ru": "Ubieram się это «одеваюсь». Ubranie это одежда.",
+        "en": "Ubieram się: I put on my ubranie, my clothes."
+      },
+      "mistakes": {
+        "Budzę": {
+          "ru": "Budzę это бужу.",
+          "en": "Budzę means: I wake."
+        },
+        "Myję": {
+          "ru": "Myję это мою.",
+          "en": "Myję means: I wash."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-day-008",
+      "kind": "word",
+      "before": "",
+      "after": " w domu.",
+      "options": [
+        "Odpoczywam",
+        "Pracuję",
+        "Gotuję"
+      ],
+      "accepted": [
+        "Pracuję"
+      ],
+      "translation": {
+        "ru": "Я работаю дома.",
+        "en": "I work at home."
+      },
+      "reason": {
+        "ru": "Praca это работа, pracuję это «работаю».",
+        "en": "Praca is work, pracuję is I work."
+      },
+      "mistakes": {
+        "Odpoczywam": {
+          "ru": "Odpoczywam это я отдыхаю.",
+          "en": "Odpoczywam means: I rest."
+        },
+        "Gotuję": {
+          "ru": "Gotuję это я готовлю.",
+          "en": "Gotuję means: I cook."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-day-009",
+      "kind": "word",
+      "before": "",
+      "after": " z domu o ósmej.",
+      "options": [
+        "Wychodzę",
+        "Wracam",
+        "Wstaję"
+      ],
+      "accepted": [
+        "Wychodzę"
+      ],
+      "translation": {
+        "ru": "Я выхожу из дома в восемь.",
+        "en": "I leave home at eight."
+      },
+      "reason": {
+        "ru": "Wy- ведёт наружу, как «вы-»: wychodzę.",
+        "en": "Wy- means out, as in wyjście, the exit."
+      },
+      "mistakes": {
+        "Wracam": {
+          "ru": "Wracam это я возвращаюсь.",
+          "en": "Wracam means: I come back."
+        },
+        "Wstaję": {
+          "ru": "Wstaję это я встаю.",
+          "en": "Wstaję means: I get up."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-day-010",
+      "kind": "word",
+      "before": "Jestem zmęczony i idę ",
+      "after": ".",
+      "options": [
+        "jeść",
+        "pracować",
+        "spać"
+      ],
+      "accepted": [
+        "spać"
+      ],
+      "translation": {
+        "ru": "Я устал и иду спать. (Говорит мужчина.)",
+        "en": "I am tired and going to bed. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Spać это «спать».",
+        "en": "Spać is to sleep."
+      },
+      "mistakes": {
+        "jeść": {
+          "ru": "Jeść это есть.",
+          "en": "Jeść means: to eat."
+        },
+        "pracować": {
+          "ru": "Pracować это работать.",
+          "en": "Pracować means: to work."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "skill": "pl.sentence.pronouns.a1",
+  "name": "zaimki",
+  "title": {
+    "ru": "Мой, твой, этот, его",
+    "en": "My, your, this, his"
+  },
+  "idea": {
+    "text": {
+      "ru": "«Мой» и «этот» подстраиваются под вещь, а «его» и «её» не меняются никогда.",
+      "en": "“My” and “this” match the thing. “His” and “her” never change."
+    },
+    "example": {
+      "text": "To jest [moja] mama.",
+      "translation": {
+        "ru": "Это моя мама.",
+        "en": "This is my mum."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Сказать, чьё это.",
+        "en": "To say whose it is."
+      },
+      "example": {
+        "text": "Gdzie jest [mój] telefon?",
+        "translation": {
+          "ru": "Где мой телефон?",
+          "en": "Where is my phone?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Показать на вещь.",
+        "en": "To point at a thing."
+      },
+      "example": {
+        "text": "[Ta] kawa jest zimna.",
+        "translation": {
+          "ru": "Этот кофе холодный.",
+          "en": "This coffee is cold."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Назвать вещь другого человека.",
+        "en": "To name a thing of somebody else."
+      },
+      "example": {
+        "text": "To jest [jej] brat.",
+        "translation": {
+          "ru": "Это её брат.",
+          "en": "This is her brother."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказать «меня» и «тебя».",
+        "en": "To say “me” and “you”."
+      },
+      "example": {
+        "text": "Kocham [cię].",
+        "translation": {
+          "ru": "Я люблю тебя.",
+          "en": "I love you."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Мой, твой, наш, ваш",
+        "en": "My, your, our"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он",
+            "en": "he"
+          },
+          "form": "[mój], [twój], [nasz], [wasz] dom"
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "she"
+          },
+          "form": "[moja], [twoja], [nasza], [wasza] mama"
+        },
+        {
+          "who": {
+            "ru": "оно",
+            "en": "it"
+          },
+          "form": "[moje], [twoje], [nasze], [wasze] dziecko"
+        },
+        {
+          "who": {
+            "ru": "много вещей",
+            "en": "many things"
+          },
+          "form": "[moje], [twoje], [nasze], [wasze] książki"
+        },
+        {
+          "who": {
+            "ru": "родители, братья",
+            "en": "parents, brothers"
+          },
+          "form": "[moi], [twoi], [nasi], [wasi] rodzice"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Этот",
+        "en": "This"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он",
+            "en": "he"
+          },
+          "form": "[ten] dom"
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "she"
+          },
+          "form": "[ta] kawa"
+        },
+        {
+          "who": {
+            "ru": "оно",
+            "en": "it"
+          },
+          "form": "[to] miasto"
+        },
+        {
+          "who": {
+            "ru": "много вещей",
+            "en": "many things"
+          },
+          "form": "[te] domy"
+        },
+        {
+          "who": {
+            "ru": "группа с мужчиной",
+            "en": "a group with a man"
+          },
+          "form": "[ci] sąsiedzi"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Его, её, их",
+        "en": "His, her, their"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "его",
+            "en": "his"
+          },
+          "form": "[jego] dom, [jego] mama"
+        },
+        {
+          "who": {
+            "ru": "её",
+            "en": "her"
+          },
+          "form": "[jej] dom, [jej] mama"
+        },
+        {
+          "who": {
+            "ru": "их",
+            "en": "their"
+          },
+          "form": "[ich] dom, [ich] mama"
+        }
+      ],
+      "note": {
+        "ru": "Смотри только на хозяина: он, она или они.",
+        "en": "Look only at the owner: he, she or they."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "To в начале фразы не меняется: to jest, to są.",
+        "en": "To at the beginning never changes: to jest, to są."
+      },
+      "example": {
+        "text": "[To] jest moja siostra.",
+        "translation": {
+          "ru": "Это моя сестра.",
+          "en": "This is my sister."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Незнакомому не говорят twój. Мужчине говорят pana, женщине pani.",
+        "en": "Do not say twój to a stranger. Say pana to a man and pani to a woman."
+      },
+      "example": {
+        "text": "Czy to jest [pani] torba?",
+        "translation": {
+          "ru": "Это ваша сумка?",
+          "en": "Is this your bag? (To a woman.)"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/pronouns/possessive/forms",
+    "https://elon.io/grammar/polish/pronouns/possessive/jego-jej-ich",
+    "https://elon.io/grammar/polish/pronouns/demonstrative/ten-ta-to",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

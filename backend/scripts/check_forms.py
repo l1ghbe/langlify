@@ -211,7 +211,14 @@ def readings(word: str) -> set[str]:
 
 # Letters, and words of any kind: the dictionary only has to know them.
 SOUNDS = "pl.sounds."
-PHRASES = {"pl.words.start", "pl.words.first", "pl.words.signs"}
+PHRASES = {
+    "pl.words.start",
+    "pl.words.first",
+    "pl.words.signs",
+    "pl.words.ask",
+    "pl.words.day",
+    "pl.words.messages",
+}
 
 
 def check_known(name: str, text: str) -> None:

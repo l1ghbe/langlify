@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.home.a1",
+  "sources": [
+    "https://en.wiktionary.org/wiki/dom",
+    "https://en.wiktionary.org/wiki/sypialnia",
+    "https://en.wiktionary.org/wiki/salon",
+    "https://en.wiktionary.org/wiki/stół",
+    "https://en.wiktionary.org/wiki/krzesło",
+    "https://en.wiktionary.org/wiki/łóżko",
+    "https://en.wiktionary.org/wiki/szafa",
+    "https://en.wiktionary.org/wiki/lampa",
+    "https://en.wiktionary.org/wiki/okno",
+    "https://en.wiktionary.org/wiki/drzwi",
+    "https://en.wiktionary.org/wiki/lodówka",
+    "https://en.wiktionary.org/wiki/ogród"
+  ],
+  "exercises": [
+    {
+      "id": "pl-hma-001",
+      "kind": "word",
+      "before": "Mleko jest w ",
+      "after": ".",
+      "options": [
+        "szafie",
+        "sypialni",
+        "lodówce"
+      ],
+      "accepted": [
+        "lodówce"
+      ],
+      "translation": {
+        "ru": "Молоко в холодильнике.",
+        "en": "The milk is in the fridge."
+      },
+      "reason": {
+        "ru": "Lodówka от lód, «лёд».",
+        "en": "Lodówka comes from lód, ice."
+      },
+      "mistakes": {
+        "szafie": {
+          "ru": "Szafie это шкаф.",
+          "en": "Szafie means: wardrobe."
+        },
+        "sypialni": {
+          "ru": "Sypialni это спальня.",
+          "en": "Sypialni means: bedroom."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-002",
+      "kind": "word",
+      "before": "Śpię na dużym ",
+      "after": ".",
+      "options": [
+        "krześle",
+        "łóżku",
+        "oknie"
+      ],
+      "accepted": [
+        "łóżku"
+      ],
+      "translation": {
+        "ru": "Я сплю на большой кровати.",
+        "en": "I sleep on a big bed."
+      },
+      "reason": {
+        "ru": "Łóżko: место, где лежат.",
+        "en": "Łóżko is a bed."
+      },
+      "mistakes": {
+        "krześle": {
+          "ru": "Krześle это стул.",
+          "en": "Krześle means: chair."
+        },
+        "oknie": {
+          "ru": "Oknie это окно.",
+          "en": "Oknie means: window."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-003",
+      "kind": "word",
+      "before": "Usiądź na ",
+      "after": ".",
+      "options": [
+        "krześle",
+        "łóżku",
+        "oknie"
+      ],
+      "accepted": [
+        "krześle"
+      ],
+      "translation": {
+        "ru": "Садись на стул.",
+        "en": "Sit down on the chair."
+      },
+      "reason": {
+        "ru": "Krzesło это стул.",
+        "en": "Krzesło is a chair."
+      },
+      "mistakes": {
+        "łóżku": {
+          "ru": "Łóżku это кровать.",
+          "en": "Łóżku means: bed."
+        },
+        "oknie": {
+          "ru": "Oknie это окно.",
+          "en": "Oknie means: window."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-004",
+      "kind": "word",
+      "before": "Zamknij ",
+      "after": "!",
+      "options": [
+        "okna",
+        "szafy",
+        "drzwi"
+      ],
+      "accepted": [
+        "drzwi"
+      ],
+      "translation": {
+        "ru": "Закрой дверь!",
+        "en": "Close the door!"
+      },
+      "reason": {
+        "ru": "Drzwi всегда во множественном числе, как «двери».",
+        "en": "Drzwi is always plural."
+      },
+      "mistakes": {
+        "okna": {
+          "ru": "Okna это окна.",
+          "en": "Okna means: windows."
+        },
+        "szafy": {
+          "ru": "Szafy это шкафы.",
+          "en": "Szafy means: wardrobes."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-005",
+      "kind": "word",
+      "before": "Śpimy w ",
+      "after": ".",
+      "options": [
+        "lodówce",
+        "sypialni",
+        "szafie"
+      ],
+      "accepted": [
+        "sypialni"
+      ],
+      "translation": {
+        "ru": "Мы спим в спальне.",
+        "en": "We sleep in the bedroom."
+      },
+      "reason": {
+        "ru": "В sypialnia спят: spać.",
+        "en": "You sleep, spać, in a sypialnia."
+      },
+      "mistakes": {
+        "lodówce": {
+          "ru": "Lodówce это холодильник.",
+          "en": "Lodówce means: fridge."
+        },
+        "szafie": {
+          "ru": "Szafie это шкаф.",
+          "en": "Szafie means: wardrobe."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-006",
+      "kind": "word",
+      "before": "Zupa jest na ",
+      "after": ".",
+      "options": [
+        "stole",
+        "domu",
+        "ogrodzie"
+      ],
+      "accepted": [
+        "stole"
+      ],
+      "translation": {
+        "ru": "Суп на столе.",
+        "en": "The soup is on the table."
+      },
+      "reason": {
+        "ru": "Stół меняет ó на o: na stole.",
+        "en": "Stół changes ó to o: na stole."
+      },
+      "mistakes": {
+        "domu": {
+          "ru": "Domu это дом.",
+          "en": "Domu means: house, home."
+        },
+        "ogrodzie": {
+          "ru": "Ogrodzie это сад.",
+          "en": "Ogrodzie means: garden."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-007",
+      "kind": "word",
+      "before": "Dzieci bawią się w ",
+      "after": ".",
+      "options": [
+        "salonie",
+        "stole",
+        "ogrodzie"
+      ],
+      "accepted": [
+        "ogrodzie"
+      ],
+      "translation": {
+        "ru": "Дети играют в саду.",
+        "en": "The children are playing in the garden."
+      },
+      "reason": {
+        "ru": "Ogród это сад.",
+        "en": "Ogród is a garden."
+      },
+      "mistakes": {
+        "salonie": {
+          "ru": "Salonie это гостиная.",
+          "en": "Salonie means: living room."
+        },
+        "stole": {
+          "ru": "Stole это стол.",
+          "en": "Stole means: table."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-008",
+      "kind": "word",
+      "before": "Koszula jest w ",
+      "after": ".",
+      "options": [
+        "lodówce",
+        "szafie",
+        "lampie"
+      ],
+      "accepted": [
+        "szafie"
+      ],
+      "translation": {
+        "ru": "Рубашка в шкафу.",
+        "en": "The shirt is in the wardrobe."
+      },
+      "reason": {
+        "ru": "Szafa это шкаф.",
+        "en": "Szafa is a wardrobe."
+      },
+      "mistakes": {
+        "lodówce": {
+          "ru": "Lodówce это холодильник.",
+          "en": "Lodówce means: fridge."
+        },
+        "lampie": {
+          "ru": "Lampie это лампа.",
+          "en": "Lampie means: lamp."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-009",
+      "kind": "word",
+      "before": "Otwórz ",
+      "after": ", jest gorąco.",
+      "options": [
+        "okno",
+        "łóżko",
+        "krzesło"
+      ],
+      "accepted": [
+        "okno"
+      ],
+      "translation": {
+        "ru": "Открой окно, жарко.",
+        "en": "Open the window, it is hot."
+      },
+      "reason": {
+        "ru": "Okno это «окно».",
+        "en": "Okno is a window."
+      },
+      "mistakes": {
+        "łóżko": {
+          "ru": "Łóżko это кровать.",
+          "en": "Łóżko means: bed."
+        },
+        "krzesło": {
+          "ru": "Krzesło это стул.",
+          "en": "Krzesło means: chair."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-010",
+      "kind": "word",
+      "before": "Oglądamy film w ",
+      "after": ".",
+      "options": [
+        "ogrodzie",
+        "stole",
+        "salonie"
+      ],
+      "accepted": [
+        "salonie"
+      ],
+      "translation": {
+        "ru": "Мы смотрим фильм в гостиной.",
+        "en": "We are watching a film in the living room."
+      },
+      "reason": {
+        "ru": "Salon это гостиная.",
+        "en": "Salon is a living room."
+      },
+      "mistakes": {
+        "ogrodzie": {
+          "ru": "Ogrodzie это сад.",
+          "en": "Ogrodzie means: garden."
+        },
+        "stole": {
+          "ru": "Stole это стол.",
+          "en": "Stole means: table."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

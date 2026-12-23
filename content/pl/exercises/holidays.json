@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.holidays",
+  "sources": [
+    "https://en.wiktionary.org/wiki/święto",
+    "https://en.wiktionary.org/wiki/urodziny",
+    "https://en.wiktionary.org/wiki/imieniny",
+    "https://en.wiktionary.org/wiki/prezent",
+    "https://en.wiktionary.org/wiki/tort",
+    "https://en.wiktionary.org/wiki/kwiat",
+    "https://en.wiktionary.org/wiki/życzenia",
+    "https://en.wiktionary.org/wiki/gość",
+    "https://en.wiktionary.org/wiki/impreza",
+    "https://en.wiktionary.org/wiki/wesele",
+    "https://en.wiktionary.org/wiki/choinka",
+    "https://en.wiktionary.org/wiki/Wielkanoc"
+  ],
+  "exercises": [
+    {
+      "id": "pl-hol-001",
+      "kind": "word",
+      "before": "Mam dzisiaj ",
+      "after": ".",
+      "options": [
+        "imieniny",
+        "życzenia",
+        "urodziny"
+      ],
+      "accepted": [
+        "urodziny"
+      ],
+      "translation": {
+        "ru": "У меня сегодня день рождения.",
+        "en": "It is my birthday today."
+      },
+      "reason": {
+        "ru": "Urodziny от urodzić się, «родиться».",
+        "en": "Urodziny comes from urodzić się, to be born."
+      },
+      "mistakes": {
+        "imieniny": {
+          "ru": "Imieniny это именины.",
+          "en": "Imieniny means: name day."
+        },
+        "życzenia": {
+          "ru": "Życzenia это пожелания.",
+          "en": "Życzenia means: wishes."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-002",
+      "kind": "word",
+      "before": "To ",
+      "after": " dla ciebie.",
+      "options": [
+        "gość",
+        "prezent",
+        "tort"
+      ],
+      "accepted": [
+        "prezent"
+      ],
+      "translation": {
+        "ru": "Это подарок для тебя.",
+        "en": "This is a present for you."
+      },
+      "reason": {
+        "ru": "Prezent это подарок.",
+        "en": "Prezent is a present."
+      },
+      "mistakes": {
+        "gość": {
+          "ru": "Gość это гость.",
+          "en": "Gość means: guest."
+        },
+        "tort": {
+          "ru": "Tort это торт.",
+          "en": "Tort means: birthday cake."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-003",
+      "kind": "word",
+      "before": "Najlepsze ",
+      "after": "!",
+      "options": [
+        "życzenia",
+        "święta",
+        "ciasta"
+      ],
+      "accepted": [
+        "życzenia"
+      ],
+      "translation": {
+        "ru": "Наилучшие пожелания!",
+        "en": "Best wishes!"
+      },
+      "reason": {
+        "ru": "Życzyć это «желать», życzenia это пожелания.",
+        "en": "Życzyć is to wish."
+      },
+      "mistakes": {
+        "święta": {
+          "ru": "Święta это праздник.",
+          "en": "Święta means: holiday."
+        },
+        "ciasta": {
+          "ru": "Ciasta это пироги.",
+          "en": "Ciasta means: cakes."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-004",
+      "kind": "word",
+      "before": "",
+      "after": " stoi w domu od grudnia.",
+      "options": [
+        "Impreza",
+        "Lampa",
+        "Choinka"
+      ],
+      "accepted": [
+        "Choinka"
+      ],
+      "translation": {
+        "ru": "Ёлка стоит дома с декабря.",
+        "en": "The Christmas tree has been in the house since December."
+      },
+      "reason": {
+        "ru": "Choinka это рождественская ёлка.",
+        "en": "Choinka is a Christmas tree."
+      },
+      "mistakes": {
+        "Impreza": {
+          "ru": "Impreza это вечеринка.",
+          "en": "Impreza means: party."
+        },
+        "Lampa": {
+          "ru": "Lampa это лампа.",
+          "en": "Lampa means: a lamp."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-005",
+      "kind": "word",
+      "before": "Kupiłam mamie ",
+      "after": ".",
+      "options": [
+        "prezenty",
+        "kwiaty",
+        "torty"
+      ],
+      "accepted": [
+        "kwiaty"
+      ],
+      "translation": {
+        "ru": "Я купила маме цветы. (Говорит женщина.)",
+        "en": "I bought flowers for Mum. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Kwiat: kw на месте «цв».",
+        "en": "Kwiat is a flower. April, kwiecień, is named after it."
+      },
+      "mistakes": {
+        "prezenty": {
+          "ru": "Prezenty это подарок.",
+          "en": "Prezenty means: present."
+        },
+        "torty": {
+          "ru": "Torty это торт.",
+          "en": "Torty means: birthday cake."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-006",
+      "kind": "word",
+      "before": "Dzisiaj przyjdą ",
+      "after": ".",
+      "options": [
+        "goście",
+        "kwiaty",
+        "prezenty"
+      ],
+      "accepted": [
+        "goście"
+      ],
+      "translation": {
+        "ru": "Сегодня придут гости.",
+        "en": "Guests are coming today."
+      },
+      "reason": {
+        "ru": "Gość это гость, goście это гости.",
+        "en": "Gość and “guest” are old relatives."
+      },
+      "mistakes": {
+        "kwiaty": {
+          "ru": "Kwiaty это цветок.",
+          "en": "Kwiaty means: flower."
+        },
+        "prezenty": {
+          "ru": "Prezenty это подарок.",
+          "en": "Prezenty means: present."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-007",
+      "kind": "word",
+      "before": "Jutro jest ",
+      "after": ", sklepy są zamknięte.",
+      "options": [
+        "wesele",
+        "kino",
+        "święto"
+      ],
+      "accepted": [
+        "święto"
+      ],
+      "translation": {
+        "ru": "Завтра праздник, магазины закрыты.",
+        "en": "Tomorrow is a holiday, the shops are closed."
+      },
+      "reason": {
+        "ru": "Święto это праздник.",
+        "en": "Święto is a holiday."
+      },
+      "mistakes": {
+        "wesele": {
+          "ru": "Wesele это свадьба.",
+          "en": "Wesele means: wedding party."
+        },
+        "kino": {
+          "ru": "Kino это кино.",
+          "en": "Kino means: a cinema."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-008",
+      "kind": "word",
+      "before": "Idziemy na ",
+      "after": " brata.",
+      "options": [
+        "święto",
+        "wesele",
+        "zdjęcie"
+      ],
+      "accepted": [
+        "wesele"
+      ],
+      "translation": {
+        "ru": "Мой брат женится, мы идём на свадьбу.",
+        "en": "My brother is getting married, we are going to the wedding."
+      },
+      "reason": {
+        "ru": "Wesele это праздник после венчания.",
+        "en": "Wesele is the party after the ceremony."
+      },
+      "mistakes": {
+        "święto": {
+          "ru": "Święto это праздник.",
+          "en": "Święto means: holiday."
+        },
+        "zdjęcie": {
+          "ru": "Zdjęcie это фотография.",
+          "en": "Zdjęcie means: a photo."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-009",
+      "kind": "word",
+      "before": "W sobotę jest ",
+      "after": " u Kasi.",
+      "options": [
+        "impreza",
+        "choinka",
+        "kolacja"
+      ],
+      "accepted": [
+        "impreza"
+      ],
+      "translation": {
+        "ru": "В субботу вечеринка у Кати.",
+        "en": "There is a party at Kasia’s on Saturday."
+      },
+      "reason": {
+        "ru": "Impreza это вечеринка.",
+        "en": "Impreza is a party."
+      },
+      "mistakes": {
+        "choinka": {
+          "ru": "Choinka это ёлка.",
+          "en": "Choinka means: Christmas tree."
+        },
+        "kolacja": {
+          "ru": "Kolacja это ужин.",
+          "en": "Kolacja means: supper."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-010",
+      "kind": "word",
+      "before": "",
+      "after": " w tym roku jest w kwietniu.",
+      "options": [
+        "Zima",
+        "Impreza",
+        "Wielkanoc"
+      ],
+      "accepted": [
+        "Wielkanoc"
+      ],
+      "translation": {
+        "ru": "Пасха в этом году в апреле.",
+        "en": "Easter is in April this year."
+      },
+      "reason": {
+        "ru": "Wielka noc это «великая ночь».",
+        "en": "Wielka noc is a “great night”."
+      },
+      "mistakes": {
+        "Zima": {
+          "ru": "Zima это зима.",
+          "en": "Zima means: winter."
+        },
+        "Impreza": {
+          "ru": "Impreza это вечеринка.",
+          "en": "Impreza means: party."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

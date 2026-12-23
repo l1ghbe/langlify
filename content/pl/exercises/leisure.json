@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.leisure",
+  "sources": [
+    "https://en.wiktionary.org/wiki/film",
+    "https://en.wiktionary.org/wiki/kino",
+    "https://en.wiktionary.org/wiki/muzyka",
+    "https://en.wiktionary.org/wiki/książka",
+    "https://en.wiktionary.org/wiki/piłka",
+    "https://en.wiktionary.org/wiki/rower",
+    "https://en.wiktionary.org/wiki/basen",
+    "https://en.wiktionary.org/wiki/spacer",
+    "https://en.wiktionary.org/wiki/gra",
+    "https://en.wiktionary.org/wiki/zdjęcie",
+    "https://en.wiktionary.org/wiki/mecz",
+    "https://en.wiktionary.org/wiki/góry"
+  ],
+  "exercises": [
+    {
+      "id": "pl-lei-001",
+      "kind": "word",
+      "before": "Wieczorem czytam ",
+      "after": ".",
+      "options": [
+        "muzykę",
+        "piłkę",
+        "książkę"
+      ],
+      "accepted": [
+        "książkę"
+      ],
+      "translation": {
+        "ru": "Вечером я читаю книгу.",
+        "en": "In the evening I read a book."
+      },
+      "reason": {
+        "ru": "Książka это книга.",
+        "en": "Książka is a book."
+      },
+      "mistakes": {
+        "muzykę": {
+          "ru": "Muzykę это музыка.",
+          "en": "Muzykę means: music."
+        },
+        "piłkę": {
+          "ru": "Piłkę это мяч.",
+          "en": "Piłkę means: ball."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-002",
+      "kind": "word",
+      "before": "Chodźmy na ",
+      "after": "!",
+      "options": [
+        "mecz",
+        "spacer",
+        "film"
+      ],
+      "accepted": [
+        "spacer"
+      ],
+      "translation": {
+        "ru": "Пойдём гулять!",
+        "en": "Let us go for a walk!"
+      },
+      "reason": {
+        "ru": "Spacer это прогулка.",
+        "en": "Spacer is a walk."
+      },
+      "mistakes": {
+        "mecz": {
+          "ru": "Mecz это матч.",
+          "en": "Mecz means: match."
+        },
+        "film": {
+          "ru": "Film это фильм.",
+          "en": "Film means: film."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-003",
+      "kind": "word",
+      "before": "Słucham ",
+      "after": ".",
+      "options": [
+        "muzyki",
+        "książki",
+        "gry"
+      ],
+      "accepted": [
+        "muzyki"
+      ],
+      "translation": {
+        "ru": "Я слушаю музыку.",
+        "en": "I am listening to music."
+      },
+      "reason": {
+        "ru": "Słuchać требует родительного: muzyki.",
+        "en": "After słuchać the ending is -i or -y: muzyki."
+      },
+      "mistakes": {
+        "książki": {
+          "ru": "Książki это книга.",
+          "en": "Książki means: book."
+        },
+        "gry": {
+          "ru": "Gry это игра.",
+          "en": "Gry means: game."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-004",
+      "kind": "word",
+      "before": "Dzieci grają w ",
+      "after": ".",
+      "options": [
+        "książkę",
+        "muzykę",
+        "piłkę"
+      ],
+      "accepted": [
+        "piłkę"
+      ],
+      "translation": {
+        "ru": "Дети играют в мяч.",
+        "en": "The children are playing ball."
+      },
+      "reason": {
+        "ru": "Piłka это мяч.",
+        "en": "Piłka is a ball."
+      },
+      "mistakes": {
+        "książkę": {
+          "ru": "Książkę это книга.",
+          "en": "Książkę means: book."
+        },
+        "muzykę": {
+          "ru": "Muzykę это музыка.",
+          "en": "Muzykę means: music."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-005",
+      "kind": "word",
+      "before": "Jadę do pracy ",
+      "after": ".",
+      "options": [
+        "basenem",
+        "rowerem",
+        "spacerem"
+      ],
+      "accepted": [
+        "rowerem"
+      ],
+      "translation": {
+        "ru": "Я еду на работу на велосипеде.",
+        "en": "I go to work by bicycle."
+      },
+      "reason": {
+        "ru": "Rower: от марки велосипедов Rover.",
+        "en": "Rower comes from the English brand Rover."
+      },
+      "mistakes": {
+        "basenem": {
+          "ru": "Basenem это бассейн.",
+          "en": "Basenem means: swimming pool."
+        },
+        "spacerem": {
+          "ru": "Spacerem это прогулка.",
+          "en": "Spacerem means: walk."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-006",
+      "kind": "word",
+      "before": "Zrób mi ",
+      "after": "!",
+      "options": [
+        "zdjęcie",
+        "kino",
+        "ciasto"
+      ],
+      "accepted": [
+        "zdjęcie"
+      ],
+      "translation": {
+        "ru": "Сделай мне фотографию!",
+        "en": "Take a photo of me!"
+      },
+      "reason": {
+        "ru": "Фотографию «делают»: robić zdjęcie.",
+        "en": "You “make” a photo: robić zdjęcie."
+      },
+      "mistakes": {
+        "kino": {
+          "ru": "Kino это кино, кинотеатр.",
+          "en": "Kino means: cinema."
+        },
+        "ciasto": {
+          "ru": "Ciasto это пирог.",
+          "en": "Ciasto means: a cake."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-007",
+      "kind": "word",
+      "before": "Idziemy do ",
+      "after": ".",
+      "options": [
+        "zdjęcia",
+        "okna",
+        "kina"
+      ],
+      "accepted": [
+        "kina"
+      ],
+      "translation": {
+        "ru": "Мы идём в кино.",
+        "en": "We are going to the cinema."
+      },
+      "reason": {
+        "ru": "По-русски «кино» не меняется, по-польски: do kina.",
+        "en": "After do: kino, do kina."
+      },
+      "mistakes": {
+        "zdjęcia": {
+          "ru": "Zdjęcia это фотография.",
+          "en": "Zdjęcia means: photo."
+        },
+        "okna": {
+          "ru": "Okna это окно.",
+          "en": "Okna means: a window."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-008",
+      "kind": "word",
+      "before": "Pływam w ",
+      "after": ".",
+      "options": [
+        "rowerze",
+        "basenie",
+        "filmie"
+      ],
+      "accepted": [
+        "basenie"
+      ],
+      "translation": {
+        "ru": "Я плаваю в бассейне.",
+        "en": "I swim in the pool."
+      },
+      "reason": {
+        "ru": "Basen это бассейн.",
+        "en": "Basen is a pool."
+      },
+      "mistakes": {
+        "rowerze": {
+          "ru": "Rowerze это велосипед.",
+          "en": "Rowerze means: bicycle."
+        },
+        "filmie": {
+          "ru": "Filmie это фильм.",
+          "en": "Filmie means: film."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-009",
+      "kind": "word",
+      "before": "Polska gra dzisiaj ważny ",
+      "after": ".",
+      "options": [
+        "mecz",
+        "spacer",
+        "basen"
+      ],
+      "accepted": [
+        "mecz"
+      ],
+      "translation": {
+        "ru": "Сегодня Польша играет важный матч.",
+        "en": "Poland is playing an important match today."
+      },
+      "reason": {
+        "ru": "Mecz это матч.",
+        "en": "Mecz is a match."
+      },
+      "mistakes": {
+        "spacer": {
+          "ru": "Spacer это прогулка.",
+          "en": "Spacer means: walk."
+        },
+        "basen": {
+          "ru": "Basen это бассейн.",
+          "en": "Basen means: swimming pool."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lei-010",
+      "kind": "word",
+      "before": "Jedziemy w ",
+      "after": ".",
+      "options": [
+        "gry",
+        "lasy",
+        "góry"
+      ],
+      "accepted": [
+        "góry"
+      ],
+      "translation": {
+        "ru": "Мы едем в горы.",
+        "en": "We are going to the mountains."
+      },
+      "reason": {
+        "ru": "Góry и gry отличает одна буква: горы и игры.",
+        "en": "One letter makes the difference: góry, mountains, and gry, games."
+      },
+      "mistakes": {
+        "gry": {
+          "ru": "Gry это игра.",
+          "en": "Gry means: game."
+        },
+        "lasy": {
+          "ru": "Lasy это леса.",
+          "en": "Lasy means: forests."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

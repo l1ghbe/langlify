@@ -1,0 +1,492 @@
+{
+  "skill": "pl.sentence.adjectives.a1",
+  "sources": [
+    "https://elon.io/grammar/polish/adjectives/agreement-overview",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-ada-001",
+      "kind": "ending",
+      "before": "To jest now",
+      "after": " dom.",
+      "options": [
+        "a",
+        "e",
+        "y"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "translation": {
+        "ru": "Это новый дом.",
+        "en": "This is a new house."
+      },
+      "reason": {
+        "ru": "Dom это «он», поэтому nowy.",
+        "en": "Dom is a he, so nowy."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "-a говорят о слове «она»: nowa praca.",
+          "en": "-a is for a she word: nowa praca."
+        },
+        "e": {
+          "ru": "-e говорят о слове «оно»: nowe okno.",
+          "en": "-e is for an it word: nowe okno."
+        }
+      },
+      "form": "sg:nom:m3",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-002",
+      "kind": "ending",
+      "before": "To jest dobr",
+      "after": " książka.",
+      "options": [
+        "y",
+        "a",
+        "e"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Это хорошая книга.",
+        "en": "This is a good book."
+      },
+      "reason": {
+        "ru": "Książka это «она», на конце -a.",
+        "en": "Książka ends in -a: a she."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "-y говорят о слове «он»: dobry film.",
+          "en": "-y is for a he word: dobry film."
+        },
+        "e": {
+          "ru": "-e говорят о слове «оно»: dobre wino.",
+          "en": "-e is for an it word: dobre wino."
+        }
+      },
+      "form": "sg:nom:f",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-003",
+      "kind": "ending",
+      "before": "To jest mał",
+      "after": " okno.",
+      "options": [
+        "e",
+        "y",
+        "a"
+      ],
+      "accepted": [
+        "e"
+      ],
+      "translation": {
+        "ru": "Это маленькое окно.",
+        "en": "This is a small window."
+      },
+      "reason": {
+        "ru": "Okno это «оно»: małe.",
+        "en": "Okno ends in -o: an it, so małe."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "-y говорят о слове «он»: mały pokój.",
+          "en": "-y is for a he word: mały pokój."
+        },
+        "a": {
+          "ru": "-a говорят о слове «она»: mała kuchnia.",
+          "en": "-a is for a she word: mała kuchnia."
+        }
+      },
+      "form": "sg:nom:n",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-004",
+      "kind": "ending",
+      "before": "Ta kawa jest gorąc",
+      "after": ".",
+      "options": [
+        "y",
+        "e",
+        "a"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Этот кофе горячий.",
+        "en": "This coffee is hot."
+      },
+      "reason": {
+        "ru": "Kawa кончается на -a, поэтому gorąca.",
+        "en": "Kawa ends in -a, so gorąca."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Так по-русски: «горячий кофе». Но kawa это «она».",
+          "en": "-y is for a he word, and kawa is a she."
+        },
+        "e": {
+          "ru": "-e говорят о слове «оно»: gorące mleko.",
+          "en": "-e is for an it word: gorące mleko."
+        }
+      },
+      "form": "sg:nom:f",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-005",
+      "kind": "ending",
+      "before": "Mój brat jest wysok",
+      "after": ".",
+      "options": [
+        "a",
+        "i",
+        "ie"
+      ],
+      "accepted": [
+        "i"
+      ],
+      "translation": {
+        "ru": "Мой брат высокий.",
+        "en": "My brother is tall."
+      },
+      "reason": {
+        "ru": "После k пишут i, а не y.",
+        "en": "After k you write i, not y."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Wysoka говорят о женщине.",
+          "en": "Wysoka is for a woman."
+        },
+        "ie": {
+          "ru": "Wysokie говорят о слове «оно»: wysokie okno.",
+          "en": "Wysokie is for an it word: wysokie okno."
+        }
+      },
+      "form": "sg:nom:m1",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-006",
+      "kind": "ending",
+      "before": "To jest drog",
+      "after": " mieszkanie.",
+      "options": [
+        "ie",
+        "i",
+        "a"
+      ],
+      "accepted": [
+        "ie"
+      ],
+      "translation": {
+        "ru": "Это дорогая квартира.",
+        "en": "This is an expensive flat."
+      },
+      "reason": {
+        "ru": "Mieszkanie это «оно», а после g пишут ie.",
+        "en": "Mieszkanie is an it, and after g you write ie."
+      },
+      "mistakes": {
+        "i": {
+          "ru": "Drogi говорят о слове «он»: drogi hotel.",
+          "en": "Drogi is for a he word: drogi hotel."
+        },
+        "a": {
+          "ru": "Droga говорят о слове «она»: droga restauracja.",
+          "en": "Droga is for a she word: droga restauracja."
+        }
+      },
+      "form": "sg:nom:n",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-007",
+      "kind": "ending",
+      "before": "To są piękn",
+      "after": " kwiaty.",
+      "options": [
+        "y",
+        "a",
+        "e"
+      ],
+      "accepted": [
+        "e"
+      ],
+      "translation": {
+        "ru": "Это красивые цветы.",
+        "en": "These are beautiful flowers."
+      },
+      "reason": {
+        "ru": "Много вещей: -e, piękne.",
+        "en": "Many things take -e: piękne."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Piękny это один цветок.",
+          "en": "Piękny is for one flower."
+        },
+        "a": {
+          "ru": "Piękna говорят о слове «она»: piękna róża.",
+          "en": "Piękna is for a she word: piękna róża."
+        }
+      },
+      "form": "pl:nom:m3",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-008",
+      "kind": "ending",
+      "before": "Jak",
+      "after": " jest dzisiaj pogoda?",
+      "options": [
+        "i",
+        "a",
+        "ie"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Какая сегодня погода?",
+        "en": "What is the weather like today?"
+      },
+      "reason": {
+        "ru": "Pogoda это «она»: jaka.",
+        "en": "Pogoda is a she: jaka."
+      },
+      "mistakes": {
+        "i": {
+          "ru": "Jaki спрашивает о слове «он»: jaki dzień?",
+          "en": "Jaki asks about a he word: jaki dzień?"
+        },
+        "ie": {
+          "ru": "Jakie спрашивает о слове «оно»: jakie miasto?",
+          "en": "Jakie asks about an it word: jakie miasto?"
+        }
+      },
+      "form": "sg:nom:f",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-009",
+      "kind": "ending",
+      "before": "Moja siostra jest zmęczon",
+      "after": ".",
+      "options": [
+        "a",
+        "y",
+        "e"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Моя сестра устала.",
+        "en": "My sister is tired."
+      },
+      "reason": {
+        "ru": "О сестре говорят zmęczona.",
+        "en": "For a sister say zmęczona."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Zmęczony говорит о себе мужчина.",
+          "en": "Zmęczony is for a man."
+        },
+        "e": {
+          "ru": "Zmęczone говорят о ребёнке: zmęczone dziecko.",
+          "en": "Zmęczone is for a child: zmęczone dziecko."
+        }
+      },
+      "form": "sg:nom:f",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-010",
+      "kind": "ending",
+      "before": "To jest spokojn",
+      "after": " miasto.",
+      "options": [
+        "y",
+        "a",
+        "e"
+      ],
+      "accepted": [
+        "e"
+      ],
+      "translation": {
+        "ru": "Это тихий город.",
+        "en": "This is a quiet town."
+      },
+      "reason": {
+        "ru": "Miasto кончается на -o, поэтому spokojne.",
+        "en": "Miasto ends in -o, so spokojne."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "«Город» по-русски он, а miasto это «оно».",
+          "en": "-y is for a he word, and miasto is an it."
+        },
+        "a": {
+          "ru": "-a говорят о слове «она»: spokojna ulica.",
+          "en": "-a is for a she word: spokojna ulica."
+        }
+      },
+      "form": "sg:nom:n",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-011",
+      "kind": "order",
+      "accepted": [
+        "To jest nowa praca."
+      ],
+      "extra": [
+        "nowy"
+      ],
+      "translation": {
+        "ru": "Это новая работа.",
+        "en": "This is a new job."
+      },
+      "reason": {
+        "ru": "Praca это «она»: nowa.",
+        "en": "Praca is a she: nowa."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-012",
+      "kind": "order",
+      "accepted": [
+        "Nasze mieszkanie jest małe."
+      ],
+      "extra": [
+        "mała"
+      ],
+      "translation": {
+        "ru": "Наша квартира маленькая.",
+        "en": "Our flat is small."
+      },
+      "reason": {
+        "ru": "«Квартира» она, а mieszkanie «оно»: małe.",
+        "en": "Mieszkanie ends in -e: an it, so małe."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-013",
+      "kind": "correct",
+      "accepted": [
+        "Ta herbata jest dobra."
+      ],
+      "wrong": "Ta herbata jest dobry.",
+      "translation": {
+        "ru": "Этот чай хороший.",
+        "en": "This tea is good."
+      },
+      "reason": {
+        "ru": "Herbata это «она», хотя по-русски «чай» он.",
+        "en": "Herbata is a she: dobra."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ada-014",
+      "kind": "translate",
+      "accepted": [
+        "To jest stary dom.",
+        "To stary dom."
+      ],
+      "hint": "to, być, stary, dom",
+      "translation": {
+        "ru": "Это старый дом.",
+        "en": "This is an old house."
+      },
+      "reason": {
+        "ru": "Dom это «он»: stary.",
+        "en": "Dom is a he: stary."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

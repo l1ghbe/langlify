@@ -135,11 +135,15 @@ Cervantes for Spanish and France Éducation international for French.
 
 | Level | Taught, but at a higher level than in the programme | Not taught yet |
 | --- | --- | --- |
-| A1 | Adjectives, pronouns, simple conjunctions, home, health, travel | About me, jobs, looks, my day, days and weather, free time, shopping, places and services, holidays, asking to repeat, messages and forms |
+| A1 | | Nothing from the list of themes. Talks between two people are only in the test, and the list of words is our own |
 | A2 | Comparison, `żeby` | Clothes, luggage, renting, phone calls, invitations, bank and post office, nature, forms for groups with a man (`mili panowie`) |
 | B1 | | Ten of the sixteen themes, formal letters outside the exam tasks |
 
-Next, the missing A1 topics are written first, because everything else stands on them.
+A1 came first, because everything else stands on it. It now has twelve more word topics: about me and
+jobs, questions and "please repeat", messages and forms, my day, days of the week, months, weather, looks
+and character, shopping, the town, free time, holidays. Home, health, travel, adjectives, pronouns and
+linking words start at A1 with a simple part, and their old part stays at B1 with its progress.
+A2 is next.
 
 ### Exam B1
 
@@ -201,8 +205,8 @@ are not shown.
 | A1 stories | 3 |
 | Case topics | 7: nominative, genitive, dative, accusative, instrumental, locative, vocative |
 | Verb topics | 6: present, past and future tense, verb aspect, the imperative, the conditional. Aspect has a second part, how to form a pair |
-| Sentence topics (B1) | 5: adjectives, comparing, pronouns, linking words, `który` |
-| Word topics | 8: drinks, food, colours, family; for B1 home, work, health, travel; about 12 words in each part |
+| Sentence topics | 5: adjectives, pronouns and linking words (A1 and B1), comparing and `który` (B1) |
+| Word topics | 20 after the three of A0; the list for A1 is in "What a level means"; about 12 words in each part |
 | Rule pages | 1 per grammar topic |
 | Word lists | 1 per word topic |
 | Exercises | 10 choices per topic, and 4 whole sentences in every grammar topic |
@@ -609,7 +613,7 @@ The MVP is done when Ivan can:
 | Voice | Recordings by real people, spoken answers | An exercise `kind` can be added |
 | Google Cloud | Public release | The app already runs in containers |
 | Second target language | German A1: its own sections, rules, words and [keys](#keys-to-a-language) | A language is a content folder, and a test proves it |
-| More word topics | The themes of the B1 list that are still open: daily life, free time, education, shopping, services, the city, nature, holidays, society, culture | A topic is data, not code |
+| More word topics | The themes of the B1 list that are still open: education, society, culture; and B1 parts of the themes that have only an A1 one | A topic is data, not code |
 | More base languages | Ukrainian, Belarusian and others | Reasons are stored per language |
 
 Accounts must be finished before the app is available to anyone else.
@@ -709,5 +713,6 @@ Two steps, each with its own pull requests:
 11. Accounts with email and password. Done. Google comes later.
 12. B1 grammar beyond cases and verbs, in its own section "Sentences", and the first four B1 themes.
     Done. Then the other themes, one pull request for two or three of them.
+13. The missing A1 topics. Done. Then the A2 ones.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.

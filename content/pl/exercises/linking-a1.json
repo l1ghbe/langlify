@@ -1,0 +1,487 @@
+{
+  "skill": "pl.sentence.linking.a1",
+  "sources": [
+    "https://elon.io/grammar/polish/conjunctions/coordinating",
+    "https://elon.io/grammar/polish/conjunctions/cause-result",
+    "https://elon.io/grammar/polish/questions/yes-no-czy",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-lna-001",
+      "kind": "word",
+      "before": "Lubię kawę ",
+      "after": " herbatę.",
+      "options": [
+        "bo",
+        "więc",
+        "i"
+      ],
+      "accepted": [
+        "i"
+      ],
+      "translation": {
+        "ru": "Я люблю кофе и чай.",
+        "en": "I like coffee and tea."
+      },
+      "reason": {
+        "ru": "Просто добавляем: i.",
+        "en": "You only add one thing to another: i."
+      },
+      "mistakes": {
+        "bo": {
+          "ru": "Bo называет причину: потому что.",
+          "en": "Bo gives a reason: because."
+        },
+        "więc": {
+          "ru": "Więc называет итог: поэтому.",
+          "en": "Więc gives the result: so."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-002",
+      "kind": "word",
+      "before": "Ja mieszkam w Krakowie, ",
+      "after": " mój brat w Warszawie.",
+      "options": [
+        "bo",
+        "a",
+        "czy"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Я живу в Кракове, а мой брат в Варшаве.",
+        "en": "I live in Kraków, and my brother in Warsaw."
+      },
+      "reason": {
+        "ru": "Сравниваем двоих: a, как русское «а».",
+        "en": "Two people side by side: a, “while”."
+      },
+      "mistakes": {
+        "bo": {
+          "ru": "Bo называет причину: потому что.",
+          "en": "Bo gives a reason: because."
+        },
+        "czy": {
+          "ru": "Czy это «или» в вопросе.",
+          "en": "Czy is “or” in a question."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-003",
+      "kind": "word",
+      "before": "Mieszkanie jest małe, ",
+      "after": " ładne.",
+      "options": [
+        "ale",
+        "bo",
+        "więc"
+      ],
+      "accepted": [
+        "ale"
+      ],
+      "translation": {
+        "ru": "Квартира маленькая, но красивая.",
+        "en": "The flat is small but pretty."
+      },
+      "reason": {
+        "ru": "Маленькая, но всё-таки красивая: ale.",
+        "en": "Small, and still pretty: ale."
+      },
+      "mistakes": {
+        "bo": {
+          "ru": "Bo называет причину: потому что.",
+          "en": "Bo gives a reason: because."
+        },
+        "więc": {
+          "ru": "Więc называет итог: поэтому.",
+          "en": "Więc gives the result: so."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-004",
+      "kind": "word",
+      "before": "Kawa ",
+      "after": " herbata?",
+      "options": [
+        "bo",
+        "ale",
+        "czy"
+      ],
+      "accepted": [
+        "czy"
+      ],
+      "translation": {
+        "ru": "Кофе или чай?",
+        "en": "Coffee or tea?"
+      },
+      "reason": {
+        "ru": "Выбор в вопросе: czy.",
+        "en": "A choice in a question: czy."
+      },
+      "mistakes": {
+        "bo": {
+          "ru": "Bo называет причину: потому что.",
+          "en": "Bo gives a reason: because."
+        },
+        "ale": {
+          "ru": "Ale это «но».",
+          "en": "Ale is “but”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-005",
+      "kind": "word",
+      "before": "Nie idę do kina, ",
+      "after": " pracuję.",
+      "options": [
+        "więc",
+        "bo",
+        "czy"
+      ],
+      "accepted": [
+        "bo"
+      ],
+      "translation": {
+        "ru": "Я не иду в кино, потому что работаю.",
+        "en": "I am not going to the cinema because I am working."
+      },
+      "reason": {
+        "ru": "Почему не иду? Bo pracuję.",
+        "en": "Why not? Bo pracuję."
+      },
+      "mistakes": {
+        "więc": {
+          "ru": "Więc называет итог, а здесь причина.",
+          "en": "Więc gives the result, and here it is the reason."
+        },
+        "czy": {
+          "ru": "Czy это «или» в вопросе.",
+          "en": "Czy is “or” in a question."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-006",
+      "kind": "word",
+      "before": "Jestem chora, ",
+      "after": " idę do lekarza.",
+      "options": [
+        "więc",
+        "bo",
+        "ale"
+      ],
+      "accepted": [
+        "więc"
+      ],
+      "translation": {
+        "ru": "Я болею, поэтому иду к врачу. (Говорит женщина.)",
+        "en": "I am ill, so I am going to the doctor. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Сначала причина, потом итог: więc.",
+        "en": "The reason comes first, then the result: więc."
+      },
+      "mistakes": {
+        "bo": {
+          "ru": "Bo называет причину, а здесь итог.",
+          "en": "Bo gives the reason, and here it is the result."
+        },
+        "ale": {
+          "ru": "Ale это «но».",
+          "en": "Ale is “but”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-007",
+      "kind": "word",
+      "before": "",
+      "after": " mam czas, czytam.",
+      "options": [
+        "Ale",
+        "Dlaczego",
+        "Kiedy"
+      ],
+      "accepted": [
+        "Kiedy"
+      ],
+      "translation": {
+        "ru": "Когда у меня есть время, я читаю.",
+        "en": "When I have time, I read."
+      },
+      "reason": {
+        "ru": "Kiedy это «когда», и в вопросе, и внутри фразы.",
+        "en": "Kiedy is “when”, in a question and in a sentence."
+      },
+      "mistakes": {
+        "Ale": {
+          "ru": "Ale это «но».",
+          "en": "Ale is “but”."
+        },
+        "Dlaczego": {
+          "ru": "Dlaczego это «почему».",
+          "en": "Dlaczego is “why”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-008",
+      "kind": "word",
+      "before": "Chcę jeść, ",
+      "after": " nie mam pieniędzy.",
+      "options": [
+        "bo",
+        "ale",
+        "i"
+      ],
+      "accepted": [
+        "ale"
+      ],
+      "translation": {
+        "ru": "Я хочу есть, но у меня нет денег.",
+        "en": "I want to eat, but I have no money."
+      },
+      "reason": {
+        "ru": "Хочу, но не могу: ale.",
+        "en": "I want to, but I cannot: ale."
+      },
+      "mistakes": {
+        "bo": {
+          "ru": "Bo называет причину: потому что.",
+          "en": "Bo gives a reason: because."
+        },
+        "i": {
+          "ru": "I только добавляет, а здесь помеха.",
+          "en": "I only adds, and here something is in the way."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-009",
+      "kind": "word",
+      "before": "W sobotę spaceruję ",
+      "after": " czytam.",
+      "options": [
+        "lub",
+        "więc",
+        "bo"
+      ],
+      "accepted": [
+        "lub"
+      ],
+      "translation": {
+        "ru": "В субботу я гуляю или читаю.",
+        "en": "On Saturday I walk or read."
+      },
+      "reason": {
+        "ru": "Одно из двух, и это не вопрос: lub или albo.",
+        "en": "One of the two, and not a question: lub or albo."
+      },
+      "mistakes": {
+        "więc": {
+          "ru": "Więc называет итог: поэтому.",
+          "en": "Więc gives the result: so."
+        },
+        "bo": {
+          "ru": "Bo называет причину: потому что.",
+          "en": "Bo gives a reason: because."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-010",
+      "kind": "word",
+      "before": "Anna nie je mięsa, ",
+      "after": " zamawia zupę.",
+      "options": [
+        "bo",
+        "czy",
+        "więc"
+      ],
+      "accepted": [
+        "więc"
+      ],
+      "translation": {
+        "ru": "Анна не ест мяса, поэтому заказывает суп.",
+        "en": "Anna does not eat meat, so she orders soup."
+      },
+      "reason": {
+        "ru": "Сначала причина, потом итог: więc.",
+        "en": "First the reason, then the result: więc."
+      },
+      "mistakes": {
+        "bo": {
+          "ru": "Bo называет причину, а суп это итог.",
+          "en": "Bo gives the reason, and the soup is the result."
+        },
+        "czy": {
+          "ru": "Czy это «или» в вопросе.",
+          "en": "Czy is “or” in a question."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-011",
+      "kind": "order",
+      "accepted": [
+        "Mam psa i kota.",
+        "Mam kota i psa."
+      ],
+      "extra": [
+        "ale"
+      ],
+      "translation": {
+        "ru": "У меня есть собака и кошка.",
+        "en": "I have a dog and a cat."
+      },
+      "reason": {
+        "ru": "Просто добавляем: i.",
+        "en": "You only add: i."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-012",
+      "kind": "order",
+      "accepted": [
+        "Nie piję, bo prowadzę."
+      ],
+      "extra": [
+        "więc"
+      ],
+      "translation": {
+        "ru": "Я не пью, потому что я за рулём.",
+        "en": "I am not drinking because I am driving."
+      },
+      "reason": {
+        "ru": "Причина после bo.",
+        "en": "The reason comes after bo."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-013",
+      "kind": "correct",
+      "accepted": [
+        "Lubię herbatę, ale nie lubię kawy."
+      ],
+      "wrong": "Lubię herbatę, bo nie lubię kawy.",
+      "translation": {
+        "ru": "Я люблю чай, но не люблю кофе.",
+        "en": "I like tea, but I do not like coffee."
+      },
+      "reason": {
+        "ru": "Это не причина, а «но»: ale.",
+        "en": "It is not a reason but a “but”: ale."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lna-014",
+      "kind": "translate",
+      "accepted": [
+        "Idę spać, bo jestem zmęczony.",
+        "Idę spać, bo jestem zmęczona.",
+        "Ja idę spać, bo jestem zmęczony.",
+        "Ja idę spać, bo jestem zmęczona."
+      ],
+      "hint": "iść, spać, bo, być, zmęczony",
+      "translation": {
+        "ru": "Я иду спать, потому что устал(а).",
+        "en": "I am going to bed because I am tired."
+      },
+      "reason": {
+        "ru": "Перед bo запятая. Женщина скажет zmęczona.",
+        "en": "A comma before bo. A woman says zmęczona."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
