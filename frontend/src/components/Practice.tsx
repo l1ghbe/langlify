@@ -1,8 +1,9 @@
 import { keepPreviousData, useQuery, useQueryClient } from "@tanstack/react-query";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { HOME, Link } from "../router";
+import { warmUpVoices } from "../speech";
 import { useTargetLanguage } from "../targetLanguage";
 import { BackLink } from "./BackLink";
 import { EndingExercise } from "./EndingExercise";
@@ -40,6 +41,7 @@ export function Practice({ skillCode, back, following }: Props) {
   const { t, plural, language } = useI18n();
   const targetLanguage = useTargetLanguage();
   const queryClient = useQueryClient();
+  useEffect(warmUpVoices, []);
   const practice = useQuery({
     queryKey: ["practice", skillCode, language],
     queryFn: async () =>

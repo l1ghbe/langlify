@@ -116,7 +116,7 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: Con
       return <SettingsScreen me={me} onChange={onChange} onDeleted={onDeleted} />;
     case "unknown":
       return (
-        <Notice text={t("notFound")}>
+        <Notice title={t("notFoundTitle")} text={t("notFound")}>
           <Link className="primary" href={HOME}>
             {t("toHome")}
           </Link>
@@ -190,7 +190,9 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
               ? t("stories")
               : screen.kind === "story"
                 ? screen.story.title
-                : null;
+                : home.data && screen.kind === "unknown"
+                  ? t("notFoundTitle")
+                  : null;
   useEffect(() => {
     document.title = screenName ? `${screenName} · ${productName}` : productName;
   }, [productName, screenName]);

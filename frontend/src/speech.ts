@@ -9,6 +9,11 @@ const localVoices = (language: string) =>
         .filter((voice) => voice.localService && voice.lang.toLowerCase().startsWith(language))
     : [];
 
+/** Browsers read the list of voices only when they are asked, so a screen with a button asks early. */
+export function warmUpVoices() {
+  if ("speechSynthesis" in window) speechSynthesis.getVoices();
+}
+
 /** Reads the lines aloud. Without a voice for the language `hasVoice` is false. */
 export function useSpeech(language: string, lines: ExamLine[]) {
   const [voices, setVoices] = useState(() => localVoices(language));

@@ -101,8 +101,8 @@ test("explains a mistake, repeats it, and finishes after the right answer", asyn
   // A wrong button does not look like a chosen one, and the right one is marked.
   expect(screen.getByRole("button", { name: "a" }).dataset.result).toBe("wrong");
   expect(screen.getByRole("button", { name: "ę" }).dataset.result).toBe("right");
-  expect(screen.getByText("Повторим ещё раз в конце занятия")).toBeTruthy();
-  expect(screen.getByText("Вернётся через 1 день")).toBeTruthy();
+  expect(screen.getByText("Повторим в конце занятия и завтра")).toBeTruthy();
+  expect(screen.queryByText("Вернётся через 1 день")).toBeNull();
   expect(screen.getByRole("heading", { level: 1 }).textContent).toContain("kawę");
 
   // The only phrase was wrong, so practice goes on with the same phrase, not answered yet.
@@ -110,7 +110,7 @@ test("explains a mistake, repeats it, and finishes after the right answer", asyn
   expect(screen.getByRole("heading", { level: 1 }).textContent).toContain("kaw?");
   await press("ę");
   expect(await screen.findByText("Верно")).toBeTruthy();
-  expect(screen.queryByText("Повторим ещё раз в конце занятия")).toBeNull();
+  expect(screen.queryByText("Повторим в конце занятия и завтра")).toBeNull();
 
   await press("Закончить");
   // The finish shows the phrase that was learned, and only true numbers.
