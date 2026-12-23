@@ -27,6 +27,14 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
       : t("doneTitle");
   // An empty week tells a new user nothing.
   const hasAnswers = [...places.values()].some(({ part }) => part.answered > 0);
+  const isStarted = Boolean(home.next_topic?.is_started);
+  const about = home.due
+    ? t("dueAbout")
+    : !next
+      ? t("allDone")
+      : isStarted
+        ? plural("left", next.part.total - next.part.answered)
+        : t(hasAnswers ? "nothingDue" : "firstStep");
   return (
     <section className="today">
       <div>
@@ -36,7 +44,15 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
             {next.topic.name}
           </p>
         )}
-        <p>{t(home.due ? "dueAbout" : next ? "nothingDue" : "allDone")}</p>
+        <p>{about}</p>
+        {!home.due && next && isStarted && (
+          <progress
+            className="story-progress today-progress"
+            aria-hidden="true"
+            value={next.part.answered}
+            max={next.part.total}
+          />
+        )}
         {home.due > 0 ? (
           <Link className="primary" href={TODAY}>
             {t("repeatMistakes")}
@@ -46,9 +62,9 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
             <Link
               className="primary"
               // Nobody needs the rule again in the middle of a topic.
-              href={(home.next_topic?.is_started ? practicePath : partPath)(next.topic, next.part)}
+              href={(isStarted ? practicePath : partPath)(next.topic, next.part)}
             >
-              {t(home.next_topic?.is_started ? "continueTopic" : "startTopic")}
+              {t(isStarted ? "continueTopic" : "startTopic")}
             </Link>
           )
         )}
