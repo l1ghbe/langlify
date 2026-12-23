@@ -65,16 +65,24 @@ export function swell(title: Element) {
   const start = document.querySelector(".curtain") ? 200 : 0;
   const letters = lettersOf(title);
   const pace = Math.min(34, 420 / letters.length);
-  const moves = letters.map((letter, index) =>
-    letter.animate(
-      [
-        { fontVariationSettings: weight(60), transform: "translateY(0.32em) scaleY(0.3)", opacity: 0 },
-        { opacity: 1, offset: 0.25 },
-        { fontVariationSettings: weight(900), transform: "none", opacity: 1 },
-      ],
-      { duration: 800, delay: start + index * pace, easing: spring(), fill: "backwards" },
-    ),
-  );
+  const moves = letters.flatMap((letter, index) => {
+    const timing = { duration: 800, delay: start + index * pace, fill: "backwards" as const };
+    return [
+      letter.animate(
+        [
+          { transform: "translateY(0.32em) scaleY(0.3)", opacity: 0 },
+          { opacity: 1, offset: 0.25 },
+          { transform: "none", opacity: 1 },
+        ],
+        { ...timing, easing: spring() },
+      ),
+      // No spring here: above the final weight a letter would be wider and push the others.
+      letter.animate([{ fontVariationSettings: weight(60) }, { fontVariationSettings: weight(900) }], {
+        ...timing,
+        easing: "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      }),
+    ];
+  });
   // A letter that has arrived is free to follow the pointer.
   for (const move of moves) move.finished.catch(() => {});
   return () => {
