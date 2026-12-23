@@ -627,6 +627,33 @@ class ComparedWord(StrictModel):
     forms: list[ComparedForm]
 
 
+class SheetRow(StrictModel):
+    """One topic of a cheat sheet: a form in every column, and what the table does not show."""
+
+    topic: str
+    # Words of the language after which this row is needed.
+    signals: str
+    singular: list[MarkedText]
+    plural: list[MarkedText]
+    tip: LocalizedText
+
+
+class Sheet(StrictModel):
+    """All endings of a section on one screen."""
+
+    title: LocalizedText
+    about: LocalizedText
+    columns: list[LocalizedText] = Field(min_length=1)
+    rows: list[SheetRow] = Field(min_length=2)
+
+    @model_validator(mode="after")
+    def table_is_full(self) -> Self:
+        for row in self.rows:
+            if not len(row.singular) == len(row.plural) == len(self.columns):
+                raise ValueError(f"{row.topic}: one form for each column")
+        return self
+
+
 class Comparison(StrictModel):
     """One word in every topic of a section, for example in all cases."""
 
@@ -635,8 +662,16 @@ class Comparison(StrictModel):
     about: LocalizedText
     cues: list[Cue] = Field(min_length=2)
     words: list[ComparedWord] = Field(min_length=1)
+    sheet: Sheet | None = None
     checks: list[Check] = []
     human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def sheet_has_the_same_topics(self) -> Self:
+        topics = [cue.topic for cue in self.cues]
+        if self.sheet and [row.topic for row in self.sheet.rows] != topics:
+            raise ValueError(f"{self.section}: the sheet needs every topic, in the same order")
+        return self
 
     @model_validator(mode="after")
     def every_word_has_every_form(self) -> Self:

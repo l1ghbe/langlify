@@ -1520,16 +1520,160 @@ li:not(:last-child) > .step::before {
   color: var(--mint);
 }
 
+.exam-sheet {
+  display: inline-flex;
+  align-items: center;
+  margin: 12px 0 20px;
+}
+
+/* Tools of a section, above its topics. */
+.section-tools,
+.sheet-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.section-tools .secondary {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* All endings on one screen. */
+.sheet-title {
+  font-size: clamp(56px, 13vw, 120px);
+}
+
+.sheet-numbers {
+  display: flex;
+}
+
+.sheet-numbers button {
+  min-height: 60px;
+  padding: 0 14px;
+  border: 3px solid var(--pink);
+  background: none;
+  font-size: 18px;
+  font-weight: 700;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control);
+}
+
+.sheet-numbers button + button {
+  border-left: 0;
+}
+
+.sheet-numbers button[aria-pressed="true"] {
+  background: var(--pink);
+  color: var(--green);
+}
+
+.sheet-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+/* The genders stay in sight while the cases are scrolled. */
+.sheet-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 8px 6px 8px 0;
+  vertical-align: bottom;
+  background: var(--green);
+  font-size: 15px;
+  line-height: 18px;
+  color: var(--mint);
+}
+
+.sheet-table tbody {
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+}
+
+.sheet-table tbody th {
+  padding: 12px 0 4px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: var(--mint);
+}
+
+.sheet-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+}
+
+.sheet-table td {
+  height: 74px;
+  padding: 0 6px 0 0;
+  vertical-align: top;
+}
+
+.sheet-form {
+  display: grid;
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.sheet-form strong {
+  font-family: var(--display);
+  font-size: clamp(38px, 10vw, 52px);
+  font-weight: 900;
+  line-height: 1;
+  color: var(--pink);
+}
+
+.sheet-form > span {
+  font-size: clamp(15px, 4vw, 20px);
+  line-height: 24px;
+}
+
+.sheet-form .mark {
+  margin: 0;
+  padding: 0;
+  line-height: inherit;
+  background: none;
+  color: var(--pink);
+}
+
+.sheet-hidden {
+  width: 100%;
+  max-width: 120px;
+  height: 62px;
+  border: 0;
+  background: var(--pink);
+  color: var(--green);
+  font-family: var(--display);
+  font-size: 38px;
+  font-weight: 900;
+  transition: transform var(--time-control) var(--ease);
+}
+
+.sheet-hidden:active {
+  transform: scale(0.94);
+}
+
+.sheet-table .sheet-notes {
+  height: auto;
+  padding: 2px 0 16px;
+  font-size: 17px;
+  line-height: 24px;
+  color: var(--mint);
+}
+
+.sheet-notes p:first-child {
+  color: white;
+}
+
 /* One word in all cases. */
-.compare-link,
 .compare-practice {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-}
-
-.compare-link {
-  margin-bottom: 28px;
 }
 
 .compare-title {

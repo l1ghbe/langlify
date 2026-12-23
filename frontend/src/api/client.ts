@@ -210,6 +210,14 @@ export interface StoryResult {
   why: string;
 }
 
+/** All endings of a section. The forms are in the order of the columns. */
+export interface EndingsSheet {
+  title: string;
+  about: string;
+  columns: string[];
+  rows: { code: string; signals: string; singular: string[]; plural: string[]; tip: string }[];
+}
+
 /** One word in every topic of a section. */
 export interface Comparison {
   title: string;
@@ -221,6 +229,7 @@ export interface Comparison {
     /** In the order of the topics. */
     forms: { text: string; translation: string; note: string | null }[];
   }[];
+  sheet: EndingsSheet | null;
 }
 
 export interface TestPart {
@@ -259,6 +268,7 @@ export interface Section {
   title: string;
   about: string;
   has_comparison: boolean;
+  has_sheet: boolean;
   topics: Topic[];
 }
 

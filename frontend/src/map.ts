@@ -28,6 +28,7 @@ export type Screen =
   | { kind: "settings" }
   | { kind: "section"; section: Section }
   | { kind: "comparison"; section: Section }
+  | { kind: "sheet"; section: Section }
   | { kind: "stories" }
   | { kind: "story"; story: StoryCard }
   | { kind: "exam"; exam: Exam }
@@ -41,6 +42,8 @@ export type Screen =
 export const testPath = (exam: { code: string }) => `${codePath(exam.code)}/test`;
 
 export const comparisonPath = (section: { code: string }) => `${codePath(section.code)}/compare`;
+
+export const sheetPath = (section: { code: string }) => `${codePath(section.code)}/endings`;
 
 export const storiesPath = (home: HomeData) => codePath(`${home.language}.stories`);
 
@@ -57,6 +60,8 @@ export function findScreen(home: HomeData, path: string): Screen {
   if (story) return { kind: "story", story };
   const compared = home.sections.find((item) => item.has_comparison && comparisonPath(item) === path);
   if (compared) return { kind: "comparison", section: compared };
+  const withSheet = home.sections.find((item) => item.has_sheet && sheetPath(item) === path);
+  if (withSheet) return { kind: "sheet", section: withSheet };
   const exam = home.exams.find((item) => codePath(item.code) === path);
   if (exam) return { kind: "exam", exam };
   const tested = home.exams.find((item) => item.has_test && testPath(item) === path);

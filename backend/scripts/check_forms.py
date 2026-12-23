@@ -304,6 +304,18 @@ def check_comparisons(content: Content) -> None:
                 report(case in cases, "compare", word.word, form.text, case, sorted(cases))
 
 
+def check_sheets(content: Content) -> None:
+    for item in content.comparisons:
+        for row in item.sheet.rows if item.sheet else []:
+            check_text(f"sheet {row.topic}", [row.signals])
+            for number, forms in (("sg", row.singular), ("pl", row.plural)):
+                for form in forms:
+                    found = cases_of(re.sub(r"[\[\]]", "", form), number)
+                    case = CASE_TAGS[row.topic]
+                    cases = set().union(*found.values())
+                    report(case in cases, "sheet", number, form, case, sorted(cases))
+
+
 def check_stories(content: Content) -> None:
     for story in content.stories:
         check_text(story.story, [step.text for step in story.steps])
@@ -348,6 +360,7 @@ def main() -> int:
         check_words(page)
     check_exam_texts(content)
     check_comparisons(content)
+    check_sheets(content)
     check_stories(content)
     return 1 if problems else 0
 

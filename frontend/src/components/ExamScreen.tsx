@@ -12,7 +12,7 @@ import {
 } from "../api/client";
 import { daysLeft, formatDates } from "../dates";
 import { useI18n } from "../i18n";
-import { testPath, topicsOf } from "../map";
+import { sheetPath, testPath, topicsOf } from "../map";
 import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { Notice } from "./Notice";
@@ -235,6 +235,11 @@ export function ExamScreen({ exam, home, me, onGoal }: Props) {
       <section>
         <h2>{t("examKnow")}</h2>
         <p>{t("examKnowAbout")}</p>
+        {home.sections.filter((section) => section.has_sheet).map((section) => (
+          <Link key={section.code} className="secondary exam-sheet" href={sheetPath(section)}>
+            {t("sheet")}: {section.title}
+          </Link>
+        ))}
         {page.groups.map((group) => (
           <Group key={group.title} group={group} topics={topics} levels={levels} />
         ))}

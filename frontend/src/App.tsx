@@ -22,6 +22,7 @@ import { ProfileScreen } from "./components/ProfileScreen";
 import { SectionScreen, TopicScreen } from "./components/SectionScreen";
 import { Select } from "./components/Select";
 import { SettingsScreen } from "./components/SettingsScreen";
+import { SheetScreen } from "./components/SheetScreen";
 import { HomeSkeleton, Skeleton } from "./components/Skeleton";
 import { Stories, StoryScreen } from "./components/Stories";
 import { Tabs } from "./components/Tabs";
@@ -51,6 +52,8 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: Con
       return <SectionScreen section={screen.section} />;
     case "comparison":
       return <ComparisonScreen section={screen.section} />;
+    case "sheet":
+      return <SheetScreen section={screen.section} />;
     case "stories":
       return <Stories stories={home.stories} />;
     case "story":

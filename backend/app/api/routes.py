@@ -171,6 +171,7 @@ def read_home_screen(
                 title=section.title[language],
                 about=section.about[language],
                 has_comparison=section.comparison is not None,
+                has_sheet=bool(section.comparison and section.comparison.get("sheet")),
                 topics=[topic(item, parts) for item, parts in topics],
             )
             for section, topics in home.sections

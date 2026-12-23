@@ -51,6 +51,7 @@ const home: HomeData = {
       title: "Падежи",
       about: "Окончания",
       has_comparison: false,
+      has_sheet: false,
       topics: [
         topic("pl.case.genitive", "dopełniacz", [
           part("pl.case.genitive"),

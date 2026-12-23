@@ -205,6 +205,17 @@ during practice does not lose the current phrase, and it is not available before
 that the exercise stays an exercise. Rules follow the same language principle as reasons: written
 separately for Russian and English.
 
+### The cheat sheet
+
+`/pl/cases/endings` shows the endings of all cases at once, to look through in a few minutes before an
+exam. It opens from the section and from the exam page.
+
+- One model word for each gender: `kawa`, `student`, `sklep`, `okno`. Singular or plural.
+- Under each case: the words that ask for it, and the exceptions that are met most often.
+- "Test yourself" covers the endings. A press shows one of them. Nothing is counted or saved.
+- It is a part of the comparison file of a section, so another language can have one too, for example
+  the articles in German.
+
 ### One word in every case
 
 `comparisons/<section>.json` puts a few words through every topic of a section. The word fills the
