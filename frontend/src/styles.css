@@ -3321,6 +3321,8 @@ main[data-from="left"] > :is(.map, .home) {
 
 .account-page {
   display: grid;
+  /* A long word in a setting must not make the page wider than a phone. */
+  grid-template-columns: minmax(0, 1fr);
   gap: 44px;
   padding: 36px 0 48px;
   font-size: 20px;
