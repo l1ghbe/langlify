@@ -79,30 +79,43 @@ function Correct({ exercise, isPending, onAnswer }: TaskProps) {
     if (typed.trim() && !isPending)
       onAnswer(words.map((word, index) => (index === found ? typed.trim() : word)).join(" "));
   };
+  const wrong = found === null ? "" : (words[found] ?? "");
+  // The signs after the word stay when the word is replaced.
+  const sign = wrong.match(/[.,!?]+$/)?.[0] ?? "";
   return (
     <>
-      <div className="tiles" lang={language} role="group" aria-label={t("findWrong")}>
+      {/* A sentence and not a row of tiles: nothing has to be put in order here. */}
+      <p className="fix" lang={language} role="group" aria-label={t("findWrong")}>
         {words.map((word, index) => (
-          <button
-            key={index}
-            type="button"
-            className="tile"
-            aria-pressed={index === found}
-            onClick={() => {
-              setFound(index);
-              setTyped("");
-            }}
-          >
-            {word}
-          </button>
+          <span key={index}>
+            <button
+              type="button"
+              className="fix-word"
+              aria-pressed={index === found}
+              onClick={() => {
+                setFound(index);
+                setTyped("");
+              }}
+            >
+              {word}
+            </button>
+            {index === found && (
+              <span className="fix-new" aria-hidden="true">
+                {typed.trim() || "…"}
+                {sign}
+              </span>
+            )}{" "}
+          </span>
         ))}
-      </div>
+      </p>
       {found !== null && (
         <form key={found} className="typed" onSubmit={submit}>
+          <p className="hint">
+            {t("insteadOf")} <span lang={language}>{wrong.slice(0, wrong.length - sign.length)}</span>
+          </p>
           <TypedInput
             autoFocus
-            aria-label={t("writeRight")}
-            placeholder={t("writeRight")}
+            aria-label={t("writeInstead", { word: wrong.slice(0, wrong.length - sign.length) })}
             maxLength={60}
             value={typed}
             onChange={setTyped}
@@ -170,7 +183,7 @@ export function SentenceExercise({ exercise, isLast, onNext, onOpenRule }: Props
               {result.solution}
             </p>
             {/* The user may have written it in another order, and that is right as well. */}
-            {attempt.variables !== result.solution && (
+            {attempt.variables !== result.solution && !(isCorrect && exercise.kind === "correct") && (
               <p className="sentence-given">
                 {t("yourAnswer")}{" "}
                 <span lang={language} data-wrong={!isCorrect}>
