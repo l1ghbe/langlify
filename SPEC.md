@@ -216,7 +216,10 @@ page to read, ten exercises, mistakes that come back. Instead of a rule, the pag
 - no pictures. In the topic of colours, a plain square shows the colour itself. The name is always
   next to it, so colour is never the only sign.
 
-Exercises ask for the word inside a phrase, by choosing or by typing, not for a bare translation.
+Exercises ask for the word inside a phrase, not for a bare translation. The first time the word is
+chosen. When it comes back, in the same practice or on another day, it is typed: remembering is harder
+than recognising, and it is what a conversation needs. The options are one press away, for example
+for somebody without Polish letters on the keyboard.
 The words are reused in grammar topics: `kawa` learned in drinks is the `kawę` of the accusative.
 
 ### Checking the Polish without a native speaker
