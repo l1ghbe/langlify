@@ -240,6 +240,17 @@ def check_word_exercises(file: SkillFile) -> None:
         report(bool(common), exercise.id, *exercise.options, sorted(common)[:4])
 
 
+def check_text(name: str, texts: list[str]) -> None:
+    unknown = {
+        word
+        for text in texts
+        # A gap is not a word.
+        for _, _, (word, _, tag, _, _) in dictionary.analyse(text.replace("_", ""))
+        if tag == "ign"
+    }
+    report(not unknown, name, *sorted(unknown))
+
+
 def check_exam_texts(content: Content) -> None:
     """Texts are not taught word by word, but every word has to exist."""
     for page in content.exams:
@@ -258,13 +269,13 @@ def check_exam_texts(content: Content) -> None:
                 for prompt in practice.prompts
             }
             for name, texts in groups.items():
-                unknown = {
-                    word
-                    for text in texts
-                    for _, _, (word, _, tag, _, _) in dictionary.analyse(text)
-                    if tag == "ign"
-                }
-                report(not unknown, practice.part, name, *sorted(unknown))
+                check_text(f"{practice.part} {name}", texts)
+        for part in page.test.parts if page.test else []:
+            for task in part.tasks:
+                texts = [line.text for line in task.lines]
+                for item in task.questions:
+                    texts += [item.text, *item.options, item.answer, *item.also]
+                check_text(f"test {part.part} {task.id}", texts)
 
 
 def main() -> int:

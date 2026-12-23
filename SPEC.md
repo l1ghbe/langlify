@@ -26,7 +26,7 @@ The MVP runs on a laptop, costs nothing and needs no external service.
 
 ### Not in the MVP
 
-AI features, voice recording, cloud deployment, payments, ads, a second language, native apps.
+Accounts, AI features, voice recording, cloud deployment, payments, ads, a second language, native apps.
 Section 10 says how each of them can be added later.
 
 ## 2. What the user can do
@@ -120,7 +120,11 @@ The exam tab has, in this order:
    showing whether it is done. This is the roadmap of the exam, and it uses the same topics: a case
    practised for the exam is also done in its section.
 3. **One page for each part:** how the tasks look, how to approach them, and practice.
-4. **Mock test:** listening, reading and grammar with a timer.
+4. **Mock test:** listening, reading and grammar, one after another, each with its own time. The
+   server keeps the time, so a reload does not stop it. A recording can be played twice. Nothing tells
+   how it goes until the last part is finished. Then: right answers in each part, whether that is the
+   needed 50%, and every answer with its reason. Our tasks are fewer than at the exam, so the time is
+   shorter too, and the screen says so.
 
 The app never shows a predicted exam result. It reports only what it measured: listening, reading
 and grammar.
@@ -300,7 +304,7 @@ The user sees a choice of target language only when there is more than one.
 | `attempts` | id, user_id, exercise_id, answer, verdict, created_at | Append-only history |
 | `review_cards` | user_id, exercise_id, stage, due_at, learned_at | What comes back, and when |
 | `story_progress` | user_id, story_id, step, completed_at | Where the user stopped |
-| `test_sessions` | id, user_id, started_at, finished_at, result (JSONB) | Mock test |
+| `test_sessions` | id, user_id, exam, test, started_at, parts (JSONB) | Tries of the mock test: when each part started, whether it is finished, the answers. The result is counted when it is read |
 | `writing_drafts` | user_id, prompt, text, checked (JSONB), updated_at | Writing practice. `prompt` is the exam, the part and the id |
 | `content_reports` | id, user_id, exercise_id, comment, created_at | "Report a mistake" |
 
@@ -340,8 +344,10 @@ An attempt and its review card are saved in one transaction.
 | `GET /api/skills/{code}/rule` | The rule page of a topic |
 | `POST /api/exercises/{id}/attempts` | Check an answer and save it |
 | `GET /api/reviews/due` | Cards that are due now |
-| `POST /api/tests` | Start the mock test |
-| `POST /api/tests/{id}/finish` | Check it; the server decides whether time is up |
+| `GET /api/exams/{code}/test` | The latest try. Tasks only of the part that is running, results only at the end |
+| `POST /api/exams/{code}/test/parts/{part}/start` | Start a part. The first one starts a new try |
+| `PUT /api/exams/{code}/test/parts/{part}/answers` | Save or finish; the server decides whether time is up |
+| `DELETE /api/exams/{code}/test` | Forget an unfinished try |
 | `PUT /api/exams/{code}/parts/{part}/prompts/{prompt}/draft` | Save the draft of a text and its checklist |
 | `GET /api/progress` | Results by skill |
 | `PATCH /api/me` | Change the interface or explanation language, the level, the exam or its date |
@@ -468,8 +474,7 @@ The MVP is done when Ivan can:
 
 | Step | What it adds | Why the MVP does not block it |
 | --- | --- | --- |
-| Sign-in | Google OIDC with PKCE, server sessions, HttpOnly cookies, CSRF, CSP | Data already belongs to a user |
-| Profile | A page with personal settings; the language select moves there | Settings are already stored per user |
+| Accounts | Sign-up, sign-in, profile, settings, sign-out: see "Accounts" below. The first step after the MVP | Data already belongs to a user, and one function knows who it is |
 | AI | Free text feedback, open dialogue, retrieval, evals | Services call checking through one interface |
 | More levels | B2, C1, C2, and more parts of every topic | A level is a field of a part |
 | Placement test | Finds the level to start from | The roadmap already opens at a chosen level |
@@ -479,7 +484,48 @@ The MVP is done when Ivan can:
 | More word topics | Numbers, clothes, home, city, travel, work | A topic is data, not code |
 | More base languages | Ukrainian, Belarusian and others | Reasons are stored per language |
 
-Sign-in must be finished before the app is available to anyone else.
+Accounts must be finished before the app is available to anyone else.
+
+### Accounts
+
+**Nothing can be done before signing in.** Without an account every address opens the sign-in screen,
+and after signing in the user gets to the address they wanted. The question "where do you start?"
+comes right after sign-up.
+
+| Screen | What is on it |
+| --- | --- |
+| Sign-up | Name, email, password. The language of explanations can be chosen here, because nothing is known about the user yet |
+| Sign-in | Email and password. A wrong email and a wrong password give the same message |
+| Profile | Name, picture or first letter, level and goal, what has been learned |
+| Settings | Language of explanations, language of buttons, motion (as the system, on, off), password, delete the account |
+
+**The header.** An icon and the name of the user take the place of the language select. They open a
+menu: "Profile", "Settings", "Sign out". It follows the rules of "Controls". The final layout is
+decided with the user when this step starts.
+
+Two steps, each with its own pull requests:
+
+1. **Email and password with JWT.**
+   - The access token lives for 15 minutes. The refresh token lives for 30 days, is replaced each time
+     it is used, and only its hash is stored. Using an old one closes that session.
+   - Both are in `HttpOnly`, `Secure`, `SameSite=Lax` cookies: a script on the page cannot read them.
+     Requests that change something also check `Origin`.
+   - Signing out deletes the refresh token on the server, not only the cookie.
+   - Passwords are hashed with Argon2id. Sign-in attempts are limited.
+2. **OAuth 2.0: "Continue with Google"**, through OpenID Connect with PKCE. After it the app gives the
+   same two tokens. An account with the same email is joined only if Google has confirmed the email
+   and the user has entered the password once.
+
+| Table | Key fields | Purpose |
+| --- | --- | --- |
+| `users` | + email (unique, ignoring case), password_hash (empty for Google only), created_at | The account |
+| `refresh_tokens` | id, user_id, token_hash, expires_at, revoked_at, created_at | Open sessions |
+| `oauth_accounts` | provider, subject, user_id | Step 2 |
+
+- `get_user` in `backend/app/api/deps.py` is the only code that has to learn who the user is.
+- Progress made before accounts belongs to the local user. The first account on that computer takes it.
+- Tests prove that one user can never read or change the data of another.
+- To decide before this step: how to send email for a forgotten password without paying for it.
 
 ## 11. Order of work
 
@@ -493,8 +539,9 @@ Sign-in must be finished before the app is available to anyone else.
    2. listening and reading;
    3. writing and speaking.
 6. Verbs: present, past, future, aspect. Then the parts that the B1 list still needs.
-7. The mock test: it needs the verbs.
+7. The mock test: it needs the verbs. Done.
 8. A0, stories, and the screen that compares all cases of one word.
 9. Phone, desktop and motion polish, full run-through, fixes.
+10. After the MVP, before everything else in section 10: accounts.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.

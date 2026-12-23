@@ -42,7 +42,7 @@ const home: HomeData = {
     level("A2", ["pl.case.dative", "pl.case.genitive.a2"]),
   ],
   exams: [
-    { code: "pl.exam.b1", level: "A2", title: "Экзамен B1", start: "Готовлюсь к экзамену B1", practice: [] },
+    { code: "pl.exam.b1", level: "A2", title: "Экзамен B1", start: "Готовлюсь к экзамену B1", practice: [], has_test: false },
   ],
   sections: [
     {

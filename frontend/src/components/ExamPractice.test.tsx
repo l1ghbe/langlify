@@ -11,6 +11,7 @@ const exam = {
   title: "Экзамен B1",
   start: "Готовлюсь",
   practice: ["reading", "listening"],
+  has_test: false,
 };
 const task = {
   id: "notice",
