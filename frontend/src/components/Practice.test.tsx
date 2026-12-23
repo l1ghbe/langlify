@@ -335,5 +335,5 @@ test("a sentence is put together, corrected and translated", async () => {
   expect(answer).toHaveBeenLastCalledWith("3", "Piję kawę");
   await press("Дальше");
   // The mistake is back.
-  expect(screen.getByText(/одна ошибка/)).toBeTruthy();
+  expect(screen.getByText(/в неправильной форме/)).toBeTruthy();
 });
