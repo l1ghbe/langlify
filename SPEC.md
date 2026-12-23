@@ -83,12 +83,15 @@ own ten exercises:
 
 ### The roadmap
 
-The roadmap shows the levels one under another, and inside a level the parts of all topics in the
+The roadmap shows one level at a time, and inside a level the parts of all topics in the
 recommended order: a case, then words to use it with, then a verb. It is the same content as in the
 sections, in another order.
 
 - Each level says in plain words what the user will be able to do after it.
-- The chosen level is open, and so is the one with the next topic. The others are folded. Nothing is locked: any part can be opened.
+- One level is on the screen, first the chosen one. The others stand in a row above it with their
+  progress, and open with one press. Nothing is locked: any part can be opened.
+- "Continue" and "Start" stay at the chosen level or above it. A topic below it is offered only when
+  nothing else is left.
 - The first visit asks where to start, with one plain answer for each level: from zero, I know a few
   words, I can talk a little, I can talk about familiar things. It only chooses which level is open.
 - An exam is a goal, not a level, so it is a separate answer: a user can be at B1 without an exam.

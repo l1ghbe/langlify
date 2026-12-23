@@ -132,7 +132,8 @@ test("a topic opens from the home screen, and the name of the app leads back", a
 
 test("a topic that is not written yet is visible, but cannot be opened", async () => {
   renderApp();
-  expect(await screen.findByText("celownik")).toBeTruthy();
+  await userEvent.click(await screen.findByRole("button", { name: /^A2/ }));
+  expect(screen.getByText("celownik")).toBeTruthy();
   expect(screen.queryByRole("link", { name: /celownik/ })).toBeNull();
   cleanup();
 
@@ -191,12 +192,14 @@ test("the first visit asks where to start, and that level opens", async () => {
   await userEvent.click(await screen.findByRole("button", { name: /Начать с A2/ }));
   expect(setStart.mock.calls[0]?.[0]).toEqual({ level: "A2", exam: null });
 
-  const second = await screen.findByRole("button", { name: /Уровень A2/ });
-  expect(second.getAttribute("aria-expanded")).toBe("true");
-  const first = screen.getByRole("button", { name: /Уровень A1/ });
-  expect(first.getAttribute("aria-expanded")).toBe("false");
-  await userEvent.click(first);
-  expect(first.getAttribute("aria-expanded")).toBe("true");
+  const chosen = await screen.findByRole("button", { name: /^A2.*твой уровень/ });
+  expect(chosen.getAttribute("aria-pressed")).toBe("true");
+  // Only one level is on the screen.
+  expect(screen.getByRole("heading", { name: "Уровень A2" })).toBeTruthy();
+  expect(screen.queryByRole("heading", { name: "Уровень A1" })).toBeNull();
+  await userEvent.click(screen.getByRole("button", { name: /^A1/ }));
+  expect(screen.getByRole("heading", { name: "Уровень A1" })).toBeTruthy();
+  expect(screen.queryByRole("heading", { name: "Уровень A2" })).toBeNull();
 });
 
 test("an exam is a goal: it is chosen apart from the levels and shown above the roadmap", async () => {

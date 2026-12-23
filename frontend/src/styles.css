@@ -1276,7 +1276,6 @@ fieldset:disabled .exam-option {
   text-underline-offset: 4px;
 }
 
-.roadmap,
 .steps,
 .parts {
   margin: 0;
@@ -1284,89 +1283,127 @@ fieldset:disabled .exam-option {
   list-style: none;
 }
 
-.level,
 .parts > li {
   border-top: 1px solid rgb(255 176 208 / 0.35);
 }
 
-.level {
-  padding: 8px 0 20px;
-}
-
-.level h3 {
-  margin: 0;
-  font-weight: inherit;
-  font-size: inherit;
+.level-picker {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(76px, 1fr));
+  gap: 8px;
 }
 
 .level-button {
   position: relative;
   display: grid;
-  grid-template-columns: 72px 1fr;
-  align-items: center;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  align-content: start;
   gap: 0 8px;
-  width: 100%;
-  min-height: 72px;
-  padding: 8px 32px 8px 0;
-  border: 0;
+  min-height: 96px;
+  padding: 8px 10px 16px;
+  border: 3px solid rgb(255 176 208 / 0.45);
   background: none;
   text-align: left;
+  transition:
+    background-color var(--time-control),
+    border-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.level-button:hover {
+  border-color: var(--pink);
+}
+
+.level-button:active {
+  transform: scale(0.96);
 }
 
 .level-code {
-  grid-row: 1 / 3;
-  font-size: 64px;
+  font-size: clamp(40px, 11vw, 64px);
 }
 
-.level-title {
-  align-self: end;
-  font-size: 24px;
-  line-height: 28px;
-  font-weight: 700;
-}
-
-.level-progress {
-  align-self: start;
+.level-count {
+  padding-bottom: 6px;
   font-size: 17px;
-  line-height: 24px;
+  line-height: 20px;
   color: var(--mint);
 }
 
-/* The arrow. It turns over when the level opens. */
-.level-button::after {
-  content: "";
-  position: absolute;
-  right: 6px;
-  top: 50%;
-  width: 11px;
-  height: 11px;
-  margin-top: -9px;
-  border: solid var(--pink);
-  border-width: 0 3px 3px 0;
-  transform: rotate(45deg);
-  transition: transform var(--time-content) var(--ease);
+.level-mine {
+  grid-column: 1 / -1;
+  font-size: 15px;
+  line-height: 18px;
+  font-weight: 700;
 }
 
-.level-button[aria-expanded="true"]::after {
-  transform: translateY(6px) rotate(225deg);
+.level-button progress {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  border: 0;
+  appearance: none;
+  background: rgb(255 176 208 / 0.2);
+}
+
+.level-button progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+.level-button progress::-webkit-progress-value {
+  background: var(--pink);
+}
+
+.level-button progress::-moz-progress-bar {
+  background: var(--pink);
+}
+
+.level-button[aria-pressed="true"] {
+  border-color: var(--pink);
+  background: var(--pink);
+  color: var(--green);
+}
+
+.level-button[aria-pressed="true"] :is(.level-code, .level-count) {
+  color: var(--green);
+}
+
+.level-button[aria-pressed="true"] progress {
+  background: rgb(12 70 52 / 0.25);
+}
+
+.level-button[aria-pressed="true"] progress::-webkit-progress-value {
+  background: var(--green);
+}
+
+.level-button[aria-pressed="true"] progress::-moz-progress-bar {
+  background: var(--green);
+}
+
+.level {
+  padding: 24px 0 20px;
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.level-title {
+  margin: 0 0 4px;
+  font-size: 26px;
+  line-height: 32px;
 }
 
 .level-about {
   max-width: 34em;
 }
 
-.level-steps {
-  display: grid;
-  grid-template-rows: 0fr;
-  opacity: 0;
-  transition:
-    grid-template-rows var(--time-content) var(--ease),
-    opacity var(--time-content);
-}
-
-.level-steps[data-open="true"] {
-  grid-template-rows: 1fr;
-  opacity: 1;
+/* The exam page counts its topics as well. */
+.level-progress {
+  font-size: 17px;
+  line-height: 24px;
+  color: var(--mint);
 }
 
 .steps {
@@ -2244,11 +2281,6 @@ html:has(.rule-dialog[open]) {
 
   .start-exam h2 {
     margin: 0;
-  }
-
-  .level-about,
-  .level-steps {
-    padding-left: 80px;
   }
 
   .step {
