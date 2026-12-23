@@ -574,10 +574,19 @@ a.primary {
 }
 
 .letter {
-  display: inline-block;
-  text-align: center;
+  display: inline-grid;
+  justify-items: center;
   transform-origin: 50% 85%;
   transition: font-variation-settings 260ms;
+}
+
+/* The heavy form of the letter, unseen. It keeps the place, so a thin letter moves nothing. */
+.letter::after {
+  content: attr(data-letter);
+  height: 0;
+  overflow: hidden;
+  font-variation-settings: "wght" 900;
+  visibility: hidden;
 }
 
 .reel {
