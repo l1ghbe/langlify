@@ -107,6 +107,7 @@ beforeEach(() => {
         before: "Piję kaw",
         after: ".",
         options: ["a", "ę"],
+        say: null,
         tiles: [],
         wrong: null,
         hint: null,
