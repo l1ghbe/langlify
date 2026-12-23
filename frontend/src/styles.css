@@ -989,6 +989,16 @@ html[data-motion="off"] .finish::before {
   color: var(--pink);
 }
 
+/* The open menu is pink too, so on this screen it is white. */
+.page:has(.finish) .account .options {
+  background: white;
+}
+
+.page:has(.finish) .account .option:is(:hover, :focus-visible) {
+  background: var(--green);
+  color: white;
+}
+
 .finish-topic {
   font-weight: 700;
 }
