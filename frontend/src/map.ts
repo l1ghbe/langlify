@@ -1,4 +1,4 @@
-import type { Exam, HomeData, Part, Section, StoryCard, Topic } from "./api/client";
+import type { Exam, HomeData, Level, Part, Section, StoryCard, Topic } from "./api/client";
 import { HOME, PROFILE, SETTINGS, TODAY, codePath } from "./router";
 
 /** A topic with one part opens it at once, so both have the same address. */
@@ -32,6 +32,8 @@ export type Screen =
   | { kind: "keys" }
   | { kind: "stories" }
   | { kind: "story"; story: StoryCard }
+  | { kind: "level"; level: Level }
+  | { kind: "levelTest"; level: Level }
   | { kind: "exam"; exam: Exam }
   | { kind: "examTest"; exam: Exam }
   | { kind: "examPart"; exam: Exam; part: string; task: string | null }
@@ -41,6 +43,11 @@ export type Screen =
   | { kind: "unknown" };
 
 export const testPath = (exam: { code: string }) => `${codePath(exam.code)}/test`;
+
+export const levelPath = (home: HomeData, level: Level) =>
+  codePath(`${home.language}.level.${level.code.toLowerCase()}`);
+
+export const levelTestPath = (home: HomeData, level: Level) => `${levelPath(home, level)}/test`;
 
 export const comparisonPath = (section: { code: string }) => `${codePath(section.code)}/compare`;
 
@@ -66,6 +73,10 @@ export function findScreen(home: HomeData, path: string): Screen {
   if (compared) return { kind: "comparison", section: compared };
   const withSheet = home.sections.find((item) => item.has_sheet && sheetPath(item) === path);
   if (withSheet) return { kind: "sheet", section: withSheet };
+  for (const level of home.levels.filter((item) => item.has_page)) {
+    if (path === levelPath(home, level)) return { kind: "level", level };
+    if (path === levelTestPath(home, level)) return { kind: "levelTest", level };
+  }
   const exam = home.exams.find((item) => codePath(item.code) === path);
   if (exam) return { kind: "exam", exam };
   const tested = home.exams.find((item) => item.has_test && testPath(item) === path);

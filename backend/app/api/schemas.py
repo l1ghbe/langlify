@@ -19,6 +19,7 @@ from app.content import (
     Key,
     KeyPair,
     LetterPage,
+    LevelPage,
     RuleExample,
     RulePage,
     RulePoint,
@@ -27,8 +28,9 @@ from app.content import (
     StoryLine,
     WordPage,
 )
-from app.db.models import User
+from app.db.models import Level, User
 from app.domain.answers import Verdict
+from app.services.levels import LevelTry
 from app.services.mock_exam import PartState, TestProgress
 from app.services.practice import PageKind, State
 from app.services.stories import ReadStory
@@ -173,6 +175,7 @@ class LevelOut(BaseModel):
     start: str
     # Codes of parts, in the recommended order.
     parts: list[str]
+    has_page: bool
 
 
 class SectionOut(BaseModel):
@@ -727,6 +730,8 @@ class ExamQuestionOut(BaseModel):
 
     id: str
     text: str
+    # A situation, in the language that the user knows.
+    prompt: str | None
     # Empty: the answer is typed.
     options: list[str]
 
@@ -744,7 +749,13 @@ class ExamTaskOut(BaseModel):
             title=task.title.in_language(language),
             lines=[ExamLineOut(speaker=x.speaker, text=x.text) for x in task.lines],
             questions=[
-                ExamQuestionOut(id=x.id, text=x.text, options=x.options) for x in task.questions
+                ExamQuestionOut(
+                    id=x.id,
+                    text=x.text,
+                    prompt=x.prompt.in_language(language) if x.prompt else None,
+                    options=x.options,
+                )
+                for x in task.questions
             ],
         )
 
@@ -923,6 +934,115 @@ class ExamTestOut(BaseModel):
                 for item in earlier
                 if item.started_at
             ],
+        )
+
+
+class LevelAnswersIn(BaseModel):
+    # By the code of a part: the task and the question, "cafe/a", and the answer.
+    answers: dict[str, dict[str, Annotated[str, Field(max_length=200)]]]
+
+
+class LevelAbilityOut(BaseModel):
+    text: str
+    example: str
+    topics: list[str]
+
+
+class LevelGroupOut(BaseModel):
+    title: str
+    items: list[LevelAbilityOut]
+
+
+class LevelAreaOut(BaseModel):
+    code: str
+    title: str
+    is_heard: bool
+    questions: int
+    tasks: list[ExamTaskOut]
+
+
+class LevelAreaResultOut(BaseModel):
+    code: str
+    right: int
+    answers: dict[str, str]
+    results: list[ExamAnswerOut]
+
+
+class LevelTryOut(BaseModel):
+    taken_at: datetime
+    areas: list[LevelAreaResultOut]
+    # Codes of topics.
+    to_repeat: list[str]
+
+
+class LevelPageOut(BaseModel):
+    code: str
+    title: str
+    about: str
+    beyond: str
+    pass_percent: int
+    groups: list[LevelGroupOut]
+    links: list[ExamLinkOut]
+    # Empty: there is no test of its own.
+    areas: list[LevelAreaOut]
+    latest: LevelTryOut | None
+
+    @classmethod
+    def of(
+        cls, level: Level, page: LevelPage, latest: LevelTry | None, language: BaseLanguage
+    ) -> Self:
+        return cls(
+            code=level.code,
+            title=level.title[language],
+            about=page.about.in_language(language),
+            beyond=page.beyond.in_language(language),
+            pass_percent=page.pass_percent,
+            groups=[
+                LevelGroupOut(
+                    title=group.title.in_language(language),
+                    items=[
+                        LevelAbilityOut(
+                            text=item.text.in_language(language),
+                            example=item.example,
+                            topics=item.topics,
+                        )
+                        for item in group.items
+                    ],
+                )
+                for group in page.groups
+            ],
+            links=[
+                ExamLinkOut(title=link.title.in_language(language), url=link.url)
+                for link in page.links
+            ],
+            areas=[
+                LevelAreaOut(
+                    code=area.code,
+                    title=area.title.in_language(language),
+                    is_heard=area.is_heard,
+                    questions=len(area.questions),
+                    tasks=[ExamTaskOut.of(task, language) for task in area.tasks],
+                )
+                for area in page.areas
+            ],
+            latest=LevelTryOut(
+                taken_at=latest.taken_at,
+                areas=[
+                    LevelAreaResultOut(
+                        code=item.area.code,
+                        right=item.right,
+                        answers=item.answers,
+                        results=[
+                            ExamAnswerOut.of(key, question, item.answers.get(key, ""), language)
+                            for key, question in item.area.questions.items()
+                        ],
+                    )
+                    for item in latest.areas
+                ],
+                to_repeat=latest.to_repeat,
+            )
+            if latest
+            else None,
         )
 
 

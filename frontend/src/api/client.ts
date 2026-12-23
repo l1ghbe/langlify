@@ -77,6 +77,40 @@ export interface Level {
   start: string;
   /** Codes of parts, in the recommended order. */
   parts: string[];
+  /** What the level means, and a test of it. */
+  has_page: boolean;
+}
+
+export interface LevelArea {
+  code: string;
+  title: string;
+  /** The texts are read aloud. */
+  is_heard: boolean;
+  questions: number;
+  tasks: ExamTask[];
+}
+
+/** By the code of a part, then by the task and the question. */
+export type LevelAnswers = Record<string, Record<string, string>>;
+
+export interface LevelTry {
+  taken_at: string;
+  areas: { code: string; right: number; answers: Record<string, string>; results: ExamAnswer[] }[];
+  /** Codes of topics, the ones with more mistakes first. */
+  to_repeat: string[];
+}
+
+export interface LevelPage {
+  code: string;
+  title: string;
+  about: string;
+  beyond: string;
+  pass_percent: number;
+  groups: { title: string; items: { text: string; example: string; topics: string[] }[] }[];
+  links: { title: string; url: string }[];
+  /** Empty: a mock exam checks this level. */
+  areas: LevelArea[];
+  latest: LevelTry | null;
 }
 
 /** A goal, not a level. */
@@ -138,7 +172,8 @@ export interface ExamTask {
   title: string;
   lines: ExamLine[];
   /** Without options the answer is typed. */
-  questions: { id: string; text: string; options: string[] }[];
+  /** `prompt`: a situation in the language that the user knows. */
+  questions: { id: string; text: string; prompt: string | null; options: string[] }[];
 }
 
 export interface ExamDraft {
@@ -494,6 +529,9 @@ export const api = {
   setMe: (changes: MeChanges) => request<Me>("/me", "PATCH", changes),
   setStart: (start: Start) => request<Me>("/me", "PATCH", start),
   setGoal: (goal: ExamGoal) => request<Me>("/me", "PATCH", goal),
+  level: (code: string) => request<LevelPage>(`/levels/${code}`),
+  takeLevelTest: (code: string, answers: LevelAnswers) =>
+    request<LevelPage>(`/levels/${code}/test`, "POST", { answers }),
   exam: (code: string) => request<ExamPage>(`/exams/${code}`),
   examPractice: (code: string, part: string) =>
     request<ExamPracticeData>(`/exams/${code}/parts/${part}`),

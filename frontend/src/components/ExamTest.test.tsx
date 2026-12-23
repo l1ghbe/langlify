@@ -19,8 +19,8 @@ const tasks = [
     title: "Объявление",
     lines: [{ speaker: null, text: "Winda nie działa." }],
     questions: [
-      { id: "a", text: "Co nie działa?", options: ["Winda.", "Lampa."] },
-      { id: "b", text: "Szukam ___. (siostra)", options: [] },
+      { id: "a", text: "Co nie działa?", prompt: null, options: ["Winda.", "Lampa."] },
+      { id: "b", text: "Szukam ___. (siostra)", prompt: null, options: [] },
     ],
   },
 ];

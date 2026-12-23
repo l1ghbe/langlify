@@ -331,6 +331,18 @@ def check_exam_texts(content: Content) -> None:
                 check_text(f"test {part.part} {task.id}", texts)
 
 
+def check_levels(content: Content) -> None:
+    for page in content.levels:
+        name = f"level {page.level}"
+        check_text(name, [item.example for group in page.groups for item in group.items])
+        for area in page.areas:
+            for task in area.tasks:
+                texts = [line.text for line in task.lines]
+                for item in task.questions:
+                    texts += [item.text, *item.options, item.answer, *item.also]
+                check_text(f"{name} {area.code} {task.id}", texts)
+
+
 def check_comparisons(content: Content) -> None:
     """Every form is in its case, and it is a form of the word that is compared."""
     for item in content.comparisons:
@@ -425,6 +437,7 @@ def main() -> int:
     for letters in content.letters:
         check_letters(letters)
     check_exam_texts(content)
+    check_levels(content)
     check_comparisons(content)
     check_sheets(content)
     check_stories(content)

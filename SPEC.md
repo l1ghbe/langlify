@@ -57,7 +57,7 @@ invented, and what a user learns for a level is what the exam asks at that level
 
 | Level | In one sentence | In the MVP |
 | --- | --- | --- |
-| A0 | Read, greet, ask "what is this?". Our own first step: the official scale starts at A1 | Seven topics |
+| A0 | Read, greet, ask "what is this?". Our own first step, close to Pre-A1 of the European scale: the state programme starts at A1 | Seven topics |
 | A1 | Say who you are, order, buy, ask the way | Yes |
 | A2 | Talk about yesterday and plans, ask someone to do something, compare | Topics that B1 needs |
 | B1 | Tell a story, give an opinion, write a letter | What the exam asks |
@@ -95,10 +95,51 @@ sections, in another order.
 - The first visit asks where to start, with one plain answer for each level: from zero, I know a few
   words, I can talk a little, I can talk about familiar things. It only chooses which level is open.
 - An exam is a goal, not a level, so it is a separate answer: a user can be at B1 without an exam.
-  The goal is shown above the roadmap. It can be changed at any time, and there is no placement test
-  in the MVP.
-- Progress is counted in parts: "5 of 12 done" in A1. The app does not say "you are A2": it has not
-  measured that.
+  The goal is shown above the roadmap. It can be changed at any time. There is no placement test in
+  the MVP, but the test of any level can be taken at any moment.
+- Progress is counted in parts: "5 of 12 done" in A1. The app does not say "you are A2":
+  finished topics do not prove it. The test of the level comes closer.
+
+### What a level means, and its test
+
+Finishing every topic of a level in the app is not the same as being at that level. So each level has
+a page that says it openly, and a test. It opens from the roadmap, under the topics of the level.
+
+**The page** is a digest of the official programme in plain words: what to be able to say, write and
+understand, the grammar and the themes. Each line has an example and the topics of the app that teach
+it, or "no topic yet". It also says what no exercise can give, and links to the sources:
+
+- The programme for **adults**: part II of annex 1 to
+  [Dz.U. 2025 poz. 217](https://eli.gov.pl/eli/DU/2025/217/ogl). Part I is for children and teenagers
+  and is different, so it is never used.
+- The [descriptions of the Council of Europe](https://rm.coe.int/16809ea0d4), the same for every language.
+
+**The test** has parts: listening, reading, grammar, words, and what to say in a situation. A0 has
+letters and sounds instead of grammar. B1 has its mock exam, so there is no second test.
+
+- It asks what the programme asks, also when the app does not teach it yet. A test that follows our
+  topics would only measure our topics.
+- No clock. A question may be skipped. Answers and reasons come at the end, and the reason compares
+  with Russian or English where that helps to remember.
+- The result is counted by parts, because one strong part must not hide a weak one: 50% is the
+  minimum of the state exam, 80% ("confident") is our own measure. Topics with mistakes follow, the
+  ones with more mistakes first.
+- The result is a guide, not a certificate: the test does not check speaking and writing.
+- All tasks are our own. Tasks of official exams and textbooks are never copied.
+
+**For a new language** it is one file for each level, `content/<language>/levels/<level>.json`, written from
+the official programme of that language, for example the Goethe-Institut for German, the Instituto
+Cervantes for Spanish and France Éducation international for French.
+
+**What the comparison has shown.** The programme asks for more than the app teaches:
+
+| Level | Taught, but at a higher level than in the programme | Not taught yet |
+| --- | --- | --- |
+| A1 | Adjectives, pronouns, simple conjunctions, home, health, travel | About me, jobs, looks, my day, days and weather, free time, shopping, places and services, holidays, asking to repeat, messages and forms |
+| A2 | Comparison, `żeby` | Clothes, luggage, renting, phone calls, invitations, bank and post office, nature, forms for groups with a man (`mili panowie`) |
+| B1 | | Ten of the sixteen themes, formal letters outside the exam tasks |
+
+Next, the missing A1 topics are written first, because everything else stands on them.
 
 ### Exam B1
 

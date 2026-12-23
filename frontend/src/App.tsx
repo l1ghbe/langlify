@@ -18,6 +18,8 @@ import { ExamScreen } from "./components/ExamScreen";
 import { ExamTest } from "./components/ExamTest";
 import { Home } from "./components/Home";
 import { KeysScreen } from "./components/KeysScreen";
+import { LevelScreen } from "./components/LevelScreen";
+import { LevelTest } from "./components/LevelTest";
 import { Notice } from "./components/Notice";
 import { Practice } from "./components/Practice";
 import { ProfileScreen } from "./components/ProfileScreen";
@@ -76,6 +78,10 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: Con
       return <Stories stories={home.stories} />;
     case "story":
       return <StoryScreen key={screen.story.code} card={screen.story} home={home} />;
+    case "level":
+      return <LevelScreen key={screen.level.code} level={screen.level} home={home} />;
+    case "levelTest":
+      return <LevelTest key={screen.level.code} level={screen.level} home={home} />;
     case "exam":
       return <ExamScreen exam={screen.exam} home={home} me={me} onGoal={onGoal} />;
     case "examPart":

@@ -1809,6 +1809,79 @@ fieldset:disabled .exam-option {
   border-top: 1px solid rgb(255 176 208 / 0.35);
 }
 
+.exam-prompt,
+.exam-prompt + span {
+  display: block;
+}
+
+.exam-prompt + span {
+  margin-top: 4px;
+  color: var(--pink);
+}
+
+.level-open {
+  margin-top: 28px;
+}
+
+.level-latest {
+  margin-bottom: 24px;
+}
+
+.level-latest ul,
+.abilities {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.level-latest li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 0 10px;
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+}
+
+.level-page .exam-split .primary {
+  margin-top: 4px;
+}
+
+.exam-player + .exam-checked {
+  margin-top: 16px;
+}
+
+.level-bar {
+  font-weight: 700;
+}
+
+.abilities > li {
+  display: grid;
+  gap: 4px 32px;
+  padding: 12px 0 14px;
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+}
+
+.abilities p {
+  margin: 0;
+}
+
+.abilities p > span {
+  display: block;
+  color: var(--mint);
+}
+
+.abilities > li > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 18px;
+}
+
+.ability-missing {
+  color: var(--mint);
+}
+
+.abilities a,
 .themes a,
 .exam-links a {
   display: inline-flex;
@@ -3311,6 +3384,18 @@ html:has(.rule-dialog[open]) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
     gap: clamp(32px, 6vw, 80px);
+  }
+
+  .exam-questions-only {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 clamp(32px, 6vw, 80px);
+    max-width: none;
+  }
+
+  .abilities > li {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: center;
   }
 
   .exam-pair > section + section,
