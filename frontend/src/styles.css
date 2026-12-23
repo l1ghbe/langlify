@@ -511,6 +511,39 @@ h1.sentence-task {
   opacity: 0.6;
 }
 
+.fix {
+  font-size: 30px;
+  line-height: 48px;
+  font-weight: 700;
+}
+
+.fix-word {
+  min-height: 44px;
+  padding: 0 2px;
+  border: 0;
+  border-bottom: 3px dotted var(--pink);
+  background: none;
+  line-height: 38px;
+  transition: color var(--time-control);
+}
+
+.fix-word:hover {
+  color: var(--pink);
+}
+
+.fix-word[aria-pressed="true"] {
+  border-bottom-color: transparent;
+  color: var(--mint);
+  text-decoration: line-through;
+}
+
+.fix-new {
+  margin-left: 8px;
+  padding: 0 8px 3px;
+  background: white;
+  color: var(--green);
+}
+
 .built,
 .tiles {
   display: flex;
@@ -707,10 +740,19 @@ a.primary {
 }
 
 .letter {
-  display: inline-block;
-  text-align: center;
+  display: inline-grid;
+  justify-items: center;
   transform-origin: 50% 85%;
   transition: font-variation-settings 260ms;
+}
+
+/* The heavy form of the letter, unseen. It keeps the place, so a thin letter moves nothing. */
+.letter::after {
+  content: attr(data-letter);
+  height: 0;
+  overflow: hidden;
+  font-variation-settings: "wght" 900;
+  visibility: hidden;
 }
 
 .reel {
@@ -1400,7 +1442,6 @@ fieldset:disabled .exam-option {
   text-underline-offset: 4px;
 }
 
-.roadmap,
 .steps,
 .parts {
   margin: 0;
@@ -1408,89 +1449,127 @@ fieldset:disabled .exam-option {
   list-style: none;
 }
 
-.level,
 .parts > li {
   border-top: 1px solid rgb(255 176 208 / 0.35);
 }
 
-.level {
-  padding: 8px 0 20px;
-}
-
-.level h3 {
-  margin: 0;
-  font-weight: inherit;
-  font-size: inherit;
+.level-picker {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(76px, 1fr));
+  gap: 8px;
 }
 
 .level-button {
   position: relative;
   display: grid;
-  grid-template-columns: 72px 1fr;
-  align-items: center;
+  grid-template-columns: 1fr auto;
+  align-items: end;
+  align-content: start;
   gap: 0 8px;
-  width: 100%;
-  min-height: 72px;
-  padding: 8px 32px 8px 0;
-  border: 0;
+  min-height: 96px;
+  padding: 8px 10px 16px;
+  border: 3px solid rgb(255 176 208 / 0.45);
   background: none;
   text-align: left;
+  transition:
+    background-color var(--time-control),
+    border-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.level-button:hover {
+  border-color: var(--pink);
+}
+
+.level-button:active {
+  transform: scale(0.96);
 }
 
 .level-code {
-  grid-row: 1 / 3;
-  font-size: 64px;
+  font-size: clamp(40px, 11vw, 64px);
 }
 
-.level-title {
-  align-self: end;
-  font-size: 24px;
-  line-height: 28px;
-  font-weight: 700;
-}
-
-.level-progress {
-  align-self: start;
+.level-count {
+  padding-bottom: 6px;
   font-size: 17px;
-  line-height: 24px;
+  line-height: 20px;
   color: var(--mint);
 }
 
-/* The arrow. It turns over when the level opens. */
-.level-button::after {
-  content: "";
-  position: absolute;
-  right: 6px;
-  top: 50%;
-  width: 11px;
-  height: 11px;
-  margin-top: -9px;
-  border: solid var(--pink);
-  border-width: 0 3px 3px 0;
-  transform: rotate(45deg);
-  transition: transform var(--time-content) var(--ease);
+.level-mine {
+  grid-column: 1 / -1;
+  font-size: 15px;
+  line-height: 18px;
+  font-weight: 700;
 }
 
-.level-button[aria-expanded="true"]::after {
-  transform: translateY(6px) rotate(225deg);
+.level-button progress {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  border: 0;
+  appearance: none;
+  background: rgb(255 176 208 / 0.2);
+}
+
+.level-button progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+.level-button progress::-webkit-progress-value {
+  background: var(--pink);
+}
+
+.level-button progress::-moz-progress-bar {
+  background: var(--pink);
+}
+
+.level-button[aria-pressed="true"] {
+  border-color: var(--pink);
+  background: var(--pink);
+  color: var(--green);
+}
+
+.level-button[aria-pressed="true"] :is(.level-code, .level-count) {
+  color: var(--green);
+}
+
+.level-button[aria-pressed="true"] progress {
+  background: rgb(12 70 52 / 0.25);
+}
+
+.level-button[aria-pressed="true"] progress::-webkit-progress-value {
+  background: var(--green);
+}
+
+.level-button[aria-pressed="true"] progress::-moz-progress-bar {
+  background: var(--green);
+}
+
+.level {
+  padding: 24px 0 20px;
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.level-title {
+  margin: 0 0 4px;
+  font-size: 26px;
+  line-height: 32px;
 }
 
 .level-about {
   max-width: 34em;
 }
 
-.level-steps {
-  display: grid;
-  grid-template-rows: 0fr;
-  opacity: 0;
-  transition:
-    grid-template-rows var(--time-content) var(--ease),
-    opacity var(--time-content);
-}
-
-.level-steps[data-open="true"] {
-  grid-template-rows: 1fr;
-  opacity: 1;
+/* The exam page counts its topics as well. */
+.level-progress {
+  font-size: 17px;
+  line-height: 24px;
+  color: var(--mint);
 }
 
 .steps {
@@ -1607,16 +1686,160 @@ li:not(:last-child) > .step::before {
   color: var(--mint);
 }
 
+.exam-sheet {
+  display: inline-flex;
+  align-items: center;
+  margin: 12px 0 20px;
+}
+
+/* Tools of a section, above its topics. */
+.section-tools,
+.sheet-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.section-tools .secondary {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* All endings on one screen. */
+.sheet-title {
+  font-size: clamp(56px, 13vw, 120px);
+}
+
+.sheet-numbers {
+  display: flex;
+}
+
+.sheet-numbers button {
+  min-height: 60px;
+  padding: 0 14px;
+  border: 3px solid var(--pink);
+  background: none;
+  font-size: 18px;
+  font-weight: 700;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control);
+}
+
+.sheet-numbers button + button {
+  border-left: 0;
+}
+
+.sheet-numbers button[aria-pressed="true"] {
+  background: var(--pink);
+  color: var(--green);
+}
+
+.sheet-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+/* The genders stay in sight while the cases are scrolled. */
+.sheet-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 8px 6px 8px 0;
+  vertical-align: bottom;
+  background: var(--green);
+  font-size: 15px;
+  line-height: 18px;
+  color: var(--mint);
+}
+
+.sheet-table tbody {
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+}
+
+.sheet-table tbody th {
+  padding: 12px 0 4px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 400;
+  color: var(--mint);
+}
+
+.sheet-name {
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+}
+
+.sheet-table td {
+  height: 74px;
+  padding: 0 6px 0 0;
+  vertical-align: top;
+}
+
+.sheet-form {
+  display: grid;
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.sheet-form strong {
+  font-family: var(--display);
+  font-size: clamp(38px, 10vw, 52px);
+  font-weight: 900;
+  line-height: 1;
+  color: var(--pink);
+}
+
+.sheet-form > span {
+  font-size: clamp(15px, 4vw, 20px);
+  line-height: 24px;
+}
+
+.sheet-form .mark {
+  margin: 0;
+  padding: 0;
+  line-height: inherit;
+  background: none;
+  color: var(--pink);
+}
+
+.sheet-hidden {
+  width: 100%;
+  max-width: 120px;
+  height: 62px;
+  border: 0;
+  background: var(--pink);
+  color: var(--green);
+  font-family: var(--display);
+  font-size: 38px;
+  font-weight: 900;
+  transition: transform var(--time-control) var(--ease);
+}
+
+.sheet-hidden:active {
+  transform: scale(0.94);
+}
+
+.sheet-table .sheet-notes {
+  height: auto;
+  padding: 2px 0 16px;
+  font-size: 17px;
+  line-height: 24px;
+  color: var(--mint);
+}
+
+.sheet-notes p:first-child {
+  color: white;
+}
+
 /* One word in all cases. */
-.compare-link,
 .compare-practice {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-}
-
-.compare-link {
-  margin-bottom: 28px;
 }
 
 .compare-title {
@@ -2409,11 +2632,6 @@ html:has(.rule-dialog[open]) {
 
   .start-exam h2 {
     margin: 0;
-  }
-
-  .level-about,
-  .level-steps {
-    padding-left: 80px;
   }
 
   .step {

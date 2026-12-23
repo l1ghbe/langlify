@@ -1,5 +1,5 @@
 import { type HTMLAttributes, type PointerEvent, useLayoutEffect, useRef } from "react";
-import { holdPlaces, isMotionOn, swell } from "../motion";
+import { isMotionOn, swell } from "../motion";
 
 type Props = Omit<HTMLAttributes<HTMLHeadingElement>, "children"> & { text: string };
 
@@ -9,7 +9,6 @@ type Props = Omit<HTMLAttributes<HTMLHeadingElement>, "children"> & { text: stri
  */
 export function Title({ text, ...heading }: Props) {
   const title = useRef<HTMLHeadingElement>(null);
-  const letGo = useRef<(() => void) | null>(null);
   const frame = useRef(0);
 
   useLayoutEffect(() => {
@@ -22,7 +21,6 @@ export function Title({ text, ...heading }: Props) {
     if (!element || !isMotionOn()) return;
     cancelAnimationFrame(frame.current);
     frame.current = requestAnimationFrame(() => {
-      letGo.current ??= holdPlaces(element);
       const letters = [...element.querySelectorAll<HTMLElement>(".letter")];
       const places = letters.map((letter) => letter.getBoundingClientRect());
       letters.forEach((letter, index) => {
@@ -37,8 +35,6 @@ export function Title({ text, ...heading }: Props) {
     cancelAnimationFrame(frame.current);
     for (const letter of title.current?.querySelectorAll<HTMLElement>(".letter") ?? [])
       letter.style.fontVariationSettings = "";
-    letGo.current?.();
-    letGo.current = null;
   };
 
   const words = text.split(" ");
@@ -57,7 +53,7 @@ export function Title({ text, ...heading }: Props) {
           <span className="word">
             {[...word].map((letter, index) => (
               // oxlint-disable-next-line react/no-array-index-key -- the same letter comes twice
-              <span key={index} className="letter">
+              <span key={index} className="letter" data-letter={letter}>
                 {letter}
               </span>
             ))}

@@ -1,8 +1,8 @@
 import { useMemo, useState } from "react";
-import type { HomeData, Level, Me, Start } from "../api/client";
+import type { HomeData, Me, Start } from "../api/client";
 import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
-import { partPath, type Place, placesByCode } from "../map";
+import { partPath, type Place, placesByCode, practicePath } from "../map";
 import { codePath, Link, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { isDone } from "./Progress";
@@ -25,7 +25,11 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
           </Link>
         ) : (
           next && (
-            <Link className="primary" href={partPath(next.topic, next.part)}>
+            <Link
+              className="primary"
+              // Nobody needs the rule again in the middle of a topic.
+              href={(home.next_topic?.is_started ? practicePath : partPath)(next.topic, next.part)}
+            >
               {t(home.next_topic?.is_started ? "continueTopic" : "startTopic")}{" "}
               <span lang={language}>{next.topic.name}</span>
             </Link>
@@ -37,41 +41,53 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
   );
 }
 
-interface LevelProps {
-  level: Level;
-  steps: Place[];
-  isOpen: boolean;
-  onToggle: () => void;
+interface RoadmapProps {
+  home: HomeData;
+  places: Map<string, Place>;
+  /** The level that the user has chosen. */
+  level: string;
 }
 
-function RoadmapLevel({ level, steps, isOpen, onToggle }: LevelProps) {
+/** One level at a time. The others are one press away, with their progress in sight. */
+function Roadmap({ home, places, level }: RoadmapProps) {
   const { t } = useI18n();
-  const id = `level-${level.code}`;
+  const [shown, setShown] = useState(level);
+  const levels = home.levels.map((item) => {
+    const steps = item.parts.flatMap((code) => places.get(code) ?? []);
+    return { ...item, steps, done: steps.filter(({ part }) => isDone(part)).length };
+  });
+  const open = levels.find((item) => item.code === shown) ?? levels[0];
+  if (!open) return null;
   return (
-    <li className="level">
-      <h3>
-        <button
-          type="button"
-          className="level-button"
-          aria-expanded={isOpen}
-          aria-controls={id}
-          onClick={onToggle}
-        >
-          <span className="level-code">{level.code}</span>
-          <span className="level-title">{level.title}</span>
-          <span className="level-progress">
-            {t("levelProgress", {
-              done: steps.filter(({ part }) => isDone(part)).length,
-              total: steps.length,
-            })}
-          </span>
-        </button>
-      </h3>
-      <p className="level-about">{level.about}</p>
-      {/* Closed steps stay on the page for the animation, but nobody can reach them. */}
-      <div className="level-steps" id={id} data-open={isOpen} inert={!isOpen}>
+    <>
+      <div className="level-picker" role="group" aria-label={t("levels")}>
+        {levels.map((item) => (
+          <button
+            key={item.code}
+            type="button"
+            className="level-button"
+            aria-pressed={item.code === open.code}
+            onClick={() => setShown(item.code)}
+          >
+            <span className="level-code">{item.code}</span>
+            <span className="level-count">
+              <span aria-hidden="true">
+                {item.done}/{item.steps.length}
+              </span>
+              <span className="visually-hidden">
+                {t("levelProgress", { done: item.done, total: item.steps.length })}
+              </span>
+            </span>
+            {item.code === level && <span className="level-mine">{t("levelMine")}</span>}
+            <progress aria-hidden="true" value={item.done} max={item.steps.length || 1} />
+          </button>
+        ))}
+      </div>
+      <div key={open.code} className="level">
+        <h3 className="level-title">{open.title}</h3>
+        <p className="level-about">{open.about}</p>
         <ol className="steps">
-          {steps.map(({ topic, part }) => (
+          {open.steps.map(({ topic, part }) => (
             <Step
               key={part.code}
               name={topic.name}
@@ -82,7 +98,7 @@ function RoadmapLevel({ level, steps, isOpen, onToggle }: LevelProps) {
           ))}
         </ol>
       </div>
-    </li>
+    </>
   );
 }
 
@@ -145,8 +161,6 @@ export function Home({ home, me, onStart }: HomeProps) {
   const { level } = me;
   const places = useMemo(() => placesByCode(home), [home]);
   const [isChoosing, setIsChoosing] = useState(false);
-  // Only what the user has opened or closed. Everything else follows the chosen level.
-  const [toggled, setToggled] = useState<Record<string, boolean>>({});
 
   const goal = home.exams.find((item) => item.code === me.exam);
   const days = me.exam_date ? daysLeft(me.exam_date) : -1;
@@ -158,7 +172,6 @@ export function Home({ home, me, onStart }: HomeProps) {
         isFirst={level === null}
         onStart={(start) => {
           setIsChoosing(false);
-          setToggled({});
           onStart(start);
         }}
       />
@@ -183,22 +196,7 @@ export function Home({ home, me, onStart }: HomeProps) {
             {t("changeLevel")}
           </button>
         </div>
-        <ol className="roadmap">
-          {home.levels.map((item) => {
-            // The chosen level may have nothing written yet, so the next topic is shown as well.
-            const hasNext = home.next_topic !== null && item.parts.includes(home.next_topic.code);
-            const isOpen = toggled[item.code] ?? (item.code === level || hasNext);
-            return (
-              <RoadmapLevel
-                key={item.code}
-                level={item}
-                steps={item.parts.flatMap((code) => places.get(code) ?? [])}
-                isOpen={isOpen}
-                onToggle={() => setToggled({ ...toggled, [item.code]: !isOpen })}
-              />
-            );
-          })}
-        </ol>
+        <Roadmap key={level} home={home} places={places} level={level} />
       </section>
     </div>
   );

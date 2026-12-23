@@ -96,18 +96,18 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
     ).all()
 
     unfinished = [part for part in roadmap if part.has_new]
-    started = [part for part in unfinished if part.answered]
-    left_last = max(started, key=lambda part: last_attempts[part.skill.code], default=None)
     # A user who starts from A2 is not sent back to A1, unless there is nothing else.
     codes = [level.code for level in levels]
     from_level = codes[codes.index(user.level) :] if user.level in codes else codes
-    ahead = [part for part in unfinished if part.skill.level in from_level]
+    ahead = [part for part in unfinished if part.skill.level in from_level] or unfinished
+    started = [part for part in ahead if part.answered]
+    left_last = max(started, key=lambda part: last_attempts[part.skill.code], default=None)
     return Home(
         sections=[(section, by_section[section.code]) for section in sections],
         levels=[(level, by_level[level.code]) for level in levels],
         exams=list(exams),
         due=sum(part.due for part in roadmap),
-        next_part=left_last or next(iter(ahead or unfinished), None),
+        next_part=left_last or next(iter(ahead), None),
         next_is_started=left_last is not None,
     )
 

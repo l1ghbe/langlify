@@ -52,6 +52,7 @@ const home: HomeData = {
       title: "Падежи",
       about: "Окончания",
       has_comparison: false,
+      has_sheet: false,
       topics: [
         topic("pl.case.genitive", "dopełniacz", [
           part("pl.case.genitive"),
@@ -83,6 +84,13 @@ beforeEach(() => {
   vi.spyOn(api, "home").mockResolvedValue(home);
   vi.spyOn(api, "activity").mockResolvedValue([{ date: "2026-12-22", answers: 3 }]);
   vi.spyOn(api, "due").mockResolvedValue([]);
+  vi.spyOn(api, "rule").mockImplementation(async (code) => ({
+    kind: "words",
+    name: `Правило ${code}`,
+    title: "",
+    about: "",
+    words: [],
+  }));
   vi.spyOn(api, "skill").mockImplementation(async (code) => ({
     code,
     level: "A1",
@@ -122,19 +130,24 @@ const renderApp = () =>
 test("a topic opens from the home screen, and the name of the app leads back", async () => {
   renderApp();
   await userEvent.click(await screen.findByRole("link", { name: /biernik.*4 из 10/ }));
-  expect(await screen.findByText("Тема pl.case.accusative")).toBeTruthy();
+  // A topic that has been started opens its rule as well, never the phrases at once.
+  expect(await screen.findByText(/Правило pl.case.accusative/)).toBeTruthy();
   expect(window.location.pathname).toBe("/pl/case/accusative");
+  await userEvent.click(screen.getByRole("link", { name: "Продолжить: осталось 6 фраз" }));
+  expect(await screen.findByText("Тема pl.case.accusative")).toBeTruthy();
+  expect(window.location.pathname).toBe("/pl/case/accusative/practice");
   expect(document.title).toBe("biernik · Langlify");
 
   await userEvent.click(screen.getByRole("link", { name: "Langlify" }));
   expect(await screen.findByRole("heading", { name: "Сегодня" })).toBeTruthy();
   // The progress is read again.
-  expect(api.home).toHaveBeenCalledTimes(2);
+  expect(vi.mocked(api.home).mock.calls.length).toBeGreaterThan(1);
 });
 
 test("a topic that is not written yet is visible, but cannot be opened", async () => {
   renderApp();
-  expect(await screen.findByText("celownik")).toBeTruthy();
+  await userEvent.click(await screen.findByRole("button", { name: /^A2/ }));
+  expect(screen.getByText("celownik")).toBeTruthy();
   expect(screen.queryByRole("link", { name: /celownik/ })).toBeNull();
   cleanup();
 
@@ -146,11 +159,11 @@ test("a topic that is not written yet is visible, but cannot be opened", async (
 test("an address opens its screen, and the back button works", async () => {
   window.history.replaceState(null, "", "/pl/case/genitive/a1");
   renderApp();
-  expect(await screen.findByText("Тема pl.case.genitive")).toBeTruthy();
+  expect(await screen.findByText(/Правило pl.case.genitive/)).toBeTruthy();
   await userEvent.click(screen.getByRole("link", { name: "Langlify" }));
   await screen.findByRole("heading", { name: "Сегодня" });
   window.history.back();
-  expect(await screen.findByText("Тема pl.case.genitive")).toBeTruthy();
+  expect(await screen.findByText(/Правило pl.case.genitive/)).toBeTruthy();
 });
 
 test("today offers mistakes first, then the next topic", async () => {
@@ -180,6 +193,8 @@ test("a tab opens its section, and a topic with several parts shows them by leve
   await userEvent.click(screen.getByRole("link", { name: /dopełniacz/ }));
   await userEvent.click(await screen.findByRole("link", { name: /A2.*Часть A2/ }));
   expect(window.location.pathname).toBe("/pl/case/genitive/a2");
+  expect(await screen.findByText(/Правило pl.case.genitive.a2/)).toBeTruthy();
+  await userEvent.click(screen.getByRole("link", { name: "К фразам" }));
   expect(api.skill).toHaveBeenCalledWith("pl.case.genitive.a2");
   // Nothing distracts from practice.
   expect(screen.queryByRole("navigation")).toBeNull();
@@ -193,12 +208,14 @@ test("the first visit asks where to start, and that level opens", async () => {
   await userEvent.click(await screen.findByRole("button", { name: /Начать с A2/ }));
   expect(setStart.mock.calls[0]?.[0]).toEqual({ level: "A2", exam: null });
 
-  const second = await screen.findByRole("button", { name: /Уровень A2/ });
-  expect(second.getAttribute("aria-expanded")).toBe("true");
-  const first = screen.getByRole("button", { name: /Уровень A1/ });
-  expect(first.getAttribute("aria-expanded")).toBe("false");
-  await userEvent.click(first);
-  expect(first.getAttribute("aria-expanded")).toBe("true");
+  const chosen = await screen.findByRole("button", { name: /^A2.*твой уровень/ });
+  expect(chosen.getAttribute("aria-pressed")).toBe("true");
+  // Only one level is on the screen.
+  expect(screen.getByRole("heading", { name: "Уровень A2" })).toBeTruthy();
+  expect(screen.queryByRole("heading", { name: "Уровень A1" })).toBeNull();
+  await userEvent.click(screen.getByRole("button", { name: /^A1/ }));
+  expect(screen.getByRole("heading", { name: "Уровень A1" })).toBeTruthy();
+  expect(screen.queryByRole("heading", { name: "Уровень A2" })).toBeNull();
 });
 
 test("an exam is a goal: it is chosen apart from the levels and shown above the roadmap", async () => {

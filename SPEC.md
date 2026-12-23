@@ -83,12 +83,15 @@ own ten exercises:
 
 ### The roadmap
 
-The roadmap shows the levels one under another, and inside a level the parts of all topics in the
+The roadmap shows one level at a time, and inside a level the parts of all topics in the
 recommended order: a case, then words to use it with, then a verb. It is the same content as in the
 sections, in another order.
 
 - Each level says in plain words what the user will be able to do after it.
-- The chosen level is open, and so is the one with the next topic. The others are folded. Nothing is locked: any part can be opened.
+- One level is on the screen, first the chosen one. The others stand in a row above it with their
+  progress, and open with one press. Nothing is locked: any part can be opened.
+- "Continue" and "Start" stay at the chosen level or above it. A topic below it is offered only when
+  nothing else is left.
 - The first visit asks where to start, with one plain answer for each level: from zero, I know a few
   words, I can talk a little, I can talk about familiar things. It only chooses which level is open.
 - An exam is a goal, not a level, so it is a separate answer: a user can be at B1 without an exam.
@@ -192,10 +195,26 @@ pronouns, and other frequent verbs that change in the same way. Part 3 is left o
 depend on another word.
 A page does not try to list every word: it gives models and the most frequent words.
 
-The page opens from the topic before practice, and from the feedback after a mistake. Opening it
+A topic always opens with this page, also when it is finished: the same press never leads to two
+different screens. The button to the phrases stays at the bottom of the screen, so whoever wants only
+the quiz is one press away from it. "Continue" on the home screen goes straight to the phrases. They
+have their own address, `…/practice`, and "back" leads from them to the rule.
+
+The page also opens from the feedback after a mistake. Opening it
 during practice does not lose the current phrase, and it is not available before the answer, so
 that the exercise stays an exercise. Rules follow the same language principle as reasons: written
 separately for Russian and English.
+
+### The cheat sheet
+
+`/pl/cases/endings` shows the endings of all cases at once, to look through in a few minutes before an
+exam. It opens from the section and from the exam page.
+
+- One model word for each gender: `kawa`, `student`, `sklep`, `okno`. Singular or plural.
+- Under each case: the words that ask for it, and the exceptions that are met most often.
+- "Test yourself" covers the endings. A press shows one of them. Nothing is counted or saved.
+- It is a part of the comparison file of a section, so another language can have one too, for example
+  the articles in German.
 
 ### One word in every case
 
@@ -219,7 +238,7 @@ choices, then four sentences.
 | Kind | What the user does |
 | --- | --- |
 | `order`, two | Puts mixed words together. One or two of them may be wrong forms of the same word |
-| `correct` | Finds the one wrong word in a sentence and writes the right one |
+| `correct` | Finds the one wrong word in a sentence and writes the right one. The new word is shown in the sentence while it is typed. The right form counts even if another word was pressed |
 | `translate` | Writes the whole sentence. The words to use are given in their dictionary form |
 
 - Word order in Polish is free, so a sentence has a list of accepted answers. Capital letters,

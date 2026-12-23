@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import type { Section, Topic } from "../api/client";
 import { useI18n } from "../i18n";
-import { comparisonPath, partPath } from "../map";
+import { comparisonPath, partPath, sheetPath } from "../map";
 import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { MarkedText, marksOf } from "./MarkedText";
@@ -60,10 +60,19 @@ export function SectionScreen({ section }: { section: Section }) {
     <section className="map" aria-labelledby="screen-title">
       <Title id="screen-title" className="screen-title" text={section.title} />
       <p className="screen-about">{section.about}</p>
-      {section.has_comparison && (
-        <Link className="secondary compare-link" href={comparisonPath(section)}>
-          {t("compare")}
-        </Link>
+      {(section.has_comparison || section.has_sheet) && (
+        <div className="section-tools">
+          {section.has_sheet && (
+            <Link className="secondary" href={sheetPath(section)}>
+              {t("sheet")}
+            </Link>
+          )}
+          {section.has_comparison && (
+            <Link className="secondary" href={comparisonPath(section)}>
+              {t("compare")}
+            </Link>
+          )}
+        </div>
       )}
       <ul className="topics">
         {section.topics.map((topic) => (

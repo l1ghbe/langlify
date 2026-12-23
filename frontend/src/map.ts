@@ -5,6 +5,9 @@ import { HOME, PROFILE, SETTINGS, TODAY, codePath } from "./router";
 export const partPath = (topic: Topic, part: Part) =>
   topic.parts.length > 1 ? `${codePath(topic.code)}/${part.level.toLowerCase()}` : codePath(topic.code);
 
+/** The phrases have their own address, so the same link always opens the same screen. */
+export const practicePath = (topic: Topic, part: Part) => `${partPath(topic, part)}/practice`;
+
 export const topicsOf = (home: HomeData) => home.sections.flatMap((section) => section.topics);
 
 export interface Place {
@@ -25,6 +28,7 @@ export type Screen =
   | { kind: "settings" }
   | { kind: "section"; section: Section }
   | { kind: "comparison"; section: Section }
+  | { kind: "sheet"; section: Section }
   | { kind: "stories" }
   | { kind: "story"; story: StoryCard }
   | { kind: "exam"; exam: Exam }
@@ -32,11 +36,14 @@ export type Screen =
   | { kind: "examPart"; exam: Exam; part: string; task: string | null }
   | { kind: "topic"; topic: Topic }
   | { kind: "part"; topic: Topic; part: Part }
+  | { kind: "practice"; topic: Topic; part: Part }
   | { kind: "unknown" };
 
 export const testPath = (exam: { code: string }) => `${codePath(exam.code)}/test`;
 
 export const comparisonPath = (section: { code: string }) => `${codePath(section.code)}/compare`;
+
+export const sheetPath = (section: { code: string }) => `${codePath(section.code)}/endings`;
 
 export const storiesPath = (home: HomeData) => codePath(`${home.language}.stories`);
 
@@ -53,6 +60,8 @@ export function findScreen(home: HomeData, path: string): Screen {
   if (story) return { kind: "story", story };
   const compared = home.sections.find((item) => item.has_comparison && comparisonPath(item) === path);
   if (compared) return { kind: "comparison", section: compared };
+  const withSheet = home.sections.find((item) => item.has_sheet && sheetPath(item) === path);
+  if (withSheet) return { kind: "sheet", section: withSheet };
   const exam = home.exams.find((item) => codePath(item.code) === path);
   if (exam) return { kind: "exam", exam };
   const tested = home.exams.find((item) => item.has_test && testPath(item) === path);
@@ -69,6 +78,10 @@ export function findScreen(home: HomeData, path: string): Screen {
       return { kind: "topic", topic };
     const part = topic.parts.find((item) => item.total > 0 && partPath(topic, item) === path);
     if (part) return { kind: "part", topic, part };
+    const practised = topic.parts.find(
+      (item) => item.total > 0 && practicePath(topic, item) === path,
+    );
+    if (practised) return { kind: "practice", topic, part: practised };
   }
   return { kind: "unknown" };
 }

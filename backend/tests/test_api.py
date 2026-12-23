@@ -197,6 +197,9 @@ def test_the_next_topic_follows_the_chosen_level(client: TestClient) -> None:
     # Changing something else does not reset it.
     assert client.patch("/api/me", json={"base_language": "en"}).json()["level"] == "A2"
     assert client.patch("/api/me", json={"level": "Z9"}).status_code == 422
+    # A topic that was started below the chosen level does not pull the user back.
+    client.post(f"/api/exercises/{FIRST}/attempts", json={"answer": "ę"})
+    assert client.get("/api/home").json()["next_topic"]["code"] == "pl.case.dative"
 
 
 def test_an_exam_is_a_goal_apart_from_the_level(client: TestClient) -> None:

@@ -19,6 +19,7 @@ from app.content import (
     RuleExample,
     RulePage,
     RulePoint,
+    Sheet,
     StoryAnswer,
     StoryLine,
     WordPage,
@@ -174,6 +175,7 @@ class SectionOut(BaseModel):
     title: str
     about: str
     has_comparison: bool
+    has_sheet: bool
     topics: list[TopicOut]
 
 
@@ -195,17 +197,52 @@ class ComparedWordOut(BaseModel):
     forms: list[ComparedFormOut]
 
 
+class SheetRowOut(BaseModel):
+    code: str
+    signals: str
+    singular: list[str]
+    plural: list[str]
+    tip: str
+
+
+class SheetOut(BaseModel):
+    title: str
+    about: str
+    columns: list[str]
+    rows: list[SheetRowOut]
+
+    @classmethod
+    def of(cls, sheet: Sheet, language: BaseLanguage) -> Self:
+        return cls(
+            title=sheet.title.in_language(language),
+            about=sheet.about.in_language(language),
+            columns=[column.in_language(language) for column in sheet.columns],
+            rows=[
+                SheetRowOut(
+                    code=row.topic,
+                    signals=row.signals,
+                    singular=row.singular,
+                    plural=row.plural,
+                    tip=row.tip.in_language(language),
+                )
+                for row in sheet.rows
+            ],
+        )
+
+
 class ComparisonOut(BaseModel):
     title: str
     about: str
     topics: list[ComparedTopicOut]
     words: list[ComparedWordOut]
+    sheet: SheetOut | None
 
     @classmethod
     def of(cls, item: Comparison, language: BaseLanguage) -> Self:
         return cls(
             title=item.title.in_language(language),
             about=item.about.in_language(language),
+            sheet=SheetOut.of(item.sheet, language) if item.sheet else None,
             topics=[
                 ComparedTopicOut(code=cue.topic, cue=cue.text.in_language(language))
                 for cue in item.cues

@@ -39,6 +39,18 @@ def test_a_wrong_tile_is_not_a_forgotten_mark() -> None:
     assert order.check("Moja siostra jest nauczycielka") is Verdict.WRONG
 
 
+def test_the_right_word_counts_in_a_wrong_place() -> None:
+    [file] = [x for x in read_content(CONTENT).skills if x.skill == "pl.case.nominative"]
+    [correct] = [x for x in file.sentences if x.kind == "correct"]
+    assert correct.wrong == "Gdzie jest moja torbę?"
+    assert correct.check("Gdzie jest moja torba?") is Verdict.CORRECT
+    # The first word was pressed, but the form is the right one.
+    assert correct.check("torba jest moja torbę?") is Verdict.CORRECT
+    assert correct.check("torbą jest moja torbę?") is Verdict.WRONG
+    assert correct.check("Gdzie jest moja torbę?") is Verdict.WRONG
+    assert correct.check("torba torba moja torbę?") is Verdict.WRONG
+
+
 @pytest.mark.parametrize(
     ("change", "problem"),
     [

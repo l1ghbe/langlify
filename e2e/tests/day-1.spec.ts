@@ -20,7 +20,7 @@ test("from the first question to a mistake", async ({ page }) => {
   await page.getByRole("link", { name: "Падежи", exact: true }).click();
   await page.getByRole("link", { name: /^biernik/ }).click();
   // The first visit starts with the rule.
-  await page.getByRole("button", { name: "К фразам" }).click();
+  await page.getByRole("link", { name: "К фразам" }).click();
   await page.getByRole("button", { name: "a", exact: true }).click();
   await expect(page.getByText("Повторим ещё раз в конце занятия")).toBeVisible();
   await expect(page.getByText("Вернётся через 1 день")).toBeVisible();

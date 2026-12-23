@@ -118,8 +118,26 @@ class SentenceExercise(StrictModel):
     def check(self, answer: str) -> Verdict:
         verdict = check_sentence(answer, self.accepted)
         # A tile is picked, not typed: "kawa" there is another form, not a forgotten mark.
-        is_other_tile = self.kind == "order" and verdict is Verdict.MISSING_MARKS
-        return Verdict.WRONG if is_other_tile else verdict
+        if self.kind == "order" and verdict is Verdict.MISSING_MARKS:
+            return Verdict.WRONG
+        if self.kind == "correct" and verdict is Verdict.WRONG:
+            return self._check_word_elsewhere(answer)
+        return verdict
+
+    def _check_word_elsewhere(self, answer: str) -> Verdict:
+        """The right word was written in place of another one. It is the form that is learned here,
+        so the word is checked where it belongs."""
+        shown, right, given = (
+            words_of(text) for text in (self.wrong or "", self.accepted[0], answer)
+        )
+        if len(given) != len(shown):
+            return Verdict.WRONG
+        written = [new for old, new in zip(shown, given, strict=True) if old != new]
+        if len(written) != 1:
+            return Verdict.WRONG
+        pairs = zip(shown, right, strict=True)
+        fixed = [word if word == form else written[0] for word, form in pairs]
+        return check_sentence(" ".join(fixed), self.accepted)
 
     @property
     def tiles(self) -> list[str]:
@@ -628,6 +646,33 @@ class ComparedWord(StrictModel):
     forms: list[ComparedForm]
 
 
+class SheetRow(StrictModel):
+    """One topic of a cheat sheet: a form in every column, and what the table does not show."""
+
+    topic: str
+    # Words of the language after which this row is needed.
+    signals: str
+    singular: list[MarkedText]
+    plural: list[MarkedText]
+    tip: LocalizedText
+
+
+class Sheet(StrictModel):
+    """All endings of a section on one screen."""
+
+    title: LocalizedText
+    about: LocalizedText
+    columns: list[LocalizedText] = Field(min_length=1)
+    rows: list[SheetRow] = Field(min_length=2)
+
+    @model_validator(mode="after")
+    def table_is_full(self) -> Self:
+        for row in self.rows:
+            if not len(row.singular) == len(row.plural) == len(self.columns):
+                raise ValueError(f"{row.topic}: one form for each column")
+        return self
+
+
 class Comparison(StrictModel):
     """One word in every topic of a section, for example in all cases."""
 
@@ -636,8 +681,16 @@ class Comparison(StrictModel):
     about: LocalizedText
     cues: list[Cue] = Field(min_length=2)
     words: list[ComparedWord] = Field(min_length=1)
+    sheet: Sheet | None = None
     checks: list[Check] = []
     human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def sheet_has_the_same_topics(self) -> Self:
+        topics = [cue.topic for cue in self.cues]
+        if self.sheet and [row.topic for row in self.sheet.rows] != topics:
+            raise ValueError(f"{self.section}: the sheet needs every topic, in the same order")
+        return self
 
     @model_validator(mode="after")
     def every_word_has_every_form(self) -> Self:

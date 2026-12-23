@@ -59,24 +59,12 @@ const wait = (time: number) => new Promise((resolve) => setTimeout(resolve, time
 const weight = (value: number) => `"wght" ${value}`;
 const lettersOf = (element: Element) => [...element.querySelectorAll<HTMLElement>(".letter")];
 
-/**
- * While the letters change their weight, each one keeps the place of its heavy form. So the lines
- * do not break in another way and nothing below the title moves.
- */
-export function holdPlaces(title: Element) {
-  const letters = lettersOf(title);
-  const widths = letters.map((letter) => letter.getBoundingClientRect().width);
-  letters.forEach((letter, index) => (letter.style.width = `${widths[index]}px`));
-  return () => letters.forEach((letter) => (letter.style.width = ""));
-}
-
 /** The letters of a title grow from thin to heavy, one after another. */
 export function swell(title: Element) {
   // A title under the curtain waits until it can be seen.
   const start = document.querySelector(".curtain") ? 200 : 0;
   const letters = lettersOf(title);
   const pace = Math.min(34, 420 / letters.length);
-  const letGo = holdPlaces(title);
   const moves = letters.map((letter, index) =>
     letter.animate(
       [
@@ -87,10 +75,10 @@ export function swell(title: Element) {
       { duration: 800, delay: start + index * pace, easing: spring(), fill: "backwards" },
     ),
   );
-  void Promise.allSettled(moves.map((move) => move.finished)).then(letGo);
+  // A letter that has arrived is free to follow the pointer.
+  for (const move of moves) move.finished.catch(() => {});
   return () => {
     for (const move of moves) move.cancel();
-    letGo();
   };
 }
 
@@ -184,6 +172,7 @@ export async function openWithCurtain(row: Element, name: string, lang: string |
       const item = document.createElement("span");
       item.className = "letter";
       item.textContent = letter;
+      item.dataset.letter = letter;
       part.append(item);
     }
     title.append(part, " ");
