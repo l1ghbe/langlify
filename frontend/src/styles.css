@@ -322,7 +322,7 @@ main {
 /* Whole words are too long for a row on a phone, so they stand one under another. */
 .endings-words {
   grid-template-columns: 1fr;
-  gap: 8px;
+  gap: 14px;
 }
 
 /* A word that comes back is typed. */
@@ -615,7 +615,7 @@ main {
 .key-options {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 14px;
   margin-top: 16px;
 }
 .key-options button {
@@ -872,8 +872,8 @@ h1.sentence-task {
 }
 
 .endings-words .ending {
-  height: 52px;
-  padding-bottom: 4px;
+  height: 68px;
+  padding: 0 16px 6px;
   font-size: 42px;
 }
 
@@ -903,7 +903,8 @@ h1.sentence-task {
     transform var(--time-control) var(--ease);
 }
 
-a.primary {
+a.primary,
+a.secondary {
   display: inline-flex;
   align-items: center;
   gap: 0.3em;
@@ -1151,7 +1152,7 @@ a.primary {
 
 .start-answers {
   display: grid;
-  gap: 10px;
+  gap: 14px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -2487,7 +2488,7 @@ li:not(:last-child) > .step::before {
 .story-options {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
-  gap: 10px;
+  gap: 14px;
 }
 
 .story-options button {
