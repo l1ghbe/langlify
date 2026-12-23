@@ -11,7 +11,7 @@ interface Props {
   /** The word is remembered and typed, not chosen. */
   isTyped?: boolean;
   isLast: boolean;
-  onNext: (isCorrect: boolean) => void;
+  onNext: (isCorrect: boolean, solution: string) => void;
   onOpenRule: () => void;
 }
 
