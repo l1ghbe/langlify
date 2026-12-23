@@ -807,6 +807,150 @@ fieldset:disabled .exam-option {
   cursor: pointer;
 }
 
+/* A typed answer. */
+.exam-input {
+  width: 100%;
+  max-width: 420px;
+  min-height: 56px;
+  padding: 8px 16px 10px;
+  border: 3px solid var(--pink);
+  border-radius: 0;
+  background: white;
+  color: var(--green);
+  font: inherit;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.exam-input[data-result="wrong"] {
+  background: transparent;
+  color: white;
+  text-decoration: line-through;
+}
+
+.exam-input:disabled {
+  opacity: 1;
+}
+
+.exam-player > p {
+  align-self: center;
+}
+
+.primary:disabled {
+  opacity: 0.6;
+}
+
+/* The mock exam. The time stays in sight while the tasks are scrolled. */
+.test-bar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 12px;
+  padding: 10px 0;
+  border-bottom: 3px solid var(--pink);
+  background: var(--green);
+}
+
+.test-time {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 52px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.test-time[data-hurry="true"] {
+  color: var(--pink);
+}
+
+.exam > .test-task {
+  margin-top: 40px;
+}
+
+.test-task .exam-questions {
+  margin-top: 28px;
+}
+
+.test-parts,
+.test-results,
+.test-earlier {
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.test-parts > li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 16px;
+  padding: 14px 0 16px;
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+  color: var(--mint);
+}
+
+.test-part-title {
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+  color: white;
+}
+
+.test-parts > [data-next="true"] .test-part-title {
+  color: var(--pink);
+}
+
+.test-result {
+  border-top: 1px solid rgb(255 176 208 / 0.35);
+}
+
+.test-result summary {
+  display: grid;
+  grid-template-columns: 116px 1fr;
+  align-items: center;
+  gap: 0 16px;
+  padding: 14px 0 18px;
+  color: var(--mint);
+  cursor: pointer;
+  list-style: none;
+}
+
+.test-result summary::-webkit-details-marker {
+  display: none;
+}
+
+.test-score {
+  grid-row: 1 / 3;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 84px;
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  color: var(--pink);
+}
+
+.test-score small {
+  font-size: 36px;
+}
+
+.test-result .test-task {
+  margin: 0 0 40px;
+}
+
+.test-earlier strong {
+  display: block;
+  color: var(--pink);
+}
+
+.test-earlier li + li {
+  margin-top: 14px;
+}
+
 .exam-why {
   margin-top: 10px;
 }
@@ -1616,6 +1760,9 @@ html:has(.rule-dialog[open]) {
 .start-answers > li,
 .topics > li,
 .parts > li,
+.test-parts > li,
+.test-results > li,
+.test-task,
 .rule-dialog {
   animation: rise var(--time-content) var(--ease) backwards;
 }
@@ -1690,6 +1837,7 @@ main[data-from="left"] > :is(.map, .home) {
 
 @media (hover: hover) {
   a.topic-item:hover,
+  .test-result summary:hover,
   a.step:hover,
   a.part:hover,
   .start-answer:hover,

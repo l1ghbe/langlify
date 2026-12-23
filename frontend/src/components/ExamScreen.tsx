@@ -12,7 +12,7 @@ import {
 } from "../api/client";
 import { daysLeft, formatDates } from "../dates";
 import { useI18n } from "../i18n";
-import { topicsOf } from "../map";
+import { testPath, topicsOf } from "../map";
 import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { Notice } from "./Notice";
@@ -220,6 +220,18 @@ export function ExamScreen({ exam, home, me, onGoal }: Props) {
           {t("examChecked")} {formatDates(language, page.checked_on)}
         </p>
       </section>
+
+      {exam.has_test && (
+        <section>
+          <h2>{t("test")}</h2>
+          <p>{t("testAbout")}</p>
+          <div className="exam-player">
+            <Link className="primary" href={testPath(exam)}>
+              {t("testOpen")}
+            </Link>
+          </div>
+        </section>
+      )}
 
       <section>
         <h2>{t("examKnow")}</h2>
