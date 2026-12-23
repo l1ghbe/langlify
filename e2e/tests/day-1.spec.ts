@@ -1,0 +1,28 @@
+import { expect, test } from "@playwright/test";
+
+// A new database: nobody has opened this app yet.
+test.use({ viewport: { width: 390, height: 844 } });
+
+test("from the first question to a mistake", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.getByRole("heading", { name: "С чего начнём?" })).toBeVisible();
+  await page.getByRole("button", { name: "Знаю несколько слов" }).click();
+  await expect(page.getByText("Повторять пока нечего. Можно идти дальше.")).toBeVisible();
+
+  await page.getByRole("link", { name: "Падежи", exact: true }).click();
+  await page.getByRole("link", { name: /^biernik/ }).click();
+  // The first visit starts with the rule.
+  await page.getByRole("button", { name: "К фразам" }).click();
+  await page.getByRole("button", { name: "a", exact: true }).click();
+  await expect(page.getByText("Повторим ещё раз в конце занятия")).toBeVisible();
+  await expect(page.getByText("Вернётся через 1 день")).toBeVisible();
+
+  await page.getByRole("button", { name: "Правило" }).click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await page.getByRole("button", { name: "Закрыть" }).click();
+  await expect(page.getByRole("dialog")).toBeHidden();
+
+  await page.getByRole("link", { name: "Langlify" }).click();
+  // It comes back tomorrow, not today.
+  await expect(page.getByText("Повторять пока нечего. Можно идти дальше.")).toBeVisible();
+});
