@@ -981,15 +981,15 @@ def _read[Model: BaseModel](content_dir: Path, pattern: str, model: type[Model])
     return [model.model_validate_json(path.read_text(encoding="utf-8")) for path in paths]
 
 
-def read_content(content_dir: Path) -> Content:
+def read_content(content_dir: Path, language: str = "*") -> Content:
     """Every folder is a language. Nothing here depends on which one."""
-    courses = _read(content_dir, "*/course.json", Course)
-    skills = _read(content_dir, "*/exercises/*.json", SkillFile)
-    rules = _read(content_dir, "*/rules/*.json", RulePage)
-    words = _read(content_dir, "*/words/*.json", WordPage)
-    letters = _read(content_dir, "*/letters/*.json", LetterPage)
-    practice = _read(content_dir, "*/exams/practice/*.json", ExamPractice)
-    tests = _read(content_dir, "*/exams/tests/*.json", ExamTest)
+    courses = _read(content_dir, f"{language}/course.json", Course)
+    skills = _read(content_dir, f"{language}/exercises/*.json", SkillFile)
+    rules = _read(content_dir, f"{language}/rules/*.json", RulePage)
+    words = _read(content_dir, f"{language}/words/*.json", WordPage)
+    letters = _read(content_dir, f"{language}/letters/*.json", LetterPage)
+    practice = _read(content_dir, f"{language}/exams/practice/*.json", ExamPractice)
+    tests = _read(content_dir, f"{language}/exams/tests/*.json", ExamTest)
     exams = [
         page.model_copy(
             update={
@@ -997,12 +997,12 @@ def read_content(content_dir: Path) -> Content:
                 "test": next((item for item in tests if item.exam == page.exam), None),
             }
         )
-        for page in _read(content_dir, "*/exams/*.json", ExamPage)
+        for page in _read(content_dir, f"{language}/exams/*.json", ExamPage)
     ]
-    levels = _read(content_dir, "*/levels/*.json", LevelPage)
-    stories = _read(content_dir, "*/stories/*.json", StoryFile)
-    comparisons = _read(content_dir, "*/comparisons/*.json", Comparison)
-    keys = _read(content_dir, "*/keys/*.json", KeyFile)
+    levels = _read(content_dir, f"{language}/levels/*.json", LevelPage)
+    stories = _read(content_dir, f"{language}/stories/*.json", StoryFile)
+    comparisons = _read(content_dir, f"{language}/comparisons/*.json", Comparison)
+    keys = _read(content_dir, f"{language}/keys/*.json", KeyFile)
     content = Content(
         courses, skills, rules, words, letters, exams, levels, comparisons, stories, keys
     )

@@ -334,8 +334,18 @@ page to read, ten exercises, mistakes that come back. Instead of a rule, the pag
 Exercises ask for the word inside a phrase, not for a bare translation. The first time the word is
 chosen. When it comes back, in the same practice or on another day, it is typed: remembering is harder
 than recognising, and it is what a conversation needs. The options are one press away, for example
-for somebody without Polish letters on the keyboard.
+for somebody without the special letters on the keyboard.
 The words are reused in grammar topics: `kawa` learned in drinks is the `kawę` of the accusative.
+
+### German, the first steps
+
+`content/de` has A0 (special letters, how to read, greetings) and the first of A1: the articles, the
+present tense, the accusative, family, food. Nouns are always shown with their article. The themes and
+words follow the word list of the Goethe-Institut for A1; the sentences are our own. The dative and the
+numbers are in the course as "soon". There is no exam, no stories and no level test yet.
+
+Before publishing, every German word is looked up in the LibreOffice dictionary, and the gender of
+every noun in `german-nouns`, made from Wiktionary. No native speaker has read the texts yet.
 
 ### Checking the Polish without a native speaker
 

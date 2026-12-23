@@ -19,7 +19,7 @@ def test_every_topic_has_ten_choices_and_a_rule() -> None:
         assert len(file.choices) == 10, file.skill
         # From easy to hard: the whole sentences come after the choices.
         assert file.exercises == [*file.choices, *file.sentences], file.skill
-        is_grammar = not file.skill.startswith(("pl.words.", "pl.sounds."))
+        is_grammar = file.skill.split(".")[1] not in ("words", "sounds")
         kinds = [item.kind for item in file.sentences]
         assert kinds == (["order", "order", "correct", "translate"] if is_grammar else []), kinds
 

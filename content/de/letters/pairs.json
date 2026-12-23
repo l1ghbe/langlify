@@ -1,0 +1,221 @@
+{
+  "kind": "letters",
+  "skill": "de.sounds.pairs",
+  "name": "ei, ie, sch",
+  "title": {
+    "ru": "Как читать немецкие слова",
+    "en": "How to read German words"
+  },
+  "about": {
+    "ru": "Немецкий читается почти так, как пишется. Нужно запомнить пары букв и несколько знакомых букв с новым звуком.",
+    "en": "German is read almost as it is written. Learn a few pairs and a few letters with a new sound."
+  },
+  "groups": [
+    {
+      "title": {
+        "ru": "Гласные парами",
+        "en": "Vowels in pairs"
+      },
+      "about": {
+        "ru": "ei и ie легко перепутать. Подсказка: ei это «ай», а ie это просто длинное «и».",
+        "en": "It is easy to mix up ei and ie. Say the English name of the second letter: ei is “I”, ie is “E”."
+      },
+      "letters": [
+        {
+          "sign": "ei",
+          "sound": {
+            "ru": "«ай»",
+            "en": "“i” in mine"
+          },
+          "example": {
+            "text": "dr[ei]",
+            "translation": {
+              "ru": "три",
+              "en": "three"
+            }
+          }
+        },
+        {
+          "sign": "ie",
+          "sound": {
+            "ru": "длинное «и»",
+            "en": "“ee” in see"
+          },
+          "example": {
+            "text": "v[ie]r",
+            "translation": {
+              "ru": "четыре",
+              "en": "four"
+            }
+          }
+        },
+        {
+          "sign": "eu, äu",
+          "sound": {
+            "ru": "«ой»",
+            "en": "“oy” in boy"
+          },
+          "example": {
+            "text": "d[eu]tsch",
+            "translation": {
+              "ru": "немецкий",
+              "en": "German"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Согласные вместе",
+        "en": "Consonants together"
+      },
+      "letters": [
+        {
+          "sign": "sch",
+          "sound": {
+            "ru": "«ш»",
+            "en": "“sh” in shoe"
+          },
+          "example": {
+            "text": "[Sch]ule",
+            "translation": {
+              "ru": "школа",
+              "en": "school"
+            }
+          }
+        },
+        {
+          "sign": "ch",
+          "sound": {
+            "ru": "«х», мягкое после i и e",
+            "en": "“ch” in Scottish loch"
+          },
+          "example": {
+            "text": "Na[ch]t",
+            "translation": {
+              "ru": "ночь",
+              "en": "night"
+            }
+          },
+          "note": {
+            "ru": "После i, e, ä, ö, ü звук мягкий, почти «хь»: ich.",
+            "en": "After i, e, ä, ö, ü it is softer, like the h in huge: ich."
+          }
+        },
+        {
+          "sign": "st, sp",
+          "sound": {
+            "ru": "«шт», «шп»",
+            "en": "“sht”, “shp”"
+          },
+          "example": {
+            "text": "[St]adt",
+            "translation": {
+              "ru": "город",
+              "en": "city"
+            }
+          },
+          "note": {
+            "ru": "Только в начале слова или корня. В середине обычно «ст»: Fenster, окно.",
+            "en": "Only at the start of a word or a root. In the middle it is usually plain: Fenster, a window."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Буква знакомая, звук другой",
+        "en": "A letter you know, another sound"
+      },
+      "letters": [
+        {
+          "sign": "w",
+          "sound": {
+            "ru": "«в»",
+            "en": "“v” in very"
+          },
+          "example": {
+            "text": "[W]asser",
+            "translation": {
+              "ru": "вода",
+              "en": "water"
+            }
+          }
+        },
+        {
+          "sign": "v",
+          "sound": {
+            "ru": "обычно «ф»",
+            "en": "usually “f”"
+          },
+          "example": {
+            "text": "[V]ater",
+            "translation": {
+              "ru": "папа",
+              "en": "father"
+            }
+          },
+          "note": {
+            "ru": "В заимствованных словах «в»: Vase, ваза.",
+            "en": "In borrowed words it is “v”: Vase."
+          }
+        },
+        {
+          "sign": "z",
+          "sound": {
+            "ru": "«ц»",
+            "en": "“ts” in cats"
+          },
+          "example": {
+            "text": "[z]wei",
+            "translation": {
+              "ru": "два",
+              "en": "two"
+            }
+          }
+        },
+        {
+          "sign": "s",
+          "sound": {
+            "ru": "«з» перед гласным",
+            "en": "“z” before a vowel"
+          },
+          "example": {
+            "text": "[S]onne",
+            "translation": {
+              "ru": "солнце",
+              "en": "sun"
+            }
+          }
+        },
+        {
+          "sign": "j",
+          "sound": {
+            "ru": "«й»",
+            "en": "“y” in yes"
+          },
+          "example": {
+            "text": "[j]a",
+            "translation": {
+              "ru": "да",
+              "en": "yes"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/pronunciation/spelling-to-sound-rules",
+    "https://elon.io/grammar/german/pronunciation/diphthongs",
+    "https://elon.io/grammar/german/pronunciation/consonants-w-v-z-j-s",
+    "https://elon.io/grammar/german/pronunciation/ch-sounds"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

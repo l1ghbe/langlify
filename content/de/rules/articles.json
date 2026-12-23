@@ -1,0 +1,216 @@
+{
+  "skill": "de.article.definite",
+  "name": "der, die, das",
+  "title": {
+    "ru": "Три рода",
+    "en": "Three genders"
+  },
+  "idea": {
+    "text": {
+      "ru": "У каждого слова свой артикль, и он показывает род: der мужской, die женский, das средний. Учи слово сразу с артиклем.",
+      "en": "Every noun has its own word for “the”: der, die or das. Learn the noun together with it."
+    },
+    "example": {
+      "text": "[der] Tisch, [die] Lampe, [das] Haus",
+      "translation": {
+        "ru": "стол, лампа, дом",
+        "en": "the table, the lamp, the house"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "О людях род обычно понятен: мужчина der, женщина die.",
+        "en": "With people it is usually clear: der for a man, die for a woman."
+      },
+      "example": {
+        "text": "[Der] Mann und [die] Frau sind hier.",
+        "translation": {
+          "ru": "Мужчина и женщина здесь.",
+          "en": "The man and the woman are here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Когда ясно, о чём речь: это тот самый предмет.",
+        "en": "When it is clear which one you mean, just like “the”."
+      },
+      "example": {
+        "text": "Wo ist [das] Buch?",
+        "translation": {
+          "ru": "Где книга?",
+          "en": "Where is the book?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если предметов много, артикль всегда die.",
+        "en": "With many things it is always die."
+      },
+      "example": {
+        "text": "[Die] Kinder spielen.",
+        "translation": {
+          "ru": "Дети играют.",
+          "en": "The children are playing."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Артикли",
+        "en": "The articles"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мужской",
+            "en": "masculine"
+          },
+          "base": null,
+          "form": "[der] Mann"
+        },
+        {
+          "who": {
+            "ru": "женский",
+            "en": "feminine"
+          },
+          "base": null,
+          "form": "[die] Frau"
+        },
+        {
+          "who": {
+            "ru": "средний",
+            "en": "neuter"
+          },
+          "base": null,
+          "form": "[das] Kind"
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "many"
+          },
+          "base": null,
+          "form": "[die] Kinder"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Подсказки по концу слова",
+        "en": "Clues at the end of the word"
+      },
+      "note": {
+        "ru": "У многих слов подсказки нет, их просто запоминают с артиклем.",
+        "en": "Many words have no clue. You learn them with the article."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "на -ung, -heit, -keit",
+            "en": "ends in -ung, -heit, -keit"
+          },
+          "base": null,
+          "form": "[die] Zeit[ung]",
+          "note": {
+            "ru": "Всегда die.",
+            "en": "Always die."
+          }
+        },
+        {
+          "who": {
+            "ru": "на -e",
+            "en": "ends in -e"
+          },
+          "base": null,
+          "form": "[die] Lamp[e]",
+          "note": {
+            "ru": "Чаще всего die, но der Käse, der Name.",
+            "en": "Usually die, but der Käse, der Name."
+          }
+        },
+        {
+          "who": {
+            "ru": "на -chen",
+            "en": "ends in -chen"
+          },
+          "base": null,
+          "form": "[das] Mäd[chen]",
+          "note": {
+            "ru": "Всегда das.",
+            "en": "Always das."
+          }
+        },
+        {
+          "who": {
+            "ru": "дни и месяцы",
+            "en": "days and months"
+          },
+          "base": null,
+          "form": "[der] Montag",
+          "note": {
+            "ru": "Всегда der.",
+            "en": "Always der."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Род часто не такой, как в русском: книга это das Buch, а стол, как и у нас, der Tisch.",
+        "en": "A thing can be “he” or “she”: a table is der, a lamp is die. It says nothing about the thing itself."
+      },
+      "example": {
+        "text": "[Das] Buch ist neu.",
+        "translation": {
+          "ru": "Книга новая.",
+          "en": "The book is new."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Девочка среднего рода, потому что слово кончается на -chen.",
+        "en": "A girl is das, because the word ends in -chen."
+      },
+      "example": {
+        "text": "[Das] Mädchen ist klein.",
+        "translation": {
+          "ru": "Девочка маленькая.",
+          "en": "The girl is small."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Все существительные пишут с большой буквы, не только имена.",
+        "en": "Every noun starts with a capital letter, not only names."
+      },
+      "example": {
+        "text": "Die [L]ampe ist schön.",
+        "translation": {
+          "ru": "Лампа красивая.",
+          "en": "The lamp is beautiful."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/articles/definite-articles",
+    "https://elon.io/grammar/german/nouns/gender/prediction-by-ending",
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -144,7 +144,7 @@ def test_rule_page_follows_the_language(client: TestClient) -> None:
 
 def test_home_shows_all_sections_and_progress(client: TestClient, clock: Clock) -> None:
     home = client.get("/api/home").json()
-    [course] = read_content(get_settings().content_dir).courses
+    [course] = read_content(get_settings().content_dir, "pl").courses
     assert [(section["code"], len(section["topics"])) for section in home["sections"]] == [
         (section.code, len(section.topics)) for section in course.sections
     ]

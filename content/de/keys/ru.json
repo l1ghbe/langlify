@@ -1,0 +1,214 @@
+{
+  "language": "de",
+  "known": "ru",
+  "sources": [
+    "https://en.wikipedia.org/wiki/High_German_consonant_shift",
+    "https://ru.wiktionary.org/wiki/бутерброд",
+    "https://ru.wiktionary.org/wiki/рюкзак",
+    "https://elon.io/grammar/german/pronunciation/consonants-w-v-z-j-s"
+  ],
+  "keys": [
+    {
+      "code": "de.key.ru.known",
+      "sign": "Brot",
+      "title": "Эти слова ты уже знаешь",
+      "pairs": [
+        {
+          "word": "[Butterbrot]",
+          "meaning": "[бутерброд]"
+        },
+        {
+          "word": "[Rucksack]",
+          "meaning": "[рюкзак]"
+        },
+        {
+          "word": "[Buchhalter]",
+          "meaning": "[бухгалтер]"
+        }
+      ],
+      "guess": {
+        "word": "[Feuerwerk]",
+        "options": [
+          "фейерверк",
+          "фармацевт",
+          "форвард"
+        ],
+        "answer": "фейерверк"
+      },
+      "rule": "Русский взял из немецкого сотни слов. Прочитай вслух, и часто услышишь знакомое. Butter это масло, Brot это хлеб.",
+      "limit": "Значение могло уйти: Halstuch похоже на «галстук», но это шейный платок. А галстук это Krawatte.",
+      "opens": [
+        {
+          "word": "[Kurort]",
+          "meaning": "[курорт]"
+        },
+        {
+          "word": "[Landschaft]",
+          "meaning": "[ландшафт]"
+        },
+        {
+          "word": "[Zifferblatt]",
+          "meaning": "[циферблат]"
+        },
+        {
+          "word": "[Schnur]",
+          "meaning": "[шнур]"
+        },
+        {
+          "word": "[Marschroute]",
+          "meaning": "[маршрут]"
+        }
+      ]
+    },
+    {
+      "code": "de.key.ru.st",
+      "sign": "St Sp",
+      "title": "Где в начале St и Sp, там «шт» и «шп»",
+      "pairs": [
+        {
+          "word": "[St]rafe",
+          "meaning": "[шт]раф"
+        },
+        {
+          "word": "[St]empel",
+          "meaning": "[шт]емпель"
+        },
+        {
+          "word": "[Sp]inat",
+          "meaning": "[шп]инат"
+        }
+      ],
+      "guess": {
+        "word": "[St]ecker",
+        "options": [
+          "стекло",
+          "штекер",
+          "секатор"
+        ],
+        "answer": "штекер"
+      },
+      "rule": "В начале слова немцы говорят «шт» и «шп», а пишут st и sp. Русский записал эти слова на слух.",
+      "limit": "Внутри корня это обычные «ст» и «сп»: Fenster (окно) читается «фэнстэр».",
+      "opens": [
+        {
+          "word": "[Sp]ion",
+          "meaning": "[шп]ион"
+        },
+        {
+          "word": "[St]ativ",
+          "meaning": "[шт]атив"
+        },
+        {
+          "word": "[St]ange",
+          "meaning": "[шт]анга"
+        },
+        {
+          "word": "[Sp]ritze",
+          "meaning": "[шп]риц"
+        }
+      ]
+    },
+    {
+      "code": "de.key.ru.z",
+      "sign": "z",
+      "title": "Где z, там «ц»",
+      "pairs": [
+        {
+          "word": "[Z]entrum",
+          "meaning": "[ц]ентр"
+        },
+        {
+          "word": "[Z]ement",
+          "meaning": "[ц]емент"
+        },
+        {
+          "word": "[Z]irkus",
+          "meaning": "[ц]ирк"
+        }
+      ],
+      "guess": {
+        "word": "Pro[z]ent",
+        "options": [
+          "протест",
+          "проект",
+          "процент"
+        ],
+        "answer": "процент"
+      },
+      "rule": "Немецкая z всегда читается как «ц». После этого десятки слов узнаются сразу.",
+      "limit": "Звук работает всегда, а слово может быть новым: Zimmer это комната, Zeit это время.",
+      "opens": [
+        {
+          "word": "[Z]iffer",
+          "meaning": "[ц]ифра"
+        },
+        {
+          "word": "[Z]itat",
+          "meaning": "[ц]итата"
+        },
+        {
+          "word": "[Z]ylinder",
+          "meaning": "[ц]илиндр"
+        },
+        {
+          "word": "Spe[z]ialist",
+          "meaning": "спе[ц]иалист"
+        }
+      ]
+    },
+    {
+      "code": "de.key.ru.build",
+      "sign": "A + B",
+      "title": "Длинное слово это короткие слова подряд",
+      "pairs": [
+        {
+          "word": "Hand[schuh]",
+          "meaning": "рука + [ботинок] = перчатка"
+        },
+        {
+          "word": "Kranken[haus]",
+          "meaning": "больные + [дом] = больница"
+        },
+        {
+          "word": "Haus[tür]",
+          "meaning": "дом + [дверь] = входная дверь"
+        }
+      ],
+      "guess": {
+        "word": "Haus[schuh]",
+        "options": [
+          "тапок",
+          "обувной магазин",
+          "входная дверь"
+        ],
+        "answer": "тапок"
+      },
+      "rule": "Читай с конца. Последняя часть говорит, что это, а первая уточняет какое. По последней части берут и артикль: das Haus, das Krankenhaus.",
+      "limit": "Смысл бывает шире суммы частей: Krankenhaus не любой дом, где кто-то болеет.",
+      "opens": [
+        {
+          "word": "Apfel[saft]",
+          "meaning": "яблоко + [сок]"
+        },
+        {
+          "word": "Schlaf[zimmer]",
+          "meaning": "сон + [комната] = спальня"
+        },
+        {
+          "word": "Kinder[garten]",
+          "meaning": "дети + [сад] = детский сад"
+        },
+        {
+          "word": "Wörter[buch]",
+          "meaning": "слова + [книга] = словарь"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,144 @@
+{
+  "kind": "letters",
+  "skill": "de.sounds.marks",
+  "name": "ä, ö, ü, ß",
+  "title": {
+    "ru": "Четыре особые буквы",
+    "en": "Four special letters"
+  },
+  "about": {
+    "ru": "Две точки над буквой меняют звук, а часто и смысл: schon это «уже», а schön это «красивый».",
+    "en": "Two dots change the sound, and often the meaning: schon is “already”, schön is “beautiful”."
+  },
+  "groups": [
+    {
+      "title": {
+        "ru": "Две точки",
+        "en": "Two dots"
+      },
+      "about": {
+        "ru": "Точки меняют положение губ. Скажи обычный звук и округли губы.",
+        "en": "The dots change the shape of your lips. Say the usual sound and round them."
+      },
+      "letters": [
+        {
+          "sign": "Ä ä",
+          "sound": {
+            "ru": "«э»",
+            "en": "“e” in bed"
+          },
+          "example": {
+            "text": "K[ä]se",
+            "translation": {
+              "ru": "сыр",
+              "en": "cheese"
+            }
+          },
+          "note": {
+            "ru": "Долгое ä звучит почти как долгое «э».",
+            "en": "The long one is the same sound, only longer."
+          }
+        },
+        {
+          "sign": "Ö ö",
+          "sound": {
+            "ru": "почти «ё» в слове «мёд»",
+            "en": "say “ay” with round lips"
+          },
+          "example": {
+            "text": "sch[ö]n",
+            "translation": {
+              "ru": "красивый",
+              "en": "beautiful"
+            }
+          },
+          "note": {
+            "ru": "Скажи «э» и округли губы, будто говоришь «о».",
+            "en": "Keep your tongue still and shape your lips as for “o”."
+          }
+        },
+        {
+          "sign": "Ü ü",
+          "sound": {
+            "ru": "почти «ю» в слове «тюль»",
+            "en": "say “ee” with round lips"
+          },
+          "example": {
+            "text": "f[ü]nf",
+            "translation": {
+              "ru": "пять",
+              "en": "five"
+            }
+          },
+          "note": {
+            "ru": "Скажи «и» и округли губы, будто говоришь «у».",
+            "en": "Keep your tongue still and shape your lips as for “oo”."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Похоже на B, но это S",
+        "en": "It looks like B, but it is S"
+      },
+      "letters": [
+        {
+          "sign": "ß",
+          "sound": {
+            "ru": "«с»",
+            "en": "“s” in sun"
+          },
+          "example": {
+            "text": "Stra[ß]e",
+            "translation": {
+              "ru": "улица",
+              "en": "street"
+            }
+          },
+          "note": {
+            "ru": "Стоит после долгого гласного или после ei, au, eu. В Швейцарии вместо неё пишут ss.",
+            "en": "It comes after a long vowel or after ei, au, eu. In Switzerland they write ss instead."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Если таких букв нет на клавиатуре",
+        "en": "No such letters on the keyboard"
+      },
+      "letters": [
+        {
+          "sign": "ae, oe, ue",
+          "sound": {
+            "ru": "то же, что ä, ö, ü",
+            "en": "the same as ä, ö, ü"
+          },
+          "example": {
+            "text": "sch[oe]n",
+            "translation": {
+              "ru": "красивый",
+              "en": "beautiful"
+            }
+          },
+          "note": {
+            "ru": "Так пишут в адресах почты. В обычном тексте лучше ставить точки.",
+            "en": "People write this in email addresses. In a normal text the dots are better."
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/pronunciation/umlauts",
+    "https://elon.io/grammar/german/spelling/eszett-vs-ss-rule",
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

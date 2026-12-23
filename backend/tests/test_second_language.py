@@ -50,3 +50,12 @@ def test_a_made_up_language_works(
     assert [item["id"] for item in client.get("/api/reviews/due").json()] == ["pl-acc-001"]
     assert client.patch("/api/me", json={"target_language": "xx"}).json()["level"] == "one"
     assert client.patch("/api/me", json={"target_language": "zz"}).status_code == 422
+
+
+def test_german_has_its_own_topics(client: TestClient) -> None:
+    client.patch("/api/me", json={"target_language": "de", "level": "A0"})
+    home = client.get("/api/home").json()
+    assert (home["letters"], home["exams"], home["due"]) == ("äöüß", [], 0)
+    assert home["next_topic"]["code"] == "de.sounds.marks"
+    answer = client.post("/api/exercises/de-acc-001/attempts", json={"answer": "einen"}).json()
+    assert answer["verdict"] == "correct"

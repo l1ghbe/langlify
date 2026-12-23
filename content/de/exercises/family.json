@@ -1,0 +1,388 @@
+{
+  "skill": "de.words.family",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-fam-001",
+      "kind": "word",
+      "before": "Meine ",
+      "after": " heißt Eva. Sie ist meine Mama.",
+      "options": [
+        "Tochter",
+        "Schwester",
+        "Mutter"
+      ],
+      "accepted": [
+        "Mutter"
+      ],
+      "translation": {
+        "ru": "Мою мать зовут Ева. Она моя мама.",
+        "en": "My mother is called Eva. She is my mum."
+      },
+      "reason": {
+        "ru": "Mutter это мама.",
+        "en": "Mutter and “mother” are the same old word."
+      },
+      "mistakes": {
+        "Tochter": {
+          "ru": "Tochter это дочь.",
+          "en": "Tochter is a daughter."
+        },
+        "Schwester": {
+          "ru": "Schwester это сестра.",
+          "en": "Schwester is a sister."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-fam-002",
+      "kind": "word",
+      "before": "Mein ",
+      "after": " arbeitet viel. Er ist mein Papa.",
+      "options": [
+        "Bruder",
+        "Vater",
+        "Sohn"
+      ],
+      "accepted": [
+        "Vater"
+      ],
+      "translation": {
+        "ru": "Мой отец много работает. Он мой папа.",
+        "en": "My father works a lot. He is my dad."
+      },
+      "reason": {
+        "ru": "Vater это папа, V звучит как «ф».",
+        "en": "Vater is a father, and V sounds like “f”."
+      },
+      "mistakes": {
+        "Bruder": {
+          "ru": "Bruder это брат.",
+          "en": "Bruder is a brother."
+        },
+        "Sohn": {
+          "ru": "Sohn это сын.",
+          "en": "Sohn is a son."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-fam-003",
+      "kind": "word",
+      "before": "Meine ",
+      "after": " wohnen in Köln: Mama und Papa.",
+      "options": [
+        "Eltern",
+        "Kinder",
+        "Geschwister"
+      ],
+      "accepted": [
+        "Eltern"
+      ],
+      "translation": {
+        "ru": "Мои родители живут в Кёльне: мама и папа.",
+        "en": "My parents live in Cologne: mum and dad."
+      },
+      "reason": {
+        "ru": "Eltern это родители.",
+        "en": "Eltern is from the word for “older”."
+      },
+      "mistakes": {
+        "Kinder": {
+          "ru": "Kinder это дети.",
+          "en": "Kinder are children."
+        },
+        "Geschwister": {
+          "ru": "Geschwister это братья и сёстры.",
+          "en": "Geschwister are brothers and sisters."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-fam-004",
+      "kind": "word",
+      "before": "Hast du ",
+      "after": "? – Ja, einen Bruder und eine Schwester.",
+      "options": [
+        "Eltern",
+        "Kinder",
+        "Geschwister"
+      ],
+      "accepted": [
+        "Geschwister"
+      ],
+      "translation": {
+        "ru": "У тебя есть братья или сёстры? – Да, брат и сестра.",
+        "en": "Do you have brothers or sisters? – Yes, a brother and a sister."
+      },
+      "reason": {
+        "ru": "Geschwister это братья и сёстры вместе.",
+        "en": "Geschwister are brothers and sisters together."
+      },
+      "mistakes": {
+        "Eltern": {
+          "ru": "Eltern это родители.",
+          "en": "Eltern are parents."
+        },
+        "Kinder": {
+          "ru": "Kinder это дети.",
+          "en": "Kinder are children."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-fam-005",
+      "kind": "word",
+      "before": "Das ",
+      "after": " ist zwei Jahre alt und schläft.",
+      "options": [
+        "Mann",
+        "Kind",
+        "Vater"
+      ],
+      "accepted": [
+        "Kind"
+      ],
+      "translation": {
+        "ru": "Ребёнку два года, и он спит.",
+        "en": "The child is two years old and asleep."
+      },
+      "reason": {
+        "ru": "Kind это ребёнок.",
+        "en": "Kind is a child, as in kindergarten."
+      },
+      "mistakes": {
+        "Mann": {
+          "ru": "Mann это мужчина, и он der.",
+          "en": "Mann is a man, and he is der."
+        },
+        "Vater": {
+          "ru": "Vater это отец, и он der.",
+          "en": "Vater is a father, and he is der."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-fam-006",
+      "kind": "word",
+      "before": "Unser ",
+      "after": " geht in die Schule. Er heißt Max.",
+      "options": [
+        "Sohn",
+        "Vater",
+        "Großvater"
+      ],
+      "accepted": [
+        "Sohn"
+      ],
+      "translation": {
+        "ru": "Наш сын ходит в школу. Его зовут Макс.",
+        "en": "Our son goes to school. His name is Max."
+      },
+      "reason": {
+        "ru": "Sohn это сын.",
+        "en": "Sohn is a son."
+      },
+      "mistakes": {
+        "Vater": {
+          "ru": "Vater это отец.",
+          "en": "Vater is a father."
+        },
+        "Großvater": {
+          "ru": "Großvater это дедушка.",
+          "en": "Großvater is a grandfather."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-fam-007",
+      "kind": "word",
+      "before": "Ihre ",
+      "after": " heißt Lena und ist fünf.",
+      "options": [
+        "Mutter",
+        "Großmutter",
+        "Tochter"
+      ],
+      "accepted": [
+        "Tochter"
+      ],
+      "translation": {
+        "ru": "Её дочь зовут Лена, и ей пять.",
+        "en": "Her daughter is called Lena and is five."
+      },
+      "reason": {
+        "ru": "Tochter это дочь.",
+        "en": "Tochter is a daughter."
+      },
+      "mistakes": {
+        "Mutter": {
+          "ru": "Mutter это мама.",
+          "en": "Mutter is a mother."
+        },
+        "Großmutter": {
+          "ru": "Großmutter это бабушка.",
+          "en": "Großmutter is a grandmother."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-fam-008",
+      "kind": "word",
+      "before": "Meine ",
+      "after": " ist achtzig und kocht gern.",
+      "options": [
+        "Tochter",
+        "Großmutter",
+        "Schwester"
+      ],
+      "accepted": [
+        "Großmutter"
+      ],
+      "translation": {
+        "ru": "Моей бабушке восемьдесят, и она любит готовить.",
+        "en": "My grandmother is eighty and likes cooking."
+      },
+      "reason": {
+        "ru": "Groß и Mutter: бабушка.",
+        "en": "Groß and Mutter: a grandmother."
+      },
+      "mistakes": {
+        "Tochter": {
+          "ru": "Tochter это дочь.",
+          "en": "Tochter is a daughter."
+        },
+        "Schwester": {
+          "ru": "Schwester это сестра.",
+          "en": "Schwester is a sister."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-fam-009",
+      "kind": "word",
+      "before": "Ich habe einen ",
+      "after": ". Er ist mein Freund und spielt mit mir.",
+      "options": [
+        "Bruder",
+        "Großvater",
+        "Vater"
+      ],
+      "accepted": [
+        "Bruder"
+      ],
+      "translation": {
+        "ru": "У меня есть брат. Он мой друг и играет со мной.",
+        "en": "I have a brother. He is my friend and plays with me."
+      },
+      "reason": {
+        "ru": "Bruder это брат.",
+        "en": "Bruder is a brother."
+      },
+      "mistakes": {
+        "Großvater": {
+          "ru": "Großvater это дедушка.",
+          "en": "Großvater is a grandfather."
+        },
+        "Vater": {
+          "ru": "Vater это отец.",
+          "en": "Vater is a father."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-fam-010",
+      "kind": "word",
+      "before": "Das sind Eva und ihr ",
+      "after": ". Sie sind verheiratet.",
+      "options": [
+        "Sohn",
+        "Bruder",
+        "Mann"
+      ],
+      "accepted": [
+        "Mann"
+      ],
+      "translation": {
+        "ru": "Это Ева и её муж. Они женаты.",
+        "en": "This is Eva and her husband. They are married."
+      },
+      "reason": {
+        "ru": "Mann это и мужчина, и муж.",
+        "en": "Mann is both a man and a husband."
+      },
+      "mistakes": {
+        "Sohn": {
+          "ru": "Sohn это сын.",
+          "en": "Sohn is a son."
+        },
+        "Bruder": {
+          "ru": "Bruder это брат.",
+          "en": "Bruder is a brother."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

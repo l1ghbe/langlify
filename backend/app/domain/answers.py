@@ -25,6 +25,10 @@ def normalize(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip().removesuffix(".").strip().lower()
 
 
+# Without the letters on the keyboard, Germans write "schoen" and "Strasse".
+_SPELLED_OUT = str.maketrans({"ä": "ae", "ö": "oe", "ü": "ue", "ß": "ss"})
+
+
 def without_marks(text: str) -> str:
     """ "kawę" gives "kawe", "schön" gives "schon". Works for any language in Latin letters."""
     letters = unicodedata.normalize("NFD", text)
@@ -53,6 +57,8 @@ def check_answer(answer: str, accepted: Iterable[str], options: Iterable[str] = 
         return Verdict.CORRECT
     if given in {normalize(item) for item in options}:
         return Verdict.WRONG
-    if given in {without_marks(form) for form in accepted_forms}:
+    plain = {without_marks(form).replace("ß", "ss") for form in accepted_forms}
+    spelled_out = {form.translate(_SPELLED_OUT) for form in accepted_forms}
+    if given in plain | spelled_out:
         return Verdict.MISSING_MARKS
     return Verdict.WRONG

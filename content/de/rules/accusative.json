@@ -1,0 +1,183 @@
+{
+  "skill": "de.case.accusative",
+  "name": "Akkusativ",
+  "title": {
+    "ru": "Кого? Что?",
+    "en": "Whom? What?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Когда действие направлено на предмет, меняется артикль, и только у мужского рода: der становится den, ein становится einen.",
+      "en": "The object of a verb changes its article, but only for masculine words: der turns into den, ein into einen. English does it with he and him."
+    },
+    "example": {
+      "text": "Ich trinke ein[en] Kaffee.",
+      "translation": {
+        "ru": "Я пью кофе.",
+        "en": "I am drinking a coffee."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "После глаголов «иметь, видеть, покупать, искать» и многих других.",
+        "en": "After verbs like have, see, buy, look for and many others."
+      },
+      "example": {
+        "text": "Ich habe ein[en] Bruder.",
+        "translation": {
+          "ru": "У меня есть брат.",
+          "en": "I have a brother."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После für (для), ohne (без), durch (через), gegen (против).",
+        "en": "After für (for), ohne (without), durch (through), gegen (against)."
+      },
+      "example": {
+        "text": "Das ist für d[en] Vater.",
+        "translation": {
+          "ru": "Это для папы.",
+          "en": "This is for the father."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Kein (никакой) меняется так же, как ein.",
+        "en": "Kein (not a, no) changes in the same way as ein."
+      },
+      "example": {
+        "text": "Ich habe kein[en] Hund.",
+        "translation": {
+          "ru": "У меня нет собаки.",
+          "en": "I do not have a dog."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Тот самый: der, die, das",
+        "en": "The: der, die, das"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мужской",
+            "en": "masculine"
+          },
+          "base": "der Mann",
+          "form": "d[en] Mann",
+          "note": {
+            "ru": "Меняется только он.",
+            "en": "The only one that changes."
+          }
+        },
+        {
+          "who": {
+            "ru": "женский",
+            "en": "feminine"
+          },
+          "base": "die Frau",
+          "form": "[die] Frau"
+        },
+        {
+          "who": {
+            "ru": "средний",
+            "en": "neuter"
+          },
+          "base": "das Kind",
+          "form": "[das] Kind"
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "many"
+          },
+          "base": "die Kinder",
+          "form": "[die] Kinder"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Какой-то один: ein, eine",
+        "en": "A: ein, eine"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мужской",
+            "en": "masculine"
+          },
+          "base": "ein Mann",
+          "form": "ein[en] Mann",
+          "note": {
+            "ru": "Так же meinen, keinen.",
+            "en": "The same: meinen, keinen."
+          }
+        },
+        {
+          "who": {
+            "ru": "женский",
+            "en": "feminine"
+          },
+          "base": "eine Frau",
+          "form": "[eine] Frau"
+        },
+        {
+          "who": {
+            "ru": "средний",
+            "en": "neuter"
+          },
+          "base": "ein Kind",
+          "form": "[ein] Kind"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "После sein (быть) ничего не меняется: предмет просто называют.",
+        "en": "Nothing changes after sein (to be): you only name the thing."
+      },
+      "example": {
+        "text": "Das ist [ein] Tisch.",
+        "translation": {
+          "ru": "Это стол.",
+          "en": "This is a table."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "По-русски «жду брата» и «нет брата», а в немецком обычно тот же Akkusativ: keinen Bruder.",
+        "en": "“Not a” takes the same form: ein turns into einen, kein into keinen."
+      },
+      "example": {
+        "text": "Ich habe kein[en] Bruder.",
+        "translation": {
+          "ru": "У меня нет брата.",
+          "en": "I do not have a brother."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/cases/accusative/functions",
+    "https://elon.io/grammar/german/cases/accusative/prepositions",
+    "https://elon.io/grammar/german/articles/kein"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

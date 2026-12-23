@@ -1,4 +1,4 @@
-"""Looks up every ending in the Morfeusz dictionary. Not part of the running app.
+"""Looks up every Polish ending in the Morfeusz dictionary. Not part of the running app.
 
 Run from backend/: uv run --group content python -m scripts.check_forms
 """
@@ -425,7 +425,7 @@ def check_keys(content: Content) -> None:
 
 
 def main() -> int:
-    content = read_content(get_settings().content_dir)
+    content = read_content(get_settings().content_dir, "pl")
     for course in content.courses:
         check_course(course)
     for file in content.skills:

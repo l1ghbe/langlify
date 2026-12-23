@@ -303,7 +303,7 @@ test("a word that comes back is typed, and the options are one press away", asyn
   });
   renderPractice();
   await userEvent.type(await screen.findByLabelText("Вспомни и напиши слово"), "kawe{Enter}");
-  expect(await screen.findByText("Почти! Не хватает польских букв")).toBeTruthy();
+  expect(await screen.findByText("Почти! Не хватает особых букв")).toBeTruthy();
   expect(answer).toHaveBeenCalledWith("1", "kawe");
   await press("Дальше");
 
