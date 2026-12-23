@@ -42,7 +42,7 @@ def test_tasks_are_hidden_until_their_time_starts(client: TestClient) -> None:
 
     listening, reading, _ = start(client, "listening")["parts"]
     assert listening["seconds_left"] == listening["minutes"] * 60
-    assert set(listening["tasks"][0]["questions"][0]) == {"id", "text", "options"}
+    assert set(listening["tasks"][0]["questions"][0]) == {"id", "text", "prompt", "options"}
     assert reading["tasks"] == []
 
 

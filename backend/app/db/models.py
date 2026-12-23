@@ -75,6 +75,8 @@ class Level(Base):
     title: Mapped[dict[str, Any]]
     about: Mapped[dict[str, Any]]
     start: Mapped[dict[str, Any]]
+    # What the level means and its test, as in Rule. None: not written yet.
+    page: Mapped[dict[str, Any] | None]
 
 
 class Exam(Base):
@@ -232,7 +234,8 @@ class FoundKey(Base):
 
 
 class TestSession(Base):
-    """One try of a mock exam. The result is counted from the answers when it is read."""
+    """One try of a mock exam or of a level test. The result is counted from the answers when it is
+    read."""
 
     __tablename__ = "test_sessions"
     __table_args__ = (Index("ix_test_sessions_user_started", "user_id", "started_at"),)
@@ -241,6 +244,7 @@ class TestSession(Base):
 
     id: Mapped[UUID] = mapped_column(primary_key=True, default=uuid4)
     user_id: Mapped[UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
+    # The code of an exam, or of a level: "pl.level.a1".
     exam: Mapped[str]
     # Which mock exam it was. It is content, so there is no foreign key.
     test: Mapped[str]

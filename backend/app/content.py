@@ -496,7 +496,10 @@ class ExamLine(StrictModel):
 
 class ExamQuestion(StrictModel):
     id: str
-    text: str
+    # In the language itself. Empty if the prompt says everything.
+    text: str = ""
+    # A situation in the language that the user knows.
+    prompt: LocalizedText | None = None
     # Empty: the answer is typed.
     options: list[str]
     answer: str
@@ -504,9 +507,13 @@ class ExamQuestion(StrictModel):
     also: list[str] = []
     # Why it is right, with the words of the text that show it.
     why: LocalizedText
+    # The topic of the app to open after a mistake, if there is one.
+    topic: str | None = None
 
     @model_validator(mode="after")
     def answer_is_an_option(self) -> Self:
+        if not self.text and not self.prompt:
+            raise ValueError(f"{self.id}: nothing is asked")
         if self.options and (self.answer not in self.options or _has_repeats(self.options)):
             raise ValueError(f"{self.id}: the answer must be one of different options")
         if len(self.options) == 1 or (self.options and self.also):
@@ -631,6 +638,76 @@ class ExamPage(StrictModel):
     @property
     def topics(self) -> list[str]:
         return [code for group in self.groups for item in group.items for code in item.all_topics]
+
+
+class LevelAbility(StrictModel):
+    """One thing that the official programme asks for, in plain words."""
+
+    text: LocalizedText
+    example: str
+    # Topics that teach it. Empty: the app does not teach it yet.
+    topics: list[str] = []
+
+
+class LevelGroup(StrictModel):
+    title: LocalizedText
+    items: list[LevelAbility] = Field(min_length=1)
+
+
+class LevelTask(ExamTask):
+    """A text with questions, or only questions."""
+
+    lines: list[ExamLine] = []
+
+
+class LevelArea(StrictModel):
+    """A part of the test with its own result, for example grammar."""
+
+    code: str
+    title: LocalizedText
+    # The text is read aloud and stays hidden until the end.
+    is_heard: bool = False
+    tasks: list[LevelTask] = Field(min_length=1)
+
+    @property
+    def questions(self) -> dict[str, ExamQuestion]:
+        """Every question under a key that is unique in this part."""
+        return {f"{task.id}/{item.id}": item for task in self.tasks for item in task.questions}
+
+
+class LevelPage(StrictModel):
+    """What a level means outside the app, and a test of it. Our own tasks, never copied ones."""
+
+    language: str
+    level: str
+    about: LocalizedText
+    # What no exercise can give.
+    beyond: LocalizedText
+    pass_percent: int = Field(ge=1, le=100)
+    groups: list[LevelGroup] = Field(min_length=1)
+    links: list[ExamLink] = Field(min_length=1)
+    # Empty if a mock exam checks this level.
+    areas: list[LevelArea] = []
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def areas_differ(self) -> Self:
+        if _has_repeats([area.code for area in self.areas]):
+            raise ValueError(f"{self.level}: parts of the test repeat")
+        for area in self.areas:
+            if _has_repeats([task.id for task in area.tasks]):
+                raise ValueError(f"{self.level}: ids of tasks repeat in {area.code}")
+            if area.is_heard and not all(task.lines for task in area.tasks):
+                raise ValueError(f"{self.level}: there is nothing to listen to in {area.code}")
+        return self
+
+    @property
+    def topics(self) -> set[str]:
+        """Every topic that this page mentions."""
+        asked = {item.topic for area in self.areas for item in area.questions.values()}
+        shown = {code for group in self.groups for item in group.items for code in item.topics}
+        return shown | {code for code in asked if code}
 
 
 class StoryLine(StrictModel):
@@ -856,6 +933,7 @@ class Content(NamedTuple):
     words: list[WordPage]
     letters: list[LetterPage]
     exams: list[ExamPage]
+    levels: list[LevelPage]
     comparisons: list[Comparison]
     stories: list[StoryFile]
     keys: list[KeyFile]
@@ -888,10 +966,13 @@ def read_content(content_dir: Path) -> Content:
         )
         for page in _read(content_dir, "*/exams/*.json", ExamPage)
     ]
+    levels = _read(content_dir, "*/levels/*.json", LevelPage)
     stories = _read(content_dir, "*/stories/*.json", StoryFile)
     comparisons = _read(content_dir, "*/comparisons/*.json", Comparison)
     keys = _read(content_dir, "*/keys/*.json", KeyFile)
-    content = Content(courses, skills, rules, words, letters, exams, comparisons, stories, keys)
+    content = Content(
+        courses, skills, rules, words, letters, exams, levels, comparisons, stories, keys
+    )
 
     parts = [part.code for course in courses for part in course.parts]
     topics = [topic.code for course in courses for topic in course.topics]
@@ -925,6 +1006,11 @@ def read_content(content_dir: Path) -> Content:
     known_levels = {(course.language, level.code) for course in courses for level in course.levels}
     if {(story.story.split(".")[0], story.level) for story in stories} - known_levels:
         raise ValueError("a story needs a level of its language")
+    described = [(page.language, page.level) for page in levels]
+    if set(described) - known_levels or _has_repeats([f"{a}.{b}" for a, b in described]):
+        raise ValueError("a level page needs a level of its language, and only one for each")
+    if unknown := {code for page in levels for code in page.topics} - set(topics):
+        raise ValueError(f"a level asks for topics missing from course.json: {sorted(unknown)}")
     exam_parts = [(page.exam, part.code) for page in exams for part in page.parts]
     practised = [(item.exam, item.part) for item in practice]
     if set(practised) - set(exam_parts) or len(set(practised)) != len(practised):
@@ -953,7 +1039,10 @@ def load_content(session: Session, content: Content) -> None:
     exam_pages = {page.exam: page for page in content.exams}
     comparisons = {item.section: item for item in content.comparisons}
     for course in content.courses:
-        _load_course(session, course, exam_pages, comparisons)
+        level_pages = {
+            page.level: page for page in content.levels if page.language == course.language
+        }
+        _load_course(session, course, exam_pages, level_pages, comparisons)
     for file in content.skills:
         for position, exercise in enumerate(file.exercises):
             row = {
@@ -996,6 +1085,7 @@ def _load_course(
     session: Session,
     course: Course,
     exam_pages: dict[str, ExamPage],
+    level_pages: dict[str, LevelPage],
     comparisons: dict[str, Comparison],
 ) -> None:
     session.add_all(
@@ -1006,6 +1096,7 @@ def _load_course(
             title=level.title.model_dump(),
             about=level.about.model_dump(),
             start=level.start.model_dump(),
+            page=level_pages[level.code].model_dump() if level.code in level_pages else None,
         )
         for position, level in enumerate(course.levels)
     )

@@ -22,7 +22,7 @@ const home: HomeData = {
   keys: { found: 0, total: 0 },
   due: 0,
   next_topic: null,
-  levels: [{ code: "A1", title: "Первые фразы", about: "", start: "Знаю слова", parts: [] }],
+  levels: [{ code: "A1", title: "Первые фразы", about: "", start: "Знаю слова", parts: [], has_page: false }],
   exams: [],
   stories: [],
   sections: [],
