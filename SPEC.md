@@ -197,6 +197,13 @@ during practice does not lose the current phrase, and it is not available before
 that the exercise stays an exercise. Rules follow the same language principle as reasons: written
 separately for Russian and English.
 
+### One word in every case
+
+`comparisons/<section>.json` puts a few words through every topic of a section. The word fills the
+screen, its ending stands on a block, and pressing a case changes only the ending. Under it: a
+sentence, its translation and, where there is something to notice, a short note. The code does not
+know about cases, so German can compare its own four in the same way.
+
 ### Word topics
 
 A word topic has the same shape as a grammar topic, so that the user learns the app only once: a
@@ -293,7 +300,7 @@ The user sees a choice of target language only when there is more than one.
 | Table | Key fields | Purpose |
 | --- | --- | --- |
 | `users` | id, display_name, target_language, ui_language, base_language, level, exam, exam_date | One local user in the MVP. `level` is only the level opened in the roadmap, `exam` is the goal |
-| `sections` | language, code, position, title | A tab, for example `pl.cases` |
+| `sections` | language, code, position, title, comparison (JSONB) | A tab, for example `pl.cases` |
 | `topics` | code, section, position, name, title, example | What the user sees as one topic, for example `pl.case.accusative` |
 | `skills` | id, topic, position, language, level, code | A part of a topic at one level: one page and ten exercises |
 | `exercises` | id, skill_id, kind, payload (JSONB), content_version, checks, human_reviewed | Loaded from `content/` |
@@ -341,6 +348,7 @@ An attempt and its review card are saved in one transaction.
 | `GET /api/skills/{code}/rule` | The rule page of a topic |
 | `POST /api/exercises/{id}/attempts` | Check an answer and save it |
 | `GET /api/reviews/due` | Cards that are due now |
+| `GET /api/sections/{code}/comparison` | One word in every topic of a section |
 | `GET /api/exams/{code}/test` | The latest try. Tasks only of the part that is running, results only at the end |
 | `POST /api/exams/{code}/test/parts/{part}/start` | Start a part. The first one starts a new try |
 | `PUT /api/exams/{code}/test/parts/{part}/answers` | Save or finish; the server decides whether time is up |
@@ -537,7 +545,7 @@ Two steps, each with its own pull requests:
    3. writing and speaking.
 6. Verbs: present, past, future, aspect. Then the parts that the B1 list still needs.
 7. The mock test: it needs the verbs. Done.
-8. A0, stories, and the screen that compares all cases of one word.
+8. A0. Done. The screen that compares all cases of one word. Done. Stories.
 9. Phone, desktop and motion polish, full run-through, fixes.
 10. After the MVP, before everything else in section 10: accounts.
 

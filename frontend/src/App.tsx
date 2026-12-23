@@ -1,6 +1,7 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { api, type ExamGoal, type HomeData, type Me, type Start } from "./api/client";
+import { ComparisonScreen } from "./components/ComparisonScreen";
 import { ExamPractice } from "./components/ExamPractice";
 import { ExamScreen } from "./components/ExamScreen";
 import { ExamTest } from "./components/ExamTest";
@@ -36,6 +37,8 @@ function Content({ home, screen, me, onStart, onGoal }: ContentProps) {
       return <Home home={home} me={me} onStart={onStart} />;
     case "section":
       return <SectionScreen section={screen.section} />;
+    case "comparison":
+      return <ComparisonScreen section={screen.section} />;
     case "exam":
       return <ExamScreen exam={screen.exam} home={home} me={me} onGoal={onGoal} />;
     case "examPart":
@@ -62,7 +65,8 @@ function Content({ home, screen, me, onStart, onGoal }: ContentProps) {
 /** The tab that an address belongs to. A topic is inside its section. */
 function openTab(home: HomeData, screen: Screen): string | null {
   if (screen.kind === "home") return HOME;
-  if (screen.kind === "section") return codePath(screen.section.code);
+  if (screen.kind === "section" || screen.kind === "comparison")
+    return codePath(screen.section.code);
   if (screen.kind === "exam") return codePath(screen.exam.code);
   if (screen.kind !== "topic") return null;
   const section = home.sections.find((item) => item.topics.includes(screen.topic));
@@ -118,7 +122,7 @@ export function App() {
   const screenName =
     screen.kind === "today"
       ? t("today")
-      : screen.kind === "section"
+      : "section" in screen
         ? screen.section.title
         : "exam" in screen
           ? screen.exam.title

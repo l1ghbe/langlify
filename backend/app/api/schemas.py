@@ -8,6 +8,7 @@ from pydantic import BaseModel, Field
 
 from app.content import (
     BaseLanguage,
+    Comparison,
     EndingRow,
     ExamPage,
     ExamPart,
@@ -104,7 +105,59 @@ class SectionOut(BaseModel):
     code: str
     title: str
     about: str
+    has_comparison: bool
     topics: list[TopicOut]
+
+
+class ComparedTopicOut(BaseModel):
+    code: str
+    cue: str
+
+
+class ComparedFormOut(BaseModel):
+    text: str
+    translation: str
+    note: str | None
+
+
+class ComparedWordOut(BaseModel):
+    word: str
+    translation: str
+    # In the order of the topics.
+    forms: list[ComparedFormOut]
+
+
+class ComparisonOut(BaseModel):
+    title: str
+    about: str
+    topics: list[ComparedTopicOut]
+    words: list[ComparedWordOut]
+
+    @classmethod
+    def of(cls, item: Comparison, language: BaseLanguage) -> Self:
+        return cls(
+            title=item.title.in_language(language),
+            about=item.about.in_language(language),
+            topics=[
+                ComparedTopicOut(code=cue.topic, cue=cue.text.in_language(language))
+                for cue in item.cues
+            ],
+            words=[
+                ComparedWordOut(
+                    word=word.word,
+                    translation=word.translation.in_language(language),
+                    forms=[
+                        ComparedFormOut(
+                            text=form.text,
+                            translation=form.translation.in_language(language),
+                            note=form.note.in_language(language) if form.note else None,
+                        )
+                        for form in word.forms
+                    ],
+                )
+                for word in item.words
+            ],
+        )
 
 
 class NextTopicOut(BaseModel):

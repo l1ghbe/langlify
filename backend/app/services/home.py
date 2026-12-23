@@ -7,7 +7,9 @@ from datetime import datetime
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
+from app.content import Comparison
 from app.db.models import Attempt, Exam, Exercise, Level, ReviewCard, Section, Skill, Topic, User
+from app.services.practice import NotFoundError
 
 
 @dataclass(frozen=True, slots=True)
@@ -108,6 +110,13 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
         next_part=left_last or next(iter(ahead or unfinished), None),
         next_is_started=left_last is not None,
     )
+
+
+def read_comparison(session: Session, user: User, code: str) -> Comparison:
+    section = session.get(Section, code)
+    if section is None or section.language != user.target_language or section.comparison is None:
+        raise NotFoundError(code)
+    return Comparison.model_validate(section.comparison)
 
 
 def is_level(session: Session, user: User, code: str) -> bool:
