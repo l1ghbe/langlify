@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.culture",
+  "sources": [
+    "https://en.wiktionary.org/wiki/wystawa",
+    "https://en.wiktionary.org/wiki/przedstawienie",
+    "https://en.wiktionary.org/wiki/reżyser",
+    "https://en.wiktionary.org/wiki/aktor",
+    "https://en.wiktionary.org/wiki/powieść",
+    "https://en.wiktionary.org/wiki/wiersz",
+    "https://en.wiktionary.org/wiki/pisarz",
+    "https://en.wiktionary.org/wiki/bohater",
+    "https://en.wiktionary.org/wiki/scena",
+    "https://en.wiktionary.org/wiki/recenzja",
+    "https://en.wiktionary.org/wiki/widz",
+    "https://en.wiktionary.org/wiki/obraz"
+  ],
+  "exercises": [
+    {
+      "id": "pl-cul-001",
+      "kind": "word",
+      "before": "Ta ",
+      "after": " jest bardzo ciekawa.",
+      "options": [
+        "recenzja",
+        "scena",
+        "wystawa"
+      ],
+      "accepted": [
+        "wystawa"
+      ],
+      "translation": {
+        "ru": "Эта выставка очень интересная.",
+        "en": "This exhibition is very interesting."
+      },
+      "reason": {
+        "ru": "Wystawa это выставка.",
+        "en": "Wystawa is an exhibition."
+      },
+      "mistakes": {
+        "recenzja": {
+          "ru": "Recenzja это рецензия, отзыв.",
+          "en": "Recenzja means: review."
+        },
+        "scena": {
+          "ru": "Scena это сцена.",
+          "en": "Scena means: scene, stage."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-002",
+      "kind": "word",
+      "before": "Główny ",
+      "after": " mieszka w Krakowie.",
+      "options": [
+        "reżyser",
+        "bohater",
+        "widz"
+      ],
+      "accepted": [
+        "bohater"
+      ],
+      "translation": {
+        "ru": "Главный герой живёт в Кракове.",
+        "en": "The main character lives in Kraków."
+      },
+      "reason": {
+        "ru": "Главный герой: główny bohater.",
+        "en": "The main character: główny bohater."
+      },
+      "mistakes": {
+        "reżyser": {
+          "ru": "Reżyser это режиссёр.",
+          "en": "Reżyser means: director."
+        },
+        "widz": {
+          "ru": "Widz это зритель.",
+          "en": "Widz means: viewer."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-003",
+      "kind": "word",
+      "before": "",
+      "after": " tego filmu dostał nagrodę.",
+      "options": [
+        "Reżyser",
+        "Widz",
+        "Wiersz"
+      ],
+      "accepted": [
+        "Reżyser"
+      ],
+      "translation": {
+        "ru": "Режиссёр этого фильма получил приз.",
+        "en": "The director of this film won a prize."
+      },
+      "reason": {
+        "ru": "Reżyser снимает фильм.",
+        "en": "Reżyser makes a film."
+      },
+      "mistakes": {
+        "Widz": {
+          "ru": "Widz это зритель.",
+          "en": "Widz means: viewer."
+        },
+        "Wiersz": {
+          "ru": "Wiersz это стихотворение.",
+          "en": "Wiersz means: poem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-004",
+      "kind": "word",
+      "before": "Przeczytałem całą ",
+      "after": " w dwa dni.",
+      "options": [
+        "scenę",
+        "wystawę",
+        "powieść"
+      ],
+      "accepted": [
+        "powieść"
+      ],
+      "translation": {
+        "ru": "Я прочитал весь роман за два дня.",
+        "en": "I read the whole novel in two days. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Powieść это роман, длинная книга.",
+        "en": "Powieść is a novel."
+      },
+      "mistakes": {
+        "scenę": {
+          "ru": "Scenę это сцена.",
+          "en": "Scenę means: scene, stage."
+        },
+        "wystawę": {
+          "ru": "Wystawę это выставка.",
+          "en": "Wystawę means: exhibition."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-005",
+      "kind": "word",
+      "before": "W muzeum wisi ten ",
+      "after": ".",
+      "options": [
+        "wiersz",
+        "obraz",
+        "pisarz"
+      ],
+      "accepted": [
+        "obraz"
+      ],
+      "translation": {
+        "ru": "В музее висит эта картина.",
+        "en": "This painting hangs in the museum."
+      },
+      "reason": {
+        "ru": "Obraz это картина.",
+        "en": "Obraz is a painting."
+      },
+      "mistakes": {
+        "wiersz": {
+          "ru": "Wiersz это стихотворение.",
+          "en": "Wiersz means: poem."
+        },
+        "pisarz": {
+          "ru": "Pisarz это писатель.",
+          "en": "Pisarz means: writer."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-006",
+      "kind": "word",
+      "before": "Dzieci nauczyły się ",
+      "after": ".",
+      "options": [
+        "wiersza",
+        "pisarza",
+        "widza"
+      ],
+      "accepted": [
+        "wiersza"
+      ],
+      "translation": {
+        "ru": "Дети выучили стихотворение.",
+        "en": "The children learned a poem."
+      },
+      "reason": {
+        "ru": "Wiersz это стихотворение.",
+        "en": "Wiersz is a poem."
+      },
+      "mistakes": {
+        "pisarza": {
+          "ru": "Pisarza это писатель.",
+          "en": "Pisarza means: writer."
+        },
+        "widza": {
+          "ru": "Widza это зритель.",
+          "en": "Widza means: viewer."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-007",
+      "kind": "word",
+      "before": "",
+      "after": " trwa dwie godziny.",
+      "options": [
+        "Muzeum",
+        "Zdjęcie",
+        "Przedstawienie"
+      ],
+      "accepted": [
+        "Przedstawienie"
+      ],
+      "translation": {
+        "ru": "Спектакль длится два часа.",
+        "en": "The performance lasts two hours."
+      },
+      "reason": {
+        "ru": "Przedstawienie это спектакль.",
+        "en": "Przedstawienie is a performance."
+      },
+      "mistakes": {
+        "Muzeum": {
+          "ru": "Muzeum это музей.",
+          "en": "Muzeum means: a museum."
+        },
+        "Zdjęcie": {
+          "ru": "Zdjęcie это фотография.",
+          "en": "Zdjęcie means: a photo."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-008",
+      "kind": "word",
+      "before": "Czytałam ",
+      "after": " tego filmu.",
+      "options": [
+        "wystawę",
+        "recenzję",
+        "powieść"
+      ],
+      "accepted": [
+        "recenzję"
+      ],
+      "translation": {
+        "ru": "Я прочитала рецензию на этот фильм.",
+        "en": "I have read a review of this film. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Recenzja это отзыв. На экзамене могут попросить такой текст.",
+        "en": "Recenzja is a review. The exam may ask for one."
+      },
+      "mistakes": {
+        "wystawę": {
+          "ru": "Wystawę это выставка.",
+          "en": "Wystawę means: exhibition."
+        },
+        "powieść": {
+          "ru": "Powieść это роман.",
+          "en": "Powieść means: novel."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-009",
+      "kind": "word",
+      "before": "Mój ulubiony ",
+      "after": " to Lem.",
+      "options": [
+        "pisarz",
+        "aktor",
+        "obraz"
+      ],
+      "accepted": [
+        "pisarz"
+      ],
+      "translation": {
+        "ru": "Мой любимый писатель Лем.",
+        "en": "My favourite writer is Lem."
+      },
+      "reason": {
+        "ru": "Pisarz пишет: pisać.",
+        "en": "Pisarz writes, pisze."
+      },
+      "mistakes": {
+        "aktor": {
+          "ru": "Aktor это актёр.",
+          "en": "Aktor means: actor."
+        },
+        "obraz": {
+          "ru": "Obraz это картина.",
+          "en": "Obraz means: painting."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-cul-010",
+      "kind": "word",
+      "before": "Sala jest pełna, ",
+      "after": " czekają.",
+      "options": [
+        "aktorzy",
+        "pisarze",
+        "widzowie"
+      ],
+      "accepted": [
+        "widzowie"
+      ],
+      "translation": {
+        "ru": "Зал полный, зрители ждут.",
+        "en": "The hall is full, the audience is waiting."
+      },
+      "reason": {
+        "ru": "Widz смотрит, вместе они widzowie.",
+        "en": "Widz watches, and together they are widzowie."
+      },
+      "mistakes": {
+        "aktorzy": {
+          "ru": "Aktorzy это актёры.",
+          "en": "Aktorzy means: actors."
+        },
+        "pisarze": {
+          "ru": "Pisarze это писатели.",
+          "en": "Pisarze means: writers."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

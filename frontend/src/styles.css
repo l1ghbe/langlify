@@ -2873,15 +2873,11 @@ li:not(:last-child) > .step::before {
   display: block;
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(72px, 23vw, 190px);
+  /* The longest word has to fit: --letters is set in Title.tsx. */
+  font-size: min(clamp(72px, 23vw, 190px), calc((100vw - 48px) / (var(--letters, 1) * 0.45)));
   line-height: 0.95;
   letter-spacing: var(--tracking);
   color: var(--pink);
-}
-
-/* The longest word, "stopniowanie", has to fit on a phone. */
-.rule-name[data-long="true"] {
-  font-size: clamp(64px, 19vw, 190px);
 }
 
 .rule-title {

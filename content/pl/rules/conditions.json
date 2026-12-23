@@ -1,0 +1,151 @@
+{
+  "skill": "pl.sentence.conditions",
+  "name": "jeśli, gdyby",
+  "title": {
+    "ru": "Если и если бы",
+    "en": "If it happens, if it were"
+  },
+  "idea": {
+    "text": {
+      "ru": "Jeśli это «если»: так ещё может быть. Gdyby это «если бы»: мы только представляем.",
+      "en": "Jeśli is an “if” that may still happen. Gdyby is an “if” that we only imagine."
+    },
+    "example": {
+      "text": "[Gdybym] miał czas, pojechałbym.",
+      "translation": {
+        "ru": "Если бы у меня было время, я бы поехал.",
+        "en": "If I had time, I would go. (A man says this.)"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Настоящее условие: jeśli и будущее время, как по-русски.",
+        "en": "A real condition: jeśli and the future, where English has the present."
+      },
+      "example": {
+        "text": "Jeśli [będzie] padać, zostaniemy w domu.",
+        "translation": {
+          "ru": "Если будет дождь, мы останемся дома.",
+          "en": "If it rains, we will stay at home."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Представить то, чего нет: gdyby и «бы» во второй части.",
+        "en": "To imagine something: gdyby, and “would” in the other half."
+      },
+      "example": {
+        "text": "[Gdyby] był bliżej, chodziłby pieszo.",
+        "translation": {
+          "ru": "Если бы он жил ближе, он бы ходил пешком.",
+          "en": "If he were nearer, he would walk."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказать «чем… тем»: im i tym.",
+        "en": "To say “the more, the more”: im and tym."
+      },
+      "example": {
+        "text": "Im więcej [czytam], tym więcej [rozumiem].",
+        "translation": {
+          "ru": "Чем больше я читаю, тем больше понимаю.",
+          "en": "The more I read, the more I understand."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Кто? Конец прилипает к gdyby",
+        "en": "Who? The ending joins gdyby"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "form": "gdyby[m]"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you"
+          },
+          "form": "gdyby[ś]"
+        },
+        {
+          "who": {
+            "ru": "он, она, они",
+            "en": "he, she, they"
+          },
+          "form": "gdyby"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "form": "gdyby[śmy]"
+        },
+        {
+          "who": {
+            "ru": "вы",
+            "en": "you, several"
+          },
+          "form": "gdyby[ście]"
+        }
+      ],
+      "note": {
+        "ru": "После gdybym стоит обычное прошедшее «он» или «она»: gdybym miał, gdybym miała.",
+        "en": "After gdybym use the he or she past form: gdybym miał, gdybym miała."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Бы» нужно в обеих частях, как по-русски.",
+        "en": "English has “would” once. Polish marks both halves."
+      },
+      "example": {
+        "text": "Gdybym wiedziała, zadzwoniła[bym].",
+        "translation": {
+          "ru": "Если бы я знала, я бы позвонила.",
+          "en": "If I had known, I would have called. (A woman says this.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После jeśli «бы» не ставят.",
+        "en": "There is no “would” after jeśli."
+      },
+      "example": {
+        "text": "Jeśli [zdążę], przyjdę.",
+        "translation": {
+          "ru": "Если успею, приду.",
+          "en": "If I make it, I will come."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/verbs/conditional/conditional-sentences-gdyby",
+    "https://elon.io/grammar/polish/verbs/conditional/formation-by",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

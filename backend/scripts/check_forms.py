@@ -36,6 +36,8 @@ CASE_TAGS = {
 
 VERBS = "pl.verb."
 NUMBERS_AND_TIME = "pl.number."
+# Here the start of the word is the question, not the form: "wychodzę" and "wchodzę".
+WITHOUT_FORM = "pl.verb.motion"
 # Their rule pages have tables of any kind, like the ones about numbers.
 WITH_TABLES = (NUMBERS_AND_TIME, "pl.sentence.")
 # The dictionary also has a rare "kupić", "to pile up". Everybody understands "to buy".
@@ -149,6 +151,9 @@ def check_verb_exercises(file: SkillFile) -> None:
             }
         for option, found in entries.items():
             forms = set().union(*found.values())
+            if file.skill == WITHOUT_FORM:
+                report(bool(forms), exercise.id, option, *sorted(found))
+                continue
             ok = bool(forms) and (exercise.form in forms) == (option in exercise.accepted)
             report(ok, exercise.id, stem + option, exercise.form, sorted(forms), *sorted(found))
 
@@ -221,6 +226,9 @@ PHRASES = {
     "pl.words.phone",
     "pl.words.invite",
     "pl.words.feelings",
+    "pl.words.discussion",
+    "pl.words.letter",
+    "pl.words.story",
 }
 
 

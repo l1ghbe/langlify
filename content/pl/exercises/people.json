@@ -1,0 +1,485 @@
+{
+  "skill": "pl.number.people",
+  "sources": [
+    "https://elon.io/grammar/polish/numbers/cardinals/gender-of-numbers",
+    "https://elon.io/grammar/polish/numbers/grammar/numeral-verb-agreement",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-ppl-001",
+      "kind": "word",
+      "before": "Mam ",
+      "after": " braci.",
+      "options": [
+        "dwa",
+        "dwie",
+        "dwóch"
+      ],
+      "accepted": [
+        "dwóch"
+      ],
+      "translation": {
+        "ru": "У меня два брата.",
+        "en": "I have two brothers."
+      },
+      "reason": {
+        "ru": "О мужчинах: dwóch.",
+        "en": "For men: dwóch."
+      },
+      "mistakes": {
+        "dwa": {
+          "ru": "Dwa говорят о вещах и животных: dwa koty.",
+          "en": "Dwa is for things and animals: dwa koty."
+        },
+        "dwie": {
+          "ru": "Dwie говорят о женщинах: dwie siostry.",
+          "en": "Dwie is for women: dwie siostry."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-002",
+      "kind": "word",
+      "before": "",
+      "after": " kobiety czekają.",
+      "options": [
+        "Dwóch",
+        "Dwie",
+        "Dwa"
+      ],
+      "accepted": [
+        "Dwie"
+      ],
+      "translation": {
+        "ru": "Две женщины ждут.",
+        "en": "Two women are waiting."
+      },
+      "reason": {
+        "ru": "О женщинах: dwie.",
+        "en": "For women: dwie."
+      },
+      "mistakes": {
+        "Dwóch": {
+          "ru": "Dwóch говорят о мужчинах.",
+          "en": "Dwóch is for men."
+        },
+        "Dwa": {
+          "ru": "Dwa говорят о вещах: dwa domy.",
+          "en": "Dwa is for things: dwa domy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-003",
+      "kind": "word",
+      "before": "W grupie jest ",
+      "after": " studentów.",
+      "options": [
+        "pięciu",
+        "pięć",
+        "piąty"
+      ],
+      "accepted": [
+        "pięciu"
+      ],
+      "translation": {
+        "ru": "В группе пять студентов.",
+        "en": "There are five students in the group."
+      },
+      "reason": {
+        "ru": "Среди них есть мужчины: pięciu.",
+        "en": "There are men among them: pięciu."
+      },
+      "mistakes": {
+        "pięć": {
+          "ru": "Pięć говорят о женщинах и вещах: pięć studentek.",
+          "en": "Pięć is for women and things: pięć studentek."
+        },
+        "piąty": {
+          "ru": "Piąty это «пятый».",
+          "en": "Piąty is “fifth”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-004",
+      "kind": "word",
+      "before": "",
+      "after": " studenci czekali.",
+      "options": [
+        "Trzech",
+        "Trzy",
+        "Trzej"
+      ],
+      "accepted": [
+        "Trzej"
+      ],
+      "translation": {
+        "ru": "Три студента ждали.",
+        "en": "Three students were waiting."
+      },
+      "reason": {
+        "ru": "Studenci czekali: сюда подходит trzej.",
+        "en": "With studenci czekali the form is trzej."
+      },
+      "mistakes": {
+        "Trzech": {
+          "ru": "После trzech слово другое: trzech studentów czekało.",
+          "en": "Trzech needs another form: trzech studentów czekało."
+        },
+        "Trzy": {
+          "ru": "Trzy говорят о женщинах и вещах.",
+          "en": "Trzy is for women and things."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-005",
+      "kind": "word",
+      "before": "Dwóch panów ",
+      "after": " na korytarzu.",
+      "options": [
+        "czekają",
+        "czeka",
+        "czekam"
+      ],
+      "accepted": [
+        "czeka"
+      ],
+      "translation": {
+        "ru": "Двое мужчин ждут в коридоре.",
+        "en": "Two men are waiting in the corridor."
+      },
+      "reason": {
+        "ru": "После dwóch глагол как «оно»: czeka.",
+        "en": "After dwóch the verb is like “it”: czeka."
+      },
+      "mistakes": {
+        "czekają": {
+          "ru": "Czekają идёт с dwaj panowie.",
+          "en": "Czekają goes with dwaj panowie."
+        },
+        "czekam": {
+          "ru": "Czekam это «я жду».",
+          "en": "Czekam is “I am waiting”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-006",
+      "kind": "word",
+      "before": "Mamy ",
+      "after": " psy.",
+      "options": [
+        "cztery",
+        "czterech",
+        "czterej"
+      ],
+      "accepted": [
+        "cztery"
+      ],
+      "translation": {
+        "ru": "У нас четыре собаки.",
+        "en": "We have four dogs."
+      },
+      "reason": {
+        "ru": "Животные считаются обычно: cztery.",
+        "en": "Animals take the ordinary number: cztery."
+      },
+      "mistakes": {
+        "czterech": {
+          "ru": "Czterech говорят о мужчинах.",
+          "en": "Czterech is for men."
+        },
+        "czterej": {
+          "ru": "Czterej говорят о мужчинах.",
+          "en": "Czterej is for men."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-007",
+      "kind": "word",
+      "before": "Przyszło ",
+      "after": " sąsiadów.",
+      "options": [
+        "sześć",
+        "szósty",
+        "sześciu"
+      ],
+      "accepted": [
+        "sześciu"
+      ],
+      "translation": {
+        "ru": "Пришло шесть соседей.",
+        "en": "Six neighbours came."
+      },
+      "reason": {
+        "ru": "Соседи это группа с мужчинами: sześciu.",
+        "en": "Neighbours are a group with men: sześciu."
+      },
+      "mistakes": {
+        "sześć": {
+          "ru": "Sześć говорят о женщинах и вещах: sześć sąsiadek.",
+          "en": "Sześć is for women and things: sześć sąsiadek."
+        },
+        "szósty": {
+          "ru": "Szósty это «шестой».",
+          "en": "Szósty is “sixth”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-008",
+      "kind": "word",
+      "before": "Było nas ",
+      "after": ": Jan, Piotr i ja.",
+      "options": [
+        "trzy",
+        "trzech",
+        "trzeci"
+      ],
+      "accepted": [
+        "trzech"
+      ],
+      "translation": {
+        "ru": "Нас было трое: Ян, Пётр и я.",
+        "en": "There were three of us: Jan, Piotr and I. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Трое мужчин: trzech.",
+        "en": "Three men: trzech."
+      },
+      "mistakes": {
+        "trzy": {
+          "ru": "Trzy сказали бы три женщины.",
+          "en": "Trzy is what three women would say."
+        },
+        "trzeci": {
+          "ru": "Trzeci это «третий».",
+          "en": "Trzeci is “third”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-009",
+      "kind": "word",
+      "before": "Znam tych ",
+      "after": " lekarzy.",
+      "options": [
+        "dwóch",
+        "dwaj",
+        "dwie"
+      ],
+      "accepted": [
+        "dwóch"
+      ],
+      "translation": {
+        "ru": "Я знаю этих двух врачей.",
+        "en": "I know these two doctors."
+      },
+      "reason": {
+        "ru": "Знаю кого? Dwóch.",
+        "en": "I know whom? Dwóch."
+      },
+      "mistakes": {
+        "dwaj": {
+          "ru": "Dwaj стоит в начале: dwaj lekarze pracują.",
+          "en": "Dwaj is for those who act: dwaj lekarze pracują."
+        },
+        "dwie": {
+          "ru": "Dwie говорят о женщинах: dwie lekarki.",
+          "en": "Dwie is for women: dwie lekarki."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-010",
+      "kind": "word",
+      "before": "",
+      "after": " koleżanek pojechało nad morze.",
+      "options": [
+        "Pięciu",
+        "Piąta",
+        "Pięć"
+      ],
+      "accepted": [
+        "Pięć"
+      ],
+      "translation": {
+        "ru": "Пять подруг поехали на море.",
+        "en": "Five friends (women) went to the seaside."
+      },
+      "reason": {
+        "ru": "Только женщины: pięć.",
+        "en": "Only women: pięć."
+      },
+      "mistakes": {
+        "Pięciu": {
+          "ru": "Pięciu говорят о группе с мужчиной.",
+          "en": "Pięciu is for a group with a man."
+        },
+        "Piąta": {
+          "ru": "Piąta это «пятая».",
+          "en": "Piąta is “fifth”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-011",
+      "kind": "order",
+      "accepted": [
+        "Mam dwóch braci i siostrę.",
+        "Mam siostrę i dwóch braci."
+      ],
+      "extra": [
+        "dwa"
+      ],
+      "translation": {
+        "ru": "У меня два брата и сестра.",
+        "en": "I have two brothers and a sister."
+      },
+      "reason": {
+        "ru": "О братьях: dwóch.",
+        "en": "For brothers: dwóch."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-012",
+      "kind": "order",
+      "accepted": [
+        "Trzech panów czeka na lekarza.",
+        "Na lekarza czeka trzech panów."
+      ],
+      "extra": [
+        "czekają"
+      ],
+      "translation": {
+        "ru": "Трое мужчин ждут врача.",
+        "en": "Three men are waiting for the doctor."
+      },
+      "reason": {
+        "ru": "Trzech panów czeka: глагол как «оно».",
+        "en": "Trzech panów czeka: the verb is like “it”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-013",
+      "kind": "correct",
+      "accepted": [
+        "W pokoju jest dwóch studentów."
+      ],
+      "wrong": "W pokoju jest dwa studentów.",
+      "translation": {
+        "ru": "В комнате два студента.",
+        "en": "There are two students in the room."
+      },
+      "reason": {
+        "ru": "О группе с мужчиной: dwóch.",
+        "en": "For a group with a man: dwóch."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ppl-014",
+      "kind": "translate",
+      "accepted": [
+        "Mam trzech synów.",
+        "Ja mam trzech synów."
+      ],
+      "hint": "mieć, trzy, syn",
+      "translation": {
+        "ru": "У меня три сына.",
+        "en": "I have three sons."
+      },
+      "reason": {
+        "ru": "О мужчинах: trzech.",
+        "en": "For men: trzech."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

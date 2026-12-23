@@ -1,0 +1,483 @@
+{
+  "skill": "pl.sentence.reported",
+  "sources": [
+    "https://elon.io/grammar/polish/syntax/reported-speech",
+    "https://elon.io/grammar/polish/conjunctions/subordinating-ze",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-rps-001",
+      "kind": "word",
+      "before": "Powiedział, ",
+      "after": " jest zajęty.",
+      "options": [
+        "czy",
+        "żeby",
+        "że"
+      ],
+      "accepted": [
+        "że"
+      ],
+      "translation": {
+        "ru": "Он сказал, что занят.",
+        "en": "He said that he was busy."
+      },
+      "reason": {
+        "ru": "Это новость: że.",
+        "en": "This is news: że."
+      },
+      "mistakes": {
+        "czy": {
+          "ru": "Czy передаёт вопрос.",
+          "en": "Czy passes on a question."
+        },
+        "żeby": {
+          "ru": "Żeby передаёт просьбу.",
+          "en": "Żeby passes on a request."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-002",
+      "kind": "word",
+      "before": "Zapytała, ",
+      "after": " mam samochód.",
+      "options": [
+        "że",
+        "czy",
+        "żeby"
+      ],
+      "accepted": [
+        "czy"
+      ],
+      "translation": {
+        "ru": "Она спросила, есть ли у меня машина.",
+        "en": "She asked if I had a car."
+      },
+      "reason": {
+        "ru": "Вопрос «есть ли?»: czy.",
+        "en": "A yes or no question: czy."
+      },
+      "mistakes": {
+        "że": {
+          "ru": "Że передаёт новость, а тут вопрос.",
+          "en": "Że passes on news, and this is a question."
+        },
+        "żeby": {
+          "ru": "Żeby передаёт просьбу.",
+          "en": "Żeby passes on a request."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-003",
+      "kind": "word",
+      "before": "Lekarz poprosił, ",
+      "after": " przyszedł jutro.",
+      "options": [
+        "żebym",
+        "że",
+        "żebyś"
+      ],
+      "accepted": [
+        "żebym"
+      ],
+      "translation": {
+        "ru": "Врач попросил, чтобы я пришёл завтра.",
+        "en": "The doctor asked me to come tomorrow. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Просьба ко мне: żebym.",
+        "en": "A request to me: żebym."
+      },
+      "mistakes": {
+        "że": {
+          "ru": "Że передаёт новость, а тут просьба.",
+          "en": "Że passes on news, and this is a request."
+        },
+        "żebyś": {
+          "ru": "Żebyś это «чтобы ты».",
+          "en": "Żebyś is for “you”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-004",
+      "kind": "word",
+      "before": "Powiedziała, że ",
+      "after": " chora.",
+      "options": [
+        "byłaby",
+        "będzie",
+        "jest"
+      ],
+      "accepted": [
+        "jest"
+      ],
+      "translation": {
+        "ru": "Она сказала, что болеет.",
+        "en": "She said that she was ill."
+      },
+      "reason": {
+        "ru": "Она сказала «болею», время остаётся: jest.",
+        "en": "She said “I am ill”, and the tense stays: jest."
+      },
+      "mistakes": {
+        "byłaby": {
+          "ru": "Byłaby это «была бы».",
+          "en": "Byłaby is “would be”."
+        },
+        "będzie": {
+          "ru": "Będzie это «будет».",
+          "en": "Będzie is “will be”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-005",
+      "kind": "word",
+      "before": "Obiecał, że ",
+      "after": " wieczorem.",
+      "options": [
+        "zadzwoniłby",
+        "zadzwoni",
+        "dzwonił"
+      ],
+      "accepted": [
+        "zadzwoni"
+      ],
+      "translation": {
+        "ru": "Он обещал, что позвонит вечером.",
+        "en": "He promised that he would call in the evening."
+      },
+      "reason": {
+        "ru": "Он сказал «позвоню»: остаётся будущее.",
+        "en": "He said “I will call”: it stays future."
+      },
+      "mistakes": {
+        "zadzwoniłby": {
+          "ru": "Zadzwoniłby это «позвонил бы».",
+          "en": "English says “would”, but Polish keeps the future."
+        },
+        "dzwonił": {
+          "ru": "Dzwonił это «звонил».",
+          "en": "Dzwonił is “was calling”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-006",
+      "kind": "word",
+      "before": "Turysta zapytał, ",
+      "after": " jest dworzec.",
+      "options": [
+        "gdzie",
+        "czy",
+        "że"
+      ],
+      "accepted": [
+        "gdzie"
+      ],
+      "translation": {
+        "ru": "Турист спросил, где вокзал.",
+        "en": "A tourist asked where the station was."
+      },
+      "reason": {
+        "ru": "Вопросное слово остаётся: gdzie.",
+        "en": "The question word stays: gdzie."
+      },
+      "mistakes": {
+        "czy": {
+          "ru": "Czy это вопрос с ответом «да» или «нет».",
+          "en": "Czy is for a yes or no question."
+        },
+        "że": {
+          "ru": "Że передаёт новость.",
+          "en": "Że passes on news."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-007",
+      "kind": "word",
+      "before": "Mama chce, ",
+      "after": " coś zjadł.",
+      "options": [
+        "żebym",
+        "że",
+        "żebyś"
+      ],
+      "accepted": [
+        "żebyś"
+      ],
+      "translation": {
+        "ru": "Мама хочет, чтобы ты поел.",
+        "en": "Mum wants you to eat. (To a man.)"
+      },
+      "reason": {
+        "ru": "Желание о тебе: żebyś.",
+        "en": "A wish about you: żebyś."
+      },
+      "mistakes": {
+        "żebym": {
+          "ru": "Żebym это «чтобы я».",
+          "en": "Żebym is for “me”."
+        },
+        "że": {
+          "ru": "Że передаёт новость, а тут желание.",
+          "en": "Że passes on news, and this is a wish."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-008",
+      "kind": "word",
+      "before": "Nie wiem, ",
+      "after": " sklep jest otwarty.",
+      "options": [
+        "że",
+        "czy",
+        "jeśli"
+      ],
+      "accepted": [
+        "czy"
+      ],
+      "translation": {
+        "ru": "Я не знаю, открыт ли магазин.",
+        "en": "I do not know if the shop is open."
+      },
+      "reason": {
+        "ru": "«Ли» это czy.",
+        "en": "“If” in the sense of “whether” is czy."
+      },
+      "mistakes": {
+        "że": {
+          "ru": "Że значит, что ты знаешь ответ.",
+          "en": "Że would mean that you know the answer."
+        },
+        "jeśli": {
+          "ru": "Jeśli это условие.",
+          "en": "Jeśli is a condition, not a question."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-009",
+      "kind": "word",
+      "before": "Nauczycielka powiedziała, ",
+      "after": " otworzyli książki.",
+      "options": [
+        "żebyśmy",
+        "że",
+        "żebyście"
+      ],
+      "accepted": [
+        "żebyśmy"
+      ],
+      "translation": {
+        "ru": "Учительница сказала, чтобы мы открыли книги.",
+        "en": "The teacher told us to open our books."
+      },
+      "reason": {
+        "ru": "Просьба к нам: żebyśmy.",
+        "en": "A request to us: żebyśmy."
+      },
+      "mistakes": {
+        "że": {
+          "ru": "Że передаёт новость, а тут просьба.",
+          "en": "Że passes on news, and this is a request."
+        },
+        "żebyście": {
+          "ru": "Żebyście это «чтобы вы».",
+          "en": "Żebyście is for “you”, several people."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-010",
+      "kind": "word",
+      "before": "W ogłoszeniu napisano, ",
+      "after": " biuro jest zamknięte.",
+      "options": [
+        "czy",
+        "żeby",
+        "że"
+      ],
+      "accepted": [
+        "że"
+      ],
+      "translation": {
+        "ru": "В объявлении написано, что офис закрыт.",
+        "en": "The notice says that the office is closed."
+      },
+      "reason": {
+        "ru": "Napisano: «написано», дальше новость: że.",
+        "en": "Napisano: “it is written”, and news follows: że."
+      },
+      "mistakes": {
+        "czy": {
+          "ru": "Czy передаёт вопрос.",
+          "en": "Czy passes on a question."
+        },
+        "żeby": {
+          "ru": "Żeby передаёт просьбу.",
+          "en": "Żeby passes on a request."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-011",
+      "kind": "order",
+      "accepted": [
+        "Zapytał, czy mam czas."
+      ],
+      "extra": [
+        "że"
+      ],
+      "translation": {
+        "ru": "Он спросил, есть ли у меня время.",
+        "en": "He asked if I had time."
+      },
+      "reason": {
+        "ru": "Вопрос: czy.",
+        "en": "A question: czy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-012",
+      "kind": "order",
+      "accepted": [
+        "Anna mówi, że przyjdzie później.",
+        "Anna mówi, że później przyjdzie."
+      ],
+      "extra": [
+        "żeby"
+      ],
+      "translation": {
+        "ru": "Анна говорит, что придёт позже.",
+        "en": "Anna says that she will come later."
+      },
+      "reason": {
+        "ru": "Новость: że.",
+        "en": "News: że."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-013",
+      "kind": "correct",
+      "accepted": [
+        "Poprosił, żebym zamknęła okno."
+      ],
+      "wrong": "Poprosił, żebym zamknęłam okno.",
+      "translation": {
+        "ru": "Он попросил, чтобы я закрыла окно. (Говорит женщина.)",
+        "en": "He asked me to close the window. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "-m уже стоит в żebym, второй раз его не ставят.",
+        "en": "The -m for “I” is already in żebym, so the verb does without it."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rps-014",
+      "kind": "translate",
+      "accepted": [
+        "Nie wiem, czy ona pracuje."
+      ],
+      "hint": "nie, wiedzieć, czy, ona, pracować",
+      "translation": {
+        "ru": "Я не знаю, работает ли она.",
+        "en": "I do not know if she works."
+      },
+      "reason": {
+        "ru": "Czy стоит сразу после запятой.",
+        "en": "Czy comes right after the comma."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

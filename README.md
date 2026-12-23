@@ -32,7 +32,7 @@ Choose an ending and it flies into the word. Then you see why it is right.
 | **B1 exam** | Dates, parts and what to know for the state certificate, with practice in reading, listening, writing and speaking, and a timed mock exam. |
 | **Today** | Mistakes from every topic in one place: they return after 1, 7 and 30 days. |
 
-So far there are 854 exercises, 31 rule pages, 456 words with examples, and 15 exam practice tasks.
+So far there are 1000 exercises, 35 rule pages, 564 words with examples, and 15 exam practice tasks.
 
 ![The home screen: what to do today and the roadmap by level](docs/images/home.png)
 

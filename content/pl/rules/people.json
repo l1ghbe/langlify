@@ -1,0 +1,151 @@
+{
+  "skill": "pl.number.people",
+  "name": "dwóch, trzech, pięciu",
+  "title": {
+    "ru": "Сколько людей?",
+    "en": "How many people?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Когда в группе есть мужчина, у числа особая форма: dwa koty, но dwóch panów.",
+      "en": "If there is a man in the group, the number has a form of its own: dwa koty, but dwóch panów."
+    },
+    "example": {
+      "text": "[Dwóch] panów czeka.",
+      "translation": {
+        "ru": "Двое мужчин ждут.",
+        "en": "Two men are waiting."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Посчитать мужчин или смешанную группу.",
+        "en": "To count men or a mixed group."
+      },
+      "example": {
+        "text": "Mam [trzech] braci.",
+        "translation": {
+          "ru": "У меня три брата.",
+          "en": "I have three brothers."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Женщин, животных и вещи считают обычными числами.",
+        "en": "Women, animals and things take the ordinary numbers."
+      },
+      "example": {
+        "text": "Mam [trzy] siostry.",
+        "translation": {
+          "ru": "У меня три сестры.",
+          "en": "I have three sisters."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После dwóch, pięciu глагол как «оно»: czeka, było.",
+        "en": "After dwóch and pięciu the verb is like “it”: czeka, było."
+      },
+      "example": {
+        "text": "Przyszło [pięciu] studentów.",
+        "translation": {
+          "ru": "Пришло пять студентов.",
+          "en": "Five students came."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Женщины и мужчины",
+        "en": "Women and men"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "два",
+            "en": "two"
+          },
+          "form": "[dwie] panie, [dwóch] panów"
+        },
+        {
+          "who": {
+            "ru": "три",
+            "en": "three"
+          },
+          "form": "[trzy] panie, [trzech] panów"
+        },
+        {
+          "who": {
+            "ru": "четыре",
+            "en": "four"
+          },
+          "form": "[cztery] panie, [czterech] panów"
+        },
+        {
+          "who": {
+            "ru": "пять",
+            "en": "five"
+          },
+          "form": "[pięć] pań, [pięciu] panów"
+        },
+        {
+          "who": {
+            "ru": "шесть",
+            "en": "six"
+          },
+          "form": "[sześć] pań, [sześciu] panów"
+        }
+      ],
+      "note": {
+        "ru": "Есть и вторая форма: dwaj panowie, trzej panowie, czterej panowie. Она тоже верная.",
+        "en": "There is a second form, also right: dwaj panowie, trzej panowie, czterej panowie."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Dwaj и dwóch значат одно, но глагол разный.",
+        "en": "Dwaj and dwóch mean the same, but the verb differs."
+      },
+      "example": {
+        "text": "[Dwaj] panowie czekają.",
+        "translation": {
+          "ru": "Двое мужчин ждут.",
+          "en": "Two men are waiting."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кот не мужчина, даже если он «он».",
+        "en": "A cat is a “he” in Polish, but not a man."
+      },
+      "example": {
+        "text": "Mam [dwa] koty.",
+        "translation": {
+          "ru": "У меня два кота.",
+          "en": "I have two cats."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/numbers/cardinals/gender-of-numbers",
+    "https://elon.io/grammar/polish/numbers/grammar/numeral-verb-agreement",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

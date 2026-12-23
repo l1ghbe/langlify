@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.environment",
+  "sources": [
+    "https://en.wiktionary.org/wiki/środowisko",
+    "https://en.wiktionary.org/wiki/śmieci",
+    "https://en.wiktionary.org/wiki/szkło",
+    "https://en.wiktionary.org/wiki/papier",
+    "https://en.wiktionary.org/wiki/pojemnik",
+    "https://en.wiktionary.org/wiki/powietrze",
+    "https://en.wiktionary.org/wiki/klimat",
+    "https://en.wiktionary.org/wiki/powódź",
+    "https://en.wiktionary.org/wiki/susza",
+    "https://en.wiktionary.org/wiki/pożar",
+    "https://en.wiktionary.org/wiki/energia",
+    "https://en.wiktionary.org/wiki/zanieczyszczenie"
+  ],
+  "exercises": [
+    {
+      "id": "pl-env-001",
+      "kind": "word",
+      "before": "",
+      "after": " w mieście jest brudne.",
+      "options": [
+        "Szkło",
+        "Środowisko",
+        "Powietrze"
+      ],
+      "accepted": [
+        "Powietrze"
+      ],
+      "translation": {
+        "ru": "Воздух в городе грязный.",
+        "en": "The air in the city is dirty."
+      },
+      "reason": {
+        "ru": "Powietrze это воздух.",
+        "en": "Powietrze is air."
+      },
+      "mistakes": {
+        "Szkło": {
+          "ru": "Szkło это стекло.",
+          "en": "Szkło means: glass."
+        },
+        "Środowisko": {
+          "ru": "Środowisko это окружающая среда.",
+          "en": "Środowisko means: environment."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-env-002",
+      "kind": "word",
+      "before": "Codziennie wyrzucam ",
+      "after": ".",
+      "options": [
+        "pożary",
+        "śmieci",
+        "liście"
+      ],
+      "accepted": [
+        "śmieci"
+      ],
+      "translation": {
+        "ru": "Я каждый день выбрасываю мусор.",
+        "en": "I take out the rubbish every day."
+      },
+      "reason": {
+        "ru": "Śmieci это мусор.",
+        "en": "Śmieci is rubbish."
+      },
+      "mistakes": {
+        "pożary": {
+          "ru": "Pożary это пожары.",
+          "en": "Pożary means: fires."
+        },
+        "liście": {
+          "ru": "Liście это листья.",
+          "en": "Liście means: leaves."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-env-003",
+      "kind": "word",
+      "before": "Butelka jest ze ",
+      "after": ".",
+      "options": [
+        "szkła",
+        "środowiska",
+        "powietrza"
+      ],
+      "accepted": [
+        "szkła"
+      ],
+      "translation": {
+        "ru": "Бутылка сделана из стекла.",
+        "en": "The bottle is made of glass."
+      },
+      "reason": {
+        "ru": "Szkło это стекло.",
+        "en": "Szkło is glass."
+      },
+      "mistakes": {
+        "środowiska": {
+          "ru": "Środowiska это окружающая среда.",
+          "en": "Środowiska means: environment."
+        },
+        "powietrza": {
+          "ru": "Powietrza это воздух.",
+          "en": "Powietrza means: air."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-env-004",
+      "kind": "word",
+      "before": "Po deszczach była ",
+      "after": ".",
+      "options": [
+        "susza",
+        "energia",
+        "powódź"
+      ],
+      "accepted": [
+        "powódź"
+      ],
+      "translation": {
+        "ru": "После дождей было наводнение.",
+        "en": "After the rains there was a flood."
+      },
+      "reason": {
+        "ru": "Много воды: powódź.",
+        "en": "Too much water: powódź."
+      },
+      "mistakes": {
+        "susza": {
+          "ru": "Susza это засуха.",
+          "en": "Susza means: drought."
+        },
+        "energia": {
+          "ru": "Energia это энергия.",
+          "en": "Energia means: energy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-env-005",
+      "kind": "word",
+      "before": "Od dwóch miesięcy nie pada, jest ",
+      "after": ".",
+      "options": [
+        "powódź",
+        "susza",
+        "energia"
+      ],
+      "accepted": [
+        "susza"
+      ],
+      "translation": {
+        "ru": "Два месяца нет дождя, это засуха.",
+        "en": "There has been no rain for two months, it is a drought."
+      },
+      "reason": {
+        "ru": "Сухо: susza.",
+        "en": "It is dry, sucho: susza."
+      },
+      "mistakes": {
+        "powódź": {
+          "ru": "Powódź это наводнение.",
+          "en": "Powódź means: flood."
+        },
+        "energia": {
+          "ru": "Energia это энергия.",
+          "en": "Energia means: energy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-env-006",
+      "kind": "word",
+      "before": "Strażacy ugasili ",
+      "after": ".",
+      "options": [
+        "pożar",
+        "klimat",
+        "papier"
+      ],
+      "accepted": [
+        "pożar"
+      ],
+      "translation": {
+        "ru": "Пожарные потушили пожар.",
+        "en": "The firefighters put out the fire."
+      },
+      "reason": {
+        "ru": "Pożar это пожар.",
+        "en": "Pożar is a big fire that does harm."
+      },
+      "mistakes": {
+        "klimat": {
+          "ru": "Klimat это климат.",
+          "en": "Klimat means: climate."
+        },
+        "papier": {
+          "ru": "Papier это бумага.",
+          "en": "Papier means: paper."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-env-007",
+      "kind": "word",
+      "before": "",
+      "after": " jest coraz cieplejszy.",
+      "options": [
+        "Papier",
+        "Pojemnik",
+        "Klimat"
+      ],
+      "accepted": [
+        "Klimat"
+      ],
+      "translation": {
+        "ru": "Климат становится теплее.",
+        "en": "The climate is getting warmer."
+      },
+      "reason": {
+        "ru": "Klimat это климат.",
+        "en": "Klimat is the climate."
+      },
+      "mistakes": {
+        "Papier": {
+          "ru": "Papier это бумага.",
+          "en": "Papier means: paper."
+        },
+        "Pojemnik": {
+          "ru": "Pojemnik это контейнер.",
+          "en": "Pojemnik means: bin, container."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-env-008",
+      "kind": "word",
+      "before": "Wrzuć to do żółtego ",
+      "after": ".",
+      "options": [
+        "papieru",
+        "pojemnika",
+        "pożaru"
+      ],
+      "accepted": [
+        "pojemnika"
+      ],
+      "translation": {
+        "ru": "Выбрось это в жёлтый контейнер.",
+        "en": "Throw it into the yellow bin."
+      },
+      "reason": {
+        "ru": "В жёлтый бросают пластик и металл.",
+        "en": "Yellow is for plastic and metal."
+      },
+      "mistakes": {
+        "papieru": {
+          "ru": "Papieru это бумага.",
+          "en": "Papieru means: paper."
+        },
+        "pożaru": {
+          "ru": "Pożaru это пожар.",
+          "en": "Pożaru means: fire."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-env-009",
+      "kind": "word",
+      "before": "Powinniśmy dbać o ",
+      "after": ".",
+      "options": [
+        "środowisko",
+        "zanieczyszczenie",
+        "szkło"
+      ],
+      "accepted": [
+        "środowisko"
+      ],
+      "translation": {
+        "ru": "Мы должны заботиться об окружающей среде.",
+        "en": "We should take care of the environment."
+      },
+      "reason": {
+        "ru": "Dbać o środowisko: заботиться о природе вокруг.",
+        "en": "Dbać o środowisko: to care for the environment."
+      },
+      "mistakes": {
+        "zanieczyszczenie": {
+          "ru": "Zanieczyszczenie это загрязнение.",
+          "en": "Zanieczyszczenie means: pollution."
+        },
+        "szkło": {
+          "ru": "Szkło это стекло.",
+          "en": "Szkło means: glass."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-env-010",
+      "kind": "word",
+      "before": "Ta lampa zużywa mało ",
+      "after": ".",
+      "options": [
+        "suszy",
+        "powodzi",
+        "energii"
+      ],
+      "accepted": [
+        "energii"
+      ],
+      "translation": {
+        "ru": "Эта лампа расходует мало энергии.",
+        "en": "This lamp uses little energy."
+      },
+      "reason": {
+        "ru": "Energia это энергия.",
+        "en": "Energia is energy."
+      },
+      "mistakes": {
+        "suszy": {
+          "ru": "Suszy это засуха.",
+          "en": "Suszy means: drought."
+        },
+        "powodzi": {
+          "ru": "Powodzi это наводнение.",
+          "en": "Powodzi means: flood."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
