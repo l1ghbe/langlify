@@ -30,7 +30,7 @@ export function Stories({ stories }: { stories: StoryCard[] }) {
               <span className="topic-state">
                 {story.step > 0 && story.step < story.total
                   ? t("storyStep", { count: story.step, total: story.total })
-                  : t(story.is_completed ? "storyRead" : "storyNew")}
+                  : story.is_completed && t("storyRead")}
               </span>
               <span className="topic-question">{story.about}</span>
               <span className="topic-levels">
