@@ -60,7 +60,7 @@ from app.content import (
     WordPage,
     letters_of,
 )
-from app.db.models import LearnedLanguage, Topic, User
+from app.db.models import Topic, User
 from app.domain.schedule import days_until
 from app.services.exams import (
     WrongGoalError,
@@ -73,7 +73,12 @@ from app.services.exams import (
 )
 from app.services.home import PartProgress, is_level, read_comparison, read_days, read_home
 from app.services.keys import find_key, list_keys
-from app.services.languages import UnknownLanguageError, learn_language, list_languages
+from app.services.languages import (
+    UnknownLanguageError,
+    learn_language,
+    list_languages,
+    read_language,
+)
 from app.services.levels import finish_level_test, read_level
 from app.services.mock_exam import (
     WrongMomentError,
@@ -154,9 +159,10 @@ def read_languages(session: SessionDep) -> list[LanguageOut]:
 def read_language_page(
     code: str, session: SessionDep, language: BaseLanguageDep
 ) -> LanguagePageOut:
-    item = session.get(LearnedLanguage, code)
-    if item is None:
-        raise HTTPException(status_code=404, detail="Unknown language")
+    try:
+        item = read_language(session, code)
+    except UnknownLanguageError as error:
+        raise HTTPException(status_code=404, detail="Unknown language") from error
     return LanguagePageOut.of(item, language)
 
 
