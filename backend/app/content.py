@@ -117,8 +117,26 @@ class SentenceExercise(StrictModel):
     def check(self, answer: str) -> Verdict:
         verdict = check_sentence(answer, self.accepted)
         # A tile is picked, not typed: "kawa" there is another form, not a forgotten mark.
-        is_other_tile = self.kind == "order" and verdict is Verdict.MISSING_MARKS
-        return Verdict.WRONG if is_other_tile else verdict
+        if self.kind == "order" and verdict is Verdict.MISSING_MARKS:
+            return Verdict.WRONG
+        if self.kind == "correct" and verdict is Verdict.WRONG:
+            return self._check_word_elsewhere(answer)
+        return verdict
+
+    def _check_word_elsewhere(self, answer: str) -> Verdict:
+        """The right word was written in place of another one. It is the form that is learned here,
+        so the word is checked where it belongs."""
+        shown, right, given = (
+            words_of(text) for text in (self.wrong or "", self.accepted[0], answer)
+        )
+        if len(given) != len(shown):
+            return Verdict.WRONG
+        written = [new for old, new in zip(shown, given, strict=True) if old != new]
+        if len(written) != 1:
+            return Verdict.WRONG
+        pairs = zip(shown, right, strict=True)
+        fixed = [word if word == form else written[0] for word, form in pairs]
+        return check_sentence(" ".join(fixed), self.accepted)
 
     @property
     def tiles(self) -> list[str]:

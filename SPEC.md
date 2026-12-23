@@ -238,7 +238,7 @@ choices, then four sentences.
 | Kind | What the user does |
 | --- | --- |
 | `order`, two | Puts mixed words together. One or two of them may be wrong forms of the same word |
-| `correct` | Finds the one wrong word in a sentence and writes the right one |
+| `correct` | Finds the one wrong word in a sentence and writes the right one. The new word is shown in the sentence while it is typed. The right form counts even if another word was pressed |
 | `translate` | Writes the whole sentence. The words to use are given in their dictionary form |
 
 - Word order in Polish is free, so a sentence has a list of accepted answers. Capital letters,
