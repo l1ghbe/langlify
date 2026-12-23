@@ -36,6 +36,8 @@ CASE_TAGS = {
 
 VERBS = "pl.verb."
 NUMBERS_AND_TIME = "pl.number."
+# Their rule pages have tables of any kind, like the ones about numbers.
+WITH_TABLES = (NUMBERS_AND_TIME, "pl.sentence.")
 # The dictionary also has a rare "kupić", "to pile up". Everybody understands "to buy".
 RARE_VERBS = {("kupić", "imperf")}
 
@@ -401,7 +403,7 @@ def main() -> int:
             check_exercises(file, CASE_TAGS[file.skill])
         elif file.skill.startswith(VERBS):
             check_verb_exercises(file)
-        elif file.skill.startswith(NUMBERS_AND_TIME):
+        elif file.skill.startswith(WITH_TABLES):
             check_number_exercises(file)
         elif file.skill.startswith(SOUNDS):
             check_sounds(file)
@@ -411,7 +413,7 @@ def main() -> int:
     for rule in content.rules:
         if rule.skill.startswith(VERBS):
             check_verb_rule(rule)
-        elif rule.skill.startswith(NUMBERS_AND_TIME):
+        elif rule.skill.startswith(WITH_TABLES):
             check_number_rule(rule)
         else:
             check_rule(rule, CASE_TAGS[rule.skill])

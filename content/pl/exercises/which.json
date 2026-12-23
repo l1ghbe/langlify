@@ -1,0 +1,494 @@
+{
+  "skill": "pl.sentence.which",
+  "sources": [
+    "https://elon.io/grammar/polish/pronouns/relative/ktory",
+    "https://elon.io/grammar/polish/syntax/relative-clauses",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-whi-001",
+      "kind": "ending",
+      "before": "Mam brata, któr",
+      "after": " mieszka w Krakowie.",
+      "options": [
+        "ego",
+        "a",
+        "y"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "translation": {
+        "ru": "У меня есть брат, который живёт в Кракове.",
+        "en": "I have a brother who lives in Kraków."
+      },
+      "reason": {
+        "ru": "Живёт кто? Он сам, поэтому który.",
+        "en": "Who lives there? He does, so który."
+      },
+      "mistakes": {
+        "ego": {
+          "ru": "Брата ты видишь, но живёт он сам: który mieszka.",
+          "en": "He is the one who lives there, so który."
+        },
+        "a": {
+          "ru": "Która говорят о женщине.",
+          "en": "Która is for a woman."
+        }
+      },
+      "form": "sg:nom:m1",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-002",
+      "kind": "ending",
+      "before": "To kobieta, któr",
+      "after": " tu pracuje.",
+      "options": [
+        "ą",
+        "a",
+        "ej"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Это женщина, которая тут работает.",
+        "en": "This is the woman who works here."
+      },
+      "reason": {
+        "ru": "Работает она сама, поэтому która.",
+        "en": "She is the one who works, so która."
+      },
+      "mistakes": {
+        "ą": {
+          "ru": "Którą было бы «которую»: którą znam.",
+          "en": "Którą is for “whom I know”: którą znam."
+        },
+        "ej": {
+          "ru": "Której было бы «которой»: której pomagam.",
+          "en": "Której is for “whom I help”: której pomagam."
+        }
+      },
+      "form": "sg:nom:f",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-003",
+      "kind": "ending",
+      "before": "Kawa, któr",
+      "after": " piję, jest zimna.",
+      "options": [
+        "ą",
+        "a",
+        "ej"
+      ],
+      "accepted": [
+        "ą"
+      ],
+      "translation": {
+        "ru": "Кофе, который я пью, холодный.",
+        "en": "The coffee that I am drinking is cold."
+      },
+      "reason": {
+        "ru": "Piję kawę, поэтому którą.",
+        "en": "It is piję kawę, so którą."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Кофе не пьёт, его пьют. Нужна форма как в piję kawę.",
+          "en": "The coffee does not drink: you drink it, as in piję kawę."
+        },
+        "ej": {
+          "ru": "Której нужно, если не пьёшь: której nie piję.",
+          "en": "Której is for coffee you do not drink: której nie piję."
+        }
+      },
+      "form": "sg:acc:f",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-004",
+      "kind": "ending",
+      "before": "To dom, w któr",
+      "after": " mieszkam.",
+      "options": [
+        "y",
+        "ego",
+        "ym"
+      ],
+      "accepted": [
+        "ym"
+      ],
+      "translation": {
+        "ru": "Это дом, в котором я живу.",
+        "en": "This is the house that I live in."
+      },
+      "reason": {
+        "ru": "«В котором» это w którym, как w nowym domu.",
+        "en": "“In which” is w którym, as in w nowym domu."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "После w слово меняется: w którym.",
+          "en": "After w the word changes: w którym."
+        },
+        "ego": {
+          "ru": "Którego было бы «которого нет».",
+          "en": "Którego is for a house that is not there."
+        }
+      },
+      "form": "sg:loc:m3",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-005",
+      "kind": "ending",
+      "before": "To koleżanka, z któr",
+      "after": " pracuję.",
+      "options": [
+        "ej",
+        "ą",
+        "a"
+      ],
+      "accepted": [
+        "ą"
+      ],
+      "translation": {
+        "ru": "Это коллега, с которой я работаю.",
+        "en": "This is the colleague I work with. (A woman.)"
+      },
+      "reason": {
+        "ru": "После «с кем» нужно -ą: z którą.",
+        "en": "After “with” you need -ą: z którą."
+      },
+      "mistakes": {
+        "ej": {
+          "ru": "По-русски «с которой», но по-польски после «с» нужно -ą.",
+          "en": "-ej is for “without”: bez której."
+        },
+        "a": {
+          "ru": "После z слово меняется.",
+          "en": "After z the word changes."
+        }
+      },
+      "form": "sg:inst:f",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-006",
+      "kind": "ending",
+      "before": "Ludzie, któr",
+      "after": " tu mieszkają, są mili.",
+      "options": [
+        "zy",
+        "e",
+        "ych"
+      ],
+      "accepted": [
+        "zy"
+      ],
+      "translation": {
+        "ru": "Люди, которые тут живут, приятные.",
+        "en": "The people who live here are nice."
+      },
+      "reason": {
+        "ru": "Ludzie это группа, где есть мужчина: którzy.",
+        "en": "Ludzie counts as a group with a man: którzy."
+      },
+      "mistakes": {
+        "e": {
+          "ru": "Które говорят о вещах и о женщинах.",
+          "en": "Które is for things and for women only."
+        },
+        "ych": {
+          "ru": "Których было бы «которых»: których znam.",
+          "en": "Których is for “whom I know”: których znam."
+        }
+      },
+      "form": "pl:nom:m1",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-007",
+      "kind": "ending",
+      "before": "Książki, któr",
+      "after": " czytam, są po polsku.",
+      "options": [
+        "ych",
+        "zy",
+        "e"
+      ],
+      "accepted": [
+        "e"
+      ],
+      "translation": {
+        "ru": "Книги, которые я читаю, на польском.",
+        "en": "The books I am reading are in Polish."
+      },
+      "reason": {
+        "ru": "О вещах говорят które.",
+        "en": "For things you say które."
+      },
+      "mistakes": {
+        "ych": {
+          "ru": "Których нужно, если не читаешь: których nie czytam.",
+          "en": "Których is for books you do not read: których nie czytam."
+        },
+        "zy": {
+          "ru": "Którzy говорят о людях.",
+          "en": "Którzy is for people."
+        }
+      },
+      "form": "pl:acc:f",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-008",
+      "kind": "ending",
+      "before": "To lekarz, któr",
+      "after": " szukam.",
+      "options": [
+        "y",
+        "ego",
+        "ym"
+      ],
+      "accepted": [
+        "ego"
+      ],
+      "translation": {
+        "ru": "Это врач, которого я ищу.",
+        "en": "This is the doctor I am looking for."
+      },
+      "reason": {
+        "ru": "Szukam lekarza, поэтому którego.",
+        "en": "It is szukam lekarza, so którego."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Врач не ищет, ищут его.",
+          "en": "He is not looking: you are looking for him."
+        },
+        "ym": {
+          "ru": "Którym нужно после «с»: z którym.",
+          "en": "Którym goes with “with”: z którym."
+        }
+      },
+      "form": "sg:gen:m1",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-009",
+      "kind": "ending",
+      "before": "To miasto, o któr",
+      "after": " ci mówiłem.",
+      "options": [
+        "ym",
+        "e",
+        "ego"
+      ],
+      "accepted": [
+        "ym"
+      ],
+      "translation": {
+        "ru": "Это город, о котором я тебе говорил. (Говорит мужчина.)",
+        "en": "This is the city I told you about. (A man says this.)"
+      },
+      "reason": {
+        "ru": "«О котором» это o którym.",
+        "en": "“About which” is o którym."
+      },
+      "mistakes": {
+        "e": {
+          "ru": "После o слово меняется: o którym.",
+          "en": "After o the word changes: o którym."
+        },
+        "ego": {
+          "ru": "Którego нужно после «до»: do którego.",
+          "en": "Którego goes with “to”: do którego."
+        }
+      },
+      "form": "sg:loc:n",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-010",
+      "kind": "ending",
+      "before": "Znam ludzi, któr",
+      "after": " pomagasz.",
+      "options": [
+        "ych",
+        "zy",
+        "ym"
+      ],
+      "accepted": [
+        "ym"
+      ],
+      "translation": {
+        "ru": "Я знаю людей, которым ты помогаешь.",
+        "en": "I know the people you help."
+      },
+      "reason": {
+        "ru": "«Помогаешь кому» даёт którym.",
+        "en": "Pomagasz asks “to whom”, so którym."
+      },
+      "mistakes": {
+        "ych": {
+          "ru": "Людей ты знаешь, но помогаешь кому? Которым.",
+          "en": "You know them, but you give help to them, so -ym."
+        },
+        "zy": {
+          "ru": "Помогают не они, а ты.",
+          "en": "They are not the ones who help: you are."
+        }
+      },
+      "form": "pl:dat:m1",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-011",
+      "kind": "order",
+      "accepted": [
+        "To jest film, który lubię."
+      ],
+      "extra": [
+        "którego"
+      ],
+      "translation": {
+        "ru": "Это фильм, который я люблю.",
+        "en": "This is a film that I like."
+      },
+      "reason": {
+        "ru": "Film это предмет, поэтому форма не меняется: który.",
+        "en": "Film is a thing, so the form does not change: który."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-012",
+      "kind": "order",
+      "accepted": [
+        "Dom, w którym mieszkam, jest stary.",
+        "Stary jest dom, w którym mieszkam."
+      ],
+      "extra": [
+        "który"
+      ],
+      "translation": {
+        "ru": "Дом, в котором я живу, старый.",
+        "en": "The house I live in is old."
+      },
+      "reason": {
+        "ru": "Предлог идёт вместе со словом: w którym.",
+        "en": "The preposition goes together with the word: w którym."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-013",
+      "kind": "correct",
+      "accepted": [
+        "To osoba, którą dobrze znam."
+      ],
+      "wrong": "To osoba, która dobrze znam.",
+      "translation": {
+        "ru": "Это человек, которого я хорошо знаю.",
+        "en": "This is a person I know well."
+      },
+      "reason": {
+        "ru": "Osoba это «она», а знаю кого? Którą.",
+        "en": "Osoba is a “she” word, and you know her: którą."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-whi-014",
+      "kind": "translate",
+      "accepted": [
+        "To kobieta, z którą pracuję.",
+        "To jest kobieta, z którą pracuję."
+      ],
+      "hint": "to, kobieta, który, pracować",
+      "translation": {
+        "ru": "Это женщина, с которой я работаю.",
+        "en": "This is the woman I work with."
+      },
+      "reason": {
+        "ru": "Сначала предлог, потом слово на -ą: z którą.",
+        "en": "First the preposition, then the word with -ą: z którą."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.health",
+  "sources": [
+    "https://en.wiktionary.org/wiki/lekarz",
+    "https://en.wiktionary.org/wiki/wizyta",
+    "https://en.wiktionary.org/wiki/przychodnia",
+    "https://en.wiktionary.org/wiki/ból",
+    "https://en.wiktionary.org/wiki/gorączka",
+    "https://en.wiktionary.org/wiki/kaszel",
+    "https://en.wiktionary.org/wiki/katar",
+    "https://en.wiktionary.org/wiki/ząb",
+    "https://en.wiktionary.org/wiki/lek",
+    "https://en.wiktionary.org/wiki/recepta",
+    "https://en.wiktionary.org/wiki/badanie",
+    "https://en.wiktionary.org/wiki/zwolnienie"
+  ],
+  "exercises": [
+    {
+      "id": "pl-hea-001",
+      "kind": "word",
+      "before": "Boli mnie ",
+      "after": ".",
+      "options": [
+        "katar",
+        "lek",
+        "ząb"
+      ],
+      "accepted": [
+        "ząb"
+      ],
+      "translation": {
+        "ru": "У меня болит зуб.",
+        "en": "I have a toothache."
+      },
+      "reason": {
+        "ru": "Boli mnie и то, что болит: ząb, głowa, gardło.",
+        "en": "Say boli mnie and then what hurts: ząb, głowa, gardło."
+      },
+      "mistakes": {
+        "katar": {
+          "ru": "Katar это насморк.",
+          "en": "Katar is about: runny nose."
+        },
+        "lek": {
+          "ru": "Lek это лекарство.",
+          "en": "Lek is about: medicine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-002",
+      "kind": "word",
+      "before": "Dziecko ma wysoką ",
+      "after": ".",
+      "options": [
+        "receptę",
+        "gorączkę",
+        "wizytę"
+      ],
+      "accepted": [
+        "gorączkę"
+      ],
+      "translation": {
+        "ru": "У ребёнка высокая температура.",
+        "en": "The child has a high fever."
+      },
+      "reason": {
+        "ru": "Gorączka от слова gorący, «горячий».",
+        "en": "Gorączka comes from gorący, “hot”."
+      },
+      "mistakes": {
+        "receptę": {
+          "ru": "Receptę это рецепт на лекарство.",
+          "en": "Receptę is about: prescription."
+        },
+        "wizytę": {
+          "ru": "Wizytę это приём, визит.",
+          "en": "Wizytę is about: appointment, visit."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-003",
+      "kind": "word",
+      "before": "Potrzebuję ",
+      "after": " na ten lek.",
+      "options": [
+        "recepty",
+        "wizyty",
+        "gorączki"
+      ],
+      "accepted": [
+        "recepty"
+      ],
+      "translation": {
+        "ru": "Мне нужен рецепт на это лекарство.",
+        "en": "I need a prescription for this medicine."
+      },
+      "reason": {
+        "ru": "Рецепт от врача это recepta.",
+        "en": "A doctor’s prescription is recepta."
+      },
+      "mistakes": {
+        "wizyty": {
+          "ru": "Wizyty это приём, визит.",
+          "en": "Wizyty is about: appointment, visit."
+        },
+        "gorączki": {
+          "ru": "Gorączki это высокая температура.",
+          "en": "Gorączki is about: fever."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-004",
+      "kind": "word",
+      "before": "Biorę ten ",
+      "after": " rano i wieczorem.",
+      "options": [
+        "ból",
+        "ząb",
+        "lek"
+      ],
+      "accepted": [
+        "lek"
+      ],
+      "translation": {
+        "ru": "Я принимаю это лекарство утром и вечером.",
+        "en": "I take this medicine in the morning and in the evening."
+      },
+      "reason": {
+        "ru": "Лекарство «берут»: brać lek.",
+        "en": "You “take” medicine here too: brać lek."
+      },
+      "mistakes": {
+        "ból": {
+          "ru": "Ból это боль.",
+          "en": "Ból is about: pain."
+        },
+        "ząb": {
+          "ru": "Ząb это зуб.",
+          "en": "Ząb is about: tooth."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-005",
+      "kind": "word",
+      "before": "Jutro mam ",
+      "after": " u lekarza.",
+      "options": [
+        "receptę",
+        "wizytę",
+        "gorączkę"
+      ],
+      "accepted": [
+        "wizytę"
+      ],
+      "translation": {
+        "ru": "Завтра у меня приём у врача.",
+        "en": "I have a doctor’s appointment tomorrow."
+      },
+      "reason": {
+        "ru": "Приём у врача это wizyta u lekarza.",
+        "en": "An appointment with a doctor is wizyta u lekarza."
+      },
+      "mistakes": {
+        "receptę": {
+          "ru": "Receptę это рецепт на лекарство.",
+          "en": "Receptę is about: prescription."
+        },
+        "gorączkę": {
+          "ru": "Gorączkę это высокая температура.",
+          "en": "Gorączkę is about: fever."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-006",
+      "kind": "word",
+      "before": "Mam silny ",
+      "after": " głowy.",
+      "options": [
+        "ból",
+        "katar",
+        "kaszel"
+      ],
+      "accepted": [
+        "ból"
+      ],
+      "translation": {
+        "ru": "У меня сильно болит голова.",
+        "en": "I have a bad headache."
+      },
+      "reason": {
+        "ru": "Ból głowy это головная боль.",
+        "en": "Ból głowy is a headache."
+      },
+      "mistakes": {
+        "katar": {
+          "ru": "Katar это насморк.",
+          "en": "Katar is about: runny nose."
+        },
+        "kaszel": {
+          "ru": "Kaszel это кашель.",
+          "en": "Kaszel is about: cough."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-007",
+      "kind": "word",
+      "before": "Lekarz dał mi ",
+      "after": " na trzy dni.",
+      "options": [
+        "badanie",
+        "zdrowie",
+        "zwolnienie"
+      ],
+      "accepted": [
+        "zwolnienie"
+      ],
+      "translation": {
+        "ru": "Врач дал мне больничный на три дня.",
+        "en": "The doctor gave me three days of sick leave."
+      },
+      "reason": {
+        "ru": "Zwolnienie освобождает от работы.",
+        "en": "Zwolnienie lets you stay away from work."
+      },
+      "mistakes": {
+        "badanie": {
+          "ru": "Badanie это обследование, анализ.",
+          "en": "Badanie is about: examination, test."
+        },
+        "zdrowie": {
+          "ru": "Zdrowie это здоровье.",
+          "en": "Zdrowie is about: health."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-008",
+      "kind": "word",
+      "before": "Jutro rano mam ",
+      "after": " krwi.",
+      "options": [
+        "zwolnienie",
+        "badanie",
+        "zdrowie"
+      ],
+      "accepted": [
+        "badanie"
+      ],
+      "translation": {
+        "ru": "Завтра утром у меня анализ крови.",
+        "en": "I have a blood test tomorrow morning."
+      },
+      "reason": {
+        "ru": "Badanie krwi это анализ крови.",
+        "en": "Badanie krwi is a blood test."
+      },
+      "mistakes": {
+        "zwolnienie": {
+          "ru": "Zwolnienie это больничный.",
+          "en": "Zwolnienie is about: sick leave."
+        },
+        "zdrowie": {
+          "ru": "Zdrowie это здоровье.",
+          "en": "Zdrowie is about: health."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-009",
+      "kind": "word",
+      "before": "Mam ",
+      "after": ", potrzebuję chusteczek.",
+      "options": [
+        "katar",
+        "ząb",
+        "lek"
+      ],
+      "accepted": [
+        "katar"
+      ],
+      "translation": {
+        "ru": "У меня насморк, мне нужны салфетки.",
+        "en": "I have a runny nose, I need tissues."
+      },
+      "reason": {
+        "ru": "Katar это насморк.",
+        "en": "Katar is a runny nose, not a country."
+      },
+      "mistakes": {
+        "ząb": {
+          "ru": "Ząb это зуб.",
+          "en": "Ząb is about: tooth."
+        },
+        "lek": {
+          "ru": "Lek это лекарство.",
+          "en": "Lek is about: medicine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hea-010",
+      "kind": "word",
+      "before": "Gdzie jest najbliższa ",
+      "after": "?",
+      "options": [
+        "recepta",
+        "gorączka",
+        "przychodnia"
+      ],
+      "accepted": [
+        "przychodnia"
+      ],
+      "translation": {
+        "ru": "Где ближайшая поликлиника?",
+        "en": "Where is the nearest clinic?"
+      },
+      "reason": {
+        "ru": "В przychodnia приходят к врачу, больница это szpital.",
+        "en": "You see a doctor in a przychodnia. A hospital is szpital."
+      },
+      "mistakes": {
+        "recepta": {
+          "ru": "Recepta это рецепт на лекарство.",
+          "en": "Recepta is about: prescription."
+        },
+        "gorączka": {
+          "ru": "Gorączka это высокая температура.",
+          "en": "Gorączka is about: fever."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

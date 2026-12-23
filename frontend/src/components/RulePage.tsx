@@ -107,7 +107,7 @@ function RuleArticle({ rule }: { rule: Rule }) {
     <article className="rule">
       <header className="rule-idea">
         <h1>
-          <span className="rule-name" lang={language}>
+          <span className="rule-name" lang={language} data-long={/\S{11}/.test(rule.name)}>
             {rule.name}
           </span>{" "}
           <span className="rule-title">{rule.title}</span>

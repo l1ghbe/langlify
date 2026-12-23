@@ -1,0 +1,491 @@
+{
+  "skill": "pl.sentence.pronouns",
+  "sources": [
+    "https://elon.io/grammar/polish/pronouns/personal/declension-stressed-clitic",
+    "https://elon.io/grammar/polish/pronouns/negative/nikt-nic",
+    "https://elon.io/grammar/polish/pronouns/possessive/swoj-reflexive",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-prn-001",
+      "kind": "word",
+      "before": "Widzę ",
+      "after": " codziennie.",
+      "options": [
+        "niego",
+        "mu",
+        "go"
+      ],
+      "accepted": [
+        "go"
+      ],
+      "translation": {
+        "ru": "Я вижу его каждый день.",
+        "en": "I see him every day."
+      },
+      "reason": {
+        "ru": "Внутри фразы, без предлога, короткая форма go.",
+        "en": "Inside a phrase, with no preposition, use the short go."
+      },
+      "mistakes": {
+        "niego": {
+          "ru": "Niego говорят после предлога: dla niego.",
+          "en": "Niego goes after a preposition: dla niego."
+        },
+        "mu": {
+          "ru": "Mu значит «ему»: pomagam mu.",
+          "en": "Mu is “to him”: pomagam mu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-002",
+      "kind": "word",
+      "before": "To prezent dla ",
+      "after": ".",
+      "options": [
+        "jej",
+        "niej",
+        "ją"
+      ],
+      "accepted": [
+        "niej"
+      ],
+      "translation": {
+        "ru": "Это подарок для неё.",
+        "en": "This is a present for her."
+      },
+      "reason": {
+        "ru": "После dla слово начинается с n-, как в русском «для неё».",
+        "en": "After dla the word starts with n-."
+      },
+      "mistakes": {
+        "jej": {
+          "ru": "После предлога нужно n-: dla niej.",
+          "en": "After a preposition you need n-: dla niej."
+        },
+        "ją": {
+          "ru": "Ją значит «её» без предлога: widzę ją.",
+          "en": "Ją goes without a preposition: widzę ją."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-003",
+      "kind": "word",
+      "before": "Daj ",
+      "after": " to, proszę.",
+      "options": [
+        "mi",
+        "mnie",
+        "mną"
+      ],
+      "accepted": [
+        "mi"
+      ],
+      "translation": {
+        "ru": "Дай мне это, пожалуйста.",
+        "en": "Give it to me, please."
+      },
+      "reason": {
+        "ru": "«Дай мне» внутри фразы: короткое mi.",
+        "en": "Inside a phrase “to me” is the short mi."
+      },
+      "mistakes": {
+        "mnie": {
+          "ru": "Mnie длинная форма, для ударения или после предлога: dla mnie.",
+          "en": "Mnie is the long form, for stress or after a preposition: dla mnie."
+        },
+        "mną": {
+          "ru": "Mną говорят после «с»: ze mną.",
+          "en": "Mną goes with “with”: ze mną."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-004",
+      "kind": "word",
+      "before": "Nikt ",
+      "after": " nie powiedział.",
+      "options": [
+        "coś",
+        "co",
+        "nic"
+      ],
+      "accepted": [
+        "nic"
+      ],
+      "translation": {
+        "ru": "Никто ничего не сказал.",
+        "en": "Nobody said anything."
+      },
+      "reason": {
+        "ru": "Отрицаний может быть сколько угодно: nikt, nic и nie.",
+        "en": "You can have several negatives together: nikt, nic and nie."
+      },
+      "mistakes": {
+        "coś": {
+          "ru": "Coś значит «что-то». После nikt нужно nic.",
+          "en": "Coś is “something”. With nikt you need nic."
+        },
+        "co": {
+          "ru": "Co значит «что?», это вопрос.",
+          "en": "Co is “what?”, a question."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-005",
+      "kind": "word",
+      "before": "",
+      "after": " nie byłem w Polsce.",
+      "options": [
+        "Kiedyś",
+        "Nigdy",
+        "Zawsze"
+      ],
+      "accepted": [
+        "Nigdy"
+      ],
+      "translation": {
+        "ru": "Я никогда не был в Польше. (Говорит мужчина.)",
+        "en": "I have never been to Poland. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Nigdy значит «никогда», и nie после него остаётся.",
+        "en": "Nigdy is “never”, and the verb keeps its nie."
+      },
+      "mistakes": {
+        "Kiedyś": {
+          "ru": "Kiedyś значит «когда-то»: kiedyś byłem.",
+          "en": "Kiedyś is “once”: kiedyś byłem."
+        },
+        "Zawsze": {
+          "ru": "Zawsze значит «всегда».",
+          "en": "Zawsze is “always”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-006",
+      "kind": "word",
+      "before": "",
+      "after": " dzwonił do ciebie.",
+      "options": [
+        "Ktoś",
+        "Nikt",
+        "Kto"
+      ],
+      "accepted": [
+        "Ktoś"
+      ],
+      "translation": {
+        "ru": "Кто-то тебе звонил.",
+        "en": "Somebody called you."
+      },
+      "reason": {
+        "ru": "Kto и -ś: «кто-то».",
+        "en": "Kto plus -ś is “somebody”."
+      },
+      "mistakes": {
+        "Nikt": {
+          "ru": "С nikt было бы nie dzwonił.",
+          "en": "With nikt it would be nie dzwonił."
+        },
+        "Kto": {
+          "ru": "Kto значит «кто?», это вопрос.",
+          "en": "Kto is “who?”, a question."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-007",
+      "kind": "word",
+      "before": "Idę do kina z ",
+      "after": ".",
+      "options": [
+        "ich",
+        "nich",
+        "nimi"
+      ],
+      "accepted": [
+        "nimi"
+      ],
+      "translation": {
+        "ru": "Я иду с ними в кино.",
+        "en": "I am going to the cinema with them."
+      },
+      "reason": {
+        "ru": "«С ними» это z nimi.",
+        "en": "“With them” is z nimi."
+      },
+      "mistakes": {
+        "ich": {
+          "ru": "Ich говорят без предлога: znam ich.",
+          "en": "Ich goes without a preposition: znam ich."
+        },
+        "nich": {
+          "ru": "Nich говорят после «о» и «для»: o nich.",
+          "en": "Nich goes with “about” and “for”: o nich."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-008",
+      "kind": "word",
+      "before": "Anna czyta ",
+      "after": " książkę.",
+      "options": [
+        "jej",
+        "swoją",
+        "moją"
+      ],
+      "accepted": [
+        "swoją"
+      ],
+      "translation": {
+        "ru": "Анна читает свою книгу.",
+        "en": "Anna is reading her own book."
+      },
+      "reason": {
+        "ru": "Книга принадлежит самой Анне, поэтому swoją.",
+        "en": "The book belongs to Anna herself, so swoją."
+      },
+      "mistakes": {
+        "jej": {
+          "ru": "Jej было бы о книге другой женщины.",
+          "en": "Jej would mean another woman’s book."
+        },
+        "moją": {
+          "ru": "Moją значит «мою».",
+          "en": "Moją is “my”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-009",
+      "kind": "word",
+      "before": "Rozmawiamy o ",
+      "after": ".",
+      "options": [
+        "nim",
+        "go",
+        "niego"
+      ],
+      "accepted": [
+        "nim"
+      ],
+      "translation": {
+        "ru": "Мы разговариваем о нём.",
+        "en": "We are talking about him."
+      },
+      "reason": {
+        "ru": "«О нём» и «с ним» одинаковы: o nim, z nim.",
+        "en": "“About him” and “with him” are the same: o nim, z nim."
+      },
+      "mistakes": {
+        "go": {
+          "ru": "Go говорят без предлога: znam go.",
+          "en": "Go goes without a preposition: znam go."
+        },
+        "niego": {
+          "ru": "Niego говорят после «для»: dla niego.",
+          "en": "Niego goes with “for”: dla niego."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-010",
+      "kind": "word",
+      "before": "Nie mam ",
+      "after": " pytań.",
+      "options": [
+        "żadne",
+        "nikogo",
+        "żadnych"
+      ],
+      "accepted": [
+        "żadnych"
+      ],
+      "translation": {
+        "ru": "У меня нет никаких вопросов.",
+        "en": "I have no questions."
+      },
+      "reason": {
+        "ru": "Żaden меняется, как «какой»: żadnych pytań.",
+        "en": "Żaden changes like a describing word: żadnych pytań."
+      },
+      "mistakes": {
+        "żadne": {
+          "ru": "Pytań стоит в другой форме, поэтому и здесь -ych.",
+          "en": "Pytań has changed, so this word needs -ych too."
+        },
+        "nikogo": {
+          "ru": "Nikogo говорят о людях.",
+          "en": "Nikogo is about people."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-011",
+      "kind": "order",
+      "accepted": [
+        "Nikt mi nie pomógł.",
+        "Nie pomógł mi nikt.",
+        "Nikt nie pomógł mi."
+      ],
+      "extra": [
+        "mnie"
+      ],
+      "translation": {
+        "ru": "Мне никто не помог.",
+        "en": "Nobody helped me."
+      },
+      "reason": {
+        "ru": "Nikt и nie стоят вместе, а «мне» внутри фразы это mi.",
+        "en": "Nikt and nie go together, and “me” inside a phrase is mi."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-012",
+      "kind": "order",
+      "accepted": [
+        "Czekam na niego od godziny.",
+        "Od godziny czekam na niego.",
+        "Od godziny na niego czekam.",
+        "Czekam od godziny na niego.",
+        "Na niego czekam od godziny."
+      ],
+      "extra": [
+        "go"
+      ],
+      "translation": {
+        "ru": "Я жду его уже час.",
+        "en": "I have been waiting for him for an hour."
+      },
+      "reason": {
+        "ru": "После na нужна форма с n-: na niego.",
+        "en": "After na you need the form with n-: na niego."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-013",
+      "kind": "correct",
+      "accepted": [
+        "Ten list jest dla niej."
+      ],
+      "wrong": "Ten list jest dla ją.",
+      "translation": {
+        "ru": "Это письмо для неё.",
+        "en": "This letter is for her."
+      },
+      "reason": {
+        "ru": "После dla говорят niej.",
+        "en": "After dla you say niej."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-prn-014",
+      "kind": "translate",
+      "accepted": [
+        "Nikogo nie znam.",
+        "Nie znam nikogo.",
+        "Ja nikogo nie znam."
+      ],
+      "hint": "nikt, znać",
+      "translation": {
+        "ru": "Я никого не знаю.",
+        "en": "I do not know anybody."
+      },
+      "reason": {
+        "ru": "Nikt меняется на nikogo, а nie остаётся.",
+        "en": "Nikt becomes nikogo, and nie stays."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

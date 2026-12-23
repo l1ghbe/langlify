@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.work",
+  "sources": [
+    "https://en.wiktionary.org/wiki/umowa",
+    "https://en.wiktionary.org/wiki/rozmowa",
+    "https://en.wiktionary.org/wiki/szef",
+    "https://en.wiktionary.org/wiki/pracownik",
+    "https://en.wiktionary.org/wiki/doświadczenie",
+    "https://en.wiktionary.org/wiki/życiorys",
+    "https://en.wiktionary.org/wiki/ogłoszenie",
+    "https://en.wiktionary.org/wiki/pensja",
+    "https://en.wiktionary.org/wiki/urlop",
+    "https://en.wiktionary.org/wiki/spotkanie",
+    "https://en.wiktionary.org/wiki/zawód",
+    "https://en.wiktionary.org/wiki/firma"
+  ],
+  "exercises": [
+    {
+      "id": "pl-wrk-001",
+      "kind": "word",
+      "before": "Jutro mam ",
+      "after": " o pracę.",
+      "options": [
+        "umowę",
+        "firmę",
+        "rozmowę"
+      ],
+      "accepted": [
+        "rozmowę"
+      ],
+      "translation": {
+        "ru": "Завтра у меня собеседование.",
+        "en": "I have a job interview tomorrow."
+      },
+      "reason": {
+        "ru": "Собеседование это «разговор о работе»: rozmowa o pracę.",
+        "en": "An interview is a “conversation about work”: rozmowa o pracę."
+      },
+      "mistakes": {
+        "umowę": {
+          "ru": "Umowę это договор.",
+          "en": "Umowę is about: contract."
+        },
+        "firmę": {
+          "ru": "Firmę это фирма, компания.",
+          "en": "Firmę is about: company."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-002",
+      "kind": "word",
+      "before": "W sierpniu idę na ",
+      "after": ".",
+      "options": [
+        "zawód",
+        "urlop",
+        "życiorys"
+      ],
+      "accepted": [
+        "urlop"
+      ],
+      "translation": {
+        "ru": "В августе я иду в отпуск.",
+        "en": "I am taking time off in August."
+      },
+      "reason": {
+        "ru": "В отпуск идут: iść na urlop.",
+        "en": "You “go on” time off: iść na urlop."
+      },
+      "mistakes": {
+        "zawód": {
+          "ru": "Zawód это профессия.",
+          "en": "Zawód is about: profession."
+        },
+        "życiorys": {
+          "ru": "Życiorys это резюме.",
+          "en": "Życiorys is about: CV."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-003",
+      "kind": "word",
+      "before": "Podpisałam ",
+      "after": " na rok.",
+      "options": [
+        "umowę",
+        "pensję",
+        "rozmowę"
+      ],
+      "accepted": [
+        "umowę"
+      ],
+      "translation": {
+        "ru": "Я подписала договор на год. (Говорит женщина.)",
+        "en": "I signed a contract for a year. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Подписывают umowę.",
+        "en": "You sign an umowa."
+      },
+      "mistakes": {
+        "pensję": {
+          "ru": "Pensję это зарплата.",
+          "en": "Pensję is about: salary."
+        },
+        "rozmowę": {
+          "ru": "Rozmowę это разговор, собеседование.",
+          "en": "Rozmowę is about: conversation, interview."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-004",
+      "kind": "word",
+      "before": "Mam dziesięć lat ",
+      "after": ".",
+      "options": [
+        "ogłoszenia",
+        "spotkania",
+        "doświadczenia"
+      ],
+      "accepted": [
+        "doświadczenia"
+      ],
+      "translation": {
+        "ru": "У меня десять лет опыта.",
+        "en": "I have ten years of experience."
+      },
+      "reason": {
+        "ru": "Опыт это doświadczenie.",
+        "en": "Experience is doświadczenie."
+      },
+      "mistakes": {
+        "ogłoszenia": {
+          "ru": "Ogłoszenia это объявление.",
+          "en": "Ogłoszenia is about: advertisement, notice."
+        },
+        "spotkania": {
+          "ru": "Spotkania это встреча.",
+          "en": "Spotkania is about: meeting."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-005",
+      "kind": "word",
+      "before": "Mój ",
+      "after": " jest dziś w domu.",
+      "options": [
+        "pracownik",
+        "szef",
+        "urlop"
+      ],
+      "accepted": [
+        "szef"
+      ],
+      "translation": {
+        "ru": "Мой начальник сегодня дома.",
+        "en": "My boss is at home today."
+      },
+      "reason": {
+        "ru": "Szef это начальник, как русское «шеф».",
+        "en": "Szef sounds like “chef”, but it is a boss."
+      },
+      "mistakes": {
+        "pracownik": {
+          "ru": "Pracownik это сотрудник.",
+          "en": "Pracownik is about: employee."
+        },
+        "urlop": {
+          "ru": "Urlop это отпуск.",
+          "en": "Urlop is about: time off."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-006",
+      "kind": "word",
+      "before": "Wyślij nam swój ",
+      "after": ".",
+      "options": [
+        "życiorys",
+        "zawód",
+        "urlop"
+      ],
+      "accepted": [
+        "życiorys"
+      ],
+      "translation": {
+        "ru": "Пришли нам своё резюме.",
+        "en": "Send us your CV."
+      },
+      "reason": {
+        "ru": "Życiorys это рассказ о жизни на одной странице.",
+        "en": "Życiorys is your life on one page."
+      },
+      "mistakes": {
+        "zawód": {
+          "ru": "Zawód это профессия.",
+          "en": "Zawód is about: profession."
+        },
+        "urlop": {
+          "ru": "Urlop это отпуск.",
+          "en": "Urlop is about: time off."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-007",
+      "kind": "word",
+      "before": "",
+      "after": " jest o dziesiątej.",
+      "options": [
+        "Doświadczenie",
+        "Ogłoszenie",
+        "Spotkanie"
+      ],
+      "accepted": [
+        "Spotkanie"
+      ],
+      "translation": {
+        "ru": "Встреча в десять.",
+        "en": "The meeting is at ten."
+      },
+      "reason": {
+        "ru": "Встречаться это spotykać się, отсюда spotkanie.",
+        "en": "To meet is spotykać się, and a meeting is spotkanie."
+      },
+      "mistakes": {
+        "Doświadczenie": {
+          "ru": "Doświadczenie это опыт.",
+          "en": "Doświadczenie is about: experience."
+        },
+        "Ogłoszenie": {
+          "ru": "Ogłoszenie это объявление.",
+          "en": "Ogłoszenie is about: advertisement, notice."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-008",
+      "kind": "word",
+      "before": "Znalazłem ",
+      "after": " o pracy w internecie.",
+      "options": [
+        "doświadczenie",
+        "ogłoszenie",
+        "spotkanie"
+      ],
+      "accepted": [
+        "ogłoszenie"
+      ],
+      "translation": {
+        "ru": "Я нашёл объявление о работе в интернете. (Говорит мужчина.)",
+        "en": "I found a job advertisement online. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Объявление это ogłoszenie.",
+        "en": "An advertisement is ogłoszenie."
+      },
+      "mistakes": {
+        "doświadczenie": {
+          "ru": "Doświadczenie это опыт.",
+          "en": "Doświadczenie is about: experience."
+        },
+        "spotkanie": {
+          "ru": "Spotkanie это встреча.",
+          "en": "Spotkanie is about: meeting."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-009",
+      "kind": "word",
+      "before": "Dostaję ",
+      "after": " pod koniec miesiąca.",
+      "options": [
+        "pensję",
+        "umowę",
+        "firmę"
+      ],
+      "accepted": [
+        "pensję"
+      ],
+      "translation": {
+        "ru": "Я получаю зарплату в конце месяца.",
+        "en": "I get my salary at the end of the month."
+      },
+      "reason": {
+        "ru": "Pensja это зарплата, а не пенсия. Пенсия по-польски emerytura.",
+        "en": "Pensja is a salary, not a pension. A pension is emerytura."
+      },
+      "mistakes": {
+        "umowę": {
+          "ru": "Umowę это договор.",
+          "en": "Umowę is about: contract."
+        },
+        "firmę": {
+          "ru": "Firmę это фирма, компания.",
+          "en": "Firmę is about: company."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-010",
+      "kind": "word",
+      "before": "Jaki masz ",
+      "after": "?",
+      "options": [
+        "urlop",
+        "życiorys",
+        "zawód"
+      ],
+      "accepted": [
+        "zawód"
+      ],
+      "translation": {
+        "ru": "Какая у тебя профессия?",
+        "en": "What is your profession?"
+      },
+      "reason": {
+        "ru": "Zawód это профессия.",
+        "en": "A profession is zawód."
+      },
+      "mistakes": {
+        "urlop": {
+          "ru": "Urlop это отпуск.",
+          "en": "Urlop is about: time off."
+        },
+        "życiorys": {
+          "ru": "Życiorys это резюме.",
+          "en": "Życiorys is about: CV."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

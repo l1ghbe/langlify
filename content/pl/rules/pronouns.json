@@ -1,0 +1,310 @@
+{
+  "skill": "pl.sentence.pronouns",
+  "name": "zaimki",
+  "title": {
+    "ru": "Его, ему, никто, свой",
+    "en": "Him, to him, nobody, my own"
+  },
+  "idea": {
+    "text": {
+      "ru": "Вместо имени говорят «его», «ей», «ему». У некоторых слов две формы: короткая внутри фразы и длинная после предлога.",
+      "en": "Short words stand in for a name. Some have two forms: a short one inside the phrase and a long one after a preposition."
+    },
+    "example": {
+      "text": "Widzę [go] codziennie.",
+      "translation": {
+        "ru": "Я вижу его каждый день.",
+        "en": "I see him every day."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "После предлога появляется n-, как в русском «у него».",
+        "en": "After a preposition the word starts with n-."
+      },
+      "example": {
+        "text": "To prezent dla [niego].",
+        "translation": {
+          "ru": "Это подарок для него.",
+          "en": "This is a present for him."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказать «никто» и «ничего»: nie у глагола остаётся.",
+        "en": "To say “nobody” and “nothing”: the verb keeps its nie."
+      },
+      "example": {
+        "text": "[Nikt] nic nie powiedział.",
+        "translation": {
+          "ru": "Никто ничего не сказал.",
+          "en": "Nobody said anything."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказать «кто-то» и «что-то»: добавь -ś.",
+        "en": "To say “somebody” and “something”: add -ś."
+      },
+      "example": {
+        "text": "[Ktoś] dzwonił do ciebie.",
+        "translation": {
+          "ru": "Кто-то тебе звонил.",
+          "en": "Somebody called you."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказать «свой», если вещь принадлежит тому, кто действует.",
+        "en": "To say that something belongs to the person who acts."
+      },
+      "example": {
+        "text": "Anna czyta [swoją] książkę.",
+        "translation": {
+          "ru": "Анна читает свою книгу.",
+          "en": "Anna is reading her own book."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Знает кого?",
+        "en": "Knows whom?"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "меня",
+            "en": "me"
+          },
+          "form": "zna [mnie]",
+          "base": "ja"
+        },
+        {
+          "who": {
+            "ru": "тебя",
+            "en": "you"
+          },
+          "form": "zna [cię]",
+          "base": "ty"
+        },
+        {
+          "who": {
+            "ru": "его",
+            "en": "him"
+          },
+          "form": "zna [go]",
+          "base": "on"
+        },
+        {
+          "who": {
+            "ru": "её",
+            "en": "her"
+          },
+          "form": "zna [ją]",
+          "base": "ona"
+        },
+        {
+          "who": {
+            "ru": "нас",
+            "en": "us"
+          },
+          "form": "zna [nas]",
+          "base": "my"
+        },
+        {
+          "who": {
+            "ru": "вас",
+            "en": "you, several people"
+          },
+          "form": "zna [was]",
+          "base": "wy"
+        },
+        {
+          "who": {
+            "ru": "их (есть мужчина)",
+            "en": "them (with a man)"
+          },
+          "form": "zna [ich]",
+          "base": "oni"
+        },
+        {
+          "who": {
+            "ru": "их (остальные)",
+            "en": "them (all the rest)"
+          },
+          "form": "zna [je]",
+          "base": "one"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Помогает кому?",
+        "en": "Helps whom?"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мне",
+            "en": "me"
+          },
+          "form": "pomaga [mi]",
+          "base": "ja"
+        },
+        {
+          "who": {
+            "ru": "тебе",
+            "en": "you"
+          },
+          "form": "pomaga [ci]",
+          "base": "ty"
+        },
+        {
+          "who": {
+            "ru": "ему",
+            "en": "him"
+          },
+          "form": "pomaga [mu]",
+          "base": "on"
+        },
+        {
+          "who": {
+            "ru": "ей",
+            "en": "her"
+          },
+          "form": "pomaga [jej]",
+          "base": "ona"
+        },
+        {
+          "who": {
+            "ru": "нам",
+            "en": "us"
+          },
+          "form": "pomaga [nam]",
+          "base": "my"
+        },
+        {
+          "who": {
+            "ru": "вам",
+            "en": "you, several people"
+          },
+          "form": "pomaga [wam]",
+          "base": "wy"
+        },
+        {
+          "who": {
+            "ru": "им",
+            "en": "them"
+          },
+          "form": "pomaga [im]",
+          "base": "oni, one"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "После предлога",
+        "en": "After a preposition"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "для него, для неё",
+            "en": "for him, for her"
+          },
+          "form": "dla [niego], dla [niej]"
+        },
+        {
+          "who": {
+            "ru": "с ним, с ней",
+            "en": "with him, with her"
+          },
+          "form": "z [nim], z [nią]"
+        },
+        {
+          "who": {
+            "ru": "с ними",
+            "en": "with them"
+          },
+          "form": "z [nimi]"
+        },
+        {
+          "who": {
+            "ru": "о нём, о ней, о них",
+            "en": "about him, her, them"
+          },
+          "form": "o [nim], o [niej], o [nich]"
+        },
+        {
+          "who": {
+            "ru": "со мной, с тобой",
+            "en": "with me, with you"
+          },
+          "form": "ze [mną], z [tobą]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Nikt, nic, nigdy и żaden всегда вместе с nie.",
+        "en": "Nikt, nic, nigdy and żaden always come with nie, even if English has only one “no”."
+      },
+      "example": {
+        "text": "[Nigdy] nie byłam w Krakowie.",
+        "translation": {
+          "ru": "Я никогда не была в Кракове.",
+          "en": "I have never been to Kraków. (A woman says this.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Jego это пальто другого человека, swój своё.",
+        "en": "With jego the coat belongs to another man, with swój it is his own."
+      },
+      "example": {
+        "text": "Jan wziął [swój] płaszcz.",
+        "translation": {
+          "ru": "Ян взял своё пальто.",
+          "en": "Jan took his own coat."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Для себя» это dla siebie, кто бы ни говорил.",
+        "en": "“For myself, yourself, herself” is always dla siebie."
+      },
+      "example": {
+        "text": "Kup coś dla [siebie].",
+        "translation": {
+          "ru": "Купи что-нибудь для себя.",
+          "en": "Buy something for yourself."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/pronouns/personal/declension-stressed-clitic",
+    "https://elon.io/grammar/polish/pronouns/negative/nikt-nic",
+    "https://elon.io/grammar/polish/pronouns/possessive/swoj-reflexive",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
