@@ -140,7 +140,7 @@ test("a topic opens from the home screen, and the name of the app leads back", a
   expect(document.title).toBe("biernik · Langlify");
 
   await userEvent.click(screen.getByRole("link", { name: "Langlify" }));
-  expect(await screen.findByRole("heading", { name: "Сегодня" })).toBeTruthy();
+  expect(await screen.findByRole("heading", { name: "Часть A1" })).toBeTruthy();
   // The progress is read again.
   expect(vi.mocked(api.home).mock.calls.length).toBeGreaterThan(1);
 });
@@ -162,20 +162,20 @@ test("an address opens its screen, and the back button works", async () => {
   renderApp();
   expect(await screen.findByText(/Правило pl.case.genitive/)).toBeTruthy();
   await userEvent.click(screen.getByRole("link", { name: "Langlify" }));
-  await screen.findByRole("heading", { name: "Сегодня" });
+  await screen.findByRole("heading", { name: "Часть A1" });
   window.history.back();
   expect(await screen.findByText(/Правило pl.case.genitive/)).toBeTruthy();
 });
 
 test("today offers mistakes first, then the next topic", async () => {
   renderApp();
-  const next = await screen.findByRole("link", { name: "Начать: Часть A1 dopełniacz" });
+  const next = await screen.findByRole("link", { name: "Начать" });
   expect(next.getAttribute("href")).toBe("/pl/case/genitive/a1");
   cleanup();
 
   vi.spyOn(api, "home").mockResolvedValue({ ...home, due: 2 });
   renderApp();
-  expect(await screen.findByText("2 ошибки пора повторить.")).toBeTruthy();
+  expect(await screen.findByRole("heading", { name: "Повторить 2 ошибки" })).toBeTruthy();
   await userEvent.click(screen.getByRole("link", { name: "Повторить ошибки" }));
   expect(await screen.findByText("Повторять пока нечего.")).toBeTruthy();
 });

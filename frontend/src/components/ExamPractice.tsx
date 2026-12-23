@@ -46,12 +46,14 @@ function Task({ exam, part, task, next }: TaskProps) {
   };
 
   return (
-    <>
-      {part === LISTENING ? (
-        <Recording task={task} isChecked={checked !== undefined} />
-      ) : (
-        <TaskText task={task} />
-      )}
+    <div className="exam-work">
+      <div className="exam-source">
+        {part === LISTENING ? (
+          <Recording task={task} isChecked={checked !== undefined} />
+        ) : (
+          <TaskText task={task} />
+        )}
+      </div>
       <form className="exam-questions" onSubmit={submit}>
         <ExamQuestions
           questions={task.questions}
@@ -83,7 +85,7 @@ function Task({ exam, part, task, next }: TaskProps) {
           </button>
         )}
       </form>
-    </>
+    </div>
   );
 }
 
@@ -134,37 +136,43 @@ export function ExamPractice({ exam, part, taskId }: Props) {
           <p className="exam-part-name" lang={targetLanguage}>
             {name}
           </p>
-          <section>
-            <h2>{t("examHow")}</h2>
-            <ul className="exam-how">
-              {how.map((text) => (
-                <li key={text}>{text}</li>
-              ))}
-            </ul>
-            {part === LISTENING && <p className="exam-notice">{t("voiceAbout")}</p>}
-          </section>
-          <section>
-            <h2>{t(prompts.length ? "examTasks" : "examTexts")}</h2>
-            <p>{t(prompts.length ? "examTasksAbout" : "examTextsAbout")}</p>
-            <ol className="exam-tasks">
-              {tasks.map((item) => (
-                <li key={item.id}>
-                  <Link className="exam-task" href={`${path}/${item.id}`}>
-                    {item.title}
-                    <span>{t("examQuestions", { count: item.questions.length })}</span>
-                  </Link>
-                </li>
-              ))}
-              {prompts.map((item) => (
-                <li key={item.id}>
-                  <Link className="exam-task" href={`${path}/${item.id}`}>
-                    {item.title}
-                    <span>{t(item.draft.text ? "draftStarted" : "examMinutes", { count: item.minutes })}</span>
-                  </Link>
-                </li>
-              ))}
-            </ol>
-          </section>
+          <div className="exam-pair">
+            <section>
+              <h2>{t("examHow")}</h2>
+              <ul className="exam-how">
+                {how.map((text) => (
+                  <li key={text}>{text}</li>
+                ))}
+              </ul>
+              {part === LISTENING && <p className="exam-notice">{t("voiceAbout")}</p>}
+            </section>
+            <section>
+              <h2>{t(prompts.length ? "examTasks" : "examTexts")}</h2>
+              <p>{t(prompts.length ? "examTasksAbout" : "examTextsAbout")}</p>
+              <ol className="exam-tasks">
+                {tasks.map((item) => (
+                  <li key={item.id}>
+                    <Link className="exam-task" href={`${path}/${item.id}`}>
+                      {item.title}
+                      <span>{t("examQuestions", { count: item.questions.length })}</span>
+                    </Link>
+                  </li>
+                ))}
+                {prompts.map((item) => (
+                  <li key={item.id}>
+                    <Link className="exam-task" href={`${path}/${item.id}`}>
+                      {item.title}
+                      <span>
+                        {t(item.draft.text ? "draftStarted" : "examMinutes", {
+                          count: item.minutes,
+                        })}
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          </div>
         </>
       )}
     </article>

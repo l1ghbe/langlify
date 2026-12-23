@@ -1,39 +1,61 @@
-import { useMemo, useState } from "react";
+import { type CSSProperties, useMemo, useState } from "react";
 import type { HomeData, Me, Start } from "../api/client";
 import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
 import { keysPath, partPath, type Place, placesByCode, practicePath } from "../map";
 import { codePath, Link, TODAY } from "../router";
+import { useTargetLanguage } from "../targetLanguage";
+import { Example } from "./Example";
 import { isDone } from "./Progress";
 import { Step } from "./Step";
 import { Title } from "./Title";
-import { TopicButton } from "./TopicButton";
 import { Week } from "./Week";
 
+/** How many letters the longest line needs, when the title takes about three lines. */
+const lettersInLine = (title: string) =>
+  Math.max(Math.ceil(title.length / 3), ...title.split(" ").map((word) => word.length));
+
+/** The next step is the title: it says what to do and not which day it is. */
 function Today({ home, places }: { home: HomeData; places: Map<string, Place> }) {
   const { t, plural } = useI18n();
+  const language = useTargetLanguage();
   const next = home.next_topic && places.get(home.next_topic.code);
+  const title = home.due
+    ? plural("topicDue", home.due)
+    : next
+      ? (next.part.title ?? next.topic.title)
+      : t("doneTitle");
+  // An empty week tells a new user nothing.
+  const hasAnswers = [...places.values()].some(({ part }) => part.answered > 0);
   return (
     <section className="today">
-      <Title text={t("today")} />
       <div>
-        <p>{home.due ? plural("mistakesDue", home.due) : t(next ? "nothingDue" : "allDone")}</p>
+        <Title text={title} style={{ "--letters": lettersInLine(title) } as CSSProperties} />
+        {!home.due && next && (
+          <p className="today-name" lang={language}>
+            {next.topic.name}
+          </p>
+        )}
+        <p>{t(home.due ? "dueAbout" : next ? "nothingDue" : "allDone")}</p>
         {home.due > 0 ? (
           <Link className="primary" href={TODAY}>
             {t("repeatMistakes")}
           </Link>
         ) : (
           next && (
-            <TopicButton
+            <Link
+              className="primary"
               // Nobody needs the rule again in the middle of a topic.
               href={(home.next_topic?.is_started ? practicePath : partPath)(next.topic, next.part)}
-              action={t(home.next_topic?.is_started ? "continueTopic" : "startTopic")}
-              title={next.part.title ?? next.topic.title}
-              name={next.topic.name}
-            />
+            >
+              {t(home.next_topic?.is_started ? "continueTopic" : "startTopic")}
+            </Link>
           )
         )}
-        <Week />
+      </div>
+      <div className="today-side">
+        {!home.due && next && <Example example={next.topic.example} />}
+        {hasAnswers && <Week />}
       </div>
     </section>
   );
@@ -114,7 +136,11 @@ export function StartQuestion({ home, me, onStart, onKeep }: StartProps) {
   const isFirst = me.level === null;
   return (
     <section className="start" aria-labelledby="start-title">
-      <Title id="start-title" className="screen-title" text={t(isFirst ? "startTitle" : "startAgainTitle")} />
+      <Title
+        id="start-title"
+        className="screen-title"
+        text={t(isFirst ? "startTitle" : "startAgainTitle")}
+      />
       <p className="screen-about">{t("startAbout")}</p>
       {onKeep && (
         <button type="button" className="quiet start-keep" onClick={onKeep}>
