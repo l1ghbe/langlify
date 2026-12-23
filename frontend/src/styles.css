@@ -1329,11 +1329,8 @@ fieldset:disabled .exam-option {
 .level-button {
   position: relative;
   display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: end;
   align-content: start;
-  gap: 0 8px;
-  min-height: 96px;
+  min-height: 124px;
   padding: 8px 10px 16px;
   border: 3px solid rgb(255 176 208 / 0.45);
   background: none;
@@ -1358,14 +1355,12 @@ fieldset:disabled .exam-option {
 }
 
 .level-count {
-  padding-bottom: 6px;
   font-size: 17px;
   line-height: 20px;
   color: var(--mint);
 }
 
 .level-mine {
-  grid-column: 1 / -1;
   font-size: 15px;
   line-height: 18px;
   font-weight: 700;
