@@ -1733,6 +1733,25 @@ fieldset:disabled .exam-option {
   color: var(--pink);
 }
 
+/* The present level, when the question is asked again. */
+.start-answer[aria-pressed="true"],
+.start-answer[aria-pressed="true"] .start-level {
+  background: var(--pink);
+  color: var(--green);
+}
+
+.start-keep {
+  margin-bottom: 12px;
+}
+
+.start-goal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  font-size: 22px;
+}
+
 /* The roadmap: levels one under another, and a line through the steps of a level. */
 .roadmap-head {
   display: flex;
