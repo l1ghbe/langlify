@@ -982,6 +982,8 @@ a.primary {
   display: inline-grid;
   justify-items: center;
   transform-origin: 50% 85%;
+  /* Written as a number: from "normal" a browser cannot move, it jumps. */
+  font-variation-settings: "wght" 900;
   transition: font-variation-settings 260ms;
 }
 
@@ -3396,6 +3398,18 @@ main[data-from="left"] > :is(.map, .home) {
   background: var(--pink);
   opacity: 0.16;
   animation: breathe 1.4s ease-in-out infinite alternate;
+}
+
+/* The place of the tabs, so that the screen does not move when they come. */
+.tabs-loading {
+  overflow: hidden;
+  animation: fade var(--time-content) 250ms backwards;
+}
+
+.tabs-loading .bone {
+  flex: none;
+  width: 104px;
+  height: 44px;
 }
 
 .bone-text {
