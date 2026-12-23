@@ -78,6 +78,8 @@ class MeOut(BaseModel):
     product_name: str
     base_language: BaseLanguage
     ui_language: BaseLanguage
+    # None: the user has not chosen what to learn.
+    target_language: str | None
     # None: the user has not chosen where to start.
     level: str | None
     exam: str | None
@@ -92,6 +94,7 @@ class MeOut(BaseModel):
             product_name=product_name,
             base_language=cast(BaseLanguage, user.base_language),
             ui_language=cast(BaseLanguage, user.ui_language or user.base_language),
+            target_language=user.target_language,
             level=user.level,
             exam=user.exam,
             exam_date=user.exam_date,
@@ -105,11 +108,23 @@ class MeUpdate(BaseModel):
     name: Name | None = None
     base_language: BaseLanguage | None = None
     ui_language: BaseLanguage | None = None
+    # Another language brings back its own level and goal.
+    target_language: str | None = None
     level: str | None = None
     # Sent as null: no exam is planned. Its date goes with it.
     exam: str | None = None
     # The first day of a session. Sent as null: not decided yet.
     exam_date: date | None = None
+
+
+class LanguageOut(BaseModel):
+    """A language to learn, in both languages of explanations: it is shown before signing in."""
+
+    code: str
+    name: str
+    title: dict[str, str]
+    hello: str
+    about: dict[str, str]
 
 
 class ExerciseOut(BaseModel):
@@ -168,13 +183,18 @@ class TopicOut(BaseModel):
     due: int
 
 
+class StageOut(BaseModel):
+    title: str
+    # Codes of parts, in the recommended order.
+    parts: list[str]
+
+
 class LevelOut(BaseModel):
     code: str
     title: str
     about: str
     start: str
-    # Codes of parts, in the recommended order.
-    parts: list[str]
+    stages: list[StageOut]
     has_page: bool
 
 
@@ -374,6 +394,8 @@ class StoryStepIn(BaseModel):
 class DayOut(BaseModel):
     date: dt.date
     answers: int
+    # Phrases to repeat on this day. What is late belongs to today.
+    due: int
 
 
 class FoundKeyOut(BaseModel):
@@ -384,6 +406,7 @@ class FoundKeyOut(BaseModel):
     answer: str
     rule: str
     limit: str
+    exceptions: list[KeyPair]
     opens: list[KeyPair]
 
     @classmethod
@@ -394,6 +417,7 @@ class FoundKeyOut(BaseModel):
             answer=key.guess.answer,
             rule=key.rule,
             limit=key.limit,
+            exceptions=key.exceptions,
             opens=key.opens,
         )
 

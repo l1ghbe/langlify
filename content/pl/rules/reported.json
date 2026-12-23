@@ -1,0 +1,151 @@
+{
+  "skill": "pl.sentence.reported",
+  "name": "mowa zależna",
+  "title": {
+    "ru": "Он сказал, что…",
+    "en": "He said that…"
+  },
+  "idea": {
+    "text": {
+      "ru": "Чужие слова передают почти как по-русски: że это «что», czy это «ли», żeby это «чтобы».",
+      "en": "Polish keeps the tense that the person used. “I am ill” stays “is”: he said that he is ill."
+    },
+    "example": {
+      "text": "Powiedział, [że] jest chory.",
+      "translation": {
+        "ru": "Он сказал, что болен.",
+        "en": "He said that he was ill."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Передать новость: że.",
+        "en": "To pass on news: że."
+      },
+      "example": {
+        "text": "Mama mówi, [że] obiad jest gotowy.",
+        "translation": {
+          "ru": "Мама говорит, что обед готов.",
+          "en": "Mum says that dinner is ready."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Передать вопрос без слова «где» или «когда»: czy.",
+        "en": "To pass on a yes or no question: czy."
+      },
+      "example": {
+        "text": "Zapytał, [czy] mam czas.",
+        "translation": {
+          "ru": "Он спросил, есть ли у меня время.",
+          "en": "He asked if I had time."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Передать просьбу: żeby и прошедшая форма.",
+        "en": "To pass on a request: żeby and a past form."
+      },
+      "example": {
+        "text": "Poprosiła, [żebym] zadzwonił.",
+        "translation": {
+          "ru": "Она попросила, чтобы я позвонил.",
+          "en": "She asked me to call. (A man says this.)"
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что поставить",
+        "en": "Which one to use"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сказал, что",
+            "en": "said that"
+          },
+          "form": "powiedział, [że]"
+        },
+        {
+          "who": {
+            "ru": "спросил, есть ли",
+            "en": "asked if"
+          },
+          "form": "zapytał, [czy]"
+        },
+        {
+          "who": {
+            "ru": "спросил, где",
+            "en": "asked where"
+          },
+          "form": "zapytał, [gdzie]",
+          "note": {
+            "ru": "Вопросное слово остаётся.",
+            "en": "The question word stays."
+          }
+        },
+        {
+          "who": {
+            "ru": "попросил, чтобы я",
+            "en": "asked me to"
+          },
+          "form": "poprosił, [żebym]"
+        },
+        {
+          "who": {
+            "ru": "попросил, чтобы ты",
+            "en": "asked you to"
+          },
+          "form": "poprosił, [żebyś]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Время не меняй: «приду» так и остаётся будущим.",
+        "en": "Do not move the tense back: “will” stays future."
+      },
+      "example": {
+        "text": "Obiecała, że [przyjdzie].",
+        "translation": {
+          "ru": "Она обещала, что придёт.",
+          "en": "She promised that she would come."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Ли» не ставят внутрь, czy всегда первое.",
+        "en": "Czy always comes first, right after the comma."
+      },
+      "example": {
+        "text": "Nie wiem, [czy] on tu mieszka.",
+        "translation": {
+          "ru": "Я не знаю, живёт ли он здесь.",
+          "en": "I do not know if he lives here."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/syntax/reported-speech",
+    "https://elon.io/grammar/polish/conjunctions/subordinating-ze",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

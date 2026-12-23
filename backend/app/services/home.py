@@ -27,9 +27,8 @@ class PartProgress:
 
 @dataclass(frozen=True, slots=True)
 class Home:
-    # The same parts twice: grouped by section and topic, and in the order of the roadmap.
     sections: list[tuple[Section, list[tuple[Topic, list[PartProgress]]]]]
-    levels: list[tuple[Level, list[PartProgress]]]
+    levels: list[Level]
     exams: list[Exam]
     due: int
     # Where to go when nothing is due: the part left in the middle, or the next one in the roadmap.
@@ -75,10 +74,8 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
     last_attempts = {skill.code: last for skill, _, _, _, _, last in rows if last is not None}
 
     by_topic: defaultdict[str, list[PartProgress]] = defaultdict(list)
-    by_level: defaultdict[str, list[PartProgress]] = defaultdict(list)
     for part in roadmap:
         by_topic[part.topic.code].append(part)
-        by_level[part.skill.level].append(part)
 
     by_section: defaultdict[str, list[tuple[Topic, list[PartProgress]]]] = defaultdict(list)
     for parts in sorted(by_topic.values(), key=lambda parts: parts[0].topic.position):
@@ -104,7 +101,7 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
     left_last = max(started, key=lambda part: last_attempts[part.skill.code], default=None)
     return Home(
         sections=[(section, by_section[section.code]) for section in sections],
-        levels=[(level, by_level[level.code]) for level in levels],
+        levels=list(levels),
         exams=list(exams),
         due=sum(part.due for part in roadmap),
         next_part=left_last or next(iter(ahead), None),
@@ -123,16 +120,35 @@ def is_level(session: Session, user: User, code: str) -> bool:
     return session.get(Level, (user.target_language, code)) is not None
 
 
-def count_answers(
+def read_days(
     session: Session, user: User, now: datetime, offset: timedelta
-) -> list[tuple[date, int]]:
-    """The last seven days of the user's own calendar, today last. Empty days are there too."""
+) -> list[tuple[date, int, int]]:
+    """Yesterday, today and five days ahead in the user's own calendar: answers and what is due."""
     today = (now - offset).date()
-    first = today - timedelta(days=6)
-    day = func.date(func.timezone("UTC", Attempt.created_at) - offset)
-    rows = session.execute(
-        select(day, func.count()).where(Attempt.user_id == user.id, day >= first).group_by(day)
-    ).all()
-    counts: dict[date, int] = {item: answers for item, answers in rows}
-    days = [first + timedelta(days=number) for number in range(7)]
-    return [(item, counts.get(item, 0)) for item in days]
+    days = [today + timedelta(days=number) for number in range(-1, 6)]
+    answered = func.date(func.timezone("UTC", Attempt.created_at) - offset)
+    answers: dict[date, int] = dict(
+        session.execute(
+            select(answered, func.count())
+            .where(Attempt.user_id == user.id, answered >= days[0])
+            .group_by(answered)
+        ).all()
+    )
+    # What is late is waiting today.
+    returns = func.greatest(func.date(func.timezone("UTC", ReviewCard.due_at) - offset), today)
+    due: dict[date, int] = dict(
+        session.execute(
+            select(returns, func.count())
+            .join(Exercise, Exercise.id == ReviewCard.exercise_id)
+            .join(Skill, Skill.code == Exercise.skill_code)
+            .where(
+                ReviewCard.user_id == user.id,
+                ReviewCard.learned_at.is_(None),
+                Exercise.is_active,
+                Skill.language == user.target_language,
+                returns <= days[-1],
+            )
+            .group_by(returns)
+        ).all()
+    )
+    return [(day, answers.get(day, 0), due.get(day, 0)) for day in days]

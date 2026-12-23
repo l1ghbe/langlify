@@ -1,8 +1,9 @@
 import { keepPreviousData, useQuery, useQueryClient } from "@tanstack/react-query";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { HOME, Link } from "../router";
+import { warmUpVoices } from "../speech";
 import { useTargetLanguage } from "../targetLanguage";
 import { BackLink } from "./BackLink";
 import { EndingExercise } from "./EndingExercise";
@@ -13,11 +14,11 @@ import { SentenceExercise } from "./SentenceExercise";
 import { Skeleton } from "./Skeleton";
 import { TopicButton } from "./TopicButton";
 
-/** Mistakes that are due come first, then the phrases not seen yet. */
+/** Mistakes that are due come first, then the phrases not seen yet, and today's mistakes at the end. */
 export function buildQueue(exercises: Exercise[]): string[] {
   const idsIn = (state: Exercise["state"]) =>
     exercises.filter((exercise) => exercise.state === state).map((exercise) => exercise.id);
-  return [...idsIn("due"), ...idsIn("new")];
+  return [...idsIn("due"), ...idsIn("new"), ...idsIn("again")];
 }
 
 /** "Piję kaw", "ę", "." and the solution "Piję kawę." make "Piję kaw[ę]." */
@@ -40,6 +41,7 @@ export function Practice({ skillCode, back, following }: Props) {
   const { t, plural, language } = useI18n();
   const targetLanguage = useTargetLanguage();
   const queryClient = useQueryClient();
+  useEffect(warmUpVoices, []);
   const practice = useQuery({
     queryKey: ["practice", skillCode, language],
     queryFn: async () =>
@@ -102,7 +104,11 @@ export function Practice({ skillCode, back, following }: Props) {
   if (!current) {
     // A phrase with a mistake is in the queue more than once.
     const total = new Set(queue).size;
-    const mistakes = new Set(queue.filter((id, place) => queue.indexOf(id) !== place)).size;
+    // Some mistakes were made before a reload.
+    const mistakes = new Set([
+      ...queue.filter((id, place) => queue.indexOf(id) !== place),
+      ...atStart.filter(({ id, state }) => state === "again" && queue.includes(id)).map(({ id }) => id),
+    ]).size;
     return (
       <>
         <Finish
@@ -163,7 +169,7 @@ export function Practice({ skillCode, back, following }: Props) {
     <>
       {back && (
         <div className="practice-head">
-          <BackLink href={back.href} title={back.title} />
+          <BackLink href={back.href} title={skillCode ? t(current.page) : back.title} />
           <progress
             className="story-progress"
             aria-label={plural("left", queue.length - index)}

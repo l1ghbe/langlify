@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { App } from "./App";
@@ -30,7 +30,7 @@ const level = (code: string, parts: string[]) => ({
   title: `Уровень ${code}`,
   about: "Сможешь",
   start: `Начать с ${code}`,
-  parts,
+  stages: [{ title: `Этап ${code}`, parts }],
   has_page: false,
 });
 
@@ -71,6 +71,7 @@ const me = {
   product_name: "Langlify",
   base_language: "ru" as const,
   ui_language: "ru" as const,
+  target_language: "pl" as string | null,
   level: "A1",
   exam: null as string | null,
   exam_date: null as string | null,
@@ -83,8 +84,16 @@ beforeEach(() => {
   window.history.replaceState(null, "", "/");
   window.scrollTo = vi.fn();
   vi.spyOn(api, "me").mockResolvedValue(me);
+  vi.spyOn(api, "languages").mockResolvedValue([
+    { code: "pl", name: "polski", title: { ru: "Польский", en: "Polish" }, hello: "Cześć!", about: { ru: "От букв", en: "From letters" } },
+    { code: "de", name: "Deutsch", title: { ru: "Немецкий", en: "German" }, hello: "Hallo!", about: { ru: "Начало", en: "The start" } },
+  ]);
   vi.spyOn(api, "home").mockResolvedValue(home);
-  vi.spyOn(api, "activity").mockResolvedValue([{ date: "2026-12-22", answers: 3 }]);
+  vi.spyOn(api, "activity").mockResolvedValue([
+    { date: "2026-12-21", answers: 0, due: 0 },
+    { date: "2026-12-22", answers: 3, due: 0 },
+    { date: "2026-12-23", answers: 0, due: 2 },
+  ]);
   vi.spyOn(api, "due").mockResolvedValue([]);
   vi.spyOn(api, "rule").mockImplementation(async (code) => ({
     kind: "words",
@@ -329,9 +338,85 @@ test("the date is one of the official ones that are still ahead", async () => {
   expect(setGoal.mock.calls[1]?.[0]).toEqual({ ...goal, exam_date: null });
 });
 
-test("the week is shown without judging, and practice leads on to the next topic", async () => {
+test("a new user chooses a language, and another one can be chosen later", async () => {
+  vi.spyOn(api, "me").mockResolvedValue({ ...me, target_language: null, level: null });
+  const learn = vi.spyOn(api, "learn").mockResolvedValue({ ...me, level: null });
   renderApp();
-  expect(await screen.findByText("3 ответа за семь дней")).toBeTruthy();
+  await userEvent.click(await screen.findByRole("button", { name: /Польский/ }));
+  expect(learn.mock.calls[0]?.[0]).toBe("pl");
+  expect(await screen.findByRole("heading", { name: "С чего начнём?" })).toBeTruthy();
+
+  await userEvent.click(screen.getByRole("button", { name: "Аккаунт: Аня" }));
+  await userEvent.click(screen.getByRole("link", { name: /Учу:.*Польский/ }));
+  expect(window.location.pathname).toBe("/learn");
+  learn.mockResolvedValue({ ...me, target_language: "de", level: null });
+  await userEvent.click(await screen.findByRole("button", { name: /Немецкий/ }));
+  await waitFor(() => expect(window.location.pathname).toBe("/"));
+  // The sections of the other language are asked for again.
+  expect(vi.mocked(api.home).mock.calls.length).toBeGreaterThan(1);
+});
+
+test("a stage opens in the place of another one, and the next step is marked", async () => {
+  vi.spyOn(api, "home").mockResolvedValue({
+    ...home,
+    next_topic: { code: "pl.case.accusative", name: "biernik", is_started: true },
+    levels: [
+      {
+        ...level("A1", []),
+        stages: [
+          { title: "Кофе", parts: ["pl.case.accusative"] },
+          { title: "Чай", parts: ["pl.case.genitive"] },
+        ],
+      },
+    ],
+  });
+  renderApp();
+  const first = await screen.findByRole("button", { name: /Кофе/ });
+  expect(first.getAttribute("aria-expanded")).toBe("true");
+  expect(screen.getByRole("link", { name: /biernik.*Дальше/ })).toBeTruthy();
+  await userEvent.click(screen.getByRole("button", { name: /Чай/ }));
+  expect(first.getAttribute("aria-expanded")).toBe("false");
+  expect(screen.queryByRole("link", { name: /biernik.*Дальше/ })).toBeNull();
+});
+
+test("a phone has four links, and all sections are behind one of them", async () => {
+  vi.stubGlobal("matchMedia", (query: string) => ({
+    matches: query.includes("max-width"),
+    addEventListener: () => {},
+    removeEventListener: () => {},
+  }));
+  renderApp();
+  await userEvent.click(await screen.findByRole("link", { name: "Темы" }));
+  expect(screen.getAllByRole("navigation")).toHaveLength(1);
+  await userEvent.click(screen.getByRole("link", { name: /Падежи/ }));
+  expect(window.location.pathname).toBe("/pl/cases");
+  expect(screen.getByRole("link", { name: "Темы" }).getAttribute("aria-current")).toBe("page");
+  expect(screen.getByRole("link", { name: "← Темы" })).toBeTruthy();
+  vi.unstubAllGlobals();
+});
+
+test("a long section opens on the level of the user", async () => {
+  const many = Array.from({ length: 13 }, (_, number) =>
+    topic(`pl.words.w${number}`, `słowo${number}`, [
+      part(`pl.words.w${number}`, number < 5 ? "A1" : "A2"),
+    ]),
+  );
+  vi.spyOn(api, "home").mockResolvedValue({
+    ...home,
+    sections: [{ ...home.sections[0]!, topics: [...home.sections[0]!.topics, ...many] }],
+  });
+  window.history.replaceState(null, "", "/pl/cases");
+  renderApp();
+  expect(await screen.findByRole("link", { name: /słowo4/ })).toBeTruthy();
+  expect(screen.queryByRole("link", { name: /słowo5/ })).toBeNull();
+  await userEvent.click(screen.getByRole("button", { name: "A2" }));
+  expect(screen.getByRole("link", { name: /słowo5/ })).toBeTruthy();
+  expect(screen.queryByRole("link", { name: /słowo4/ })).toBeNull();
+});
+
+test("the week tells what comes back, and practice leads on to the next topic", async () => {
+  renderApp();
+  expect(await screen.findByText("Завтра: 2 фразы")).toBeTruthy();
   await userEvent.click(screen.getByRole("link", { name: /biernik.*4 из 10/ }));
   expect((await screen.findByRole("link", { name: "← Падежи" })).getAttribute("href")).toBe(
     "/pl/cases",
@@ -363,6 +448,7 @@ test("a key is guessed from three pairs, and the rule comes after the guess", as
     answer,
     rule: "Почему",
     limit: "Где не работает",
+    exceptions: [{ word: "b[łą]d", meaning: "ошибка" }],
     opens: [{ word: "d[ą]b", meaning: "д[у]б" }],
   });
   const key = (code: string) => ({

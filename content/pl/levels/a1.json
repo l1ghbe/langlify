@@ -24,7 +24,7 @@
           },
           "example": "Jestem z Ukrainy. Pracuję w biurze.",
           "topics": [
-            "pl.words.first",
+            "pl.words.about",
             "pl.case.instrumental",
             "pl.case.genitive"
           ]
@@ -38,7 +38,7 @@
           "topics": [
             "pl.words.family",
             "pl.words.home",
-            "pl.number.time"
+            "pl.words.day"
           ]
         },
         {
@@ -48,9 +48,9 @@
           },
           "example": "Poproszę herbatę. Ile to kosztuje?",
           "topics": [
+            "pl.words.shopping",
             "pl.words.food",
-            "pl.words.drinks",
-            "pl.case.accusative"
+            "pl.words.drinks"
           ]
         },
         {
@@ -59,7 +59,9 @@
             "en": "ask to repeat or to speak slowly"
           },
           "example": "Proszę mówić wolniej.",
-          "topics": []
+          "topics": [
+            "pl.words.ask"
+          ]
         },
         {
           "text": {
@@ -67,7 +69,9 @@
             "en": "write a message or a wish, fill in a form"
           },
           "example": "Wszystkiego najlepszego!",
-          "topics": []
+          "topics": [
+            "pl.words.messages"
+          ]
         }
       ]
     },
@@ -93,6 +97,7 @@
           "example": "W poniedziałek zamknięte.",
           "topics": [
             "pl.words.signs",
+            "pl.words.week",
             "pl.number.time"
           ]
         }
@@ -217,7 +222,11 @@
             "en": "days, months, weather"
           },
           "example": "W środę pada deszcz.",
-          "topics": []
+          "topics": [
+            "pl.words.week",
+            "pl.words.months",
+            "pl.words.weather"
+          ]
         },
         {
           "text": {
@@ -225,7 +234,9 @@
             "en": "looks and character"
           },
           "example": "Jest wysoki i miły.",
-          "topics": []
+          "topics": [
+            "pl.words.looks"
+          ]
         },
         {
           "text": {
@@ -233,7 +244,9 @@
             "en": "free time and sport"
           },
           "example": "W sobotę gram w tenisa.",
-          "topics": []
+          "topics": [
+            "pl.words.leisure"
+          ]
         },
         {
           "text": {
@@ -241,7 +254,10 @@
             "en": "town, services, holidays"
           },
           "example": "Szukam fryzjera.",
-          "topics": []
+          "topics": [
+            "pl.words.town",
+            "pl.words.holidays"
+          ]
         }
       ]
     }
@@ -334,7 +350,8 @@
               "why": {
                 "ru": "«W sobotę gram w tenisa». Отдыхает она в воскресенье, w niedzielę.",
                 "en": "“W sobotę gram w tenisa.” She rests on Sunday, w niedzielę."
-              }
+              },
+              "topic": "pl.words.leisure"
             }
           ]
         },
@@ -469,7 +486,8 @@
               "why": {
                 "ru": "«W piątek mam urodziny». Urodziny – день рождения, а не «уродина».",
                 "en": "“W piątek mam urodziny.” Urodziny is a birthday."
-              }
+              },
+              "topic": "pl.words.messages"
             },
             {
               "id": "2",
@@ -540,7 +558,8 @@
               "why": {
                 "ru": "«W poniedziałek zamknięte». Poniedziałek – понедельник.",
                 "en": "“W poniedziałek zamknięte.” Poniedziałek is Monday."
-              }
+              },
+              "topic": "pl.words.week"
             },
             {
               "id": "2",
@@ -832,7 +851,8 @@
               "why": {
                 "ru": "Дни как в русском: czwartek – четвёртый день, piątek – пятый.",
                 "en": "Count the days: czwartek is the fourth, piątek the fifth."
-              }
+              },
+              "topic": "pl.words.week"
             },
             {
               "id": "3",
@@ -846,7 +866,8 @@
               "why": {
                 "ru": "śnieg – снег. pada говорят и про дождь: pada deszcz.",
                 "en": "śnieg is snow. Say pada for rain too: pada deszcz."
-              }
+              },
+              "topic": "pl.words.weather"
             },
             {
               "id": "4",
@@ -948,7 +969,8 @@
               "why": {
                 "ru": "powtórzyć – повторить. Proszę bardzo – это «пожалуйста» в ответ на спасибо.",
                 "en": "powtórzyć is “repeat”. Proszę bardzo is “you are welcome”."
-              }
+              },
+              "topic": "pl.words.ask"
             },
             {
               "id": "3",
@@ -967,7 +989,7 @@
                 "ru": "dworzec – вокзал. Похоже на «дворец», но это поезда.",
                 "en": "dworzec is a railway or bus station."
               },
-              "topic": "pl.words.travel"
+              "topic": "pl.words.town"
             },
             {
               "id": "4",
@@ -986,7 +1008,7 @@
                 "ru": "skąd – откуда, поэтому в ответе z: из Украины.",
                 "en": "skąd is “where from”, so the answer has z, “from”."
               },
-              "topic": "pl.case.genitive"
+              "topic": "pl.words.about"
             },
             {
               "id": "5",
@@ -1004,7 +1026,8 @@
               "why": {
                 "ru": "Вместо «вы» по-польски говорят pan или pani и глагол как для «он».",
                 "en": "Polish has no polite “you”. Say pan or pani, as in “can the gentleman help me?”."
-              }
+              },
+              "topic": "pl.words.ask"
             },
             {
               "id": "6",
@@ -1022,7 +1045,8 @@
               "why": {
                 "ru": "Дословно «всего наилучшего». Smacznego – приятного аппетита.",
                 "en": "Word for word “all the best”. Smacznego is “enjoy your meal”."
-              }
+              },
+              "topic": "pl.words.messages"
             }
           ]
         }

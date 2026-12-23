@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.week",
+  "sources": [
+    "https://en.wiktionary.org/wiki/poniedziałek",
+    "https://en.wiktionary.org/wiki/wtorek",
+    "https://en.wiktionary.org/wiki/środa",
+    "https://en.wiktionary.org/wiki/czwartek",
+    "https://en.wiktionary.org/wiki/piątek",
+    "https://en.wiktionary.org/wiki/sobota",
+    "https://en.wiktionary.org/wiki/niedziela",
+    "https://en.wiktionary.org/wiki/tydzień",
+    "https://en.wiktionary.org/wiki/weekend",
+    "https://en.wiktionary.org/wiki/dzień",
+    "https://en.wiktionary.org/wiki/ranek",
+    "https://en.wiktionary.org/wiki/wieczór"
+  ],
+  "exercises": [
+    {
+      "id": "pl-wek-001",
+      "kind": "word",
+      "before": "W ",
+      "after": " odpoczywamy.",
+      "options": [
+        "sobotę",
+        "środę",
+        "niedzielę"
+      ],
+      "accepted": [
+        "niedzielę"
+      ],
+      "translation": {
+        "ru": "В воскресенье мы отдыхаем.",
+        "en": "We rest on Sunday."
+      },
+      "reason": {
+        "ru": "Ловушка: niedziela это воскресенье, а неделя это tydzień.",
+        "en": "Niedziela is Sunday, tydzień is a week."
+      },
+      "mistakes": {
+        "sobotę": {
+          "ru": "Sobotę от слова sobota: суббота.",
+          "en": "Sobotę comes from sobota: Saturday."
+        },
+        "środę": {
+          "ru": "Środę от слова środa: среда.",
+          "en": "Środę comes from środa: Wednesday."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-002",
+      "kind": "word",
+      "before": "",
+      "after": " ma siedem dni.",
+      "options": [
+        "Weekend",
+        "Tydzień",
+        "Wieczór"
+      ],
+      "accepted": [
+        "Tydzień"
+      ],
+      "translation": {
+        "ru": "В неделе семь дней.",
+        "en": "A week has seven days."
+      },
+      "reason": {
+        "ru": "Неделя это tydzień.",
+        "en": "A week is tydzień."
+      },
+      "mistakes": {
+        "Weekend": {
+          "ru": "Weekend это выходные.",
+          "en": "Weekend means: weekend."
+        },
+        "Wieczór": {
+          "ru": "Wieczór это вечер.",
+          "en": "Wieczór means: evening."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-003",
+      "kind": "word",
+      "before": "Po środzie jest ",
+      "after": ".",
+      "options": [
+        "czwartek",
+        "wtorek",
+        "piątek"
+      ],
+      "accepted": [
+        "czwartek"
+      ],
+      "translation": {
+        "ru": "После среды идёт четверг.",
+        "en": "Thursday comes after Wednesday."
+      },
+      "reason": {
+        "ru": "Czwartek четвёртый день.",
+        "en": "Czwartek is day number four."
+      },
+      "mistakes": {
+        "wtorek": {
+          "ru": "Wtorek это вторник.",
+          "en": "Wtorek means: Tuesday."
+        },
+        "piątek": {
+          "ru": "Piątek это пятница.",
+          "en": "Piątek means: Friday."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-004",
+      "kind": "word",
+      "before": "We ",
+      "after": " nie mam czasu.",
+      "options": [
+        "czwartek",
+        "poniedziałek",
+        "wtorek"
+      ],
+      "accepted": [
+        "wtorek"
+      ],
+      "translation": {
+        "ru": "Во вторник у меня нет времени.",
+        "en": "I have no time on Tuesday."
+      },
+      "reason": {
+        "ru": "Wtorek это вторник. We вместо w, потому что w wtorek трудно произнести.",
+        "en": "Wtorek is Tuesday. It is we and not w, because “w wtorek” is hard to say."
+      },
+      "mistakes": {
+        "czwartek": {
+          "ru": "Czwartek это четверг.",
+          "en": "Czwartek means: Thursday."
+        },
+        "poniedziałek": {
+          "ru": "Poniedziałek это понедельник.",
+          "en": "Poniedziałek means: Monday."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-005",
+      "kind": "word",
+      "before": "W ",
+      "after": " idę na koncert.",
+      "options": [
+        "poniedziałek",
+        "piątek",
+        "czwartek"
+      ],
+      "accepted": [
+        "piątek"
+      ],
+      "translation": {
+        "ru": "В пятницу я иду на концерт.",
+        "en": "On Friday I am going to a concert."
+      },
+      "reason": {
+        "ru": "Piątek пятый день.",
+        "en": "Piątek is day number five."
+      },
+      "mistakes": {
+        "poniedziałek": {
+          "ru": "Poniedziałek это понедельник.",
+          "en": "Poniedziałek means: Monday."
+        },
+        "czwartek": {
+          "ru": "Czwartek это четверг.",
+          "en": "Czwartek means: Thursday."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-006",
+      "kind": "word",
+      "before": "",
+      "after": " to środek tygodnia.",
+      "options": [
+        "Środa",
+        "Sobota",
+        "Niedziela"
+      ],
+      "accepted": [
+        "Środa"
+      ],
+      "translation": {
+        "ru": "Среда это середина недели.",
+        "en": "Wednesday is the middle of the week."
+      },
+      "reason": {
+        "ru": "Środa и środek, как «среда» и «середина».",
+        "en": "Środa is related to środek, the middle."
+      },
+      "mistakes": {
+        "Sobota": {
+          "ru": "Sobota это суббота.",
+          "en": "Sobota means: Saturday."
+        },
+        "Niedziela": {
+          "ru": "Niedziela это воскресенье.",
+          "en": "Niedziela means: Sunday."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-007",
+      "kind": "word",
+      "before": "Tydzień zaczyna się w ",
+      "after": ".",
+      "options": [
+        "wtorek",
+        "piątek",
+        "poniedziałek"
+      ],
+      "accepted": [
+        "poniedziałek"
+      ],
+      "translation": {
+        "ru": "Неделя начинается в понедельник.",
+        "en": "The week starts on Monday."
+      },
+      "reason": {
+        "ru": "Poniedziałek идёт после niedziela.",
+        "en": "Poniedziałek is the day after niedziela."
+      },
+      "mistakes": {
+        "wtorek": {
+          "ru": "Wtorek это вторник.",
+          "en": "Wtorek means: Tuesday."
+        },
+        "piątek": {
+          "ru": "Piątek это пятница.",
+          "en": "Piątek means: Friday."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-008",
+      "kind": "word",
+      "before": "W ",
+      "after": " gram w piłkę.",
+      "options": [
+        "środę",
+        "sobotę",
+        "niedzielę"
+      ],
+      "accepted": [
+        "sobotę"
+      ],
+      "translation": {
+        "ru": "В субботу я играю в футбол.",
+        "en": "On Saturday I play football."
+      },
+      "reason": {
+        "ru": "Sobota это «суббота».",
+        "en": "Sobota is related to “Sabbath”."
+      },
+      "mistakes": {
+        "środę": {
+          "ru": "Środę от слова środa: среда.",
+          "en": "Środę comes from środa: Wednesday."
+        },
+        "niedzielę": {
+          "ru": "Niedzielę от слова niedziela: воскресенье.",
+          "en": "Niedzielę comes from niedziela: Sunday."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-009",
+      "kind": "word",
+      "before": "Miłego ",
+      "after": "!",
+      "options": [
+        "wieczoru",
+        "dnia",
+        "weekendu"
+      ],
+      "accepted": [
+        "wieczoru"
+      ],
+      "translation": {
+        "ru": "Приятного вечера!",
+        "en": "Have a nice evening!"
+      },
+      "reason": {
+        "ru": "Wieczór это «вечер».",
+        "en": "Wieczór is evening."
+      },
+      "mistakes": {
+        "dnia": {
+          "ru": "Dnia от слова dzień: день.",
+          "en": "Dnia comes from dzień: day."
+        },
+        "weekendu": {
+          "ru": "Weekendu от слова weekend: выходные.",
+          "en": "Weekendu comes from weekend: weekend."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-010",
+      "kind": "word",
+      "before": "Jaki dzisiaj jest ",
+      "after": "?",
+      "options": [
+        "tydzień",
+        "wieczór",
+        "dzień"
+      ],
+      "accepted": [
+        "dzień"
+      ],
+      "translation": {
+        "ru": "Какой сегодня день?",
+        "en": "What day is it today?"
+      },
+      "reason": {
+        "ru": "Dzień слышно и в dzień dobry.",
+        "en": "You know dzień from dzień dobry."
+      },
+      "mistakes": {
+        "tydzień": {
+          "ru": "Tydzień это неделя.",
+          "en": "Tydzień means: week."
+        },
+        "wieczór": {
+          "ru": "Wieczór это вечер.",
+          "en": "Wieczór means: evening."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

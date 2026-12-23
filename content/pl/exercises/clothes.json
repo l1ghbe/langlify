@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.clothes",
+  "sources": [
+    "https://en.wiktionary.org/wiki/kurtka",
+    "https://en.wiktionary.org/wiki/płaszcz",
+    "https://en.wiktionary.org/wiki/sweter",
+    "https://en.wiktionary.org/wiki/koszula",
+    "https://en.wiktionary.org/wiki/spodnie",
+    "https://en.wiktionary.org/wiki/sukienka",
+    "https://en.wiktionary.org/wiki/spódnica",
+    "https://en.wiktionary.org/wiki/buty",
+    "https://en.wiktionary.org/wiki/czapka",
+    "https://en.wiktionary.org/wiki/szalik",
+    "https://en.wiktionary.org/wiki/rozmiar",
+    "https://en.wiktionary.org/wiki/przymierzalnia"
+  ],
+  "exercises": [
+    {
+      "id": "pl-clo-001",
+      "kind": "word",
+      "before": "Jest zimno, załóż ",
+      "after": ".",
+      "options": [
+        "sukienkę",
+        "koszulę",
+        "kurtkę"
+      ],
+      "accepted": [
+        "kurtkę"
+      ],
+      "translation": {
+        "ru": "Холодно, надень куртку.",
+        "en": "It is cold, put on a jacket."
+      },
+      "reason": {
+        "ru": "Kurtka это куртка.",
+        "en": "Kurtka is a jacket."
+      },
+      "mistakes": {
+        "sukienkę": {
+          "ru": "Sukienkę от слова sukienka: платье.",
+          "en": "Sukienkę comes from sukienka: dress."
+        },
+        "koszulę": {
+          "ru": "Koszulę от слова koszula: рубашка.",
+          "en": "Koszulę comes from koszula: shirt."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-002",
+      "kind": "word",
+      "before": "Czy jest mniejszy ",
+      "after": "?",
+      "options": [
+        "szalik",
+        "rozmiar",
+        "sweter"
+      ],
+      "accepted": [
+        "rozmiar"
+      ],
+      "translation": {
+        "ru": "Есть размер поменьше?",
+        "en": "Is there a smaller size?"
+      },
+      "reason": {
+        "ru": "Rozmiar это размер, в магазине его спрашивают так.",
+        "en": "Rozmiar is the word to use in a shop."
+      },
+      "mistakes": {
+        "szalik": {
+          "ru": "Szalik это шарф.",
+          "en": "Szalik means: scarf."
+        },
+        "sweter": {
+          "ru": "Sweter это свитер.",
+          "en": "Sweter means: sweater."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-003",
+      "kind": "word",
+      "before": "Moje ",
+      "after": " są mokre.",
+      "options": [
+        "buty",
+        "spodnie",
+        "rękawiczki"
+      ],
+      "accepted": [
+        "buty"
+      ],
+      "translation": {
+        "ru": "Мои ботинки мокрые.",
+        "en": "My shoes are wet."
+      },
+      "reason": {
+        "ru": "Buty это любая обувь.",
+        "en": "Buty: think of “boots”, but it means any shoes."
+      },
+      "mistakes": {
+        "spodnie": {
+          "ru": "Spodnie это брюки.",
+          "en": "Spodnie means: trousers."
+        },
+        "rękawiczki": {
+          "ru": "Rękawiczki это перчатки.",
+          "en": "Rękawiczki means: gloves."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-004",
+      "kind": "word",
+      "before": "Ta ",
+      "after": " jest bardzo długa.",
+      "options": [
+        "spódnica",
+        "czapka",
+        "sukienka"
+      ],
+      "accepted": [
+        "sukienka"
+      ],
+      "translation": {
+        "ru": "Это платье очень длинное.",
+        "en": "This dress is very long."
+      },
+      "reason": {
+        "ru": "Sukienka платье, spódnica юбка.",
+        "en": "Sukienka is a dress, spódnica is a skirt."
+      },
+      "mistakes": {
+        "spódnica": {
+          "ru": "Spódnica это юбка.",
+          "en": "Spódnica means: skirt."
+        },
+        "czapka": {
+          "ru": "Czapka это шапка.",
+          "en": "Czapka means: hat, cap."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-005",
+      "kind": "word",
+      "before": "On nosi białą ",
+      "after": ".",
+      "options": [
+        "czapkę",
+        "koszulę",
+        "kurtkę"
+      ],
+      "accepted": [
+        "koszulę"
+      ],
+      "translation": {
+        "ru": "Он носит белую рубашку.",
+        "en": "He wears a white shirt."
+      },
+      "reason": {
+        "ru": "Koszula это рубашка.",
+        "en": "Koszula is a shirt."
+      },
+      "mistakes": {
+        "czapkę": {
+          "ru": "Czapkę от слова czapka: шапка.",
+          "en": "Czapkę comes from czapka: hat, cap."
+        },
+        "kurtkę": {
+          "ru": "Kurtkę от слова kurtka: куртка.",
+          "en": "Kurtkę comes from kurtka: jacket."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-006",
+      "kind": "word",
+      "before": "Szukam czarnych ",
+      "after": ".",
+      "options": [
+        "spodni",
+        "butów",
+        "skarpet"
+      ],
+      "accepted": [
+        "spodni"
+      ],
+      "translation": {
+        "ru": "Я ищу чёрные брюки.",
+        "en": "I am looking for black trousers."
+      },
+      "reason": {
+        "ru": "Spodnie носят снизу: spód это низ.",
+        "en": "Spodnie are worn below: spód is the bottom."
+      },
+      "mistakes": {
+        "butów": {
+          "ru": "Butów от слова buty: обувь, ботинки.",
+          "en": "Butów comes from buty: shoes."
+        },
+        "skarpet": {
+          "ru": "Skarpet это носки.",
+          "en": "Skarpet means: socks."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-007",
+      "kind": "word",
+      "before": "Gdzie jest ",
+      "after": "?",
+      "options": [
+        "pralnia",
+        "kurtka",
+        "przymierzalnia"
+      ],
+      "accepted": [
+        "przymierzalnia"
+      ],
+      "translation": {
+        "ru": "Где можно это примерить? Где примерочная?",
+        "en": "Where is the fitting room?"
+      },
+      "reason": {
+        "ru": "В przymierzalnia примеряют: mierzyć.",
+        "en": "You try things on, mierzyć, in a przymierzalnia."
+      },
+      "mistakes": {
+        "pralnia": {
+          "ru": "Pralnia это прачечная.",
+          "en": "Pralnia means: a laundry."
+        },
+        "kurtka": {
+          "ru": "Kurtka это куртка.",
+          "en": "Kurtka means: jacket."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-008",
+      "kind": "word",
+      "before": "Załóż na głowę ",
+      "after": ".",
+      "options": [
+        "spódnicę",
+        "czapkę",
+        "sukienkę"
+      ],
+      "accepted": [
+        "czapkę"
+      ],
+      "translation": {
+        "ru": "Надень шапку на голову.",
+        "en": "Put a hat on your head."
+      },
+      "reason": {
+        "ru": "Czapka это шапка: cz на месте «ш».",
+        "en": "Czapka is a hat: think of “cap”."
+      },
+      "mistakes": {
+        "spódnicę": {
+          "ru": "Spódnicę от слова spódnica: юбка.",
+          "en": "Spódnicę comes from spódnica: skirt."
+        },
+        "sukienkę": {
+          "ru": "Sukienkę от слова sukienka: платье.",
+          "en": "Sukienkę comes from sukienka: dress."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-009",
+      "kind": "word",
+      "before": "Babcia zrobiła mi ",
+      "after": " na drutach.",
+      "options": [
+        "sweter",
+        "płaszcz",
+        "rozmiar"
+      ],
+      "accepted": [
+        "sweter"
+      ],
+      "translation": {
+        "ru": "Бабушка связала мне свитер.",
+        "en": "Grandma knitted me a sweater."
+      },
+      "reason": {
+        "ru": "Sweter это свитер.",
+        "en": "Sweter is a sweater."
+      },
+      "mistakes": {
+        "płaszcz": {
+          "ru": "Płaszcz это пальто.",
+          "en": "Płaszcz means: coat."
+        },
+        "rozmiar": {
+          "ru": "Rozmiar это размер.",
+          "en": "Rozmiar means: size."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-010",
+      "kind": "word",
+      "before": "",
+      "after": " jest droższy niż kurtka.",
+      "options": [
+        "Szalik",
+        "Sweter",
+        "Płaszcz"
+      ],
+      "accepted": [
+        "Płaszcz"
+      ],
+      "translation": {
+        "ru": "Пальто дороже, чем куртка.",
+        "en": "The coat is more expensive than the jacket."
+      },
+      "reason": {
+        "ru": "Płaszcz это пальто.",
+        "en": "Płaszcz is a coat."
+      },
+      "mistakes": {
+        "Szalik": {
+          "ru": "Szalik это шарф.",
+          "en": "Szalik means: scarf."
+        },
+        "Sweter": {
+          "ru": "Sweter это свитер.",
+          "en": "Sweter means: sweater."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

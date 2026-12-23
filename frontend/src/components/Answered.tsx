@@ -30,7 +30,7 @@ export function Feedback({ result, isError, task, wrong }: FeedbackProps) {
           </h2>
           <p>{result.reason}</p>
           {!isCorrect && <p className="returns">{t("repeatsToday")}</p>}
-          {result.returns_in_days !== null && (
+          {isCorrect && result.returns_in_days !== null && (
             <p className="returns">{plural("comesBack", result.returns_in_days)}</p>
           )}
         </>

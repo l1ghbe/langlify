@@ -16,6 +16,8 @@ def test_missing_polish_marks_are_not_correct() -> None:
 
 def test_missing_marks_are_found_in_any_language() -> None:
     assert check_answer("schon", ["schön"]) is Verdict.MISSING_MARKS
+    assert check_answer("schoen", ["schön"]) is Verdict.MISSING_MARKS
+    assert check_answer("strasse", ["Straße"]) is Verdict.MISSING_MARKS
     assert check_answer("lodka", ["łódka"]) is Verdict.MISSING_MARKS
 
 

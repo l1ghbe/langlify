@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.services",
+  "sources": [
+    "https://en.wiktionary.org/wiki/konto",
+    "https://en.wiktionary.org/wiki/bankomat",
+    "https://en.wiktionary.org/wiki/przelew",
+    "https://en.wiktionary.org/wiki/paczka",
+    "https://en.wiktionary.org/wiki/list",
+    "https://en.wiktionary.org/wiki/znaczek",
+    "https://en.wiktionary.org/wiki/urząd",
+    "https://en.wiktionary.org/wiki/formularz",
+    "https://en.wiktionary.org/wiki/kolejka",
+    "https://en.wiktionary.org/wiki/biblioteka",
+    "https://en.wiktionary.org/wiki/pralnia",
+    "https://en.wiktionary.org/wiki/warsztat"
+  ],
+  "exercises": [
+    {
+      "id": "pl-srv-001",
+      "kind": "word",
+      "before": "Chcę wysłać ",
+      "after": ".",
+      "options": [
+        "kolejkę",
+        "pralnię",
+        "paczkę"
+      ],
+      "accepted": [
+        "paczkę"
+      ],
+      "translation": {
+        "ru": "Я хочу отправить посылку.",
+        "en": "I want to send a parcel."
+      },
+      "reason": {
+        "ru": "Paczka это посылка.",
+        "en": "Paczka: think of “package”."
+      },
+      "mistakes": {
+        "kolejkę": {
+          "ru": "Kolejkę от слова kolejka: очередь.",
+          "en": "Kolejkę comes from kolejka: queue."
+        },
+        "pralnię": {
+          "ru": "Pralnię от слова pralnia: прачечная, химчистка.",
+          "en": "Pralnię comes from pralnia: laundry."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-002",
+      "kind": "word",
+      "before": "Gdzie jest najbliższy ",
+      "after": "?",
+      "options": [
+        "urząd",
+        "bankomat",
+        "warsztat"
+      ],
+      "accepted": [
+        "bankomat"
+      ],
+      "translation": {
+        "ru": "Где ближайший банкомат?",
+        "en": "Where is the nearest cash machine?"
+      },
+      "reason": {
+        "ru": "Bankomat это банкомат.",
+        "en": "Bankomat: a bank that is an automat."
+      },
+      "mistakes": {
+        "urząd": {
+          "ru": "Urząd это учреждение, ведомство.",
+          "en": "Urząd means: public office."
+        },
+        "warsztat": {
+          "ru": "Warsztat это мастерская, автосервис.",
+          "en": "Warsztat means: repair shop."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-003",
+      "kind": "word",
+      "before": "Stoję w ",
+      "after": ".",
+      "options": [
+        "kolejce",
+        "bibliotece",
+        "paczce"
+      ],
+      "accepted": [
+        "kolejce"
+      ],
+      "translation": {
+        "ru": "Я стою в очереди.",
+        "en": "I am standing in a queue."
+      },
+      "reason": {
+        "ru": "Kolejka это очередь, а ещё маленький поезд.",
+        "en": "Kolejka is a queue, and also a small train."
+      },
+      "mistakes": {
+        "bibliotece": {
+          "ru": "Bibliotece от слова biblioteka: библиотека.",
+          "en": "Bibliotece comes from biblioteka: library."
+        },
+        "paczce": {
+          "ru": "Paczce от слова paczka: посылка.",
+          "en": "Paczce comes from paczka: parcel."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-004",
+      "kind": "word",
+      "before": "Poproszę ",
+      "after": " na list.",
+      "options": [
+        "formularz",
+        "przelew",
+        "znaczek"
+      ],
+      "accepted": [
+        "znaczek"
+      ],
+      "translation": {
+        "ru": "Марку, пожалуйста.",
+        "en": "A stamp, please."
+      },
+      "reason": {
+        "ru": "Znaczek это и марка, и значок.",
+        "en": "Znaczek is a stamp, and also a badge."
+      },
+      "mistakes": {
+        "formularz": {
+          "ru": "Formularz это бланк.",
+          "en": "Formularz means: form."
+        },
+        "przelew": {
+          "ru": "Przelew это банковский перевод.",
+          "en": "Przelew means: bank transfer."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-005",
+      "kind": "word",
+      "before": "Biorę książki z ",
+      "after": ".",
+      "options": [
+        "pralni",
+        "biblioteki",
+        "kolejki"
+      ],
+      "accepted": [
+        "biblioteki"
+      ],
+      "translation": {
+        "ru": "Я беру книги в библиотеке.",
+        "en": "I borrow books from the library."
+      },
+      "reason": {
+        "ru": "Biblioteka это библиотека.",
+        "en": "Biblioteka is a library."
+      },
+      "mistakes": {
+        "pralni": {
+          "ru": "Pralni от слова pralnia: прачечная, химчистка.",
+          "en": "Pralni comes from pralnia: laundry."
+        },
+        "kolejki": {
+          "ru": "Kolejki от слова kolejka: очередь.",
+          "en": "Kolejki comes from kolejka: queue."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-006",
+      "kind": "word",
+      "before": "",
+      "after": " w banku jest bezpłatne.",
+      "options": [
+        "Konto",
+        "Okno",
+        "Biuro"
+      ],
+      "accepted": [
+        "Konto"
+      ],
+      "translation": {
+        "ru": "Счёт в банке бесплатный.",
+        "en": "The bank account is free."
+      },
+      "reason": {
+        "ru": "Konto это счёт в банке. Счёт в кафе это rachunek.",
+        "en": "Konto is an account. The bill in a café is rachunek."
+      },
+      "mistakes": {
+        "Okno": {
+          "ru": "Okno это окно.",
+          "en": "Okno means: a window."
+        },
+        "Biuro": {
+          "ru": "Biuro это офис.",
+          "en": "Biuro means: an office."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-007",
+      "kind": "word",
+      "before": "Mój samochód jest w ",
+      "after": ".",
+      "options": [
+        "urzędzie",
+        "liście",
+        "warsztacie"
+      ],
+      "accepted": [
+        "warsztacie"
+      ],
+      "translation": {
+        "ru": "Моя машина сломалась, она в автосервисе.",
+        "en": "My car broke down, it is at the garage."
+      },
+      "reason": {
+        "ru": "В warsztat чинят.",
+        "en": "Things are repaired in a warsztat."
+      },
+      "mistakes": {
+        "urzędzie": {
+          "ru": "Urzędzie от слова urząd: учреждение, ведомство.",
+          "en": "Urzędzie comes from urząd: public office."
+        },
+        "liście": {
+          "ru": "Liście от слова list: письмо.",
+          "en": "Liście comes from list: letter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-008",
+      "kind": "word",
+      "before": "Napisałam ",
+      "after": " do babci.",
+      "options": [
+        "znaczek",
+        "list",
+        "urząd"
+      ],
+      "accepted": [
+        "list"
+      ],
+      "translation": {
+        "ru": "Я написала письмо бабушке. (Говорит женщина.)",
+        "en": "I wrote a letter to Grandma. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "List это письмо.",
+        "en": "List is a letter."
+      },
+      "mistakes": {
+        "znaczek": {
+          "ru": "Znaczek это марка.",
+          "en": "Znaczek means: stamp."
+        },
+        "urząd": {
+          "ru": "Urząd это учреждение, ведомство.",
+          "en": "Urząd means: public office."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-009",
+      "kind": "word",
+      "before": "Proszę zapłacić ",
+      "after": ".",
+      "options": [
+        "przelewem",
+        "listem",
+        "formularzem"
+      ],
+      "accepted": [
+        "przelewem"
+      ],
+      "translation": {
+        "ru": "Оплатите переводом.",
+        "en": "Pay by bank transfer."
+      },
+      "reason": {
+        "ru": "Przelew это перевод денег.",
+        "en": "Przelew is a money transfer."
+      },
+      "mistakes": {
+        "listem": {
+          "ru": "Listem от слова list: письмо.",
+          "en": "Listem comes from list: letter."
+        },
+        "formularzem": {
+          "ru": "Formularzem от слова formularz: бланк.",
+          "en": "Formularzem comes from formularz: form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-srv-010",
+      "kind": "word",
+      "before": "Garnitur jest w ",
+      "after": ".",
+      "options": [
+        "bibliotece",
+        "kolejce",
+        "pralni"
+      ],
+      "accepted": [
+        "pralni"
+      ],
+      "translation": {
+        "ru": "Костюм в химчистке.",
+        "en": "The suit is at the cleaner’s."
+      },
+      "reason": {
+        "ru": "В pralnia стирают: prać.",
+        "en": "Clothes are washed, prać, in a pralnia."
+      },
+      "mistakes": {
+        "bibliotece": {
+          "ru": "Bibliotece от слова biblioteka: библиотека.",
+          "en": "Bibliotece comes from biblioteka: library."
+        },
+        "kolejce": {
+          "ru": "Kolejce от слова kolejka: очередь.",
+          "en": "Kolejce comes from kolejka: queue."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

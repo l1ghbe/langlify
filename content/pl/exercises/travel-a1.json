@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.travel.a1",
+  "sources": [
+    "https://en.wiktionary.org/wiki/autobus",
+    "https://en.wiktionary.org/wiki/tramwaj",
+    "https://en.wiktionary.org/wiki/metro",
+    "https://en.wiktionary.org/wiki/samochód",
+    "https://en.wiktionary.org/wiki/taksówka",
+    "https://en.wiktionary.org/wiki/samolot",
+    "https://en.wiktionary.org/wiki/stacja",
+    "https://en.wiktionary.org/wiki/droga",
+    "https://en.wiktionary.org/wiki/mapa",
+    "https://en.wiktionary.org/wiki/prawo",
+    "https://en.wiktionary.org/wiki/lewo",
+    "https://en.wiktionary.org/wiki/miejsce"
+  ],
+  "exercises": [
+    {
+      "id": "pl-tva-001",
+      "kind": "word",
+      "before": "Jadę ",
+      "after": ".",
+      "options": [
+        "samolotem",
+        "tramwajem",
+        "autobusem"
+      ],
+      "accepted": [
+        "autobusem"
+      ],
+      "translation": {
+        "ru": "Я еду на автобусе.",
+        "en": "I am going by bus."
+      },
+      "reason": {
+        "ru": "На чём едешь: autobusem, без предлога.",
+        "en": "No word for “by”: the ending says it."
+      },
+      "mistakes": {
+        "samolotem": {
+          "ru": "Samolotem от слова samolot: самолёт.",
+          "en": "Samolotem comes from samolot: plane."
+        },
+        "tramwajem": {
+          "ru": "Tramwajem от слова tramwaj: трамвай.",
+          "en": "Tramwajem comes from tramwaj: tram."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-002",
+      "kind": "word",
+      "before": "Skręć w ",
+      "after": ".",
+      "options": [
+        "lewo",
+        "prawo",
+        "miejsce"
+      ],
+      "accepted": [
+        "prawo"
+      ],
+      "translation": {
+        "ru": "Поверни направо.",
+        "en": "Turn right."
+      },
+      "reason": {
+        "ru": "W prawo это направо, w lewo налево.",
+        "en": "W prawo is right, w lewo is left."
+      },
+      "mistakes": {
+        "lewo": {
+          "ru": "Lewo это левая сторона.",
+          "en": "Lewo means: left."
+        },
+        "miejsce": {
+          "ru": "Miejsce это место.",
+          "en": "Miejsce means: seat, place."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-003",
+      "kind": "word",
+      "before": "Mój ",
+      "after": " jest nowy.",
+      "options": [
+        "samochód",
+        "samolot",
+        "autobus"
+      ],
+      "accepted": [
+        "samochód"
+      ],
+      "translation": {
+        "ru": "Моя машина новая.",
+        "en": "My car is new."
+      },
+      "reason": {
+        "ru": "Samochód ходит сам, samolot летает сам.",
+        "en": "Samochód goes by itself, samolot flies by itself."
+      },
+      "mistakes": {
+        "samolot": {
+          "ru": "Samolot это самолёт.",
+          "en": "Samolot means: plane."
+        },
+        "autobus": {
+          "ru": "Autobus это автобус.",
+          "en": "Autobus means: bus."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-004",
+      "kind": "word",
+      "before": "",
+      "after": " leci do Rzymu.",
+      "options": [
+        "Samochód",
+        "Tramwaj",
+        "Samolot"
+      ],
+      "accepted": [
+        "Samolot"
+      ],
+      "translation": {
+        "ru": "Самолёт летит в Рим.",
+        "en": "The plane is flying to Rome."
+      },
+      "reason": {
+        "ru": "Lot это полёт.",
+        "en": "Lot is a flight: the airline has the same name."
+      },
+      "mistakes": {
+        "Samochód": {
+          "ru": "Samochód это машина.",
+          "en": "Samochód means: car."
+        },
+        "Tramwaj": {
+          "ru": "Tramwaj это трамвай.",
+          "en": "Tramwaj means: tram."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-005",
+      "kind": "word",
+      "before": "Czy to ",
+      "after": " jest wolne?",
+      "options": [
+        "metro",
+        "miejsce",
+        "miasto"
+      ],
+      "accepted": [
+        "miejsce"
+      ],
+      "translation": {
+        "ru": "Это место свободно?",
+        "en": "Is this seat free?"
+      },
+      "reason": {
+        "ru": "Miejsce это место, miasto это город.",
+        "en": "Miejsce is a seat or a place, miasto is a city."
+      },
+      "mistakes": {
+        "metro": {
+          "ru": "Metro это метро.",
+          "en": "Metro means: underground."
+        },
+        "miasto": {
+          "ru": "Miasto это город.",
+          "en": "Miasto means: a city."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-006",
+      "kind": "word",
+      "before": "Zamawiam ",
+      "after": ".",
+      "options": [
+        "taksówkę",
+        "mapę",
+        "drogę"
+      ],
+      "accepted": [
+        "taksówkę"
+      ],
+      "translation": {
+        "ru": "Я заказываю такси.",
+        "en": "I am ordering a taxi."
+      },
+      "reason": {
+        "ru": "Taksówka это такси.",
+        "en": "Taksówka is a taxi."
+      },
+      "mistakes": {
+        "mapę": {
+          "ru": "Mapę от слова mapa: карта (местности).",
+          "en": "Mapę comes from mapa: map."
+        },
+        "drogę": {
+          "ru": "Drogę от слова droga: дорога.",
+          "en": "Drogę comes from droga: road, way."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-007",
+      "kind": "word",
+      "before": "Jaka jest następna ",
+      "after": "?",
+      "options": [
+        "mapa",
+        "taksówka",
+        "stacja"
+      ],
+      "accepted": [
+        "stacja"
+      ],
+      "translation": {
+        "ru": "Какая следующая станция?",
+        "en": "What is the next station?"
+      },
+      "reason": {
+        "ru": "Stacja это станция: -cja и «-ция».",
+        "en": "Stacja: -cja is “-tion”."
+      },
+      "mistakes": {
+        "mapa": {
+          "ru": "Mapa это карта (местности).",
+          "en": "Mapa means: map."
+        },
+        "taksówka": {
+          "ru": "Taksówka это такси.",
+          "en": "Taksówka means: taxi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-008",
+      "kind": "word",
+      "before": "Jadę ",
+      "after": ".",
+      "options": [
+        "miejscem",
+        "metrem",
+        "rowerem"
+      ],
+      "accepted": [
+        "metrem"
+      ],
+      "translation": {
+        "ru": "Я еду на метро.",
+        "en": "I am going by underground."
+      },
+      "reason": {
+        "ru": "Metro по-польски меняется: metrem.",
+        "en": "Metro changes: metrem."
+      },
+      "mistakes": {
+        "miejscem": {
+          "ru": "Miejscem от слова miejsce: место.",
+          "en": "Miejscem comes from miejsce: seat, place."
+        },
+        "rowerem": {
+          "ru": "Rowerem от слова rower: велосипед.",
+          "en": "Rowerem comes from rower: a bicycle."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-009",
+      "kind": "word",
+      "before": "Popatrz na ",
+      "after": ".",
+      "options": [
+        "mapę",
+        "drogę",
+        "taksówkę"
+      ],
+      "accepted": [
+        "mapę"
+      ],
+      "translation": {
+        "ru": "Посмотри на карту.",
+        "en": "Look at the map."
+      },
+      "reason": {
+        "ru": "Карта местности это mapa. Karta банковская или игральная.",
+        "en": "Mapa is a map. Karta is a bank card or a playing card."
+      },
+      "mistakes": {
+        "drogę": {
+          "ru": "Drogę от слова droga: дорога.",
+          "en": "Drogę comes from droga: road, way."
+        },
+        "taksówkę": {
+          "ru": "Taksówkę от слова taksówka: такси.",
+          "en": "Taksówkę comes from taksówka: taxi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-010",
+      "kind": "word",
+      "before": "Ta ",
+      "after": " prowadzi do miasta.",
+      "options": [
+        "stacja",
+        "mapa",
+        "droga"
+      ],
+      "accepted": [
+        "droga"
+      ],
+      "translation": {
+        "ru": "Эта дорога ведёт в город.",
+        "en": "This road leads to the city."
+      },
+      "reason": {
+        "ru": "Droga это «дорога»: ro на месте «оро».",
+        "en": "Droga is a road or a way."
+      },
+      "mistakes": {
+        "stacja": {
+          "ru": "Stacja это станция.",
+          "en": "Stacja means: station, stop."
+        },
+        "mapa": {
+          "ru": "Mapa это карта (местности).",
+          "en": "Mapa means: map."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

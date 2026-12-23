@@ -1,14 +1,22 @@
-import { useMemo } from "react";
-import type { Section, Topic } from "../api/client";
+import { useMemo, useState } from "react";
+import type { HomeData, Section, Topic } from "../api/client";
 import { useI18n } from "../i18n";
 import { comparisonPath, partPath, sheetPath } from "../map";
 import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
+import { BackLink } from "./BackLink";
 import { MarkedText, marksOf } from "./MarkedText";
 import { Progress } from "./Progress";
 import { Title } from "./Title";
 
-function TopicItem({ topic, endings }: { topic: Topic; endings: string[] }) {
+interface ItemProps {
+  topic: Topic;
+  endings: string[];
+  /** A long list keeps the large phrase for topics that are open now. */
+  isCompact: boolean;
+}
+
+function TopicItem({ topic, endings, isCompact }: ItemProps) {
   const language = useTargetLanguage();
   const content = (
     <>
@@ -19,16 +27,20 @@ function TopicItem({ topic, endings }: { topic: Topic; endings: string[] }) {
         <Progress of={topic} />
       </span>
       <span className="topic-question">{topic.title}</span>
-      <span className="topic-example">
-        <MarkedText text={topic.example.text} reel={endings} />
-      </span>
-      <span className="topic-levels">
-        {topic.parts.map((part) => (
-          <span key={part.code} className={part.total ? "level-chip" : "level-chip level-soon"}>
-            {part.level}
-          </span>
-        ))}
-      </span>
+      {!isCompact && (
+        <span className="topic-example">
+          <MarkedText text={topic.example.text} reel={endings} />
+        </span>
+      )}
+      {(!isCompact || topic.parts.length > 1) && (
+        <span className="topic-levels">
+          {topic.parts.map((part) => (
+            <span key={part.code} className={part.total ? "level-chip" : "level-chip level-soon"}>
+              {part.level}
+            </span>
+          ))}
+        </span>
+      )}
     </>
   );
   return (
@@ -48,9 +60,38 @@ function TopicItem({ topic, endings }: { topic: Topic; endings: string[] }) {
   );
 }
 
+/** More topics than this need a filter. */
+const LONG = 12;
+
+/** The last choice for each section, so that "back" from a topic opens the same list. */
+const chosenLevels = new Map<string, string | null>();
+
+interface SectionProps {
+  section: Section;
+  /** The level of the user. A long list opens on it. */
+  level: string | null;
+  back?: { href: string; title: string } | undefined;
+}
+
 /** A tab: every topic of one kind. */
-export function SectionScreen({ section }: { section: Section }) {
+export function SectionScreen({ section, level, back }: SectionProps) {
   const { t } = useI18n();
+  const isLong = section.topics.length > LONG;
+  const levels = isLong
+    ? [...new Set(section.topics.flatMap((topic) => topic.parts.map((part) => part.level)))].sort()
+    : [];
+  const [chosen, setChosen] = useState(() => {
+    const last = chosenLevels.get(section.code);
+    return last !== undefined ? last : level && levels.includes(level) ? level : null;
+  });
+  const choose = (next: string | null) => {
+    chosenLevels.set(section.code, next);
+    setChosen(next);
+  };
+  const topics =
+    isLong && chosen
+      ? section.topics.filter((topic) => topic.parts.some((part) => part.level === chosen))
+      : section.topics;
   // What an ending turns through before it stops: the endings of the other topics.
   const endings = useMemo(
     () => [...new Set(section.topics.flatMap((topic) => marksOf(topic.example.text)))],
@@ -58,6 +99,7 @@ export function SectionScreen({ section }: { section: Section }) {
   );
   return (
     <section className="map" aria-labelledby="screen-title">
+      {back && <BackLink {...back} />}
       <Title id="screen-title" className="screen-title" text={section.title} />
       <p className="screen-about">{section.about}</p>
       {(section.has_comparison || section.has_sheet) && (
@@ -74,9 +116,49 @@ export function SectionScreen({ section }: { section: Section }) {
           )}
         </div>
       )}
-      <ul className="topics">
-        {section.topics.map((topic) => (
-          <TopicItem key={topic.code} topic={topic} endings={endings} />
+      {isLong && (
+        <div className="level-filter" role="group" aria-label={t("levels")}>
+          {[null, ...levels].map((item) => (
+            <button
+              key={item}
+              type="button"
+              aria-pressed={item === chosen}
+              onClick={() => choose(item)}
+            >
+              {item ?? t("allLevels")}
+            </button>
+          ))}
+        </div>
+      )}
+      <ul key={chosen} className={isLong ? "topics topics-compact" : "topics"}>
+        {topics.map((topic) => (
+          <TopicItem
+            key={topic.code}
+            topic={topic}
+            endings={endings}
+            isCompact={isLong && (!topic.answered || topic.answered === topic.total)}
+          />
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+/** Every section in one list: the way to all topics on a phone. */
+export function TopicsScreen({ home }: { home: HomeData }) {
+  const { t, plural } = useI18n();
+  return (
+    <section className="map" aria-labelledby="screen-title">
+      <Title id="screen-title" className="screen-title" text={t("topics")} />
+      <ul className="section-list">
+        {home.sections.map((section) => (
+          <li key={section.code}>
+            <Link className="section-row" href={codePath(section.code)} opens={{ name: section.title }}>
+              <span className="section-row-name">{section.title}</span>
+              <span className="section-row-count">{plural("topicCount", section.topics.length)}</span>
+              <span className="section-row-about">{section.about}</span>
+            </Link>
+          </li>
         ))}
       </ul>
     </section>

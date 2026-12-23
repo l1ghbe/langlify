@@ -14,6 +14,7 @@ ANNA = {
     "password": "correct horse",
     "base_language": "ru",
 }
+POLISH = {"target_language": "pl"}
 BEN = {**ANNA, "name": "Ben", "email": "ben@example.com"}
 
 
@@ -40,6 +41,11 @@ def test_nothing_works_before_signing_in(visitor: TestClient) -> None:
 def test_sign_up_opens_the_app(visitor: TestClient) -> None:
     me = sign_up(visitor)
     assert (me["name"], me["email"], me["level"]) == ("Anna", "anna@example.com", None)
+    # Nothing to show until a language is chosen.
+    assert me["target_language"] is None
+    assert visitor.get("/api/home").status_code == 409
+    assert visitor.patch("/api/me", json={"target_language": "pl"}).status_code == 200
+    assert visitor.get("/api/home").json()["language"] == "pl"
     assert visitor.get("/api/me").json()["email"] == "anna@example.com"
     # The same address in other letters is the same account.
     taken = visitor.post("/api/auth/sign-up", json={**ANNA, "email": "ANNA@example.com"})
@@ -149,6 +155,7 @@ def test_a_new_password_signs_other_devices_out(visitor: TestClient) -> None:
 
 def test_users_do_not_see_each_other(visitor: TestClient, connection: Connection) -> None:
     sign_up(visitor)
+    visitor.patch("/api/me", json=POLISH)
     first = visitor.get("/api/skills/pl.case.accusative").json()["exercises"][0]["id"]
     exercise = f"/api/exercises/{first}/attempts"
     visitor.post(exercise, json={"answer": "a"})
@@ -159,6 +166,7 @@ def test_users_do_not_see_each_other(visitor: TestClient, connection: Connection
     visitor.put(f"{draft}/prompts/{prompt}/draft", json={"text": "Moje", "checked": []})
 
     sign_up(visitor, BEN)
+    visitor.patch("/api/me", json=POLISH)
     states = {x["state"] for x in visitor.get("/api/skills/pl.case.accusative").json()["exercises"]}
     assert states == {"new"}
     assert visitor.get("/api/stories/pl.story.cafe").json()["step"] == 0
@@ -181,6 +189,7 @@ def test_users_do_not_see_each_other(visitor: TestClient, connection: Connection
 
 def test_another_site_cannot_change_anything(visitor: TestClient) -> None:
     sign_up(visitor)
+    visitor.patch("/api/me", json=POLISH)
     change = {"level": "A1"}
     for origin, status in (("https://evil.example", 403), ("null", 403), ("http://localhost", 200)):
         response = visitor.patch("/api/me", json=change, headers={"Origin": origin})

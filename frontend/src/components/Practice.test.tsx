@@ -56,8 +56,9 @@ const exercise = (id: string, state: Exercise["state"]): Exercise => ({
 });
 
 test("mistakes come before new phrases", () => {
-  const all = [exercise("1", "new"), exercise("2", "waiting"), exercise("3", "due"), exercise("4", "done")];
-  expect(buildQueue(all)).toEqual(["3", "1"]);
+  const all = [exercise("1", "new"), exercise("2", "waiting"), exercise("3", "due"), exercise("4", "done"), exercise("5", "again")];
+  // A mistake of today waits at the end, also after a reload.
+  expect(buildQueue([...all].reverse())).toEqual(["3", "1", "5"]);
 });
 
 test("the finish marks the learned part of a phrase", () => {
@@ -101,8 +102,8 @@ test("explains a mistake, repeats it, and finishes after the right answer", asyn
   // A wrong button does not look like a chosen one, and the right one is marked.
   expect(screen.getByRole("button", { name: "a" }).dataset.result).toBe("wrong");
   expect(screen.getByRole("button", { name: "ę" }).dataset.result).toBe("right");
-  expect(screen.getByText("Повторим ещё раз в конце занятия")).toBeTruthy();
-  expect(screen.getByText("Вернётся через 1 день")).toBeTruthy();
+  expect(screen.getByText("Повторим в конце занятия и завтра")).toBeTruthy();
+  expect(screen.queryByText("Вернётся через 1 день")).toBeNull();
   expect(screen.getByRole("heading", { level: 1 }).textContent).toContain("kawę");
 
   // The only phrase was wrong, so practice goes on with the same phrase, not answered yet.
@@ -110,7 +111,7 @@ test("explains a mistake, repeats it, and finishes after the right answer", asyn
   expect(screen.getByRole("heading", { level: 1 }).textContent).toContain("kaw?");
   await press("ę");
   expect(await screen.findByText("Верно")).toBeTruthy();
-  expect(screen.queryByText("Повторим ещё раз в конце занятия")).toBeNull();
+  expect(screen.queryByText("Повторим в конце занятия и завтра")).toBeNull();
 
   await press("Закончить");
   // The finish shows the phrase that was learned, and only true numbers.
@@ -302,7 +303,7 @@ test("a word that comes back is typed, and the options are one press away", asyn
   });
   renderPractice();
   await userEvent.type(await screen.findByLabelText("Вспомни и напиши слово"), "kawe{Enter}");
-  expect(await screen.findByText("Почти! Не хватает польских букв")).toBeTruthy();
+  expect(await screen.findByText("Почти! Не хватает особых букв")).toBeTruthy();
   expect(answer).toHaveBeenCalledWith("1", "kawe");
   await press("Дальше");
 
@@ -354,5 +355,5 @@ test("a sentence is put together, corrected and translated", async () => {
   expect(answer).toHaveBeenLastCalledWith("3", "Piję kawę");
   await press("Дальше");
   // The mistake is back.
-  expect(screen.getByText(/в неправильной форме/)).toBeTruthy();
+  expect(screen.getByText(/не подходит/)).toBeTruthy();
 });

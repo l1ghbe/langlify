@@ -1,0 +1,199 @@
+{
+  "skill": "pl.sentence.linking.a1",
+  "name": "spójniki",
+  "title": {
+    "ru": "И, а, но, потому что",
+    "en": "And, but, or, because"
+  },
+  "idea": {
+    "text": {
+      "ru": "Короткие слова соединяют две фразы в одну. Почти все похожи на русские.",
+      "en": "Short words join two sentences. The only surprise: Polish has two words for “and”."
+    },
+    "example": {
+      "text": "Lubię kawę [i] herbatę.",
+      "translation": {
+        "ru": "Я люблю кофе и чай.",
+        "en": "I like coffee and tea."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Добавить: i.",
+        "en": "To add: i."
+      },
+      "example": {
+        "text": "Mam brata [i] siostrę.",
+        "translation": {
+          "ru": "У меня есть брат и сестра.",
+          "en": "I have a brother and a sister."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сравнить двоих: a.",
+        "en": "To set two people side by side: a."
+      },
+      "example": {
+        "text": "Ja pracuję, [a] ona śpi.",
+        "translation": {
+          "ru": "Я работаю, а она спит.",
+          "en": "I am working, and she is asleep."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Возразить: ale.",
+        "en": "To object: ale."
+      },
+      "example": {
+        "text": "Lubię kawę, [ale] nie piję jej wieczorem.",
+        "translation": {
+          "ru": "Я люблю кофе, но не пью его вечером.",
+          "en": "I like coffee, but I do not drink it in the evening."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Назвать причину: bo.",
+        "en": "To give a reason: bo."
+      },
+      "example": {
+        "text": "Nie idę, [bo] pracuję.",
+        "translation": {
+          "ru": "Я не иду, потому что работаю.",
+          "en": "I am not going because I am working."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Назвать итог: więc.",
+        "en": "To give the result: więc."
+      },
+      "example": {
+        "text": "Pada deszcz, [więc] zostaję w domu.",
+        "translation": {
+          "ru": "Идёт дождь, поэтому я остаюсь дома.",
+          "en": "It is raining, so I am staying at home."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что поставить",
+        "en": "Which one to use"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "и",
+            "en": "and, plus"
+          },
+          "form": "[i]"
+        },
+        {
+          "who": {
+            "ru": "а",
+            "en": "and, while"
+          },
+          "form": "[a]"
+        },
+        {
+          "who": {
+            "ru": "но",
+            "en": "but"
+          },
+          "form": "[ale]"
+        },
+        {
+          "who": {
+            "ru": "или",
+            "en": "or"
+          },
+          "form": "[lub], [albo]"
+        },
+        {
+          "who": {
+            "ru": "или (в вопросе)",
+            "en": "or (in a question)"
+          },
+          "form": "[czy]"
+        },
+        {
+          "who": {
+            "ru": "потому что",
+            "en": "because"
+          },
+          "form": "[bo]"
+        },
+        {
+          "who": {
+            "ru": "поэтому",
+            "en": "so"
+          },
+          "form": "[więc]"
+        },
+        {
+          "who": {
+            "ru": "когда",
+            "en": "when"
+          },
+          "form": "[kiedy]"
+        }
+      ],
+      "note": {
+        "ru": "Перед a, ale, bo и więc нужна запятая.",
+        "en": "Put a comma before a, ale, bo and więc."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "В вопросе «чай или кофе?» говорят czy.",
+        "en": "In the question “tea or coffee?” the word is czy."
+      },
+      "example": {
+        "text": "Kawa [czy] herbata?",
+        "translation": {
+          "ru": "Кофе или чай?",
+          "en": "Coffee or tea?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ale это «но», а не «али».",
+        "en": "Ale is “but”. It has nothing to do with beer."
+      },
+      "example": {
+        "text": "Mieszkanie jest małe, [ale] ładne.",
+        "translation": {
+          "ru": "Квартира маленькая, но красивая.",
+          "en": "The flat is small but pretty."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/conjunctions/coordinating",
+    "https://elon.io/grammar/polish/conjunctions/cause-result",
+    "https://elon.io/grammar/polish/questions/yes-no-czy",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

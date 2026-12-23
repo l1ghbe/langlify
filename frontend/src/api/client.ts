@@ -1,9 +1,20 @@
 import type { Language } from "../i18n";
 
+/** A language that can be learned. */
+export interface LearnedLanguage {
+  code: string;
+  /** In the language itself: "polski". */
+  name: string;
+  title: Record<Language, string>;
+  hello: string;
+  about: Record<Language, string>;
+}
 export interface Me {
   product_name: string;
   base_language: Language;
   ui_language: Language;
+  /** null: the user has not chosen what to learn. */
+  target_language: string | null;
   /** null: the user has not chosen where to start. */
   level: string | null;
   /** The exam the user prepares for. */
@@ -41,7 +52,7 @@ export interface Exercise {
   /** translate: the words to use. */
   hint: string | null;
   translation: string;
-  state: "new" | "due" | "waiting" | "done";
+  state: "new" | "due" | "again" | "waiting" | "done";
   /** What its topic has to read. */
   page: "rule" | "words" | "letters";
 }
@@ -75,8 +86,8 @@ export interface Level {
   about: string;
   /** The answer to "Where do you start?" */
   start: string;
-  /** Codes of parts, in the recommended order. */
-  parts: string[];
+  /** A few parts that together let the user do one thing. Codes, in the recommended order. */
+  stages: { title: string; parts: string[] }[];
   /** What the level means, and a test of it. */
   has_page: boolean;
 }
@@ -321,6 +332,8 @@ export interface FoundKey {
   answer: string;
   rule: string;
   limit: string;
+  /** Words that do not follow the pattern. */
+  exceptions: KeyPair[];
   opens: KeyPair[];
 }
 
@@ -483,10 +496,16 @@ function refresh(): Promise<boolean> {
   return refreshing;
 }
 
-async function request<Result>(path: string, method = "GET", body?: unknown): Promise<Result> {
+async function request<Result>(
+  path: string,
+  method = "GET",
+  body?: unknown,
+  keepalive = false,
+): Promise<Result> {
   const send = () =>
     fetch(`/api${path}`, {
       method,
+      keepalive,
       ...(body === undefined
         ? {}
         : { headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }),
@@ -510,6 +529,9 @@ async function request<Result>(path: string, method = "GET", body?: unknown): Pr
 export const api = {
   /** The name of the app: the only thing to know before signing in. */
   app: () => request<{ product_name: string }>("/app"),
+  languages: () => request<LearnedLanguage[]>("/languages"),
+  /** Everything else follows the language, so it goes alone. */
+  learn: (code: string) => request<Me>("/me", "PATCH", { target_language: code }),
   /** null: nobody has signed in. */
   me: () =>
     request<Me>("/me").catch((error: unknown) => {
@@ -553,11 +575,13 @@ export const api = {
     code: string,
     part: string,
     sent: { answers: Record<string, string>; is_finished: boolean },
-  ) => request<ExamTest>(`/exams/${code}/test/parts/${part}/answers`, "PUT", sent),
+    /** The page is closing, and the answers still have to arrive. */
+    isLeaving = false,
+  ) => request<ExamTest>(`/exams/${code}/test/parts/${part}/answers`, "PUT", sent, isLeaving),
   dropTest: (code: string) => request<ExamTest>(`/exams/${code}/test`, "DELETE"),
   home: () => request<HomeData>("/home"),
   activity: () =>
-    request<{ date: string; answers: number }[]>(
+    request<{ date: string; answers: number; due: number }[]>(
       `/activity?offset=${new Date().getTimezoneOffset()}`,
     ),
   due: () => request<Exercise[]>("/reviews/due"),

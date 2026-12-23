@@ -5,9 +5,10 @@ import { api, type Me, type MeChanges } from "../api/client";
 import { useI18n } from "../i18n";
 import { LANGUAGES } from "../languages";
 import { MOTION_SETTINGS, motionSetting, setMotion } from "../motion";
-import { HOME } from "../router";
+import { HOME, LEARN, Link } from "../router";
 import { BackLink } from "./BackLink";
 import { Field } from "./Field";
+import { useLanguages } from "./LanguageChoice";
 import { Select } from "./Select";
 import { Title } from "./Title";
 
@@ -157,7 +158,8 @@ function DeleteForm({ onDeleted }: Pick<Props, "onDeleted">) {
 const MOTION_NAMES = { auto: "motionAuto", on: "motionOn", off: "motionOff" } as const;
 
 export function SettingsScreen({ me, onChange, onDeleted }: Props) {
-  const { t } = useI18n();
+  const { t, language } = useI18n();
+  const learned = useLanguages().data?.find((item) => item.code === me.target_language);
   const isSame = me.ui_language === me.base_language;
   const set = useMutation({ mutationFn: onChange });
   const [motion, setMotionShown] = useState(motionSetting);
@@ -168,6 +170,15 @@ export function SettingsScreen({ me, onChange, onDeleted }: Props) {
 
       <section aria-labelledby="settings-languages">
         <h2 id="settings-languages">{t("languages")}</h2>
+        <div className="setting">
+          <div>
+            <h3>{t("learnedLabel")}</h3>
+            <p>{t("learnedAbout")}</p>
+          </div>
+          <Link className="secondary" href={LEARN}>
+            {learned?.title[language] ?? t("learnTitle")}
+          </Link>
+        </div>
         <div className="setting">
           <div>
             <h3>{t("languageLabel")}</h3>

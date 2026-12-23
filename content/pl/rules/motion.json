@@ -1,0 +1,187 @@
+{
+  "skill": "pl.verb.motion",
+  "name": "wyjść, przyjść, wejść",
+  "title": {
+    "ru": "Выйти, прийти, войти",
+    "en": "Go out, arrive, come in"
+  },
+  "idea": {
+    "text": {
+      "ru": "Начало слова говорит, куда ты идёшь: wy- наружу, w- внутрь, przy- сюда. По-русски так же.",
+      "en": "English says it after the verb: go out, come in. Polish says it at the start of the word."
+    },
+    "example": {
+      "text": "[Wy]chodzę z domu o ósmej.",
+      "translation": {
+        "ru": "Я выхожу из дома в восемь.",
+        "en": "I leave home at eight."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Один раз и до конца: -jść.",
+        "en": "Once, and finished: -jść."
+      },
+      "example": {
+        "text": "Anna już [wyszła].",
+        "translation": {
+          "ru": "Анна уже вышла.",
+          "en": "Anna has already gone out."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Часто или прямо сейчас: -chodzić.",
+        "en": "Often, or right now: -chodzić."
+      },
+      "example": {
+        "text": "Zwykle [wychodzę] o ósmej.",
+        "translation": {
+          "ru": "Обычно я выхожу в восемь.",
+          "en": "I usually leave at eight."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "На машине или поезде: -jechać.",
+        "en": "By car or train: -jechać."
+      },
+      "example": {
+        "text": "Goście [przyjechali] pociągiem.",
+        "translation": {
+          "ru": "Гости приехали на поезде.",
+          "en": "The guests came by train."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Начало слова",
+        "en": "The start of the word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "наружу",
+            "en": "out"
+          },
+          "form": "[wy]jść z domu"
+        },
+        {
+          "who": {
+            "ru": "внутрь",
+            "en": "in"
+          },
+          "form": "[we]jść do pokoju"
+        },
+        {
+          "who": {
+            "ru": "сюда",
+            "en": "here"
+          },
+          "form": "[przy]jść do pracy"
+        },
+        {
+          "who": {
+            "ru": "до места",
+            "en": "as far as"
+          },
+          "form": "[do]jść do rynku"
+        },
+        {
+          "who": {
+            "ru": "через",
+            "en": "across"
+          },
+          "form": "[przej]ść przez ulicę"
+        },
+        {
+          "who": {
+            "ru": "прочь",
+            "en": "away"
+          },
+          "form": "[odej]ść od okna"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Одна пара, два дела",
+        "en": "One pair, two uses"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "прийти, приходить",
+            "en": "arrive"
+          },
+          "form": "przyjść, przychodzić"
+        },
+        {
+          "who": {
+            "ru": "выйти, выходить",
+            "en": "go out"
+          },
+          "form": "wyjść, wychodzić"
+        },
+        {
+          "who": {
+            "ru": "войти, входить",
+            "en": "come in"
+          },
+          "form": "wejść, wchodzić"
+        }
+      ],
+      "note": {
+        "ru": "Первое раз и готово, второе часто.",
+        "en": "The first is once and done, the second is often."
+      }
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Поезд «уезжает» словом odjeżdżać.",
+        "en": "A train leaves with odjeżdżać."
+      },
+      "example": {
+        "text": "Pociąg [odjeżdża] o piątej.",
+        "translation": {
+          "ru": "Поезд отправляется в пять.",
+          "en": "The train leaves at five."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В прошлом «шёл» меняется целиком: wyszedł, wyszła.",
+        "en": "The past looks different: wyszedł, wyszła."
+      },
+      "example": {
+        "text": "On [wyszedł], a ona [weszła].",
+        "translation": {
+          "ru": "Он вышел, а она вошла.",
+          "en": "He went out and she came in."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/verbs/motion/prefixed-motion",
+    "https://elon.io/grammar/polish/verbs/motion/overview",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

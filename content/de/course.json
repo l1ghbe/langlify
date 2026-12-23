@@ -1,0 +1,365 @@
+{
+  "language": "de",
+  "position": 2,
+  "name": "Deutsch",
+  "title": {
+    "ru": "Немецкий",
+    "en": "German"
+  },
+  "hello": "Hallo!",
+  "about": {
+    "ru": "Начало: звуки, приветствия и первые темы A1. Остальное появится позже.",
+    "en": "The start: sounds, greetings and the first A1 topics. More comes later."
+  },
+  "letters": "äöüß",
+  "levels": [
+    {
+      "code": "A0",
+      "title": {
+        "ru": "Первые шаги",
+        "en": "First steps"
+      },
+      "about": {
+        "ru": "Узнаешь буквы и звуки, прочитаешь слово вслух и поздороваешься.",
+        "en": "Learn the letters and sounds, read a word aloud and say hello."
+      },
+      "start": {
+        "ru": "Начинаю с нуля",
+        "en": "I am starting from zero"
+      },
+      "stages": [
+        {
+          "title": {
+            "ru": "Буквы и звуки",
+            "en": "Letters and sounds"
+          },
+          "parts": [
+            "de.sounds.marks",
+            "de.sounds.pairs"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Первые слова",
+            "en": "First words"
+          },
+          "parts": [
+            "de.words.start"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "A1",
+      "title": {
+        "ru": "Самое нужное",
+        "en": "The basics"
+      },
+      "about": {
+        "ru": "Скажешь, кто ты, расскажешь о семье и закажешь еду.",
+        "en": "Say who you are, talk about your family and order food."
+      },
+      "start": {
+        "ru": "Знаю несколько слов",
+        "en": "I know a few words"
+      },
+      "stages": [
+        {
+          "title": {
+            "ru": "Я и моя семья",
+            "en": "My family and I"
+          },
+          "parts": [
+            "de.verb.present",
+            "de.words.family",
+            "de.article.definite"
+          ]
+        },
+        {
+          "title": {
+            "ru": "В магазине и кафе",
+            "en": "In a shop and a café"
+          },
+          "parts": [
+            "de.words.food",
+            "de.case.accusative"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Числа и место",
+            "en": "Numbers and places"
+          },
+          "parts": [
+            "de.words.numbers",
+            "de.case.dative"
+          ]
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "code": "de.sounds",
+      "title": {
+        "ru": "Звуки",
+        "en": "Sounds"
+      },
+      "about": {
+        "ru": "С нуля: какая буква как звучит.",
+        "en": "From zero: what each letter sounds like."
+      },
+      "topics": [
+        {
+          "code": "de.sounds.marks",
+          "name": "ä, ö, ü, ß",
+          "title": {
+            "ru": "Четыре особые буквы",
+            "en": "Four special letters"
+          },
+          "example": {
+            "text": "sch[ö]n",
+            "translation": {
+              "ru": "красивый",
+              "en": "beautiful"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sounds.marks",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "de.sounds.pairs",
+          "name": "ei, ie, sch",
+          "title": {
+            "ru": "Как читать слова",
+            "en": "How to read words"
+          },
+          "example": {
+            "text": "dr[ei]",
+            "translation": {
+              "ru": "три",
+              "en": "three"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sounds.pairs",
+              "level": "A0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "de.articles",
+      "title": {
+        "ru": "Артикли",
+        "en": "Articles"
+      },
+      "about": {
+        "ru": "Маленькое слово перед предметом показывает род и роль.",
+        "en": "A small word before the noun shows its gender and its job."
+      },
+      "topics": [
+        {
+          "code": "de.article.definite",
+          "name": "der, die, das",
+          "title": {
+            "ru": "Он, она или оно?",
+            "en": "Which “the”?"
+          },
+          "example": {
+            "text": "[Das] Haus ist groß.",
+            "translation": {
+              "ru": "Дом большой.",
+              "en": "The house is big."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.article.definite",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.case.accusative",
+          "name": "Akkusativ",
+          "title": {
+            "ru": "Что пью, кого вижу?",
+            "en": "What do I drink, whom do I see?"
+          },
+          "example": {
+            "text": "Ich trinke ein[en] Kaffee.",
+            "translation": {
+              "ru": "Я пью кофе.",
+              "en": "I am drinking a coffee."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.case.accusative",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.case.dative",
+          "name": "Dativ",
+          "title": {
+            "ru": "Кому? Где?",
+            "en": "To whom? Where?"
+          },
+          "example": {
+            "text": "Ich bin in d[er] Schule.",
+            "translation": {
+              "ru": "Я в школе.",
+              "en": "I am at school."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.case.dative",
+              "level": "A1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "de.verbs",
+      "title": {
+        "ru": "Глаголы",
+        "en": "Verbs"
+      },
+      "about": {
+        "ru": "Кто делает и где стоит глагол.",
+        "en": "Who does it, and where the verb stands."
+      },
+      "topics": [
+        {
+          "code": "de.verb.present",
+          "name": "Präsens",
+          "title": {
+            "ru": "Что я делаю?",
+            "en": "What do I do?"
+          },
+          "example": {
+            "text": "Ich wohn[e] in Berlin.",
+            "translation": {
+              "ru": "Я живу в Берлине.",
+              "en": "I live in Berlin."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.present",
+              "level": "A1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "de.words",
+      "title": {
+        "ru": "Слова",
+        "en": "Words"
+      },
+      "about": {
+        "ru": "Слова по темам, сразу с артиклем.",
+        "en": "Words by theme, with their articles."
+      },
+      "topics": [
+        {
+          "code": "de.words.start",
+          "name": "erste Wörter",
+          "title": {
+            "ru": "Приветствия и вежливые слова",
+            "en": "Greetings and polite words"
+          },
+          "example": {
+            "text": "[Hallo], ich bin Anna.",
+            "translation": {
+              "ru": "Привет, я Анна.",
+              "en": "Hello, I am Anna."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.start",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "de.words.family",
+          "name": "Familie",
+          "title": {
+            "ru": "Семья",
+            "en": "Family"
+          },
+          "example": {
+            "text": "Ich habe einen [Bruder].",
+            "translation": {
+              "ru": "У меня есть брат.",
+              "en": "I have a brother."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.family",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.food",
+          "name": "Essen und Trinken",
+          "title": {
+            "ru": "Еда и напитки",
+            "en": "Food and drinks"
+          },
+          "example": {
+            "text": "Ein [Wasser], bitte.",
+            "translation": {
+              "ru": "Воду, пожалуйста.",
+              "en": "A water, please."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.food",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.numbers",
+          "name": "Zahlen",
+          "title": {
+            "ru": "Числа",
+            "en": "Numbers"
+          },
+          "example": {
+            "text": "[drei] Euro",
+            "translation": {
+              "ru": "три евро",
+              "en": "three euros"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.numbers",
+              "level": "A1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

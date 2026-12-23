@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.health.a1",
+  "sources": [
+    "https://en.wiktionary.org/wiki/głowa",
+    "https://en.wiktionary.org/wiki/ręka",
+    "https://en.wiktionary.org/wiki/noga",
+    "https://en.wiktionary.org/wiki/oko",
+    "https://en.wiktionary.org/wiki/ucho",
+    "https://en.wiktionary.org/wiki/nos",
+    "https://en.wiktionary.org/wiki/gardło",
+    "https://en.wiktionary.org/wiki/brzuch",
+    "https://en.wiktionary.org/wiki/plecy",
+    "https://en.wiktionary.org/wiki/serce",
+    "https://en.wiktionary.org/wiki/tabletka",
+    "https://en.wiktionary.org/wiki/apteka"
+  ],
+  "exercises": [
+    {
+      "id": "pl-hla-001",
+      "kind": "word",
+      "before": "Boli mnie ",
+      "after": ".",
+      "options": [
+        "noga",
+        "ręka",
+        "głowa"
+      ],
+      "accepted": [
+        "głowa"
+      ],
+      "translation": {
+        "ru": "У меня болит голова.",
+        "en": "I have a headache."
+      },
+      "reason": {
+        "ru": "Boli mnie дословно «болит меня».",
+        "en": "Word for word “the head hurts me”."
+      },
+      "mistakes": {
+        "noga": {
+          "ru": "Noga это нога.",
+          "en": "Noga means: leg, foot."
+        },
+        "ręka": {
+          "ru": "Ręka это рука.",
+          "en": "Ręka means: hand, arm."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-002",
+      "kind": "word",
+      "before": "Bolą mnie ",
+      "after": ".",
+      "options": [
+        "oczy",
+        "plecy",
+        "uszy"
+      ],
+      "accepted": [
+        "plecy"
+      ],
+      "translation": {
+        "ru": "У меня болит спина.",
+        "en": "My back hurts."
+      },
+      "reason": {
+        "ru": "Ловушка: plecy это спина, а не плечи.",
+        "en": "Plecy is the back, always plural."
+      },
+      "mistakes": {
+        "oczy": {
+          "ru": "Oczy от слова oko: глаз.",
+          "en": "Oczy comes from oko: eye."
+        },
+        "uszy": {
+          "ru": "Uszy от слова ucho: ухо.",
+          "en": "Uszy comes from ucho: ear."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-003",
+      "kind": "word",
+      "before": "Ona ma niebieskie ",
+      "after": ".",
+      "options": [
+        "oczy",
+        "uszy",
+        "plecy"
+      ],
+      "accepted": [
+        "oczy"
+      ],
+      "translation": {
+        "ru": "У неё голубые глаза.",
+        "en": "She has blue eyes."
+      },
+      "reason": {
+        "ru": "Oko, oczy: старое русское «очи».",
+        "en": "One eye is oko, two are oczy."
+      },
+      "mistakes": {
+        "uszy": {
+          "ru": "Uszy от слова ucho: ухо.",
+          "en": "Uszy comes from ucho: ear."
+        },
+        "plecy": {
+          "ru": "Plecy это спина.",
+          "en": "Plecy means: back."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-004",
+      "kind": "word",
+      "before": "Umyj ",
+      "after": " przed obiadem.",
+      "options": [
+        "nogi",
+        "głowy",
+        "ręce"
+      ],
+      "accepted": [
+        "ręce"
+      ],
+      "translation": {
+        "ru": "Помой руки перед обедом.",
+        "en": "Wash your hands before dinner."
+      },
+      "reason": {
+        "ru": "Ręka, ręce: «рука, руки».",
+        "en": "One hand is ręka, two are ręce."
+      },
+      "mistakes": {
+        "nogi": {
+          "ru": "Nogi от слова noga: нога.",
+          "en": "Nogi comes from noga: leg, foot."
+        },
+        "głowy": {
+          "ru": "Głowy от слова głowa: голова.",
+          "en": "Głowy comes from głowa: head."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-005",
+      "kind": "word",
+      "before": "Boli mnie ",
+      "after": ".",
+      "options": [
+        "ucho",
+        "gardło",
+        "oko"
+      ],
+      "accepted": [
+        "gardło"
+      ],
+      "translation": {
+        "ru": "У меня болит горло.",
+        "en": "I have a sore throat."
+      },
+      "reason": {
+        "ru": "Gardło это горло.",
+        "en": "Gardło is the throat."
+      },
+      "mistakes": {
+        "ucho": {
+          "ru": "Ucho это ухо.",
+          "en": "Ucho means: ear."
+        },
+        "oko": {
+          "ru": "Oko это глаз.",
+          "en": "Oko means: eye."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-006",
+      "kind": "word",
+      "before": "Dziecko boli ",
+      "after": ".",
+      "options": [
+        "brzuch",
+        "nos",
+        "ząb"
+      ],
+      "accepted": [
+        "brzuch"
+      ],
+      "translation": {
+        "ru": "У ребёнка болит живот.",
+        "en": "The child has a stomach ache."
+      },
+      "reason": {
+        "ru": "Brzuch это живот.",
+        "en": "Brzuch is the belly."
+      },
+      "mistakes": {
+        "nos": {
+          "ru": "Nos это нос.",
+          "en": "Nos means: nose."
+        },
+        "ząb": {
+          "ru": "Ząb это зуб.",
+          "en": "Ząb means: a tooth."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-007",
+      "kind": "word",
+      "before": "Weź tę ",
+      "after": ".",
+      "options": [
+        "rękę",
+        "aptekę",
+        "tabletkę"
+      ],
+      "accepted": [
+        "tabletkę"
+      ],
+      "translation": {
+        "ru": "Прими эту таблетку.",
+        "en": "Take this pill."
+      },
+      "reason": {
+        "ru": "Лекарство «берут»: weź tabletkę.",
+        "en": "You “take” a pill here too: weź tabletkę."
+      },
+      "mistakes": {
+        "rękę": {
+          "ru": "Rękę от слова ręka: рука.",
+          "en": "Rękę comes from ręka: hand, arm."
+        },
+        "aptekę": {
+          "ru": "Aptekę от слова apteka: аптека.",
+          "en": "Aptekę comes from apteka: pharmacy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-008",
+      "kind": "word",
+      "before": "Idę do ",
+      "after": ".",
+      "options": [
+        "apteki",
+        "szkoły",
+        "kuchni"
+      ],
+      "accepted": [
+        "apteki"
+      ],
+      "translation": {
+        "ru": "Я иду в аптеку.",
+        "en": "I am going to the pharmacy."
+      },
+      "reason": {
+        "ru": "Apteka это аптека.",
+        "en": "Apteka: think of “apothecary”."
+      },
+      "mistakes": {
+        "szkoły": {
+          "ru": "Szkoły от слова szkoła: школа.",
+          "en": "Szkoły comes from szkoła: school."
+        },
+        "kuchni": {
+          "ru": "Kuchni от слова kuchnia: кухня.",
+          "en": "Kuchni comes from kuchnia: kitchen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-009",
+      "kind": "word",
+      "before": "Złamał ",
+      "after": ".",
+      "options": [
+        "nogę",
+        "rękę",
+        "tabletkę"
+      ],
+      "accepted": [
+        "nogę"
+      ],
+      "translation": {
+        "ru": "Он сломал ногу.",
+        "en": "He broke his leg."
+      },
+      "reason": {
+        "ru": "Noga это «нога».",
+        "en": "Noga is a leg or a foot."
+      },
+      "mistakes": {
+        "rękę": {
+          "ru": "Rękę от слова ręka: рука.",
+          "en": "Rękę comes from ręka: hand, arm."
+        },
+        "tabletkę": {
+          "ru": "Tabletkę от слова tabletka: таблетка.",
+          "en": "Tabletkę comes from tabletka: pill."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-010",
+      "kind": "word",
+      "before": "",
+      "after": " bije szybko.",
+      "options": [
+        "Ucho",
+        "Gardło",
+        "Serce"
+      ],
+      "accepted": [
+        "Serce"
+      ],
+      "translation": {
+        "ru": "Сердце бьётся быстро.",
+        "en": "The heart is beating fast."
+      },
+      "reason": {
+        "ru": "Serce это «сердце».",
+        "en": "Serce is the heart."
+      },
+      "mistakes": {
+        "Ucho": {
+          "ru": "Ucho это ухо.",
+          "en": "Ucho means: ear."
+        },
+        "Gardło": {
+          "ru": "Gardło это горло.",
+          "en": "Gardło means: throat."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

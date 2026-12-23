@@ -26,7 +26,7 @@ The MVP runs on a laptop, costs nothing and needs no external service.
 
 ### Not in the MVP
 
-Signing in with Google, AI features, voice recording, cloud deployment, payments, ads, a second language, native apps.
+Signing in with Google, AI features, voice recording, cloud deployment, payments, ads, native apps.
 Section 10 says how each of them can be added later.
 
 ## 2. What the user can do
@@ -88,6 +88,9 @@ recommended order: a case, then words to use it with, then a verb. It is the sam
 sections, in another order.
 
 - Each level says in plain words what the user will be able to do after it.
+- A level is a few **stages** of three to six parts. A stage has the name of what it teaches to do:
+  "Order and buy", "Agree on a time". Only the stage with the next step is open, so the way ahead is
+  short even when a level has thirty parts.
 - One level is on the screen, first the chosen one. The others stand in a row above it with their
   progress, and open with one press. Nothing is locked: any part can be opened.
 - "Continue" and "Start" stay at the chosen level or above it. A topic below it is offered only when
@@ -135,11 +138,20 @@ Cervantes for Spanish and France Éducation international for French.
 
 | Level | Taught, but at a higher level than in the programme | Not taught yet |
 | --- | --- | --- |
-| A1 | Adjectives, pronouns, simple conjunctions, home, health, travel | About me, jobs, looks, my day, days and weather, free time, shopping, places and services, holidays, asking to repeat, messages and forms |
-| A2 | Comparison, `żeby` | Clothes, luggage, renting, phone calls, invitations, bank and post office, nature, forms for groups with a man (`mili panowie`) |
-| B1 | | Ten of the sixteen themes, formal letters outside the exam tasks |
+| A1 | | Nothing from the list of themes. Talks between two people are only in the test, and the list of words is our own |
+| A2 | | Nothing from the list of themes. Writing about a person or an event has no practice of its own |
+| B1 | | Every theme has words now, many only from A1 or A2. Longer texts to read and hear exist only in the exam tasks and stories |
 
-Next, the missing A1 topics are written first, because everything else stands on them.
+A1 came first, because everything else stands on it. It now has twelve more word topics: about me and
+jobs, questions and "please repeat", messages and forms, my day, days of the week, months, weather, looks
+and character, shopping, the town, free time, holidays. Home, health, travel, adjectives, pronouns and
+linking words start at A1 with a simple part, and their old part stays at B1 with its progress.
+A2 followed: clothes, restaurants, invitations, phone calls, feelings and opinions, services, sights,
+nature, school, media, groups with a man, and A2 parts for pronouns and linking words. Renting, the doctor,
+luggage, comparing and adjectives in every case moved from B1 to A2, where the programme has them. So B1 is
+the shortest level until nine word topics (opinions, telling a story, relationships, money, repairs, culture,
+environment, society, formal letters) and four grammar parts (if, verbs of motion, reported speech, counting
+people) were added.
 
 ### Exam B1
 
@@ -200,9 +212,9 @@ are not shown.
 | --- | --- |
 | A1 stories | 3 |
 | Case topics | 7: nominative, genitive, dative, accusative, instrumental, locative, vocative |
-| Verb topics | 6: present, past and future tense, verb aspect, the imperative, the conditional. Aspect has a second part, how to form a pair |
-| Sentence topics (B1) | 5: adjectives, comparing, pronouns, linking words, `który` |
-| Word topics | 8: drinks, food, colours, family; for B1 home, work, health, travel; about 12 words in each part |
+| Verb topics | 7: present, past and future tense, verb aspect, the imperative, the conditional, verbs of motion. Aspect has a second part, how to form a pair |
+| Sentence topics | 8: adjectives (A1, A2), pronouns and linking words (A1, A2, B1), groups with a man and comparing (A2), `który`, conditions and reported speech (B1) |
+| Word topics | 39 after the three of A0; the list for A1 is in "What a level means"; about 12 words in each part |
 | Rule pages | 1 per grammar topic |
 | Word lists | 1 per word topic |
 | Exercises | 10 choices per topic, and 4 whole sentences in every grammar topic |
@@ -322,8 +334,18 @@ page to read, ten exercises, mistakes that come back. Instead of a rule, the pag
 Exercises ask for the word inside a phrase, not for a bare translation. The first time the word is
 chosen. When it comes back, in the same practice or on another day, it is typed: remembering is harder
 than recognising, and it is what a conversation needs. The options are one press away, for example
-for somebody without Polish letters on the keyboard.
+for somebody without the special letters on the keyboard.
 The words are reused in grammar topics: `kawa` learned in drinks is the `kawę` of the accusative.
+
+### German, the first steps
+
+`content/de` has A0 (special letters, how to read, greetings) and the first of A1: the articles, the
+present tense, the accusative, family, food. Nouns are always shown with their article. The themes and
+words follow the word list of the Goethe-Institut for A1; the sentences are our own. The dative and the
+numbers are in the course as "soon". There is no exam, no stories and no level test yet.
+
+Before publishing, every German word is looked up in the LibreOffice dictionary, and the gender of
+every noun in `german-nouns`, made from Wiktionary. No native speaker has read the texts yet.
 
 ### Checking the Polish without a native speaker
 
@@ -407,7 +429,9 @@ The user sees a choice of target language only when there is more than one.
 
 | Table | Key fields | Purpose |
 | --- | --- | --- |
-| `users` | id, display_name, target_language, ui_language, base_language, level, exam, exam_date | One local user in the MVP. `level` is only the level opened in the roadmap, `exam` is the goal |
+| `users` | id, display_name, target_language, ui_language, base_language, level, exam, exam_date | `target_language` is what the user learns now, `level` is only the level opened in the roadmap, `exam` is the goal |
+| `paused_languages` | user_id, language, level, exam, exam_date | The level and the goal in a language left for another one. They come back with it |
+| `languages` | code, position, name, title, hello, about | What can be learned, loaded from `course.json` |
 | `sections` | language, code, position, title, comparison (JSONB) | A tab, for example `pl.cases` |
 | `topics` | code, section, position, name, title, example | What the user sees as one topic, for example `pl.case.accusative` |
 | `skills` | id, topic, position, language, level, code | A part of a topic at one level: one page and ten exercises |
@@ -447,6 +471,7 @@ An attempt and its review card are saved in one transaction.
 
 | Method and path | Purpose |
 | --- | --- |
+| `GET /api/languages` | What can be learned. Open before signing in |
 | `GET /api/home` | What is due today, the roadmap, all sections and topics with their progress |
 | `GET /api/exams/{code}` | The parts of the exam, its dates and the topics it requires. The progress of topics comes from `GET /api/home` |
 | `GET /api/exams/{code}/parts/{part}` | How to approach a part of the exam, and its texts with questions, without the answers |
@@ -488,7 +513,8 @@ Under the header there is one row of tabs, the same on every main screen:
 
 - **A theme is not a tab.** Drinks and colours are inside Words. Themes will grow to dozens and
   tabs will not, so the row stays short. A new tab appears only for a new kind of content.
-- On a phone the tabs take two rows, so that all of them are in sight.
+- On a phone there are four links at the bottom, under the thumb: Path, Topics, Stories, Exam.
+  Topics is a list of all sections. The bar is hidden during practice, as the tabs are.
 - A screen without tabs has one link back at the top, the same everywhere.
 - A button that opens a topic says what it is about in plain words ("Who is it? What is it?"). The
   name from the grammar books stands under it, smaller.
@@ -497,16 +523,25 @@ Under the header there is one row of tabs, the same on every main screen:
 - Tabs come from `course.json`, so German shows its own.
 - Each tab has an address, for example `/pl/cases`. They are links: the back button, bookmarks and
   opening in a new browser tab work. During practice the tabs are hidden, so that nothing distracts.
-- On a phone the row scrolls sideways, and the open tab is always fully visible.
+
+**What to learn** is the first question of a new user, before the level. Each language is a large card that
+says hello in its own words. Later the choice is in the account menu ("Learning: Polish") and in the
+settings, at `/learn`. The level, the goal, the roadmap, the mistakes and the stories belong to a language: another
+one starts from its own first question, and everything is in its place after coming back. The list comes
+from the content, so a new language needs no code. The sign-in screen names the languages too.
 
 **Today**, at the top of the home screen: how many mistakes are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
 roadmap. **The next step is the title** ("Who is it? What is it?"), with one example: the largest words on
-the screen say what to do. The week appears after the first answers.
+the screen say what to do. After the first answers there is a week: yesterday, today and five days ahead,
+with the number of phrases that come back. It is a reason to return and never a streak.
 
 **A section** shows its topics as large rows on a phone and as a grid on a desktop. Each topic has its
 name, the plain question it answers, one example with the changing part on a block, its levels, and
 its state in words: "4 of 10" or the number of mistakes to repeat. Colour is never the only sign.
+
+A section with more than twelve topics has a filter by level and opens on the level of the user. Its rows
+are compact: only a topic in progress shows its example.
 
 **A topic** shows its parts by level. If there is only one, it opens at once, without an extra step.
 
@@ -609,7 +644,7 @@ The MVP is done when Ivan can:
 | Voice | Recordings by real people, spoken answers | An exercise `kind` can be added |
 | Google Cloud | Public release | The app already runs in containers |
 | Second target language | German A1: its own sections, rules, words and [keys](#keys-to-a-language) | A language is a content folder, and a test proves it |
-| More word topics | The themes of the B1 list that are still open: daily life, free time, education, shopping, services, the city, nature, holidays, society, culture | A topic is data, not code |
+| More word topics | B1 parts of the themes that have only A1 or A2 ones | A topic is data, not code |
 | More base languages | Ukrainian, Belarusian and others | Reasons are stored per language |
 
 Accounts must be finished before the app is available to anyone else.
@@ -626,6 +661,8 @@ new language stops looking foreign.
    explained yet.
 2. A new word appears, and the user guesses its meaning from the pattern.
 3. Only then comes the rule in one sentence, with an honest limit: where the pattern does not work.
+   Three to five common words that break it follow under "Watch out", because exceptions are what
+   people remember.
 
 The keys that were found stay on a small shelf on the home screen. Later, when a word in any topic
 follows a key, the answer screen may remind of it.
@@ -709,5 +746,6 @@ Two steps, each with its own pull requests:
 11. Accounts with email and password. Done. Google comes later.
 12. B1 grammar beyond cases and verbs, in its own section "Sentences", and the first four B1 themes.
     Done. Then the other themes, one pull request for two or three of them.
+13. The missing A1, A2 and B1 topics. Done.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.

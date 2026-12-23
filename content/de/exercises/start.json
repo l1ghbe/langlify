@@ -1,0 +1,388 @@
+{
+  "skill": "de.words.start",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-sta-001",
+      "kind": "word",
+      "before": "",
+      "after": ", ich bin Anna.",
+      "options": [
+        "Tschüs",
+        "Danke",
+        "Hallo"
+      ],
+      "accepted": [
+        "Hallo"
+      ],
+      "translation": {
+        "ru": "Привет, я Анна.",
+        "en": "Hello, I am Anna."
+      },
+      "reason": {
+        "ru": "Hallo говорят при встрече.",
+        "en": "Hallo opens a conversation."
+      },
+      "mistakes": {
+        "Tschüs": {
+          "ru": "Tschüs говорят, когда уходят.",
+          "en": "You say tschüs when you leave."
+        },
+        "Danke": {
+          "ru": "Danke это «спасибо».",
+          "en": "Danke is “thank you”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sta-002",
+      "kind": "word",
+      "before": "Guten ",
+      "after": "! Der Kaffee ist fertig.",
+      "options": [
+        "Abend",
+        "Morgen",
+        "Nacht"
+      ],
+      "accepted": [
+        "Morgen"
+      ],
+      "translation": {
+        "ru": "Доброе утро! Кофе готов.",
+        "en": "Good morning! The coffee is ready."
+      },
+      "reason": {
+        "ru": "Morgen это утро.",
+        "en": "Morgen is the morning."
+      },
+      "mistakes": {
+        "Abend": {
+          "ru": "Abend это вечер.",
+          "en": "Abend is the evening."
+        },
+        "Nacht": {
+          "ru": "Nacht это ночь, и говорят gute Nacht.",
+          "en": "Nacht is the night, and it is gute Nacht."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sta-003",
+      "kind": "word",
+      "before": "Guten ",
+      "after": ", ein Tisch für zwei, bitte.",
+      "options": [
+        "Abend",
+        "Morgen",
+        "Tag"
+      ],
+      "accepted": [
+        "Abend"
+      ],
+      "translation": {
+        "ru": "Добрый вечер, столик на двоих, пожалуйста.",
+        "en": "Good evening, a table for two, please."
+      },
+      "reason": {
+        "ru": "Abend это вечер.",
+        "en": "Abend is the evening."
+      },
+      "mistakes": {
+        "Morgen": {
+          "ru": "Morgen это утро.",
+          "en": "Morgen is the morning."
+        },
+        "Tag": {
+          "ru": "Tag это день.",
+          "en": "Tag is the day."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sta-004",
+      "kind": "word",
+      "before": "",
+      "after": ", bis morgen!",
+      "options": [
+        "Hallo",
+        "Bitte",
+        "Tschüs"
+      ],
+      "accepted": [
+        "Tschüs"
+      ],
+      "translation": {
+        "ru": "Пока, до завтра!",
+        "en": "Bye, see you tomorrow!"
+      },
+      "reason": {
+        "ru": "Tschüs говорят друзьям и часто в магазине.",
+        "en": "Tschüs is for friends, and often for a shop too."
+      },
+      "mistakes": {
+        "Hallo": {
+          "ru": "Hallo говорят при встрече.",
+          "en": "Hallo is for meeting somebody."
+        },
+        "Bitte": {
+          "ru": "Bitte это «пожалуйста».",
+          "en": "Bitte is “please”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sta-005",
+      "kind": "word",
+      "before": "Auf ",
+      "after": ", Herr Klein.",
+      "options": [
+        "Entschuldigung",
+        "Wiedersehen",
+        "Morgen"
+      ],
+      "accepted": [
+        "Wiedersehen"
+      ],
+      "translation": {
+        "ru": "До свидания, господин Кляйн.",
+        "en": "Goodbye, Mr Klein."
+      },
+      "reason": {
+        "ru": "Wieder и sehen: снова увидеться.",
+        "en": "wieder and sehen: to see again."
+      },
+      "mistakes": {
+        "Entschuldigung": {
+          "ru": "Entschuldigung это «извините».",
+          "en": "Entschuldigung is “excuse me”."
+        },
+        "Morgen": {
+          "ru": "Утреннее приветствие это guten Morgen, без auf.",
+          "en": "The morning greeting is guten Morgen, without auf."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sta-006",
+      "kind": "word",
+      "before": "Einen Kaffee, ",
+      "after": ".",
+      "options": [
+        "bitte",
+        "danke",
+        "ja"
+      ],
+      "accepted": [
+        "bitte"
+      ],
+      "translation": {
+        "ru": "Кофе, пожалуйста.",
+        "en": "A coffee, please."
+      },
+      "reason": {
+        "ru": "Когда просишь, добавь bitte.",
+        "en": "Add bitte when you ask."
+      },
+      "mistakes": {
+        "danke": {
+          "ru": "Danke говорят, когда уже получили.",
+          "en": "You say danke when you have got it."
+        },
+        "ja": {
+          "ru": "Ja это «да».",
+          "en": "Ja is “yes”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sta-007",
+      "kind": "word",
+      "before": "Hier ist Ihr Tee. – ",
+      "after": "!",
+      "options": [
+        "Bitte",
+        "Nein",
+        "Danke"
+      ],
+      "accepted": [
+        "Danke"
+      ],
+      "translation": {
+        "ru": "Вот ваш чай. – Спасибо!",
+        "en": "Here is your tea. – Thank you!"
+      },
+      "reason": {
+        "ru": "Danke это «спасибо».",
+        "en": "Danke and “thank” are the same old word."
+      },
+      "mistakes": {
+        "Bitte": {
+          "ru": "Bitte скажет тот, кто принёс чай.",
+          "en": "Bitte is what the waiter says."
+        },
+        "Nein": {
+          "ru": "Nein это «нет».",
+          "en": "Nein is “no”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sta-008",
+      "kind": "word",
+      "before": "",
+      "after": ", wo ist der Bahnhof?",
+      "options": [
+        "Danke",
+        "Entschuldigung",
+        "Tschüs"
+      ],
+      "accepted": [
+        "Entschuldigung"
+      ],
+      "translation": {
+        "ru": "Извините, где вокзал?",
+        "en": "Excuse me, where is the station?"
+      },
+      "reason": {
+        "ru": "С этого слова начинают вопрос незнакомому человеку.",
+        "en": "This word opens a question to a stranger."
+      },
+      "mistakes": {
+        "Danke": {
+          "ru": "Danke скажешь после ответа.",
+          "en": "You say danke after the answer."
+        },
+        "Tschüs": {
+          "ru": "Tschüs говорят, когда уходят.",
+          "en": "You say tschüs when you leave."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sta-009",
+      "kind": "word",
+      "before": "Möchten Sie Zucker? – ",
+      "after": ", danke. Ich trinke Kaffee ohne Zucker.",
+      "options": [
+        "Nein",
+        "Ja",
+        "Hallo"
+      ],
+      "accepted": [
+        "Nein"
+      ],
+      "translation": {
+        "ru": "Хотите сахар? – Нет, спасибо. Я пью кофе без сахара.",
+        "en": "Would you like sugar? – No, thank you. I drink coffee without sugar."
+      },
+      "reason": {
+        "ru": "Nein это «нет».",
+        "en": "Nein is “no”."
+      },
+      "mistakes": {
+        "Ja": {
+          "ru": "Ohne Zucker значит «без сахара», поэтому нет.",
+          "en": "Ohne Zucker is “without sugar”, so the answer is no."
+        },
+        "Hallo": {
+          "ru": "Hallo это приветствие.",
+          "en": "Hallo is a greeting."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sta-010",
+      "kind": "word",
+      "before": "Ich ",
+      "after": " Peter.",
+      "options": [
+        "bitte",
+        "danke",
+        "heiße"
+      ],
+      "accepted": [
+        "heiße"
+      ],
+      "translation": {
+        "ru": "Меня зовут Петер.",
+        "en": "My name is Peter."
+      },
+      "reason": {
+        "ru": "Ich heiße значит «меня зовут».",
+        "en": "Ich heiße means “I am called”."
+      },
+      "mistakes": {
+        "bitte": {
+          "ru": "Bitte это «пожалуйста».",
+          "en": "Bitte is “please”."
+        },
+        "danke": {
+          "ru": "Danke это «спасибо».",
+          "en": "Danke is “thank you”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

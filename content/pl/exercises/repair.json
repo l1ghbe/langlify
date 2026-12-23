@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.repair",
+  "sources": [
+    "https://en.wiktionary.org/wiki/pralka",
+    "https://en.wiktionary.org/wiki/lodówka",
+    "https://en.wiktionary.org/wiki/odkurzacz",
+    "https://en.wiktionary.org/wiki/żelazko",
+    "https://en.wiktionary.org/wiki/ładowarka",
+    "https://en.wiktionary.org/wiki/gniazdko",
+    "https://en.wiktionary.org/wiki/naprawa",
+    "https://en.wiktionary.org/wiki/gwarancja",
+    "https://en.wiktionary.org/wiki/paragon",
+    "https://en.wiktionary.org/wiki/warsztat",
+    "https://en.wiktionary.org/wiki/awaria",
+    "https://en.wiktionary.org/wiki/instrukcja"
+  ],
+  "exercises": [
+    {
+      "id": "pl-rep-001",
+      "kind": "word",
+      "before": "Wstaw mleko do ",
+      "after": ".",
+      "options": [
+        "pralki",
+        "ładowarki",
+        "lodówki"
+      ],
+      "accepted": [
+        "lodówki"
+      ],
+      "translation": {
+        "ru": "Поставь молоко в холодильник.",
+        "en": "Put the milk in the fridge."
+      },
+      "reason": {
+        "ru": "Lodówka это холодильник: внутри lód.",
+        "en": "Lodówka is a fridge: lód is ice."
+      },
+      "mistakes": {
+        "pralki": {
+          "ru": "Pralki от слова pralka: стиральная машина.",
+          "en": "Pralki comes from pralka: washing machine."
+        },
+        "ładowarki": {
+          "ru": "Ładowarki от слова ładowarka: зарядка.",
+          "en": "Ładowarki comes from ładowarka: charger."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-002",
+      "kind": "word",
+      "before": "",
+      "after": " nie wiruje.",
+      "options": [
+        "Lodówka",
+        "Pralka",
+        "Ładowarka"
+      ],
+      "accepted": [
+        "Pralka"
+      ],
+      "translation": {
+        "ru": "Стиральная машина не отжимает.",
+        "en": "The washing machine does not spin."
+      },
+      "reason": {
+        "ru": "Prać это стирать, pralka стирает.",
+        "en": "Prać is to wash clothes, and a pralka does it."
+      },
+      "mistakes": {
+        "Lodówka": {
+          "ru": "Lodówka это холодильник.",
+          "en": "Lodówka means: fridge."
+        },
+        "Ładowarka": {
+          "ru": "Ładowarka это зарядка.",
+          "en": "Ładowarka means: charger."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-003",
+      "kind": "word",
+      "before": "Telefon się rozładował, potrzebuję ",
+      "after": ".",
+      "options": [
+        "ładowarki",
+        "instrukcji",
+        "gwarancji"
+      ],
+      "accepted": [
+        "ładowarki"
+      ],
+      "translation": {
+        "ru": "Телефон разрядился, мне нужна зарядка.",
+        "en": "My phone is flat, I need a charger."
+      },
+      "reason": {
+        "ru": "Ładować это заряжать.",
+        "en": "Ładować is to charge."
+      },
+      "mistakes": {
+        "instrukcji": {
+          "ru": "Instrukcji от слова instrukcja: инструкция.",
+          "en": "Instrukcji comes from instrukcja: instructions."
+        },
+        "gwarancji": {
+          "ru": "Gwarancji от слова gwarancja: гарантия.",
+          "en": "Gwarancji comes from gwarancja: guarantee."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-004",
+      "kind": "word",
+      "before": "Wyprasowałem koszulę nowym ",
+      "after": ".",
+      "options": [
+        "gniazdkiem",
+        "radiem",
+        "żelazkiem"
+      ],
+      "accepted": [
+        "żelazkiem"
+      ],
+      "translation": {
+        "ru": "Я погладил рубашку новым утюгом.",
+        "en": "I ironed the shirt with the new iron. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Żelazko это утюг.",
+        "en": "Żelazko is an iron."
+      },
+      "mistakes": {
+        "gniazdkiem": {
+          "ru": "Gniazdkiem от слова gniazdko: розетка.",
+          "en": "Gniazdkiem comes from gniazdko: socket."
+        },
+        "radiem": {
+          "ru": "Radiem от слова radio: радио.",
+          "en": "Radiem comes from radio: a radio."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-005",
+      "kind": "word",
+      "before": "Nie można zwrócić towaru bez ",
+      "after": ".",
+      "options": [
+        "warsztatu",
+        "paragonu",
+        "odkurzacza"
+      ],
+      "accepted": [
+        "paragonu"
+      ],
+      "translation": {
+        "ru": "Без чека нельзя вернуть товар.",
+        "en": "You cannot return goods without a receipt."
+      },
+      "reason": {
+        "ru": "Paragon это чек из магазина.",
+        "en": "Paragon is a shop receipt."
+      },
+      "mistakes": {
+        "warsztatu": {
+          "ru": "Warsztatu от слова warsztat: мастерская.",
+          "en": "Warsztatu comes from warsztat: workshop, garage."
+        },
+        "odkurzacza": {
+          "ru": "Odkurzacza от слова odkurzacz: пылесос.",
+          "en": "Odkurzacza comes from odkurzacz: vacuum cleaner."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-006",
+      "kind": "word",
+      "before": "",
+      "after": " roweru potrwa dwa dni.",
+      "options": [
+        "Naprawa",
+        "Awaria",
+        "Instrukcja"
+      ],
+      "accepted": [
+        "Naprawa"
+      ],
+      "translation": {
+        "ru": "Ремонт велосипеда займёт два дня.",
+        "en": "The repair of the bike will take two days."
+      },
+      "reason": {
+        "ru": "Naprawa это ремонт вещи.",
+        "en": "Naprawa is the repair of a thing."
+      },
+      "mistakes": {
+        "Awaria": {
+          "ru": "Awaria это поломка, авария.",
+          "en": "Awaria means: breakdown."
+        },
+        "Instrukcja": {
+          "ru": "Instrukcja это инструкция.",
+          "en": "Instrukcja means: instructions."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-007",
+      "kind": "word",
+      "before": "",
+      "after": " jest ważna dwa lata.",
+      "options": [
+        "Lodówka",
+        "Naprawa",
+        "Gwarancja"
+      ],
+      "accepted": [
+        "Gwarancja"
+      ],
+      "translation": {
+        "ru": "Гарантия действует два года.",
+        "en": "The guarantee is valid for two years."
+      },
+      "reason": {
+        "ru": "Gwarancja это гарантия.",
+        "en": "Gwarancja is a guarantee."
+      },
+      "mistakes": {
+        "Lodówka": {
+          "ru": "Lodówka это холодильник.",
+          "en": "Lodówka means: fridge."
+        },
+        "Naprawa": {
+          "ru": "Naprawa это ремонт вещи.",
+          "en": "Naprawa means: repair."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-008",
+      "kind": "word",
+      "before": "Mój samochód jest w ",
+      "after": ".",
+      "options": [
+        "paragonie",
+        "warsztacie",
+        "odkurzaczu"
+      ],
+      "accepted": [
+        "warsztacie"
+      ],
+      "translation": {
+        "ru": "Моя машина в мастерской.",
+        "en": "My car is at the garage."
+      },
+      "reason": {
+        "ru": "Warsztat это мастерская, в том числе для машин.",
+        "en": "Warsztat is a workshop, for cars too."
+      },
+      "mistakes": {
+        "paragonie": {
+          "ru": "Paragonie от слова paragon: чек.",
+          "en": "Paragonie comes from paragon: receipt."
+        },
+        "odkurzaczu": {
+          "ru": "Odkurzaczu от слова odkurzacz: пылесос.",
+          "en": "Odkurzaczu comes from odkurzacz: vacuum cleaner."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-009",
+      "kind": "word",
+      "before": "Nie ma wody, na ulicy jest ",
+      "after": ".",
+      "options": [
+        "awaria",
+        "gwarancja",
+        "instrukcja"
+      ],
+      "accepted": [
+        "awaria"
+      ],
+      "translation": {
+        "ru": "Нет воды: авария на улице.",
+        "en": "There is no water: a pipe has burst in the street."
+      },
+      "reason": {
+        "ru": "Awaria это поломка воды, света, лифта.",
+        "en": "Awaria is when water, power or a lift fails."
+      },
+      "mistakes": {
+        "gwarancja": {
+          "ru": "Gwarancja это гарантия.",
+          "en": "Gwarancja means: guarantee."
+        },
+        "instrukcja": {
+          "ru": "Instrukcja это инструкция.",
+          "en": "Instrukcja means: instructions."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rep-010",
+      "kind": "word",
+      "before": "Przy łóżku nie ma ",
+      "after": ".",
+      "options": [
+        "żelazka",
+        "radia",
+        "gniazdka"
+      ],
+      "accepted": [
+        "gniazdka"
+      ],
+      "translation": {
+        "ru": "Возле кровати нет розетки.",
+        "en": "There is no socket near the bed."
+      },
+      "reason": {
+        "ru": "Gniazdko это розетка.",
+        "en": "Gniazdko is a socket."
+      },
+      "mistakes": {
+        "żelazka": {
+          "ru": "Żelazka от слова żelazko: утюг.",
+          "en": "Żelazka comes from żelazko: iron."
+        },
+        "radia": {
+          "ru": "Radia от слова radio: радио.",
+          "en": "Radia comes from radio: a radio."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

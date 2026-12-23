@@ -1,0 +1,493 @@
+{
+  "skill": "pl.sentence.men",
+  "sources": [
+    "https://elon.io/grammar/polish/pronouns/personal/oni-vs-one",
+    "https://elon.io/grammar/polish/adjectives/agreement-overview",
+    "https://elon.io/grammar/polish/pronouns/demonstrative/ten-ta-to",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-men-001",
+      "kind": "word",
+      "before": "To są ",
+      "after": " panowie.",
+      "options": [
+        "miłe",
+        "miły",
+        "mili"
+      ],
+      "accepted": [
+        "mili"
+      ],
+      "translation": {
+        "ru": "Это приятные мужчины.",
+        "en": "These are nice men."
+      },
+      "reason": {
+        "ru": "О мужчинах: mili, ł меняется на l.",
+        "en": "For men: mili, and ł turns into l."
+      },
+      "mistakes": {
+        "miłe": {
+          "ru": "Miłe говорят о женщинах и вещах: miłe panie.",
+          "en": "Miłe is for women and things: miłe panie."
+        },
+        "miły": {
+          "ru": "Miły это один мужчина.",
+          "en": "Miły is for one man."
+        }
+      },
+      "form": "pl:nom:m1",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-002",
+      "kind": "word",
+      "before": "To są ",
+      "after": " panie.",
+      "options": [
+        "mili",
+        "miłe",
+        "miła"
+      ],
+      "accepted": [
+        "miłe"
+      ],
+      "translation": {
+        "ru": "Это приятные женщины.",
+        "en": "These are nice women."
+      },
+      "reason": {
+        "ru": "Мужчин в группе нет: miłe.",
+        "en": "There is no man in the group: miłe."
+      },
+      "mistakes": {
+        "mili": {
+          "ru": "Mili говорят, если в группе есть мужчина.",
+          "en": "Mili needs a man in the group."
+        },
+        "miła": {
+          "ru": "Miła это одна женщина.",
+          "en": "Miła is for one woman."
+        }
+      },
+      "form": "pl:nom:f",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-003",
+      "kind": "word",
+      "before": "Moi bracia są ",
+      "after": ".",
+      "options": [
+        "wysocy",
+        "wysokie",
+        "wysoki"
+      ],
+      "accepted": [
+        "wysocy"
+      ],
+      "translation": {
+        "ru": "Мои братья высокие.",
+        "en": "My brothers are tall."
+      },
+      "reason": {
+        "ru": "О братьях: wysocy, k меняется на c.",
+        "en": "For brothers: wysocy, and k turns into c."
+      },
+      "mistakes": {
+        "wysokie": {
+          "ru": "Wysokie говорят о вещах и женщинах: wysokie domy.",
+          "en": "Wysokie is for things and women: wysokie domy."
+        },
+        "wysoki": {
+          "ru": "Wysoki это один брат.",
+          "en": "Wysoki is for one brother."
+        }
+      },
+      "form": "pl:nom:m1",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-004",
+      "kind": "word",
+      "before": "Moje koleżanki są ",
+      "after": ".",
+      "options": [
+        "młodzi",
+        "młoda",
+        "młode"
+      ],
+      "accepted": [
+        "młode"
+      ],
+      "translation": {
+        "ru": "Мои подруги молодые.",
+        "en": "My friends (women) are young."
+      },
+      "reason": {
+        "ru": "Только женщины: młode.",
+        "en": "Only women: młode."
+      },
+      "mistakes": {
+        "młodzi": {
+          "ru": "Młodzi говорят, если в группе есть мужчина.",
+          "en": "Młodzi needs a man in the group."
+        },
+        "młoda": {
+          "ru": "Młoda это одна подруга.",
+          "en": "Młoda is for one friend."
+        }
+      },
+      "form": "pl:nom:f",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-005",
+      "kind": "word",
+      "before": "Jan i Anna ",
+      "after": " w domu.",
+      "options": [
+        "były",
+        "byli",
+        "był"
+      ],
+      "accepted": [
+        "byli"
+      ],
+      "translation": {
+        "ru": "Ян и Анна были дома.",
+        "en": "Jan and Anna were at home."
+      },
+      "reason": {
+        "ru": "Среди них есть мужчина: byli.",
+        "en": "There is a man among them: byli."
+      },
+      "mistakes": {
+        "były": {
+          "ru": "Były подошло бы двум женщинам: Ewa i Anna były.",
+          "en": "Były is for two women: Ewa i Anna były."
+        },
+        "był": {
+          "ru": "Był это один Ян.",
+          "en": "Był is only for Jan."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-006",
+      "kind": "word",
+      "before": "Dzieci ",
+      "after": " w szkole.",
+      "options": [
+        "były",
+        "byli",
+        "było"
+      ],
+      "accepted": [
+        "były"
+      ],
+      "translation": {
+        "ru": "Дети были в школе.",
+        "en": "The children were at school."
+      },
+      "reason": {
+        "ru": "Dzieci это «one»: były.",
+        "en": "Dzieci are one: były."
+      },
+      "mistakes": {
+        "byli": {
+          "ru": "Byli говорят о группе с мужчиной, а dzieci сюда не входят.",
+          "en": "Byli is for a group with a man, and dzieci do not count."
+        },
+        "było": {
+          "ru": "Było это один ребёнок: dziecko było.",
+          "en": "Było is for one child: dziecko było."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-007",
+      "kind": "word",
+      "before": "Gdzie są Marek i Kasia? ",
+      "after": " są w kinie.",
+      "options": [
+        "One",
+        "On",
+        "Oni"
+      ],
+      "accepted": [
+        "Oni"
+      ],
+      "translation": {
+        "ru": "Где Марек и Кася? Они в кино.",
+        "en": "Where are Marek and Kasia? They are at the cinema."
+      },
+      "reason": {
+        "ru": "Марек мужчина, поэтому oni.",
+        "en": "Marek is a man, so oni."
+      },
+      "mistakes": {
+        "One": {
+          "ru": "One говорят, если мужчин нет.",
+          "en": "One is for a group without a man."
+        },
+        "On": {
+          "ru": "On это только Марек.",
+          "en": "On is only Marek."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-008",
+      "kind": "word",
+      "before": "",
+      "after": " lekarze pracują w szpitalu.",
+      "options": [
+        "Te",
+        "Ci",
+        "Ten"
+      ],
+      "accepted": [
+        "Ci"
+      ],
+      "translation": {
+        "ru": "Эти врачи работают в больнице.",
+        "en": "These doctors work in a hospital."
+      },
+      "reason": {
+        "ru": "Lekarze группа с мужчинами: ci.",
+        "en": "Lekarze are a group with men: ci."
+      },
+      "mistakes": {
+        "Te": {
+          "ru": "Te говорят о вещах и женщинах: te lekarki.",
+          "en": "Te is for things and women: te lekarki."
+        },
+        "Ten": {
+          "ru": "Ten это один врач.",
+          "en": "Ten is for one doctor."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-009",
+      "kind": "word",
+      "before": "To są ",
+      "after": " nauczyciele.",
+      "options": [
+        "dobrzy",
+        "dobre",
+        "dobry"
+      ],
+      "accepted": [
+        "dobrzy"
+      ],
+      "translation": {
+        "ru": "Это хорошие учителя.",
+        "en": "They are good teachers."
+      },
+      "reason": {
+        "ru": "Об учителях: dobrzy, r меняется на rz.",
+        "en": "For teachers: dobrzy, and r turns into rz."
+      },
+      "mistakes": {
+        "dobre": {
+          "ru": "Dobre говорят о вещах и женщинах: dobre książki.",
+          "en": "Dobre is for things and women: dobre książki."
+        },
+        "dobry": {
+          "ru": "Dobry это один учитель.",
+          "en": "Dobry is for one teacher."
+        }
+      },
+      "form": "pl:nom:m1",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-010",
+      "kind": "word",
+      "before": "Te psy są ",
+      "after": ".",
+      "options": [
+        "duzi",
+        "duży",
+        "duże"
+      ],
+      "accepted": [
+        "duże"
+      ],
+      "translation": {
+        "ru": "Эти собаки большие.",
+        "en": "These dogs are big."
+      },
+      "reason": {
+        "ru": "Животные идут вместе с вещами: duże.",
+        "en": "Animals go with things: duże."
+      },
+      "mistakes": {
+        "duzi": {
+          "ru": "Duzi говорят только о людях: duzi chłopcy.",
+          "en": "Duzi is only for people: duzi chłopcy."
+        },
+        "duży": {
+          "ru": "Duży это одна собака.",
+          "en": "Duży is for one dog."
+        }
+      },
+      "form": "pl:nom:m2",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-011",
+      "kind": "order",
+      "accepted": [
+        "Moi rodzice są mili.",
+        "Mili są moi rodzice."
+      ],
+      "extra": [
+        "moje"
+      ],
+      "translation": {
+        "ru": "Мои родители приятные люди.",
+        "en": "My parents are nice."
+      },
+      "reason": {
+        "ru": "Среди родителей есть мужчина: moi, mili.",
+        "en": "There is a man among parents: moi, mili."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-012",
+      "kind": "order",
+      "accepted": [
+        "Moje siostry były w kinie.",
+        "W kinie były moje siostry.",
+        "Moje siostry w kinie były."
+      ],
+      "extra": [
+        "byli"
+      ],
+      "translation": {
+        "ru": "Мои сёстры были в кино.",
+        "en": "My sisters were at the cinema."
+      },
+      "reason": {
+        "ru": "Мужчин нет: były.",
+        "en": "No man here: były."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-013",
+      "kind": "correct",
+      "accepted": [
+        "Moi koledzy byli na urlopie."
+      ],
+      "wrong": "Moi koledzy były na urlopie.",
+      "translation": {
+        "ru": "Мои коллеги были в отпуске.",
+        "en": "My colleagues were on holiday."
+      },
+      "reason": {
+        "ru": "Koledzy группа с мужчинами: byli.",
+        "en": "Koledzy are a group with men: byli."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-men-014",
+      "kind": "translate",
+      "accepted": [
+        "To są młodzi lekarze.",
+        "To młodzi lekarze."
+      ],
+      "hint": "to, być, młody, lekarz",
+      "translation": {
+        "ru": "Это молодые врачи.",
+        "en": "These are young doctors."
+      },
+      "reason": {
+        "ru": "О врачах: młodzi, d меняется на dz.",
+        "en": "For doctors: młodzi, and d turns into dz."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

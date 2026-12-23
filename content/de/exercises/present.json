@@ -1,0 +1,491 @@
+{
+  "skill": "de.verb.present",
+  "sources": [
+    "https://elon.io/grammar/german/verbs/present/regular",
+    "https://elon.io/grammar/german/verbs/present/sein-haben-werden-present",
+    "https://elon.io/grammar/german/verbs/present/strong-vowel-change-e-i",
+    "https://elon.io/grammar/german/syntax/v2-word-order"
+  ],
+  "exercises": [
+    {
+      "id": "de-prt-001",
+      "kind": "ending",
+      "before": "Ich wohn",
+      "after": " in Berlin.",
+      "options": [
+        "st",
+        "t",
+        "e"
+      ],
+      "accepted": [
+        "e"
+      ],
+      "translation": {
+        "ru": "Я живу в Берлине.",
+        "en": "I live in Berlin."
+      },
+      "reason": {
+        "ru": "С ich окончание -e.",
+        "en": "With ich the ending is -e."
+      },
+      "mistakes": {
+        "st": {
+          "ru": "-st говорят о «ты»: du wohnst.",
+          "en": "-st goes with du: du wohnst."
+        },
+        "t": {
+          "ru": "-t говорят о «он, она»: er wohnt.",
+          "en": "-t goes with er and sie: er wohnt."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-002",
+      "kind": "ending",
+      "before": "Woher komm",
+      "after": " du?",
+      "options": [
+        "e",
+        "st",
+        "t"
+      ],
+      "accepted": [
+        "st"
+      ],
+      "translation": {
+        "ru": "Откуда ты?",
+        "en": "Where are you from?"
+      },
+      "reason": {
+        "ru": "С du окончание -st.",
+        "en": "With du the ending is -st."
+      },
+      "mistakes": {
+        "e": {
+          "ru": "-e бывает с ich: ich komme.",
+          "en": "-e goes with ich: ich komme."
+        },
+        "t": {
+          "ru": "-t бывает с er, sie и ihr.",
+          "en": "-t goes with er, sie and ihr."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-003",
+      "kind": "ending",
+      "before": "Maria lern",
+      "after": " Deutsch.",
+      "options": [
+        "t",
+        "en",
+        "st"
+      ],
+      "accepted": [
+        "t"
+      ],
+      "translation": {
+        "ru": "Мария учит немецкий.",
+        "en": "Maria is learning German."
+      },
+      "reason": {
+        "ru": "Maria это «она», поэтому -t.",
+        "en": "Maria is “she”, so -t. English has -s in the same place."
+      },
+      "mistakes": {
+        "en": {
+          "ru": "-en бывает с wir и sie: Мария одна.",
+          "en": "-en goes with wir and with “they”. Maria is one person."
+        },
+        "st": {
+          "ru": "-st бывает только с du.",
+          "en": "-st goes only with du."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-004",
+      "kind": "ending",
+      "before": "Wir geh",
+      "after": " ins Kino.",
+      "options": [
+        "e",
+        "t",
+        "en"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "translation": {
+        "ru": "Мы идём в кино.",
+        "en": "We are going to the cinema."
+      },
+      "reason": {
+        "ru": "С wir глагол как в словаре: gehen.",
+        "en": "With wir the verb looks as in the dictionary: gehen."
+      },
+      "mistakes": {
+        "e": {
+          "ru": "-e бывает с ich.",
+          "en": "-e goes with ich."
+        },
+        "t": {
+          "ru": "-t бывает с ihr: ihr geht.",
+          "en": "-t goes with ihr: ihr geht."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-005",
+      "kind": "ending",
+      "before": "Was mach",
+      "after": " ihr heute?",
+      "options": [
+        "st",
+        "t",
+        "en"
+      ],
+      "accepted": [
+        "t"
+      ],
+      "translation": {
+        "ru": "Что вы сегодня делаете? (Вопрос друзьям.)",
+        "en": "What are you doing today? (To several friends.)"
+      },
+      "reason": {
+        "ru": "С ihr окончание -t.",
+        "en": "With ihr the ending is -t."
+      },
+      "mistakes": {
+        "st": {
+          "ru": "-st это одному: was machst du?",
+          "en": "-st is for one person: was machst du?"
+        },
+        "en": {
+          "ru": "-en бывает с wir и с вежливым Sie.",
+          "en": "-en goes with wir and with the polite Sie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-006",
+      "kind": "word",
+      "before": "Ich ",
+      "after": " Anna.",
+      "options": [
+        "bin",
+        "ist",
+        "bist"
+      ],
+      "accepted": [
+        "bin"
+      ],
+      "translation": {
+        "ru": "Я Анна.",
+        "en": "I am Anna."
+      },
+      "reason": {
+        "ru": "По-русски глагола нет, а в немецком нужен: ich bin.",
+        "en": "Ich bin is “I am”."
+      },
+      "mistakes": {
+        "ist": {
+          "ru": "Ist бывает с er и sie.",
+          "en": "Ist goes with er and sie, like “is”."
+        },
+        "bist": {
+          "ru": "Bist бывает с du.",
+          "en": "Bist goes with du."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-007",
+      "kind": "word",
+      "before": "Du ",
+      "after": " sehr nett.",
+      "options": [
+        "bin",
+        "seid",
+        "bist"
+      ],
+      "accepted": [
+        "bist"
+      ],
+      "translation": {
+        "ru": "Ты очень милый человек.",
+        "en": "You are very nice."
+      },
+      "reason": {
+        "ru": "С du говорят bist.",
+        "en": "With du it is bist."
+      },
+      "mistakes": {
+        "bin": {
+          "ru": "Bin бывает только с ich.",
+          "en": "Bin goes only with ich."
+        },
+        "seid": {
+          "ru": "Seid говорят нескольким: ihr seid.",
+          "en": "Seid is for several people: ihr seid."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-008",
+      "kind": "word",
+      "before": "Meine Eltern ",
+      "after": " in Berlin.",
+      "options": [
+        "ist",
+        "sind",
+        "seid"
+      ],
+      "accepted": [
+        "sind"
+      ],
+      "translation": {
+        "ru": "Мои родители в Берлине.",
+        "en": "My parents are in Berlin."
+      },
+      "reason": {
+        "ru": "Родители это «они», поэтому sind.",
+        "en": "Parents are “they”, so sind."
+      },
+      "mistakes": {
+        "ist": {
+          "ru": "Ist говорят об одном, а родителей двое.",
+          "en": "Ist is for one person, and parents are two."
+        },
+        "seid": {
+          "ru": "Seid бывает только с ihr.",
+          "en": "Seid goes only with ihr."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-009",
+      "kind": "word",
+      "before": "",
+      "after": " du heute Zeit?",
+      "options": [
+        "Hast",
+        "Habe",
+        "Hat"
+      ],
+      "accepted": [
+        "Hast"
+      ],
+      "translation": {
+        "ru": "У тебя есть сегодня время?",
+        "en": "Do you have time today?"
+      },
+      "reason": {
+        "ru": "С du говорят hast. Вопрос начинается с глагола.",
+        "en": "With du it is hast. The question starts with the verb. There is no “do”."
+      },
+      "mistakes": {
+        "Habe": {
+          "ru": "Habe бывает с ich.",
+          "en": "Habe goes with ich."
+        },
+        "Hat": {
+          "ru": "Hat бывает с er и sie.",
+          "en": "Hat goes with er and sie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-010",
+      "kind": "word",
+      "before": "Er ",
+      "after": " gut Deutsch.",
+      "options": [
+        "sprecht",
+        "sprechen",
+        "spricht"
+      ],
+      "accepted": [
+        "spricht"
+      ],
+      "translation": {
+        "ru": "Он хорошо говорит по-немецки.",
+        "en": "He speaks German well."
+      },
+      "reason": {
+        "ru": "В sprechen с du и er гласный e меняется на i: spricht.",
+        "en": "In sprechen the e turns into i with du and er: spricht."
+      },
+      "mistakes": {
+        "sprecht": {
+          "ru": "Sprecht бывает с ihr.",
+          "en": "Sprecht goes with ihr."
+        },
+        "sprechen": {
+          "ru": "Sprechen бывает с wir и sie.",
+          "en": "Sprechen goes with wir and with “they”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-011",
+      "kind": "order",
+      "accepted": [
+        "Heute gehe ich ins Kino.",
+        "Ich gehe heute ins Kino.",
+        "Ins Kino gehe ich heute."
+      ],
+      "extra": [
+        "geht",
+        "gehst"
+      ],
+      "translation": {
+        "ru": "Сегодня я иду в кино.",
+        "en": "Today I am going to the cinema."
+      },
+      "reason": {
+        "ru": "Глагол на втором месте: heute gehe ich или ich gehe heute.",
+        "en": "The verb is second: heute gehe ich, or ich gehe heute."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-012",
+      "kind": "order",
+      "accepted": [
+        "Wo wohnt deine Schwester?"
+      ],
+      "extra": [
+        "wohnst",
+        "wohne"
+      ],
+      "translation": {
+        "ru": "Где живёт твоя сестра?",
+        "en": "Where does your sister live?"
+      },
+      "reason": {
+        "ru": "Сестра это «она», поэтому wohnt.",
+        "en": "Your sister is “she”, so wohnt."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-013",
+      "kind": "correct",
+      "accepted": [
+        "Mein Bruder arbeitet in Berlin."
+      ],
+      "wrong": "Mein Bruder arbeiten in Berlin.",
+      "translation": {
+        "ru": "Мой брат работает в Берлине.",
+        "en": "My brother works in Berlin."
+      },
+      "reason": {
+        "ru": "Брат это «он»: arbeitet. После t добавляется e.",
+        "en": "A brother is “he”: arbeitet, with an extra e after t."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prt-014",
+      "kind": "translate",
+      "accepted": [
+        "Wir wohnen in Berlin und lernen Deutsch.",
+        "Wir wohnen in Berlin und wir lernen Deutsch.",
+        "Wir leben in Berlin und lernen Deutsch.",
+        "Wir leben in Berlin und wir lernen Deutsch.",
+        "In Berlin wohnen wir und lernen Deutsch."
+      ],
+      "hint": "wohnen, in Berlin, lernen, Deutsch",
+      "translation": {
+        "ru": "Мы живём в Берлине и учим немецкий.",
+        "en": "We live in Berlin and are learning German."
+      },
+      "reason": {
+        "ru": "С wir окончание -en у обоих глаголов.",
+        "en": "With wir both verbs end in -en."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

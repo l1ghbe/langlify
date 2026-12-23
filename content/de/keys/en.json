@@ -1,0 +1,221 @@
+{
+  "language": "de",
+  "known": "en",
+  "sources": [
+    "https://en.wikipedia.org/wiki/High_German_consonant_shift",
+    "https://en.wikipedia.org/wiki/Grimm%27s_law",
+    "https://elon.io/grammar/german/nouns/gender/overview"
+  ],
+  "keys": [
+    {
+      "code": "de.key.en.water",
+      "sign": "ss = t",
+      "title": "Where German has ss or ß, English has t",
+      "pairs": [
+        {
+          "word": "Wa[ss]er",
+          "meaning": "wa[t]er"
+        },
+        {
+          "word": "be[ss]er",
+          "meaning": "be[tt]er"
+        },
+        {
+          "word": "e[ss]en",
+          "meaning": "ea[t]"
+        }
+      ],
+      "guess": {
+        "word": "Fu[ß]",
+        "options": [
+          "food",
+          "foot",
+          "fuss"
+        ],
+        "answer": "foot"
+      },
+      "rule": "The two languages were once one. In the south people started to say s where the north kept t.",
+      "limit": "It works for old words inside or at the end. Klasse is simply “class”.",
+      "opens": [
+        {
+          "word": "Stra[ß]e",
+          "meaning": "stree[t]"
+        },
+        {
+          "word": "wei[ß]",
+          "meaning": "whi[t]e"
+        },
+        {
+          "word": "Nu[ss]",
+          "meaning": "nu[t]"
+        },
+        {
+          "word": "gro[ß]",
+          "meaning": "grea[t]"
+        },
+        {
+          "word": "hei[ß]",
+          "meaning": "ho[t]"
+        }
+      ]
+    },
+    {
+      "code": "de.key.en.three",
+      "sign": "d = th",
+      "title": "Where German has d, English has th",
+      "pairs": [
+        {
+          "word": "[d]rei",
+          "meaning": "[th]ree"
+        },
+        {
+          "word": "[d]anken",
+          "meaning": "[th]ank"
+        },
+        {
+          "word": "Bru[d]er",
+          "meaning": "bro[th]er"
+        }
+      ],
+      "guess": {
+        "word": "[D]orn",
+        "options": [
+          "door",
+          "torn",
+          "thorn"
+        ],
+        "answer": "thorn"
+      },
+      "rule": "English kept the old sound th. German lost it and says d.",
+      "limit": "Not every d is a th: Land is “land”, and Hand is “hand”.",
+      "opens": [
+        {
+          "word": "[d]enken",
+          "meaning": "[th]ink"
+        },
+        {
+          "word": "[d]ick",
+          "meaning": "[th]ick"
+        },
+        {
+          "word": "Er[d]e",
+          "meaning": "ear[th]"
+        },
+        {
+          "word": "Fe[d]er",
+          "meaning": "fea[th]er"
+        },
+        {
+          "word": "Ba[d]",
+          "meaning": "ba[th]"
+        }
+      ]
+    },
+    {
+      "code": "de.key.en.pepper",
+      "sign": "pf = p",
+      "title": "Where German has pf or ff, English has p",
+      "pairs": [
+        {
+          "word": "A[pf]el",
+          "meaning": "a[pp]le"
+        },
+        {
+          "word": "[Pf]e[ff]er",
+          "meaning": "[p]e[pp]er"
+        },
+        {
+          "word": "[Pf]lanze",
+          "meaning": "[p]lant"
+        }
+      ],
+      "guess": {
+        "word": "[Pf]anne",
+        "options": [
+          "fan",
+          "pan",
+          "funny"
+        ],
+        "answer": "pan"
+      },
+      "rule": "It is the same change as with water: a short p grew into pf or f.",
+      "limit": "A plain f at the start stays f: Fisch is “fish”.",
+      "opens": [
+        {
+          "word": "[Pf]und",
+          "meaning": "[p]ound"
+        },
+        {
+          "word": "Schi[ff]",
+          "meaning": "shi[p]"
+        },
+        {
+          "word": "o[ff]en",
+          "meaning": "o[p]en"
+        },
+        {
+          "word": "hel[f]en",
+          "meaning": "hel[p]"
+        },
+        {
+          "word": "schla[f]en",
+          "meaning": "slee[p]"
+        }
+      ]
+    },
+    {
+      "code": "de.key.en.build",
+      "sign": "A + B",
+      "title": "Long words are short words side by side",
+      "pairs": [
+        {
+          "word": "Hand[schuh]",
+          "meaning": "hand + [shoe] = glove"
+        },
+        {
+          "word": "Kranken[haus]",
+          "meaning": "sick + [house] = hospital"
+        },
+        {
+          "word": "Haus[tür]",
+          "meaning": "house + [door] = front door"
+        }
+      ],
+      "guess": {
+        "word": "Haus[schuh]",
+        "options": [
+          "slipper",
+          "shoe shop",
+          "front door"
+        ],
+        "answer": "slipper"
+      },
+      "rule": "Read a long word from the end. The last part says what it is, the first part says which one. It also gives the article: das Haus, das Krankenhaus.",
+      "limit": "The whole can mean more than its parts: a Krankenhaus is not just any house with somebody sick in it.",
+      "opens": [
+        {
+          "word": "Apfel[saft]",
+          "meaning": "apple + [juice]"
+        },
+        {
+          "word": "Schlaf[zimmer]",
+          "meaning": "sleep + [room] = bedroom"
+        },
+        {
+          "word": "Kinder[garten]",
+          "meaning": "children + [garden]"
+        },
+        {
+          "word": "Wörter[buch]",
+          "meaning": "words + [book] = dictionary"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

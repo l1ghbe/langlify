@@ -29,7 +29,7 @@ def test_written_parts_take_the_time_of_the_written_exam() -> None:
 
 
 def test_every_grammar_topic_of_the_app_is_in_the_exam() -> None:
-    content = read_content(get_settings().content_dir)
+    content = read_content(get_settings().content_dir, "pl")
     [page], [course] = content.exams, content.courses
     grammar = [
         topic.code for topic in course.topics if topic.code.startswith(("pl.case.", "pl.verb."))

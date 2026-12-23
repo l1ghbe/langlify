@@ -18,7 +18,7 @@ import { useTargetLanguage } from "../targetLanguage";
 import { Notice } from "./Notice";
 import { isDone } from "./Progress";
 import { HomeSkeleton } from "./Skeleton";
-import { MissingStep, Step } from "./Step";
+import { MissingStep, Step, WideStep } from "./Step";
 import { Title } from "./Title";
 
 interface DateProps {
@@ -80,9 +80,11 @@ function ExamDate({ sessions, chosen, onChoose }: DateProps) {
   );
 }
 
-/** The topic as this exam needs it: without the parts of higher levels. */
-function forExam(topic: Topic, levels: string[]) {
-  const parts = topic.parts.filter((part) => levels.includes(part.level));
+/** Topics as this exam needs them: without the parts of higher levels. */
+function forExam(topics: Topic[], levels: string[]) {
+  const parts = topics
+    .flatMap((topic) => topic.parts)
+    .filter((part) => levels.includes(part.level));
   const sum = (key: "total" | "answered" | "due") =>
     parts.reduce((result, part) => result + part[key], 0);
   return {
@@ -112,7 +114,7 @@ function Group({ group, topics, levels }: GroupProps) {
       {rows.length > 0 && (
         <p className="level-progress">
           {t("levelProgress", {
-            done: rows.filter((topic) => forExam(topic, levels).done).length,
+            done: rows.filter((topic) => forExam([topic], levels).done).length,
             total: rows.length,
           })}
         </p>
@@ -134,12 +136,23 @@ function Group({ group, topics, levels }: GroupProps) {
         <ul className="steps">
           {group.items.map((item) => {
             const topic = topics.get(item.topic ?? "");
+            const others = related(item);
+            if (others.length > 0)
+              return (
+                <WideStep
+                  key={item.title}
+                  title={item.title ?? ""}
+                  example={item.example}
+                  topics={others}
+                  {...forExam(others, levels)}
+                />
+              );
             return topic ? (
               <Step
                 key={topic.code}
                 name={topic.name}
                 question={topic.title}
-                {...forExam(topic, levels)}
+                {...forExam([topic], levels)}
                 href={topic.total ? codePath(topic.code) : null}
               />
             ) : (

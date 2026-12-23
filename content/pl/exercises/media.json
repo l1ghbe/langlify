@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.media",
+  "sources": [
+    "https://en.wiktionary.org/wiki/strona",
+    "https://en.wiktionary.org/wiki/hasło",
+    "https://en.wiktionary.org/wiki/komputer",
+    "https://en.wiktionary.org/wiki/ekran",
+    "https://en.wiktionary.org/wiki/wiadomości",
+    "https://en.wiktionary.org/wiki/gazeta",
+    "https://en.wiktionary.org/wiki/telewizja",
+    "https://en.wiktionary.org/wiki/radio",
+    "https://en.wiktionary.org/wiki/serial",
+    "https://en.wiktionary.org/wiki/artykuł",
+    "https://en.wiktionary.org/wiki/plik",
+    "https://en.wiktionary.org/wiki/reklama"
+  ],
+  "exercises": [
+    {
+      "id": "pl-mda-001",
+      "kind": "word",
+      "before": "Jakie jest ",
+      "after": " do wifi?",
+      "options": [
+        "radio",
+        "konto",
+        "hasło"
+      ],
+      "accepted": [
+        "hasło"
+      ],
+      "translation": {
+        "ru": "Какой пароль от вайфая?",
+        "en": "What is the wifi password?"
+      },
+      "reason": {
+        "ru": "Hasło это пароль.",
+        "en": "Hasło is a password."
+      },
+      "mistakes": {
+        "radio": {
+          "ru": "Radio это радио.",
+          "en": "Radio means: radio."
+        },
+        "konto": {
+          "ru": "Konto это счёт.",
+          "en": "Konto means: an account."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-002",
+      "kind": "word",
+      "before": "Ta ",
+      "after": " nie działa.",
+      "options": [
+        "gazeta",
+        "strona",
+        "reklama"
+      ],
+      "accepted": [
+        "strona"
+      ],
+      "translation": {
+        "ru": "Этот сайт не работает.",
+        "en": "This website does not work."
+      },
+      "reason": {
+        "ru": "Strona internetowa это сайт.",
+        "en": "Strona internetowa is a website."
+      },
+      "mistakes": {
+        "gazeta": {
+          "ru": "Gazeta это газета.",
+          "en": "Gazeta means: newspaper."
+        },
+        "reklama": {
+          "ru": "Reklama это реклама.",
+          "en": "Reklama means: advertisement."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-003",
+      "kind": "word",
+      "before": "Dziadek słucha ",
+      "after": ".",
+      "options": [
+        "radia",
+        "hasła",
+        "kina"
+      ],
+      "accepted": [
+        "radia"
+      ],
+      "translation": {
+        "ru": "Дедушка слушает радио.",
+        "en": "Grandpa is listening to the radio."
+      },
+      "reason": {
+        "ru": "Radio по-польски меняется: radia.",
+        "en": "Radio changes: radia."
+      },
+      "mistakes": {
+        "hasła": {
+          "ru": "Hasła от слова hasło: пароль.",
+          "en": "Hasła comes from hasło: password."
+        },
+        "kina": {
+          "ru": "Kina это кино.",
+          "en": "Kina means: a cinema."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-004",
+      "kind": "word",
+      "before": "Wieczorem oglądamy ",
+      "after": ".",
+      "options": [
+        "plik",
+        "komputer",
+        "serial"
+      ],
+      "accepted": [
+        "serial"
+      ],
+      "translation": {
+        "ru": "Вечером мы смотрим сериал.",
+        "en": "In the evening we watch a series."
+      },
+      "reason": {
+        "ru": "Serial это сериал.",
+        "en": "Serial is a TV series."
+      },
+      "mistakes": {
+        "plik": {
+          "ru": "Plik это файл.",
+          "en": "Plik means: file."
+        },
+        "komputer": {
+          "ru": "Komputer это компьютер.",
+          "en": "Komputer means: computer."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-005",
+      "kind": "word",
+      "before": "Wyślij mi ten ",
+      "after": ".",
+      "options": [
+        "ekran",
+        "plik",
+        "serial"
+      ],
+      "accepted": [
+        "plik"
+      ],
+      "translation": {
+        "ru": "Пришли мне этот файл.",
+        "en": "Send me this file."
+      },
+      "reason": {
+        "ru": "Plik это файл.",
+        "en": "Plik is a file."
+      },
+      "mistakes": {
+        "ekran": {
+          "ru": "Ekran это экран.",
+          "en": "Ekran means: screen."
+        },
+        "serial": {
+          "ru": "Serial это сериал.",
+          "en": "Serial means: TV series."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-006",
+      "kind": "word",
+      "before": "Przeczytałem ",
+      "after": " o Krakowie.",
+      "options": [
+        "artykuł",
+        "ekran",
+        "film"
+      ],
+      "accepted": [
+        "artykuł"
+      ],
+      "translation": {
+        "ru": "Я прочитал статью о Кракове. (Говорит мужчина.)",
+        "en": "I read an article about Kraków. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Artykuł это статья.",
+        "en": "Artykuł is an article."
+      },
+      "mistakes": {
+        "ekran": {
+          "ru": "Ekran это экран.",
+          "en": "Ekran means: screen."
+        },
+        "film": {
+          "ru": "Film это фильм.",
+          "en": "Film means: a film."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-007",
+      "kind": "word",
+      "before": "Słyszałam to w ",
+      "after": ".",
+      "options": [
+        "reklamach",
+        "gazetach",
+        "wiadomościach"
+      ],
+      "accepted": [
+        "wiadomościach"
+      ],
+      "translation": {
+        "ru": "Я слышала это в новостях. (Говорит женщина.)",
+        "en": "I heard it on the news. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Wiadomości во множественном числе это новости.",
+        "en": "Wiadomości in the plural is the news."
+      },
+      "mistakes": {
+        "reklamach": {
+          "ru": "Reklamach от слова reklama: реклама.",
+          "en": "Reklamach comes from reklama: advertisement."
+        },
+        "gazetach": {
+          "ru": "Gazetach от слова gazeta: газета.",
+          "en": "Gazetach comes from gazeta: newspaper."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-008",
+      "kind": "word",
+      "before": "Kup ",
+      "after": ".",
+      "options": [
+        "reklamę",
+        "gazetę",
+        "telewizję"
+      ],
+      "accepted": [
+        "gazetę"
+      ],
+      "translation": {
+        "ru": "Купи газету.",
+        "en": "Buy a newspaper."
+      },
+      "reason": {
+        "ru": "Gazeta это газета.",
+        "en": "Gazeta is a newspaper."
+      },
+      "mistakes": {
+        "reklamę": {
+          "ru": "Reklamę от слова reklama: реклама.",
+          "en": "Reklamę comes from reklama: advertisement."
+        },
+        "telewizję": {
+          "ru": "Telewizję от слова telewizja: телевидение.",
+          "en": "Telewizję comes from telewizja: television."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-009",
+      "kind": "word",
+      "before": "",
+      "after": " jest za długa.",
+      "options": [
+        "Reklama",
+        "Gazeta",
+        "Strona"
+      ],
+      "accepted": [
+        "Reklama"
+      ],
+      "translation": {
+        "ru": "Реклама слишком длинная.",
+        "en": "The advert is too long."
+      },
+      "reason": {
+        "ru": "Reklama это реклама.",
+        "en": "Reklama is an advertisement."
+      },
+      "mistakes": {
+        "Gazeta": {
+          "ru": "Gazeta это газета.",
+          "en": "Gazeta means: newspaper."
+        },
+        "Strona": {
+          "ru": "Strona это страница, сайт.",
+          "en": "Strona means: page, website."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-010",
+      "kind": "word",
+      "before": "",
+      "after": " telefonu jest zbity.",
+      "options": [
+        "Plik",
+        "Artykuł",
+        "Ekran"
+      ],
+      "accepted": [
+        "Ekran"
+      ],
+      "translation": {
+        "ru": "Экран телефона разбит.",
+        "en": "The phone screen is broken."
+      },
+      "reason": {
+        "ru": "Ekran это экран.",
+        "en": "Ekran is a screen."
+      },
+      "mistakes": {
+        "Plik": {
+          "ru": "Plik это файл.",
+          "en": "Plik means: file."
+        },
+        "Artykuł": {
+          "ru": "Artykuł это статья.",
+          "en": "Artykuł means: article."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

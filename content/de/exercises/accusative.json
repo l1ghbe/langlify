@@ -1,0 +1,488 @@
+{
+  "skill": "de.case.accusative",
+  "sources": [
+    "https://elon.io/grammar/german/cases/accusative/functions",
+    "https://elon.io/grammar/german/cases/accusative/prepositions",
+    "https://elon.io/grammar/german/articles/kein"
+  ],
+  "exercises": [
+    {
+      "id": "de-acc-001",
+      "kind": "word",
+      "before": "Ich möchte ",
+      "after": " Kaffee.",
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "accepted": [
+        "einen"
+      ],
+      "translation": {
+        "ru": "Я хочу кофе.",
+        "en": "I would like a coffee."
+      },
+      "reason": {
+        "ru": "Der Kaffee мужского рода, поэтому einen.",
+        "en": "Der Kaffee is masculine, so einen."
+      },
+      "mistakes": {
+        "ein": {
+          "ru": "Ein остаётся после sein, а здесь ты чего-то хочешь.",
+          "en": "Ein stays after sein. Here you want something."
+        },
+        "eine": {
+          "ru": "Eine для женского рода, а Kaffee мужского.",
+          "en": "Eine is for feminine words. Kaffee is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-002",
+      "kind": "word",
+      "before": "Ich lese ",
+      "after": " Zeitung.",
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "accepted": [
+        "eine"
+      ],
+      "translation": {
+        "ru": "Я читаю газету.",
+        "en": "I am reading a newspaper."
+      },
+      "reason": {
+        "ru": "Die Zeitung женского рода, у него ничего не меняется.",
+        "en": "Die Zeitung is feminine, and feminine words do not change."
+      },
+      "mistakes": {
+        "ein": {
+          "ru": "Ein для мужского и среднего рода.",
+          "en": "Ein is for masculine and neuter words."
+        },
+        "einen": {
+          "ru": "Einen только для мужского рода.",
+          "en": "Einen is only for masculine words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-003",
+      "kind": "word",
+      "before": "Wir haben ",
+      "after": " Kind.",
+      "options": [
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "accepted": [
+        "ein"
+      ],
+      "translation": {
+        "ru": "У нас есть ребёнок.",
+        "en": "We have a child."
+      },
+      "reason": {
+        "ru": "Das Kind среднего рода, ein не меняется.",
+        "en": "Das Kind is neuter, so ein does not change."
+      },
+      "mistakes": {
+        "einen": {
+          "ru": "Einen только для мужского рода, а Kind среднего.",
+          "en": "Einen is only for masculine words. Kind is neuter."
+        },
+        "eine": {
+          "ru": "Eine для женского рода.",
+          "en": "Eine is for feminine words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-004",
+      "kind": "word",
+      "before": "Ich sehe ",
+      "after": " Mann.",
+      "options": [
+        "der",
+        "die",
+        "den"
+      ],
+      "accepted": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Я вижу мужчину.",
+        "en": "I can see the man."
+      },
+      "reason": {
+        "ru": "Der Mann становится den Mann.",
+        "en": "Der Mann turns into den Mann, like he into him."
+      },
+      "mistakes": {
+        "der": {
+          "ru": "Der это тот, кто делает сам. А здесь его видят.",
+          "en": "Der is the one who acts. Here somebody sees him."
+        },
+        "die": {
+          "ru": "Die для женского рода.",
+          "en": "Die is for feminine words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-005",
+      "kind": "word",
+      "before": "Kaufst du ",
+      "after": " Lampe?",
+      "options": [
+        "den",
+        "die",
+        "der"
+      ],
+      "accepted": [
+        "die"
+      ],
+      "translation": {
+        "ru": "Ты покупаешь лампу?",
+        "en": "Are you buying the lamp?"
+      },
+      "reason": {
+        "ru": "Die Lampe женского рода, поэтому не меняется.",
+        "en": "Die Lampe is feminine, so nothing changes."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "Den только для мужского рода.",
+          "en": "Den is only for masculine words."
+        },
+        "der": {
+          "ru": "Der для мужского рода, и только если предмет сам что-то делает.",
+          "en": "Der is for a masculine word that is the subject."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-006",
+      "kind": "word",
+      "before": "Ich nehme ",
+      "after": " Brot.",
+      "options": [
+        "das",
+        "den",
+        "die"
+      ],
+      "accepted": [
+        "das"
+      ],
+      "translation": {
+        "ru": "Я возьму хлеб.",
+        "en": "I will take the bread."
+      },
+      "reason": {
+        "ru": "Das Brot среднего рода, поэтому не меняется.",
+        "en": "Das Brot is neuter, so nothing changes."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "Den только для мужского рода, а Brot среднего.",
+          "en": "Den is only for masculine words. Brot is neuter."
+        },
+        "die": {
+          "ru": "Die для женского рода.",
+          "en": "Die is for feminine words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-007",
+      "kind": "word",
+      "before": "Das ist ",
+      "after": " Tisch.",
+      "options": [
+        "einen",
+        "eine",
+        "ein"
+      ],
+      "accepted": [
+        "ein"
+      ],
+      "translation": {
+        "ru": "Это стол.",
+        "en": "This is a table."
+      },
+      "reason": {
+        "ru": "После sein артикль как в словаре: ein Tisch.",
+        "en": "After sein the article is the basic one: ein Tisch."
+      },
+      "mistakes": {
+        "einen": {
+          "ru": "После ist предмет только называют, ничего не меняется.",
+          "en": "After ist you only name the thing, so nothing changes."
+        },
+        "eine": {
+          "ru": "Eine для женского рода, а Tisch мужского.",
+          "en": "Eine is for feminine words. Tisch is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-008",
+      "kind": "word",
+      "before": "Ich habe ",
+      "after": " Bruder, aber keine Schwester.",
+      "options": [
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "accepted": [
+        "einen"
+      ],
+      "translation": {
+        "ru": "У меня есть брат, но нет сестры.",
+        "en": "I have a brother but no sister."
+      },
+      "reason": {
+        "ru": "Haben требует Akkusativ: einen Bruder.",
+        "en": "Haben takes the Akkusativ: einen Bruder."
+      },
+      "mistakes": {
+        "ein": {
+          "ru": "После haben мужской род меняется.",
+          "en": "After haben a masculine word changes."
+        },
+        "eine": {
+          "ru": "Eine для женского рода: eine Schwester.",
+          "en": "Eine is for feminine words: eine Schwester."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-009",
+      "kind": "word",
+      "before": "Das Geschenk ist für ",
+      "after": " Vater.",
+      "options": [
+        "den",
+        "der",
+        "die"
+      ],
+      "accepted": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Подарок для папы.",
+        "en": "The present is for the father."
+      },
+      "reason": {
+        "ru": "После für всегда Akkusativ: für den Vater.",
+        "en": "Für always takes the Akkusativ: für den Vater."
+      },
+      "mistakes": {
+        "der": {
+          "ru": "После für артикль der меняется.",
+          "en": "After für the article der changes."
+        },
+        "die": {
+          "ru": "Die для женского рода: für die Mutter.",
+          "en": "Die is for feminine words: für die Mutter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-010",
+      "kind": "word",
+      "before": "Ich habe heute ",
+      "after": " Zeit.",
+      "options": [
+        "kein",
+        "keinen",
+        "keine"
+      ],
+      "accepted": [
+        "keine"
+      ],
+      "translation": {
+        "ru": "У меня сегодня нет времени.",
+        "en": "I have no time today."
+      },
+      "reason": {
+        "ru": "Die Zeit женского рода, поэтому keine.",
+        "en": "Die Zeit is feminine, so keine."
+      },
+      "mistakes": {
+        "kein": {
+          "ru": "Kein для мужского и среднего рода.",
+          "en": "Kein is for masculine and neuter words."
+        },
+        "keinen": {
+          "ru": "Keinen только для мужского рода.",
+          "en": "Keinen is only for masculine words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-011",
+      "kind": "order",
+      "accepted": [
+        "Am Abend trinke ich einen Tee.",
+        "Ich trinke am Abend einen Tee.",
+        "Einen Tee trinke ich am Abend.",
+        "Ich trinke einen Tee am Abend."
+      ],
+      "extra": [
+        "ein",
+        "eine"
+      ],
+      "translation": {
+        "ru": "Вечером я пью чай.",
+        "en": "In the evening I drink a tea."
+      },
+      "reason": {
+        "ru": "Der Tee мужского рода: einen Tee. Глагол на втором месте.",
+        "en": "Der Tee is masculine: einen Tee. The verb is second."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-012",
+      "kind": "order",
+      "accepted": [
+        "Hast du einen Hund?"
+      ],
+      "extra": [
+        "ein",
+        "hat"
+      ],
+      "translation": {
+        "ru": "У тебя есть собака?",
+        "en": "Do you have a dog?"
+      },
+      "reason": {
+        "ru": "Der Hund мужского рода, поэтому einen Hund.",
+        "en": "Der Hund is masculine, so einen Hund."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-013",
+      "kind": "correct",
+      "accepted": [
+        "Ich suche den Schlüssel."
+      ],
+      "wrong": "Ich suche der Schlüssel.",
+      "translation": {
+        "ru": "Я ищу ключ.",
+        "en": "I am looking for the key."
+      },
+      "reason": {
+        "ru": "Suchen сразу требует Akkusativ: den Schlüssel.",
+        "en": "Suchen takes the Akkusativ without any “for”: den Schlüssel."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-acc-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich habe einen Bruder und einen Hund.",
+        "Ich habe einen Hund und einen Bruder."
+      ],
+      "hint": "haben, Bruder, Hund",
+      "translation": {
+        "ru": "У меня есть брат и собака.",
+        "en": "I have a brother and a dog."
+      },
+      "reason": {
+        "ru": "Оба слова мужского рода: einen, einen.",
+        "en": "Both words are masculine: einen, einen."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

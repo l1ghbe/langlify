@@ -29,6 +29,8 @@ const lettersInLine = (text: string) => {
 /** The end of a practice shows what has been learned, and not only that it is over. */
 export function Finish({ topic, learned, total, mistakes, children }: Props) {
   const { t, plural } = useI18n();
+  // One topic is not the whole day.
+  const done = topic ? "topicDone" : "doneTitle";
   const title = useRef<HTMLHeadingElement>(null);
   // The button that was pressed is gone, so the keyboard and a screen reader go on from here.
   useEffect(() => title.current?.focus({ preventScroll: true }), []);
@@ -40,7 +42,7 @@ export function Finish({ topic, learned, total, mistakes, children }: Props) {
       <h1
         ref={title}
         tabIndex={-1}
-        style={{ "--letters": lettersInLine(learned?.text ?? t("doneTitle")) } as CSSProperties}
+        style={{ "--letters": lettersInLine(learned?.text ?? t(done)) } as CSSProperties}
       >
         {learned ? (
           <MarkedText
@@ -48,7 +50,7 @@ export function Finish({ topic, learned, total, mistakes, children }: Props) {
             {...(marksOf(learned.text).length > 0 && { reel: learned.others })}
           />
         ) : (
-          t("doneTitle")
+          t(done)
         )}
       </h1>
       {learned && <p>{learned.translation}</p>}

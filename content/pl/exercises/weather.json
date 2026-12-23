@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.weather",
+  "sources": [
+    "https://en.wiktionary.org/wiki/pogoda",
+    "https://en.wiktionary.org/wiki/słońce",
+    "https://en.wiktionary.org/wiki/deszcz",
+    "https://en.wiktionary.org/wiki/śnieg",
+    "https://en.wiktionary.org/wiki/wiatr",
+    "https://en.wiktionary.org/wiki/burza",
+    "https://en.wiktionary.org/wiki/chmura",
+    "https://en.wiktionary.org/wiki/stopień",
+    "https://en.wiktionary.org/wiki/wiosna",
+    "https://en.wiktionary.org/wiki/lato",
+    "https://en.wiktionary.org/wiki/jesień",
+    "https://en.wiktionary.org/wiki/zima"
+  ],
+  "exercises": [
+    {
+      "id": "pl-wea-001",
+      "kind": "word",
+      "before": "Pada ",
+      "after": ", weź parasol.",
+      "options": [
+        "śnieg",
+        "grad",
+        "deszcz"
+      ],
+      "accepted": [
+        "deszcz"
+      ],
+      "translation": {
+        "ru": "Идёт дождь, возьми зонт.",
+        "en": "It is raining, take an umbrella."
+      },
+      "reason": {
+        "ru": "Pada говорят о дожде и о снеге.",
+        "en": "Pada works for rain and for snow."
+      },
+      "mistakes": {
+        "śnieg": {
+          "ru": "Śnieg это снег.",
+          "en": "Śnieg means: snow."
+        },
+        "grad": {
+          "ru": "Grad это град.",
+          "en": "Grad means: hail."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-002",
+      "kind": "word",
+      "before": "Świeci ",
+      "after": ".",
+      "options": [
+        "lato",
+        "słońce",
+        "światło"
+      ],
+      "accepted": [
+        "słońce"
+      ],
+      "translation": {
+        "ru": "Светит солнце.",
+        "en": "The sun is shining."
+      },
+      "reason": {
+        "ru": "Słońce это «солнце».",
+        "en": "Słońce is the sun. Think of “solar”."
+      },
+      "mistakes": {
+        "lato": {
+          "ru": "Lato это лето.",
+          "en": "Lato means: summer."
+        },
+        "światło": {
+          "ru": "Światło это свет.",
+          "en": "Światło means: a light."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-003",
+      "kind": "word",
+      "before": "W nocy była ",
+      "after": ".",
+      "options": [
+        "burza",
+        "chmura",
+        "wiosna"
+      ],
+      "accepted": [
+        "burza"
+      ],
+      "translation": {
+        "ru": "Ночью была гроза.",
+        "en": "There was a storm at night."
+      },
+      "reason": {
+        "ru": "Burza это гроза.",
+        "en": "Burza is a storm with thunder."
+      },
+      "mistakes": {
+        "chmura": {
+          "ru": "Chmura это туча, облако.",
+          "en": "Chmura means: cloud."
+        },
+        "wiosna": {
+          "ru": "Wiosna это весна.",
+          "en": "Wiosna means: spring."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-004",
+      "kind": "word",
+      "before": "Nie lubię ",
+      "after": ".",
+      "options": [
+        "wiosny",
+        "burzy",
+        "zimy"
+      ],
+      "accepted": [
+        "zimy"
+      ],
+      "translation": {
+        "ru": "Зимой холодно, я не люблю зиму.",
+        "en": "I do not like winter."
+      },
+      "reason": {
+        "ru": "Zima это «зима».",
+        "en": "Zima is winter."
+      },
+      "mistakes": {
+        "wiosny": {
+          "ru": "Wiosny от слова wiosna: весна.",
+          "en": "Wiosny comes from wiosna: spring."
+        },
+        "burzy": {
+          "ru": "Burzy от слова burza: гроза.",
+          "en": "Burzy comes from burza: storm."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-005",
+      "kind": "word",
+      "before": "Dzisiaj jest dziesięć ",
+      "after": ".",
+      "options": [
+        "chmur",
+        "stopni",
+        "dni"
+      ],
+      "accepted": [
+        "stopni"
+      ],
+      "translation": {
+        "ru": "Сегодня десять градусов.",
+        "en": "It is ten degrees today."
+      },
+      "reason": {
+        "ru": "Градус по-польски stopień, как «ступень».",
+        "en": "A degree is stopień, a step on the scale."
+      },
+      "mistakes": {
+        "chmur": {
+          "ru": "Chmur от слова chmura: туча, облако.",
+          "en": "Chmur comes from chmura: cloud."
+        },
+        "dni": {
+          "ru": "Dni это дней.",
+          "en": "Dni means: days."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-006",
+      "kind": "word",
+      "before": "Wieje silny ",
+      "after": ".",
+      "options": [
+        "wiatr",
+        "deszcz",
+        "śnieg"
+      ],
+      "accepted": [
+        "wiatr"
+      ],
+      "translation": {
+        "ru": "Дует сильный ветер.",
+        "en": "A strong wind is blowing."
+      },
+      "reason": {
+        "ru": "Wiatr это «ветер».",
+        "en": "Wiatr is the wind. It wieje, blows."
+      },
+      "mistakes": {
+        "deszcz": {
+          "ru": "Deszcz это дождь.",
+          "en": "Deszcz means: rain."
+        },
+        "śnieg": {
+          "ru": "Śnieg это снег.",
+          "en": "Śnieg means: snow."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-007",
+      "kind": "word",
+      "before": "Jaka jutro będzie ",
+      "after": "?",
+      "options": [
+        "jesień",
+        "zima",
+        "pogoda"
+      ],
+      "accepted": [
+        "pogoda"
+      ],
+      "translation": {
+        "ru": "Какая завтра будет погода?",
+        "en": "What will the weather be like tomorrow?"
+      },
+      "reason": {
+        "ru": "Pogoda это «погода».",
+        "en": "Pogoda is the weather."
+      },
+      "mistakes": {
+        "jesień": {
+          "ru": "Jesień это осень.",
+          "en": "Jesień means: autumn."
+        },
+        "zima": {
+          "ru": "Zima это зима.",
+          "en": "Zima means: winter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-008",
+      "kind": "word",
+      "before": "",
+      "after": " jest ciepła.",
+      "options": [
+        "Zima",
+        "Wiosna",
+        "Chmura"
+      ],
+      "accepted": [
+        "Wiosna"
+      ],
+      "translation": {
+        "ru": "Весной всё цветёт. Весна тёплая.",
+        "en": "Everything flowers in spring. Spring is warm."
+      },
+      "reason": {
+        "ru": "Wiosna это «весна».",
+        "en": "Wiosna is spring."
+      },
+      "mistakes": {
+        "Zima": {
+          "ru": "Zima это зима.",
+          "en": "Zima means: winter."
+        },
+        "Chmura": {
+          "ru": "Chmura это туча, облако.",
+          "en": "Chmura means: cloud."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-009",
+      "kind": "word",
+      "before": "",
+      "after": " w tym roku jest sucha.",
+      "options": [
+        "Jesień",
+        "Burza",
+        "Pogoda"
+      ],
+      "accepted": [
+        "Jesień"
+      ],
+      "translation": {
+        "ru": "Осень в этом году сухая.",
+        "en": "Autumn is dry this year."
+      },
+      "reason": {
+        "ru": "Jesień это «осень».",
+        "en": "Jesień is autumn."
+      },
+      "mistakes": {
+        "Burza": {
+          "ru": "Burza это гроза.",
+          "en": "Burza means: storm."
+        },
+        "Pogoda": {
+          "ru": "Pogoda это погода.",
+          "en": "Pogoda means: weather."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-010",
+      "kind": "word",
+      "before": "Na górze leży ",
+      "after": ".",
+      "options": [
+        "wiatr",
+        "deszcz",
+        "śnieg"
+      ],
+      "accepted": [
+        "śnieg"
+      ],
+      "translation": {
+        "ru": "На горе лежит снег.",
+        "en": "There is snow on the mountain."
+      },
+      "reason": {
+        "ru": "Śnieg это «снег».",
+        "en": "Śnieg and “snow” are old relatives."
+      },
+      "mistakes": {
+        "wiatr": {
+          "ru": "Wiatr это ветер.",
+          "en": "Wiatr means: wind."
+        },
+        "deszcz": {
+          "ru": "Deszcz это дождь.",
+          "en": "Deszcz means: rain."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

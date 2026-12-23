@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.relations",
+  "sources": [
+    "https://en.wiktionary.org/wiki/przyjaźń",
+    "https://en.wiktionary.org/wiki/przyjaciel",
+    "https://en.wiktionary.org/wiki/miłość",
+    "https://en.wiktionary.org/wiki/małżeństwo",
+    "https://en.wiktionary.org/wiki/rozwód",
+    "https://en.wiktionary.org/wiki/kłótnia",
+    "https://en.wiktionary.org/wiki/zaufanie",
+    "https://en.wiktionary.org/wiki/wsparcie",
+    "https://en.wiktionary.org/wiki/kłamstwo",
+    "https://en.wiktionary.org/wiki/prawda",
+    "https://en.wiktionary.org/wiki/obietnica",
+    "https://en.wiktionary.org/wiki/tajemnica"
+  ],
+  "exercises": [
+    {
+      "id": "pl-rel-001",
+      "kind": "word",
+      "before": "Powiedz ",
+      "after": ".",
+      "options": [
+        "przyjaźń",
+        "miłość",
+        "prawdę"
+      ],
+      "accepted": [
+        "prawdę"
+      ],
+      "translation": {
+        "ru": "Скажи правду.",
+        "en": "Tell the truth."
+      },
+      "reason": {
+        "ru": "Prawda это правда.",
+        "en": "Prawda is the truth."
+      },
+      "mistakes": {
+        "przyjaźń": {
+          "ru": "Przyjaźń это дружба.",
+          "en": "Przyjaźń means: friendship."
+        },
+        "miłość": {
+          "ru": "Miłość это любовь.",
+          "en": "Miłość means: love."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-002",
+      "kind": "word",
+      "before": "Po ",
+      "after": " nie rozmawiają ze sobą.",
+      "options": [
+        "obietnicy",
+        "kłótni",
+        "miłości"
+      ],
+      "accepted": [
+        "kłótni"
+      ],
+      "translation": {
+        "ru": "После ссоры они не разговаривают.",
+        "en": "They have not spoken since the quarrel."
+      },
+      "reason": {
+        "ru": "Kłócić się это ссориться.",
+        "en": "Kłócić się is to quarrel."
+      },
+      "mistakes": {
+        "obietnicy": {
+          "ru": "Obietnicy от слова obietnica: обещание.",
+          "en": "Obietnicy comes from obietnica: promise."
+        },
+        "miłości": {
+          "ru": "Miłości от слова miłość: любовь.",
+          "en": "Miłości comes from miłość: love."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-003",
+      "kind": "word",
+      "before": "Marek to mój najlepszy ",
+      "after": ".",
+      "options": [
+        "przyjaciel",
+        "rozwód",
+        "wróg"
+      ],
+      "accepted": [
+        "przyjaciel"
+      ],
+      "translation": {
+        "ru": "Марек мой лучший друг.",
+        "en": "Marek is my best friend."
+      },
+      "reason": {
+        "ru": "Самый близкий друг: przyjaciel.",
+        "en": "The closest friend: przyjaciel."
+      },
+      "mistakes": {
+        "rozwód": {
+          "ru": "Rozwód это развод.",
+          "en": "Rozwód means: divorce."
+        },
+        "wróg": {
+          "ru": "Wróg это враг.",
+          "en": "Wróg means: an enemy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-004",
+      "kind": "word",
+      "before": "To ",
+      "after": ", nie mów nikomu.",
+      "options": [
+        "kłótnia",
+        "przyjaźń",
+        "tajemnica"
+      ],
+      "accepted": [
+        "tajemnica"
+      ],
+      "translation": {
+        "ru": "Это тайна, никому не говори.",
+        "en": "It is a secret, do not tell anybody."
+      },
+      "reason": {
+        "ru": "Tajemnica это тайна.",
+        "en": "Tajemnica is a secret."
+      },
+      "mistakes": {
+        "kłótnia": {
+          "ru": "Kłótnia это ссора.",
+          "en": "Kłótnia means: quarrel."
+        },
+        "przyjaźń": {
+          "ru": "Przyjaźń это дружба.",
+          "en": "Przyjaźń means: friendship."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-005",
+      "kind": "word",
+      "before": "Złamał ",
+      "after": ".",
+      "options": [
+        "kłótnię",
+        "obietnicę",
+        "miłość"
+      ],
+      "accepted": [
+        "obietnicę"
+      ],
+      "translation": {
+        "ru": "Он нарушил обещание.",
+        "en": "He broke his promise."
+      },
+      "reason": {
+        "ru": "Złamać obietnicę: нарушить обещание.",
+        "en": "Złamać obietnicę: to break a promise."
+      },
+      "mistakes": {
+        "kłótnię": {
+          "ru": "Kłótnię от слова kłótnia: ссора.",
+          "en": "Kłótnię comes from kłótnia: quarrel."
+        },
+        "miłość": {
+          "ru": "Miłość это любовь.",
+          "en": "Miłość means: love."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-006",
+      "kind": "word",
+      "before": "Bez ",
+      "after": " nie ma przyjaźni.",
+      "options": [
+        "zaufania",
+        "kłamstwa",
+        "małżeństwa"
+      ],
+      "accepted": [
+        "zaufania"
+      ],
+      "translation": {
+        "ru": "Без доверия нет дружбы.",
+        "en": "There is no friendship without trust."
+      },
+      "reason": {
+        "ru": "Zaufanie это доверие, от ufać.",
+        "en": "Zaufanie is trust, from ufać."
+      },
+      "mistakes": {
+        "kłamstwa": {
+          "ru": "Kłamstwa от слова kłamstwo: ложь.",
+          "en": "Kłamstwa comes from kłamstwo: a lie."
+        },
+        "małżeństwa": {
+          "ru": "Małżeństwa от слова małżeństwo: брак, супруги.",
+          "en": "Małżeństwa comes from małżeństwo: marriage, married couple."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-007",
+      "kind": "word",
+      "before": "Po ",
+      "after": " wyjechał z miasta.",
+      "options": [
+        "przyjacielu",
+        "ślubie",
+        "rozwodzie"
+      ],
+      "accepted": [
+        "rozwodzie"
+      ],
+      "translation": {
+        "ru": "Они развелись: после развода он уехал.",
+        "en": "He moved away after the divorce."
+      },
+      "reason": {
+        "ru": "Rozwód это развод.",
+        "en": "Rozwód is a divorce."
+      },
+      "mistakes": {
+        "przyjacielu": {
+          "ru": "Przyjacielu от слова przyjaciel: близкий друг.",
+          "en": "Przyjacielu comes from przyjaciel: close friend."
+        },
+        "ślubie": {
+          "ru": "Ślubie это свадьба.",
+          "en": "Ślubie means: a wedding."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-008",
+      "kind": "word",
+      "before": "Dziękuję ci za ",
+      "after": " w trudnym czasie.",
+      "options": [
+        "kłamstwo",
+        "wsparcie",
+        "małżeństwo"
+      ],
+      "accepted": [
+        "wsparcie"
+      ],
+      "translation": {
+        "ru": "Спасибо тебе за поддержку в трудное время.",
+        "en": "Thank you for your support in a hard time."
+      },
+      "reason": {
+        "ru": "Wsparcie это поддержка.",
+        "en": "Wsparcie is support."
+      },
+      "mistakes": {
+        "kłamstwo": {
+          "ru": "Kłamstwo это ложь.",
+          "en": "Kłamstwo means: a lie."
+        },
+        "małżeństwo": {
+          "ru": "Małżeństwo это брак, супруги.",
+          "en": "Małżeństwo means: marriage, married couple."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-009",
+      "kind": "word",
+      "before": "Każde ",
+      "after": " wychodzi na jaw.",
+      "options": [
+        "kłamstwo",
+        "zaufanie",
+        "wsparcie"
+      ],
+      "accepted": [
+        "kłamstwo"
+      ],
+      "translation": {
+        "ru": "Каждая ложь выходит наружу.",
+        "en": "Every lie comes out."
+      },
+      "reason": {
+        "ru": "Kłamać это врать, kłamstwo ложь.",
+        "en": "Kłamać is to lie, kłamstwo is a lie."
+      },
+      "mistakes": {
+        "zaufanie": {
+          "ru": "Zaufanie это доверие.",
+          "en": "Zaufanie means: trust."
+        },
+        "wsparcie": {
+          "ru": "Wsparcie это поддержка.",
+          "en": "Wsparcie means: support."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-010",
+      "kind": "word",
+      "before": "To szczęśliwe ",
+      "after": ".",
+      "options": [
+        "kłamstwo",
+        "zaufanie",
+        "małżeństwo"
+      ],
+      "accepted": [
+        "małżeństwo"
+      ],
+      "translation": {
+        "ru": "Это счастливый брак.",
+        "en": "It is a happy marriage."
+      },
+      "reason": {
+        "ru": "Małżeństwo это и брак, и пара.",
+        "en": "Małżeństwo is both a marriage and the couple."
+      },
+      "mistakes": {
+        "kłamstwo": {
+          "ru": "Kłamstwo это ложь.",
+          "en": "Kłamstwo means: a lie."
+        },
+        "zaufanie": {
+          "ru": "Zaufanie это доверие.",
+          "en": "Zaufanie means: trust."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

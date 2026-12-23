@@ -2,6 +2,7 @@ import type { WordList as WordListData } from "../api/client";
 import { useI18n } from "../i18n";
 import { useTargetLanguage } from "../targetLanguage";
 import { Example, keepEndings } from "./Example";
+import { widestWord } from "./Title";
 
 const GENDERS = { m: "masculine", f: "feminine", n: "neuter" } as const;
 
@@ -13,7 +14,7 @@ export function WordList({ list }: { list: WordListData }) {
     <article className="rule">
       <header>
         <h1>
-          <span className="rule-name" lang={language} data-long={/\S{11}/.test(list.name)}>
+          <span className="rule-name" lang={language} style={widestWord(list.name)}>
             {list.name}
           </span>{" "}
           <span className="rule-title">{list.title}</span>

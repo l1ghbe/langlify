@@ -13,7 +13,18 @@ from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from app.config import get_settings
-from app.db.models import Exam, Exercise, LanguageKey, Level, Rule, Section, Skill, Story, Topic
+from app.db.models import (
+    Exam,
+    Exercise,
+    LanguageKey,
+    LearnedLanguage,
+    Level,
+    Rule,
+    Section,
+    Skill,
+    Story,
+    Topic,
+)
 from app.db.session import get_engine
 from app.domain.answers import Verdict, check_answer, check_sentence, words_of
 
@@ -50,6 +61,7 @@ class ChoiceExercise(StrictModel):
     before: str
     after: str
     options: list[str] = Field(min_length=2)
+    # The first one is shown. A word that is typed may be another right one: "ponieważ" for "bo".
     accepted: list[str] = Field(min_length=1)
     # One or many. Only the dictionary check needs it.
     number: Literal["sg", "pl"] = "sg"
@@ -68,7 +80,8 @@ class ChoiceExercise(StrictModel):
     def options_make_sense(self) -> Self:
         if len(set(self.options)) != len(self.options):
             raise ValueError(f"{self.id}: options repeat")
-        if not set(self.accepted) <= set(self.options):
+        shown = set(self.accepted[:1] if self.kind == "word" else self.accepted)
+        if not shown <= set(self.options):
             raise ValueError(f"{self.id}: an accepted ending is missing from the options")
         if set(self.mistakes) != set(self.options) - set(self.accepted):
             raise ValueError(f"{self.id}: every wrong option needs its own explanation")
@@ -416,6 +429,14 @@ class CourseTopic(StrictModel):
         return self
 
 
+class CourseStage(StrictModel):
+    """A few parts that together let the user do one thing, for example order in a café."""
+
+    title: LocalizedText
+    # Codes of topic parts, in the recommended order.
+    parts: list[str] = Field(min_length=1)
+
+
 class CourseLevel(StrictModel):
     """A step of the roadmap."""
 
@@ -425,8 +446,11 @@ class CourseLevel(StrictModel):
     about: LocalizedText
     # The answer to "Where do you start?" that opens this level.
     start: LocalizedText
-    # Codes of topic parts, in the recommended order.
-    parts: list[str] = Field(min_length=1)
+    stages: list[CourseStage] = Field(min_length=1)
+
+    @property
+    def parts(self) -> list[str]:
+        return [part for stage in self.stages for part in stage.parts]
 
 
 class CourseExam(StrictModel):
@@ -791,6 +815,8 @@ class Key(StrictModel):
     rule: str
     # Where the pattern does not work.
     limit: str
+    # The words that do not follow it. The part that misleads is marked.
+    exceptions: list[KeyPair] = []
     # Other words that can be understood now.
     opens: list[KeyPair] = Field(min_length=3)
 
@@ -895,6 +921,15 @@ class Course(StrictModel):
     """The map of one language: the same parts of topics, by level and by section."""
 
     language: str
+    # The place in the list of languages to learn.
+    position: int
+    # In the language itself: "polski".
+    name: str
+    title: LocalizedText
+    # The first word of the language that a new user sees.
+    hello: str
+    # What is ready, honestly.
+    about: LocalizedText
     # What a usual keyboard does not have. Shown under a field where an answer is typed.
     letters: str = ""
     levels: list[CourseLevel] = Field(min_length=1)
@@ -948,15 +983,15 @@ def _read[Model: BaseModel](content_dir: Path, pattern: str, model: type[Model])
     return [model.model_validate_json(path.read_text(encoding="utf-8")) for path in paths]
 
 
-def read_content(content_dir: Path) -> Content:
+def read_content(content_dir: Path, language: str = "*") -> Content:
     """Every folder is a language. Nothing here depends on which one."""
-    courses = _read(content_dir, "*/course.json", Course)
-    skills = _read(content_dir, "*/exercises/*.json", SkillFile)
-    rules = _read(content_dir, "*/rules/*.json", RulePage)
-    words = _read(content_dir, "*/words/*.json", WordPage)
-    letters = _read(content_dir, "*/letters/*.json", LetterPage)
-    practice = _read(content_dir, "*/exams/practice/*.json", ExamPractice)
-    tests = _read(content_dir, "*/exams/tests/*.json", ExamTest)
+    courses = _read(content_dir, f"{language}/course.json", Course)
+    skills = _read(content_dir, f"{language}/exercises/*.json", SkillFile)
+    rules = _read(content_dir, f"{language}/rules/*.json", RulePage)
+    words = _read(content_dir, f"{language}/words/*.json", WordPage)
+    letters = _read(content_dir, f"{language}/letters/*.json", LetterPage)
+    practice = _read(content_dir, f"{language}/exams/practice/*.json", ExamPractice)
+    tests = _read(content_dir, f"{language}/exams/tests/*.json", ExamTest)
     exams = [
         page.model_copy(
             update={
@@ -964,12 +999,12 @@ def read_content(content_dir: Path) -> Content:
                 "test": next((item for item in tests if item.exam == page.exam), None),
             }
         )
-        for page in _read(content_dir, "*/exams/*.json", ExamPage)
+        for page in _read(content_dir, f"{language}/exams/*.json", ExamPage)
     ]
-    levels = _read(content_dir, "*/levels/*.json", LevelPage)
-    stories = _read(content_dir, "*/stories/*.json", StoryFile)
-    comparisons = _read(content_dir, "*/comparisons/*.json", Comparison)
-    keys = _read(content_dir, "*/keys/*.json", KeyFile)
+    levels = _read(content_dir, f"{language}/levels/*.json", LevelPage)
+    stories = _read(content_dir, f"{language}/stories/*.json", StoryFile)
+    comparisons = _read(content_dir, f"{language}/comparisons/*.json", Comparison)
+    keys = _read(content_dir, f"{language}/keys/*.json", KeyFile)
     content = Content(
         courses, skills, rules, words, letters, exams, levels, comparisons, stories, keys
     )
@@ -1034,6 +1069,7 @@ def load_content(session: Session, content: Content) -> None:
     session.execute(delete(Section))
     session.execute(delete(Level))
     session.execute(delete(Exam))
+    session.execute(delete(LearnedLanguage))
     session.execute(delete(Story))
     session.execute(delete(LanguageKey))
     exam_pages = {page.exam: page for page in content.exams}
@@ -1088,6 +1124,16 @@ def _load_course(
     level_pages: dict[str, LevelPage],
     comparisons: dict[str, Comparison],
 ) -> None:
+    session.add(
+        LearnedLanguage(
+            code=course.language,
+            position=course.position,
+            name=course.name,
+            title=course.title.model_dump(),
+            hello=course.hello,
+            about=course.about.model_dump(),
+        )
+    )
     session.add_all(
         Level(
             language=course.language,
@@ -1096,6 +1142,7 @@ def _load_course(
             title=level.title.model_dump(),
             about=level.about.model_dump(),
             start=level.start.model_dump(),
+            stages=[stage.model_dump() for stage in level.stages],
             page=level_pages[level.code].model_dump() if level.code in level_pages else None,
         )
         for position, level in enumerate(course.levels)

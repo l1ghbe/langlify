@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.society",
+  "sources": [
+    "https://en.wiktionary.org/wiki/państwo",
+    "https://en.wiktionary.org/wiki/rząd",
+    "https://en.wiktionary.org/wiki/prawo",
+    "https://en.wiktionary.org/wiki/wybory",
+    "https://en.wiktionary.org/wiki/głos",
+    "https://en.wiktionary.org/wiki/obywatel",
+    "https://en.wiktionary.org/wiki/podatek",
+    "https://en.wiktionary.org/wiki/wolność",
+    "https://en.wiktionary.org/wiki/pokój",
+    "https://en.wiktionary.org/wiki/wojna",
+    "https://en.wiktionary.org/wiki/bezrobocie",
+    "https://en.wiktionary.org/wiki/przestępstwo"
+  ],
+  "exercises": [
+    {
+      "id": "pl-soc-001",
+      "kind": "word",
+      "before": "W niedzielę idę na ",
+      "after": ".",
+      "options": [
+        "podatki",
+        "wojny",
+        "wybory"
+      ],
+      "accepted": [
+        "wybory"
+      ],
+      "translation": {
+        "ru": "В воскресенье я иду на выборы.",
+        "en": "On Sunday I am going to vote."
+      },
+      "reason": {
+        "ru": "Wybory это выборы: там выбирают.",
+        "en": "Wybory: you choose, wybierasz."
+      },
+      "mistakes": {
+        "podatki": {
+          "ru": "Podatki это налоги.",
+          "en": "Podatki means: taxes."
+        },
+        "wojny": {
+          "ru": "Wojny от слова wojna: война.",
+          "en": "Wojny comes from wojna: war."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-002",
+      "kind": "word",
+      "before": "",
+      "after": " obiecuje pomoc.",
+      "options": [
+        "Podatek",
+        "Rząd",
+        "Głos"
+      ],
+      "accepted": [
+        "Rząd"
+      ],
+      "translation": {
+        "ru": "Правительство обещает помощь.",
+        "en": "The government promises help."
+      },
+      "reason": {
+        "ru": "Rząd это правительство, от rządzić, «править».",
+        "en": "Rząd is the government, from rządzić, to rule."
+      },
+      "mistakes": {
+        "Podatek": {
+          "ru": "Podatek это налог.",
+          "en": "Podatek means: tax."
+        },
+        "Głos": {
+          "ru": "Głos это голос.",
+          "en": "Głos means: a vote, a voice."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-003",
+      "kind": "word",
+      "before": "Każdy musi płacić ",
+      "after": ".",
+      "options": [
+        "podatki",
+        "głosy",
+        "wybory"
+      ],
+      "accepted": [
+        "podatki"
+      ],
+      "translation": {
+        "ru": "Каждый должен платить налоги.",
+        "en": "Everybody has to pay taxes."
+      },
+      "reason": {
+        "ru": "Płacić podatki: платить налоги.",
+        "en": "Płacić podatki: to pay taxes."
+      },
+      "mistakes": {
+        "głosy": {
+          "ru": "Głosy это голоса.",
+          "en": "Głosy means: votes."
+        },
+        "wybory": {
+          "ru": "Wybory это выборы.",
+          "en": "Wybory means: elections."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-004",
+      "kind": "word",
+      "before": "Mam ",
+      "after": " zapytać.",
+      "options": [
+        "państwo",
+        "bezrobocie",
+        "prawo"
+      ],
+      "accepted": [
+        "prawo"
+      ],
+      "translation": {
+        "ru": "У меня есть право спросить.",
+        "en": "I have the right to ask."
+      },
+      "reason": {
+        "ru": "Mieć prawo: иметь право.",
+        "en": "Mieć prawo: to have the right."
+      },
+      "mistakes": {
+        "państwo": {
+          "ru": "Państwo это государство.",
+          "en": "Państwo means: the state, a country."
+        },
+        "bezrobocie": {
+          "ru": "Bezrobocie это безработица.",
+          "en": "Bezrobocie means: unemployment."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-005",
+      "kind": "word",
+      "before": "Oddałem swój ",
+      "after": ".",
+      "options": [
+        "podatek",
+        "głos",
+        "rząd"
+      ],
+      "accepted": [
+        "głos"
+      ],
+      "translation": {
+        "ru": "Я отдал свой голос. (Говорит мужчина.)",
+        "en": "I have cast my vote. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Oddać głos: проголосовать.",
+        "en": "Oddać głos: to vote."
+      },
+      "mistakes": {
+        "podatek": {
+          "ru": "Podatek это налог.",
+          "en": "Podatek means: tax."
+        },
+        "rząd": {
+          "ru": "Rząd это правительство.",
+          "en": "Rząd means: government."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-006",
+      "kind": "word",
+      "before": "Po wojnie nastał ",
+      "after": ".",
+      "options": [
+        "pokój",
+        "podatek",
+        "głos"
+      ],
+      "accepted": [
+        "pokój"
+      ],
+      "translation": {
+        "ru": "После войны наступил мир.",
+        "en": "After the war came peace."
+      },
+      "reason": {
+        "ru": "Pokój это и «мир», и «комната».",
+        "en": "Pokój is both “peace” and “a room”."
+      },
+      "mistakes": {
+        "podatek": {
+          "ru": "Podatek это налог.",
+          "en": "Podatek means: tax."
+        },
+        "głos": {
+          "ru": "Głos это голос.",
+          "en": "Głos means: a vote, a voice."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-007",
+      "kind": "word",
+      "before": "W naszym mieście ",
+      "after": " jest wysokie.",
+      "options": [
+        "prawo",
+        "przestępstwo",
+        "bezrobocie"
+      ],
+      "accepted": [
+        "bezrobocie"
+      ],
+      "translation": {
+        "ru": "В нашем городе высокая безработица.",
+        "en": "Unemployment is high in our town."
+      },
+      "reason": {
+        "ru": "Без работы: bezrobocie.",
+        "en": "Without work: bezrobocie."
+      },
+      "mistakes": {
+        "prawo": {
+          "ru": "Prawo это закон, право.",
+          "en": "Prawo means: law, a right."
+        },
+        "przestępstwo": {
+          "ru": "Przestępstwo это преступление.",
+          "en": "Przestępstwo means: crime."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-008",
+      "kind": "word",
+      "before": "Kradzież to ",
+      "after": ".",
+      "options": [
+        "państwo",
+        "przestępstwo",
+        "bezrobocie"
+      ],
+      "accepted": [
+        "przestępstwo"
+      ],
+      "translation": {
+        "ru": "Кража это преступление.",
+        "en": "Theft is a crime."
+      },
+      "reason": {
+        "ru": "Przestępstwo это преступление.",
+        "en": "Przestępstwo is a crime."
+      },
+      "mistakes": {
+        "państwo": {
+          "ru": "Państwo это государство.",
+          "en": "Państwo means: the state, a country."
+        },
+        "bezrobocie": {
+          "ru": "Bezrobocie это безработица.",
+          "en": "Bezrobocie means: unemployment."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-009",
+      "kind": "word",
+      "before": "",
+      "after": " słowa jest bardzo ważna.",
+      "options": [
+        "Wolność",
+        "Wojna",
+        "Pomoc"
+      ],
+      "accepted": [
+        "Wolność"
+      ],
+      "translation": {
+        "ru": "Свобода слова очень важна.",
+        "en": "Freedom of speech is very important."
+      },
+      "reason": {
+        "ru": "Wolność słowa: свобода слова.",
+        "en": "Wolność słowa: freedom of speech."
+      },
+      "mistakes": {
+        "Wojna": {
+          "ru": "Wojna это война.",
+          "en": "Wojna means: war."
+        },
+        "Pomoc": {
+          "ru": "Pomoc это помощь.",
+          "en": "Pomoc means: help."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-soc-010",
+      "kind": "word",
+      "before": "Moja koleżanka została ",
+      "after": " Polski.",
+      "options": [
+        "sąsiadką",
+        "turystką",
+        "obywatelką"
+      ],
+      "accepted": [
+        "obywatelką"
+      ],
+      "translation": {
+        "ru": "Моя подруга стала гражданкой Польши.",
+        "en": "My friend has become a citizen of Poland."
+      },
+      "reason": {
+        "ru": "О женщине: obywatelka.",
+        "en": "For a woman: obywatelka."
+      },
+      "mistakes": {
+        "sąsiadką": {
+          "ru": "Sąsiadką это соседка.",
+          "en": "Sąsiadką means: a neighbour."
+        },
+        "turystką": {
+          "ru": "Turystką это туристка.",
+          "en": "Turystką means: a tourist."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

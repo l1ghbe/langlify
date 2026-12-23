@@ -1,0 +1,224 @@
+{
+  "skill": "pl.sentence.adjectives.a1",
+  "name": "przymiotnik",
+  "title": {
+    "ru": "Какой, какая, какое",
+    "en": "Which one: he, she or it"
+  },
+  "idea": {
+    "text": {
+      "ru": "Слово «какой» подстраивается под предмет, как и по-русски: новый, новая, новое.",
+      "en": "English “new” never changes. In Polish it matches the thing: a he, a she or an it."
+    },
+    "example": {
+      "text": "To jest now[y] dom.",
+      "translation": {
+        "ru": "Это новый дом.",
+        "en": "This is a new house."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Описать вещь.",
+        "en": "To describe a thing."
+      },
+      "example": {
+        "text": "Mam now[y] telefon.",
+        "translation": {
+          "ru": "У меня новый телефон.",
+          "en": "I have a new phone."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Описать человека.",
+        "en": "To describe a person."
+      },
+      "example": {
+        "text": "Moja siostra jest wysok[a].",
+        "translation": {
+          "ru": "Моя сестра высокая.",
+          "en": "My sister is tall."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Спросить «какой?».",
+        "en": "To ask “what kind?”."
+      },
+      "example": {
+        "text": "Jak[a] jest twoja praca?",
+        "translation": {
+          "ru": "Какая у тебя работа?",
+          "en": "What is your job like?"
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Один предмет",
+        "en": "One thing"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он",
+            "en": "he"
+          },
+          "form": "now[y] dom",
+          "base": "nowy"
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "she"
+          },
+          "form": "now[a] praca",
+          "base": "nowy"
+        },
+        {
+          "who": {
+            "ru": "оно",
+            "en": "it"
+          },
+          "form": "now[e] okno",
+          "base": "nowy",
+          "note": {
+            "ru": "Короче, чем русское «новое»: одна буква.",
+            "en": "Just one letter."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "После k и g",
+        "en": "After k and g"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он",
+            "en": "he"
+          },
+          "form": "wysok[i] dom",
+          "base": "wysoki",
+          "note": {
+            "ru": "Ky и gy по-польски не пишут.",
+            "en": "Polish does not write ky or gy."
+          }
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "she"
+          },
+          "form": "wysok[a] góra",
+          "base": "wysoki"
+        },
+        {
+          "who": {
+            "ru": "оно",
+            "en": "it"
+          },
+          "form": "wysok[ie] okno",
+          "base": "wysoki",
+          "note": {
+            "ru": "Перед e появляется i.",
+            "en": "An i comes before e."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Много",
+        "en": "Many"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "вещи, животные, женщины",
+            "en": "things, animals, women"
+          },
+          "form": "now[e] domy",
+          "base": "nowy",
+          "note": {
+            "ru": "Как «оно»: тоже -e.",
+            "en": "The same -e as for “it”."
+          }
+        },
+        {
+          "who": {
+            "ru": "группа, где есть мужчина",
+            "en": "a group with a man in it"
+          },
+          "form": "now[i] sąsiedzi",
+          "base": "nowy",
+          "note": {
+            "ru": "Эту форму пока достаточно узнавать.",
+            "en": "For now it is enough to recognise it."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Смотри на польское слово, а не на русское: «город» он, а miasto «оно».",
+        "en": "A thing can be a he or a she too. Look at the end of the word: -a is usually she, -o and -e are it."
+      },
+      "example": {
+        "text": "To jest star[e] miasto.",
+        "translation": {
+          "ru": "Это старый город.",
+          "en": "This is an old city."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После jest форма та же: она подходит к предмету.",
+        "en": "After jest the form stays the same."
+      },
+      "example": {
+        "text": "Ta kawa jest dobr[a].",
+        "translation": {
+          "ru": "Этот кофе хороший.",
+          "en": "This coffee is good."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Kawa по-польски «она», хотя по-русски «кофе» он.",
+        "en": "Kawa, coffee, is a she."
+      },
+      "example": {
+        "text": "Lubię, kiedy kawa jest gorąc[a].",
+        "translation": {
+          "ru": "Я люблю, когда кофе горячий.",
+          "en": "I like it when coffee is hot."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/adjectives/agreement-overview",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

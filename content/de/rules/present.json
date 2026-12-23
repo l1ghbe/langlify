@@ -1,0 +1,260 @@
+{
+  "skill": "de.verb.present",
+  "name": "Präsens",
+  "title": {
+    "ru": "Настоящее время",
+    "en": "Present tense"
+  },
+  "idea": {
+    "text": {
+      "ru": "Окончание глагола показывает, кто это делает, как и в русском. Но слова ich и du пропускать нельзя.",
+      "en": "The verb changes with each person. English only adds -s: I live, she lives. German has more endings."
+    },
+    "example": {
+      "text": "Ich wohn[e] in Berlin.",
+      "translation": {
+        "ru": "Я живу в Берлине.",
+        "en": "I live in Berlin."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Что происходит сейчас.",
+        "en": "What is happening now. There is no form like “am learning”."
+      },
+      "example": {
+        "text": "Ich lern[e] Deutsch.",
+        "translation": {
+          "ru": "Я учу немецкий.",
+          "en": "I am learning German."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Что бывает обычно.",
+        "en": "What you usually do. It is the same form."
+      },
+      "example": {
+        "text": "Wir trink[en] immer Tee.",
+        "translation": {
+          "ru": "Мы всегда пьём чай.",
+          "en": "We always drink tea."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Что будет скоро, если есть слово о времени.",
+        "en": "What will happen soon, with a word about time."
+      },
+      "example": {
+        "text": "Morgen komm[t] Anna.",
+        "translation": {
+          "ru": "Завтра придёт Анна.",
+          "en": "Anna is coming tomorrow."
+        }
+      }
+    }
+  ],
+  "conjugations": [
+    {
+      "persons": [
+        {
+          "word": "ich",
+          "meaning": {
+            "ru": "я",
+            "en": "I"
+          },
+          "form": "present:sg:1"
+        },
+        {
+          "word": "du",
+          "meaning": {
+            "ru": "ты",
+            "en": "you, one person"
+          },
+          "form": "present:sg:2"
+        },
+        {
+          "word": "er, sie, es",
+          "meaning": {
+            "ru": "он, она, оно",
+            "en": "he, she, it"
+          },
+          "form": "present:sg:3"
+        },
+        {
+          "word": "wir",
+          "meaning": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "form": "present:pl:1"
+        },
+        {
+          "word": "ihr",
+          "meaning": {
+            "ru": "вы, несколько друзей",
+            "en": "you, several friends"
+          },
+          "form": "present:pl:2"
+        },
+        {
+          "word": "sie, Sie",
+          "meaning": {
+            "ru": "они; вы вежливо",
+            "en": "they; you, polite"
+          },
+          "form": "present:pl:3"
+        }
+      ],
+      "verbs": [
+        {
+          "verb": "wohnen",
+          "meaning": {
+            "ru": "жить где-то",
+            "en": "to live somewhere"
+          },
+          "note": {
+            "ru": "Так меняется большинство глаголов: kommen, lernen, machen.",
+            "en": "Most verbs work like this: kommen, lernen, machen."
+          },
+          "forms": [
+            "wohn[e]",
+            "wohn[st]",
+            "wohn[t]",
+            "wohn[en]",
+            "wohn[t]",
+            "wohn[en]"
+          ]
+        },
+        {
+          "verb": "arbeiten",
+          "meaning": {
+            "ru": "работать",
+            "en": "to work"
+          },
+          "note": {
+            "ru": "После t и d добавляют e, иначе трудно выговорить.",
+            "en": "After t and d there is an extra e, or it would be hard to say."
+          },
+          "forms": [
+            "arbeit[e]",
+            "arbeit[est]",
+            "arbeit[et]",
+            "arbeit[en]",
+            "arbeit[et]",
+            "arbeit[en]"
+          ]
+        },
+        {
+          "verb": "haben",
+          "meaning": {
+            "ru": "иметь",
+            "en": "to have"
+          },
+          "note": {
+            "ru": "Ich habe Zeit: у меня есть время.",
+            "en": "b disappears with du and er: hast, hat, like has."
+          },
+          "forms": [
+            "hab[e]",
+            "ha[st]",
+            "ha[t]",
+            "hab[en]",
+            "hab[t]",
+            "hab[en]"
+          ]
+        },
+        {
+          "verb": "sein",
+          "meaning": {
+            "ru": "быть",
+            "en": "to be"
+          },
+          "note": {
+            "ru": "Особый глагол, его учат целиком.",
+            "en": "It is as irregular as “be”. Learn it whole."
+          },
+          "forms": [
+            "[bin]",
+            "[bist]",
+            "[ist]",
+            "[sind]",
+            "[seid]",
+            "[sind]"
+          ]
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Глагол всегда на втором месте. Если начать с «сегодня», ich уходит за глагол.",
+        "en": "The verb is always the second element. If you start with “today”, ich moves behind the verb."
+      },
+      "example": {
+        "text": "Heute [gehe] ich ins Kino.",
+        "translation": {
+          "ru": "Сегодня я иду в кино.",
+          "en": "Today I am going to the cinema."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "По-русски «Я Анна», а по-немецки нужен глагол sein: «я есть Анна».",
+        "en": "sein is “to be”: bin, bist, ist are your am, are, is."
+      },
+      "example": {
+        "text": "Ich [bin] Anna.",
+        "translation": {
+          "ru": "Я Анна.",
+          "en": "I am Anna."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "У некоторых глаголов с du и er меняется гласный: sprechen, но er spricht.",
+        "en": "Some verbs change their vowel with du and er: sprechen, but er spricht."
+      },
+      "example": {
+        "text": "Er spr[i]cht gut Deutsch.",
+        "translation": {
+          "ru": "Он хорошо говорит по-немецки.",
+          "en": "He speaks German well."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Незнакомому человеку говорят Sie с большой буквы, и глагол как для «они».",
+        "en": "To a stranger you say Sie with a capital letter, and the verb is the one for “they”."
+      },
+      "example": {
+        "text": "Woher komm[en] Sie?",
+        "translation": {
+          "ru": "Откуда вы?",
+          "en": "Where are you from?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/verbs/present/regular",
+    "https://elon.io/grammar/german/verbs/present/sein-haben-werden-present",
+    "https://elon.io/grammar/german/verbs/present/strong-vowel-change-e-i",
+    "https://elon.io/grammar/german/syntax/v2-word-order"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

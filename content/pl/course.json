@@ -1,5 +1,16 @@
 {
   "language": "pl",
+  "position": 1,
+  "name": "polski",
+  "title": {
+    "ru": "Польский",
+    "en": "Polish"
+  },
+  "hello": "Cześć!",
+  "about": {
+    "ru": "От первых букв до B1 и подготовки к экзамену.",
+    "en": "From the first letters to B1 and the state exam."
+  },
   "letters": "ąćęłńóśźż",
   "levels": [
     {
@@ -16,14 +27,30 @@
         "ru": "Начинаю с нуля",
         "en": "I am starting from zero"
       },
-      "parts": [
-        "pl.sounds.alphabet",
-        "pl.sounds.marks",
-        "pl.sounds.pairs",
-        "pl.words.start",
-        "pl.sounds.reading",
-        "pl.words.first",
-        "pl.words.signs"
+      "stages": [
+        {
+          "title": {
+            "ru": "Буквы и звуки",
+            "en": "Letters and sounds"
+          },
+          "parts": [
+            "pl.sounds.alphabet",
+            "pl.sounds.marks",
+            "pl.sounds.pairs",
+            "pl.sounds.reading"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Первые слова и вывески",
+            "en": "First words and signs"
+          },
+          "parts": [
+            "pl.words.start",
+            "pl.words.first",
+            "pl.words.signs"
+          ]
+        }
       ]
     },
     {
@@ -40,21 +67,87 @@
         "ru": "Знаю несколько слов",
         "en": "I know a few words"
       },
-      "parts": [
-        "pl.case.nominative",
-        "pl.words.drinks",
-        "pl.case.accusative",
-        "pl.verb.present",
-        "pl.words.food",
-        "pl.case.genitive",
-        "pl.words.family",
-        "pl.number.count",
-        "pl.case.instrumental",
-        "pl.case.locative",
-        "pl.number.time",
-        "pl.words.colours",
-        "pl.verb.past",
-        "pl.verb.future"
+      "stages": [
+        {
+          "title": {
+            "ru": "Познакомиться",
+            "en": "Meet someone"
+          },
+          "parts": [
+            "pl.case.nominative",
+            "pl.words.about",
+            "pl.words.ask",
+            "pl.verb.present"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Заказать и купить",
+            "en": "Order and buy"
+          },
+          "parts": [
+            "pl.words.drinks",
+            "pl.case.accusative",
+            "pl.words.food",
+            "pl.case.genitive",
+            "pl.number.count",
+            "pl.words.shopping"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Рассказать о близких",
+            "en": "Talk about people close to you"
+          },
+          "parts": [
+            "pl.sentence.pronouns.a1",
+            "pl.words.family",
+            "pl.sentence.adjectives.a1",
+            "pl.words.looks",
+            "pl.case.instrumental",
+            "pl.sentence.linking.a1"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Договориться о времени",
+            "en": "Agree on a time"
+          },
+          "parts": [
+            "pl.words.day",
+            "pl.number.time",
+            "pl.words.week",
+            "pl.words.months",
+            "pl.verb.future"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Найти дорогу и дом",
+            "en": "Find the way and a home"
+          },
+          "parts": [
+            "pl.case.locative",
+            "pl.words.home.a1",
+            "pl.words.town",
+            "pl.words.travel.a1",
+            "pl.words.colours"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Рассказать, что было",
+            "en": "Say what happened"
+          },
+          "parts": [
+            "pl.verb.past",
+            "pl.words.leisure",
+            "pl.words.health.a1",
+            "pl.words.weather",
+            "pl.words.holidays",
+            "pl.words.messages"
+          ]
+        }
       ]
     },
     {
@@ -71,16 +164,82 @@
         "ru": "Могу немного поговорить",
         "en": "I can talk a little"
       },
-      "parts": [
-        "pl.case.dative",
-        "pl.number.order",
-        "pl.number.date",
-        "pl.verb.aspect",
-        "pl.case.genitive.a2",
-        "pl.case.vocative",
-        "pl.words.colours.a2",
-        "pl.verb.imperative",
-        "pl.verb.conditional"
+      "stages": [
+        {
+          "title": {
+            "ru": "Позвать в гости",
+            "en": "Invite someone"
+          },
+          "parts": [
+            "pl.case.dative",
+            "pl.sentence.pronouns.a2",
+            "pl.words.invite",
+            "pl.words.phone",
+            "pl.verb.conditional"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Выбрать и сравнить",
+            "en": "Choose and compare"
+          },
+          "parts": [
+            "pl.words.clothes",
+            "pl.sentence.comparison",
+            "pl.sentence.adjectives",
+            "pl.words.restaurant",
+            "pl.sentence.linking.a2"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Снять жильё и сходить на почту",
+            "en": "Rent a flat and go to the post office"
+          },
+          "parts": [
+            "pl.verb.aspect",
+            "pl.words.home",
+            "pl.words.services",
+            "pl.number.order",
+            "pl.number.date"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Попросить о помощи",
+            "en": "Ask for help"
+          },
+          "parts": [
+            "pl.verb.imperative",
+            "pl.words.health",
+            "pl.words.feelings",
+            "pl.case.vocative",
+            "pl.sentence.men"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Поехать в путешествие",
+            "en": "Go on a trip"
+          },
+          "parts": [
+            "pl.case.genitive.a2",
+            "pl.words.travel",
+            "pl.words.sights",
+            "pl.words.nature"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Учёба и новости",
+            "en": "Studies and news"
+          },
+          "parts": [
+            "pl.words.school",
+            "pl.words.media",
+            "pl.words.colours.a2"
+          ]
+        }
       ]
     },
     {
@@ -97,19 +256,67 @@
         "ru": "Говорю на знакомые темы",
         "en": "I can talk about familiar things"
       },
-      "parts": [
-        "pl.sentence.linking",
-        "pl.words.home",
-        "pl.sentence.adjectives",
-        "pl.words.work",
-        "pl.sentence.comparison",
-        "pl.case.genitive.b1",
-        "pl.words.health",
-        "pl.sentence.pronouns",
-        "pl.verb.aspect.b1",
-        "pl.words.travel",
-        "pl.sentence.which",
-        "pl.words.colours.b1"
+      "stages": [
+        {
+          "title": {
+            "ru": "Высказать мнение",
+            "en": "Give your opinion"
+          },
+          "parts": [
+            "pl.sentence.linking",
+            "pl.words.discussion",
+            "pl.sentence.pronouns",
+            "pl.words.work"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Рассказать историю",
+            "en": "Tell a story"
+          },
+          "parts": [
+            "pl.verb.motion",
+            "pl.verb.aspect.b1",
+            "pl.words.story",
+            "pl.sentence.reported",
+            "pl.words.relations"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Решить проблему",
+            "en": "Solve a problem"
+          },
+          "parts": [
+            "pl.case.genitive.b1",
+            "pl.words.money",
+            "pl.sentence.conditions",
+            "pl.words.repair"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Написать официально",
+            "en": "Write formally"
+          },
+          "parts": [
+            "pl.sentence.which",
+            "pl.words.letter",
+            "pl.number.people"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Обсудить жизнь вокруг",
+            "en": "Discuss life around you"
+          },
+          "parts": [
+            "pl.words.culture",
+            "pl.words.environment",
+            "pl.words.society",
+            "pl.words.colours.b1"
+          ]
+        }
       ]
     }
   ],
@@ -553,6 +760,27 @@
               "level": "A2"
             }
           ]
+        },
+        {
+          "code": "pl.verb.motion",
+          "name": "wyjść, przyjść, wejść",
+          "title": {
+            "ru": "Выйти, прийти, войти",
+            "en": "Go out, arrive, come in"
+          },
+          "example": {
+            "text": "[Wy]chodzę z domu.",
+            "translation": {
+              "ru": "Я выхожу из дома.",
+              "en": "I am leaving home."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.verb.motion",
+              "level": "B1"
+            }
+          ]
         }
       ]
     },
@@ -714,6 +942,468 @@
           ]
         },
         {
+          "code": "pl.words.about",
+          "name": "o sobie",
+          "title": {
+            "ru": "О себе и о работе",
+            "en": "About me and my job"
+          },
+          "example": {
+            "text": "Jestem [kucharzem].",
+            "translation": {
+              "ru": "Я повар.",
+              "en": "I am a cook."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.about",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.ask",
+          "name": "pytania",
+          "title": {
+            "ru": "Вопросы и «повторите, пожалуйста»",
+            "en": "Questions and “please repeat”"
+          },
+          "example": {
+            "text": "Proszę mówić [wolniej].",
+            "translation": {
+              "ru": "Говорите медленнее, пожалуйста.",
+              "en": "Please speak more slowly."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.ask",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.messages",
+          "name": "wiadomości",
+          "title": {
+            "ru": "Сообщения и анкета",
+            "en": "Messages and forms"
+          },
+          "example": {
+            "text": "[Dzięki] za pomoc!",
+            "translation": {
+              "ru": "Спасибо за помощь!",
+              "en": "Thanks for the help!"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.messages",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.day",
+          "name": "mój dzień",
+          "title": {
+            "ru": "Мой день",
+            "en": "My day"
+          },
+          "example": {
+            "text": "[Wstaję] o siódmej.",
+            "translation": {
+              "ru": "Я встаю в семь.",
+              "en": "I get up at seven."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.day",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.week",
+          "name": "tydzień",
+          "title": {
+            "ru": "Дни недели",
+            "en": "Days of the week"
+          },
+          "example": {
+            "text": "W [piątek] idę do kina.",
+            "translation": {
+              "ru": "В пятницу я иду в кино.",
+              "en": "On Friday I am going to the cinema."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.week",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.months",
+          "name": "miesiące",
+          "title": {
+            "ru": "Месяцы",
+            "en": "Months"
+          },
+          "example": {
+            "text": "[Listopad] jest ciemny.",
+            "translation": {
+              "ru": "Ноябрь тёмный.",
+              "en": "November is dark."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.months",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.weather",
+          "name": "pogoda",
+          "title": {
+            "ru": "Погода и времена года",
+            "en": "Weather and seasons"
+          },
+          "example": {
+            "text": "Pada [deszcz].",
+            "translation": {
+              "ru": "Идёт дождь.",
+              "en": "It is raining."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.weather",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.looks",
+          "name": "wygląd i charakter",
+          "title": {
+            "ru": "Внешность и характер",
+            "en": "Looks and character"
+          },
+          "example": {
+            "text": "On jest bardzo [miły].",
+            "translation": {
+              "ru": "Он очень приятный.",
+              "en": "He is very nice."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.looks",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.shopping",
+          "name": "zakupy",
+          "title": {
+            "ru": "Покупки",
+            "en": "Shopping"
+          },
+          "example": {
+            "text": "Poproszę [paragon].",
+            "translation": {
+              "ru": "Чек, пожалуйста.",
+              "en": "The receipt, please."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.shopping",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.town",
+          "name": "miasto",
+          "title": {
+            "ru": "Город и услуги",
+            "en": "In town"
+          },
+          "example": {
+            "text": "Szukam [poczty].",
+            "translation": {
+              "ru": "Я ищу почту.",
+              "en": "I am looking for the post office."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.town",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.leisure",
+          "name": "czas wolny",
+          "title": {
+            "ru": "Свободное время и спорт",
+            "en": "Free time and sport"
+          },
+          "example": {
+            "text": "Chodźmy na [spacer].",
+            "translation": {
+              "ru": "Пойдём гулять.",
+              "en": "Let us go for a walk."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.leisure",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.holidays",
+          "name": "święta",
+          "title": {
+            "ru": "Праздники",
+            "en": "Holidays and wishes"
+          },
+          "example": {
+            "text": "Mam dla ciebie [prezent].",
+            "translation": {
+              "ru": "У меня для тебя подарок.",
+              "en": "I have a present for you."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.holidays",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.clothes",
+          "name": "ubrania",
+          "title": {
+            "ru": "Одежда и обувь",
+            "en": "Clothes and shoes"
+          },
+          "example": {
+            "text": "Załóż ciepłą [kurtkę].",
+            "translation": {
+              "ru": "Надень тёплую куртку.",
+              "en": "Put on a warm jacket."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.clothes",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.restaurant",
+          "name": "w restauracji",
+          "title": {
+            "ru": "В ресторане",
+            "en": "At a restaurant"
+          },
+          "example": {
+            "text": "Poproszę [rachunek].",
+            "translation": {
+              "ru": "Счёт, пожалуйста.",
+              "en": "The bill, please."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.restaurant",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.invite",
+          "name": "propozycje",
+          "title": {
+            "ru": "Пригласить, согласиться, отказаться",
+            "en": "Invite, accept, refuse"
+          },
+          "example": {
+            "text": "[Może] pójdziemy do kina?",
+            "translation": {
+              "ru": "Может, сходим в кино?",
+              "en": "How about going to the cinema?"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.invite",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.phone",
+          "name": "rozmowa telefoniczna",
+          "title": {
+            "ru": "Разговор по телефону",
+            "en": "Phone calls"
+          },
+          "example": {
+            "text": "Dzwonię w [sprawie] pracy.",
+            "translation": {
+              "ru": "Я звоню по поводу работы.",
+              "en": "I am calling about the job."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.phone",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.feelings",
+          "name": "uczucia i opinie",
+          "title": {
+            "ru": "Чувства и мнение",
+            "en": "Feelings and opinions"
+          },
+          "example": {
+            "text": "[Cieszę] się, że jesteś.",
+            "translation": {
+              "ru": "Я рад, что ты здесь.",
+              "en": "I am glad you are here."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.feelings",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.services",
+          "name": "usługi",
+          "title": {
+            "ru": "Банк, почта, библиотека",
+            "en": "Bank, post office, library"
+          },
+          "example": {
+            "text": "Chcę wysłać [paczkę].",
+            "translation": {
+              "ru": "Я хочу отправить посылку.",
+              "en": "I want to send a parcel."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.services",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.sights",
+          "name": "zwiedzanie",
+          "title": {
+            "ru": "Что посмотреть в городе",
+            "en": "Sightseeing"
+          },
+          "example": {
+            "text": "Zwiedzamy [zamek].",
+            "translation": {
+              "ru": "Мы осматриваем замок.",
+              "en": "We are visiting the castle."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.sights",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.nature",
+          "name": "przyroda",
+          "title": {
+            "ru": "Природа и животные",
+            "en": "Nature and animals"
+          },
+          "example": {
+            "text": "Idziemy do [lasu].",
+            "translation": {
+              "ru": "Мы идём в лес.",
+              "en": "We are going to the forest."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.nature",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.school",
+          "name": "nauka",
+          "title": {
+            "ru": "Учёба",
+            "en": "School and learning"
+          },
+          "example": {
+            "text": "Jutro mam [egzamin].",
+            "translation": {
+              "ru": "Завтра у меня экзамен.",
+              "en": "I have an exam tomorrow."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.school",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.media",
+          "name": "media i internet",
+          "title": {
+            "ru": "Интернет и новости",
+            "en": "Internet and news"
+          },
+          "example": {
+            "text": "Jakie jest [hasło]?",
+            "translation": {
+              "ru": "Какой пароль?",
+              "en": "What is the password?"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.media",
+              "level": "A2"
+            }
+          ]
+        },
+        {
           "code": "pl.words.family",
           "name": "rodzina",
           "title": {
@@ -742,16 +1432,28 @@
             "en": "Home"
           },
           "example": {
-            "text": "Szukam [mieszkania].",
+            "text": "Kot śpi na [łóżku].",
             "translation": {
-              "ru": "Я ищу квартиру.",
-              "en": "I am looking for a flat."
+              "ru": "Кот спит на кровати.",
+              "en": "The cat is sleeping on the bed."
             }
           },
           "parts": [
             {
+              "code": "pl.words.home.a1",
+              "level": "A1",
+              "title": {
+                "ru": "Комнаты и мебель",
+                "en": "Rooms and furniture"
+              }
+            },
+            {
               "code": "pl.words.home",
-              "level": "B1"
+              "level": "A2",
+              "title": {
+                "ru": "Аренда и соседи",
+                "en": "Renting and neighbours"
+              }
             }
           ]
         },
@@ -784,16 +1486,28 @@
             "en": "Health"
           },
           "example": {
-            "text": "Boli mnie [ząb].",
+            "text": "Boli mnie [głowa].",
             "translation": {
-              "ru": "У меня болит зуб.",
-              "en": "I have a toothache."
+              "ru": "У меня болит голова.",
+              "en": "I have a headache."
             }
           },
           "parts": [
             {
+              "code": "pl.words.health.a1",
+              "level": "A1",
+              "title": {
+                "ru": "Тело и «у меня болит»",
+                "en": "The body and “it hurts”"
+              }
+            },
+            {
               "code": "pl.words.health",
-              "level": "B1"
+              "level": "A2",
+              "title": {
+                "ru": "У врача",
+                "en": "At the doctor’s"
+              }
             }
           ]
         },
@@ -805,15 +1519,216 @@
             "en": "Travel"
           },
           "example": {
-            "text": "Mam [bilet] do Gdańska.",
+            "text": "Czekam na [autobus].",
             "translation": {
-              "ru": "У меня билет до Гданьска.",
-              "en": "I have a ticket to Gdańsk."
+              "ru": "Я жду автобус.",
+              "en": "I am waiting for the bus."
             }
           },
           "parts": [
             {
+              "code": "pl.words.travel.a1",
+              "level": "A1",
+              "title": {
+                "ru": "Транспорт и дорога",
+                "en": "Getting around"
+              }
+            },
+            {
               "code": "pl.words.travel",
+              "level": "A2",
+              "title": {
+                "ru": "Поездка и багаж",
+                "en": "Trips and luggage"
+              }
+            }
+          ]
+        },
+        {
+          "code": "pl.words.discussion",
+          "name": "dyskusja",
+          "title": {
+            "ru": "Мнение и спор",
+            "en": "Opinions and arguments"
+          },
+          "example": {
+            "text": "Moim [zdaniem] to dobry pomysł.",
+            "translation": {
+              "ru": "По-моему, это хорошая идея.",
+              "en": "In my opinion it is a good idea."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.discussion",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.story",
+          "name": "opowiadanie",
+          "title": {
+            "ru": "Рассказать историю",
+            "en": "Tell a story"
+          },
+          "example": {
+            "text": "[Nagle] zgasło światło.",
+            "translation": {
+              "ru": "Вдруг погас свет.",
+              "en": "Suddenly the light went out."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.story",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.relations",
+          "name": "relacje",
+          "title": {
+            "ru": "Отношения",
+            "en": "Relationships"
+          },
+          "example": {
+            "text": "To mój najlepszy [przyjaciel].",
+            "translation": {
+              "ru": "Это мой лучший друг.",
+              "en": "This is my best friend."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.relations",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.money",
+          "name": "pieniądze",
+          "title": {
+            "ru": "Деньги и расходы",
+            "en": "Money and costs"
+          },
+          "example": {
+            "text": "[Ceny] znowu rosną.",
+            "translation": {
+              "ru": "Цены снова растут.",
+              "en": "Prices are rising again."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.money",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.repair",
+          "name": "sprzęt i naprawa",
+          "title": {
+            "ru": "Техника и ремонт",
+            "en": "Appliances and repairs"
+          },
+          "example": {
+            "text": "[Pralka] nie działa.",
+            "translation": {
+              "ru": "Стиральная машина не работает.",
+              "en": "The washing machine does not work."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.repair",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.culture",
+          "name": "kultura",
+          "title": {
+            "ru": "Фильмы, книги, выставки",
+            "en": "Films, books, exhibitions"
+          },
+          "example": {
+            "text": "Czytam nową [powieść].",
+            "translation": {
+              "ru": "Я читаю новый роман.",
+              "en": "I am reading a new novel."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.culture",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.environment",
+          "name": "środowisko",
+          "title": {
+            "ru": "Экология и климат",
+            "en": "Environment and climate"
+          },
+          "example": {
+            "text": "[Klimat] się zmienia.",
+            "translation": {
+              "ru": "Климат меняется.",
+              "en": "The climate is changing."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.environment",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.society",
+          "name": "społeczeństwo",
+          "title": {
+            "ru": "Общество и государство",
+            "en": "Society and the state"
+          },
+          "example": {
+            "text": "Jutro są [wybory].",
+            "translation": {
+              "ru": "Завтра выборы.",
+              "en": "There are elections tomorrow."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.society",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.words.letter",
+          "name": "list oficjalny",
+          "title": {
+            "ru": "Официальное письмо",
+            "en": "A formal letter"
+          },
+          "example": {
+            "text": "Zwracam się z [prośbą] o pomoc.",
+            "translation": {
+              "ru": "Обращаюсь с просьбой о помощи.",
+              "en": "I am writing to ask for help."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.letter",
               "level": "B1"
             }
           ]
@@ -914,6 +1829,27 @@
               "level": "A2"
             }
           ]
+        },
+        {
+          "code": "pl.number.people",
+          "name": "dwóch, trzech, pięciu",
+          "title": {
+            "ru": "Сколько людей?",
+            "en": "How many people?"
+          },
+          "example": {
+            "text": "[Dwóch] panów czeka.",
+            "translation": {
+              "ru": "Двое мужчин ждут.",
+              "en": "Two men are waiting."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.number.people",
+              "level": "B1"
+            }
+          ]
         }
       ]
     },
@@ -936,16 +1872,49 @@
             "en": "Describing things"
           },
           "example": {
-            "text": "Szukam dobr[ego] lekarza.",
+            "text": "To jest now[y] dom.",
             "translation": {
-              "ru": "Я ищу хорошего врача.",
-              "en": "I am looking for a good doctor."
+              "ru": "Это новый дом.",
+              "en": "This is a new house."
             }
           },
           "parts": [
             {
+              "code": "pl.sentence.adjectives.a1",
+              "level": "A1",
+              "title": {
+                "ru": "Какой, какая, какое",
+                "en": "He, she or it"
+              }
+            },
+            {
               "code": "pl.sentence.adjectives",
-              "level": "B1"
+              "level": "A2",
+              "title": {
+                "ru": "Какого, какому, каким",
+                "en": "In every case"
+              }
+            }
+          ]
+        },
+        {
+          "code": "pl.sentence.men",
+          "name": "oni, one",
+          "title": {
+            "ru": "Мужчины и все остальные",
+            "en": "Men and everybody else"
+          },
+          "example": {
+            "text": "To są mil[i] panowie.",
+            "translation": {
+              "ru": "Это приятные мужчины.",
+              "en": "These are nice men."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sentence.men",
+              "level": "A2"
             }
           ]
         },
@@ -966,7 +1935,7 @@
           "parts": [
             {
               "code": "pl.sentence.comparison",
-              "level": "B1"
+              "level": "A2"
             }
           ]
         },
@@ -974,20 +1943,40 @@
           "code": "pl.sentence.pronouns",
           "name": "zaimki",
           "title": {
-            "ru": "Его, ему, никто, свой",
-            "en": "Him, to him, nobody, my own"
+            "ru": "Мой, этот, его, никто",
+            "en": "My, this, him, nobody"
           },
           "example": {
-            "text": "[Nikt] nic nie powiedział.",
+            "text": "To jest [moja] mama.",
             "translation": {
-              "ru": "Никто ничего не сказал.",
-              "en": "Nobody said anything."
+              "ru": "Это моя мама.",
+              "en": "This is my mum."
             }
           },
           "parts": [
             {
+              "code": "pl.sentence.pronouns.a1",
+              "level": "A1",
+              "title": {
+                "ru": "Мой, твой, этот, его",
+                "en": "My, your, this, his"
+              }
+            },
+            {
+              "code": "pl.sentence.pronouns.a2",
+              "level": "A2",
+              "title": {
+                "ru": "Меня, мне, со мной",
+                "en": "Me, to me, with me"
+              }
+            },
+            {
               "code": "pl.sentence.pronouns",
-              "level": "B1"
+              "level": "B1",
+              "title": {
+                "ru": "Его, ему, никто, свой",
+                "en": "Him, to him, nobody, my own"
+              }
             }
           ]
         },
@@ -995,20 +1984,40 @@
           "code": "pl.sentence.linking",
           "name": "spójniki",
           "title": {
-            "ru": "Что, чтобы, потому что",
-            "en": "That, so that, because"
+            "ru": "И, но, что, чтобы",
+            "en": "And, but, that, so that"
           },
           "example": {
-            "text": "Chcę, [żebyś] mi pomógł.",
+            "text": "Lubię kawę [i] herbatę.",
             "translation": {
-              "ru": "Я хочу, чтобы ты мне помог.",
-              "en": "I want you to help me."
+              "ru": "Я люблю кофе и чай.",
+              "en": "I like coffee and tea."
             }
           },
           "parts": [
             {
+              "code": "pl.sentence.linking.a1",
+              "level": "A1",
+              "title": {
+                "ru": "И, а, но, потому что",
+                "en": "And, but, or, because"
+              }
+            },
+            {
+              "code": "pl.sentence.linking.a2",
+              "level": "A2",
+              "title": {
+                "ru": "Что, чтобы, когда",
+                "en": "That, so that, when"
+              }
+            },
+            {
               "code": "pl.sentence.linking",
-              "level": "B1"
+              "level": "B1",
+              "title": {
+                "ru": "Если, хотя, чтобы ты",
+                "en": "If, although, so that you"
+              }
             }
           ]
         },
@@ -1029,6 +2038,48 @@
           "parts": [
             {
               "code": "pl.sentence.which",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.sentence.conditions",
+          "name": "jeśli, gdyby",
+          "title": {
+            "ru": "Если и если бы",
+            "en": "If it happens, if it were"
+          },
+          "example": {
+            "text": "[Gdybym] miał czas, pojechałbym.",
+            "translation": {
+              "ru": "Если бы у меня было время, я бы поехал.",
+              "en": "If I had time, I would go. (A man says this.)"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sentence.conditions",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.sentence.reported",
+          "name": "mowa zależna",
+          "title": {
+            "ru": "Он сказал, что…",
+            "en": "He said that…"
+          },
+          "example": {
+            "text": "Powiedział, [że] jest chory.",
+            "translation": {
+              "ru": "Он сказал, что болен.",
+              "en": "He said that he was ill."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sentence.reported",
               "level": "B1"
             }
           ]

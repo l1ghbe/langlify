@@ -17,23 +17,25 @@ import { ExamPractice } from "./components/ExamPractice";
 import { ExamScreen } from "./components/ExamScreen";
 import { ExamTest } from "./components/ExamTest";
 import { Home } from "./components/Home";
+import { LanguageChoice, useLanguages } from "./components/LanguageChoice";
 import { KeysScreen } from "./components/KeysScreen";
 import { LevelScreen } from "./components/LevelScreen";
 import { LevelTest } from "./components/LevelTest";
 import { Notice } from "./components/Notice";
 import { Practice } from "./components/Practice";
 import { ProfileScreen } from "./components/ProfileScreen";
-import { SectionScreen, TopicScreen } from "./components/SectionScreen";
+import { SectionScreen, TopicScreen, TopicsScreen } from "./components/SectionScreen";
 import { Select } from "./components/Select";
 import { SettingsScreen } from "./components/SettingsScreen";
 import { SheetScreen } from "./components/SheetScreen";
 import { HomeSkeleton, mayHaveTabs, Skeleton, TabsSkeleton } from "./components/Skeleton";
 import { Stories, StoryScreen } from "./components/Stories";
-import { Tabs } from "./components/Tabs";
+import { type Tab, Tabs } from "./components/Tabs";
 import { TopicStart } from "./components/TopicStart";
 import { createTranslator, I18nContext, type Language, useI18n } from "./i18n";
 import { guessLanguage, LANGUAGES } from "./languages";
-import { findScreen, partPath, placesByCode, type Screen, storiesPath } from "./map";
+import { findScreen, partPath, placesByCode, type Screen, storiesPath, topicsPath } from "./map";
+import { useIsPhone } from "./phone";
 import { codePath, HOME, Link, navigate, usePath } from "./router";
 import { LettersContext, TargetLanguageContext } from "./targetLanguage";
 
@@ -59,15 +61,26 @@ interface ContentProps {
   onGoal: (goal: ExamGoal) => void;
   onChange: (changes: MeChanges) => Promise<unknown>;
   onDeleted: () => void;
+  onLearn: (me: Me) => void;
 }
 
-function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: ContentProps) {
+function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted, onLearn }: ContentProps) {
   const { t } = useI18n();
+  const isPhone = useIsPhone();
   switch (screen.kind) {
     case "home":
       return <Home home={home} me={me} onStart={onStart} />;
     case "section":
-      return <SectionScreen section={screen.section} />;
+      return (
+        <SectionScreen
+          key={screen.section.code}
+          section={screen.section}
+          level={me.level}
+          back={isPhone ? { href: topicsPath(home), title: t("topics") } : undefined}
+        />
+      );
+    case "topics":
+      return <TopicsScreen home={home} />;
     case "comparison":
       return <ComparisonScreen section={screen.section} />;
     case "sheet":
@@ -114,9 +127,11 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: Con
       return <ProfileScreen me={me} home={home} onStart={onStart} />;
     case "settings":
       return <SettingsScreen me={me} onChange={onChange} onDeleted={onDeleted} />;
+    case "learn":
+      return <LanguageChoice current={me.target_language} onChosen={onLearn} />;
     case "unknown":
       return (
-        <Notice text={t("notFound")}>
+        <Notice title={t("notFoundTitle")} text={t("notFound")}>
           <Link className="primary" href={HOME}>
             {t("toHome")}
           </Link>
@@ -126,7 +141,9 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: Con
 }
 
 /** The tab that an address belongs to. A topic is inside its section. */
-function openTab(home: HomeData, screen: Screen): string | null {
+function openTab(home: HomeData, screen: Screen, isPhone: boolean): string | null {
+  if (screen.kind === "topics") return topicsPath(home);
+  if (isPhone && ["section", "comparison", "topic"].includes(screen.kind)) return topicsPath(home);
   if (screen.kind === "home") return HOME;
   if (screen.kind === "section" || screen.kind === "comparison")
     return codePath(screen.section.code);
@@ -135,6 +152,21 @@ function openTab(home: HomeData, screen: Screen): string | null {
   if (screen.kind !== "topic") return null;
   const section = home.sections.find((item) => item.topics.includes(screen.topic));
   return section ? codePath(section.code) : null;
+}
+
+/** A phone has four links under the thumb. A wider screen has a tab for every section. */
+function tabsOf(home: HomeData, isPhone: boolean, names: Record<"way" | "topics" | "stories" | "exam", string>): Tab[] {
+  const stories = home.stories.length ? [{ href: storiesPath(home), title: names.stories }] : [];
+  const sections = home.sections.map(({ code, title }) => ({ href: codePath(code), title }));
+  return [
+    { href: HOME, title: names.way },
+    ...(isPhone ? [{ href: topicsPath(home), title: names.topics }] : sections),
+    ...stories,
+    ...home.exams.map(({ code, title }) => ({
+      href: codePath(code),
+      title: isPhone ? names.exam : title,
+    })),
+  ];
 }
 
 /** Which side the content comes from: the same as the tab that was pressed. */
@@ -147,8 +179,15 @@ function useDirection(index: number) {
   return last.direction;
 }
 
+interface SignedInProps {
+  me: Me;
+  onSignedOut: () => void;
+  /** Another language: other sections, levels and mistakes. */
+  onLearn: (me: Me) => void;
+}
+
 /** Everything after signing in. */
-function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
+function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
   const queryClient = useQueryClient();
   const path = usePath();
   const change = useMutation({
@@ -170,15 +209,18 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
   });
   const { t } = useI18n();
   const home = useQuery({
-    queryKey: ["home", me.base_language, me.ui_language],
+    queryKey: ["home", me.target_language, me.base_language, me.ui_language],
+    enabled: me.target_language !== null,
     queryFn: api.home,
     placeholderData: keepPreviousData,
   });
 
+  const isPhone = useIsPhone();
+  const learned = useLanguages().data?.find((item) => item.code === me.target_language);
   const productName = me.product_name;
   const screen: Screen = home.data ? findScreen(home.data, path) : { kind: "unknown" };
   const screenName =
-    screen.kind === "today" || screen.kind === "profile" || screen.kind === "settings" || screen.kind === "keys"
+    screen.kind === "today" || screen.kind === "topics" || screen.kind === "profile" || screen.kind === "settings" || screen.kind === "learn" || screen.kind === "keys"
       ? t(screen.kind)
       : "section" in screen
         ? screen.section.title
@@ -190,20 +232,22 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
               ? t("stories")
               : screen.kind === "story"
                 ? screen.story.title
-                : null;
+                : home.data && screen.kind === "unknown"
+                  ? t("notFoundTitle")
+                  : null;
   useEffect(() => {
     document.title = screenName ? `${screenName} · ${productName}` : productName;
   }, [productName, screenName]);
 
   const tabs = home.data
-    ? [
-        { href: HOME, title: t("myWay") },
-        ...home.data.sections.map(({ code, title }) => ({ href: codePath(code), title })),
-        ...(home.data.stories.length > 0 ? [{ href: storiesPath(home.data), title: t("stories") }] : []),
-        ...home.data.exams.map(({ code, title }) => ({ href: codePath(code), title })),
-      ]
+    ? tabsOf(home.data, isPhone, {
+        way: t(isPhone ? "wayShort" : "myWay"),
+        topics: t("topics"),
+        stories: t("stories"),
+        exam: t("examShort"),
+      })
     : [];
-  const tab = home.data ? openTab(home.data, screen) : null;
+  const tab = home.data ? openTab(home.data, screen, isPhone) : null;
   // The first question has the screen to itself, and so has practice.
   const isFirstVisit = me.level === null && screen.kind === "home";
   const hasTabs = tab !== null && !isFirstVisit;
@@ -231,17 +275,23 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
           <Link className="brand" href={HOME}>
             {productName}
           </Link>
-          <AccountMenu name={me.name} onSignOut={() => signOut.mutate()} />
+          <AccountMenu
+            name={me.name}
+            learned={learned?.title[me.ui_language]}
+            onSignOut={() => signOut.mutate()}
+          />
         </header>
         {signOut.isError && (
           <p className="form-error" role="alert">
             {t("signOutFailed")}
           </p>
         )}
-        {hasTabs && <Tabs tabs={tabs} current={tab} />}
-        {home.isPending && me.level !== null && mayHaveTabs(path) && <TabsSkeleton />}
+        {hasTabs && <Tabs key={String(isPhone)} tabs={tabs} current={tab} isBar={isPhone} />}
+        {home.isLoading && me.level !== null && mayHaveTabs(path) && <TabsSkeleton />}
         <main ref={main} tabIndex={-1} data-from={direction}>
-          {home.isError ? (
+          {me.target_language === null ? (
+            <LanguageChoice current={null} onChosen={onLearn} />
+          ) : home.isError ? (
             <Notice
               text={t("loadFailed")}
               action={t("retry")}
@@ -256,6 +306,7 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
               onGoal={(goal) => setGoal.mutate(goal)}
               onChange={change.mutateAsync}
               onDeleted={onSignedOut}
+              onLearn={onLearn}
             />
           ) : mayHaveTabs(path) ? (
             <HomeSkeleton />
@@ -315,7 +366,7 @@ export function App() {
   /** Nothing of one user may stay on the screen of the next one. */
   const setUser = useCallback(
     (user: Me | null) => {
-      queryClient.removeQueries({ predicate: (query) => query.queryKey[0] !== "me" });
+      queryClient.removeQueries({ predicate: (query) => !["me", "languages"].includes(String(query.queryKey[0])) });
       queryClient.setQueryData(["me"], user);
     },
     [queryClient],
@@ -331,8 +382,12 @@ export function App() {
     <I18nContext value={i18n}>
       {me.data ? (
         <SignedIn
-          key={me.data.email}
+          key={`${me.data.email}-${me.data.target_language}`}
           me={me.data}
+          onLearn={(updated) => {
+            navigate(HOME);
+            setUser(updated);
+          }}
           onSignedOut={() => {
             setGuess(language);
             navigate(HOME);

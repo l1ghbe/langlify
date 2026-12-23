@@ -1,0 +1,399 @@
+{
+  "skill": "pl.words.money",
+  "sources": [
+    "https://en.wiktionary.org/wiki/czynsz",
+    "https://en.wiktionary.org/wiki/rachunek",
+    "https://en.wiktionary.org/wiki/opłata",
+    "https://en.wiktionary.org/wiki/pensja",
+    "https://en.wiktionary.org/wiki/emerytura",
+    "https://en.wiktionary.org/wiki/oszczędności",
+    "https://en.wiktionary.org/wiki/kredyt",
+    "https://en.wiktionary.org/wiki/dług",
+    "https://en.wiktionary.org/wiki/zniżka",
+    "https://en.wiktionary.org/wiki/wydatek",
+    "https://en.wiktionary.org/wiki/gotówka",
+    "https://en.wiktionary.org/wiki/cena"
+  ],
+  "exercises": [
+    {
+      "id": "pl-mny-001",
+      "kind": "word",
+      "before": "Dostaję dobrą ",
+      "after": ".",
+      "options": [
+        "emeryturę",
+        "opłatę",
+        "pensję"
+      ],
+      "accepted": [
+        "pensję"
+      ],
+      "translation": {
+        "ru": "Я получаю хорошую зарплату.",
+        "en": "I get a good salary."
+      },
+      "reason": {
+        "ru": "Pensja это зарплата, а пенсия это emerytura.",
+        "en": "Pensja is a salary, emerytura is a pension."
+      },
+      "mistakes": {
+        "emeryturę": {
+          "ru": "Emeryturę от слова emerytura: пенсия.",
+          "en": "Emeryturę comes from emerytura: pension."
+        },
+        "opłatę": {
+          "ru": "Opłatę от слова opłata: плата, взнос.",
+          "en": "Opłatę comes from opłata: fee, charge."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-002",
+      "kind": "word",
+      "before": "Dziadek jest już na ",
+      "after": ".",
+      "options": [
+        "pensji",
+        "emeryturze",
+        "wycieczce"
+      ],
+      "accepted": [
+        "emeryturze"
+      ],
+      "translation": {
+        "ru": "Дедушка уже на пенсии.",
+        "en": "Grandpa has retired already."
+      },
+      "reason": {
+        "ru": "Na emeryturze: на пенсии.",
+        "en": "Na emeryturze: retired."
+      },
+      "mistakes": {
+        "pensji": {
+          "ru": "Pensji от слова pensja: зарплата.",
+          "en": "Pensji comes from pensja: salary."
+        },
+        "wycieczce": {
+          "ru": "Wycieczce это экскурсия.",
+          "en": "Wycieczce means: a trip."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-003",
+      "kind": "word",
+      "before": "Ile wynosi twój ",
+      "after": "?",
+      "options": [
+        "czynsz",
+        "dług",
+        "kredyt"
+      ],
+      "accepted": [
+        "czynsz"
+      ],
+      "translation": {
+        "ru": "Сколько ты платишь за аренду?",
+        "en": "How much rent do you pay?"
+      },
+      "reason": {
+        "ru": "Czynsz платят за квартиру каждый месяц.",
+        "en": "Czynsz is paid for a flat every month."
+      },
+      "mistakes": {
+        "dług": {
+          "ru": "Dług это долг.",
+          "en": "Dług means: debt."
+        },
+        "kredyt": {
+          "ru": "Kredyt это кредит.",
+          "en": "Kredyt means: loan, mortgage."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-004",
+      "kind": "word",
+      "before": "Czy jest ",
+      "after": " dla dzieci?",
+      "options": [
+        "pensja",
+        "opłata",
+        "zniżka"
+      ],
+      "accepted": [
+        "zniżka"
+      ],
+      "translation": {
+        "ru": "Для детей есть скидка?",
+        "en": "Is there a discount for children?"
+      },
+      "reason": {
+        "ru": "Zniżka это скидка.",
+        "en": "Zniżka is a discount."
+      },
+      "mistakes": {
+        "pensja": {
+          "ru": "Pensja это зарплата.",
+          "en": "Pensja means: salary."
+        },
+        "opłata": {
+          "ru": "Opłata это плата, взнос.",
+          "en": "Opłata means: fee, charge."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-005",
+      "kind": "word",
+      "before": "Czy mogę zapłacić ",
+      "after": "?",
+      "options": [
+        "zniżką",
+        "gotówką",
+        "ceną"
+      ],
+      "accepted": [
+        "gotówką"
+      ],
+      "translation": {
+        "ru": "Можно заплатить наличными?",
+        "en": "Can I pay in cash?"
+      },
+      "reason": {
+        "ru": "Gotówka это наличные.",
+        "en": "Gotówka is cash."
+      },
+      "mistakes": {
+        "zniżką": {
+          "ru": "Zniżką от слова zniżka: скидка.",
+          "en": "Zniżką comes from zniżka: discount."
+        },
+        "ceną": {
+          "ru": "Ceną от слова cena: цена.",
+          "en": "Ceną comes from cena: price."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-006",
+      "kind": "word",
+      "before": "Dostałem ",
+      "after": " za gaz.",
+      "options": [
+        "rachunek",
+        "czynsz",
+        "kredyt"
+      ],
+      "accepted": [
+        "rachunek"
+      ],
+      "translation": {
+        "ru": "Мне пришёл счёт за газ.",
+        "en": "I got a gas bill."
+      },
+      "reason": {
+        "ru": "Rachunek приходит за газ, свет и в ресторане.",
+        "en": "Rachunek comes for gas, power and in a restaurant."
+      },
+      "mistakes": {
+        "czynsz": {
+          "ru": "Czynsz это квартплата, аренда.",
+          "en": "Czynsz means: rent."
+        },
+        "kredyt": {
+          "ru": "Kredyt это кредит.",
+          "en": "Kredyt means: loan, mortgage."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-007",
+      "kind": "word",
+      "before": "Wzięli ",
+      "after": " w banku.",
+      "options": [
+        "wydatek",
+        "czynsz",
+        "kredyt"
+      ],
+      "accepted": [
+        "kredyt"
+      ],
+      "translation": {
+        "ru": "Они взяли кредит в банке.",
+        "en": "They took out a loan at the bank."
+      },
+      "reason": {
+        "ru": "Kredyt берут в банке.",
+        "en": "Kredyt is what you take from a bank."
+      },
+      "mistakes": {
+        "wydatek": {
+          "ru": "Wydatek это расход.",
+          "en": "Wydatek means: expense."
+        },
+        "czynsz": {
+          "ru": "Czynsz это квартплата, аренда.",
+          "en": "Czynsz means: rent."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-008",
+      "kind": "word",
+      "before": "",
+      "after": " biletu wzrosła.",
+      "options": [
+        "Gotówka",
+        "Cena",
+        "Emerytura"
+      ],
+      "accepted": [
+        "Cena"
+      ],
+      "translation": {
+        "ru": "Цена билета выросла.",
+        "en": "The price of the ticket has gone up."
+      },
+      "reason": {
+        "ru": "Cena это цена.",
+        "en": "Cena is a price."
+      },
+      "mistakes": {
+        "Gotówka": {
+          "ru": "Gotówka это наличные.",
+          "en": "Gotówka means: cash."
+        },
+        "Emerytura": {
+          "ru": "Emerytura это пенсия.",
+          "en": "Emerytura means: pension."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-009",
+      "kind": "word",
+      "before": "Remont to duży ",
+      "after": ".",
+      "options": [
+        "wydatek",
+        "dług",
+        "czynsz"
+      ],
+      "accepted": [
+        "wydatek"
+      ],
+      "translation": {
+        "ru": "Ремонт это большой расход.",
+        "en": "Renovation is a big expense."
+      },
+      "reason": {
+        "ru": "Wydatek от wydać, «потратить».",
+        "en": "Wydatek comes from wydać, to spend."
+      },
+      "mistakes": {
+        "dług": {
+          "ru": "Dług это долг.",
+          "en": "Dług means: debt."
+        },
+        "czynsz": {
+          "ru": "Czynsz это квартплата, аренда.",
+          "en": "Czynsz means: rent."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mny-010",
+      "kind": "word",
+      "before": "Oddałem ",
+      "after": ".",
+      "options": [
+        "wydatek",
+        "czynsz",
+        "dług"
+      ],
+      "accepted": [
+        "dług"
+      ],
+      "translation": {
+        "ru": "Я вернул долг.",
+        "en": "I have paid back the debt. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Oddać dług: вернуть долг.",
+        "en": "Oddać dług: to pay back a debt."
+      },
+      "mistakes": {
+        "wydatek": {
+          "ru": "Wydatek это расход.",
+          "en": "Wydatek means: expense."
+        },
+        "czynsz": {
+          "ru": "Czynsz это квартплата, аренда.",
+          "en": "Czynsz means: rent."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

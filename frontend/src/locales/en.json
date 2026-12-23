@@ -1,6 +1,6 @@
 {
   "loading": "Loading…",
-  "loadFailed": "Could not reach the server. Check that the app is running.",
+  "loadFailed": "No connection to the server. Your progress is safe, try again.",
   "retry": "Try again",
   "languageLabel": "Language of explanations",
   "today": "Today",
@@ -54,7 +54,8 @@
     "other": "Repeat {count} mistakes"
   },
   "toHome": "To the home screen",
-  "notFound": "There is no such page. The topic may not be ready yet.",
+  "notFoundTitle": "There is no such page",
+  "notFound": "The address may have changed, or the topic is not ready yet.",
   "chooseEnding": "Choose the ending",
   "emptyEnding": "no ending chosen",
   "chooseWord": "Choose the word",
@@ -69,18 +70,14 @@
   "listen": "Listen",
   "stopListening": "Stop",
   "nextTopic": "Next:",
-  "week": "The last seven days",
-  "weekEmpty": "Your days will appear here.",
-  "weekAnswers": {
-    "one": "{count} answer in seven days",
-    "other": "{count} answers in seven days"
-  },
+  "week": "Yesterday, today and five days ahead",
+  "weekEmpty": "Nothing to repeat in the next days.",
   "answers": {
     "one": "{count} answer",
     "other": "{count} answers"
   },
   "orderTask": "Put the sentence together. One or two words may be extra.",
-  "correctTask": "One word in this sentence is in the wrong form. Press it and write the right one.",
+  "correctTask": "One word in this sentence does not fit. Press it and write the right one.",
   "translateTask": "Translate the whole sentence.",
   "yourSentence": "Your sentence",
   "takeBack": "Take back: {word}",
@@ -97,7 +94,7 @@
   "reportSend": "Send",
   "reportThanks": "Thank you, it is saved.",
   "reportFailed": "It could not be sent. Try again.",
-  "missingMarks": "Almost! Some Polish letters are missing",
+  "missingMarks": "Almost! Some special letters are missing",
   "words": "Words",
   "masculine": "masculine",
   "feminine": "feminine",
@@ -111,7 +108,7 @@
     "one": "{count} phrase left",
     "other": "{count} phrases left"
   },
-  "repeatsToday": "You will see it again at the end of this practice",
+  "repeatsToday": "You will see it again at the end and tomorrow",
   "comesBack": {
     "one": "Comes back in {count} day",
     "other": "Comes back in {count} days"
@@ -224,7 +221,7 @@
   "storyStep": "{count} of {total}",
   "storyYou": "You",
   "storyNoEnding": "no ending",
-  "storyMarks": "Almost! Some Polish letters are missing.",
+  "storyMarks": "Almost! Some special letters are missing.",
   "storyEnd": "The end",
   "storyNext": "Next:",
   "storyAll": "All stories",
@@ -294,6 +291,7 @@
   "keyRight": "Right, you have found the key!",
   "keyWrong": "It is {answer}. The key is yours anyway.",
   "keyOpens": "Now you understand these too",
+  "keyExceptions": "Watch out",
   "keyNext": "Next key",
   "keysDone": "All keys found. Back to my way",
   "levelOpen": "What {level} means, and a test",
@@ -321,5 +319,25 @@
   "levelNext": "Next",
   "levelPrevious": "Back",
   "levelFinish": "See the result",
-  "levelSkip": "Skip what you do not know: an empty answer counts as a mistake."
+  "levelSkip": "Skip what you do not know: an empty answer counts as a mistake.",
+  "tomorrow": "Tomorrow",
+  "topics": "Topics",
+  "wayShort": "Path",
+  "examShort": "Exam",
+  "allLevels": "All",
+  "stepNow": "Next",
+  "stageProgress": "{done} of {total}",
+  "topicCount": {
+    "one": "{count} topic",
+    "other": "{count} topics"
+  },
+  "topicDone": "Done",
+  "learnTitle": "What will you learn?",
+  "learnAbout": "You can add another language later. Each one keeps its own progress.",
+  "learnAgain": "Progress, level and mistakes are kept for each language. Come back, and everything is in its place.",
+  "learnNow": "Learning now",
+  "learning": "Learning:",
+  "learnedLabel": "What to learn",
+  "learnedAbout": "Each language keeps its own progress.",
+  "learn": "What to learn"
 }

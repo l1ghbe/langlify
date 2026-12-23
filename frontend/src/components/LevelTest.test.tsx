@@ -6,7 +6,7 @@ import { TargetLanguageContext } from "../targetLanguage";
 import { LevelScreen } from "./LevelScreen";
 import { LevelTest } from "./LevelTest";
 
-const level = { code: "A1", title: "Самое нужное", about: "", start: "", parts: [], has_page: true };
+const level = { code: "A1", title: "Самое нужное", about: "", start: "", stages: [], has_page: true };
 const topic = {
   code: "pl.case.genitive",
   name: "dopełniacz",

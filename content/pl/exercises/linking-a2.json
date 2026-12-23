@@ -1,0 +1,502 @@
+{
+  "skill": "pl.sentence.linking.a2",
+  "sources": [
+    "https://elon.io/grammar/polish/conjunctions/subordinating-ze",
+    "https://elon.io/grammar/polish/verbs/conditional/zeby-purpose-and-wishes",
+    "https://elon.io/grammar/polish/conjunctions/cause-result",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-lnb-001",
+      "kind": "word",
+      "before": "Myślę, ",
+      "after": " masz rację.",
+      "options": [
+        "żeby",
+        "dlatego",
+        "że"
+      ],
+      "accepted": [
+        "że"
+      ],
+      "translation": {
+        "ru": "Я думаю, что ты прав.",
+        "en": "I think that you are right."
+      },
+      "reason": {
+        "ru": "Передаёшь мысль: że.",
+        "en": "You report a thought: że."
+      },
+      "mistakes": {
+        "żeby": {
+          "ru": "Żeby это «чтобы»: оно говорит о цели.",
+          "en": "Żeby is “to”: it gives the aim."
+        },
+        "dlatego": {
+          "ru": "Dlatego это «поэтому».",
+          "en": "Dlatego is “that is why”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-002",
+      "kind": "word",
+      "before": "Dzwonię, ",
+      "after": " zapytać o pokój.",
+      "options": [
+        "że",
+        "żeby",
+        "gdy"
+      ],
+      "accepted": [
+        "żeby",
+        "aby",
+        "by"
+      ],
+      "translation": {
+        "ru": "Я звоню, чтобы спросить о комнате.",
+        "en": "I am calling to ask about the room."
+      },
+      "reason": {
+        "ru": "Зачем звоню? Żeby zapytać.",
+        "en": "What for? Żeby zapytać."
+      },
+      "mistakes": {
+        "że": {
+          "ru": "Że это «что»: оно передаёт мысль.",
+          "en": "Że is “that”: it introduces a thought."
+        },
+        "gdy": {
+          "ru": "Gdy это «когда».",
+          "en": "Gdy is “when”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-003",
+      "kind": "word",
+      "before": "Byłam chora, ",
+      "after": " nie przyszłam.",
+      "options": [
+        "dlatego",
+        "dlatego że",
+        "żeby"
+      ],
+      "accepted": [
+        "dlatego",
+        "więc"
+      ],
+      "translation": {
+        "ru": "Я болела, поэтому не пришла. (Говорит женщина.)",
+        "en": "I was ill, that is why I did not come. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Сначала причина, потом итог: dlatego.",
+        "en": "First the reason, then the result: dlatego."
+      },
+      "mistakes": {
+        "dlatego że": {
+          "ru": "Dlatego że это «потому что», а здесь итог.",
+          "en": "Dlatego że is “because”, and here it is the result."
+        },
+        "żeby": {
+          "ru": "Żeby это «чтобы»: оно говорит о цели.",
+          "en": "Żeby is “to”: it gives the aim."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-004",
+      "kind": "word",
+      "before": "Nie przyszłam, ",
+      "after": " byłam chora.",
+      "options": [
+        "dlatego",
+        "żeby",
+        "dlatego że"
+      ],
+      "accepted": [
+        "dlatego że",
+        "bo",
+        "ponieważ",
+        "gdyż"
+      ],
+      "translation": {
+        "ru": "Я не пришла, потому что болела. (Говорит женщина.)",
+        "en": "I did not come because I was ill. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "После запятой причина: dlatego że.",
+        "en": "The reason follows: dlatego że."
+      },
+      "mistakes": {
+        "dlatego": {
+          "ru": "Dlatego это «поэтому», а здесь причина.",
+          "en": "Dlatego is “that is why”, and here it is the reason."
+        },
+        "żeby": {
+          "ru": "Żeby это «чтобы»: оно говорит о цели.",
+          "en": "Żeby is “to”: it gives the aim."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-005",
+      "kind": "word",
+      "before": "",
+      "after": " byłem mały, mieszkałem na wsi.",
+      "options": [
+        "Żeby",
+        "Gdy",
+        "Że"
+      ],
+      "accepted": [
+        "Gdy",
+        "kiedy"
+      ],
+      "translation": {
+        "ru": "Когда я был маленьким, я жил в деревне.",
+        "en": "When I was little, I lived in the country. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Gdy это «когда» внутри фразы.",
+        "en": "Gdy is “when” in a story."
+      },
+      "mistakes": {
+        "Żeby": {
+          "ru": "Żeby это «чтобы»: оно говорит о цели.",
+          "en": "Żeby is “to”: it gives the aim."
+        },
+        "Że": {
+          "ru": "Że это «что»: оно передаёт мысль.",
+          "en": "Że is “that”: it introduces a thought."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-006",
+      "kind": "word",
+      "before": "On mówi, ",
+      "after": " jest zajęty.",
+      "options": [
+        "że",
+        "żeby",
+        "dlatego"
+      ],
+      "accepted": [
+        "że"
+      ],
+      "translation": {
+        "ru": "Он говорит, что занят.",
+        "en": "He says that he is busy."
+      },
+      "reason": {
+        "ru": "Передаёшь чужие слова: że.",
+        "en": "You report what he says: że."
+      },
+      "mistakes": {
+        "żeby": {
+          "ru": "Żeby это «чтобы»: оно говорит о цели.",
+          "en": "Żeby is “to”: it gives the aim."
+        },
+        "dlatego": {
+          "ru": "Dlatego это «поэтому».",
+          "en": "Dlatego is “that is why”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-007",
+      "kind": "word",
+      "before": "Mam nadzieję, ",
+      "after": " wkrótce się spotkamy.",
+      "options": [
+        "żeby",
+        "dlatego że",
+        "że"
+      ],
+      "accepted": [
+        "że"
+      ],
+      "translation": {
+        "ru": "Я надеюсь, что мы скоро увидимся.",
+        "en": "I hope that we will meet soon."
+      },
+      "reason": {
+        "ru": "После mam nadzieję всегда że.",
+        "en": "After mam nadzieję it is always że."
+      },
+      "mistakes": {
+        "żeby": {
+          "ru": "Żeby это «чтобы»: оно говорит о цели.",
+          "en": "Żeby is “to”: it gives the aim."
+        },
+        "dlatego że": {
+          "ru": "Dlatego że это «потому что».",
+          "en": "Dlatego że is “because”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-008",
+      "kind": "word",
+      "before": "Oszczędzam, ",
+      "after": " kupić samochód.",
+      "options": [
+        "że",
+        "żeby",
+        "dlatego że"
+      ],
+      "accepted": [
+        "żeby",
+        "aby",
+        "by"
+      ],
+      "translation": {
+        "ru": "Я коплю деньги, чтобы купить машину.",
+        "en": "I am saving money to buy a car."
+      },
+      "reason": {
+        "ru": "Цель и форма «купить»: żeby kupić.",
+        "en": "An aim with “to buy”: żeby kupić."
+      },
+      "mistakes": {
+        "że": {
+          "ru": "Że это «что»: оно передаёт мысль.",
+          "en": "Że is “that”: it introduces a thought."
+        },
+        "dlatego że": {
+          "ru": "Dlatego że это «потому что».",
+          "en": "Dlatego że is “because”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-009",
+      "kind": "word",
+      "before": "Zadzwoń, ",
+      "after": " będziesz w domu.",
+      "options": [
+        "gdy",
+        "że",
+        "dlatego"
+      ],
+      "accepted": [
+        "gdy",
+        "kiedy",
+        "jak"
+      ],
+      "translation": {
+        "ru": "Позвони, когда будешь дома.",
+        "en": "Call me when you are at home."
+      },
+      "reason": {
+        "ru": "Время: gdy или kiedy.",
+        "en": "Time: gdy or kiedy."
+      },
+      "mistakes": {
+        "że": {
+          "ru": "Że это «что»: оно передаёт мысль.",
+          "en": "Że is “that”: it introduces a thought."
+        },
+        "dlatego": {
+          "ru": "Dlatego это «поэтому».",
+          "en": "Dlatego is “that is why”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-010",
+      "kind": "word",
+      "before": "Otwieram okno, ",
+      "after": " jest gorąco.",
+      "options": [
+        "żeby",
+        "dlatego",
+        "dlatego że"
+      ],
+      "accepted": [
+        "dlatego że",
+        "bo",
+        "ponieważ",
+        "gdyż"
+      ],
+      "translation": {
+        "ru": "Я открываю окно, потому что жарко.",
+        "en": "I am opening the window because it is hot."
+      },
+      "reason": {
+        "ru": "Жара это причина: dlatego że.",
+        "en": "The heat is the reason: dlatego że."
+      },
+      "mistakes": {
+        "żeby": {
+          "ru": "Żeby это «чтобы»: оно говорит о цели.",
+          "en": "Żeby is “to”: it gives the aim."
+        },
+        "dlatego": {
+          "ru": "Dlatego это «поэтому», а здесь причина.",
+          "en": "Dlatego is “that is why”, and here it is the reason."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-011",
+      "kind": "order",
+      "accepted": [
+        "Wiem, że masz mało czasu.",
+        "Wiem, że mało masz czasu."
+      ],
+      "extra": [
+        "żeby"
+      ],
+      "translation": {
+        "ru": "Я знаю, что у тебя мало времени.",
+        "en": "I know that you have little time."
+      },
+      "reason": {
+        "ru": "Ты передаёшь мысль: że.",
+        "en": "You report a thought: że."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-012",
+      "kind": "order",
+      "accepted": [
+        "Uczę się, żeby zdać egzamin.",
+        "Uczę się, żeby egzamin zdać."
+      ],
+      "extra": [
+        "że"
+      ],
+      "translation": {
+        "ru": "Я учусь, чтобы сдать экзамен.",
+        "en": "I am studying to pass the exam."
+      },
+      "reason": {
+        "ru": "Цель: żeby zdać.",
+        "en": "An aim: żeby zdać."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-013",
+      "kind": "correct",
+      "accepted": [
+        "Myślę, że to dobry pomysł."
+      ],
+      "wrong": "Myślę, żeby to dobry pomysł.",
+      "translation": {
+        "ru": "Я думаю, что это хорошая идея.",
+        "en": "I think that it is a good idea."
+      },
+      "reason": {
+        "ru": "Мысль, а не цель: że.",
+        "en": "A thought, not an aim: że."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lnb-014",
+      "kind": "translate",
+      "accepted": [
+        "Idę na pocztę, żeby wysłać paczkę.",
+        "Ja idę na pocztę, żeby wysłać paczkę.",
+        "Idę na pocztę, aby wysłać paczkę.",
+        "Ja idę na pocztę, aby wysłać paczkę."
+      ],
+      "hint": "iść, na, poczta, żeby, wysłać, paczka",
+      "translation": {
+        "ru": "Я иду на почту, чтобы отправить посылку.",
+        "en": "I am going to the post office to send a parcel."
+      },
+      "reason": {
+        "ru": "Перед żeby запятая, после него «отправить».",
+        "en": "A comma before żeby, and the plain form after it."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

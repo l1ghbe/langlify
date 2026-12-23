@@ -19,7 +19,7 @@ def test_every_topic_has_ten_choices_and_a_rule() -> None:
         assert len(file.choices) == 10, file.skill
         # From easy to hard: the whole sentences come after the choices.
         assert file.exercises == [*file.choices, *file.sentences], file.skill
-        is_grammar = not file.skill.startswith(("pl.words.", "pl.sounds."))
+        is_grammar = file.skill.split(".")[1] not in ("words", "sounds")
         kinds = [item.kind for item in file.sentences]
         assert kinds == (["order", "order", "correct", "translate"] if is_grammar else []), kinds
 
@@ -121,7 +121,7 @@ def test_a_topic_missing_from_the_course_is_rejected(tmp_path: Path) -> None:
 def test_a_part_missing_from_the_roadmap_is_rejected(tmp_path: Path) -> None:
     content = shutil.copytree(CONTENT, tmp_path / "content")
     course = json.loads((content / "pl/course.json").read_text(encoding="utf-8"))
-    course["levels"][1]["parts"].remove("pl.case.genitive")
+    course["levels"][1]["stages"][1]["parts"].remove("pl.case.genitive")
     (content / "pl/course.json").write_text(json.dumps(course), encoding="utf-8")
     with pytest.raises(ValueError, match=r"same parts.*pl\.case\.genitive"):
         read_content(content)

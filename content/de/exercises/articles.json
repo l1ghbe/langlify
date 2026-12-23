@@ -1,0 +1,489 @@
+{
+  "skill": "de.article.definite",
+  "sources": [
+    "https://elon.io/grammar/german/articles/definite-articles",
+    "https://elon.io/grammar/german/nouns/gender/prediction-by-ending",
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-art-001",
+      "kind": "word",
+      "before": "",
+      "after": " Mann heißt Peter.",
+      "options": [
+        "Die",
+        "Das",
+        "Der"
+      ],
+      "accepted": [
+        "Der"
+      ],
+      "translation": {
+        "ru": "Мужчину зовут Петер.",
+        "en": "The man is called Peter."
+      },
+      "reason": {
+        "ru": "Мужчина, поэтому der.",
+        "en": "A man, so der."
+      },
+      "mistakes": {
+        "Die": {
+          "ru": "die: для женского рода и для множественного числа.",
+          "en": "die is for feminine words and for many things."
+        },
+        "Das": {
+          "ru": "das: для среднего рода.",
+          "en": "das is for neuter words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-002",
+      "kind": "word",
+      "before": "",
+      "after": " Frau kommt aus Berlin.",
+      "options": [
+        "Der",
+        "Die",
+        "Das"
+      ],
+      "accepted": [
+        "Die"
+      ],
+      "translation": {
+        "ru": "Женщина из Берлина.",
+        "en": "The woman is from Berlin."
+      },
+      "reason": {
+        "ru": "Женщина, поэтому die.",
+        "en": "A woman, so die."
+      },
+      "mistakes": {
+        "Der": {
+          "ru": "der: для мужского рода.",
+          "en": "der is for masculine words."
+        },
+        "Das": {
+          "ru": "das: для среднего рода.",
+          "en": "das is for neuter words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-003",
+      "kind": "word",
+      "before": "",
+      "after": " Kind ist müde.",
+      "options": [
+        "Das",
+        "Der",
+        "Die"
+      ],
+      "accepted": [
+        "Das"
+      ],
+      "translation": {
+        "ru": "Ребёнок устал.",
+        "en": "The child is tired."
+      },
+      "reason": {
+        "ru": "Kind среднего рода: das Kind. Так говорят и о мальчике, и о девочке.",
+        "en": "Kind is neuter: das Kind, for a boy and for a girl."
+      },
+      "mistakes": {
+        "Der": {
+          "ru": "der: для мужского рода.",
+          "en": "der is for masculine words."
+        },
+        "Die": {
+          "ru": "die: для женского рода и для множественного числа.",
+          "en": "die is for feminine words and for many things."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-004",
+      "kind": "word",
+      "before": "",
+      "after": " Zeitung ist von heute.",
+      "options": [
+        "Der",
+        "Das",
+        "Die"
+      ],
+      "accepted": [
+        "Die"
+      ],
+      "translation": {
+        "ru": "Газета сегодняшняя.",
+        "en": "The newspaper is from today."
+      },
+      "reason": {
+        "ru": "Слова на -ung всегда с die.",
+        "en": "Words in -ung always take die."
+      },
+      "mistakes": {
+        "Der": {
+          "ru": "der: для мужского рода.",
+          "en": "der is for masculine words."
+        },
+        "Das": {
+          "ru": "das: для среднего рода.",
+          "en": "das is for neuter words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-005",
+      "kind": "word",
+      "before": "",
+      "after": " Mädchen lernt Deutsch.",
+      "options": [
+        "Der",
+        "Das",
+        "Die"
+      ],
+      "accepted": [
+        "Das"
+      ],
+      "translation": {
+        "ru": "Девочка учит немецкий.",
+        "en": "The girl is learning German."
+      },
+      "reason": {
+        "ru": "Слова на -chen всегда с das, даже если это девочка.",
+        "en": "Words in -chen always take das, even a girl."
+      },
+      "mistakes": {
+        "Der": {
+          "ru": "der: для мужского рода.",
+          "en": "der is for masculine words."
+        },
+        "Die": {
+          "ru": "Девочка женского пола, но -chen всегда требует das.",
+          "en": "She is a girl, but -chen always takes das."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-006",
+      "kind": "word",
+      "before": "",
+      "after": " Lampe ist neu.",
+      "options": [
+        "Die",
+        "Der",
+        "Das"
+      ],
+      "accepted": [
+        "Die"
+      ],
+      "translation": {
+        "ru": "Лампа новая.",
+        "en": "The lamp is new."
+      },
+      "reason": {
+        "ru": "Большинство слов на -e с die.",
+        "en": "Most words in -e take die."
+      },
+      "mistakes": {
+        "Der": {
+          "ru": "der: для мужского рода.",
+          "en": "der is for masculine words."
+        },
+        "Das": {
+          "ru": "das: для среднего рода.",
+          "en": "das is for neuter words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-007",
+      "kind": "word",
+      "before": "",
+      "after": " Montag ist frei.",
+      "options": [
+        "Die",
+        "Das",
+        "Der"
+      ],
+      "accepted": [
+        "Der"
+      ],
+      "translation": {
+        "ru": "Понедельник свободен.",
+        "en": "Monday is free."
+      },
+      "reason": {
+        "ru": "Дни недели всегда с der.",
+        "en": "Days of the week always take der."
+      },
+      "mistakes": {
+        "Die": {
+          "ru": "die: для женского рода и для множественного числа.",
+          "en": "die is for feminine words and for many things."
+        },
+        "Das": {
+          "ru": "das: для среднего рода.",
+          "en": "das is for neuter words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-008",
+      "kind": "word",
+      "before": "",
+      "after": " Kaffee ist heiß.",
+      "options": [
+        "Die",
+        "Der",
+        "Das"
+      ],
+      "accepted": [
+        "Der"
+      ],
+      "translation": {
+        "ru": "Кофе горячий.",
+        "en": "The coffee is hot."
+      },
+      "reason": {
+        "ru": "Подсказки нет, запомни: der Kaffee, der Tee.",
+        "en": "There is no clue. Remember: der Kaffee, der Tee."
+      },
+      "mistakes": {
+        "Die": {
+          "ru": "die: для женского рода и для множественного числа.",
+          "en": "die is for feminine words and for many things."
+        },
+        "Das": {
+          "ru": "das: для среднего рода.",
+          "en": "das is for neuter words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-009",
+      "kind": "word",
+      "before": "",
+      "after": " Haus ist groß.",
+      "options": [
+        "Das",
+        "Der",
+        "Die"
+      ],
+      "accepted": [
+        "Das"
+      ],
+      "translation": {
+        "ru": "Дом большой.",
+        "en": "The house is big."
+      },
+      "reason": {
+        "ru": "По-русски дом «он», а по-немецки das Haus.",
+        "en": "There is no clue. Remember: das Haus."
+      },
+      "mistakes": {
+        "Der": {
+          "ru": "По-русски дом «он», но здесь средний род.",
+          "en": "der is for masculine words, and Haus is neuter."
+        },
+        "Die": {
+          "ru": "die: для женского рода и для множественного числа.",
+          "en": "die is for feminine words and for many things."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-010",
+      "kind": "word",
+      "before": "",
+      "after": " Kinder spielen im Park.",
+      "options": [
+        "Der",
+        "Das",
+        "Die"
+      ],
+      "accepted": [
+        "Die"
+      ],
+      "translation": {
+        "ru": "Дети играют в парке.",
+        "en": "The children are playing in the park."
+      },
+      "reason": {
+        "ru": "Детей много, поэтому die, хотя один ребёнок это das Kind.",
+        "en": "There are many children, so die. One child is das Kind."
+      },
+      "mistakes": {
+        "Der": {
+          "ru": "der: для мужского рода.",
+          "en": "der is for masculine words."
+        },
+        "Das": {
+          "ru": "Das Kind это один ребёнок.",
+          "en": "Das Kind is one child."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-011",
+      "kind": "order",
+      "accepted": [
+        "Das Haus ist sehr schön.",
+        "Sehr schön ist das Haus."
+      ],
+      "extra": [
+        "der",
+        "die"
+      ],
+      "translation": {
+        "ru": "Дом очень красивый.",
+        "en": "The house is very beautiful."
+      },
+      "reason": {
+        "ru": "Haus среднего рода: das Haus.",
+        "en": "Haus is neuter: das Haus."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-012",
+      "kind": "order",
+      "accepted": [
+        "Wo ist die Zeitung von heute?"
+      ],
+      "extra": [
+        "der",
+        "das"
+      ],
+      "translation": {
+        "ru": "Где сегодняшняя газета?",
+        "en": "Where is today's newspaper?"
+      },
+      "reason": {
+        "ru": "Zeitung кончается на -ung, поэтому die.",
+        "en": "Zeitung ends in -ung, so it is die."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-013",
+      "kind": "correct",
+      "accepted": [
+        "Das Mädchen ist noch klein."
+      ],
+      "wrong": "Die Mädchen ist noch klein.",
+      "translation": {
+        "ru": "Девочка ещё маленькая.",
+        "en": "The girl is still small."
+      },
+      "reason": {
+        "ru": "Слова на -chen с das: das Mädchen.",
+        "en": "Words in -chen take das: das Mädchen."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-art-014",
+      "kind": "translate",
+      "accepted": [
+        "Die Lampe ist neu, und der Tisch ist alt.",
+        "Die Lampe ist neu, aber der Tisch ist alt.",
+        "Die Lampe ist neu, und der Tisch alt.",
+        "Die Lampe ist neu, aber der Tisch alt.",
+        "Die Lampe ist neu, der Tisch ist alt."
+      ],
+      "hint": "Lampe, neu, Tisch, alt",
+      "translation": {
+        "ru": "Лампа новая, а стол старый.",
+        "en": "The lamp is new and the table is old."
+      },
+      "reason": {
+        "ru": "Lampe на -e, поэтому die. А der Tisch нужно запомнить.",
+        "en": "Lampe ends in -e, so die. You have to remember der Tisch."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

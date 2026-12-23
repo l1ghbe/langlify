@@ -1,0 +1,484 @@
+{
+  "skill": "pl.sentence.pronouns.a1",
+  "sources": [
+    "https://elon.io/grammar/polish/pronouns/possessive/forms",
+    "https://elon.io/grammar/polish/pronouns/possessive/jego-jej-ich",
+    "https://elon.io/grammar/polish/pronouns/demonstrative/ten-ta-to",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-pra-001",
+      "kind": "word",
+      "before": "To jest ",
+      "after": " mama.",
+      "options": [
+        "mój",
+        "moje",
+        "moja"
+      ],
+      "accepted": [
+        "moja"
+      ],
+      "translation": {
+        "ru": "Это моя мама.",
+        "en": "This is my mum."
+      },
+      "reason": {
+        "ru": "Mama это «она»: moja.",
+        "en": "Mama is a she: moja."
+      },
+      "mistakes": {
+        "mój": {
+          "ru": "Mój говорят о слове «он»: mój tata.",
+          "en": "Mój is for a he word: mój tata."
+        },
+        "moje": {
+          "ru": "Moje говорят о слове «оно»: moje dziecko.",
+          "en": "Moje is for an it word: moje dziecko."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-002",
+      "kind": "word",
+      "before": "Gdzie jest ",
+      "after": " telefon?",
+      "options": [
+        "twoja",
+        "twój",
+        "twoje"
+      ],
+      "accepted": [
+        "twój"
+      ],
+      "translation": {
+        "ru": "Где твой телефон?",
+        "en": "Where is your phone?"
+      },
+      "reason": {
+        "ru": "Telefon это «он»: twój.",
+        "en": "Telefon is a he: twój."
+      },
+      "mistakes": {
+        "twoja": {
+          "ru": "Twoja говорят о слове «она»: twoja torba.",
+          "en": "Twoja is for a she word: twoja torba."
+        },
+        "twoje": {
+          "ru": "Twoje говорят о слове «оно»: twoje okno.",
+          "en": "Twoje is for an it word: twoje okno."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-003",
+      "kind": "word",
+      "before": "",
+      "after": " zupa jest bardzo dobra.",
+      "options": [
+        "Ta",
+        "Ten",
+        "To"
+      ],
+      "accepted": [
+        "Ta"
+      ],
+      "translation": {
+        "ru": "Этот суп очень вкусный.",
+        "en": "This soup is very good."
+      },
+      "reason": {
+        "ru": "Zupa кончается на -a, поэтому ta.",
+        "en": "Zupa ends in -a, so ta."
+      },
+      "mistakes": {
+        "Ten": {
+          "ru": "«Суп» по-русски он, а zupa это «она».",
+          "en": "Ten is for a he word, and zupa is a she."
+        },
+        "To": {
+          "ru": "To говорят о слове «оно»: to mleko.",
+          "en": "To is for an it word: to mleko."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-004",
+      "kind": "word",
+      "before": "",
+      "after": " miasto jest duże.",
+      "options": [
+        "Ten",
+        "Ta",
+        "To"
+      ],
+      "accepted": [
+        "To"
+      ],
+      "translation": {
+        "ru": "Этот город большой.",
+        "en": "This city is big."
+      },
+      "reason": {
+        "ru": "Miasto это «оно»: to.",
+        "en": "Miasto ends in -o, so to."
+      },
+      "mistakes": {
+        "Ten": {
+          "ru": "«Город» по-русски он, а miasto это «оно».",
+          "en": "Ten is for a he word, and miasto is an it."
+        },
+        "Ta": {
+          "ru": "Ta говорят о слове «она»: ta ulica.",
+          "en": "Ta is for a she word: ta ulica."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-005",
+      "kind": "word",
+      "before": "To jest Anna, a to jest ",
+      "after": " mąż.",
+      "options": [
+        "jego",
+        "jej",
+        "ich"
+      ],
+      "accepted": [
+        "jej"
+      ],
+      "translation": {
+        "ru": "Это Анна, а это её муж.",
+        "en": "This is Anna, and this is her husband."
+      },
+      "reason": {
+        "ru": "Хозяйка Анна, она: jej.",
+        "en": "The owner is Anna, a she: jej."
+      },
+      "mistakes": {
+        "jego": {
+          "ru": "Jego это вещь или человек мужчины.",
+          "en": "Jego is for a man’s things and people."
+        },
+        "ich": {
+          "ru": "Ich говорят о нескольких хозяевах: их.",
+          "en": "Ich means their."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-006",
+      "kind": "word",
+      "before": "To jest Jan. ",
+      "after": " siostra jest lekarką.",
+      "options": [
+        "Jego",
+        "Jej",
+        "Ich"
+      ],
+      "accepted": [
+        "Jego"
+      ],
+      "translation": {
+        "ru": "Это Ян. Его сестра врач.",
+        "en": "This is Jan. His sister is a doctor."
+      },
+      "reason": {
+        "ru": "Хозяин Ян, он: jego. На слово siostra не смотри.",
+        "en": "The owner is Jan: jego. Do not look at siostra."
+      },
+      "mistakes": {
+        "Jej": {
+          "ru": "Jej говорят о женщине: её сестра.",
+          "en": "Jej means her."
+        },
+        "Ich": {
+          "ru": "Ich говорят о нескольких людях: их сестра.",
+          "en": "Ich means their."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-007",
+      "kind": "word",
+      "before": "To jest ",
+      "after": " dziecko.",
+      "options": [
+        "nasz",
+        "nasza",
+        "nasze"
+      ],
+      "accepted": [
+        "nasze"
+      ],
+      "translation": {
+        "ru": "Это наш ребёнок.",
+        "en": "This is our child."
+      },
+      "reason": {
+        "ru": "«Ребёнок» он, а dziecko это «оно»: nasze.",
+        "en": "Dziecko ends in -o: nasze."
+      },
+      "mistakes": {
+        "nasz": {
+          "ru": "Nasz говорят о слове «он»: nasz syn.",
+          "en": "Nasz is for a he word: nasz syn."
+        },
+        "nasza": {
+          "ru": "Nasza говорят о слове «она»: nasza córka.",
+          "en": "Nasza is for a she word: nasza córka."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-008",
+      "kind": "word",
+      "before": "",
+      "after": " książki są stare.",
+      "options": [
+        "Ta",
+        "Te",
+        "Ci"
+      ],
+      "accepted": [
+        "Te"
+      ],
+      "translation": {
+        "ru": "Эти книги старые.",
+        "en": "These books are old."
+      },
+      "reason": {
+        "ru": "Много вещей: te.",
+        "en": "Many things: te."
+      },
+      "mistakes": {
+        "Ta": {
+          "ru": "Ta это одна книга: ta książka.",
+          "en": "Ta is for one book: ta książka."
+        },
+        "Ci": {
+          "ru": "Ci говорят о группе, где есть мужчина: ci sąsiedzi.",
+          "en": "Ci is for a group with a man in it: ci sąsiedzi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-009",
+      "kind": "word",
+      "before": "",
+      "after": " rodzice mieszkają w Kijowie.",
+      "options": [
+        "Moi",
+        "Moje",
+        "Mój"
+      ],
+      "accepted": [
+        "Moi"
+      ],
+      "translation": {
+        "ru": "Мои родители живут в Киеве.",
+        "en": "My parents live in Kyiv."
+      },
+      "reason": {
+        "ru": "Среди родителей есть мужчина: moi.",
+        "en": "There is a man among parents: moi."
+      },
+      "mistakes": {
+        "Moje": {
+          "ru": "Moje говорят о вещах и о женщинах: moje siostry.",
+          "en": "Moje is for things and women: moje siostry."
+        },
+        "Mój": {
+          "ru": "Mój это один человек: mój tata.",
+          "en": "Mój is for one person: mój tata."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-010",
+      "kind": "word",
+      "before": "Czy ",
+      "after": " słyszysz?",
+      "options": [
+        "ja",
+        "mój",
+        "mnie"
+      ],
+      "accepted": [
+        "mnie"
+      ],
+      "translation": {
+        "ru": "Ты меня слышишь?",
+        "en": "Can you hear me?"
+      },
+      "reason": {
+        "ru": "Ja превращается в mnie, как «я» в «меня».",
+        "en": "Ja becomes mnie, like “I” and “me”."
+      },
+      "mistakes": {
+        "ja": {
+          "ru": "Ja это «я»: ja słyszę.",
+          "en": "Ja is “I”: ja słyszę."
+        },
+        "mój": {
+          "ru": "Mój это «мой».",
+          "en": "Mój is “my”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-011",
+      "kind": "order",
+      "accepted": [
+        "To jest moja siostra."
+      ],
+      "extra": [
+        "mój"
+      ],
+      "translation": {
+        "ru": "Это моя сестра.",
+        "en": "This is my sister."
+      },
+      "reason": {
+        "ru": "Siostra это «она»: moja.",
+        "en": "Siostra is a she: moja."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-012",
+      "kind": "order",
+      "accepted": [
+        "Ten pokój jest mały."
+      ],
+      "extra": [
+        "ta"
+      ],
+      "translation": {
+        "ru": "Эта комната маленькая.",
+        "en": "This room is small."
+      },
+      "reason": {
+        "ru": "«Комната» она, а pokój «он»: ten.",
+        "en": "Pokój is a he: ten."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-013",
+      "kind": "correct",
+      "accepted": [
+        "Gdzie jest moja torba?"
+      ],
+      "wrong": "Gdzie jest mój torba?",
+      "translation": {
+        "ru": "Где моя сумка?",
+        "en": "Where is my bag?"
+      },
+      "reason": {
+        "ru": "Torba это «она»: moja.",
+        "en": "Torba is a she: moja."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pra-014",
+      "kind": "translate",
+      "accepted": [
+        "To jest jego dom.",
+        "To jego dom."
+      ],
+      "hint": "to, być, on, dom",
+      "translation": {
+        "ru": "Это его дом.",
+        "en": "This is his house."
+      },
+      "reason": {
+        "ru": "Чей? Его: jego. Слово не меняется.",
+        "en": "Whose? His: jego. It never changes."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

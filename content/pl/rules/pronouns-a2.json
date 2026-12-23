@@ -1,0 +1,215 @@
+{
+  "skill": "pl.sentence.pronouns.a2",
+  "name": "zaimki",
+  "title": {
+    "ru": "Меня, мне, со мной",
+    "en": "Me, to me, with me"
+  },
+  "idea": {
+    "text": {
+      "ru": "«Я» меняется так же, как по-русски: меня, мне, со мной. Во всех случаях формы похожи на русские.",
+      "en": "English has two forms, “I” and “me”. Polish has more: one for “sees me”, one for “gives me”, one for “with me”."
+    },
+    "example": {
+      "text": "Zadzwoń do [mnie].",
+      "translation": {
+        "ru": "Позвони мне.",
+        "en": "Call me."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Сказать, кого ты видишь или знаешь.",
+        "en": "To say whom you see or know."
+      },
+      "example": {
+        "text": "Znam [go] od roku.",
+        "translation": {
+          "ru": "Я знаю его год.",
+          "en": "I have known him for a year."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказать, кому ты даёшь или помогаешь.",
+        "en": "To say to whom you give or whom you help."
+      },
+      "example": {
+        "text": "Pomagam [jej] w domu.",
+        "translation": {
+          "ru": "Я помогаю ей дома.",
+          "en": "I help her at home."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказать, с кем ты.",
+        "en": "To say with whom you are."
+      },
+      "example": {
+        "text": "Idziesz ze [mną]?",
+        "translation": {
+          "ru": "Идёшь со мной?",
+          "en": "Are you coming with me?"
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Знаю кого?",
+        "en": "I know whom?"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я, ты",
+            "en": "I, you"
+          },
+          "form": "[mnie], [cię]"
+        },
+        {
+          "who": {
+            "ru": "он, она",
+            "en": "he, she"
+          },
+          "form": "[go], [ją]"
+        },
+        {
+          "who": {
+            "ru": "мы, вы",
+            "en": "we, you"
+          },
+          "form": "[nas], [was]"
+        },
+        {
+          "who": {
+            "ru": "oni, one",
+            "en": "they"
+          },
+          "form": "[ich], [je]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Даю кому?",
+        "en": "I give to whom?"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я, ты",
+            "en": "I, you"
+          },
+          "form": "[mi], [ci]"
+        },
+        {
+          "who": {
+            "ru": "он, она",
+            "en": "he, she"
+          },
+          "form": "[mu], [jej]"
+        },
+        {
+          "who": {
+            "ru": "мы, вы",
+            "en": "we, you"
+          },
+          "form": "[nam], [wam]"
+        },
+        {
+          "who": {
+            "ru": "они",
+            "en": "they"
+          },
+          "form": "[im]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Иду с кем?",
+        "en": "I go with whom?"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я, ты",
+            "en": "I, you"
+          },
+          "form": "ze [mną], z [tobą]"
+        },
+        {
+          "who": {
+            "ru": "он, она",
+            "en": "he, she"
+          },
+          "form": "z [nim], z [nią]",
+          "note": {
+            "ru": "После предлога появляется n-, как «с ним».",
+            "en": "An n- appears after a preposition."
+          }
+        },
+        {
+          "who": {
+            "ru": "мы, вы",
+            "en": "we, you"
+          },
+          "form": "z [nami], z [wami]"
+        },
+        {
+          "who": {
+            "ru": "они",
+            "en": "they"
+          },
+          "form": "z [nimi]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Её» это ją, а «ей» это jej.",
+        "en": "“I see her” is ją, “I give her” is jej."
+      },
+      "example": {
+        "text": "Widzę [ją] codziennie.",
+        "translation": {
+          "ru": "Я вижу её каждый день.",
+          "en": "I see her every day."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "К незнакомому обращаются pan и pani, и эти слова тоже меняются.",
+        "en": "To a stranger use pan and pani, and they change too."
+      },
+      "example": {
+        "text": "Dziękuję [panu] za pomoc.",
+        "translation": {
+          "ru": "Спасибо вам за помощь.",
+          "en": "Thank you for your help. (To a man.)"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/pronouns/personal/declension-stressed-clitic",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

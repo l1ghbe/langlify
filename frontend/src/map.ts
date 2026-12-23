@@ -1,5 +1,5 @@
 import type { Exam, HomeData, Level, Part, Section, StoryCard, Topic } from "./api/client";
-import { HOME, PROFILE, SETTINGS, TODAY, codePath } from "./router";
+import { HOME, LEARN, PROFILE, SETTINGS, TODAY, codePath } from "./router";
 
 /** A topic with one part opens it at once, so both have the same address. */
 export const partPath = (topic: Topic, part: Part) =>
@@ -26,6 +26,8 @@ export type Screen =
   | { kind: "today" }
   | { kind: "profile" }
   | { kind: "settings" }
+  | { kind: "learn" }
+  | { kind: "topics" }
   | { kind: "section"; section: Section }
   | { kind: "comparison"; section: Section }
   | { kind: "sheet"; section: Section }
@@ -55,6 +57,9 @@ export const sheetPath = (section: { code: string }) => `${codePath(section.code
 
 export const storiesPath = (home: HomeData) => codePath(`${home.language}.stories`);
 
+/** All sections on one screen: a phone has no place for a tab for each. */
+export const topicsPath = (home: HomeData) => codePath(`${home.language}.topics`);
+
 export const keysPath = (home: HomeData) => codePath(`${home.language}.keys`);
 
 /** Which screen an address means. The addresses come from the content of the language. */
@@ -63,6 +68,8 @@ export function findScreen(home: HomeData, path: string): Screen {
   if (path === TODAY) return { kind: "today" };
   if (path === PROFILE) return { kind: "profile" };
   if (path === SETTINGS) return { kind: "settings" };
+  if (path === LEARN) return { kind: "learn" };
+  if (path === topicsPath(home)) return { kind: "topics" };
   const section = home.sections.find((item) => codePath(item.code) === path);
   if (section) return { kind: "section", section };
   if (home.keys.total > 0 && path === keysPath(home)) return { kind: "keys" };

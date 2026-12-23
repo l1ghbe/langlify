@@ -1,6 +1,12 @@
 import { type CSSProperties, type HTMLAttributes, type PointerEvent, useLayoutEffect, useRef } from "react";
 import { isMotionOn, swell } from "../motion";
 
+/** The length of the longest word: CSS makes the title small enough for it. */
+export function widestWord(text: string): CSSProperties {
+  const letters = Math.max(...text.split(" ").map((word) => word.length));
+  return { "--letters": letters } as CSSProperties;
+}
+
 type Props = Omit<HTMLAttributes<HTMLHeadingElement>, "children"> & { text: string };
 
 /**
@@ -38,10 +44,9 @@ export function Title({ text, ...heading }: Props) {
   };
 
   const words = text.split(" ");
-  const letters = Math.max(...words.map((word) => word.length));
   return (
     <h1
-      style={{ "--letters": letters } as CSSProperties}
+      style={widestWord(text)}
       {...heading}
       ref={title}
       aria-label={text}

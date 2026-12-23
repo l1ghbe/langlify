@@ -7,8 +7,15 @@ export interface Tab {
   title: string;
 }
 
+interface Props {
+  tabs: Tab[];
+  current: string;
+  /** On a phone: four links under the thumb instead of a row for every section. */
+  isBar?: boolean;
+}
+
 /** Links to the main screens. One block slides to the open one. */
-export function Tabs({ tabs, current }: { tabs: Tab[]; current: string }) {
+export function Tabs({ tabs, current, isBar = false }: Props) {
   const { t } = useI18n();
   const row = useRef<HTMLElement>(null);
   const [block, setBlock] = useState<{ x: number; y: number; width: number } | null>(null);
@@ -32,7 +39,7 @@ export function Tabs({ tabs, current }: { tabs: Tab[]; current: string }) {
   }, [current, titles]);
 
   return (
-    <nav className="tabs" ref={row} aria-label={t("sections")}>
+    <nav className={isBar ? "tabs bar" : "tabs"} ref={row} aria-label={t("sections")}>
       {block && (
         <span
           className="tab-block"

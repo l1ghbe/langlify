@@ -1,4 +1,4 @@
-"""Looks up every ending in the Morfeusz dictionary. Not part of the running app.
+"""Looks up every Polish ending in the Morfeusz dictionary. Not part of the running app.
 
 Run from backend/: uv run --group content python -m scripts.check_forms
 """
@@ -36,6 +36,8 @@ CASE_TAGS = {
 
 VERBS = "pl.verb."
 NUMBERS_AND_TIME = "pl.number."
+# Here the start of the word is the question, not the form: "wychodzę" and "wchodzę".
+WITHOUT_FORM = "pl.verb.motion"
 # Their rule pages have tables of any kind, like the ones about numbers.
 WITH_TABLES = (NUMBERS_AND_TIME, "pl.sentence.")
 # The dictionary also has a rare "kupić", "to pile up". Everybody understands "to buy".
@@ -149,6 +151,9 @@ def check_verb_exercises(file: SkillFile) -> None:
             }
         for option, found in entries.items():
             forms = set().union(*found.values())
+            if file.skill == WITHOUT_FORM:
+                report(bool(forms), exercise.id, option, *sorted(found))
+                continue
             ok = bool(forms) and (exercise.form in forms) == (option in exercise.accepted)
             report(ok, exercise.id, stem + option, exercise.form, sorted(forms), *sorted(found))
 
@@ -211,7 +216,20 @@ def readings(word: str) -> set[str]:
 
 # Letters, and words of any kind: the dictionary only has to know them.
 SOUNDS = "pl.sounds."
-PHRASES = {"pl.words.start", "pl.words.first", "pl.words.signs"}
+PHRASES = {
+    "pl.words.start",
+    "pl.words.first",
+    "pl.words.signs",
+    "pl.words.ask",
+    "pl.words.day",
+    "pl.words.messages",
+    "pl.words.phone",
+    "pl.words.invite",
+    "pl.words.feelings",
+    "pl.words.discussion",
+    "pl.words.letter",
+    "pl.words.story",
+}
 
 
 def check_known(name: str, text: str) -> None:
@@ -399,7 +417,10 @@ def check_keys(content: Content) -> None:
     "Owoce" is known in the plural."""
     for file in content.keys:
         for key in file.keys:
-            for text in [key.guess.word, *(pair.word for pair in key.pairs + key.opens)]:
+            for text in [
+                key.guess.word,
+                *(pair.word for pair in key.pairs + key.opens + key.exceptions),
+            ]:
                 word = text.replace("[", "").replace("]", "")
                 entries = {item[2][1].split(":")[0] for item in dictionary.analyse(word)}
                 is_plural = any("nom" in cases for cases in cases_of(word, "pl").values())
@@ -407,7 +428,7 @@ def check_keys(content: Content) -> None:
 
 
 def main() -> int:
-    content = read_content(get_settings().content_dir)
+    content = read_content(get_settings().content_dir, "pl")
     for course in content.courses:
         check_course(course)
     for file in content.skills:

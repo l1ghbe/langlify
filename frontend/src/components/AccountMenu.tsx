@@ -1,6 +1,6 @@
 import { type FocusEvent, useEffect, useId, useRef, useState } from "react";
 import { useI18n } from "../i18n";
-import { Link, PROFILE, SETTINGS } from "../router";
+import { LEARN, Link, PROFILE, SETTINGS } from "../router";
 
 export const Avatar = ({ name }: { name: string }) => (
   <span className="avatar" aria-hidden="true">
@@ -8,8 +8,15 @@ export const Avatar = ({ name }: { name: string }) => (
   </span>
 );
 
+interface Props {
+  name: string;
+  /** The language that is learned now. A new user has none. */
+  learned?: string | undefined;
+  onSignOut: () => void;
+}
+
 /** The user in the header. A button that opens a short list of links. */
-export function AccountMenu({ name, onSignOut }: { name: string; onSignOut: () => void }) {
+export function AccountMenu({ name, learned, onSignOut }: Props) {
   const { t } = useI18n();
   const id = useId();
   const root = useRef<HTMLDivElement>(null);
@@ -57,6 +64,14 @@ export function AccountMenu({ name, onSignOut }: { name: string; onSignOut: () =
         </svg>
       </button>
       <ul id={id} className={isOpen ? "select-list select-list-open" : "select-list"}>
+        {learned && (
+          <li onClick={close}>
+            <Link className="option option-learn" href={LEARN}>
+              <span>{t("learning")}</span>
+              <b>{learned}</b>
+            </Link>
+          </li>
+        )}
         <li onClick={close}>
           <Link className="option" href={PROFILE}>
             {t("profile")}

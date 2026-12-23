@@ -1,0 +1,388 @@
+{
+  "skill": "de.words.food",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-foo-001",
+      "kind": "word",
+      "before": "Zum Frühstück esse ich ",
+      "after": " mit Butter.",
+      "options": [
+        "Suppe",
+        "Fisch",
+        "Brot"
+      ],
+      "accepted": [
+        "Brot"
+      ],
+      "translation": {
+        "ru": "На завтрак я ем хлеб с маслом.",
+        "en": "For breakfast I eat bread with butter."
+      },
+      "reason": {
+        "ru": "Brot и Butter: отсюда «бутерброд».",
+        "en": "Brot is bread."
+      },
+      "mistakes": {
+        "Suppe": {
+          "ru": "Suppe это суп.",
+          "en": "Suppe is soup."
+        },
+        "Fisch": {
+          "ru": "Fisch это рыба.",
+          "en": "Fisch is fish."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-foo-002",
+      "kind": "word",
+      "before": "Ich trinke ",
+      "after": ". Es ist kalt und klar.",
+      "options": [
+        "Milch",
+        "Wasser",
+        "Kaffee"
+      ],
+      "accepted": [
+        "Wasser"
+      ],
+      "translation": {
+        "ru": "Я пью воду. Она холодная и прозрачная.",
+        "en": "I am drinking water. It is cold and clear."
+      },
+      "reason": {
+        "ru": "Wasser это вода.",
+        "en": "German ss, English t: Wasser, water."
+      },
+      "mistakes": {
+        "Milch": {
+          "ru": "Milch это молоко, и оно не прозрачное.",
+          "en": "Milch is milk, and it is not clear."
+        },
+        "Kaffee": {
+          "ru": "Kaffee это кофе.",
+          "en": "Kaffee is coffee."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-foo-003",
+      "kind": "word",
+      "before": "Der ",
+      "after": " ist schwarz. Ich trinke ihn ohne Milch.",
+      "options": [
+        "Kaffee",
+        "Käse",
+        "Apfel"
+      ],
+      "accepted": [
+        "Kaffee"
+      ],
+      "translation": {
+        "ru": "Кофе чёрный. Я пью его без молока.",
+        "en": "The coffee is black. I drink it without milk."
+      },
+      "reason": {
+        "ru": "Kaffee это кофе.",
+        "en": "Kaffee is coffee."
+      },
+      "mistakes": {
+        "Käse": {
+          "ru": "Käse это сыр, его не пьют.",
+          "en": "Käse is cheese. You do not drink it."
+        },
+        "Apfel": {
+          "ru": "Apfel это яблоко.",
+          "en": "Apfel is an apple."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-foo-004",
+      "kind": "word",
+      "before": "Ich möchte einen ",
+      "after": " mit Zitrone.",
+      "options": [
+        "Apfel",
+        "Käse",
+        "Tee"
+      ],
+      "accepted": [
+        "Tee"
+      ],
+      "translation": {
+        "ru": "Я хочу чай с лимоном.",
+        "en": "I would like a tea with lemon."
+      },
+      "reason": {
+        "ru": "Tee это чай.",
+        "en": "Tee is tea."
+      },
+      "mistakes": {
+        "Apfel": {
+          "ru": "Apfel это яблоко.",
+          "en": "Apfel is an apple."
+        },
+        "Käse": {
+          "ru": "Käse это сыр.",
+          "en": "Käse is cheese."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-foo-005",
+      "kind": "word",
+      "before": "Die ",
+      "after": " ist weiß und kommt von der Kuh.",
+      "options": [
+        "Suppe",
+        "Milch",
+        "Butter"
+      ],
+      "accepted": [
+        "Milch"
+      ],
+      "translation": {
+        "ru": "Молоко белое, его даёт корова.",
+        "en": "Milk is white and comes from the cow."
+      },
+      "reason": {
+        "ru": "Milch это молоко.",
+        "en": "German ch, English k: Milch, milk."
+      },
+      "mistakes": {
+        "Suppe": {
+          "ru": "Suppe это суп.",
+          "en": "Suppe is soup."
+        },
+        "Butter": {
+          "ru": "Butter это масло, оно жёлтое.",
+          "en": "Butter is yellow."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-foo-006",
+      "kind": "word",
+      "before": "Der ",
+      "after": " ist rot und süß.",
+      "options": [
+        "Apfel",
+        "Käse",
+        "Fisch"
+      ],
+      "accepted": [
+        "Apfel"
+      ],
+      "translation": {
+        "ru": "Яблоко красное и сладкое.",
+        "en": "The apple is red and sweet."
+      },
+      "reason": {
+        "ru": "Apfel это яблоко.",
+        "en": "German pf, English p: Apfel, apple."
+      },
+      "mistakes": {
+        "Käse": {
+          "ru": "Käse это сыр.",
+          "en": "Käse is cheese."
+        },
+        "Fisch": {
+          "ru": "Fisch это рыба.",
+          "en": "Fisch is fish."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-foo-007",
+      "kind": "word",
+      "before": "Die Pizza ist mit Tomaten und ",
+      "after": ".",
+      "options": [
+        "Tee",
+        "Kaffee",
+        "Käse"
+      ],
+      "accepted": [
+        "Käse"
+      ],
+      "translation": {
+        "ru": "Пицца с помидорами и сыром.",
+        "en": "The pizza has tomatoes and cheese on it."
+      },
+      "reason": {
+        "ru": "Käse это сыр.",
+        "en": "Käse is cheese."
+      },
+      "mistakes": {
+        "Tee": {
+          "ru": "Tee это чай.",
+          "en": "Tee is tea."
+        },
+        "Kaffee": {
+          "ru": "Kaffee это кофе.",
+          "en": "Kaffee is coffee."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-foo-008",
+      "kind": "word",
+      "before": "Die ",
+      "after": " ist heiß. Ich brauche einen Löffel.",
+      "options": [
+        "Milch",
+        "Suppe",
+        "Butter"
+      ],
+      "accepted": [
+        "Suppe"
+      ],
+      "translation": {
+        "ru": "Суп горячий. Мне нужна ложка.",
+        "en": "The soup is hot. I need a spoon."
+      },
+      "reason": {
+        "ru": "Suppe это суп.",
+        "en": "Suppe is soup."
+      },
+      "mistakes": {
+        "Milch": {
+          "ru": "Для молока ложка не нужна.",
+          "en": "You do not need a spoon for milk."
+        },
+        "Butter": {
+          "ru": "Butter это масло, оно холодное.",
+          "en": "Butter is cold."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-foo-009",
+      "kind": "word",
+      "before": "Ich esse kein ",
+      "after": ": kein Huhn und kein Schwein.",
+      "options": [
+        "Fleisch",
+        "Gemüse",
+        "Brot"
+      ],
+      "accepted": [
+        "Fleisch"
+      ],
+      "translation": {
+        "ru": "Я не ем мясо: ни курицу, ни свинину.",
+        "en": "I do not eat meat: no chicken and no pork."
+      },
+      "reason": {
+        "ru": "Fleisch это мясо.",
+        "en": "Fleisch is meat, like the English flesh."
+      },
+      "mistakes": {
+        "Gemüse": {
+          "ru": "Gemüse это овощи.",
+          "en": "Gemüse is vegetables."
+        },
+        "Brot": {
+          "ru": "Brot это хлеб.",
+          "en": "Brot is bread."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-foo-010",
+      "kind": "word",
+      "before": "Tomaten und Kartoffeln sind ",
+      "after": ".",
+      "options": [
+        "Fleisch",
+        "Fisch",
+        "Gemüse"
+      ],
+      "accepted": [
+        "Gemüse"
+      ],
+      "translation": {
+        "ru": "Помидоры и картофель это овощи.",
+        "en": "Tomatoes and potatoes are vegetables."
+      },
+      "reason": {
+        "ru": "Gemüse это овощи, всегда в единственном числе.",
+        "en": "Gemüse is vegetables, but the word itself is singular."
+      },
+      "mistakes": {
+        "Fleisch": {
+          "ru": "Fleisch это мясо.",
+          "en": "Fleisch is meat."
+        },
+        "Fisch": {
+          "ru": "Fisch это рыба.",
+          "en": "Fisch is fish."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

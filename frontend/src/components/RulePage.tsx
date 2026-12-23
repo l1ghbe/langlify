@@ -9,6 +9,7 @@ import { Notice } from "./Notice";
 import { Skeleton } from "./Skeleton";
 import { LetterList } from "./LetterList";
 import { WordList } from "./WordList";
+import { widestWord } from "./Title";
 
 function Points({ points }: { points: RulePoint[] }) {
   return (
@@ -107,7 +108,7 @@ function RuleArticle({ rule }: { rule: Rule }) {
     <article className="rule">
       <header className="rule-idea">
         <h1>
-          <span className="rule-name" lang={language} data-long={/\S{11}/.test(rule.name)}>
+          <span className="rule-name" lang={language} style={widestWord(rule.name)}>
             {rule.name}
           </span>{" "}
           <span className="rule-title">{rule.title}</span>

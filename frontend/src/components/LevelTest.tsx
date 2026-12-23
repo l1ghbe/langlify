@@ -203,7 +203,7 @@ export function LevelTest({ level, home }: { level: Level; home: HomeData }) {
   const isStarted = isAgain || Object.keys(draft.answers).length > 0;
   const place = Math.min(draft.place, page.areas.length - 1);
   const area = page.areas[place];
-  if (!area) return <Notice text={t("notFound")} />;
+  if (!area) return <Notice title={t("notFoundTitle")} text={t("notFound")} />;
   const answers = draft.answers[area.code] ?? {};
   const answered = Object.values(answers).filter((value) => value.trim()).length;
   const isLast = place === page.areas.length - 1;

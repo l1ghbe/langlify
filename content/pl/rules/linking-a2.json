@@ -1,0 +1,169 @@
+{
+  "skill": "pl.sentence.linking.a2",
+  "name": "spójniki",
+  "title": {
+    "ru": "Что, чтобы, когда",
+    "en": "That, so that, when"
+  },
+  "idea": {
+    "text": {
+      "ru": "Że это «что», żeby это «чтобы». Перед обоими запятая, как и по-русски.",
+      "en": "Że is “that”, żeby is “to” or “so that”. Both need a comma, and że is never left out."
+    },
+    "example": {
+      "text": "Dzwonię, [żeby] zapytać.",
+      "translation": {
+        "ru": "Я звоню, чтобы спросить.",
+        "en": "I am calling to ask."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Сказать, что ты знаешь, думаешь, надеешься: że.",
+        "en": "To say what you know, think or hope: że."
+      },
+      "example": {
+        "text": "Myślę, [że] to blisko.",
+        "translation": {
+          "ru": "Я думаю, что это близко.",
+          "en": "I think it is near."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказать, зачем: żeby.",
+        "en": "To say what for: żeby."
+      },
+      "example": {
+        "text": "Idę do sklepu, [żeby] kupić chleb.",
+        "translation": {
+          "ru": "Я иду в магазин, чтобы купить хлеб.",
+          "en": "I am going to the shop to buy bread."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Назвать причину: dlatego że.",
+        "en": "To give a reason: dlatego że."
+      },
+      "example": {
+        "text": "Nie idę, dlatego [że] jestem chora.",
+        "translation": {
+          "ru": "Я не иду, потому что болею.",
+          "en": "I am not going because I am ill. (A woman says this.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Рассказать, когда: gdy.",
+        "en": "To say when: gdy."
+      },
+      "example": {
+        "text": "[Gdy] wracam, jest już ciemno.",
+        "translation": {
+          "ru": "Когда я возвращаюсь, уже темно.",
+          "en": "When I come back, it is already dark."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что поставить",
+        "en": "Which one to use"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "что",
+            "en": "that"
+          },
+          "form": "[że]"
+        },
+        {
+          "who": {
+            "ru": "чтобы",
+            "en": "to, so that"
+          },
+          "form": "[żeby]"
+        },
+        {
+          "who": {
+            "ru": "потому что",
+            "en": "because"
+          },
+          "form": "[dlatego że], [bo]",
+          "note": {
+            "ru": "Dlatego że чуть серьёзнее, чем bo.",
+            "en": "Dlatego że is a little more formal than bo."
+          }
+        },
+        {
+          "who": {
+            "ru": "поэтому",
+            "en": "that is why"
+          },
+          "form": "[dlatego]"
+        },
+        {
+          "who": {
+            "ru": "когда",
+            "en": "when"
+          },
+          "form": "[gdy], [kiedy]",
+          "note": {
+            "ru": "Вопрос начинают только с kiedy.",
+            "en": "Only kiedy can start a question."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Dlatego это «поэтому», а dlatego że это «потому что». Одно слово меняет всё.",
+        "en": "Dlatego is “that is why”, but dlatego że is “because”."
+      },
+      "example": {
+        "text": "Byłam chora, [dlatego] nie przyszłam.",
+        "translation": {
+          "ru": "Я болела, поэтому не пришла.",
+          "en": "I was ill, that is why I did not come. (A woman says this.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После żeby стоит «делать», если всё делаешь ты.",
+        "en": "After żeby use the plain “to do” form if the same person does both things."
+      },
+      "example": {
+        "text": "Uczę się, żeby [zdać] egzamin.",
+        "translation": {
+          "ru": "Я учусь, чтобы сдать экзамен.",
+          "en": "I am studying to pass the exam."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/conjunctions/subordinating-ze",
+    "https://elon.io/grammar/polish/verbs/conditional/zeby-purpose-and-wishes",
+    "https://elon.io/grammar/polish/conjunctions/cause-result",
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -5,6 +5,7 @@ import { api, ApiError, type Me } from "../api/client";
 import { useI18n } from "../i18n";
 import { HOME, navigate } from "../router";
 import { Field } from "./Field";
+import { useLanguages } from "./LanguageChoice";
 
 const EMPTY = { name: "", email: "", password: "" };
 type Values = typeof EMPTY;
@@ -12,6 +13,7 @@ type Values = typeof EMPTY;
 /** The only screen before signing in. The address stays, so the user gets where they wanted. */
 export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
   const { t, language } = useI18n();
+  const languages = useLanguages().data ?? [];
   const form = useRef<HTMLFormElement>(null);
   const [isNew, setIsNew] = useState(false);
   const [values, setValues] = useState<Values>(EMPTY);
@@ -63,6 +65,13 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
   return (
     <section className="auth" aria-labelledby="auth-title">
       <div className="auth-intro">
+        {languages.length > 0 && (
+          <p className="auth-languages">
+            {languages.map((item) => (
+              <span key={item.code}>{item.title[language]}</span>
+            ))}
+          </p>
+        )}
         <h1 id="auth-title" className="screen-title">
           {t(isNew ? "signUpTitle" : "signInTitle")}
         </h1>
