@@ -28,10 +28,12 @@ export interface Exercise {
   skill: string;
   topic: string;
   /** What is chosen, the ending of a word or the word itself, or what is done with a sentence. */
-  kind: "ending" | "word" | "order" | "correct" | "translate";
+  kind: "ending" | "word" | "sound" | "order" | "correct" | "translate";
   before: string;
   after: string;
   options: string[];
+  /** sound: what is read aloud before the answer. */
+  say: string | null;
   /** order: the words, mixed. */
   tiles: string[];
   /** correct: the sentence with one wrong word. */
@@ -41,7 +43,7 @@ export interface Exercise {
   translation: string;
   state: "new" | "due" | "waiting" | "done";
   /** What its topic has to read. */
-  page: "rule" | "words";
+  page: "rule" | "words" | "letters";
 }
 
 /** A topic at one level. Its code opens the page and the exercises. */
@@ -364,6 +366,19 @@ export interface WordList {
   }[];
 }
 
+/** How to read: letters, pairs of letters or whole words. */
+export interface LetterPage {
+  kind: "letters";
+  name: string;
+  title: string;
+  about: string;
+  groups: {
+    title: string;
+    about: string | null;
+    letters: { sign: string; sound: string; example: Example; note: string | null }[];
+  }[];
+}
+
 /** One model verb: a row for every person, with the pronoun as its note. */
 export interface VerbTable {
   verb: string;
@@ -509,7 +524,7 @@ export const api = {
     ),
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
-  rule: (code: string) => request<Rule | WordList>(`/skills/${encodeURIComponent(code)}/rule`),
+  rule: (code: string) => request<Rule | WordList | LetterPage>(`/skills/${encodeURIComponent(code)}/rule`),
   report: (exercise_id: string, comment: string) =>
     request<void>("/reports", "POST", { exercise_id, comment }),
   answer: (id: string, answer: string) =>

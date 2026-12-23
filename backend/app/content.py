@@ -40,10 +40,13 @@ class LocalizedText(StrictModel):
 
 
 class ChoiceExercise(StrictModel):
-    """Choose what is missing: an ending ("Poproszę kaw" + "ę") or a word ("Poproszę " + "kawę")."""
+    """Choose what is missing: an ending ("Poproszę kaw" + "ę") or a word ("Poproszę " + "kawę").
+
+    sound: choose how something is written or read, for the first steps ("" + "rz" + "eka").
+    """
 
     id: str
-    kind: Literal["ending", "word"]
+    kind: Literal["ending", "word", "sound"]
     before: str
     after: str
     options: list[str] = Field(min_length=2)
@@ -55,6 +58,9 @@ class ChoiceExercise(StrictModel):
     translation: LocalizedText
     reason: LocalizedText
     mistakes: dict[str, LocalizedText] = {}
+    # sound: what can be heard before the answer. The question has to make sense without it,
+    # because not every device has a voice.
+    say: str | None = None
     checks: list[Check] = []
     human_reviewed: bool = False
 
@@ -66,6 +72,8 @@ class ChoiceExercise(StrictModel):
             raise ValueError(f"{self.id}: an accepted ending is missing from the options")
         if set(self.mistakes) != set(self.options) - set(self.accepted):
             raise ValueError(f"{self.id}: every wrong option needs its own explanation")
+        if self.say and self.kind != "sound":
+            raise ValueError(f"{self.id}: only a question about a sound is read aloud first")
         return self
 
     @property
@@ -347,8 +355,38 @@ class WordPage(StrictModel):
     human_reviewed: bool = False
 
 
+class Letter(StrictModel):
+    """A letter, letters that make one sound, or a whole word to read."""
+
+    # "Ą ą", "sz", "chleb".
+    sign: str = Field(min_length=1, max_length=14)
+    sound: LocalizedText
+    example: Example
+    note: LocalizedText | None = None
+
+
+class LetterGroup(StrictModel):
+    title: LocalizedText
+    about: LocalizedText | None = None
+    letters: list[Letter] = Field(min_length=1)
+
+
+class LetterPage(StrictModel):
+    """How to read. The parts are described in SPEC, "The first steps"."""
+
+    kind: Literal["letters"]
+    skill: str
+    name: str
+    title: LocalizedText
+    about: LocalizedText
+    groups: list[LetterGroup] = Field(min_length=1)
+    sources: list[str] = Field(min_length=1)
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+
 # What a topic has to read before its exercises.
-type Page = RulePage | WordPage
+type Page = RulePage | WordPage | LetterPage
 
 
 class TopicPart(StrictModel):
@@ -816,6 +854,7 @@ class Content(NamedTuple):
     skills: list[SkillFile]
     rules: list[RulePage]
     words: list[WordPage]
+    letters: list[LetterPage]
     exams: list[ExamPage]
     comparisons: list[Comparison]
     stories: list[StoryFile]
@@ -823,7 +862,7 @@ class Content(NamedTuple):
 
     @property
     def pages(self) -> list[Page]:
-        return [*self.rules, *self.words]
+        return [*self.rules, *self.words, *self.letters]
 
 
 def _read[Model: BaseModel](content_dir: Path, pattern: str, model: type[Model]) -> list[Model]:
@@ -837,6 +876,7 @@ def read_content(content_dir: Path) -> Content:
     skills = _read(content_dir, "*/exercises/*.json", SkillFile)
     rules = _read(content_dir, "*/rules/*.json", RulePage)
     words = _read(content_dir, "*/words/*.json", WordPage)
+    letters = _read(content_dir, "*/letters/*.json", LetterPage)
     practice = _read(content_dir, "*/exams/practice/*.json", ExamPractice)
     tests = _read(content_dir, "*/exams/tests/*.json", ExamTest)
     exams = [
@@ -851,7 +891,7 @@ def read_content(content_dir: Path) -> Content:
     stories = _read(content_dir, "*/stories/*.json", StoryFile)
     comparisons = _read(content_dir, "*/comparisons/*.json", Comparison)
     keys = _read(content_dir, "*/keys/*.json", KeyFile)
-    content = Content(courses, skills, rules, words, exams, comparisons, stories, keys)
+    content = Content(courses, skills, rules, words, letters, exams, comparisons, stories, keys)
 
     parts = [part.code for course in courses for part in course.parts]
     topics = [topic.code for course in courses for topic in course.topics]
@@ -861,7 +901,7 @@ def read_content(content_dir: Path) -> Content:
         raise ValueError("exercise ids must be unique")
     written = sorted(file.skill for file in skills)
     if sorted(page.skill for page in content.pages) != written or _has_repeats(written):
-        raise ValueError("every topic with exercises needs exactly one rule page or word list")
+        raise ValueError("every topic with exercises needs exactly one page to read")
     if unknown := set(written) - set(parts):
         raise ValueError(f"topics missing from course.json: {sorted(unknown)}")
     if sorted(page.exam for page in exams) != sorted(

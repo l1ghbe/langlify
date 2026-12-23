@@ -1,0 +1,401 @@
+{
+  "skill": "pl.sounds.marks",
+  "sources": [
+    "https://elon.io/grammar/polish/writing-system/alphabet-overview",
+    "https://en.wikipedia.org/wiki/Polish_orthography",
+    "https://elon.io/grammar/polish/pronunciation/nasal-vowels-a-ogonek-e-ogonek",
+    "https://elon.io/grammar/polish/pronunciation/soft-vs-hard-sibilants"
+  ],
+  "exercises": [
+    {
+      "id": "pl-mrk-001",
+      "kind": "sound",
+      "before": "r",
+      "after": "ka",
+      "options": [
+        "e",
+        "ą",
+        "ę"
+      ],
+      "accepted": [
+        "ę"
+      ],
+      "translation": {
+        "ru": "Рука. Слышно «рэнка».",
+        "en": "Hand. You hear “REN-ka”."
+      },
+      "reason": {
+        "ru": "ę перед k звучит как «эн».",
+        "en": "ę before k sounds like “en”."
+      },
+      "mistakes": {
+        "e": {
+          "ru": "Без хвостика вышло бы «рэка». Хвостик добавляет «н».",
+          "en": "Without the tail there is no “n”: you would hear “RE-ka”."
+        },
+        "ą": {
+          "ru": "ą это «он», а здесь слышно «эн».",
+          "en": "ą is “on”, but you hear “en”."
+        }
+      },
+      "say": "ręka",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mrk-002",
+      "kind": "sound",
+      "before": "w",
+      "after": "ż",
+      "options": [
+        "ę",
+        "ą",
+        "a"
+      ],
+      "accepted": [
+        "ą"
+      ],
+      "translation": {
+        "ru": "Змея. Слышно «вонш».",
+        "en": "Snake. You hear “vonsh”."
+      },
+      "reason": {
+        "ru": "ą звучит как «он», а не как «ан».",
+        "en": "ą sounds like “on”, not like “an”."
+      },
+      "mistakes": {
+        "ę": {
+          "ru": "ę это «эн», а здесь слышно «он».",
+          "en": "ę is “en”, but you hear “on”."
+        },
+        "a": {
+          "ru": "Без хвостика это просто «а».",
+          "en": "Without the tail it is a plain “a”."
+        }
+      },
+      "say": "wąż",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mrk-003",
+      "kind": "sound",
+      "before": "ma",
+      "after": "y",
+      "options": [
+        "ł",
+        "l",
+        "w"
+      ],
+      "accepted": [
+        "ł"
+      ],
+      "translation": {
+        "ru": "Маленький. Слышно «мауы».",
+        "en": "Small. You hear “MA-wih”."
+      },
+      "reason": {
+        "ru": "ł читается как короткое «у».",
+        "en": "ł sounds like “w” in water."
+      },
+      "mistakes": {
+        "l": {
+          "ru": "l это «л». Для короткого «у» нужна ł.",
+          "en": "l is a plain “l”. For “w” in water you need ł."
+        },
+        "w": {
+          "ru": "w это «в».",
+          "en": "w is “v” in Polish."
+        }
+      },
+      "say": "mały",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mrk-004",
+      "kind": "sound",
+      "before": "g",
+      "after": "ra",
+      "options": [
+        "o",
+        "ą",
+        "ó"
+      ],
+      "accepted": [
+        "ó"
+      ],
+      "translation": {
+        "ru": "Гора. Слышно «гура».",
+        "en": "Mountain. You hear “GOO-ra”."
+      },
+      "reason": {
+        "ru": "ó читается точно как «у».",
+        "en": "ó sounds exactly like u, “oo” in moon."
+      },
+      "mistakes": {
+        "o": {
+          "ru": "Без чёрточки это «о».",
+          "en": "Without the stroke it is a plain “o”."
+        },
+        "ą": {
+          "ru": "ą это «он».",
+          "en": "ą is “on”."
+        }
+      },
+      "say": "góra",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mrk-005",
+      "kind": "sound",
+      "before": "ko",
+      "after": "",
+      "options": [
+        "n",
+        "ń",
+        "m"
+      ],
+      "accepted": [
+        "ń"
+      ],
+      "translation": {
+        "ru": "Конь.",
+        "en": "Horse. It ends like “canyon” without “on”."
+      },
+      "reason": {
+        "ru": "ń читается как «нь».",
+        "en": "ń sounds like “ny” in canyon."
+      },
+      "mistakes": {
+        "n": {
+          "ru": "n это твёрдое «н». Мягкость показывает чёрточка.",
+          "en": "n is a plain “n”. The stroke makes it soft."
+        },
+        "m": {
+          "ru": "m это «м».",
+          "en": "m is “m”."
+        }
+      },
+      "say": "koń",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mrk-006",
+      "kind": "sound",
+      "before": "by",
+      "after": "",
+      "options": [
+        "ć",
+        "c",
+        "t"
+      ],
+      "accepted": [
+        "ć"
+      ],
+      "translation": {
+        "ru": "Быть. На конце мягкое «ч».",
+        "en": "To be. It ends in a soft “ch”."
+      },
+      "reason": {
+        "ru": "Так кончаются почти все глаголы в словаре: być, czytać, robić.",
+        "en": "Most verbs end like this in a dictionary: być, czytać, robić."
+      },
+      "mistakes": {
+        "c": {
+          "ru": "c это «ц».",
+          "en": "c without the stroke is “ts”."
+        },
+        "t": {
+          "ru": "По-русски на конце «ть», а по-польски мягкое «ч».",
+          "en": "t is a plain “t”. Here you hear a soft “ch”."
+        }
+      },
+      "say": "być",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mrk-007",
+      "kind": "sound",
+      "before": "",
+      "after": "roda",
+      "options": [
+        "s",
+        "ż",
+        "ś"
+      ],
+      "accepted": [
+        "ś"
+      ],
+      "translation": {
+        "ru": "Среда. Первый звук мягкий, почти «щ».",
+        "en": "Wednesday. The first sound is a soft “sh”."
+      },
+      "reason": {
+        "ru": "ś читается как мягкое «щ».",
+        "en": "ś is a soft “sh”, said with a smile."
+      },
+      "mistakes": {
+        "s": {
+          "ru": "s это «с». Чёрточка меняет звук.",
+          "en": "s is a plain “s”. The stroke changes the sound."
+        },
+        "ż": {
+          "ru": "ż это твёрдое «ж».",
+          "en": "ż is the “s” in measure."
+        }
+      },
+      "say": "środa",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mrk-008",
+      "kind": "sound",
+      "before": "",
+      "after": "ona",
+      "options": [
+        "ź",
+        "ż",
+        "z"
+      ],
+      "accepted": [
+        "ż"
+      ],
+      "translation": {
+        "ru": "Жена. Первый звук твёрдый, «ж».",
+        "en": "Wife. The first sound is a hard one, as in “measure”."
+      },
+      "reason": {
+        "ru": "Точка это твёрдое «ж».",
+        "en": "The dot means the hard sound."
+      },
+      "mistakes": {
+        "ź": {
+          "ru": "Чёрточка делает звук мягким, а здесь он твёрдый.",
+          "en": "The stroke makes it soft, but here it is hard."
+        },
+        "z": {
+          "ru": "Без точки это «з».",
+          "en": "Without the dot it is a plain “z”."
+        }
+      },
+      "say": "żona",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mrk-009",
+      "kind": "sound",
+      "before": "",
+      "after": "le",
+      "options": [
+        "ź",
+        "ż",
+        "z"
+      ],
+      "accepted": [
+        "ź"
+      ],
+      "translation": {
+        "ru": "Плохо. Первый звук мягкий, «жь».",
+        "en": "Badly. The first sound is a soft “zh”."
+      },
+      "reason": {
+        "ru": "Чёрточка это мягкий звук.",
+        "en": "The stroke means a soft sound."
+      },
+      "mistakes": {
+        "ż": {
+          "ru": "Точка это твёрдое «ж», а здесь звук мягкий.",
+          "en": "The dot is for the hard sound, but here it is soft."
+        },
+        "z": {
+          "ru": "Без чёрточки это «з». Zle тоже не слово.",
+          "en": "Without the stroke it is a plain “z”."
+        }
+      },
+      "say": "źle",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mrk-010",
+      "kind": "sound",
+      "before": "",
+      "after": "",
+      "options": [
+        "oko",
+        "syn",
+        "stół"
+      ],
+      "accepted": [
+        "stół"
+      ],
+      "translation": {
+        "ru": "В каком слове слышно «у»?",
+        "en": "Which word has the vowel of “moon”?"
+      },
+      "reason": {
+        "ru": "ó читается как «у». Stół это стол.",
+        "en": "ó sounds like “oo”. Stół is a table."
+      },
+      "mistakes": {
+        "oko": {
+          "ru": "o это всегда чёткое «о»: «око», глаз.",
+          "en": "o is always “o”: oko is an eye."
+        },
+        "syn": {
+          "ru": "y это «ы»: «сын».",
+          "en": "y is like “i” in bit: syn is a son."
+        }
+      },
+      "say": "stół",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

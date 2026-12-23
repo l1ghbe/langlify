@@ -2776,6 +2776,69 @@ li:not(:last-child) > .step::before {
   font-size: 30px;
 }
 
+/* The first steps: the sign is the picture. */
+.letter-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+  gap: 36px 40px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Next to the title of the group on a desktop there is no room for so many. */
+.rule section > .letter-list {
+  grid-column: 1 / -1;
+}
+
+.rule section:has(> .letter-list) {
+  row-gap: 24px;
+}
+
+/* The word to listen to, before the answer. */
+.phrase-side > .listen {
+  margin-top: 20px;
+}
+
+.letters-about {
+  max-width: 34em;
+  margin-bottom: 24px;
+}
+
+.letter-list li {
+  padding-top: 14px;
+  border-top: 3px solid rgb(255 176 208 / 0.45);
+}
+
+.rule .letter-sign {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 84px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+}
+
+/* A whole word: the longest one has to fit a narrow phone. */
+.rule .letter-sign[data-word="true"] {
+  font-size: 58px;
+}
+
+.letter-sound {
+  margin-top: 4px;
+  font-size: 19px;
+  line-height: 26px;
+}
+
+.letter-word {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 8px;
+}
+
 /* The outline keeps dark colours visible on the green background. */
 .swatch {
   display: inline-block;

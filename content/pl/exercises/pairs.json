@@ -1,0 +1,400 @@
+{
+  "skill": "pl.sounds.pairs",
+  "sources": [
+    "https://elon.io/grammar/polish/writing-system/digraphs",
+    "https://elon.io/grammar/polish/pronunciation/i-as-softener",
+    "https://elon.io/grammar/polish/pronunciation/soft-vs-hard-sibilants"
+  ],
+  "exercises": [
+    {
+      "id": "pl-par-001",
+      "kind": "sound",
+      "before": "",
+      "after": "koła",
+      "options": [
+        "s",
+        "cz",
+        "sz"
+      ],
+      "accepted": [
+        "sz"
+      ],
+      "translation": {
+        "ru": "Школа. Слышно «шкоуа».",
+        "en": "School. You hear “SHKO-wa”."
+      },
+      "reason": {
+        "ru": "sz читается как «ш».",
+        "en": "sz is one sound: “sh”."
+      },
+      "mistakes": {
+        "s": {
+          "ru": "Одна s это «с». Для «ш» нужна пара sz.",
+          "en": "s alone is “s”. For “sh” you need the pair sz."
+        },
+        "cz": {
+          "ru": "cz это «ч».",
+          "en": "cz is “ch”."
+        }
+      },
+      "say": "szkoła",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-par-002",
+      "kind": "sound",
+      "before": "",
+      "after": "as",
+      "options": [
+        "sz",
+        "cz",
+        "c"
+      ],
+      "accepted": [
+        "cz"
+      ],
+      "translation": {
+        "ru": "Время. Слышно «час».",
+        "en": "Time. You hear “chas”."
+      },
+      "reason": {
+        "ru": "cz читается как твёрдое «ч». Czas это время, а не час.",
+        "en": "cz is one sound: “ch”."
+      },
+      "mistakes": {
+        "sz": {
+          "ru": "sz это «ш».",
+          "en": "sz is “sh”."
+        },
+        "c": {
+          "ru": "Одна c это «ц».",
+          "en": "c alone is “ts”."
+        }
+      },
+      "say": "czas",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-par-003",
+      "kind": "sound",
+      "before": "",
+      "after": "eka",
+      "options": [
+        "rz",
+        "r",
+        "dz"
+      ],
+      "accepted": [
+        "rz"
+      ],
+      "translation": {
+        "ru": "Река. Слышно «жэка».",
+        "en": "River. You hear “ZHE-ka”."
+      },
+      "reason": {
+        "ru": "rz читается как «ж». Там, где по-русски мягкое «рь», по-польски часто rz.",
+        "en": "rz is one sound: the “s” in measure."
+      },
+      "mistakes": {
+        "r": {
+          "ru": "Одна r это «р», как по-русски. Но поляки говорят «жэка».",
+          "en": "r alone is a rolled “r”."
+        },
+        "dz": {
+          "ru": "dz это «дз».",
+          "en": "dz is “ds” in kids."
+        }
+      },
+      "say": "rzeka",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-par-004",
+      "kind": "sound",
+      "before": "",
+      "after": "leb",
+      "options": [
+        "c",
+        "cz",
+        "ch"
+      ],
+      "accepted": [
+        "ch"
+      ],
+      "translation": {
+        "ru": "Хлеб.",
+        "en": "Bread. It starts with a strong “h”."
+      },
+      "reason": {
+        "ru": "ch читается как «х».",
+        "en": "ch sounds like h."
+      },
+      "mistakes": {
+        "c": {
+          "ru": "Одна c это «ц».",
+          "en": "c alone is “ts”."
+        },
+        "cz": {
+          "ru": "cz это «ч».",
+          "en": "cz is “ch”."
+        }
+      },
+      "say": "chleb",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-par-005",
+      "kind": "sound",
+      "before": "",
+      "after": "wonek",
+      "options": [
+        "dż",
+        "dz",
+        "cz"
+      ],
+      "accepted": [
+        "dz"
+      ],
+      "translation": {
+        "ru": "Звонок. Слышно «дзвонэк».",
+        "en": "Bell. It starts like the end of “kids”."
+      },
+      "reason": {
+        "ru": "dz читается слитно, как один звук.",
+        "en": "dz is one sound."
+      },
+      "mistakes": {
+        "dż": {
+          "ru": "С точкой это «дж».",
+          "en": "With a dot it is “j” in jam."
+        },
+        "cz": {
+          "ru": "cz это «ч».",
+          "en": "cz is “ch”."
+        }
+      },
+      "say": "dzwonek",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-par-006",
+      "kind": "sound",
+      "before": "",
+      "after": "em",
+      "options": [
+        "dż",
+        "dz",
+        "rz"
+      ],
+      "accepted": [
+        "dż"
+      ],
+      "translation": {
+        "ru": "Джем.",
+        "en": "Jam. It starts just as in English."
+      },
+      "reason": {
+        "ru": "dż читается как «дж».",
+        "en": "dż sounds like “j” in jam."
+      },
+      "mistakes": {
+        "dz": {
+          "ru": "Без точки это «дз».",
+          "en": "Without the dot it is “ds” in kids."
+        },
+        "rz": {
+          "ru": "rz это «ж», без «д».",
+          "en": "rz is the “s” in measure, with no “d”."
+        }
+      },
+      "say": "dżem",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-par-007",
+      "kind": "sound",
+      "before": "",
+      "after": "ostra",
+      "options": [
+        "s",
+        "sz",
+        "si"
+      ],
+      "accepted": [
+        "si"
+      ],
+      "translation": {
+        "ru": "Сестра. Слышно «щёстра».",
+        "en": "Sister. It starts with a soft “sh”."
+      },
+      "reason": {
+        "ru": "i перед гласной не читается, а делает s мягкой.",
+        "en": "Before a vowel i is silent: it makes s soft."
+      },
+      "mistakes": {
+        "s": {
+          "ru": "Без i звук твёрдый: ostra и sostra звучат иначе.",
+          "en": "Without i the sound is a plain “s”."
+        },
+        "sz": {
+          "ru": "sz это твёрдое «ш», а здесь звук мягкий.",
+          "en": "sz is a hard “sh”, but here it is soft."
+        }
+      },
+      "say": "siostra",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-par-008",
+      "kind": "sound",
+      "before": "",
+      "after": "eń",
+      "options": [
+        "dz",
+        "dzi",
+        "di"
+      ],
+      "accepted": [
+        "dzi"
+      ],
+      "translation": {
+        "ru": "День. Слышно «джень».",
+        "en": "Day. It starts with a soft “j”."
+      },
+      "reason": {
+        "ru": "dzi перед гласной это мягкое «джь».",
+        "en": "dzi before a vowel is a soft “j”."
+      },
+      "mistakes": {
+        "dz": {
+          "ru": "Без i звук твёрдый, «дз».",
+          "en": "Without i it is a hard “dz”."
+        },
+        "di": {
+          "ru": "По-русски «дь», а по-польски этот звук пишут dzi.",
+          "en": "Polish writes this soft sound as dzi."
+        }
+      },
+      "say": "dzień",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-par-009",
+      "kind": "sound",
+      "before": "",
+      "after": "",
+      "options": [
+        "morze",
+        "rower",
+        "muzyka"
+      ],
+      "accepted": [
+        "morze"
+      ],
+      "translation": {
+        "ru": "В каком слове слышно «ж»?",
+        "en": "Which word has the sound in the middle of “measure”?"
+      },
+      "reason": {
+        "ru": "rz читается как «ж»: «можэ», море.",
+        "en": "rz is that sound: morze is the sea."
+      },
+      "mistakes": {
+        "rower": {
+          "ru": "Здесь r отдельно, пары нет: «ровэр», велосипед.",
+          "en": "This is a plain r: rower is a bicycle."
+        },
+        "muzyka": {
+          "ru": "z это «з»: «музыка».",
+          "en": "z is a plain “z”: muzyka is music."
+        }
+      },
+      "say": "morze",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-par-010",
+      "kind": "sound",
+      "before": "",
+      "after": "",
+      "options": [
+        "siostra",
+        "nie",
+        "zima"
+      ],
+      "accepted": [
+        "zima"
+      ],
+      "translation": {
+        "ru": "В каком слове буква i слышна как «и»?",
+        "en": "In which word can you hear the i as “ee”?"
+      },
+      "reason": {
+        "ru": "После i стоит согласная, поэтому i читается: «жьима», зима.",
+        "en": "A consonant follows, so you hear it: zima is winter."
+      },
+      "mistakes": {
+        "siostra": {
+          "ru": "После i стоит гласная, поэтому i только смягчает: «щёстра».",
+          "en": "A vowel follows, so this i is silent."
+        },
+        "nie": {
+          "ru": "После i стоит гласная, поэтому i только смягчает: «не».",
+          "en": "A vowel follows, so this i is silent."
+        }
+      },
+      "say": "zima",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

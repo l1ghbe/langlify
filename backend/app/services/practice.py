@@ -17,7 +17,7 @@ from app.domain.schedule import Card, after_answer
 State = Literal["new", "due", "waiting", "done"]
 
 # What the page of the topic is, so that the button to it has the right name.
-PageKind = Literal["rule", "words"]
+PageKind = Literal["rule", "words", "letters"]
 
 
 class NotFoundError(Exception):
@@ -51,7 +51,8 @@ def _state(card: Card | None, *, answered: bool, now: datetime) -> State:
 
 
 def _page_kind(page: Rule | None) -> PageKind:
-    return "words" if page and page.payload["kind"] == "words" else "rule"
+    kind: PageKind = page.payload["kind"] if page else "rule"
+    return kind
 
 
 def list_practice(

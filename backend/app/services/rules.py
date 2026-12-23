@@ -1,15 +1,17 @@
-"""Use case: read the page of a topic, a rule or a word list."""
+"""Use case: read the page of a topic: a rule, a word list or letters."""
 
 from typing import Annotated
 
 from pydantic import Field, TypeAdapter
 from sqlalchemy.orm import Session
 
-from app.content import Page, RulePage, WordPage
+from app.content import LetterPage, Page, RulePage, WordPage
 from app.db.models import Rule
 from app.services.practice import NotFoundError
 
-_page: TypeAdapter[Page] = TypeAdapter(Annotated[RulePage | WordPage, Field(discriminator="kind")])
+_page: TypeAdapter[Page] = TypeAdapter(
+    Annotated[RulePage | WordPage | LetterPage, Field(discriminator="kind")]
+)
 
 
 def read_page(session: Session, skill_code: str) -> Page:

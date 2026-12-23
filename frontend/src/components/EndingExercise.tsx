@@ -4,6 +4,7 @@ import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { useTargetLanguage } from "../targetLanguage";
 import { Feedback, NextActions } from "./Answered";
+import { ListenButton } from "./ListenButton";
 import { TypedInput } from "./TypedInput";
 
 interface Props {
@@ -26,6 +27,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
   const attempt = useMutation({ mutationFn: (ending: string) => api.answer(exercise.id, ending) });
   const result = attempt.data;
   const isWord = exercise.kind === "word";
+  const isSound = exercise.kind === "sound";
   const isCorrect = result?.verdict === "correct";
   const shown = result?.accepted;
 
@@ -52,11 +54,14 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
   const split = exercise.before.lastIndexOf(" ") + 1;
   // The longest line that cannot be broken decides how large the letters may be.
   const ending = Math.max(...exercise.options.map((option) => option.length));
+  // Letters stand in a row, whole words one under another.
+  const isStacked = isWord || (isSound && ending > 3);
   // A long start takes two lines, and whole words as answers take three. The letters are smaller
   // then, and everything stays on the screen.
-  const startLetters = isWord ? (split > 14 ? 12 : 10) : split > 9 ? 10 : 0;
+  const startLetters = isStacked ? (split > 14 ? 12 : 10) : split > 9 ? 10 : 0;
   const words = exercise.before.slice(0, split).split(" ").map((word) => word.length);
-  const lastLine = exercise.before.length - split + ending + exercise.after.length - 1;
+  // A full stop is not shown, but the rest of a word is.
+  const lastLine = exercise.before.length - split + ending + exercise.after.length - (isSound ? -1 : 1);
   const letters = Math.max(lastLine, startLetters, ...words);
 
   return (
@@ -79,14 +84,18 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
             {exercise.after !== "." && exercise.after}
           </span>
         </h1>
+        {/* After the answer the same button stands next to "Next". */}
+        {exercise.say && !result && <ListenButton text={exercise.say} />}
       </div>
 
       <div className="answer-side">
         <Feedback
           result={result}
           isError={attempt.isError}
-          task={t(isChoosing ? (isWord ? "chooseWord" : "chooseEnding") : "typeWord")}
-          wrong={t(isWord ? "wrongWord" : "wrong")}
+          task={t(
+            isSound ? "chooseAnswer" : !isChoosing ? "typeWord" : isWord ? "chooseWord" : "chooseEnding",
+          )}
+          wrong={t(isSound ? "wrongSound" : isWord ? "wrongWord" : "wrong")}
         />
 
         {!isChoosing && (
@@ -114,7 +123,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
           </form>
         )}
 
-        {isChoosing && <div className={isWord ? "endings endings-words" : "endings"} ref={endings} style={{ "--letters": ending } as CSSProperties}>
+        {isChoosing && <div className={isStacked ? "endings endings-words" : "endings"} ref={endings} style={{ "--letters": ending } as CSSProperties}>
           {exercise.options.map((ending) => (
             <button
               key={ending}

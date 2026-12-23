@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 
 from app.config import REPO_ROOT
-from app.content import SentenceExercise, marked_words, read_content
+from app.content import ChoiceExercise, SentenceExercise, marked_words, read_content
 from app.domain.answers import Verdict, words_of
 
 CONTENT = REPO_ROOT / "content"
@@ -19,7 +19,7 @@ def test_every_topic_has_ten_choices_and_a_rule() -> None:
         assert len(file.choices) == 10, file.skill
         # From easy to hard: the whole sentences come after the choices.
         assert file.exercises == [*file.choices, *file.sentences], file.skill
-        is_grammar = not file.skill.startswith("pl.words.")
+        is_grammar = not file.skill.startswith(("pl.words.", "pl.sounds."))
         kinds = [item.kind for item in file.sentences]
         assert kinds == (["order", "order", "correct", "translate"] if is_grammar else []), kinds
 
@@ -79,6 +79,16 @@ def test_a_sentence_that_makes_no_sense_is_rejected(
         SentenceExercise.model_validate(exercise | change)
 
 
+def test_only_a_sound_is_read_aloud_before_the_answer() -> None:
+    """Otherwise the browser would know the solution."""
+    sounds = [x for x in read_content(CONTENT).skills if x.skill.startswith("pl.sounds.")]
+    exercise = sounds[0].choices[0]
+    assert exercise.kind == "sound"
+    assert exercise.say
+    with pytest.raises(ValueError, match="read aloud first"):
+        ChoiceExercise.model_validate(exercise.model_dump() | {"kind": "ending"})
+
+
 def test_marked_words() -> None:
     assert marked_words("Piję dobr[ą] kaw[ę].") == ["dobrą", "kawę"]
     assert marked_words("dom[]") == ["dom"]
@@ -87,7 +97,7 @@ def test_marked_words() -> None:
 def test_a_topic_without_a_rule_is_rejected(tmp_path: Path) -> None:
     content = shutil.copytree(CONTENT, tmp_path / "content")
     (content / RULE).unlink()
-    with pytest.raises(ValueError, match="rule page"):
+    with pytest.raises(ValueError, match="one page to read"):
         read_content(content)
 
 

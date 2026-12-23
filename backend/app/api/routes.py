@@ -28,6 +28,7 @@ from app.api.schemas import (
     KeyGuessOut,
     KeyOut,
     KeysProgressOut,
+    LetterPageOut,
     LevelOut,
     MeOut,
     MeUpdate,
@@ -46,7 +47,14 @@ from app.api.schemas import (
     TopicOut,
     WordListOut,
 )
-from app.content import BaseLanguage, ChoiceExercise, SentenceExercise, WordPage, letters_of
+from app.content import (
+    BaseLanguage,
+    ChoiceExercise,
+    LetterPage,
+    SentenceExercise,
+    WordPage,
+    letters_of,
+)
 from app.db.models import Topic, User
 from app.domain.schedule import days_until
 from app.services.exams import (
@@ -265,7 +273,12 @@ def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
     task: dict[str, Any] = (
         {"tiles": exercise.tiles, "wrong": exercise.wrong, "hint": exercise.hint}
         if isinstance(exercise, SentenceExercise)
-        else {"before": exercise.before, "after": exercise.after, "options": exercise.options}
+        else {
+            "before": exercise.before,
+            "after": exercise.after,
+            "options": exercise.options,
+            "say": exercise.say,
+        }
     )
     return ExerciseOut(
         **task,
@@ -302,10 +315,12 @@ def read_skill(
 @router.get("/skills/{code}/rule")
 def read_skill_page(
     code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
-) -> RuleOut | WordListOut:
+) -> RuleOut | WordListOut | LetterPageOut:
     page = read_page(session, code)
     if isinstance(page, WordPage):
         return WordListOut.of(page, language)
+    if isinstance(page, LetterPage):
+        return LetterPageOut.of(page, language)
     return RuleOut.of(page, language)
 
 
