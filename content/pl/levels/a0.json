@@ -1,0 +1,519 @@
+{
+  "language": "pl",
+  "level": "A0",
+  "about": {
+    "ru": "Первый шаг: прочитать слово вслух, поздороваться и не потеряться у двери с надписью. В государственной программе этой ступени нет, она начинается с A1. В европейской шкале похожая ступень называется Pre-A1.",
+    "en": "The first step: read a word aloud, say hello and not get lost at a door with a sign. The state programme starts at A1, so this step is not in it. The European scale has a similar one, called Pre-A1."
+  },
+  "beyond": {
+    "ru": "Чтобы буквы закрепились, читай вслух всё подряд: вывески, упаковки, меню. Понимать каждое слово пока не нужно.",
+    "en": "To make the letters stick, read everything aloud: signs, packets, menus. You do not have to understand every word yet."
+  },
+  "pass_percent": 50,
+  "groups": [
+    {
+      "title": {
+        "ru": "Читать",
+        "en": "Reading"
+      },
+      "items": [
+        {
+          "text": {
+            "ru": "прочитать незнакомое слово вслух",
+            "en": "read a new word aloud"
+          },
+          "example": "szkoła, rzeka, ulica",
+          "topics": [
+            "pl.sounds.alphabet",
+            "pl.sounds.pairs",
+            "pl.sounds.marks",
+            "pl.sounds.reading"
+          ]
+        },
+        {
+          "text": {
+            "ru": "понять короткую надпись",
+            "en": "understand a short sign"
+          },
+          "example": "Wejście. Otwarte.",
+          "topics": [
+            "pl.words.signs"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Говорить",
+        "en": "Speaking"
+      },
+      "items": [
+        {
+          "text": {
+            "ru": "поздороваться, попрощаться, поблагодарить, извиниться",
+            "en": "say hello and goodbye, thank, apologise"
+          },
+          "example": "Dzień dobry! Dziękuję!",
+          "topics": [
+            "pl.words.start"
+          ]
+        },
+        {
+          "text": {
+            "ru": "назвать своё имя и спросить имя",
+            "en": "say your name and ask for a name"
+          },
+          "example": "Mam na imię Anna. A ty?",
+          "topics": [
+            "pl.words.first"
+          ]
+        },
+        {
+          "text": {
+            "ru": "спросить, что это и где это",
+            "en": "ask what and where something is"
+          },
+          "example": "Co to jest? Gdzie jest toaleta?",
+          "topics": [
+            "pl.words.first"
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "title": {
+        "ru": "Совет Европы: описание уровней языка (на английском)",
+        "en": "Council of Europe: what the language levels mean"
+      },
+      "url": "https://rm.coe.int/16809ea0d4"
+    },
+    {
+      "title": {
+        "ru": "Государственная программа для взрослых, A1–C2 (на польском)",
+        "en": "The state programme for adults, A1 to C2 (in Polish)"
+      },
+      "url": "https://eli.gov.pl/eli/DU/2025/217/ogl"
+    }
+  ],
+  "areas": [
+    {
+      "code": "listening",
+      "title": {
+        "ru": "Слушаем",
+        "en": "Listening"
+      },
+      "is_heard": true,
+      "tasks": [
+        {
+          "id": "cafe",
+          "title": {
+            "ru": "Знакомство",
+            "en": "Meeting"
+          },
+          "lines": [
+            {
+              "speaker": "Anna",
+              "text": "Dzień dobry! Mam na imię Anna. A pan?"
+            },
+            {
+              "speaker": "Marek",
+              "text": "Dzień dobry! Mam na imię Marek."
+            },
+            {
+              "speaker": "Anna",
+              "text": "Miło mi. Co to jest?"
+            },
+            {
+              "speaker": "Marek",
+              "text": "To jest kawa. Proszę!"
+            },
+            {
+              "speaker": "Anna",
+              "text": "Dziękuję!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "1",
+              "text": "On ma na imię…",
+              "options": [
+                "Adam",
+                "Marek",
+                "Tomek"
+              ],
+              "answer": "Marek",
+              "why": {
+                "ru": "Mam na imię… – «меня зовут…», дословно «имею на имя».",
+                "en": "Mam na imię… is “my name is…”, word for word “I have for a name”."
+              },
+              "topic": "pl.words.first"
+            },
+            {
+              "id": "2",
+              "text": "To jest…",
+              "options": [
+                "kawa",
+                "woda",
+                "herbata"
+              ],
+              "answer": "kawa",
+              "why": {
+                "ru": "To jest kawa – «это кофе». Слово jest пропускать нельзя: по-русски «это кофе», по-польски «это есть кофе».",
+                "en": "To jest kawa is “this is coffee”. Jest is “is”, as in English."
+              },
+              "topic": "pl.words.first"
+            },
+            {
+              "id": "3",
+              "text": "Na koniec Anna mówi:",
+              "options": [
+                "Przepraszam!",
+                "Dobranoc!",
+                "Dziękuję!"
+              ],
+              "answer": "Dziękuję!",
+              "why": {
+                "ru": "Dziękuję – «спасибо». Похоже на украинское «дякую» и немецкое danke.",
+                "en": "Dziękuję is “thank you”. It is a relative of the German danke."
+              },
+              "topic": "pl.words.start"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "sounds",
+      "title": {
+        "ru": "Буквы и звуки",
+        "en": "Letters and sounds"
+      },
+      "is_heard": false,
+      "tasks": [
+        {
+          "id": "letters",
+          "title": {
+            "ru": "Как это читается",
+            "en": "How it sounds"
+          },
+          "lines": [],
+          "questions": [
+            {
+              "id": "1",
+              "text": "",
+              "prompt": {
+                "ru": "Какое слово начинается со звука «ш»?",
+                "en": "Which word starts with the sound “sh”?"
+              },
+              "options": [
+                "szkoła",
+                "czas",
+                "zupa"
+              ],
+              "answer": "szkoła",
+              "why": {
+                "ru": "sz – один звук, «ш». А cz – это «ч»: czas.",
+                "en": "sz is one sound, “sh”. And cz is “ch”: czas."
+              },
+              "topic": "pl.sounds.pairs"
+            },
+            {
+              "id": "2",
+              "text": "",
+              "prompt": {
+                "ru": "Какое слово начинается со звука «в»?",
+                "en": "Which word starts with the sound “v”?"
+              },
+              "options": [
+                "łódka",
+                "banan",
+                "woda"
+              ],
+              "answer": "woda",
+              "why": {
+                "ru": "w читается как «в»: woda – вода. А ł звучит как английское w.",
+                "en": "Read w as “v”: woda. The English w sound is written ł."
+              },
+              "topic": "pl.sounds.alphabet"
+            },
+            {
+              "id": "3",
+              "text": "",
+              "prompt": {
+                "ru": "Где rz звучит как «ж», а не как «ш»?",
+                "en": "Where does rz sound like the s in “pleasure”, not like “sh”?"
+              },
+              "options": [
+                "trzy",
+                "rzeka",
+                "krzyk"
+              ],
+              "answer": "rzeka",
+              "why": {
+                "ru": "После глухих p, t, k и ch звук глохнет: trzy звучит как «тши». В слове rzeka он звонкий.",
+                "en": "After p, t, k and ch it turns into “sh”: trzy. In rzeka it keeps its voice."
+              },
+              "topic": "pl.sounds.pairs"
+            },
+            {
+              "id": "4",
+              "text": "",
+              "prompt": {
+                "ru": "В какой паре гласные звучат одинаково?",
+                "en": "In which pair do the vowels sound the same?"
+              },
+              "options": [
+                "kąt, kot",
+                "mróz, gruz",
+                "być, bić"
+              ],
+              "answer": "mróz, gruz",
+              "why": {
+                "ru": "ó и u звучат одинаково, как «у». Различать их нужно только на письме.",
+                "en": "ó and u are the same sound, “oo”. They differ only in writing."
+              },
+              "topic": "pl.sounds.marks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "reading",
+      "title": {
+        "ru": "Вывески",
+        "en": "Signs"
+      },
+      "is_heard": false,
+      "tasks": [
+        {
+          "id": "doors",
+          "title": {
+            "ru": "Что написано",
+            "en": "What it says"
+          },
+          "lines": [],
+          "questions": [
+            {
+              "id": "1",
+              "text": "",
+              "prompt": {
+                "ru": "Тебе нужно войти. Какую надпись ищешь?",
+                "en": "You want to go in. Which sign do you look for?"
+              },
+              "options": [
+                "Wejście",
+                "Wyjście",
+                "Kasa"
+              ],
+              "answer": "Wejście",
+              "why": {
+                "ru": "we- ведёт внутрь, как «в-ход». wy- наружу, как «вы-ход».",
+                "en": "we- leads in and wy- leads out. Remember: wejście, welcome."
+              },
+              "topic": "pl.words.signs"
+            },
+            {
+              "id": "2",
+              "text": "",
+              "prompt": {
+                "ru": "Дверь нужно толкнуть. Что на ней написано?",
+                "en": "You have to push the door. What does it say?"
+              },
+              "options": [
+                "Ciągnąć",
+                "Uwaga",
+                "Pchać"
+              ],
+              "answer": "Pchać",
+              "why": {
+                "ru": "Pchać похоже на «пихать». Ciągnąć – «тянуть».",
+                "en": "Pchać is “push”: both start with p. Ciągnąć is “pull”."
+              },
+              "topic": "pl.words.signs"
+            },
+            {
+              "id": "3",
+              "text": "",
+              "prompt": {
+                "ru": "Магазин сейчас не работает. Что на двери?",
+                "en": "The shop is shut. What does the door say?"
+              },
+              "options": [
+                "Zamknięte",
+                "Otwarte",
+                "Uwaga"
+              ],
+              "answer": "Zamknięte",
+              "why": {
+                "ru": "Zamknięte – «закрыто», как «замкнуто». Otwarte – «открыто», как «отворить».",
+                "en": "Zamknięte is “closed”, otwarte is “open”."
+              },
+              "topic": "pl.words.signs"
+            },
+            {
+              "id": "4",
+              "text": "",
+              "prompt": {
+                "ru": "Нужны таблетки от головы. Куда идёшь?",
+                "en": "You need something for a headache. Where do you go?"
+              },
+              "options": [
+                "Peron",
+                "Kasa",
+                "Apteka"
+              ],
+              "answer": "Apteka",
+              "why": {
+                "ru": "Apteka – аптека. Peron – платформа на вокзале.",
+                "en": "Apteka is a pharmacy, an old word is “apothecary”. Peron is a platform."
+              },
+              "topic": "pl.words.signs"
+            },
+            {
+              "id": "5",
+              "text": "",
+              "prompt": {
+                "ru": "Ты едешь на автобусе. Где его ждать?",
+                "en": "You are taking a bus. Where do you wait?"
+              },
+              "options": [
+                "Toaleta",
+                "Przystanek",
+                "Peron"
+              ],
+              "answer": "Przystanek",
+              "why": {
+                "ru": "Przystanek – остановка, место, где «приостанавливаются». Peron бывает у поездов.",
+                "en": "Przystanek is a bus or tram stop. A peron is for trains."
+              },
+              "topic": "pl.words.signs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "situations",
+      "title": {
+        "ru": "Что сказать",
+        "en": "What to say"
+      },
+      "is_heard": false,
+      "tasks": [
+        {
+          "id": "say",
+          "title": {
+            "ru": "Выбери фразу",
+            "en": "Choose the phrase"
+          },
+          "lines": [],
+          "questions": [
+            {
+              "id": "1",
+              "text": "",
+              "prompt": {
+                "ru": "Утром заходишь в маленький магазин.",
+                "en": "You walk into a small shop in the morning."
+              },
+              "options": [
+                "Dobranoc!",
+                "Dzień dobry!",
+                "Do widzenia!"
+              ],
+              "answer": "Dzień dobry!",
+              "why": {
+                "ru": "Dzień dobry говорят и утром, и днём. Dobranoc – только перед сном.",
+                "en": "Dzień dobry works all day. Dobranoc is only for bedtime."
+              },
+              "topic": "pl.words.start"
+            },
+            {
+              "id": "2",
+              "text": "",
+              "prompt": {
+                "ru": "Ты случайно задеваешь человека в автобусе.",
+                "en": "You bump into someone on the bus."
+              },
+              "options": [
+                "Przepraszam!",
+                "Proszę!",
+                "Dziękuję!"
+              ],
+              "answer": "Przepraszam!",
+              "why": {
+                "ru": "Przepraszam – «извините». Оно же помогает привлечь внимание.",
+                "en": "Przepraszam is “sorry”, and also “excuse me”."
+              },
+              "topic": "pl.words.start"
+            },
+            {
+              "id": "3",
+              "text": "Jak masz na imię?",
+              "prompt": {
+                "ru": "Тебя спросили, как тебя зовут.",
+                "en": "Somebody asks your name."
+              },
+              "options": [
+                "To jest kawa.",
+                "Dobrze, dziękuję.",
+                "Mam na imię Anna."
+              ],
+              "answer": "Mam na imię Anna.",
+              "why": {
+                "ru": "Jak masz na imię? – «как тебя зовут?». Ответ повторяет слова вопроса.",
+                "en": "The answer repeats the words of the question: masz na imię, mam na imię."
+              },
+              "topic": "pl.words.first"
+            },
+            {
+              "id": "4",
+              "text": "",
+              "prompt": {
+                "ru": "Видишь незнакомый предмет и хочешь узнать, что это.",
+                "en": "You see a thing that you do not know."
+              },
+              "options": [
+                "Co to jest?",
+                "Kto to jest?",
+                "Gdzie to jest?"
+              ],
+              "answer": "Co to jest?",
+              "why": {
+                "ru": "co – что, kto – кто, gdzie – где.",
+                "en": "co is what, kto is who, gdzie is where."
+              },
+              "topic": "pl.words.first"
+            },
+            {
+              "id": "5",
+              "text": "",
+              "prompt": {
+                "ru": "Выходишь из магазина.",
+                "en": "You are leaving a shop."
+              },
+              "options": [
+                "Dzień dobry!",
+                "Miło mi!",
+                "Do widzenia!"
+              ],
+              "answer": "Do widzenia!",
+              "why": {
+                "ru": "Do widzenia – «до свидания», слово в слово.",
+                "en": "Do widzenia is “until we see each other”, like “see you”."
+              },
+              "topic": "pl.words.start"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -29,7 +29,9 @@ from app.api.schemas import (
     KeyOut,
     KeysProgressOut,
     LetterPageOut,
+    LevelAnswersIn,
     LevelOut,
+    LevelPageOut,
     MeOut,
     MeUpdate,
     NextTopicOut,
@@ -68,6 +70,7 @@ from app.services.exams import (
 )
 from app.services.home import PartProgress, count_answers, is_level, read_comparison, read_home
 from app.services.keys import find_key, list_keys
+from app.services.levels import finish_level_test, read_level
 from app.services.mock_exam import (
     WrongMomentError,
     drop_test,
@@ -182,6 +185,7 @@ def read_home_screen(
                 about=level.about[language],
                 start=level.start[language],
                 parts=[item.skill.code for item in parts],
+                has_page=level.page is not None,
             )
             for level, parts in home.levels
         ],
@@ -258,6 +262,26 @@ def compare_topics(
 ) -> ComparisonOut:
     """One word in every topic of a section."""
     return ComparisonOut.of(read_comparison(session, user, code), language)
+
+
+@router.get("/levels/{code}")
+def read_level_page(
+    code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
+) -> LevelPageOut:
+    return LevelPageOut.of(*read_level(session, user, code), language)
+
+
+@router.post("/levels/{code}/test", status_code=201)
+def take_level_test(
+    code: str,
+    sent: LevelAnswersIn,
+    session: SessionDep,
+    user: UserDep,
+    language: BaseLanguageDep,
+    now: NowDep,
+) -> LevelPageOut:
+    finish_level_test(session, user, code, sent.answers, now)
+    return LevelPageOut.of(*read_level(session, user, code), language)
 
 
 @router.get("/exams/{code}")

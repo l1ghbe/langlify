@@ -17,7 +17,7 @@ const task = {
   id: "notice",
   title: "Объявление",
   lines: [{ speaker: null, text: "Winda nie działa." }],
-  questions: [{ id: "a", text: "Co nie działa?", options: ["Winda.", "Lampa."] }],
+  questions: [{ id: "a", text: "Co nie działa?", prompt: null, options: ["Winda.", "Lampa."] }],
 };
 
 const show = (part: string) =>

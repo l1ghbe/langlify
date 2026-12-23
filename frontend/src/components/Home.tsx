@@ -2,7 +2,7 @@ import { type CSSProperties, useMemo, useState } from "react";
 import type { HomeData, Me, Start } from "../api/client";
 import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
-import { keysPath, partPath, type Place, placesByCode, practicePath } from "../map";
+import { keysPath, levelPath, partPath, type Place, placesByCode, practicePath } from "../map";
 import { codePath, Link, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { Example } from "./Example";
@@ -117,6 +117,11 @@ function Roadmap({ home, places, level }: RoadmapProps) {
             />
           ))}
         </ol>
+        {open.has_page && (
+          <Link className="secondary level-open" href={levelPath(home, open)}>
+            {t("levelOpen", { level: open.code })}
+          </Link>
+        )}
       </div>
     </>
   );

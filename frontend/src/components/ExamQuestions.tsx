@@ -29,7 +29,10 @@ export function ExamQuestions({ questions, answers, onAnswer, results, disabled,
     const answer = answers[question.id];
     return (
       <fieldset key={question.id} disabled={disabled}>
-        <legend lang={language}>{question.text}</legend>
+        <legend>
+          {question.prompt && <span className="exam-prompt">{question.prompt}</span>}
+          {question.text && <span lang={language}>{question.text}</span>}
+        </legend>
         {question.options.map((option) => (
           <label
             key={option}

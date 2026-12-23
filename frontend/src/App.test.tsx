@@ -31,6 +31,7 @@ const level = (code: string, parts: string[]) => ({
   about: "Сможешь",
   start: `Начать с ${code}`,
   parts,
+  has_page: false,
 });
 
 const home: HomeData = {

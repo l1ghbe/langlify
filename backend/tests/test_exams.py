@@ -59,7 +59,7 @@ def test_the_date_belongs_to_its_exam(client: TestClient) -> None:
 def test_a_task_hides_its_answers_until_they_are_checked(client: TestClient) -> None:
     url = f"/api/exams/{EXAM}/parts/reading"
     task = client.get(url).json()["tasks"][0]
-    assert set(task["questions"][0]) == {"id", "text", "options"}
+    assert set(task["questions"][0]) == {"id", "text", "prompt", "options"}
 
     first = {question["id"]: question["options"][0] for question in task["questions"]}
     result = client.post(f"{url}/tasks/{task['id']}/check", json={"answers": first}).json()
