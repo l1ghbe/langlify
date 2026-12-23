@@ -57,7 +57,7 @@ invented, and what a user learns for a level is what the exam asks at that level
 
 | Level | In one sentence | In the MVP |
 | --- | --- | --- |
-| A0 | Letters, sounds, greetings. Our own first step: the official scale starts at A1 | One topic |
+| A0 | Read, greet, ask "what is this?". Our own first step: the official scale starts at A1 | Seven topics |
 | A1 | Say who you are, order, buy, ask the way | Yes |
 | A2 | Talk about yesterday and plans, ask someone to do something, compare | Topics that B1 needs |
 | B1 | Tell a story, give an opinion, write a letter | What the exam asks |
@@ -165,7 +165,7 @@ are not shown.
 | Rule pages | 1 per grammar topic |
 | Word lists | 1 per word topic |
 | Exercises | 10 choices per topic, and 4 whole sentences in every grammar topic |
-| First steps (A0) | 1: letters, sounds, greetings |
+| First steps (A0) | 7: the alphabet, letters with marks, pairs of letters, greetings, reading, first sentences, signs |
 | Listening texts | 3 |
 | Reading texts | 3 |
 | Writing prompts with samples | 3 |
@@ -247,6 +247,25 @@ choices, then four sentences.
 - An answer that is right but missing from the list is a mistake in the content, not of the user.
 - Word topics have no such sentences: there a word that comes back is typed.
 
+### The first steps
+
+A0 is for somebody who cannot read a single word of the language. The test for it is a language that you
+know nothing about: after A0 you can read a word aloud, greet people and ask what something is.
+
+Every language has a section for its sounds, first in the course. Its topics have a page of letters
+instead of a rule, and ten exercises:
+
+- a page is made of groups; a card in it has the sign, what it sounds like in the user's own language,
+  a word that has it, and a button that reads the word aloud;
+- the sign can be a letter, letters that make one sound, or a whole word to read;
+- in an exercise the word can be heard before the answer. This is the only case when the solution
+  reaches the browser early: hearing it is the task. The question also describes the sound in words,
+  because not every device has a voice;
+- a sound is always chosen, never typed.
+
+The order depends on the language: how to read comes first, greetings as soon as they can be read. A
+language with another script needs more topics here, for example one for each group of letters.
+
 ### Word topics
 
 A word topic has the same shape as a grammar topic, so that the user learns the app only once: a
@@ -255,7 +274,7 @@ page to read, ten exercises, mistakes that come back. Instead of a rule, the pag
 - the word, its translation and one short phrase where it is used;
 - what is needed to use it: the gender for a noun, the three forms for an adjective, and a note if
   something surprises;
-- the first steps (A0) use the same page: a greeting, and under it how to read its difficult letters;
+- A0 has three word topics, greetings, first sentences and signs. Notes there also say how to read a word;
 - no pictures. In the topic of colours, a plain square shows the colour itself. The name is always
   next to it, so colour is never the only sign.
 
@@ -441,11 +460,12 @@ Under the header there is one row of tabs, the same on every main screen:
 
 **Today**, at the top of the home screen: how many mistakes are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
-roadmap.
+roadmap. **The next step is the title** ("Who is it? What is it?"), with one example: the largest words on
+the screen say what to do. The week appears after the first answers.
 
 **A section** shows its topics as large rows on a phone and as a grid on a desktop. Each topic has its
 name, the plain question it answers, one example with the changing part on a block, its levels, and
-its state in words: new, "4 of 10", or the number of mistakes to repeat. Colour is never the only sign.
+its state in words: "4 of 10" or the number of mistakes to repeat. Colour is never the only sign.
 
 **A topic** shows its parts by level. If there is only one, it opens at once, without an extra step.
 

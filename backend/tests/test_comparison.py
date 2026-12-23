@@ -2,9 +2,9 @@ from fastapi.testclient import TestClient
 
 
 def test_one_word_goes_through_every_case(client: TestClient) -> None:
-    [cases, *others] = client.get("/api/home").json()["sections"]
-    assert cases["has_comparison"]
-    assert not any(section["has_comparison"] for section in others)
+    sections = client.get("/api/home").json()["sections"]
+    [cases] = [section for section in sections if section["has_comparison"]]
+    assert cases["code"] == "pl.cases"
 
     comparison = client.get("/api/sections/pl.cases/comparison").json()
     assert [item["code"] for item in comparison["topics"]] == [
@@ -22,9 +22,9 @@ def test_a_section_may_have_nothing_to_compare(client: TestClient) -> None:
 
 
 def test_all_endings_are_on_one_sheet(client: TestClient) -> None:
-    cases, *others = client.get("/api/home").json()["sections"]
-    assert cases["has_sheet"]
-    assert not any(section["has_sheet"] for section in others)
+    sections = client.get("/api/home").json()["sections"]
+    [cases] = [section for section in sections if section["has_sheet"]]
+    assert cases["code"] == "pl.cases"
 
     sheet = client.get("/api/sections/pl.cases/comparison").json()["sheet"]
     assert [row["code"] for row in sheet["rows"]] == [topic["code"] for topic in cases["topics"]]

@@ -7,11 +7,12 @@ import { Example, keepEndings } from "./Example";
 import { MarkedText } from "./MarkedText";
 import { Notice } from "./Notice";
 import { Skeleton } from "./Skeleton";
+import { LetterList } from "./LetterList";
 import { WordList } from "./WordList";
 
 function Points({ points }: { points: RulePoint[] }) {
   return (
-    <ul className="points">
+    <ul className="points" data-long={points.some(({ example }) => example.text.length > 34)}>
       {points.map((point) => (
         <li key={point.example.text}>
           <p>{keepEndings(point.text)}</p>
@@ -178,7 +179,7 @@ function RuleArticle({ rule }: { rule: Rule }) {
   );
 }
 
-/** What to read before the exercises: a rule or a word list. */
+/** What to read before the exercises: a rule, a word list or letters. */
 export function RulePage({ skillCode }: { skillCode: string }) {
   const { t, language } = useI18n();
   const query = useQuery({
@@ -192,5 +193,7 @@ export function RulePage({ skillCode }: { skillCode: string }) {
     return <Notice text={t("loadFailed")} action={t("retry")} onAction={() => query.refetch()} />;
   }
 
-  return query.data.kind === "words" ? <WordList list={query.data} /> : <RuleArticle rule={query.data} />;
+  if (query.data.kind === "words") return <WordList list={query.data} />;
+  if (query.data.kind === "letters") return <LetterList page={query.data} />;
+  return <RuleArticle rule={query.data} />;
 }
