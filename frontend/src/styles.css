@@ -2,6 +2,8 @@
   --green: #0c4634;
   --pink: #ffb0d0;
   --mint: #cfe5dc;
+  /* The fill of a row in a list goes this far past its text, which stays in line with the page. */
+  --row-space: clamp(12px, 2vw, 24px);
   /* Motion: short for controls, longer for content, the longest for the ending. */
   --time-control: 150ms;
   --time-content: 300ms;
@@ -287,6 +289,41 @@ main {
 .endings-words {
   grid-template-columns: 1fr;
   gap: 8px;
+}
+
+/* A word that comes back is typed. */
+.typed {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.typed input {
+  flex: 1 1 100%;
+  min-width: 0;
+  min-height: 64px;
+  padding: 6px 16px 10px;
+  border: 3px solid var(--pink);
+  border-radius: 0;
+  background: white;
+  color: var(--green);
+  font: inherit;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.typed input:disabled {
+  opacity: 1;
+}
+
+.typed input[data-wrong="true"] {
+  background: transparent;
+  color: white;
+  text-decoration: line-through;
+}
+
+.typed .primary:disabled {
+  opacity: 0.6;
 }
 
 .endings-words .ending {
@@ -914,7 +951,8 @@ fieldset:disabled .exam-option {
   grid-template-columns: 116px 1fr;
   align-items: center;
   gap: 0 16px;
-  padding: 14px 0 18px;
+  margin-inline: calc(-1 * var(--row-space));
+  padding: 14px var(--row-space) 18px;
   color: var(--mint);
   cursor: pointer;
   list-style: none;
@@ -1138,6 +1176,7 @@ fieldset:disabled .exam-option {
 
 .steps {
   overflow: hidden;
+  margin-inline: calc(-1 * var(--row-space));
 }
 
 .steps > li:first-child {
@@ -1150,7 +1189,7 @@ fieldset:disabled .exam-option {
   grid-template-columns: 20px 1fr auto;
   align-items: baseline;
   gap: 0 16px;
-  padding: 10px 8px 12px 0;
+  padding: 10px var(--row-space) 12px;
   transition: background-color var(--time-control);
 }
 
@@ -1164,7 +1203,7 @@ li:not(:last-child) > .step::before {
   position: absolute;
   top: 36px;
   bottom: -14px;
-  left: 9px;
+  left: calc(9px + var(--row-space));
   width: 2px;
   background: rgb(255 176 208 / 0.5);
 }
@@ -1208,7 +1247,8 @@ li:not(:last-child) > .step::before {
   grid-template-columns: 72px 1fr;
   align-items: center;
   gap: 0 8px;
-  padding: 16px 0 18px;
+  margin-inline: calc(-1 * var(--row-space));
+  padding: 16px var(--row-space) 18px;
   transition: background-color var(--time-control);
 }
 
@@ -1641,7 +1681,8 @@ li:not(:last-child) > .step::before {
   align-content: start;
   align-items: baseline;
   gap: 2px 16px;
-  padding: 16px 0 20px;
+  margin-inline: calc(-1 * var(--row-space));
+  padding: 16px var(--row-space) 20px;
   transition: background-color var(--time-control);
 }
 
@@ -2043,6 +2084,8 @@ html:has(.rule-dialog[open]) {
   .topics {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     column-gap: 40px;
+    /* Neighbours do not touch. */
+    --row-space: 16px;
   }
 
   .rule > section,
