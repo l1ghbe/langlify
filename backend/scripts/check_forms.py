@@ -387,7 +387,10 @@ def check_keys(content: Content) -> None:
     "Owoce" is known in the plural."""
     for file in content.keys:
         for key in file.keys:
-            for text in [key.guess.word, *(pair.word for pair in key.pairs + key.opens + key.exceptions)]:
+            for text in [
+                key.guess.word,
+                *(pair.word for pair in key.pairs + key.opens + key.exceptions),
+            ]:
                 word = text.replace("[", "").replace("]", "")
                 entries = {item[2][1].split(":")[0] for item in dictionary.analyse(word)}
                 is_plural = any("nom" in cases for cases in cases_of(word, "pl").values())
