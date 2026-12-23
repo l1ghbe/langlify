@@ -26,7 +26,7 @@ The MVP runs on a laptop, costs nothing and needs no external service.
 
 ### Not in the MVP
 
-AI features, voice recording, cloud deployment, payments, ads, a second language, native apps.
+Accounts, AI features, voice recording, cloud deployment, payments, ads, a second language, native apps.
 Section 10 says how each of them can be added later.
 
 ## 2. What the user can do
@@ -479,8 +479,7 @@ The MVP is done when Ivan can:
 
 | Step | What it adds | Why the MVP does not block it |
 | --- | --- | --- |
-| Sign-in | Google OIDC with PKCE, server sessions, HttpOnly cookies, CSRF, CSP | Data already belongs to a user |
-| Profile | A page with personal settings; the language select moves there | Settings are already stored per user |
+| Accounts | Sign-up, sign-in, profile, settings, sign-out: see "Accounts" below. The first step after the MVP | Data already belongs to a user, and one function knows who it is |
 | AI | Free text feedback, open dialogue, retrieval, evals | Services call checking through one interface |
 | More levels | B2, C1, C2, and more parts of every topic | A level is a field of a part |
 | Placement test | Finds the level to start from | The roadmap already opens at a chosen level |
@@ -490,7 +489,48 @@ The MVP is done when Ivan can:
 | More word topics | Numbers, clothes, home, city, travel, work | A topic is data, not code |
 | More base languages | Ukrainian, Belarusian and others | Reasons are stored per language |
 
-Sign-in must be finished before the app is available to anyone else.
+Accounts must be finished before the app is available to anyone else.
+
+### Accounts
+
+**Nothing can be done before signing in.** Without an account every address opens the sign-in screen,
+and after signing in the user gets to the address they wanted. The question "where do you start?"
+comes right after sign-up.
+
+| Screen | What is on it |
+| --- | --- |
+| Sign-up | Name, email, password. The language of explanations can be chosen here, because nothing is known about the user yet |
+| Sign-in | Email and password. A wrong email and a wrong password give the same message |
+| Profile | Name, picture or first letter, level and goal, what has been learned |
+| Settings | Language of explanations, language of buttons, motion (as the system, on, off), password, delete the account |
+
+**The header.** An icon and the name of the user take the place of the language select. They open a
+menu: "Profile", "Settings", "Sign out". It follows the rules of "Controls". The final layout is
+decided with the user when this step starts.
+
+Two steps, each with its own pull requests:
+
+1. **Email and password with JWT.**
+   - The access token lives for 15 minutes. The refresh token lives for 30 days, is replaced each time
+     it is used, and only its hash is stored. Using an old one closes that session.
+   - Both are in `HttpOnly`, `Secure`, `SameSite=Lax` cookies: a script on the page cannot read them.
+     Requests that change something also check `Origin`.
+   - Signing out deletes the refresh token on the server, not only the cookie.
+   - Passwords are hashed with Argon2id. Sign-in attempts are limited.
+2. **OAuth 2.0: "Continue with Google"**, through OpenID Connect with PKCE. After it the app gives the
+   same two tokens. An account with the same email is joined only if Google has confirmed the email
+   and the user has entered the password once.
+
+| Table | Key fields | Purpose |
+| --- | --- | --- |
+| `users` | + email (unique, ignoring case), password_hash (empty for Google only), created_at | The account |
+| `refresh_tokens` | id, user_id, token_hash, expires_at, revoked_at, created_at | Open sessions |
+| `oauth_accounts` | provider, subject, user_id | Step 2 |
+
+- `get_user` in `backend/app/api/deps.py` is the only code that has to learn who the user is.
+- Progress made before accounts belongs to the local user. The first account on that computer takes it.
+- Tests prove that one user can never read or change the data of another.
+- To decide before this step: how to send email for a forgotten password without paying for it.
 
 ## 11. Order of work
 
@@ -507,5 +547,6 @@ Sign-in must be finished before the app is available to anyone else.
 7. The mock test: it needs the verbs. Done.
 8. A0. Done. The screen that compares all cases of one word. Done. Stories.
 9. Phone, desktop and motion polish, full run-through, fixes.
+10. After the MVP, before everything else in section 10: accounts.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.
