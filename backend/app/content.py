@@ -13,6 +13,7 @@ from sqlalchemy.orm import Session
 from app.config import get_settings
 from app.db.models import Exam, Exercise, Level, Rule, Section, Skill, Topic, User
 from app.db.session import get_engine
+from app.domain.answers import check_answer
 
 BaseLanguage = Literal["ru", "en"]
 Check = Literal["dictionary", "sources", "second_reading"]
@@ -332,16 +333,24 @@ class ExamLine(StrictModel):
 class ExamQuestion(StrictModel):
     id: str
     text: str
-    options: list[str] = Field(min_length=2)
+    # Empty: the answer is typed.
+    options: list[str]
     answer: str
+    # Other right answers. Only for a typed one.
+    also: list[str] = []
     # Why it is right, with the words of the text that show it.
     why: LocalizedText
 
     @model_validator(mode="after")
     def answer_is_an_option(self) -> Self:
-        if self.answer not in self.options or _has_repeats(self.options):
+        if self.options and (self.answer not in self.options or _has_repeats(self.options)):
             raise ValueError(f"{self.id}: the answer must be one of different options")
+        if len(self.options) == 1 or (self.options and self.also):
+            raise ValueError(f"{self.id}: either several options, or a typed answer")
         return self
+
+    def is_right(self, answer: str) -> bool:
+        return check_answer(answer, [self.answer, *self.also], self.options).is_correct
 
 
 class ExamTask(StrictModel):
@@ -403,6 +412,37 @@ class ExamPractice(StrictModel):
         return self
 
 
+class ExamTestPart(StrictModel):
+    part: str
+    # Our tasks are fewer than at the exam, so the time is shorter too.
+    minutes: int = Field(gt=0)
+    tasks: list[ExamTask] = Field(min_length=1)
+
+    @property
+    def questions(self) -> dict[str, ExamQuestion]:
+        """Every question under a key that is unique in this part."""
+        return {f"{task.id}/{item.id}": item for task in self.tasks for item in task.questions}
+
+
+class ExamTest(StrictModel):
+    """A mock exam: only the parts that a program can check, in the order of the exam."""
+
+    exam: str
+    id: str
+    parts: list[ExamTestPart] = Field(min_length=1)
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def parts_differ(self) -> Self:
+        if _has_repeats([part.part for part in self.parts]):
+            raise ValueError(f"{self.id}: parts repeat")
+        for part in self.parts:
+            if _has_repeats([task.id for task in part.tasks]):
+                raise ValueError(f"{self.id}: ids of tasks repeat in {part.part}")
+        return self
+
+
 class ExamPage(StrictModel):
     """What is asked and what to know. The parts are described in SPEC, "Exam B1"."""
 
@@ -421,10 +461,55 @@ class ExamPage(StrictModel):
     links: list[ExamLink] = Field(min_length=1)
     # Kept in files of their own, exams/practice.
     practice: list[ExamPractice] = []
+    # In exams/tests, one or none for now.
+    test: ExamTest | None = None
 
     @property
     def topics(self) -> list[str]:
         return [code for group in self.groups for item in group.items for code in item.all_topics]
+
+
+class Cue(StrictModel):
+    """What stands next to a topic in a comparison: "with whom?"."""
+
+    topic: str
+    text: LocalizedText
+
+
+class ComparedForm(StrictModel):
+    # The ending is marked: "Piję wod[ę]." An empty mark means that there is none.
+    text: str = Field(pattern=r"^[^\[\]]*\[[^\[\]]*\][^\[\]]*$")
+    translation: LocalizedText
+    # Only if there is something to notice.
+    note: LocalizedText | None = None
+
+
+class ComparedWord(StrictModel):
+    word: str
+    translation: LocalizedText
+    # In the order of the cues.
+    forms: list[ComparedForm]
+
+
+class Comparison(StrictModel):
+    """One word in every topic of a section, for example in all cases."""
+
+    section: str
+    title: LocalizedText
+    about: LocalizedText
+    cues: list[Cue] = Field(min_length=2)
+    words: list[ComparedWord] = Field(min_length=1)
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def every_word_has_every_form(self) -> Self:
+        if _has_repeats([word.word for word in self.words]):
+            raise ValueError(f"{self.section}: words repeat")
+        for word in self.words:
+            if len(word.forms) != len(self.cues):
+                raise ValueError(f"{word.word}: one form for each topic")
+        return self
 
 
 class CourseSection(StrictModel):
@@ -473,6 +558,7 @@ class Content(NamedTuple):
     rules: list[RulePage]
     words: list[WordPage]
     exams: list[ExamPage]
+    comparisons: list[Comparison]
 
     @property
     def pages(self) -> list[Page]:
@@ -491,11 +577,18 @@ def read_content(content_dir: Path) -> Content:
     rules = _read(content_dir, "*/rules/*.json", RulePage)
     words = _read(content_dir, "*/words/*.json", WordPage)
     practice = _read(content_dir, "*/exams/practice/*.json", ExamPractice)
+    tests = _read(content_dir, "*/exams/tests/*.json", ExamTest)
     exams = [
-        page.model_copy(update={"practice": [item for item in practice if item.exam == page.exam]})
+        page.model_copy(
+            update={
+                "practice": [item for item in practice if item.exam == page.exam],
+                "test": next((item for item in tests if item.exam == page.exam), None),
+            }
+        )
         for page in _read(content_dir, "*/exams/*.json", ExamPage)
     ]
-    content = Content(courses, skills, rules, words, exams)
+    comparisons = _read(content_dir, "*/comparisons/*.json", Comparison)
+    content = Content(courses, skills, rules, words, exams, comparisons)
 
     parts = [part.code for course in courses for part in course.parts]
     topics = [topic.code for course in courses for topic in course.topics]
@@ -512,10 +605,25 @@ def read_content(content_dir: Path) -> Content:
         exam.code for course in courses for exam in course.exams
     ):
         raise ValueError("every exam in course.json needs exactly one page")
+    topics_of = {
+        section.code: [topic.code for topic in section.topics]
+        for course in courses
+        for section in course.sections
+    }
+    if _has_repeats([item.section for item in comparisons]):
+        raise ValueError("a section has only one comparison")
+    for item in comparisons:
+        if [cue.topic for cue in item.cues] != topics_of.get(item.section):
+            raise ValueError(f"{item.section}: a comparison needs every topic, in the same order")
     exam_parts = [(page.exam, part.code) for page in exams for part in page.parts]
     practised = [(item.exam, item.part) for item in practice]
     if set(practised) - set(exam_parts) or len(set(practised)) != len(practised):
         raise ValueError("practice needs a part of an exam, and only one file for each")
+    if _has_repeats([test.exam for test in tests]):
+        raise ValueError("an exam has only one mock test")
+    tested = {(test.exam, part.part) for test in tests for part in test.parts}
+    if tested - set(exam_parts):
+        raise ValueError("a mock test needs an exam with the same parts")
     if unknown := {code for page in exams for code in page.topics} - set(topics):
         raise ValueError(f"an exam asks for topics missing from course.json: {sorted(unknown)}")
     return content
@@ -531,8 +639,9 @@ def load_content(session: Session, content: Content) -> None:
     session.execute(delete(Level))
     session.execute(delete(Exam))
     exam_pages = {page.exam: page for page in content.exams}
+    comparisons = {item.section: item for item in content.comparisons}
     for course in content.courses:
-        _load_course(session, course, exam_pages)
+        _load_course(session, course, exam_pages, comparisons)
     for file in content.skills:
         for position, exercise in enumerate(file.exercises):
             row = {
@@ -551,7 +660,12 @@ def load_content(session: Session, content: Content) -> None:
     )
 
 
-def _load_course(session: Session, course: Course, exam_pages: dict[str, ExamPage]) -> None:
+def _load_course(
+    session: Session,
+    course: Course,
+    exam_pages: dict[str, ExamPage],
+    comparisons: dict[str, Comparison],
+) -> None:
     session.add_all(
         Level(
             language=course.language,
@@ -582,6 +696,9 @@ def _load_course(session: Session, course: Course, exam_pages: dict[str, ExamPag
             position=position,
             title=section.title.model_dump(),
             about=section.about.model_dump(),
+            comparison=comparisons[section.code].model_dump()
+            if section.code in comparisons
+            else None,
         )
         for position, section in enumerate(course.sections)
     )

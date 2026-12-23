@@ -22,11 +22,17 @@ export type Screen =
   | { kind: "home" }
   | { kind: "today" }
   | { kind: "section"; section: Section }
+  | { kind: "comparison"; section: Section }
   | { kind: "exam"; exam: Exam }
+  | { kind: "examTest"; exam: Exam }
   | { kind: "examPart"; exam: Exam; part: string; task: string | null }
   | { kind: "topic"; topic: Topic }
   | { kind: "part"; topic: Topic; part: Part }
   | { kind: "unknown" };
+
+export const testPath = (exam: { code: string }) => `${codePath(exam.code)}/test`;
+
+export const comparisonPath = (section: { code: string }) => `${codePath(section.code)}/compare`;
 
 /** Which screen an address means. The addresses come from the content of the language. */
 export function findScreen(home: HomeData, path: string): Screen {
@@ -34,8 +40,12 @@ export function findScreen(home: HomeData, path: string): Screen {
   if (path === TODAY) return { kind: "today" };
   const section = home.sections.find((item) => codePath(item.code) === path);
   if (section) return { kind: "section", section };
+  const compared = home.sections.find((item) => item.has_comparison && comparisonPath(item) === path);
+  if (compared) return { kind: "comparison", section: compared };
   const exam = home.exams.find((item) => codePath(item.code) === path);
   if (exam) return { kind: "exam", exam };
+  const tested = home.exams.find((item) => item.has_test && testPath(item) === path);
+  if (tested) return { kind: "examTest", exam: tested };
   for (const item of home.exams)
     for (const part of item.practice) {
       const partAddress = `${codePath(item.code)}/${part}`;

@@ -240,6 +240,17 @@ def check_word_exercises(file: SkillFile) -> None:
         report(bool(common), exercise.id, *exercise.options, sorted(common)[:4])
 
 
+def check_text(name: str, texts: list[str]) -> None:
+    unknown = {
+        word
+        for text in texts
+        # A gap is not a word.
+        for _, _, (word, _, tag, _, _) in dictionary.analyse(text.replace("_", ""))
+        if tag == "ign"
+    }
+    report(not unknown, name, *sorted(unknown))
+
+
 def check_exam_texts(content: Content) -> None:
     """Texts are not taught word by word, but every word has to exist."""
     for page in content.exams:
@@ -258,13 +269,29 @@ def check_exam_texts(content: Content) -> None:
                 for prompt in practice.prompts
             }
             for name, texts in groups.items():
-                unknown = {
-                    word
-                    for text in texts
-                    for _, _, (word, _, tag, _, _) in dictionary.analyse(text)
-                    if tag == "ign"
-                }
-                report(not unknown, practice.part, name, *sorted(unknown))
+                check_text(f"{practice.part} {name}", texts)
+        for part in page.test.parts if page.test else []:
+            for task in part.tasks:
+                texts = [line.text for line in task.lines]
+                for item in task.questions:
+                    texts += [item.text, *item.options, item.answer, *item.also]
+                check_text(f"test {part.part} {task.id}", texts)
+
+
+def check_comparisons(content: Content) -> None:
+    """Every form is in its case, and it is a form of the word that is compared."""
+    for item in content.comparisons:
+        for word in item.words:
+            check_text(f"compare {word.word}", [re.sub(r"[\[\]]", "", x.text) for x in word.forms])
+            for cue, form in zip(item.cues, word.forms, strict=True):
+                shown = re.search(r"(\w*)\[(\w*)\]", form.text)
+                found = cases_of("".join(shown.groups()) if shown else "", "sg")
+                # The dictionary tells homonyms apart: "brat:Sm1".
+                cases = set().union(
+                    *(found[lemma] for lemma in found if lemma.split(":")[0] == word.word)
+                )
+                case = CASE_TAGS[cue.topic]
+                report(case in cases, "compare", word.word, form.text, case, sorted(cases))
 
 
 def main() -> int:
@@ -286,6 +313,7 @@ def main() -> int:
     for page in content.words:
         check_words(page)
     check_exam_texts(content)
+    check_comparisons(content)
     return 1 if problems else 0
 
 

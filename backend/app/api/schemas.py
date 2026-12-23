@@ -1,23 +1,27 @@
 """What the API receives and returns."""
 
 from collections.abc import Mapping
-from datetime import date
-from typing import Literal, Self
+from datetime import date, datetime
+from typing import Annotated, Literal, Self
 
 from pydantic import BaseModel, Field
 
 from app.content import (
     BaseLanguage,
+    Comparison,
     EndingRow,
     ExamPage,
     ExamPart,
     ExamPractice,
+    ExamQuestion,
+    ExamTask,
     RuleExample,
     RulePage,
     RulePoint,
     WordPage,
 )
 from app.domain.answers import Verdict
+from app.services.mock_exam import PartState, TestProgress
 from app.services.practice import PageKind, State
 
 
@@ -101,7 +105,59 @@ class SectionOut(BaseModel):
     code: str
     title: str
     about: str
+    has_comparison: bool
     topics: list[TopicOut]
+
+
+class ComparedTopicOut(BaseModel):
+    code: str
+    cue: str
+
+
+class ComparedFormOut(BaseModel):
+    text: str
+    translation: str
+    note: str | None
+
+
+class ComparedWordOut(BaseModel):
+    word: str
+    translation: str
+    # In the order of the topics.
+    forms: list[ComparedFormOut]
+
+
+class ComparisonOut(BaseModel):
+    title: str
+    about: str
+    topics: list[ComparedTopicOut]
+    words: list[ComparedWordOut]
+
+    @classmethod
+    def of(cls, item: Comparison, language: BaseLanguage) -> Self:
+        return cls(
+            title=item.title.in_language(language),
+            about=item.about.in_language(language),
+            topics=[
+                ComparedTopicOut(code=cue.topic, cue=cue.text.in_language(language))
+                for cue in item.cues
+            ],
+            words=[
+                ComparedWordOut(
+                    word=word.word,
+                    translation=word.translation.in_language(language),
+                    forms=[
+                        ComparedFormOut(
+                            text=form.text,
+                            translation=form.translation.in_language(language),
+                            note=form.note.in_language(language) if form.note else None,
+                        )
+                        for form in word.forms
+                    ],
+                )
+                for word in item.words
+            ],
+        )
 
 
 class NextTopicOut(BaseModel):
@@ -117,6 +173,7 @@ class ExamOut(BaseModel):
     start: str
     # Codes of the parts that can be practised. Each has a screen.
     practice: list[str]
+    has_test: bool
 
 
 class HomeOut(BaseModel):
@@ -330,6 +387,7 @@ class ExamQuestionOut(BaseModel):
 
     id: str
     text: str
+    # Empty: the answer is typed.
     options: list[str]
 
 
@@ -338,6 +396,17 @@ class ExamTaskOut(BaseModel):
     title: str
     lines: list[ExamLineOut]
     questions: list[ExamQuestionOut]
+
+    @classmethod
+    def of(cls, task: ExamTask, language: BaseLanguage) -> Self:
+        return cls(
+            id=task.id,
+            title=task.title.in_language(language),
+            lines=[ExamLineOut(speaker=x.speaker, text=x.text) for x in task.lines],
+            questions=[
+                ExamQuestionOut(id=x.id, text=x.text, options=x.options) for x in task.questions
+            ],
+        )
 
 
 class ExamPhraseOut(BaseModel):
@@ -386,18 +455,7 @@ class ExamPracticeOut(BaseModel):
             name=part.name,
             title=part.title.in_language(language),
             how=[text.in_language(language) for text in practice.how],
-            tasks=[
-                ExamTaskOut(
-                    id=task.id,
-                    title=task.title.in_language(language),
-                    lines=[ExamLineOut(speaker=x.speaker, text=x.text) for x in task.lines],
-                    questions=[
-                        ExamQuestionOut(id=x.id, text=x.text, options=x.options)
-                        for x in task.questions
-                    ],
-                )
-                for task in practice.tasks
-            ],
+            tasks=[ExamTaskOut.of(task, language) for task in practice.tasks],
             prompts=[
                 ExamPromptOut(
                     id=prompt.id,
@@ -429,6 +487,103 @@ class ExamAnswerOut(BaseModel):
     is_right: bool
     answer: str
     why: str
+
+    @classmethod
+    def of(cls, key: str, question: ExamQuestion, answer: str, language: BaseLanguage) -> Self:
+        return cls(
+            id=key,
+            is_right=question.is_right(answer),
+            answer=question.answer,
+            why=question.why.in_language(language),
+        )
+
+
+class TestAnswersIn(BaseModel):
+    # The task and the question, "notices/a", and the answer. A question may be left out.
+    answers: dict[str, Annotated[str, Field(max_length=200)]]
+    # The user has finished this part before the time was over.
+    is_finished: bool
+
+
+class TestPartOut(BaseModel):
+    code: str
+    title: str
+    minutes: int
+    questions: int
+    state: PartState
+    # Counted here: the clock of the device can be wrong.
+    seconds_left: int | None
+    # Tasks are sent only when their time has started.
+    tasks: list[ExamTaskOut]
+    answers: dict[str, str]
+    # Only after the whole test: until then nothing tells how it goes.
+    right: int | None
+    results: list[ExamAnswerOut]
+
+
+class TestTryOut(BaseModel):
+    started_at: datetime
+    # Right answers by the code of a part.
+    right: dict[str, int]
+
+
+class ExamTestOut(BaseModel):
+    title: str
+    pass_percent: int
+    is_started: bool
+    is_finished: bool
+    parts: list[TestPartOut]
+    earlier: list[TestTryOut]
+
+    @classmethod
+    def of(
+        cls,
+        title: str,
+        latest: TestProgress,
+        earlier: list[TestProgress],
+        now: datetime,
+        language: BaseLanguage,
+    ) -> Self:
+        titles = {part.code: part.title.in_language(language) for part in latest.page.parts}
+        done = latest.is_finished
+        return cls(
+            title=title,
+            pass_percent=latest.page.pass_percent,
+            is_started=latest.started_at is not None,
+            is_finished=done,
+            parts=[
+                TestPartOut(
+                    code=item.part.part,
+                    title=titles[item.part.part],
+                    minutes=item.part.minutes,
+                    questions=len(item.part.questions),
+                    state=item.state,
+                    seconds_left=max(0, round((item.ends_at - now).total_seconds()))
+                    if item.ends_at
+                    else None,
+                    tasks=[ExamTaskOut.of(task, language) for task in item.part.tasks]
+                    if done or item.state is PartState.RUNNING
+                    else [],
+                    answers=item.answers,
+                    right=item.right if done else None,
+                    results=[
+                        ExamAnswerOut.of(key, question, item.answers.get(key, ""), language)
+                        for key, question in item.part.questions.items()
+                    ]
+                    if done
+                    else [],
+                )
+                for item in latest.parts
+            ],
+            earlier=[
+                TestTryOut(
+                    started_at=item.started_at,
+                    right={part.part.part: part.right for part in item.parts},
+                )
+                for item in earlier
+                if item.started_at
+            ],
+        )
 
 
 class ExamPageOut(BaseModel):
