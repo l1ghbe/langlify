@@ -375,6 +375,39 @@ h1.sentence-task {
   opacity: 0.6;
 }
 
+.fix {
+  font-size: 30px;
+  line-height: 48px;
+  font-weight: 700;
+}
+
+.fix-word {
+  min-height: 44px;
+  padding: 0 2px;
+  border: 0;
+  border-bottom: 3px dotted var(--pink);
+  background: none;
+  line-height: 38px;
+  transition: color var(--time-control);
+}
+
+.fix-word:hover {
+  color: var(--pink);
+}
+
+.fix-word[aria-pressed="true"] {
+  border-bottom-color: transparent;
+  color: var(--mint);
+  text-decoration: line-through;
+}
+
+.fix-new {
+  margin-left: 8px;
+  padding: 0 8px 3px;
+  background: white;
+  color: var(--green);
+}
+
 .built,
 .tiles {
   display: flex;
