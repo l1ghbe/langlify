@@ -92,11 +92,7 @@ export function Practice({ skillCode, back, following }: Props) {
     return (
       <>
         <Notice title={t("doneTitle")} text={waiting ? plural("waiting", waiting) : t("doneClean")}>
-          {following ? (
-            <TopicButton {...following} action={t("nextTopic")} />
-          ) : (
-            toHome("primary")
-          )}
+          {following && <TopicButton {...following} action={t("nextTopic")} />}
           <button
             type="button"
             className="secondary"
@@ -109,6 +105,8 @@ export function Practice({ skillCode, back, following }: Props) {
           <button type="button" className="secondary" onClick={() => setOpenRule(skillCode)}>
             {t(exercises[0]?.page ?? "rule")}
           </button>
+          {/* Whatever comes next, there is always a way out. */}
+          {toHome(following ? "secondary" : "primary")}
         </Notice>
         {ruleDialog}
       </>
