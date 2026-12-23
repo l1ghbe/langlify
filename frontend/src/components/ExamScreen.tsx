@@ -50,28 +50,32 @@ function ExamDate({ sessions, chosen, onChoose }: DateProps) {
     onChoose(date);
   };
   return (
-    <section className="exam-date">
-      <h2>{t("examWhen")}</h2>
-      <p>{t(ahead.length ? "examWhenAbout" : "examNoDates")}</p>
-      <ul className="exam-sessions">
-        {ahead.map((item) => (
-          <li key={item.first}>
-            <button
-              type="button"
-              className="exam-session"
-              aria-pressed={item.first === chosen}
-              onClick={() => choose(item.first)}
-            >
-              {formatDates(language, item.first, item.last)}
-            </button>
-          </li>
-        ))}
-      </ul>
-      {session && (
-        <button type="button" className="quiet" onClick={() => choose(null)}>
-          {t("examUndecided")}
-        </button>
-      )}
+    <section className="exam-date exam-split">
+      <div>
+        <h2>{t("examWhen")}</h2>
+        <p>{t(ahead.length ? "examWhenAbout" : "examNoDates")}</p>
+      </div>
+      <div>
+        <ul className="exam-sessions">
+          {ahead.map((item) => (
+            <li key={item.first}>
+              <button
+                type="button"
+                className="exam-session"
+                aria-pressed={item.first === chosen}
+                onClick={() => choose(item.first)}
+              >
+                {formatDates(language, item.first, item.last)}
+              </button>
+            </li>
+          ))}
+        </ul>
+        {session && (
+          <button type="button" className="quiet" onClick={() => choose(null)}>
+            {t("examUndecided")}
+          </button>
+        )}
+      </div>
     </section>
   );
 }
@@ -184,46 +188,52 @@ export function ExamScreen({ exam, home, me, onGoal }: Props) {
         onChoose={(date) => onGoal({ exam: exam.code, exam_date: date })}
       />
 
-      <section>
-        <h2>{t("examParts")}</h2>
-        <p>
-          {t("examRules", {
-            written: page.written_minutes,
-            oral: page.oral_minutes,
-            percent: page.pass_percent,
-          })}
-        </p>
-        {page.notice && <p className="exam-notice">{page.notice}</p>}
-        <ol className="exam-parts">
-          {page.parts.map((part) => (
-            <li key={part.code}>
-              <h3>{part.title}</h3>
-              <p className="exam-part-name" lang={targetLanguage}>
-                {part.name}
-              </p>
-              <p className="exam-part-size">
-                {t("examPartSize", { minutes: part.minutes, points: part.points })}
-              </p>
-              <p className="exam-part-about">{part.about}</p>
-              {part.has_practice && (
-                <Link className="exam-practise" href={`${codePath(exam.code)}/${part.code}`}>
-                  {t("examPractise")}
-                </Link>
-              )}
-            </li>
-          ))}
-        </ol>
-        <p className="exam-checked">
-          {t("examPoints")}
-          <br />
-          {t("examChecked")} {formatDates(language, page.checked_on)}
-        </p>
+      <section className="exam-split">
+        <div>
+          <h2>{t("examParts")}</h2>
+          <p>
+            {t("examRules", {
+              written: page.written_minutes,
+              oral: page.oral_minutes,
+              percent: page.pass_percent,
+            })}
+          </p>
+          {page.notice && <p className="exam-notice">{page.notice}</p>}
+        </div>
+        <div>
+          <ol className="exam-parts">
+            {page.parts.map((part) => (
+              <li key={part.code}>
+                <h3>{part.title}</h3>
+                <p className="exam-part-name" lang={targetLanguage}>
+                  {part.name}
+                </p>
+                <p className="exam-part-size">
+                  {t("examPartSize", { minutes: part.minutes, points: part.points })}
+                </p>
+                <p className="exam-part-about">{part.about}</p>
+                {part.has_practice && (
+                  <Link className="exam-practise" href={`${codePath(exam.code)}/${part.code}`}>
+                    {t("examPractise")}
+                  </Link>
+                )}
+              </li>
+            ))}
+          </ol>
+          <p className="exam-checked">
+            {t("examPoints")}
+            <br />
+            {t("examChecked")} {formatDates(language, page.checked_on)}
+          </p>
+        </div>
       </section>
 
       {exam.has_test && (
-        <section>
-          <h2>{t("test")}</h2>
-          <p>{t("testAbout")}</p>
+        <section className="exam-split">
+          <div>
+            <h2>{t("test")}</h2>
+            <p>{t("testAbout")}</p>
+          </div>
           <div className="exam-player">
             <Link className="primary" href={testPath(exam)}>
               {t("testOpen")}
@@ -235,17 +245,19 @@ export function ExamScreen({ exam, home, me, onGoal }: Props) {
       <section>
         <h2>{t("examKnow")}</h2>
         <p>{t("examKnowAbout")}</p>
-        {home.sections.filter((section) => section.has_sheet).map((section) => (
-          <Link key={section.code} className="secondary exam-sheet" href={sheetPath(section)}>
-            {t("sheet")}: {section.title}
-          </Link>
-        ))}
+        {home.sections
+          .filter((section) => section.has_sheet)
+          .map((section) => (
+            <Link key={section.code} className="secondary exam-sheet" href={sheetPath(section)}>
+              {t("sheet")}: {section.title}
+            </Link>
+          ))}
         {page.groups.map((group) => (
           <Group key={group.title} group={group} topics={topics} levels={levels} />
         ))}
       </section>
 
-      <section>
+      <section className="exam-split">
         <h2>{t("examLinks")}</h2>
         <ul className="exam-links">
           {page.links.map((link) => (

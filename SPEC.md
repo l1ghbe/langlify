@@ -459,11 +459,12 @@ Under the header there is one row of tabs, the same on every main screen:
 
 **Today**, at the top of the home screen: how many mistakes are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
-roadmap.
+roadmap. **The next step is the title** ("Who is it? What is it?"), with one example: the largest words on
+the screen say what to do. The week appears after the first answers.
 
 **A section** shows its topics as large rows on a phone and as a grid on a desktop. Each topic has its
 name, the plain question it answers, one example with the changing part on a block, its levels, and
-its state in words: new, "4 of 10", or the number of mistakes to repeat. Colour is never the only sign.
+its state in words: "4 of 10" or the number of mistakes to repeat. Colour is never the only sign.
 
 **A topic** shows its parts by level. If there is only one, it opens at once, without an extra step.
 

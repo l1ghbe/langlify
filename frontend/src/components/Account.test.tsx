@@ -119,7 +119,7 @@ test("an old access token is replaced once for all requests", async () => {
     return [204];
   };
   open();
-  expect(await screen.findByRole("heading", { name: "Сегодня" })).toBeTruthy();
+  expect(await screen.findByRole("heading", { name: "На сегодня всё" })).toBeTruthy();
   expect(calls().filter((call) => call === "POST /auth/refresh")).toHaveLength(1);
 });
 
