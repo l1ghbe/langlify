@@ -272,6 +272,31 @@ export interface Section {
   topics: Topic[];
 }
 
+/** The parts that match are in brackets in both: "r[ę]ka", "р[у]ка". */
+export interface KeyPair {
+  word: string;
+  meaning: string;
+}
+
+export interface FoundKey {
+  sign: string;
+  title: string;
+  answer: string;
+  rule: string;
+  limit: string;
+  opens: KeyPair[];
+}
+
+/** A pattern that opens many words at once. */
+export interface LanguageKey {
+  code: string;
+  pairs: KeyPair[];
+  word: string;
+  options: string[];
+  /** null: not guessed yet. */
+  found: FoundKey | null;
+}
+
 export interface HomeData {
   language: string;
   letters: string;
@@ -282,6 +307,8 @@ export interface HomeData {
   exams: Exam[];
   sections: Section[];
   stories: StoryCard[];
+  /** total 0: this pair of languages has no keys yet. */
+  keys: { found: number; total: number };
 }
 
 export interface Skill {
@@ -457,6 +484,9 @@ export const api = {
     request<ExamDraft>(`/exams/${code}/parts/${part}/prompts/${prompt}/draft`, "PUT", draft),
   checkExamTask: (code: string, part: string, task: string, answers: Record<string, string>) =>
     request<ExamAnswer[]>(`/exams/${code}/parts/${part}/tasks/${task}/check`, "POST", { answers }),
+  keys: () => request<LanguageKey[]>("/keys"),
+  guessKey: (code: string, answer: string) =>
+    request<{ is_right: boolean; found: FoundKey }>(`/keys/${code}/guess`, "POST", { answer }),
   story: (code: string) => request<Story>(`/stories/${code}`),
   answerStory: (code: string, step: number, answer: string) =>
     request<StoryResult>(`/stories/${code}/steps/${step}/answer`, "POST", { answer }),

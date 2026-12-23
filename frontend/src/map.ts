@@ -29,6 +29,7 @@ export type Screen =
   | { kind: "section"; section: Section }
   | { kind: "comparison"; section: Section }
   | { kind: "sheet"; section: Section }
+  | { kind: "keys" }
   | { kind: "stories" }
   | { kind: "story"; story: StoryCard }
   | { kind: "exam"; exam: Exam }
@@ -47,6 +48,8 @@ export const sheetPath = (section: { code: string }) => `${codePath(section.code
 
 export const storiesPath = (home: HomeData) => codePath(`${home.language}.stories`);
 
+export const keysPath = (home: HomeData) => codePath(`${home.language}.keys`);
+
 /** Which screen an address means. The addresses come from the content of the language. */
 export function findScreen(home: HomeData, path: string): Screen {
   if (path === HOME) return { kind: "home" };
@@ -55,6 +58,7 @@ export function findScreen(home: HomeData, path: string): Screen {
   if (path === SETTINGS) return { kind: "settings" };
   const section = home.sections.find((item) => codePath(item.code) === path);
   if (section) return { kind: "section", section };
+  if (home.keys.total > 0 && path === keysPath(home)) return { kind: "keys" };
   if (home.stories.length > 0 && path === storiesPath(home)) return { kind: "stories" };
   const story = home.stories.find((item) => codePath(item.code) === path);
   if (story) return { kind: "story", story };

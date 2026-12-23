@@ -462,6 +462,243 @@ main {
   line-height: 24px;
 }
 
+/* Keys to a language: three pairs, a guess, the rule. */
+.keys-link {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2px 20px;
+  margin-top: 36px;
+  padding: 16px 20px 20px;
+  border: 3px solid var(--pink);
+  transition:
+    background-color var(--time-control),
+    color var(--time-control);
+}
+.keys-link-name {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 40px;
+  line-height: 1;
+  color: var(--pink);
+}
+.keys-link-about {
+  grid-row: 2;
+  font-size: 18px;
+  line-height: 25px;
+}
+.keys-link-count {
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: 52px;
+  line-height: 1;
+  color: var(--pink);
+}
+.keys {
+  max-width: 1100px;
+}
+.key-shelf {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  max-width: 620px;
+  margin-top: 24px;
+}
+.key-shelf button {
+  min-height: 60px;
+  padding: 0 2px 5px;
+  border: 3px solid rgb(255 176 208 / 0.45);
+  background: transparent;
+  color: var(--pink);
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(24px, 7vw, 32px);
+  white-space: nowrap;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control),
+    border-color var(--time-control);
+}
+.key-shelf button[data-found="true"] {
+  background: rgb(255 176 208 / 0.2);
+  border-color: transparent;
+}
+.key-shelf button[aria-pressed="true"] {
+  border-color: var(--pink);
+  background: var(--pink);
+  color: var(--green);
+}
+.key-pairs {
+  display: grid;
+  gap: 6px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(44px, 12vw, 76px);
+  line-height: 1.12;
+  color: var(--pink);
+}
+.key-pairs li {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.3em;
+  animation: rise var(--time-ending) var(--ease) backwards;
+}
+/* One after another, so that there is time to notice. */
+.key-pairs li:nth-child(2) {
+  animation-delay: 450ms;
+}
+.key-pairs li:nth-child(3) {
+  animation-delay: 900ms;
+}
+.key-meaning {
+  color: white;
+}
+.key-meaning .mark {
+  background: white;
+}
+.key-guess {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 3px solid var(--pink);
+  animation: rise var(--time-ending) var(--ease) 1350ms backwards;
+}
+.key-guess > p:first-child {
+  font-size: 22px;
+}
+.key-word {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(76px, 21vw, 150px);
+  line-height: 1.1;
+  color: var(--pink);
+}
+.key-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+.key-options button {
+  min-height: 64px;
+  padding: 0 4px 4px;
+  border: 3px solid var(--pink);
+  background: transparent;
+  color: var(--pink);
+  font-weight: 800;
+  font-size: clamp(19px, 5vw, 24px);
+  transition:
+    background-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+.key-options button[aria-pressed="true"] {
+  background: rgb(255 176 208 / 0.3);
+}
+.key-options button[data-right="true"] {
+  border-color: white;
+  background: white;
+  color: var(--green);
+}
+.key-options button:active:not(:disabled) {
+  transform: scale(0.96);
+}
+.key-rule {
+  margin-top: 28px;
+  scroll-margin-bottom: 24px;
+  font-size: 20px;
+  line-height: 29px;
+  outline: none;
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+.key-verdict {
+  font-weight: 800;
+}
+.key-rule h2 {
+  margin: 4px 0 8px;
+  font-size: 30px;
+  line-height: 36px;
+  color: var(--pink);
+}
+.key-limit {
+  margin-top: 8px;
+  color: var(--mint);
+}
+.key-rule h3 {
+  margin: 24px 0 8px;
+  font-size: 20px;
+}
+.key-opens {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 8px 24px;
+  margin: 0 0 28px;
+  padding: 0;
+  list-style: none;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+}
+.key-opens li {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.35em;
+  color: var(--pink);
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+.key-opens li:nth-child(2) {
+  animation-delay: 80ms;
+}
+.key-opens li:nth-child(3) {
+  animation-delay: 160ms;
+}
+.key-opens li:nth-child(n + 4) {
+  animation-delay: 240ms;
+}
+@media (hover: hover) {
+  .keys-link:hover {
+    background: var(--pink);
+    color: var(--green);
+  }
+  .keys-link:hover > * {
+    color: inherit;
+  }
+  .key-shelf button:not([aria-pressed="true"]):hover,
+  .key-options button:hover:not(:disabled) {
+    border-color: var(--pink);
+    background: rgb(255 176 208 / 0.14);
+  }
+}
+
+/* The pairs and the question are seen together. */
+@media (min-width: 900px) {
+  .key-game {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    column-gap: clamp(40px, 6vw, 88px);
+  }
+  .key-pairs {
+    align-content: start;
+  }
+  .key-guess {
+    margin-top: 32px;
+    padding: 0 0 0 clamp(32px, 4vw, 56px);
+    border-top: 0;
+    border-left: 3px solid var(--pink);
+  }
+  .key-word {
+    font-size: clamp(76px, 11vw, 128px);
+  }
+  .key-rule {
+    grid-column: 1 / -1;
+    max-width: 760px;
+  }
+}
+
 /* Whole sentences: words to put together, a mistake to find, a translation to write. */
 .sentence-task {
   font-family: var(--display);

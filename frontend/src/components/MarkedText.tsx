@@ -40,8 +40,9 @@ function ReelMark({ text, reel }: { text: string; reel: string[] }) {
 const wordsOf = (text: string) => text.match(/(?:[^\s[]|\[[^\]]*\])+|\s+/g) ?? [];
 
 /** A text with the part that changes on a solid block: "Piję kaw[ę]." An empty mark means that nothing is added. */
-export function MarkedText({ text, reel }: { text: string; reel?: string[] }) {
-  const language = useTargetLanguage();
+export function MarkedText({ text, reel, lang }: { text: string; reel?: string[]; lang?: string }) {
+  const learned = useTargetLanguage();
+  const language = lang ?? learned;
   return (
     <span lang={language}>
       {wordsOf(text).map((word, place) => {

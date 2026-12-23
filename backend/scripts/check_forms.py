@@ -363,6 +363,18 @@ def check_sentences(file: SkillFile) -> None:
         report(case not in cases[0] and case in cases[1], exercise.id, shown, "->", right, case)
 
 
+def check_keys(content: Content) -> None:
+    """The words of the keys are shown as in a dictionary, so each one must be an entry there.
+    "Owoce" is known in the plural."""
+    for file in content.keys:
+        for key in file.keys:
+            for text in [key.guess.word, *(pair.word for pair in key.pairs + key.opens)]:
+                word = text.replace("[", "").replace("]", "")
+                entries = {item[2][1].split(":")[0] for item in dictionary.analyse(word)}
+                is_plural = any("nom" in cases for cases in cases_of(word, "pl").values())
+                report(word in entries or is_plural, key.code, word)
+
+
 def main() -> int:
     content = read_content(get_settings().content_dir)
     for course in content.courses:
@@ -390,6 +402,7 @@ def main() -> int:
     check_comparisons(content)
     check_sheets(content)
     check_stories(content)
+    check_keys(content)
     return 1 if problems else 0
 
 

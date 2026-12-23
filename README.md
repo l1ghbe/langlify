@@ -22,6 +22,7 @@ Choose an ending and it flies into the word. Then you see why it is right.
 | | |
 | --- | --- |
 | **Roadmap** | Levels A0, A1, A2 and B1. Say where you are and see what to learn next. Nothing is locked. |
+| **Language keys** | Three pairs, a guess, and a pattern that opens dozens of words: `ręka – рука`, `stacja – station`. |
 | **Cases** | All seven Polish cases: when you need each one, the endings, and where it is easy to slip. |
 | **One word, seven cases** | Press a case and watch only the ending change. |
 | **Verbs** | Present, past and future, aspect, requests and “I would like”. |
