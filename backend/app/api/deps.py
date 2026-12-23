@@ -13,7 +13,9 @@ from app.db.models import User
 from app.db.session import get_session
 
 SettingsDep = Annotated[Settings, Depends(get_settings)]
-SessionDep = Annotated[Session, Depends(get_session)]
+# "function": the data is saved before the answer is sent. By default it would be saved after that,
+# and the next request could come too early to see it.
+SessionDep = Annotated[Session, Depends(get_session, scope="function")]
 
 
 def get_now(settings: SettingsDep) -> datetime:
