@@ -9,6 +9,7 @@ const anna: Me = {
   product_name: "Langlify",
   base_language: "ru",
   ui_language: "ru",
+  target_language: "pl",
   level: "A1",
   exam: null,
   exam_date: null,
@@ -41,6 +42,7 @@ beforeEach(() => {
   server = {
     "GET /app": [200, { product_name: "Langlify" }],
     "GET /home": [200, home],
+    "GET /languages": [200, []],
   };
   vi.spyOn(window, "fetch").mockImplementation(async (url, init) => {
     const call = `${init?.method ?? "GET"} ${String(url).replace("/api", "")}`;

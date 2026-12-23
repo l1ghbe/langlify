@@ -13,11 +13,14 @@ test("from the first question to a mistake", async ({ page }) => {
   await page.getByLabel("Пароль", { exact: true }).fill(ANNA.password);
   await page.getByRole("button", { name: "Создать аккаунт" }).click();
 
+  await page.getByRole("button", { name: /Польский/ }).click();
   await expect(page.getByRole("heading", { name: "С чего начнём?" })).toBeVisible();
   await page.getByRole("button", { name: "Знаю несколько слов" }).click();
   await expect(page.getByText("Сначала короткое объяснение, потом фразы.")).toBeVisible();
 
-  await page.getByRole("link", { name: "Падежи", exact: true }).click();
+  // The bar of a phone.
+  await page.getByRole("link", { name: "Темы", exact: true }).click();
+  await page.getByRole("link", { name: /^Падежи/ }).click();
   await page.getByRole("link", { name: /^biernik/ }).click();
   // The first visit starts with the rule.
   await page.getByRole("link", { name: "К фразам" }).click();

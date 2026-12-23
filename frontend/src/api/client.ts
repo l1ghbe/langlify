@@ -1,9 +1,20 @@
 import type { Language } from "../i18n";
 
+/** A language that can be learned. */
+export interface LearnedLanguage {
+  code: string;
+  /** In the language itself: "polski". */
+  name: string;
+  title: Record<Language, string>;
+  hello: string;
+  about: Record<Language, string>;
+}
 export interface Me {
   product_name: string;
   base_language: Language;
   ui_language: Language;
+  /** null: the user has not chosen what to learn. */
+  target_language: string | null;
   /** null: the user has not chosen where to start. */
   level: string | null;
   /** The exam the user prepares for. */
@@ -516,6 +527,9 @@ async function request<Result>(
 export const api = {
   /** The name of the app: the only thing to know before signing in. */
   app: () => request<{ product_name: string }>("/app"),
+  languages: () => request<LearnedLanguage[]>("/languages"),
+  /** Everything else follows the language, so it goes alone. */
+  learn: (code: string) => request<Me>("/me", "PATCH", { target_language: code }),
   /** null: nobody has signed in. */
   me: () =>
     request<Me>("/me").catch((error: unknown) => {

@@ -392,6 +392,101 @@ main {
   }
 }
 
+/* What to learn: a language says hello in its own words. */
+.learn-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.learn-card {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  padding: 16px 20px 22px;
+  border: 3px solid var(--pink);
+  background: none;
+  color: white;
+  text-align: left;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.learn-title {
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 700;
+}
+
+.learn-hello {
+  font-family: var(--display);
+  font-size: clamp(76px, 20vw, 128px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+  transition:
+    transform var(--time-content) var(--bounce),
+    color var(--time-control);
+  transform-origin: left bottom;
+}
+
+.learn-now {
+  justify-self: start;
+  padding: 1px 9px 3px;
+  background: var(--pink);
+  color: var(--green);
+  font-weight: 700;
+}
+
+.learn-card:active {
+  transform: scale(0.98);
+}
+
+@media (hover: hover) {
+  .learn-card:hover {
+    background: var(--pink);
+    color: var(--green);
+  }
+
+  .learn-card:hover .learn-hello {
+    color: var(--green);
+    transform: scale(1.06);
+  }
+
+  .learn-card:hover .learn-now {
+    background: var(--green);
+    color: white;
+  }
+}
+
+.auth-languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 12px;
+}
+
+.auth-languages span {
+  padding: 1px 10px 4px;
+  background: var(--pink);
+  color: var(--green);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.option-learn {
+  gap: 6px;
+}
+
 /* A phone: four links under the thumb instead of three rows of tabs. */
 .tabs.bar {
   position: fixed;

@@ -13,7 +13,18 @@ from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.orm import Session
 
 from app.config import get_settings
-from app.db.models import Exam, Exercise, LanguageKey, Level, Rule, Section, Skill, Story, Topic
+from app.db.models import (
+    Exam,
+    Exercise,
+    LanguageKey,
+    LearnedLanguage,
+    Level,
+    Rule,
+    Section,
+    Skill,
+    Story,
+    Topic,
+)
 from app.db.session import get_engine
 from app.domain.answers import Verdict, check_answer, check_sentence, words_of
 
@@ -908,6 +919,15 @@ class Course(StrictModel):
     """The map of one language: the same parts of topics, by level and by section."""
 
     language: str
+    # The place in the list of languages to learn.
+    position: int
+    # In the language itself: "polski".
+    name: str
+    title: LocalizedText
+    # The first word of the language that a new user sees.
+    hello: str
+    # What is ready, honestly.
+    about: LocalizedText
     # What a usual keyboard does not have. Shown under a field where an answer is typed.
     letters: str = ""
     levels: list[CourseLevel] = Field(min_length=1)
@@ -1047,6 +1067,7 @@ def load_content(session: Session, content: Content) -> None:
     session.execute(delete(Section))
     session.execute(delete(Level))
     session.execute(delete(Exam))
+    session.execute(delete(LearnedLanguage))
     session.execute(delete(Story))
     session.execute(delete(LanguageKey))
     exam_pages = {page.exam: page for page in content.exams}
@@ -1101,6 +1122,16 @@ def _load_course(
     level_pages: dict[str, LevelPage],
     comparisons: dict[str, Comparison],
 ) -> None:
+    session.add(
+        LearnedLanguage(
+            code=course.language,
+            position=course.position,
+            name=course.name,
+            title=course.title.model_dump(),
+            hello=course.hello,
+            about=course.about.model_dump(),
+        )
+    )
     session.add_all(
         Level(
             language=course.language,

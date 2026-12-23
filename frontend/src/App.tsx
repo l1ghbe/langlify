@@ -17,6 +17,7 @@ import { ExamPractice } from "./components/ExamPractice";
 import { ExamScreen } from "./components/ExamScreen";
 import { ExamTest } from "./components/ExamTest";
 import { Home } from "./components/Home";
+import { LanguageChoice, useLanguages } from "./components/LanguageChoice";
 import { KeysScreen } from "./components/KeysScreen";
 import { LevelScreen } from "./components/LevelScreen";
 import { LevelTest } from "./components/LevelTest";
@@ -60,9 +61,10 @@ interface ContentProps {
   onGoal: (goal: ExamGoal) => void;
   onChange: (changes: MeChanges) => Promise<unknown>;
   onDeleted: () => void;
+  onLearn: (me: Me) => void;
 }
 
-function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: ContentProps) {
+function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted, onLearn }: ContentProps) {
   const { t } = useI18n();
   const isPhone = useIsPhone();
   switch (screen.kind) {
@@ -125,6 +127,8 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted }: Con
       return <ProfileScreen me={me} home={home} onStart={onStart} />;
     case "settings":
       return <SettingsScreen me={me} onChange={onChange} onDeleted={onDeleted} />;
+    case "learn":
+      return <LanguageChoice current={me.target_language} onChosen={onLearn} />;
     case "unknown":
       return (
         <Notice title={t("notFoundTitle")} text={t("notFound")}>
@@ -175,8 +179,15 @@ function useDirection(index: number) {
   return last.direction;
 }
 
+interface SignedInProps {
+  me: Me;
+  onSignedOut: () => void;
+  /** Another language: other sections, levels and mistakes. */
+  onLearn: (me: Me) => void;
+}
+
 /** Everything after signing in. */
-function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
+function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
   const queryClient = useQueryClient();
   const path = usePath();
   const change = useMutation({
@@ -198,16 +209,18 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
   });
   const { t } = useI18n();
   const home = useQuery({
-    queryKey: ["home", me.base_language, me.ui_language],
+    queryKey: ["home", me.target_language, me.base_language, me.ui_language],
+    enabled: me.target_language !== null,
     queryFn: api.home,
     placeholderData: keepPreviousData,
   });
 
   const isPhone = useIsPhone();
+  const learned = useLanguages().data?.find((item) => item.code === me.target_language);
   const productName = me.product_name;
   const screen: Screen = home.data ? findScreen(home.data, path) : { kind: "unknown" };
   const screenName =
-    screen.kind === "today" || screen.kind === "topics" || screen.kind === "profile" || screen.kind === "settings" || screen.kind === "keys"
+    screen.kind === "today" || screen.kind === "topics" || screen.kind === "profile" || screen.kind === "settings" || screen.kind === "learn" || screen.kind === "keys"
       ? t(screen.kind)
       : "section" in screen
         ? screen.section.title
@@ -262,7 +275,11 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
           <Link className="brand" href={HOME}>
             {productName}
           </Link>
-          <AccountMenu name={me.name} onSignOut={() => signOut.mutate()} />
+          <AccountMenu
+            name={me.name}
+            learned={learned?.title[me.ui_language]}
+            onSignOut={() => signOut.mutate()}
+          />
         </header>
         {signOut.isError && (
           <p className="form-error" role="alert">
@@ -270,9 +287,11 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
           </p>
         )}
         {hasTabs && <Tabs key={String(isPhone)} tabs={tabs} current={tab} isBar={isPhone} />}
-        {home.isPending && me.level !== null && mayHaveTabs(path) && <TabsSkeleton />}
+        {home.isLoading && me.level !== null && mayHaveTabs(path) && <TabsSkeleton />}
         <main ref={main} tabIndex={-1} data-from={direction}>
-          {home.isError ? (
+          {me.target_language === null ? (
+            <LanguageChoice current={null} onChosen={onLearn} />
+          ) : home.isError ? (
             <Notice
               text={t("loadFailed")}
               action={t("retry")}
@@ -287,6 +306,7 @@ function SignedIn({ me, onSignedOut }: { me: Me; onSignedOut: () => void }) {
               onGoal={(goal) => setGoal.mutate(goal)}
               onChange={change.mutateAsync}
               onDeleted={onSignedOut}
+              onLearn={onLearn}
             />
           ) : mayHaveTabs(path) ? (
             <HomeSkeleton />
@@ -346,7 +366,7 @@ export function App() {
   /** Nothing of one user may stay on the screen of the next one. */
   const setUser = useCallback(
     (user: Me | null) => {
-      queryClient.removeQueries({ predicate: (query) => query.queryKey[0] !== "me" });
+      queryClient.removeQueries({ predicate: (query) => !["me", "languages"].includes(String(query.queryKey[0])) });
       queryClient.setQueryData(["me"], user);
     },
     [queryClient],
@@ -362,8 +382,12 @@ export function App() {
     <I18nContext value={i18n}>
       {me.data ? (
         <SignedIn
-          key={me.data.email}
+          key={`${me.data.email}-${me.data.target_language}`}
           me={me.data}
+          onLearn={(updated) => {
+            navigate(HOME);
+            setUser(updated);
+          }}
           onSignedOut={() => {
             setGuess(language);
             navigate(HOME);

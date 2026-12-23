@@ -6,6 +6,8 @@ export const HOME = "/";
 export const TODAY = "/today";
 export const PROFILE = "/profile";
 export const SETTINGS = "/settings";
+/** What to learn. */
+export const LEARN = "/learn";
 /** pl.case.genitive is shown at /pl/case/genitive. */
 export const codePath = (code: string) => `/${code.split(".").map(encodeURIComponent).join("/")}`;
 

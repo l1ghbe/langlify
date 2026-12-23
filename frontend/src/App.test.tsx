@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { App } from "./App";
@@ -71,6 +71,7 @@ const me = {
   product_name: "Langlify",
   base_language: "ru" as const,
   ui_language: "ru" as const,
+  target_language: "pl" as string | null,
   level: "A1",
   exam: null as string | null,
   exam_date: null as string | null,
@@ -83,6 +84,10 @@ beforeEach(() => {
   window.history.replaceState(null, "", "/");
   window.scrollTo = vi.fn();
   vi.spyOn(api, "me").mockResolvedValue(me);
+  vi.spyOn(api, "languages").mockResolvedValue([
+    { code: "pl", name: "polski", title: { ru: "Польский", en: "Polish" }, hello: "Cześć!", about: { ru: "От букв", en: "From letters" } },
+    { code: "de", name: "Deutsch", title: { ru: "Немецкий", en: "German" }, hello: "Hallo!", about: { ru: "Начало", en: "The start" } },
+  ]);
   vi.spyOn(api, "home").mockResolvedValue(home);
   vi.spyOn(api, "activity").mockResolvedValue([
     { date: "2026-12-21", answers: 0, due: 0 },
@@ -331,6 +336,24 @@ test("the date is one of the official ones that are still ahead", async () => {
   await userEvent.click(screen.getByRole("button", { name: "Изменить дату" }));
   await userEvent.click(screen.getByRole("button", { name: "Пока не знаю" }));
   expect(setGoal.mock.calls[1]?.[0]).toEqual({ ...goal, exam_date: null });
+});
+
+test("a new user chooses a language, and another one can be chosen later", async () => {
+  vi.spyOn(api, "me").mockResolvedValue({ ...me, target_language: null, level: null });
+  const learn = vi.spyOn(api, "learn").mockResolvedValue({ ...me, level: null });
+  renderApp();
+  await userEvent.click(await screen.findByRole("button", { name: /Польский/ }));
+  expect(learn.mock.calls[0]?.[0]).toBe("pl");
+  expect(await screen.findByRole("heading", { name: "С чего начнём?" })).toBeTruthy();
+
+  await userEvent.click(screen.getByRole("button", { name: "Аккаунт: Аня" }));
+  await userEvent.click(screen.getByRole("link", { name: /Учу:.*Польский/ }));
+  expect(window.location.pathname).toBe("/learn");
+  learn.mockResolvedValue({ ...me, target_language: "de", level: null });
+  await userEvent.click(await screen.findByRole("button", { name: /Немецкий/ }));
+  await waitFor(() => expect(window.location.pathname).toBe("/"));
+  // The sections of the other language are asked for again.
+  expect(vi.mocked(api.home).mock.calls.length).toBeGreaterThan(1);
 });
 
 test("a stage opens in the place of another one, and the next step is marked", async () => {

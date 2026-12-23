@@ -59,7 +59,7 @@ def sign_up(
     # Progress made before accounts belongs to a user without an email. The first account takes it.
     user = session.scalar(select(User).where(User.email.is_(None)).limit(1).with_for_update())
     if user is None:
-        user = User(target_language="pl", ui_language=None, level=None, exam=None, exam_date=None)
+        user = User(target_language=None, ui_language=None, level=None, exam=None, exam_date=None)
     try:
         with session.begin_nested():
             user.display_name = name

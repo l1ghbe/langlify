@@ -28,6 +28,7 @@ from app.api.schemas import (
     KeyGuessOut,
     KeyOut,
     KeysProgressOut,
+    LanguageOut,
     LetterPageOut,
     LevelAnswersIn,
     LevelOut,
@@ -71,6 +72,7 @@ from app.services.exams import (
 )
 from app.services.home import PartProgress, is_level, read_comparison, read_days, read_home
 from app.services.keys import find_key, list_keys
+from app.services.languages import UnknownLanguageError, learn_language, list_languages
 from app.services.levels import finish_level_test, read_level
 from app.services.mock_exam import (
     WrongMomentError,
@@ -102,6 +104,11 @@ def read_me(user: UserDep, settings: SettingsDep) -> MeOut:
 def update_me(
     changes: MeUpdate, session: SessionDep, user: UserDep, settings: SettingsDep
 ) -> MeOut:
+    if changes.target_language is not None:
+        try:
+            learn_language(session, user, changes.target_language)
+        except UnknownLanguageError as error:
+            raise HTTPException(status_code=422, detail="Unknown language") from error
     if changes.level is not None and not is_level(session, user, changes.level):
         raise HTTPException(status_code=422, detail="Unknown level")
     sent = changes.model_fields_set
@@ -125,6 +132,17 @@ def update_me(
     return MeOut.of(user, settings.product_name)
 
 
+@router.get("/languages")
+def read_languages(session: SessionDep) -> list[LanguageOut]:
+    """What can be learned here. Open to everybody."""
+    return [
+        LanguageOut(
+            code=item.code, name=item.name, title=item.title, hello=item.hello, about=item.about
+        )
+        for item in list_languages(session)
+    ]
+
+
 @router.get("/activity")
 def read_activity(
     session: SessionDep,
@@ -141,6 +159,8 @@ def read_activity(
 def read_home_screen(
     session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
 ) -> HomeOut:
+    if user.target_language is None:
+        raise HTTPException(status_code=409, detail="no_language")
     home = read_home(session, user, now)
     keys = list_keys(session, user)
 

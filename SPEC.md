@@ -26,7 +26,7 @@ The MVP runs on a laptop, costs nothing and needs no external service.
 
 ### Not in the MVP
 
-Signing in with Google, AI features, voice recording, cloud deployment, payments, ads, a second language, native apps.
+Signing in with Google, AI features, voice recording, cloud deployment, payments, ads, native apps.
 Section 10 says how each of them can be added later.
 
 ## 2. What the user can do
@@ -419,7 +419,9 @@ The user sees a choice of target language only when there is more than one.
 
 | Table | Key fields | Purpose |
 | --- | --- | --- |
-| `users` | id, display_name, target_language, ui_language, base_language, level, exam, exam_date | One local user in the MVP. `level` is only the level opened in the roadmap, `exam` is the goal |
+| `users` | id, display_name, target_language, ui_language, base_language, level, exam, exam_date | `target_language` is what the user learns now, `level` is only the level opened in the roadmap, `exam` is the goal |
+| `paused_languages` | user_id, language, level, exam, exam_date | The level and the goal in a language left for another one. They come back with it |
+| `languages` | code, position, name, title, hello, about | What can be learned, loaded from `course.json` |
 | `sections` | language, code, position, title, comparison (JSONB) | A tab, for example `pl.cases` |
 | `topics` | code, section, position, name, title, example | What the user sees as one topic, for example `pl.case.accusative` |
 | `skills` | id, topic, position, language, level, code | A part of a topic at one level: one page and ten exercises |
@@ -459,6 +461,7 @@ An attempt and its review card are saved in one transaction.
 
 | Method and path | Purpose |
 | --- | --- |
+| `GET /api/languages` | What can be learned. Open before signing in |
 | `GET /api/home` | What is due today, the roadmap, all sections and topics with their progress |
 | `GET /api/exams/{code}` | The parts of the exam, its dates and the topics it requires. The progress of topics comes from `GET /api/home` |
 | `GET /api/exams/{code}/parts/{part}` | How to approach a part of the exam, and its texts with questions, without the answers |
@@ -510,6 +513,12 @@ Under the header there is one row of tabs, the same on every main screen:
 - Tabs come from `course.json`, so German shows its own.
 - Each tab has an address, for example `/pl/cases`. They are links: the back button, bookmarks and
   opening in a new browser tab work. During practice the tabs are hidden, so that nothing distracts.
+
+**What to learn** is the first question of a new user, before the level. Each language is a large card that
+says hello in its own words. Later the choice is in the account menu ("Learning: Polish") and in the
+settings, at `/learn`. The level, the goal, the roadmap, the mistakes and the stories belong to a language: another
+one starts from its own first question, and everything is in its place after coming back. The list comes
+from the content, so a new language needs no code. The sign-in screen names the languages too.
 
 **Today**, at the top of the home screen: how many mistakes are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the

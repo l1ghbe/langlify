@@ -22,12 +22,12 @@ class User(Base):
 
     id: Mapped[UUID] = mapped_column(primary_key=True, default=uuid4)
     display_name: Mapped[str]
-    # The language being learned.
-    target_language: Mapped[str]
+    # The language being learned. None: a new user has not chosen one yet.
+    target_language: Mapped[str | None]
     base_language: Mapped[str]
     # None: the buttons follow the language of explanations.
     ui_language: Mapped[str | None]
-    # Where the roadmap opens. None: the user has not been asked yet.
+    # Where the roadmap of this language opens. None: the user has not been asked yet.
     level: Mapped[str | None]
     # The exam the user prepares for. It is a goal, so it is kept apart from the level.
     exam: Mapped[str | None]
@@ -38,6 +38,35 @@ class User(Base):
     # None: signs in some other way, not with a password.
     password_hash: Mapped[str | None]
     created_at: Mapped[datetime] = mapped_column(server_default=func.now())
+
+
+class PausedLanguage(Base):
+    """The level and the goal in a language that the user has left for another one. They wait here
+    and move back to `users` with the language. Answers and mistakes need no such place: they
+    belong to exercises, and an exercise belongs to one language."""
+
+    __tablename__ = "paused_languages"
+
+    user_id: Mapped[UUID] = mapped_column(
+        ForeignKey("users.id", ondelete="CASCADE"), primary_key=True
+    )
+    language: Mapped[str] = mapped_column(primary_key=True)
+    level: Mapped[str | None]
+    exam: Mapped[str | None]
+    exam_date: Mapped[date | None]
+
+
+class LearnedLanguage(Base):
+    """A language that can be learned. Loaded from the content, like everything below."""
+
+    __tablename__ = "languages"
+
+    code: Mapped[str] = mapped_column(primary_key=True)
+    position: Mapped[int]
+    name: Mapped[str]
+    title: Mapped[dict[str, Any]]
+    hello: Mapped[str]
+    about: Mapped[dict[str, Any]]
 
 
 class RefreshToken(Base):

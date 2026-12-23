@@ -1,5 +1,5 @@
 import type { Exam, HomeData, Level, Part, Section, StoryCard, Topic } from "./api/client";
-import { HOME, PROFILE, SETTINGS, TODAY, codePath } from "./router";
+import { HOME, LEARN, PROFILE, SETTINGS, TODAY, codePath } from "./router";
 
 /** A topic with one part opens it at once, so both have the same address. */
 export const partPath = (topic: Topic, part: Part) =>
@@ -26,6 +26,7 @@ export type Screen =
   | { kind: "today" }
   | { kind: "profile" }
   | { kind: "settings" }
+  | { kind: "learn" }
   | { kind: "topics" }
   | { kind: "section"; section: Section }
   | { kind: "comparison"; section: Section }
@@ -67,6 +68,7 @@ export function findScreen(home: HomeData, path: string): Screen {
   if (path === TODAY) return { kind: "today" };
   if (path === PROFILE) return { kind: "profile" };
   if (path === SETTINGS) return { kind: "settings" };
+  if (path === LEARN) return { kind: "learn" };
   if (path === topicsPath(home)) return { kind: "topics" };
   const section = home.sections.find((item) => codePath(item.code) === path);
   if (section) return { kind: "section", section };

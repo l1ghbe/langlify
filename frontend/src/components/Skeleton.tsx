@@ -1,7 +1,7 @@
 import { useI18n } from "../i18n";
-import { HOME, PROFILE, SETTINGS, TODAY } from "../router";
+import { HOME, LEARN, PROFILE, SETTINGS, TODAY } from "../router";
 
-const WITHOUT_TABS = [TODAY, PROFILE, SETTINGS];
+const WITHOUT_TABS = [TODAY, PROFILE, SETTINGS, LEARN];
 
 /**
  * Does the screen at this address have tabs? The exact answer comes with the content, and this guess
