@@ -27,6 +27,14 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
       : t("doneTitle");
   // An empty week tells a new user nothing.
   const hasAnswers = [...places.values()].some(({ part }) => part.answered > 0);
+  const isStarted = Boolean(home.next_topic?.is_started);
+  const about = home.due
+    ? t("dueAbout")
+    : !next
+      ? t("allDone")
+      : isStarted
+        ? plural("left", next.part.total - next.part.answered)
+        : t(hasAnswers ? "nothingDue" : "firstStep");
   return (
     <section className="today">
       <div>
@@ -36,7 +44,15 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
             {next.topic.name}
           </p>
         )}
-        <p>{t(home.due ? "dueAbout" : next ? "nothingDue" : "allDone")}</p>
+        <p>{about}</p>
+        {!home.due && next && isStarted && (
+          <progress
+            className="story-progress today-progress"
+            aria-hidden="true"
+            value={next.part.answered}
+            max={next.part.total}
+          />
+        )}
         {home.due > 0 ? (
           <Link className="primary" href={TODAY}>
             {t("repeatMistakes")}
@@ -46,9 +62,9 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
             <Link
               className="primary"
               // Nobody needs the rule again in the middle of a topic.
-              href={(home.next_topic?.is_started ? practicePath : partPath)(next.topic, next.part)}
+              href={(isStarted ? practicePath : partPath)(next.topic, next.part)}
             >
-              {t(home.next_topic?.is_started ? "continueTopic" : "startTopic")}
+              {t(isStarted ? "continueTopic" : "startTopic")}
             </Link>
           )
         )}
@@ -129,13 +145,16 @@ function Roadmap({ home, places, level }: RoadmapProps) {
 
 interface StartProps {
   home: HomeData;
-  isFirst: boolean;
+  me: Me;
   onStart: (start: Start) => void;
+  /** Leaves everything as it is. There is no such way out on the first visit. */
+  onKeep?: () => void;
 }
 
 /** A level says where the user is, an exam says where they are going. */
-export function StartQuestion({ home, isFirst, onStart }: StartProps) {
+export function StartQuestion({ home, me, onStart, onKeep }: StartProps) {
   const { t } = useI18n();
+  const isFirst = me.level === null;
   return (
     <section className="start" aria-labelledby="start-title">
       <Title
@@ -144,13 +163,20 @@ export function StartQuestion({ home, isFirst, onStart }: StartProps) {
         text={t(isFirst ? "startTitle" : "startAgainTitle")}
       />
       <p className="screen-about">{t("startAbout")}</p>
+      {onKeep && (
+        <button type="button" className="quiet start-keep" onClick={onKeep}>
+          ← {t("startKeep")}
+        </button>
+      )}
       <ul className="start-answers">
         {home.levels.map((level) => (
           <li key={level.code}>
             <button
               type="button"
               className="start-answer"
-              onClick={() => onStart({ level: level.code, exam: null })}
+              aria-pressed={isFirst ? undefined : level.code === me.level}
+              // Another level is not another goal: the exam and its date stay.
+              onClick={() => onStart({ level: level.code, exam: me.exam })}
             >
               <span className="start-level">{level.code}</span>
               {level.start}
@@ -160,17 +186,30 @@ export function StartQuestion({ home, isFirst, onStart }: StartProps) {
       </ul>
       {home.exams.length > 0 && (
         <div className="start-exam">
-          <h2>{t("startExam")}</h2>
-          {home.exams.map((exam) => (
-            <button
-              key={exam.code}
-              type="button"
-              className="primary"
-              onClick={() => onStart({ level: exam.level, exam: exam.code })}
-            >
-              {exam.start}
-            </button>
-          ))}
+          <h2>{t(me.exam ? "startGoal" : "startExam")}</h2>
+          {home.exams.map((exam) =>
+            exam.code === me.exam ? (
+              <div key={exam.code} className="start-goal">
+                <p>{exam.title}</p>
+                <button
+                  type="button"
+                  className="secondary"
+                  onClick={() => onStart({ level: me.level ?? exam.level, exam: null })}
+                >
+                  {t("startNoGoal")}
+                </button>
+              </div>
+            ) : (
+              <button
+                key={exam.code}
+                type="button"
+                className="primary"
+                onClick={() => onStart({ level: exam.level, exam: exam.code })}
+              >
+                {exam.start}
+              </button>
+            ),
+          )}
         </div>
       )}
     </section>
@@ -209,6 +248,11 @@ export function Home({ home, me, onStart }: HomeProps) {
   const { level } = me;
   const places = useMemo(() => placesByCode(home), [home]);
   const [isChoosing, setIsChoosing] = useState(false);
+  const choose = () => {
+    // The question is shorter than this screen, and has to start from its title.
+    document.documentElement.scrollTop = 0;
+    setIsChoosing(true);
+  };
 
   const goal = home.exams.find((item) => item.code === me.exam);
   const days = me.exam_date ? daysLeft(me.exam_date) : -1;
@@ -217,7 +261,8 @@ export function Home({ home, me, onStart }: HomeProps) {
     return (
       <StartQuestion
         home={home}
-        isFirst={level === null}
+        me={me}
+        {...(level !== null && { onKeep: () => setIsChoosing(false) })}
         onStart={(start) => {
           setIsChoosing(false);
           onStart(start);
@@ -241,7 +286,7 @@ export function Home({ home, me, onStart }: HomeProps) {
               </p>
             )}
           </div>
-          <button type="button" className="quiet" onClick={() => setIsChoosing(true)}>
+          <button type="button" className="quiet" onClick={choose}>
             {t("changeLevel")}
           </button>
         </div>

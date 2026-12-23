@@ -45,7 +45,8 @@ interface NextProps {
   exercise: Exercise;
   result: AttemptResult | undefined;
   isLast: boolean;
-  onNext: (isCorrect: boolean) => void;
+  /** The solution is known only after an answer. */
+  onNext: (isCorrect: boolean, solution: string) => void;
   onOpenRule: () => void;
 }
 
@@ -74,7 +75,7 @@ export function NextActions({ exercise, result, isLast, onNext, onOpenRule }: Ne
         type="button"
         className="primary"
         disabled={!result}
-        onClick={() => onNext(isCorrect)}
+        onClick={() => result && onNext(isCorrect, result.solution)}
       >
         {isLast && isCorrect ? t("finish") : t("next")}
       </button>
