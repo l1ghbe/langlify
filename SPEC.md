@@ -488,11 +488,44 @@ The MVP is done when Ivan can:
 | Placement test | Finds the level to start from | The roadmap already opens at a chosen level |
 | Voice | Recordings by real people, spoken answers | An exercise `kind` can be added |
 | Google Cloud | Public release | The app already runs in containers |
-| Second target language | German A1: its own sections, rules and words | A language is a content folder, and a test proves it |
+| Second target language | German A1: its own sections, rules, words and [keys](#keys-to-a-language) | A language is a content folder, and a test proves it |
 | More word topics | Numbers, clothes, home, city, travel, work | A topic is data, not code |
 | More base languages | Ukrainian, Belarusian and others | Reasons are stored per language |
 
 Accounts must be finished before the app is available to anyone else.
+
+### Keys to a language
+
+A proposal, not approved yet. Every language has a few patterns that open hundreds of words at once to
+somebody who already knows another one. They are the first thing to show at A0: ten minutes, and the
+new language stops looking foreign.
+
+**How it works.** A key is one pattern on one screen:
+
+1. Three pairs appear one after another: `ręka – рука`, `ząb – зуб`, `pięć – пять`. Nothing is
+   explained yet.
+2. A new word appears, and the user guesses its meaning from the pattern.
+3. Only then comes the rule in one sentence, with an honest limit: where the pattern does not work.
+
+The keys that were found stay on a small shelf on the home screen. Later, when a word in any topic
+follows a key, the answer screen may remind of it.
+
+**The keys depend on both languages**, the one that is learned and the one the user knows:
+
+| Learned | Known | Keys |
+| --- | --- | --- |
+| Polish | Russian | `ą`, `ę` and `у`, `я`: `ręka – рука`, `pięć – пять`. `rz` and `р`: `rzeka – река`, `morze – море`. `ło`, `ro` and `оло`, `оро`: `głowa – голова`, `krowa – корова`. False friends: `dywan` is a carpet |
+| Polish | English | Letters and sounds: `w` is read as v, `ó` as `u`, `rz` as `ż`. International words: `-cja` and `-tion`: `stacja – station` |
+| German | English | Shifted sounds: `Wasser – water`, `Pfeffer – pepper`, `zehn – ten`. Long words taken apart: `Hand` + `Schuh` = `Handschuh` |
+| German | Russian | Long words taken apart. The verb is always second: `Heute trinke ich Kaffee` |
+| Spanish | English, Russian | `-ción`, `-tion` and `-ция`: `nación – nation – нация`. `-dad` and `-ty`: `universidad – university`. The verb shows who acts, so `yo` is left out |
+
+**In the content.** A folder `keys/` in the language, next to `rules/`. Each file names the known language,
+and a course without keys simply does not show them. The code knows nothing about a particular pair.
+
+**A new language is ready to open** when it has: `course.json` with its sections, the keys for Russian and
+English, the A1 topics with rules and exercises, one word topic, a cheat sheet of its main table (cases in
+Polish, articles in German, verb endings in Spanish), and a dictionary that can check its forms.
 
 ### Accounts
 
