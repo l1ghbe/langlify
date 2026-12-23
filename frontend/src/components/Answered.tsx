@@ -21,7 +21,7 @@ export function Feedback({ result, isError, task, wrong }: FeedbackProps) {
     <div className="feedback" aria-live="polite">
       {result ? (
         <>
-          <h2 className={isCorrect ? "pop" : undefined}>
+          <h2 className={isCorrect ? "pop" : undefined} data-wrong={!isCorrect}>
             {isCorrect
               ? t("correct")
               : result.verdict === "missing_marks"

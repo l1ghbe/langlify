@@ -5,6 +5,8 @@ import { api, type Me, type MeChanges } from "../api/client";
 import { useI18n } from "../i18n";
 import { LANGUAGES } from "../languages";
 import { MOTION_SETTINGS, motionSetting, setMotion } from "../motion";
+import { HOME } from "../router";
+import { BackLink } from "./BackLink";
 import { Field } from "./Field";
 import { Select } from "./Select";
 import { Title } from "./Title";
@@ -161,6 +163,7 @@ export function SettingsScreen({ me, onChange, onDeleted }: Props) {
   const [motion, setMotionShown] = useState(motionSetting);
   return (
     <div className="account-page">
+      <BackLink href={HOME} title={t("myWay")} />
       <Title className="screen-title" text={t("settings")} />
 
       <section aria-labelledby="settings-languages">

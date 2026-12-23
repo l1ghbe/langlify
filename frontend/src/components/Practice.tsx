@@ -4,11 +4,13 @@ import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { HOME, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
+import { BackLink } from "./BackLink";
 import { EndingExercise } from "./EndingExercise";
 import { Notice } from "./Notice";
 import { RuleDialog } from "./RuleDialog";
 import { SentenceExercise } from "./SentenceExercise";
 import { Skeleton } from "./Skeleton";
+import { TopicButton } from "./TopicButton";
 
 /** Mistakes that are due come first, then the phrases not seen yet. */
 export function buildQueue(exercises: Exercise[]): string[] {
@@ -21,7 +23,7 @@ interface Props {
   /** null: mistakes that are due, from all topics. */
   skillCode: string | null;
   back?: { href: string; title: string } | undefined;
-  following?: { href: string; name: string } | undefined;
+  following?: { href: string; title: string; name: string } | undefined;
 }
 
 export function Practice({ skillCode, back, following }: Props) {
@@ -91,9 +93,7 @@ export function Practice({ skillCode, back, following }: Props) {
       <>
         <Notice title={t("doneTitle")} text={waiting ? plural("waiting", waiting) : t("doneClean")}>
           {following ? (
-            <Link className="primary" href={following.href}>
-              {t("nextTopic")} <span lang={targetLanguage}>{following.name}</span>
-            </Link>
+            <TopicButton {...following} action={t("nextTopic")} />
           ) : (
             toHome("primary")
           )}
@@ -138,9 +138,7 @@ export function Practice({ skillCode, back, following }: Props) {
     <>
       {back && (
         <div className="practice-head">
-          <Link className="practice-back" href={back.href}>
-            ← {back.title}
-          </Link>
+          <BackLink href={back.href} title={back.title} />
           <progress
             className="story-progress"
             aria-label={plural("left", queue.length - index)}

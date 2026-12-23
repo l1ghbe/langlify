@@ -122,6 +122,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
               lang={language}
               className="ending"
               aria-pressed={attempt.variables === ending && !attempt.isError}
+              data-result={result && (ending === shown ? "right" : attempt.variables === ending ? "wrong" : "other")}
               disabled={attempt.isPending || Boolean(result)}
               onClick={() => attempt.mutate(ending)}
             >

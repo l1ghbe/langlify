@@ -4,6 +4,7 @@ import { api, type Exam, type ExamTask } from "../api/client";
 import { useI18n } from "../i18n";
 import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
+import { BackLink } from "./BackLink";
 import { Notice } from "./Notice";
 import { Prompt } from "./ExamPrompt";
 import { ExamQuestions } from "./ExamQuestions";
@@ -116,9 +117,7 @@ export function ExamPractice({ exam, part, taskId }: Props) {
 
   return (
     <article className="map exam" aria-labelledby="screen-title">
-      <Link className="exam-back" href={opened ? path : codePath(exam.code)}>
-        ← {opened ? title : exam.title}
-      </Link>
+      <BackLink href={opened ? path : codePath(exam.code)} title={opened ? title : exam.title} />
       <Title id="screen-title" className="screen-title" text={opened ? opened.title : title} />
       {task ? (
         <Task

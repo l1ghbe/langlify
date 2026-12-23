@@ -11,7 +11,7 @@ export interface Tab {
 export function Tabs({ tabs, current }: { tabs: Tab[]; current: string }) {
   const { t } = useI18n();
   const row = useRef<HTMLElement>(null);
-  const [block, setBlock] = useState<{ x: number; width: number } | null>(null);
+  const [block, setBlock] = useState<{ x: number; y: number; width: number } | null>(null);
   const titles = tabs.map((tab) => tab.title).join();
 
   useLayoutEffect(() => {
@@ -19,12 +19,9 @@ export function Tabs({ tabs, current }: { tabs: Tab[]; current: string }) {
     if (!nav) return;
     const measure = () => {
       const open = nav.querySelector<HTMLElement>("[aria-current]");
-      setBlock(open && { x: open.offsetLeft, width: open.offsetWidth });
-      return open;
+      setBlock(open && { x: open.offsetLeft, y: open.offsetTop, width: open.offsetWidth });
     };
-    const open = measure();
-    // On a phone the row is wider than the screen: the open tab goes to the middle.
-    if (open) nav.scrollLeft = open.offsetLeft - (nav.clientWidth - open.offsetWidth) / 2;
+    measure();
     // The width changes with the window, and once more when the font has loaded.
     if (typeof ResizeObserver === "undefined") return;
     const observer = new ResizeObserver(measure);
@@ -40,7 +37,7 @@ export function Tabs({ tabs, current }: { tabs: Tab[]; current: string }) {
         <span
           className="tab-block"
           aria-hidden="true"
-          style={{ "--x": `${block.x}px`, "--width": block.width } as CSSProperties}
+          style={{ "--x": `${block.x}px`, "--y": `${block.y}px`, "--width": block.width } as CSSProperties}
         />
       )}
       {tabs.map((tab) => (

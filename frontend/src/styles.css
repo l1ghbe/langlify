@@ -12,6 +12,8 @@
   --bounce: cubic-bezier(0.3, 1.45, 0.5, 1);
   /* A real spring: it goes a little too far and comes back. */
   --spring: linear(0, 0.083, 0.271, 0.49, 0.693, 0.856, 0.971, 1.042, 1.076, 1.083, 1.075, 1.059, 1.041, 1.024, 1.011, 1.002, 0.996, 0.994, 0.993, 0.994, 0.995, 0.997, 0.998, 0.999, 1, 1, 1.001, 1.001, 1.001, 1, 1);
+  /* Very heavy letters need air. Without it "ł" and "n" became one letter. */
+  --tracking: 0.02em;
   --display: "Sofia Sans Extra Condensed Variable", sans-serif;
   font-family: "Sofia Sans Variable", sans-serif;
   color: white;
@@ -196,11 +198,11 @@ main {
   margin-top: 12px;
   font-family: var(--display);
   font-weight: 900;
-  /* --letters is set in EndingExercise.tsx. A letter is about 0.42 of the font size wide. */
-  --fit: calc((100vw - 48px) / (var(--letters, 1) * 0.42));
+  /* --letters is set in EndingExercise.tsx. A letter is about 0.46 of the font size wide. */
+  --fit: calc((100vw - 48px) / (var(--letters, 1) * 0.46));
   font-size: min(clamp(84px, 30vw, 150px), var(--fit));
   line-height: 0.92;
-  letter-spacing: -0.02em;
+  letter-spacing: var(--tracking);
   color: var(--pink);
 }
 
@@ -283,9 +285,33 @@ main {
     transform var(--time-control) var(--ease);
 }
 
-.ending[aria-pressed="true"] {
+.ending[aria-pressed="true"]:not([data-result]) {
   background: var(--pink);
   color: var(--green);
+}
+
+/* After an answer: the right one is white, as in the word, and the wrong one is crossed out. */
+:is(.endings, .story-options, .key-options) button[data-result="right"] {
+  border-color: white;
+  background: white;
+  color: var(--green);
+}
+
+:is(.endings, .story-options, .key-options) button[data-result="wrong"] {
+  border-color: rgb(255 255 255 / 0.6);
+  border-style: dashed;
+  background: transparent;
+  color: white;
+  text-decoration: line-through;
+  text-decoration-thickness: 0.09em;
+}
+
+:is(.endings, .story-options, .key-options) button[data-result="other"] {
+  opacity: 0.45;
+}
+
+.feedback h2[data-wrong="true"] {
+  color: white;
 }
 
 /* Whole words are too long for a row on a phone, so they stand one under another. */
@@ -361,15 +387,18 @@ main {
   }
 }
 
-.practice-back {
+/* One way back, the same on every screen. */
+.back {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   justify-self: start;
+  align-self: start;
   min-height: 44px;
   font-size: 19px;
   font-weight: 700;
   color: var(--pink);
+  text-underline-offset: 5px;
 }
 
 .practice-head .story-progress {
@@ -599,13 +628,8 @@ main {
     color var(--time-control),
     transform var(--time-control) var(--ease);
 }
-.key-options button[aria-pressed="true"] {
+.key-options button[aria-pressed="true"]:not([data-result]) {
   background: rgb(255 176 208 / 0.3);
-}
-.key-options button[data-right="true"] {
-  border-color: white;
-  background: white;
-  color: var(--green);
 }
 .key-options button:active:not(:disabled) {
   transform: scale(0.96);
@@ -710,7 +734,7 @@ main {
   font-weight: 900;
   font-size: clamp(46px, 11vw, 92px);
   line-height: 0.98;
-  letter-spacing: -0.01em;
+  letter-spacing: var(--tracking);
   color: var(--pink);
 }
 
@@ -905,7 +929,7 @@ a.primary {
   font-weight: 900;
   font-size: clamp(84px, 16vw, 200px);
   line-height: 0.9;
-  letter-spacing: -0.02em;
+  letter-spacing: var(--tracking);
   color: var(--pink);
 }
 
@@ -915,15 +939,31 @@ a.primary {
   gap: 10px;
 }
 
+/* A question that everybody understands, and the name from the grammar books under it. */
+.primary.topic-button {
+  display: inline-grid;
+  align-content: center;
+  gap: 1px;
+  max-width: 100%;
+  padding-block: 10px 12px;
+  line-height: 25px;
+  text-align: left;
+}
+
+.topic-button > :last-child {
+  font-size: 17px;
+  line-height: 22px;
+  font-weight: 500;
+}
+
 /* The main screens. One block slides under the open tab. */
 .tabs {
   position: relative;
   display: flex;
+  flex-wrap: wrap;
   gap: 4px;
-  margin: 12px calc(-1 * clamp(20px, 4vw, 48px)) 8px;
-  padding: 4px clamp(20px, 4vw, 48px);
-  overflow-x: auto;
-  scrollbar-width: none;
+  margin: 12px 0 8px;
+  padding: 4px 0;
   isolation: isolate;
 }
 
@@ -951,14 +991,31 @@ a.primary {
 .tab-block {
   position: absolute;
   z-index: -1;
-  top: 4px;
-  bottom: 4px;
+  top: 0;
   left: 0;
   width: 1px;
+  height: 44px;
   background: var(--pink);
-  transform: translateX(var(--x)) scaleX(var(--width));
+  transform: translate(var(--x), var(--y)) scaleX(var(--width));
   transform-origin: left;
   transition: transform 700ms var(--spring);
+}
+
+/* On a phone all tabs are in sight, in two rows. One that has to be looked for is never found. */
+@media (max-width: 599px) {
+  .tabs {
+    gap: 2px 0;
+    min-height: 98px;
+  }
+
+  .tab {
+    padding: 0 11px 2px;
+    font-size: 18px;
+  }
+
+  .tabs-loading {
+    max-height: 98px;
+  }
 }
 
 .map,
@@ -973,7 +1030,7 @@ a.primary {
   font-weight: 900;
   font-size: clamp(72px, 20vw, 150px);
   line-height: 0.95;
-  letter-spacing: -0.02em;
+  letter-spacing: var(--tracking);
   color: var(--pink);
 }
 
@@ -990,6 +1047,11 @@ a.primary {
   /* Written as a number: from "normal" a browser cannot move, it jumps. */
   font-variation-settings: "wght" 900;
   transition: font-variation-settings 260ms;
+}
+
+/* The stroke of this letter goes out to both sides and touches the next ones. */
+.letter:is([data-letter="ł"], [data-letter="Ł"]) {
+  margin-inline: 0.03em;
 }
 
 /* The heavy form of the letter, unseen. It keeps the place, so a thin letter moves nothing. */
@@ -1046,9 +1108,9 @@ a.primary {
   padding: 0 clamp(20px, 4vw, 48px);
   font-family: var(--display);
   font-weight: 900;
-  font-size: min(230px, calc((100vw - 48px) / (var(--letters) * 0.44)));
+  font-size: min(230px, calc((100vw - 48px) / (var(--letters) * 0.48)));
   line-height: 0.95;
-  letter-spacing: -0.02em;
+  letter-spacing: var(--tracking);
   color: var(--green);
 }
 
@@ -1214,8 +1276,11 @@ a.primary {
   margin-top: 6px;
 }
 
-.exam-practise,
-.exam-back {
+.back:hover {
+  text-decoration: underline;
+}
+
+.exam-practise {
   display: inline-flex;
   align-items: center;
   justify-self: start;
@@ -1576,7 +1641,7 @@ fieldset:disabled .exam-option {
   font-weight: 900;
   font-size: 84px;
   line-height: 0.9;
-  letter-spacing: -0.02em;
+  letter-spacing: var(--tracking);
   color: var(--pink);
 }
 
@@ -2133,10 +2198,10 @@ li:not(:last-child) > .step::before {
   margin-top: 20px;
   font-family: var(--display);
   font-weight: 900;
-  --fit: calc((100vw - 60px) / (var(--letters) * 0.44));
+  --fit: calc((100vw - 60px) / (var(--letters) * 0.48));
   font-size: min(132px, var(--fit));
   line-height: 1;
-  letter-spacing: -0.02em;
+  letter-spacing: var(--tracking);
   white-space: nowrap;
   color: var(--pink);
 }
@@ -2229,7 +2294,7 @@ li:not(:last-child) > .step::before {
   }
 
   .compare-word {
-    font-size: min(230px, calc(50vw / (var(--letters) * 0.44)));
+    font-size: min(230px, calc(50vw / (var(--letters) * 0.48)));
   }
 
   .compare-shown {
@@ -2259,7 +2324,7 @@ li:not(:last-child) > .step::before {
 }
 
 .story {
-  max-width: 720px;
+  max-width: 860px;
 }
 
 .story-progress {
@@ -2313,8 +2378,8 @@ li:not(:last-child) > .step::before {
 }
 
 .story-speaker {
-  font-size: 15px;
-  line-height: 20px;
+  font-size: 17px;
+  line-height: 23px;
   font-weight: 700;
   color: var(--pink);
 }
@@ -2325,15 +2390,47 @@ li:not(:last-child) > .step::before {
 }
 
 .story-text {
-  font-size: 22px;
-  line-height: 29px;
+  font-size: 24px;
+  line-height: 32px;
   font-weight: 700;
 }
 
 .story-translation {
-  font-size: 16px;
-  line-height: 22px;
+  font-size: 18px;
+  line-height: 25px;
   color: var(--mint);
+}
+
+/* The line that is read now fills the screen. Then it takes its place in the talk. */
+.story-line[data-now="true"] {
+  max-width: none;
+  margin-top: 14px;
+}
+
+.story-line[data-now="true"] .story-text {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(44px, 12.5vw, 88px);
+  line-height: 1.02;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+  text-wrap: balance;
+}
+
+.story-line[data-now="true"] .story-translation {
+  margin-top: 10px;
+  font-size: 21px;
+  line-height: 29px;
+}
+
+.story-line[data-now="true"] .story-speaker {
+  font-size: 19px;
+  line-height: 26px;
+}
+
+.story-line[data-now="true"][data-by="other"] {
+  padding: 14px 20px 20px;
+  border-color: var(--pink);
 }
 
 .story-go,
@@ -2383,14 +2480,8 @@ li:not(:last-child) > .step::before {
     transform var(--time-control) var(--ease);
 }
 
-.story-options button[aria-pressed="true"] {
+.story-options button[aria-pressed="true"]:not([data-result]) {
   background: var(--pink);
-  color: var(--green);
-}
-
-.story-options button[data-right="true"] {
-  border-color: white;
-  background: white;
   color: var(--green);
 }
 
@@ -2431,7 +2522,7 @@ li:not(:last-child) > .step::before {
   font-weight: 900;
   font-size: clamp(96px, 27vw, 220px);
   line-height: 0.95;
-  letter-spacing: -0.02em;
+  letter-spacing: var(--tracking);
   color: var(--pink);
 }
 
@@ -2551,7 +2642,7 @@ li:not(:last-child) > .step::before {
   /* The longest name, "miejscownik", has to fit on a phone. */
   font-size: clamp(72px, 23vw, 190px);
   line-height: 0.95;
-  letter-spacing: -0.02em;
+  letter-spacing: var(--tracking);
   color: var(--pink);
 }
 
@@ -2975,7 +3066,7 @@ html:has(.rule-dialog[open]) {
   }
 
   .phrase {
-    --fit: calc(50vw / (var(--letters, 1) * 0.42));
+    --fit: calc(50vw / (var(--letters, 1) * 0.46));
     font-size: min(clamp(150px, 17vw, 270px), var(--fit));
   }
 
@@ -3084,6 +3175,7 @@ main[data-from="left"] > :is(.map, .home) {
 
 .form {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 18px;
   width: 100%;
   max-width: 460px;
@@ -3147,6 +3239,7 @@ main[data-from="left"] > :is(.map, .home) {
 
 .field-row input {
   flex: 1;
+  width: 0;
   min-width: 0;
   min-height: 54px;
   padding: 4px 14px 6px;
@@ -3240,10 +3333,17 @@ main[data-from="left"] > :is(.map, .home) {
 
 .account-page {
   display: grid;
+  /* A long word in a setting must not make the page wider than a phone. */
+  grid-template-columns: minmax(0, 1fr);
   gap: 44px;
   padding: 36px 0 48px;
   font-size: 20px;
   line-height: 28px;
+}
+
+/* The way back belongs to the title. */
+.account-page > .back {
+  margin: -28px 0 -36px;
 }
 
 .account-page h2 {

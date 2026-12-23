@@ -5,6 +5,7 @@ import { useI18n } from "../i18n";
 import { storiesPath } from "../map";
 import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
+import { BackLink } from "./BackLink";
 import { Notice } from "./Notice";
 import { HomeSkeleton } from "./Skeleton";
 import { Title } from "./Title";
@@ -43,13 +44,13 @@ export function Stories({ stories }: { stories: StoryCard[] }) {
   );
 }
 
-function Phrase({ step }: { step: StoryStep }) {
+function Phrase({ step, isNow }: { step: StoryStep; isNow: boolean }) {
   const { t } = useI18n();
   const language = useTargetLanguage();
   const isMine = step.kind === "answer";
   const speaker = isMine ? t("storyYou") : step.speaker;
   return (
-    <li className="story-line" data-by={isMine ? "me" : step.speaker ? "other" : "story"}>
+    <li className="story-line" data-by={isMine ? "me" : step.speaker ? "other" : "story"} data-now={isNow}>
       {speaker && (
         <span className="story-speaker" lang={isMine ? undefined : language}>
           {speaker}
@@ -111,7 +112,7 @@ function Answer({ code, number, step, onDone }: AnswerProps) {
               lang={language}
               aria-label={option || t("storyNoEnding")}
               aria-pressed={attempt.variables === option && !attempt.isError}
-              data-right={result && option === right}
+              data-result={result && (option === right ? "right" : attempt.variables === option ? "wrong" : "other")}
               disabled={attempt.isPending || Boolean(result)}
               onClick={() => attempt.mutate(option)}
             >
@@ -198,9 +199,7 @@ function Reading({ story, home }: { story: Story; home: HomeData }) {
 
   return (
     <article className="story" aria-labelledby="screen-title">
-      <Link className="exam-back" href={storiesPath(home)}>
-        ← {t("stories")}
-      </Link>
+      <BackLink href={storiesPath(home)} title={t("stories")} />
       <Title id="screen-title" className="screen-title" text={story.title} />
       <progress
         className="story-progress"
@@ -210,7 +209,7 @@ function Reading({ story, home }: { story: Story; home: HomeData }) {
       />
       <ol className="story-lines">
         {shown.map((item, number) => (
-          <Phrase key={number} step={{ ...item, text: said[number] ?? item.text }} />
+          <Phrase key={number} step={{ ...item, text: said[number] ?? item.text }} isNow={number === step} />
         ))}
       </ol>
       {current?.kind === "answer" ? (

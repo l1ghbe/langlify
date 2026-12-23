@@ -427,6 +427,12 @@ Under the header there is one row of tabs, the same on every main screen:
 
 - **A theme is not a tab.** Drinks and colours are inside Words. Themes will grow to dozens and
   tabs will not, so the row stays short. A new tab appears only for a new kind of content.
+- On a phone the tabs take two rows, so that all of them are in sight.
+- A screen without tabs has one link back at the top, the same everywhere.
+- A button that opens a topic says what it is about in plain words ("Who is it? What is it?"). The
+  name from the grammar books stands under it, smaller.
+- After an answer the right option is white and the wrong one is crossed out. Pink means "chosen"
+  and nothing else.
 - Tabs come from `course.json`, so German shows its own.
 - Each tab has an address, for example `/pl/cases`. They are links: the back button, bookmarks and
   opening in a new browser tab work. During practice the tabs are hidden, so that nothing distracts.

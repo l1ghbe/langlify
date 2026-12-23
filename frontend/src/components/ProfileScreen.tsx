@@ -3,7 +3,8 @@ import type { HomeData, Me, Start } from "../api/client";
 import { daysLeft, formatDates } from "../dates";
 import { useI18n } from "../i18n";
 import { storiesPath } from "../map";
-import { codePath, Link, SETTINGS } from "../router";
+import { HOME, codePath, Link, SETTINGS } from "../router";
+import { BackLink } from "./BackLink";
 import { Avatar } from "./AccountMenu";
 import { StartQuestion } from "./Home";
 import { Title } from "./Title";
@@ -52,6 +53,7 @@ export function ProfileScreen({ me, home, onStart }: Props) {
 
   return (
     <div className="account-page">
+      <BackLink href={HOME} title={t("myWay")} />
       <div className="profile-head">
         <Avatar name={me.name} />
         <div>
