@@ -1,0 +1,231 @@
+{
+  "story": "de.story.radio",
+  "level": "B1",
+  "position": 11,
+  "title": {
+    "ru": "Вы в эфире!",
+    "en": "You are on the air!"
+  },
+  "about": {
+    "ru": "Тебе нужен всего лишь новый паспорт. А отвечает почему-то радио.",
+    "en": "All you need is a new passport. But for some reason a radio station answers."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Du brauchst einen neuen Pass und rufst beim Bürgeramt an. Zumindest glaubst du das.",
+      "translation": {
+        "ru": "Тебе нужен новый паспорт, и ты звонишь в ведомство. По крайней мере, ты так думаешь.",
+        "en": "You need a new passport and call the citizens' office. At least that is what you think."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Moderator",
+      "text": "Herzlichen Glückwunsch! Sie sind unser zehnter Anrufer!",
+      "translation": {
+        "ru": "Поздравляем! Вы наш десятый звонок!",
+        "en": "Congratulations! You are our tenth caller!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «я звоню, чтобы записаться на приём»",
+        "en": "Say: “I am calling to make an appointment”"
+      },
+      "before": "Danke! Ich rufe an, um einen Termin ",
+      "after": ".",
+      "options": [
+        "machen",
+        "gemacht",
+        "zu machen"
+      ],
+      "accepted": [
+        "zu machen"
+      ],
+      "translation": {
+        "ru": "Спасибо! Я звоню, чтобы записаться на приём.",
+        "en": "Thank you! I am calling to make an appointment."
+      },
+      "why": {
+        "ru": "Um … zu это «чтобы»: zu стоит прямо перед глаголом в конце.",
+        "en": "Um … zu is “in order to”: zu stands right before the verb at the end."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Moderator",
+      "text": "Einen Termin? Sie sind ja lustig! Hier ist Radio Welle Sieben, und Sie sind auf Sendung!",
+      "translation": {
+        "ru": "На приём? Ну у вас и шутки! Это радио «Волна семь», и вы в эфире!",
+        "en": "An appointment? You are funny! This is Radio Wave Seven, and you are on the air!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Удивись: «меня сейчас все слышат?» Слово: hören",
+        "en": "Be surprised: “I am being heard by everyone?” The word: hören"
+      },
+      "before": "Moment! Das heißt, ich werde jetzt von allen ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "gehört"
+      ],
+      "translation": {
+        "ru": "Подождите! То есть меня сейчас все слышат?",
+        "en": "Wait! You mean everybody can hear me now?"
+      },
+      "why": {
+        "ru": "Пассив: ich werde … gehört, «меня слышат». Hören, gehört.",
+        "en": "The passive: ich werde … gehört. Hören, gehört."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Moderator",
+      "text": "Von ungefähr vierzigtausend Menschen! Bereit für die Frage? Es geht um eine Reise nach Wien.",
+      "translation": {
+        "ru": "Примерно сорок тысяч человек! Готовы к вопросу? На кону поездка в Вену.",
+        "en": "By about forty thousand people! Ready for the question? You can win a trip to Vienna."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что у тебя нет времени, поэтому лучше побыстрее",
+        "en": "Say that you have no time, so it had better be quick"
+      },
+      "before": "Ich habe wenig Zeit. ",
+      "after": " bitte schnell!",
+      "options": [
+        "Deshalb",
+        "Weil",
+        "Denn"
+      ],
+      "accepted": [
+        "Deshalb"
+      ],
+      "translation": {
+        "ru": "У меня мало времени. Поэтому, пожалуйста, быстрее!",
+        "en": "I do not have much time. So quickly, please!"
+      },
+      "why": {
+        "ru": "Времени мало, и из этого следует: deshalb, «поэтому».",
+        "en": "There is little time, and this follows from it: deshalb, “that is why”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Moderator",
+      "text": "Welches Tier schläft im Winter und wird im Frühling sehr hungrig wach?",
+      "translation": {
+        "ru": "Какое животное спит зимой, а весной просыпается очень голодным?",
+        "en": "Which animal sleeps in the winter and wakes up very hungry in the spring?"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Hinter dir ruft dein Nachbar durch die Wand: „Der Igel!“ Er hört offenbar Radio.",
+      "translation": {
+        "ru": "За стеной кричит твой сосед: «Ёж!» Он, видимо, слушает радио.",
+        "en": "Your neighbour shouts through the wall: “The hedgehog!” He is obviously listening to the radio."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь осторожно: «это мог бы быть ёж»",
+        "en": "Answer carefully: “it could be the hedgehog”"
+      },
+      "before": "Das ",
+      "after": " der Igel sein.",
+      "options": [
+        "konnte",
+        "könnte",
+        "könnten"
+      ],
+      "accepted": [
+        "könnte"
+      ],
+      "translation": {
+        "ru": "Это мог бы быть ёж.",
+        "en": "It could be the hedgehog."
+      },
+      "why": {
+        "ru": "Könnte с точками значит «мог бы», а konnte без точек это прошедшее «мог».",
+        "en": "Könnte with dots is “could be”, and konnte without them is the past “was able to”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Moderator",
+      "text": "Richtig! Der Bär wäre auch richtig gewesen. Sie fahren nach Wien!",
+      "translation": {
+        "ru": "Верно! Медведь тоже был бы правильным ответом. Вы едете в Вену!",
+        "en": "Correct! The bear would have been right too. You are going to Vienna!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Moderator",
+      "text": "Was brauchen Sie jetzt noch?",
+      "translation": {
+        "ru": "Что вам теперь ещё нужно?",
+        "en": "What else do you need now?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «паспорт, который действителен»",
+        "en": "Say: “a passport that is valid”"
+      },
+      "before": "Einen Pass, ",
+      "after": " gültig ist.",
+      "options": [
+        "den",
+        "dem",
+        "der"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Паспорт, который действителен.",
+        "en": "A passport that is valid."
+      },
+      "why": {
+        "ru": "Паспорт сам «действителен», он здесь главный: der. А einen стоит из-за «нужен».",
+        "en": "In its own clause the passport is the subject: der. Einen comes from “I need”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beamtin",
+      "text": "Hier ist das Bürgeramt. Ich höre auch gerade zu. Kommen Sie morgen um neun!",
+      "translation": {
+        "ru": "Это ведомство. Я вас тоже сейчас слушаю. Приходите завтра в девять!",
+        "en": "This is the citizens' office. I am listening too. Come tomorrow at nine!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Den Termin hast du bekommen. So schnell ging das noch nie.",
+      "translation": {
+        "ru": "Приём тебе назначили. Так быстро ещё никогда не было.",
+        "en": "You got your appointment. It has never been so quick."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

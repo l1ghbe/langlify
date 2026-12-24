@@ -37,8 +37,9 @@ VOICES = {
 MEN = {
     "pl": {"On", "Robert", "Kelner", "Marek", "Klient", "Gość", "Pan przy oknie", "Sprzedawca", "B", "D"},
     "de": {
-        "Alter Mann", "Busfahrer", "Caruso", "Gast", "Herr Krüger", "Herr Lang", "Jonas", "Kellner",
-        "Kollege", "Paul", "Peter", "Pizzabote", "Techniker", "B", "D",
+        "Alter Mann", "Busfahrer", "Caruso", "Dieter", "Gast", "Herr Krüger", "Herr Lang", "Herr Otto",
+        "Herr Yilmaz", "Jonas", "Kellner", "Kollege", "Lehrer", "Mann", "Moderator", "Murat", "Paul",
+        "Peter", "Pizzabote", "Techniker", "Verkäufer", "B", "D",
     },
 }
 # "Byłem w domu": a man says it about himself. German has no such forms.

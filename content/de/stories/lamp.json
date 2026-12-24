@@ -1,0 +1,279 @@
+{
+  "story": "de.story.lamp",
+  "level": "A2",
+  "position": 6,
+  "title": {
+    "ru": "Самая страшная лампа",
+    "en": "The ugliest lamp"
+  },
+  "about": {
+    "ru": "Ты продаёшь на блошином рынке подарок, который никогда не нравился.",
+    "en": "You are at a flea market, selling a present that you never liked."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Es ist Samstag und du stehst auf dem Flohmarkt. Du verkaufst alte Sachen.",
+      "translation": {
+        "ru": "Суббота, ты стоишь на блошином рынке. Ты продаёшь старые вещи.",
+        "en": "It is Saturday and you are at the flea market. You are selling old things."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Vor dir steht eine Lampe. Sie sieht aus wie ein trauriger Fisch.",
+      "translation": {
+        "ru": "Перед тобой стоит лампа. Она похожа на грустную рыбу.",
+        "en": "There is a lamp in front of you. It looks like a sad fish."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mann",
+      "text": "Was kostet denn der Fisch?",
+      "translation": {
+        "ru": "А сколько стоит рыба?",
+        "en": "How much is the fish?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «это лампа, она стоит пять евро»",
+        "en": "Say: “it is a lamp, it costs five euros”"
+      },
+      "before": "Das ist eine Lampe. ",
+      "after": " kostet fünf Euro.",
+      "options": [
+        "Er",
+        "Es",
+        "Sie"
+      ],
+      "accepted": [
+        "Sie"
+      ],
+      "translation": {
+        "ru": "Это лампа. Она стоит пять евро.",
+        "en": "It is a lamp. It costs five euros."
+      },
+      "why": {
+        "ru": "Die Lampe это «она», поэтому sie. Английское it здесь не поможет.",
+        "en": "Die Lampe is a “she” word, so “it” becomes sie."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mann",
+      "text": "Funktioniert sie?",
+      "translation": {
+        "ru": "Она работает?",
+        "en": "Does it work?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ты ею никогда не пользуешься",
+        "en": "Say that you have never used it"
+      },
+      "before": "Ich weiß es nicht. Ich habe sie nie ",
+      "after": ".",
+      "options": [
+        "benutzt",
+        "benutzen",
+        "benutze"
+      ],
+      "accepted": [
+        "benutzt"
+      ],
+      "translation": {
+        "ru": "Не знаю. Я ей никогда не пользуюсь.",
+        "en": "I do not know. I have never used it."
+      },
+      "why": {
+        "ru": "После habe нужна форма прошедшего. Benutzen начинается с be-, поэтому без ge-: benutzt.",
+        "en": "After habe comes the past form. Benutzen starts with be-, so there is no ge-: benutzt."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mann",
+      "text": "Warum nicht? Sie ist doch wunderbar!",
+      "translation": {
+        "ru": "Почему? Она же чудесная!",
+        "en": "Why not? It is wonderful!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Объясни: потому что она тебе не нравится",
+        "en": "Explain: because you do not like it"
+      },
+      "before": "Weil sie ",
+      "after": " nicht gefällt.",
+      "options": [
+        "mich",
+        "mir",
+        "ich"
+      ],
+      "accepted": [
+        "mir"
+      ],
+      "translation": {
+        "ru": "Потому что она мне не нравится.",
+        "en": "Because I do not like it."
+      },
+      "why": {
+        "ru": "Gefallen как русское «нравиться»: кому? mir.",
+        "en": "With gefallen the lamp “is pleasing to me”: mir."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mann",
+      "text": "Von wem haben Sie sie bekommen?",
+      "translation": {
+        "ru": "От кого она у вас?",
+        "en": "Who did you get it from?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: от твоей бабушки",
+        "en": "Say: from your grandma"
+      },
+      "before": "Von ",
+      "after": " Oma, zum Geburtstag.",
+      "options": [
+        "meine",
+        "meinen",
+        "meiner"
+      ],
+      "accepted": [
+        "meiner"
+      ],
+      "translation": {
+        "ru": "От моей бабушки, на день рождения.",
+        "en": "From my grandma, for my birthday."
+      },
+      "why": {
+        "ru": "После von всегда Dativ: meine Oma, но von meiner Oma.",
+        "en": "Von always takes the dative: meine Oma, but von meiner Oma."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Hinter dem Mann hustet jemand leise.",
+      "translation": {
+        "ru": "За мужчиной кто-то тихо кашляет.",
+        "en": "Somebody coughs quietly behind the man."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Oma",
+      "text": "Interessant.",
+      "translation": {
+        "ru": "Интересно.",
+        "en": "Interesting."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Es ist deine Oma. Sie trägt einen großen Karton.",
+      "translation": {
+        "ru": "Это твоя бабушка. Она несёт большую коробку.",
+        "en": "It is your grandma. She is carrying a big box."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Извинись и скажи, что тебе очень жаль",
+        "en": "Say that you are very sorry"
+      },
+      "before": "Oma! Das ",
+      "after": " mir so leid!",
+      "options": [],
+      "accepted": [
+        "tut"
+      ],
+      "translation": {
+        "ru": "Бабушка! Мне так жаль!",
+        "en": "Grandma! I am so sorry!"
+      },
+      "why": {
+        "ru": "Es tut mir leid учи целиком: tut это форма от tun.",
+        "en": "Learn es tut mir leid as one piece: tut comes from tun."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Oma",
+      "text": "Mir auch. Ich habe die Lampe nämlich auch geschenkt bekommen. Ich fand sie immer schrecklich.",
+      "translation": {
+        "ru": "Мне тоже. Мне ведь её тоже подарили. Она мне всегда казалась ужасной.",
+        "en": "So am I. You see, somebody gave me the lamp too. I always found it horrible."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Sie öffnet den Karton. Darin sind noch drei Lampen. Alle sehen aus wie Fische.",
+      "translation": {
+        "ru": "Она открывает коробку. Там ещё три лампы. Все похожи на рыб.",
+        "en": "She opens the box. There are three more lamps in it. They all look like fish."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что эти ещё страшнее. Слово: hässlich",
+        "en": "Say that these are even uglier. The word: hässlich"
+      },
+      "before": "Die sind ja noch ",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "hässlicher"
+      ],
+      "translation": {
+        "ru": "Да они ещё страшнее!",
+        "en": "These are even uglier!"
+      },
+      "why": {
+        "ru": "Сравнение: hässlich, hässlicher. Как в английском ugly, uglier.",
+        "en": "To compare, add -er: hässlich, hässlicher."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mann",
+      "text": "Ich nehme alle vier!",
+      "translation": {
+        "ru": "Беру все четыре!",
+        "en": "I will take all four!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Oma lacht. Von dem Geld geht ihr zusammen Fisch essen.",
+      "translation": {
+        "ru": "Бабушка смеётся. На эти деньги вы вместе идёте есть рыбу.",
+        "en": "Grandma laughs. With the money you go and eat fish together."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

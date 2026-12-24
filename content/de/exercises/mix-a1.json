@@ -1,0 +1,487 @@
+{
+  "skill": "de.sentence.mix",
+  "sources": [
+    "https://elon.io/grammar/german/syntax/v2-word-order",
+    "https://elon.io/grammar/german/cases/accusative/functions",
+    "https://elon.io/grammar/german/cases/dative/functions",
+    "https://elon.io/grammar/german/verbs/modals/overview"
+  ],
+  "exercises": [
+    {
+      "id": "de-mxa-001",
+      "kind": "word",
+      "before": "Heute Abend ",
+      "after": " meine Schwester.",
+      "options": [
+        "kommen",
+        "kommst",
+        "kommt"
+      ],
+      "accepted": [
+        "kommt"
+      ],
+      "translation": {
+        "ru": "Сегодня вечером придёт моя сестра.",
+        "en": "My sister is coming this evening."
+      },
+      "reason": {
+        "ru": "Кто? Meine Schwester, то есть sie: kommt. Она стоит после глагола, но главная всё равно она.",
+        "en": "Who? Meine Schwester, that is sie: kommt. She stands after the verb but is still the subject."
+      },
+      "mistakes": {
+        "kommen": {
+          "ru": "Сестра одна: sie kommt.",
+          "en": "One sister: sie kommt."
+        },
+        "kommst": {
+          "ru": "Kommst говорит du.",
+          "en": "Kommst goes with du."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-002",
+      "kind": "word",
+      "before": "Ich brauche ",
+      "after": " Tisch.",
+      "options": [
+        "ein",
+        "einen",
+        "einem"
+      ],
+      "accepted": [
+        "einen"
+      ],
+      "translation": {
+        "ru": "Мне нужен стол.",
+        "en": "I need a table."
+      },
+      "reason": {
+        "ru": "Нужен «что»: Akkusativ. Der Tisch, значит einen Tisch.",
+        "en": "You need something: the accusative. Der Tisch, so einen Tisch."
+      },
+      "mistakes": {
+        "ein": {
+          "ru": "Так говорят о столе, который сам что-то делает: Ein Tisch steht hier.",
+          "en": "That is for a table as the subject: Ein Tisch steht hier."
+        },
+        "einem": {
+          "ru": "Einem нужно после mit или auf «где».",
+          "en": "Einem comes after mit, or after auf meaning “where”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-003",
+      "kind": "word",
+      "before": "Ich fahre mit ",
+      "after": " Fahrrad zur Arbeit.",
+      "options": [
+        "dem",
+        "das",
+        "der"
+      ],
+      "accepted": [
+        "dem"
+      ],
+      "translation": {
+        "ru": "Я езжу на работу на велосипеде.",
+        "en": "I cycle to work."
+      },
+      "reason": {
+        "ru": "Mit + Dativ: das Fahrrad → mit dem Fahrrad.",
+        "en": "Mit + dative: das Fahrrad → mit dem Fahrrad."
+      },
+      "mistakes": {
+        "das": {
+          "ru": "Das Fahrrad это из словаря. После mit всегда Dativ.",
+          "en": "Das Fahrrad is the dictionary form. Mit always takes the dative."
+        },
+        "der": {
+          "ru": "После mit так меняется die: mit der Bahn.",
+          "en": "After mit it is die that becomes der: mit der Bahn."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-004",
+      "kind": "word",
+      "before": "Er ",
+      "after": " gern Zeitung.",
+      "options": [
+        "lest",
+        "lesen",
+        "liest"
+      ],
+      "accepted": [
+        "liest"
+      ],
+      "translation": {
+        "ru": "Он любит читать газету.",
+        "en": "He likes reading the newspaper."
+      },
+      "reason": {
+        "ru": "Lesen меняет гласную у du и er: er liest.",
+        "en": "Lesen changes its vowel with du and er: er liest."
+      },
+      "mistakes": {
+        "lest": {
+          "ru": "Lest говорит ihr, «вы, друзья».",
+          "en": "Lest goes with ihr, several friends."
+        },
+        "lesen": {
+          "ru": "Lesen говорят wir и sie, «они».",
+          "en": "Lesen goes with wir and sie, “they”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-005",
+      "kind": "word",
+      "before": "Wir haben ",
+      "after": " Milch mehr.",
+      "options": [
+        "nicht",
+        "keine",
+        "keinen"
+      ],
+      "accepted": [
+        "keine"
+      ],
+      "translation": {
+        "ru": "У нас больше нет молока.",
+        "en": "We have no milk left."
+      },
+      "reason": {
+        "ru": "Нет «чего»: kein. Die Milch, поэтому keine.",
+        "en": "No milk: kein. Die Milch, so keine."
+      },
+      "mistakes": {
+        "nicht": {
+          "ru": "Nicht отрицает действие. Перед вещью без артикля стоит kein.",
+          "en": "Nicht denies an action. Before a thing with no article comes kein."
+        },
+        "keinen": {
+          "ru": "Keinen для мужского рода, а Milch это die.",
+          "en": "Keinen is masculine, and Milch is die."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-006",
+      "kind": "word",
+      "before": "Am Samstag ",
+      "after": " ich lange schlafen.",
+      "options": [
+        "kann",
+        "könne",
+        "kannst"
+      ],
+      "accepted": [
+        "kann"
+      ],
+      "translation": {
+        "ru": "В субботу я могу долго спать.",
+        "en": "On Saturday I can sleep in."
+      },
+      "reason": {
+        "ru": "Ich kann, без окончания. Второй глагол стоит в конце.",
+        "en": "Ich kann, with no ending. The second verb goes to the end."
+      },
+      "mistakes": {
+        "könne": {
+          "ru": "Такой формы у ich нет: ich kann.",
+          "en": "Ich has no such form: ich kann."
+        },
+        "kannst": {
+          "ru": "Kannst говорит du.",
+          "en": "Kannst goes with du."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-007",
+      "kind": "word",
+      "before": "Wann ",
+      "after": " du morgen auf?",
+      "options": [
+        "aufstehst",
+        "steht",
+        "stehst"
+      ],
+      "accepted": [
+        "stehst"
+      ],
+      "translation": {
+        "ru": "Когда ты завтра встаёшь?",
+        "en": "When are you getting up tomorrow?"
+      },
+      "reason": {
+        "ru": "Aufstehen разрывается: du stehst … auf.",
+        "en": "Aufstehen splits: du stehst … auf."
+      },
+      "mistakes": {
+        "aufstehst": {
+          "ru": "Глагол разорвался: auf уже стоит в конце.",
+          "en": "The verb has split: auf is already at the end."
+        },
+        "steht": {
+          "ru": "Steht говорят er и sie.",
+          "en": "Steht goes with er and sie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-008",
+      "kind": "word",
+      "before": "Das ist die Tasche von ",
+      "after": " Mutter.",
+      "options": [
+        "meine",
+        "meiner",
+        "meinem"
+      ],
+      "accepted": [
+        "meiner"
+      ],
+      "translation": {
+        "ru": "Это сумка моей мамы.",
+        "en": "This is my mother's bag."
+      },
+      "reason": {
+        "ru": "Von + Dativ: die Mutter → von meiner Mutter.",
+        "en": "Von + dative: die Mutter → von meiner Mutter."
+      },
+      "mistakes": {
+        "meine": {
+          "ru": "Meine Mutter это «кто». После von нужен Dativ.",
+          "en": "Meine Mutter is the subject form. Von takes the dative."
+        },
+        "meinem": {
+          "ru": "Meinem для der и das: von meinem Vater.",
+          "en": "Meinem is for der and das: von meinem Vater."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-009",
+      "kind": "word",
+      "before": "Gestern haben wir Pizza ",
+      "after": ".",
+      "options": [
+        "gemacht",
+        "machen",
+        "gemachen"
+      ],
+      "accepted": [
+        "gemacht"
+      ],
+      "translation": {
+        "ru": "Вчера мы делали пиццу.",
+        "en": "We made pizza yesterday."
+      },
+      "reason": {
+        "ru": "Вчера: haben + gemacht в конце.",
+        "en": "Yesterday: haben + gemacht at the end."
+      },
+      "mistakes": {
+        "machen": {
+          "ru": "Haben ждёт форму с ge-: gemacht.",
+          "en": "Haben needs the form with ge-: gemacht."
+        },
+        "gemachen": {
+          "ru": "У machen в конце -t: gemacht.",
+          "en": "Machen ends in -t: gemacht."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-010",
+      "kind": "word",
+      "before": "Frau Klein, ",
+      "after": " Sie bitte Platz!",
+      "options": [
+        "nimm",
+        "nehmt",
+        "nehmen"
+      ],
+      "accepted": [
+        "nehmen"
+      ],
+      "translation": {
+        "ru": "Госпожа Кляйн, садитесь, пожалуйста!",
+        "en": "Ms Klein, please take a seat!"
+      },
+      "reason": {
+        "ru": "Вежливая просьба: глагол как в словаре и Sie после него.",
+        "en": "A polite request: the dictionary form with Sie after it."
+      },
+      "mistakes": {
+        "nimm": {
+          "ru": "Nimm говорят на du.",
+          "en": "Nimm is for du."
+        },
+        "nehmt": {
+          "ru": "Nehmt говорят нескольким друзьям.",
+          "en": "Nehmt is for several friends."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-011",
+      "kind": "order",
+      "accepted": [
+        "Heute kaufe ich einen Kuchen",
+        "Ich kaufe heute einen Kuchen"
+      ],
+      "extra": [
+        "ein"
+      ],
+      "translation": {
+        "ru": "Сегодня я куплю пирог.",
+        "en": "I am buying a cake today."
+      },
+      "reason": {
+        "ru": "Der Kuchen, а покупаю «что»: einen Kuchen. Глагол вторым.",
+        "en": "Der Kuchen, and you buy it: einen Kuchen. The verb comes second."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-012",
+      "kind": "order",
+      "accepted": [
+        "Am Abend muss er mit dem Hund spazieren gehen",
+        "Er muss am Abend mit dem Hund spazieren gehen",
+        "Er muss mit dem Hund am Abend spazieren gehen"
+      ],
+      "extra": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Вечером ему надо гулять с собакой.",
+        "en": "He has to walk the dog in the evening."
+      },
+      "reason": {
+        "ru": "Muss стоит вторым, gehen последним. После mit Dativ: dem Hund.",
+        "en": "Muss comes second and gehen last. Mit takes the dative: dem Hund."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-013",
+      "kind": "correct",
+      "accepted": [
+        "Siehst du den Bus dort?"
+      ],
+      "wrong": "Siehst du der Bus dort?",
+      "translation": {
+        "ru": "Видишь вон тот автобус?",
+        "en": "Can you see that bus over there?"
+      },
+      "reason": {
+        "ru": "Видеть «кого, что»: der Bus, а вижу den Bus.",
+        "en": "You see the bus, so der Bus turns into den Bus."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxa-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich habe keinen Bruder.",
+        "Einen Bruder habe ich nicht."
+      ],
+      "hint": "ich, haben, kein, Bruder",
+      "translation": {
+        "ru": "У меня нет брата.",
+        "en": "I do not have a brother."
+      },
+      "reason": {
+        "ru": "Der Bruder, haben берёт Akkusativ: keinen Bruder.",
+        "en": "Der Bruder, and haben takes the accusative: keinen Bruder."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

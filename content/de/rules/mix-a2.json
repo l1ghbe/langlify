@@ -1,0 +1,172 @@
+{
+  "skill": "de.sentence.mix.a2",
+  "name": "alles zusammen",
+  "title": {
+    "ru": "Всё вместе: куда ушёл глагол?",
+    "en": "All together: where has the verb gone?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Маленькое слово решает судьбу глагола. Und и aber ничего не двигают, а weil, dass и wenn отправляют глагол в самый конец.",
+      "en": "A small word decides where the verb goes. Und and aber move nothing, but weil, dass and wenn send the verb to the very end."
+    },
+    "example": {
+      "text": "Ich bleibe hier, weil es draußen [regnet].",
+      "translation": {
+        "ru": "Я останусь тут, потому что на улице дождь.",
+        "en": "I am staying here because it is raining outside."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Прошлое: haben или sein на втором месте, а форма с ge- в конце.",
+        "en": "The past: haben or sein in second place and the form with ge- at the end."
+      },
+      "example": {
+        "text": "Wir [sind] gestern spät [gekommen].",
+        "translation": {
+          "ru": "Мы вчера поздно пришли.",
+          "en": "We came late yesterday."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Куда? Akkusativ. Где? Dativ. Предлог один и тот же.",
+        "en": "Where to? The accusative. Where? The dative. The preposition is the same."
+      },
+      "example": {
+        "text": "Ich gehe in [die] Küche. Ich bin in [der] Küche.",
+        "translation": {
+          "ru": "Я иду на кухню. Я на кухне.",
+          "en": "I am going into the kitchen. I am in the kitchen."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Helfen, gefallen, danken, passen берут Dativ: mir, dir, ihm, ihr.",
+        "en": "Helfen, gefallen, danken, passen take the dative: mir, dir, ihm, ihr."
+      },
+      "example": {
+        "text": "Kannst du [mir] helfen?",
+        "translation": {
+          "ru": "Можешь мне помочь?",
+          "en": "Can you help me?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После ein и mein прилагательное само показывает род: -er, -e, -es.",
+        "en": "After ein and mein the adjective itself shows the gender: -er, -e, -es."
+      },
+      "example": {
+        "text": "ein neu[er] Schrank, ein neu[es] Bett",
+        "translation": {
+          "ru": "новый шкаф, новая кровать",
+          "en": "a new wardrobe, a new bed"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что делает маленькое слово",
+        "en": "What the small word does"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "и, но, или, ведь",
+            "en": "and, but, or, for"
+          },
+          "base": "und, aber, oder, denn",
+          "form": "ich [bin] müde",
+          "note": {
+            "ru": "Ничего не двигают.",
+            "en": "They move nothing."
+          }
+        },
+        {
+          "who": {
+            "ru": "потому что",
+            "en": "because"
+          },
+          "base": "weil",
+          "form": "weil ich müde [bin]",
+          "note": {
+            "ru": "Глагол в конце.",
+            "en": "The verb goes to the end."
+          }
+        },
+        {
+          "who": {
+            "ru": "что",
+            "en": "that"
+          },
+          "base": "dass",
+          "form": "dass ich müde [bin]",
+          "note": {
+            "ru": "Глагол в конце.",
+            "en": "The verb goes to the end."
+          }
+        },
+        {
+          "who": {
+            "ru": "если, когда",
+            "en": "if, when"
+          },
+          "base": "wenn",
+          "form": "wenn ich müde [bin]",
+          "note": {
+            "ru": "Глагол в конце.",
+            "en": "The verb goes to the end."
+          }
+        },
+        {
+          "who": {
+            "ru": "поэтому",
+            "en": "that is why"
+          },
+          "base": "deshalb",
+          "form": "deshalb [bin] ich müde",
+          "note": {
+            "ru": "Глагол сразу после него.",
+            "en": "The verb comes right after it."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Denn тоже значит «потому что», но глагол не двигает: weil ich müde bin, но denn ich bin müde.",
+        "en": "Denn also means “because” but moves nothing: weil ich müde bin, but denn ich bin müde."
+      },
+      "example": {
+        "text": "Ich gehe, denn ich [bin] müde.",
+        "translation": {
+          "ru": "Я пойду, потому что устал.",
+          "en": "I am leaving, because I am tired."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/syntax/subordinate-clause-verb-final",
+    "https://elon.io/grammar/german/cases/two-way/overview",
+    "https://elon.io/grammar/german/verbs/perfekt/haben-vs-sein",
+    "https://elon.io/grammar/german/adjectives/overview"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

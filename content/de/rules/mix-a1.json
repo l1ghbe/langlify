@@ -1,0 +1,180 @@
+{
+  "skill": "de.sentence.mix",
+  "name": "alles zusammen",
+  "title": {
+    "ru": "Всё вместе: что куда поставить?",
+    "en": "All together: what goes where?"
+  },
+  "idea": {
+    "text": {
+      "ru": "В одной фразе решай три вещи по очереди: где глагол, какой у слова артикль и что с артиклем сделал сосед.",
+      "en": "In one sentence settle three things in turn: where the verb goes, which article the word has, and what its neighbour has done to the article."
+    },
+    "example": {
+      "text": "Heute [kaufe] ich [einen] Kuchen [für dich].",
+      "translation": {
+        "ru": "Сегодня я куплю тебе пирог.",
+        "en": "Today I am buying you a cake."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Шаг 1: глагол стоит вторым, даже если фраза началась с «сегодня».",
+        "en": "Step 1: the verb comes second, even if the sentence starts with “today”."
+      },
+      "example": {
+        "text": "Morgen [habe] ich Zeit.",
+        "translation": {
+          "ru": "Завтра у меня есть время.",
+          "en": "Tomorrow I have time."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Шаг 2: haben, kaufen, sehen берут Akkusativ. Меняется только мужской род: der → den, ein → einen.",
+        "en": "Step 2: haben, kaufen, sehen take the accusative. Only the masculine changes: der → den, ein → einen."
+      },
+      "example": {
+        "text": "Ich sehe [den] Bus.",
+        "translation": {
+          "ru": "Я вижу автобус.",
+          "en": "I can see the bus."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Шаг 3: mit, bei, zu, aus, von берут Dativ: dem, der, dem.",
+        "en": "Step 3: mit, bei, zu, aus, von take the dative: dem, der, dem."
+      },
+      "example": {
+        "text": "Ich fahre mit [der] Bahn.",
+        "translation": {
+          "ru": "Я еду на поезде.",
+          "en": "I go by train."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Два глагола? Второй уходит в самый конец.",
+        "en": "Two verbs? The second one goes to the very end."
+      },
+      "example": {
+        "text": "Ich [muss] heute lange [arbeiten].",
+        "translation": {
+          "ru": "Мне сегодня долго работать.",
+          "en": "I have to work long today."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Артикль под рукой",
+        "en": "The article at hand"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "кто? он",
+            "en": "who? he"
+          },
+          "base": "der",
+          "form": "der, ein"
+        },
+        {
+          "who": {
+            "ru": "кого? что? он",
+            "en": "whom? what? he"
+          },
+          "base": "der",
+          "form": "d[en], ein[en]",
+          "note": {
+            "ru": "Только здесь Akkusativ виден.",
+            "en": "The only place where the accusative shows."
+          }
+        },
+        {
+          "who": {
+            "ru": "с кем? он",
+            "en": "with whom? he"
+          },
+          "base": "der",
+          "form": "mit d[em], mit ein[em]"
+        },
+        {
+          "who": {
+            "ru": "кто и кого? она",
+            "en": "who and whom? she"
+          },
+          "base": "die",
+          "form": "die, eine",
+          "note": {
+            "ru": "Ничего не меняется.",
+            "en": "Nothing changes."
+          }
+        },
+        {
+          "who": {
+            "ru": "с кем? она",
+            "en": "with whom? she"
+          },
+          "base": "die",
+          "form": "mit d[er], mit ein[er]"
+        },
+        {
+          "who": {
+            "ru": "кто и кого? оно",
+            "en": "who and whom? it"
+          },
+          "base": "das",
+          "form": "das, ein",
+          "note": {
+            "ru": "Ничего не меняется.",
+            "en": "Nothing changes."
+          }
+        },
+        {
+          "who": {
+            "ru": "с кем? оно",
+            "en": "with whom? it"
+          },
+          "base": "das",
+          "form": "mit d[em], mit ein[em]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Не ставь перед глаголом два слова сразу, как в русском или в английском. Не Heute ich arbeite.",
+        "en": "Do not put two things before the verb, as English does. Not Heute ich arbeite."
+      },
+      "example": {
+        "text": "Heute [arbeite] ich.",
+        "translation": {
+          "ru": "Сегодня я работаю.",
+          "en": "I am working today."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/syntax/v2-word-order",
+    "https://elon.io/grammar/german/cases/accusative/functions",
+    "https://elon.io/grammar/german/cases/dative/functions",
+    "https://elon.io/grammar/german/verbs/modals/overview"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
