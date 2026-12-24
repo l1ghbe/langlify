@@ -666,8 +666,8 @@ class ExamPage(StrictModel):
     links: list[ExamLink] = Field(min_length=1)
     # Kept in files of their own, exams/practice.
     practice: list[ExamPractice] = []
-    # In exams/tests, one or none for now.
-    test: ExamTest | None = None
+    # Mock exams from exams/tests, in the order of their files.
+    tests: list[ExamTest] = []
 
     @property
     def topics(self) -> list[str]:
@@ -679,8 +679,9 @@ class LevelAbility(StrictModel):
 
     text: LocalizedText
     example: str
-    # Topics that teach it. Empty: the app does not teach it yet.
+    # Topics and stories that teach it. Both empty: the app does not teach it yet.
     topics: list[str] = []
+    stories: list[str] = []
 
 
 class LevelGroup(StrictModel):
@@ -709,6 +710,22 @@ class LevelArea(StrictModel):
         return {f"{task.id}/{item.id}": item for task in self.tasks for item in task.questions}
 
 
+class LevelPractice(StrictModel):
+    """Something to write and to say at a level, without an exam."""
+
+    language: str
+    level: str
+    prompts: list[ExamPrompt] = Field(min_length=1)
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def prompts_differ(self) -> Self:
+        if _has_repeats([item.id for item in self.prompts]):
+            raise ValueError(f"{self.level}: ids of prompts repeat")
+        return self
+
+
 class LevelPage(StrictModel):
     """What a level means outside the app, and a test of it. Our own tasks, never copied ones."""
 
@@ -722,6 +739,8 @@ class LevelPage(StrictModel):
     links: list[ExamLink] = Field(min_length=1)
     # Empty if a mock exam checks this level.
     areas: list[LevelArea] = []
+    # Kept in files of their own, levels/practice.
+    prompts: list[ExamPrompt] = []
     checks: list[Check] = []
     human_reviewed: bool = False
 
@@ -786,6 +805,8 @@ class StoryFile(StrictModel):
     position: int
     title: LocalizedText
     about: LocalizedText
+    # Read as fast as people really speak. The other recordings are a little slower.
+    is_natural: bool = False
     steps: list[Annotated[StoryLine | StoryAnswer, Field(discriminator="kind")]] = Field(
         min_length=1
     )
@@ -1066,12 +1087,19 @@ def read_content(content_dir: Path, language: str = "*") -> Content:
         page.model_copy(
             update={
                 "practice": [item for item in practice if item.exam == page.exam],
-                "test": next((item for item in tests if item.exam == page.exam), None),
+                "tests": [item for item in tests if item.exam == page.exam],
             }
         )
         for page in _read(content_dir, f"{language}/exams/*.json", ExamPage)
     ]
-    levels = _read(content_dir, f"{language}/levels/*.json", LevelPage)
+    tasks = _read(content_dir, f"{language}/levels/practice/*.json", LevelPractice)
+    prompts = {(item.language, item.level): item.prompts for item in tasks}
+    levels = [
+        page.model_copy(update={"prompts": prompts.pop((page.language, page.level), [])})
+        for page in _read(content_dir, f"{language}/levels/*.json", LevelPage)
+    ]
+    if prompts:
+        raise ValueError(f"practice without a level page: {sorted(prompts)}")
     stories = _read(content_dir, f"{language}/stories/*.json", StoryFile)
     comparisons = _read(content_dir, f"{language}/comparisons/*.json", Comparison)
     keys = _read(content_dir, f"{language}/keys/*.json", KeyFile)
@@ -1130,12 +1158,15 @@ def read_content(content_dir: Path, language: str = "*") -> Content:
         raise ValueError("a level page needs a level of its language, and only one for each")
     if unknown := {code for page in levels for code in page.topics} - set(topics):
         raise ValueError(f"a level asks for topics missing from course.json: {sorted(unknown)}")
+    shown = {code for page in levels for g in page.groups for x in g.items for code in x.stories}
+    if unknown := shown - {story.story for story in stories}:
+        raise ValueError(f"a level page shows unknown stories: {sorted(unknown)}")
     exam_parts = [(page.exam, part.code) for page in exams for part in page.parts]
     practised = [(item.exam, item.part) for item in practice]
     if set(practised) - set(exam_parts) or len(set(practised)) != len(practised):
         raise ValueError("practice needs a part of an exam, and only one file for each")
-    if _has_repeats([test.exam for test in tests]):
-        raise ValueError("an exam has only one mock test")
+    if _has_repeats([f"{test.exam}/{test.id}" for test in tests]):
+        raise ValueError("ids of the mock tests of an exam must be unique")
     tested = {(test.exam, part.part) for test in tests for part in test.parts}
     if tested - set(exam_parts):
         raise ValueError("a mock test needs an exam with the same parts")

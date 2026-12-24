@@ -11,7 +11,7 @@ export interface Learned {
 }
 
 interface Props {
-  /** What the practice was about. null: mistakes from all topics. */
+  /** What the practice was about. null: a repetition of all topics. */
   topic: string | null;
   learned: Learned | null;
   total: number;

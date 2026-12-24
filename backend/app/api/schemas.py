@@ -14,6 +14,7 @@ from app.content import (
     ExamPage,
     ExamPart,
     ExamPractice,
+    ExamPrompt,
     ExamQuestion,
     ExamTask,
     Flag,
@@ -409,7 +410,8 @@ class ExamOut(BaseModel):
     start: str
     # Codes of the parts that can be practised. Each has a screen.
     practice: list[str]
-    has_test: bool
+    # Ids of the mock tests.
+    tests: list[str]
 
 
 class StoryCardOut(BaseModel):
@@ -557,10 +559,19 @@ class KeysProgressOut(BaseModel):
     total: int
 
 
+class CheckpointOut(BaseModel):
+    kind: Literal["test", "again", "exam", "next"]
+    level: str
+
+
 class HomeOut(BaseModel):
     language: str
     letters: str
     due: int
+    # How many of them one repetition has.
+    due_now: int
+    # Every topic of the level is done: the test, or the next level.
+    checkpoint: CheckpointOut | None
     next_topic: NextTopicOut | None
     levels: list[LevelOut]
     exams: list[ExamOut]
@@ -909,6 +920,26 @@ class ExamPromptOut(BaseModel):
     sample: list[str]
     draft: ExamDraft
 
+    @classmethod
+    def of(
+        cls, prompt: ExamPrompt, drafts: Mapping[str, ExamDraft], language: BaseLanguage
+    ) -> Self:
+        return cls(
+            id=prompt.id,
+            title=prompt.title.in_language(language),
+            minutes=prompt.minutes,
+            words=prompt.words,
+            task=prompt.task,
+            points=prompt.points,
+            phrases=[
+                ExamPhraseOut(text=x.text, translation=x.translation.in_language(language))
+                for x in prompt.phrases
+            ],
+            checklist=[text.in_language(language) for text in prompt.checklist],
+            sample=prompt.sample,
+            draft=drafts.get(prompt.id, ExamDraft(text="", checked=[])),
+        )
+
 
 class ExamPracticeOut(BaseModel):
     code: str
@@ -932,24 +963,7 @@ class ExamPracticeOut(BaseModel):
             title=part.title.in_language(language),
             how=[text.in_language(language) for text in practice.how],
             tasks=[ExamTaskOut.of(task, language) for task in practice.tasks],
-            prompts=[
-                ExamPromptOut(
-                    id=prompt.id,
-                    title=prompt.title.in_language(language),
-                    minutes=prompt.minutes,
-                    words=prompt.words,
-                    task=prompt.task,
-                    points=prompt.points,
-                    phrases=[
-                        ExamPhraseOut(text=x.text, translation=x.translation.in_language(language))
-                        for x in prompt.phrases
-                    ],
-                    checklist=[text.in_language(language) for text in prompt.checklist],
-                    sample=prompt.sample,
-                    draft=drafts.get(prompt.id, ExamDraft(text="", checked=[])),
-                )
-                for prompt in practice.prompts
-            ],
+            prompts=[ExamPromptOut.of(item, drafts, language) for item in practice.prompts],
         )
 
 
@@ -1071,6 +1085,7 @@ class LevelAbilityOut(BaseModel):
     text: str
     example: str
     topics: list[str]
+    stories: list[str]
 
 
 class LevelGroupOut(BaseModel):
@@ -1111,10 +1126,16 @@ class LevelPageOut(BaseModel):
     # Empty: there is no test of its own.
     areas: list[LevelAreaOut]
     latest: LevelTryOut | None
+    prompts: list[ExamPromptOut]
 
     @classmethod
     def of(
-        cls, level: Level, page: LevelPage, latest: LevelTry | None, language: BaseLanguage
+        cls,
+        level: Level,
+        page: LevelPage,
+        latest: LevelTry | None,
+        drafts: Mapping[str, ExamDraft],
+        language: BaseLanguage,
     ) -> Self:
         return cls(
             code=level.code,
@@ -1130,6 +1151,7 @@ class LevelPageOut(BaseModel):
                             text=item.text.in_language(language),
                             example=item.example,
                             topics=item.topics,
+                            stories=item.stories,
                         )
                         for item in group.items
                     ],
@@ -1140,6 +1162,7 @@ class LevelPageOut(BaseModel):
                 ExamLinkOut(title=link.title.in_language(language), url=link.url)
                 for link in page.links
             ],
+            prompts=[ExamPromptOut.of(item, drafts, language) for item in page.prompts],
             areas=[
                 LevelAreaOut(
                     code=area.code,
@@ -1216,6 +1239,7 @@ class ExamPageOut(BaseModel):
                             title=item.title.in_language(language) if item.title else None,
                             example=item.example,
                             topics=item.topics,
+                            stories=item.stories,
                         )
                         for item in group.items
                     ],

@@ -11,7 +11,7 @@ const exam = {
   title: "Экзамен B1",
   start: "Готовлюсь",
   practice: ["reading", "writing"],
-  has_test: true,
+  tests: ["first"],
 };
 const tasks = [
   {
@@ -70,7 +70,7 @@ function show(first: Test) {
   return render(
     <QueryClientProvider client={client}>
       <TargetLanguageContext value="pl">
-        <ExamTest exam={exam} />
+        <ExamTest exam={exam} test="first" />
       </TargetLanguageContext>
     </QueryClientProvider>,
   );

@@ -2,6 +2,7 @@ from collections import Counter
 from datetime import timedelta
 
 from fastapi.testclient import TestClient
+from sqlalchemy import Connection, text
 
 from app.config import get_settings
 from app.content import LevelPage, read_content
@@ -49,6 +50,42 @@ def test_the_result_says_what_to_repeat(client: TestClient, clock: Clock) -> Non
     assert "pl.case.locative" not in latest["to_repeat"]
     # The latest try is shown again after a reload.
     assert client.get(URL).json()["latest"] == latest
+
+
+def test_after_the_last_topic_comes_the_test_and_then_the_next_level(
+    client: TestClient, connection: Connection, clock: Clock
+) -> None:
+    client.patch("/api/me", json={"level": "A1"})
+
+    def checkpoint() -> dict[str, str] | None:
+        result: dict[str, str] | None = client.get("/api/home").json()["checkpoint"]
+        return result
+
+    def finish(level: str) -> None:
+        """Every exercise of the level has an answer."""
+        connection.execute(
+            text(
+                "insert into attempts (user_id, exercise_id, answer, verdict)"
+                " select users.id, exercises.id, '', 'correct' from users, exercises"
+                " join skills on skills.code = exercises.skill_code"
+                " where skills.language = 'pl' and skills.level = :level and exercises.is_active"
+            ),
+            {"level": level},
+        )
+
+    assert checkpoint() is None
+    finish("A1")
+    assert checkpoint() == {"kind": "test", "level": "A1"}
+    client.post(f"{URL}/test", json={"answers": {}})
+    assert checkpoint() == {"kind": "again", "level": "A1"}
+    clock.now += timedelta(days=1)
+    client.post(f"{URL}/test", json={"answers": right_answers("A1")})
+    assert checkpoint() == {"kind": "next", "level": "A2"}
+    client.patch("/api/me", json={"level": "A2"})
+    assert checkpoint() is None
+    client.patch("/api/me", json={"level": "B1"})
+    finish("B1")
+    assert checkpoint() == {"kind": "exam", "level": "B1"}
 
 
 def test_a_level_with_a_mock_exam_has_no_other_test(client: TestClient) -> None:
