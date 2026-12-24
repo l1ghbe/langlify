@@ -1,0 +1,201 @@
+{
+  "skill": "es.sentence.object",
+  "name": "lo, la, le",
+  "title": {
+    "ru": "Его, её, ему",
+    "en": "It, him, to her"
+  },
+  "idea": {
+    "text": {
+      "ru": "Чтобы не повторять слово, ставят lo или la. И стоят они перед глаголом: lo compro, «его покупаю».",
+      "en": "To avoid repeating a word, use lo or la. They go before the verb: lo compro is “it I buy”."
+    },
+    "example": {
+      "text": "¿El pan? [Lo] compro yo.",
+      "translation": {
+        "ru": "Хлеб? Я его куплю.",
+        "en": "The bread? I will buy it."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Что? Кого? Lo, la, los, las по роду и числу.",
+        "en": "What? Whom? Lo, la, los, las by gender and number."
+      },
+      "example": {
+        "text": "¿Las llaves? No [las] veo.",
+        "translation": {
+          "ru": "Ключи? Я их не вижу.",
+          "en": "The keys? I cannot see them."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кому? Le для одного, les для многих.",
+        "en": "To whom? Le for one, les for many."
+      },
+      "example": {
+        "text": "[Le] escribo a Marta.",
+        "translation": {
+          "ru": "Я пишу Марте.",
+          "en": "I am writing to Marta."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Мне, тебе, нам: me, te, nos. Одно слово на «меня» и «мне».",
+        "en": "Me, you, us: me, te, nos, the same for “me” and “to me”."
+      },
+      "example": {
+        "text": "¿[Me] ayudas?",
+        "translation": {
+          "ru": "Поможешь мне?",
+          "en": "Will you help me?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Кого, что",
+        "en": "Whom, what"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он, предмет мужского рода",
+            "en": "him, a masculine thing"
+          },
+          "base": "el libro",
+          "form": "[lo] leo"
+        },
+        {
+          "who": {
+            "ru": "она, предмет женского рода",
+            "en": "her, a feminine thing"
+          },
+          "base": "la carta",
+          "form": "[la] leo"
+        },
+        {
+          "who": {
+            "ru": "они",
+            "en": "them"
+          },
+          "base": "los libros",
+          "form": "[los] leo"
+        },
+        {
+          "who": {
+            "ru": "они, женский род",
+            "en": "them, feminine"
+          },
+          "base": "las cartas",
+          "form": "[las] leo"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Кому",
+        "en": "To whom"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мне",
+            "en": "to me"
+          },
+          "base": "a mí",
+          "form": "[me] escribe"
+        },
+        {
+          "who": {
+            "ru": "тебе",
+            "en": "to you"
+          },
+          "base": "a ti",
+          "form": "[te] escribe"
+        },
+        {
+          "who": {
+            "ru": "ему, ей, вам",
+            "en": "to him, her, polite you"
+          },
+          "base": "a él, a ella, a usted",
+          "form": "[le] escribe"
+        },
+        {
+          "who": {
+            "ru": "нам",
+            "en": "to us"
+          },
+          "base": "a nosotros",
+          "form": "[nos] escribe"
+        },
+        {
+          "who": {
+            "ru": "вам, друзья",
+            "en": "to you, friends"
+          },
+          "base": "a vosotros",
+          "form": "[os] escribe"
+        },
+        {
+          "who": {
+            "ru": "им",
+            "en": "to them"
+          },
+          "base": "a ellos",
+          "form": "[les] escribe"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "С двумя глаголами можно и впереди, и в конце: lo quiero ver, quiero verlo.",
+        "en": "With two verbs both places are fine: lo quiero ver, quiero verlo."
+      },
+      "example": {
+        "text": "Quiero ver[lo].",
+        "translation": {
+          "ru": "Я хочу его увидеть.",
+          "en": "I want to see it."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Le и lo рядом не живут: le превращается в se. Se lo doy.",
+        "en": "Le and lo cannot stand together: le turns into se. Se lo doy."
+      },
+      "example": {
+        "text": "[Se] [lo] doy a Ana.",
+        "translation": {
+          "ru": "Я отдаю его Ане.",
+          "en": "I am giving it to Ana."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/pronouns/direct-object",
+    "https://elon.io/grammar/spanish-spain/pronouns/direct-object-placement",
+    "https://elon.io/grammar/spanish-spain/pronouns/indirect-object",
+    "https://elon.io/grammar/spanish-spain/pronouns/indirect-object-placement",
+    "https://elon.io/grammar/spanish-spain/pronouns/combined-order"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

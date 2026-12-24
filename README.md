@@ -3,7 +3,7 @@
 [![CI](../../actions/workflows/ci.yaml/badge.svg)](../../actions/workflows/ci.yaml)
 
 **Langlify is a web app for learning a language through its grammar, words and real phrases.**
-Polish and German go up to B1, Spanish has started with A0 and A1. Each rule starts from one simple idea, every mistake is explained,
+Polish, German and Spanish go from zero to B1. Each rule starts from one simple idea, every mistake is explained,
 and what you got wrong comes back until it sticks.
 
 Explanations are written separately for Russian and English speakers, not translated: a Russian
@@ -128,7 +128,8 @@ tests.
 
 ## What is next
 
-- Next: French, Spanish A2, more practice for the German topics, and signing in with Google.
+- Next: native speakers read the texts, more practice in every topic, and signing in with Google.
+- No new language starts until one is complete.
 
 The full plan is in [SPEC.md](SPEC.md).
 

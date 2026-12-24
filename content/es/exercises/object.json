@@ -1,0 +1,488 @@
+{
+  "skill": "es.sentence.object",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/pronouns/direct-object",
+    "https://elon.io/grammar/spanish-spain/pronouns/direct-object-placement",
+    "https://elon.io/grammar/spanish-spain/pronouns/indirect-object",
+    "https://elon.io/grammar/spanish-spain/pronouns/indirect-object-placement",
+    "https://elon.io/grammar/spanish-spain/pronouns/combined-order"
+  ],
+  "exercises": [
+    {
+      "id": "es-obj-001",
+      "kind": "word",
+      "before": "¿Tienes el móvil? Sí, aquí ",
+      "after": " tengo.",
+      "options": [
+        "la",
+        "le",
+        "lo"
+      ],
+      "accepted": [
+        "lo"
+      ],
+      "translation": {
+        "ru": "Телефон у тебя? Да, вот он.",
+        "en": "Do you have the phone? Yes, here it is."
+      },
+      "reason": {
+        "ru": "El móvil: lo.",
+        "en": "El móvil: lo."
+      },
+      "mistakes": {
+        "la": {
+          "ru": "El móvil мужского рода.",
+          "en": "El móvil is masculine."
+        },
+        "le": {
+          "ru": "Le это «ему».",
+          "en": "Le is “to him”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-002",
+      "kind": "word",
+      "before": "La sopa está fría. ¿",
+      "after": " caliento?",
+      "options": [
+        "Lo",
+        "La",
+        "Le"
+      ],
+      "accepted": [
+        "La"
+      ],
+      "translation": {
+        "ru": "Суп холодный. Подогреть его?",
+        "en": "The soup is cold. Shall I heat it up?"
+      },
+      "reason": {
+        "ru": "La sopa: la.",
+        "en": "La sopa: la."
+      },
+      "mistakes": {
+        "Lo": {
+          "ru": "La sopa женского рода.",
+          "en": "La sopa is feminine."
+        },
+        "Le": {
+          "ru": "Le это «ей».",
+          "en": "Le is “to her”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-003",
+      "kind": "word",
+      "before": "¿Los billetes? Ya ",
+      "after": " he comprado.",
+      "options": [
+        "los",
+        "lo",
+        "les"
+      ],
+      "accepted": [
+        "los"
+      ],
+      "translation": {
+        "ru": "Билеты? Я их уже купил.",
+        "en": "The tickets? I have already bought them."
+      },
+      "reason": {
+        "ru": "Los billetes: los, и стоит перед he.",
+        "en": "Los billetes: los, before he."
+      },
+      "mistakes": {
+        "lo": {
+          "ru": "Билетов несколько.",
+          "en": "There is more than one ticket."
+        },
+        "les": {
+          "ru": "Les это «им».",
+          "en": "Les is “to them”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-004",
+      "kind": "word",
+      "before": "A mi madre ",
+      "after": " regalo flores.",
+      "options": [
+        "la",
+        "lo",
+        "le"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "translation": {
+        "ru": "Я дарю маме цветы.",
+        "en": "I give my mother flowers."
+      },
+      "reason": {
+        "ru": "Кому дарю: le.",
+        "en": "To whom: le."
+      },
+      "mistakes": {
+        "la": {
+          "ru": "Кому? Le.",
+          "en": "To whom? Le."
+        },
+        "lo": {
+          "ru": "Lo это «его».",
+          "en": "Lo is “him” or “it”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-005",
+      "kind": "word",
+      "before": "Los vecinos ",
+      "after": " invitan a cenar. (a nosotros)",
+      "options": [
+        "os",
+        "nos",
+        "nosotros"
+      ],
+      "accepted": [
+        "nos"
+      ],
+      "translation": {
+        "ru": "Соседи приглашают нас на ужин.",
+        "en": "The neighbours are inviting us to dinner."
+      },
+      "reason": {
+        "ru": "Нас: nos.",
+        "en": "Us: nos."
+      },
+      "mistakes": {
+        "os": {
+          "ru": "Os это «вас».",
+          "en": "Os is “you”."
+        },
+        "nosotros": {
+          "ru": "Nosotros это «мы».",
+          "en": "Nosotros is “we”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-006",
+      "kind": "word",
+      "before": "¿",
+      "after": " puedo hacer una pregunta, señor?",
+      "options": [
+        "Le",
+        "Te",
+        "Lo"
+      ],
+      "accepted": [
+        "Le"
+      ],
+      "translation": {
+        "ru": "Можно задать вам вопрос?",
+        "en": "May I ask you a question, sir?"
+      },
+      "reason": {
+        "ru": "Вам (usted): le.",
+        "en": "To you (usted): le."
+      },
+      "mistakes": {
+        "Te": {
+          "ru": "Te говорят на «ты».",
+          "en": "Te is for a friend."
+        },
+        "Lo": {
+          "ru": "Кому задать вопрос? Le.",
+          "en": "To whom? Le."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-007",
+      "kind": "word",
+      "before": "Es un libro muy bueno. Quiero ",
+      "after": ".",
+      "options": [
+        "lo leer",
+        "leerle",
+        "leerlo"
+      ],
+      "accepted": [
+        "leerlo"
+      ],
+      "translation": {
+        "ru": "Это очень хорошая книга. Хочу её прочитать.",
+        "en": "It is a very good book. I want to read it."
+      },
+      "reason": {
+        "ru": "Leer плюс lo.",
+        "en": "Leer plus lo."
+      },
+      "mistakes": {
+        "lo leer": {
+          "ru": "Lo либо перед quiero, либо приклеено к leer.",
+          "en": "Lo goes before quiero or sticks to leer."
+        },
+        "leerle": {
+          "ru": "El libro это «что», значит lo.",
+          "en": "El libro is a thing: lo."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-008",
+      "kind": "word",
+      "before": "A mis abuelos ",
+      "after": " gusta el teatro.",
+      "options": [
+        "le",
+        "les",
+        "los"
+      ],
+      "accepted": [
+        "les"
+      ],
+      "translation": {
+        "ru": "Моим бабушке и дедушке нравится театр.",
+        "en": "My grandparents like the theatre."
+      },
+      "reason": {
+        "ru": "Им: les.",
+        "en": "To them: les."
+      },
+      "mistakes": {
+        "le": {
+          "ru": "Дедушка и бабушка: их двое.",
+          "en": "Two grandparents, so more than one."
+        },
+        "los": {
+          "ru": "Кому нравится? Les.",
+          "en": "To whom? Les."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-009",
+      "kind": "word",
+      "before": "¿Le das el libro a Eva? Sí, ",
+      "after": " doy.",
+      "options": [
+        "se lo",
+        "le lo",
+        "lo se"
+      ],
+      "accepted": [
+        "se lo"
+      ],
+      "translation": {
+        "ru": "Ты отдаёшь книгу Еве? Да, отдаю.",
+        "en": "Are you giving Eva the book? Yes, I am."
+      },
+      "reason": {
+        "ru": "Se lo: ей его.",
+        "en": "Se lo: it to her."
+      },
+      "mistakes": {
+        "le lo": {
+          "ru": "Le перед lo превращается в se.",
+          "en": "Before lo, le becomes se."
+        },
+        "lo se": {
+          "ru": "Сначала кому, потом что.",
+          "en": "First to whom, then what."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-010",
+      "kind": "word",
+      "before": "No ",
+      "after": " entiendo, habla más despacio. (a ti)",
+      "options": [
+        "tú",
+        "ti",
+        "te"
+      ],
+      "accepted": [
+        "te"
+      ],
+      "translation": {
+        "ru": "Я тебя не понимаю, говори медленнее.",
+        "en": "I do not understand you, speak more slowly."
+      },
+      "reason": {
+        "ru": "Тебя: te.",
+        "en": "You: te."
+      },
+      "mistakes": {
+        "tú": {
+          "ru": "Tú это «ты».",
+          "en": "Tú is “you” who acts."
+        },
+        "ti": {
+          "ru": "Ti стоит после a, de, para.",
+          "en": "Ti goes after a, de, para."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-011",
+      "kind": "order",
+      "accepted": [
+        "¿Las fotos? Te las mando mañana.",
+        "¿Las fotos? Mañana te las mando."
+      ],
+      "extra": [
+        "los"
+      ],
+      "translation": {
+        "ru": "Фотографии? Пришлю тебе их завтра.",
+        "en": "The photos? I will send them to you tomorrow."
+      },
+      "reason": {
+        "ru": "Сначала кому: te. Потом что: las.",
+        "en": "First to whom: te. Then what: las."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-012",
+      "kind": "order",
+      "accepted": [
+        "¿Me puedes ayudar con la maleta?"
+      ],
+      "extra": [
+        "yo"
+      ],
+      "translation": {
+        "ru": "Ты можешь помочь мне с чемоданом?",
+        "en": "Can you help me with the suitcase?"
+      },
+      "reason": {
+        "ru": "Me стоит перед puedes.",
+        "en": "Me goes before puedes."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-013",
+      "kind": "correct",
+      "accepted": [
+        "El café lo tomo sin azúcar.",
+        "El café, lo tomo sin azúcar."
+      ],
+      "wrong": "El café la tomo sin azúcar.",
+      "translation": {
+        "ru": "Кофе я пью без сахара.",
+        "en": "I take my coffee without sugar."
+      },
+      "reason": {
+        "ru": "Lo стоит перед глаголом.",
+        "en": "Lo goes before the verb."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-obj-014",
+      "kind": "translate",
+      "accepted": [
+        "No la conozco.",
+        "Yo no la conozco.",
+        "A ella no la conozco."
+      ],
+      "hint": "yo, no, conocer, ella",
+      "translation": {
+        "ru": "Я её не знаю.",
+        "en": "I do not know her."
+      },
+      "reason": {
+        "ru": "Её: la, и стоит перед глаголом.",
+        "en": "Her: la, before the verb."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

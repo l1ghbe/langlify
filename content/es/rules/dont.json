@@ -1,0 +1,168 @@
+{
+  "skill": "es.verb.dont",
+  "name": "no hagas",
+  "title": {
+    "ru": "Не делай этого",
+    "en": "Do not do that"
+  },
+  "idea": {
+    "text": {
+      "ru": "Просьба и запрет выглядят по-разному: ¡come!, но ¡no comas! В запрете гласная меняется, как после quiero que.",
+      "en": "A request and a ban look different: ¡come! but ¡no comas! In a ban the vowel flips, as after quiero que."
+    },
+    "example": {
+      "text": "¡No [toques] eso!",
+      "translation": {
+        "ru": "Не трогай это!",
+        "en": "Do not touch that!"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Другу: no + -es или -as.",
+        "en": "To a friend: no plus -es or -as."
+      },
+      "example": {
+        "text": "No fum[es] aquí.",
+        "translation": {
+          "ru": "Не кури здесь.",
+          "en": "Do not smoke here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Незнакомому: no + -e или -a.",
+        "en": "To a stranger: no plus -e or -a."
+      },
+      "example": {
+        "text": "No [aparque] aquí, señor.",
+        "translation": {
+          "ru": "Не паркуйтесь здесь.",
+          "en": "Do not park here, sir."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Друзьям: no + -éis или -áis.",
+        "en": "To friends: no plus -éis or -áis."
+      },
+      "example": {
+        "text": "No grit[éis], por favor.",
+        "translation": {
+          "ru": "Не кричите, пожалуйста.",
+          "en": "Do not shout, please."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Делай и не делай",
+        "en": "Do and do not"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "говорить",
+            "en": "to speak"
+          },
+          "base": "habla",
+          "form": "no habl[es]"
+        },
+        {
+          "who": {
+            "ru": "есть",
+            "en": "to eat"
+          },
+          "base": "come",
+          "form": "no com[as]"
+        },
+        {
+          "who": {
+            "ru": "сделать",
+            "en": "to do"
+          },
+          "base": "haz",
+          "form": "no [hagas]"
+        },
+        {
+          "who": {
+            "ru": "идти",
+            "en": "to go"
+          },
+          "base": "ve",
+          "form": "no [vayas]"
+        },
+        {
+          "who": {
+            "ru": "сказать",
+            "en": "to say"
+          },
+          "base": "di",
+          "form": "no [digas]"
+        },
+        {
+          "who": {
+            "ru": "поставить",
+            "en": "to put"
+          },
+          "base": "pon",
+          "form": "no [pongas]"
+        },
+        {
+          "who": {
+            "ru": "быть",
+            "en": "to be"
+          },
+          "base": "sé",
+          "form": "no [seas]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Me, te, lo теперь стоят впереди: dímelo, но no me lo digas.",
+        "en": "Me, te, lo now go in front: dímelo, but no me lo digas."
+      },
+      "example": {
+        "text": "No [me] [lo] digas.",
+        "translation": {
+          "ru": "Не говори мне этого.",
+          "en": "Do not tell me."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "На вывесках часто глагол из словаря: No tocar.",
+        "en": "Signs often use the dictionary form: No tocar."
+      },
+      "example": {
+        "text": "No [tocar].",
+        "translation": {
+          "ru": "Не трогать.",
+          "en": "Do not touch."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/imperative/tu-negative",
+    "https://elon.io/grammar/spanish-spain/verbs/imperative/negative-vosotros",
+    "https://elon.io/grammar/spanish-spain/verbs/imperative/pronouns-negative",
+    "https://elon.io/grammar/spanish-spain/verbs/imperative/usted"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

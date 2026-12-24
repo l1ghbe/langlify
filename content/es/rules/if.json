@@ -1,0 +1,184 @@
+{
+  "skill": "es.sentence.if",
+  "name": "si tuviera",
+  "title": {
+    "ru": "Если бы",
+    "en": "If I had"
+  },
+  "idea": {
+    "text": {
+      "ru": "Возможно: si tengo tiempo, iré. Мечта: si tuviera tiempo, iría, «если бы было время, я бы пошёл».",
+      "en": "Possible: si tengo tiempo, iré. A dream: si tuviera tiempo, iría, “if I had time, I would go”."
+    },
+    "example": {
+      "text": "Si [tuviera] dinero, viajar[ía].",
+      "translation": {
+        "ru": "Если бы у меня были деньги, я бы путешествовал.",
+        "en": "If I had money, I would travel."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Может случиться: si + настоящее, потом будущее.",
+        "en": "It may happen: si plus the present, then the future."
+      },
+      "example": {
+        "text": "Si [sales] ahora, llegar[ás].",
+        "translation": {
+          "ru": "Если выйдешь сейчас, успеешь.",
+          "en": "If you leave now, you will make it."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Выдумка: si + -ra, потом -ía.",
+        "en": "Imagined: si plus -ra, then -ía."
+      },
+      "example": {
+        "text": "Si [fuera] rico, no trabajar[ía].",
+        "translation": {
+          "ru": "Если бы я был богат, я бы не работал.",
+          "en": "If I were rich, I would not work."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Форму на -ra берут от «они» в прошлом: tuvieron, tuviera.",
+        "en": "The -ra form comes from “they” in the past: tuvieron, tuviera."
+      },
+      "example": {
+        "text": "Si [pudiera], te ayudaría.",
+        "translation": {
+          "ru": "Если бы я мог, я бы тебе помог.",
+          "en": "If I could, I would help you."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Два «если»",
+        "en": "Two kinds of if"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "если будет время, пойду",
+            "en": "if I have time, I will go"
+          },
+          "base": "si tengo tiempo",
+          "form": "[iré]"
+        },
+        {
+          "who": {
+            "ru": "если бы было время, пошёл бы",
+            "en": "if I had time, I would go"
+          },
+          "base": "si [tuviera] tiempo",
+          "form": "[iría]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Формы на -ra",
+        "en": "The -ra forms"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "иметь",
+            "en": "to have"
+          },
+          "base": "tuvieron",
+          "form": "[tuviera]"
+        },
+        {
+          "who": {
+            "ru": "быть, идти",
+            "en": "to be, to go"
+          },
+          "base": "fueron",
+          "form": "[fuera]"
+        },
+        {
+          "who": {
+            "ru": "мочь",
+            "en": "can"
+          },
+          "base": "pudieron",
+          "form": "[pudiera]"
+        },
+        {
+          "who": {
+            "ru": "знать",
+            "en": "to know"
+          },
+          "base": "supieron",
+          "form": "[supiera]"
+        },
+        {
+          "who": {
+            "ru": "жить",
+            "en": "to live"
+          },
+          "base": "vivieron",
+          "form": "[viviera]"
+        },
+        {
+          "who": {
+            "ru": "говорить",
+            "en": "to speak"
+          },
+          "base": "hablaron",
+          "form": "[hablara]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "После si не ставят ни будущее, ни -ía: не si tendría.",
+        "en": "After si never use the future or -ía: not si tendría."
+      },
+      "example": {
+        "text": "Si lo [supiera], te lo diría.",
+        "translation": {
+          "ru": "Если бы я знал, я бы тебе сказал.",
+          "en": "If I knew, I would tell you."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Si без знака это «если», sí со знаком это «да».",
+        "en": "Si with no accent is “if”, sí with an accent is “yes”."
+      },
+      "example": {
+        "text": "[Sí], [si] quieres.",
+        "translation": {
+          "ru": "Да, если хочешь.",
+          "en": "Yes, if you like."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/sentences/conditionals/type-1",
+    "https://elon.io/grammar/spanish-spain/sentences/conditionals/type-2",
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/imperfect/ra-forms",
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/imperfect/irregular"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

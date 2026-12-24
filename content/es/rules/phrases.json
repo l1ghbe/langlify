@@ -1,0 +1,160 @@
+{
+  "skill": "es.verb.phrases",
+  "name": "acabo de, dejar de",
+  "title": {
+    "ru": "Только что, перестать, опять",
+    "en": "Just, stop, again"
+  },
+  "idea": {
+    "text": {
+      "ru": "Там, где русский меняет приставку («запеть», «допеть»), испанский берёт второй глагол: empezar a cantar, terminar de cantar.",
+      "en": "Where English adds a word (just, again, stop), Spanish uses a second verb: acabo de llegar, “I have just arrived”."
+    },
+    "example": {
+      "text": "[Acabo] [de] llegar.",
+      "translation": {
+        "ru": "Я только что пришёл.",
+        "en": "I have just arrived."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Начать: empezar a. Перестать: dejar de.",
+        "en": "To start: empezar a. To stop: dejar de."
+      },
+      "example": {
+        "text": "He [dejado] [de] fumar.",
+        "translation": {
+          "ru": "Я бросил курить.",
+          "en": "I have stopped smoking."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Опять: volver a + глагол.",
+        "en": "Again: volver a plus a verb."
+      },
+      "example": {
+        "text": "[Vuelve] [a] llamar.",
+        "translation": {
+          "ru": "Он опять звонит.",
+          "en": "He is calling again."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Уже два года учу: llevo dos años estudiando.",
+        "en": "For two years now: llevo dos años estudiando."
+      },
+      "example": {
+        "text": "[Llevo] un mes busc[ando] piso.",
+        "translation": {
+          "ru": "Я уже месяц ищу квартиру.",
+          "en": "I have been looking for a flat for a month."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Пары",
+        "en": "Pairs"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "только что",
+            "en": "just now"
+          },
+          "base": "acabar",
+          "form": "[acabo de] comer"
+        },
+        {
+          "who": {
+            "ru": "начать",
+            "en": "to start"
+          },
+          "base": "empezar",
+          "form": "[empiezo a] comer"
+        },
+        {
+          "who": {
+            "ru": "перестать",
+            "en": "to stop"
+          },
+          "base": "dejar",
+          "form": "[dejo de] comer"
+        },
+        {
+          "who": {
+            "ru": "опять",
+            "en": "again"
+          },
+          "base": "volver",
+          "form": "[vuelvo a] comer"
+        },
+        {
+          "who": {
+            "ru": "уже час",
+            "en": "for an hour now"
+          },
+          "base": "llevar",
+          "form": "[llevo una hora] comiendo"
+        },
+        {
+          "who": {
+            "ru": "обычно",
+            "en": "usually"
+          },
+          "base": "soler",
+          "form": "[suelo] comer aquí"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Обычно что-то делаю: suelo + глагол.",
+        "en": "I usually do it: suelo plus a verb."
+      },
+      "example": {
+        "text": "[Suelo] cenar tarde.",
+        "translation": {
+          "ru": "Обычно я ужинаю поздно.",
+          "en": "I usually have dinner late."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Маленькое слово учи вместе с глаголом: acabar de, volver a.",
+        "en": "Learn the small word with the verb: acabar de, volver a."
+      },
+      "example": {
+        "text": "No [dejes] [de] escribirme.",
+        "translation": {
+          "ru": "Не переставай мне писать.",
+          "en": "Do not stop writing to me."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/periphrastic/acabar-de",
+    "https://elon.io/grammar/spanish-spain/verbs/periphrastic/dejar-de",
+    "https://elon.io/grammar/spanish-spain/verbs/periphrastic/empezar-a",
+    "https://elon.io/grammar/spanish-spain/verbs/periphrastic/llevar-gerund"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

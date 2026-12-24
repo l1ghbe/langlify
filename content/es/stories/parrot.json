@@ -1,0 +1,195 @@
+{
+  "story": "es.story.parrot",
+  "level": "A0",
+  "position": 0,
+  "title": {
+    "ru": "Кто сказал «привет»?",
+    "en": "Who said hello?"
+  },
+  "about": {
+    "ru": "Ты здороваешься в кафе, а отвечает кто-то невидимый.",
+    "en": "You say hello in a café, and somebody you cannot see answers."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Un café en Sevilla. Son las nueve.",
+      "translation": {
+        "ru": "Кафе в Севилье. Девять часов.",
+        "en": "A café in Seville. It is nine o'clock."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздоровайся: «доброе утро»",
+        "en": "Say: “good morning”"
+      },
+      "before": "Buenos ",
+      "after": ".",
+      "options": [
+        "noches",
+        "gracias",
+        "días"
+      ],
+      "accepted": [
+        "días"
+      ],
+      "translation": {
+        "ru": "Доброе утро.",
+        "en": "Good morning."
+      },
+      "why": {
+        "ru": "Días это «дни». Вечером говорят buenas noches.",
+        "en": "Días is “days”. At night you say buenas noches."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Voz",
+      "text": "¡Hola! ¿Qué tal?",
+      "translation": {
+        "ru": "Привет! Как дела?",
+        "en": "Hi! How are you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь, что всё хорошо",
+        "en": "Say you are fine"
+      },
+      "before": "Muy ",
+      "after": ", gracias.",
+      "options": [
+        "bien",
+        "hola",
+        "adiós"
+      ],
+      "accepted": [
+        "bien"
+      ],
+      "translation": {
+        "ru": "Очень хорошо, спасибо.",
+        "en": "Very well, thank you."
+      },
+      "why": {
+        "ru": "Bien это «хорошо».",
+        "en": "Bien is “well”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "No hay nadie. ¿Quién habla?",
+      "translation": {
+        "ru": "Никого нет. Кто говорит?",
+        "en": "There is nobody. Who is talking?"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Voz",
+      "text": "¡Café! ¡Café!",
+      "translation": {
+        "ru": "Кофе! Кофе!",
+        "en": "Coffee! Coffee!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси кофе вежливо",
+        "en": "Ask for a coffee politely"
+      },
+      "before": "Un café, por ",
+      "after": ".",
+      "options": [
+        "nada",
+        "favor",
+        "días"
+      ],
+      "accepted": [
+        "favor"
+      ],
+      "translation": {
+        "ru": "Кофе, пожалуйста.",
+        "en": "A coffee, please."
+      },
+      "why": {
+        "ru": "Por favor это «пожалуйста» в просьбе.",
+        "en": "Por favor is “please”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Camarera",
+      "text": "¡Buenos días! Es Paco, el loro.",
+      "translation": {
+        "ru": "Доброе утро! Это Пако, попугай.",
+        "en": "Good morning! That is Paco, the parrot."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Представься попугаю: «меня зовут Саша»",
+        "en": "Tell the parrot your name: “my name is Sasha”"
+      },
+      "before": "Me ",
+      "after": " Sasha.",
+      "options": [
+        "llamas",
+        "hola",
+        "llamo"
+      ],
+      "accepted": [
+        "llamo"
+      ],
+      "translation": {
+        "ru": "Меня зовут Саша.",
+        "en": "My name is Sasha."
+      },
+      "why": {
+        "ru": "Me llamo это «меня зовут», а llamas говорят на «ты».",
+        "en": "Me llamo is “my name is”, and llamas goes with “you”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Loro",
+      "text": "¡Adiós, Sasha!",
+      "translation": {
+        "ru": "Пока, Саша!",
+        "en": "Bye, Sasha!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попрощайся",
+        "en": "Say goodbye"
+      },
+      "before": "",
+      "after": ", Paco.",
+      "options": [],
+      "accepted": [
+        "Adiós",
+        "Hasta luego"
+      ],
+      "translation": {
+        "ru": "Пока, Пако.",
+        "en": "Bye, Paco."
+      },
+      "why": {
+        "ru": "Adiós это «до свидания». Можно и Hasta luego.",
+        "en": "Adiós is “goodbye”. Hasta luego works too."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

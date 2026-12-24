@@ -65,5 +65,6 @@ def test_spanish_has_its_own_topics(client: TestClient) -> None:
     client.patch("/api/me", json={"target_language": "es", "level": "A0"})
     home = client.get("/api/home").json()
     assert (home["exams"], home["due"], home["next_topic"]["code"]) == ([], 0, "es.sounds.marks")
+    assert [level["code"] for level in home["levels"]] == ["A0", "A1", "A2", "B1"]
     item = client.get("/api/languages/es").json()
     assert item["title"] == "Испанский"

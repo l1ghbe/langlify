@@ -435,19 +435,22 @@ noun is compared with Wiktionary. LanguageTool misses some wrong endings, so it 
 4. **Liking works the other way round:** `me gusta`, "it is pleasing to me". Pain works the same: `me duele`.
 5. **A question needs no extra word,** only `¿` and the voice.
 
-`content/es` has 34 topic parts: 3 at A0 and 31 at A1. There is a page about the language, four keys for Russian and
-four for English speakers, a page and a test for each of the two levels (17 and 37 questions, the pass mark is 60%, as
-in the DELE exam) and three stories at A1.
+`content/es` has 72 topic parts: 3 at A0, 32 at A1, 17 at A2 and 20 at B1. There is a page about the language, four
+keys for Russian and four for English speakers, a page and a test for each of the four levels (17 questions at A0, 37
+at the others, the pass mark is 60%, as in the DELE exam), 17 writing and speaking tasks and eight stories. A1, A2 and
+B1 end with a topic that mixes everything before it. There is no mock exam: only Polish prepares for a state exam.
 
 | Level | Grammar | Themes |
 | --- | --- | --- |
 | A1 | gender, plural, adjectives, `mi` and `su`, `este` and `ese`, present tense, `ser` and `estar`, `hay`, verbs with odd forms and with a new vowel, `gustar`, `me levanto`, `voy a` and `tengo que`, questions, small words | about me, questions, family, looks, home, food, numbers, shopping, time, dates, town, my day and work, health, free time, weather, messages |
+| A2 | `he comido`, `comí`, `comía`, `estoy comiendo`, requests (`ven`, `venga`), `lo`, `la`, `le`, comparison, `hay que`, `por` and `para` | clothes, restaurant, travel, post office and bank, invitations, studying, nature, films and sport |
+| B1 | two pasts in one story, `había comido`, future, `me gustaría`, the subjunctive after a wish, a doubt and `cuando`, `no hagas`, `el que` and `lo que`, `si tuviera`, reported speech, `acabo de` and its family | looking for a job, renting, opinions, feelings, news, the environment, the doctor, money and rights |
 
 The goals and the grammar follow the [curriculum of the Instituto Cervantes](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm).
 Verbs with a new vowel, `me levanto` and `voy a` are at A2 there. We teach them at A1, because nobody can talk about
-their day or their plans without them.
+their day or their plans without them. The B1 list is on [its own page](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_b1-b2.htm).
 
-**Next, in this order:** A2 with the two past tenses, then B1.
+**Next:** a native speaker reads the texts, then more practice in the topics that exist.
 
 LanguageTool has checked the spelling and the grammar, and the gender of every noun is compared with Wiktionary. No
 native speaker has read the texts yet.
