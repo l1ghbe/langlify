@@ -370,6 +370,9 @@ def check_levels(content: Content) -> None:
                 check_text(f"{name} {area.code} {task.id}", texts)
 
 
+NO_MARKS = str.maketrans("", "", "[]")
+
+
 def check_comparisons(content: Content) -> None:
     """Every form is in its case, and it is a form of the word that is compared."""
     for item in content.comparisons:
@@ -384,6 +387,28 @@ def check_comparisons(content: Content) -> None:
                 )
                 case = CASE_TAGS[cue.topic]
                 report(case in cases, "compare", word.word, form.text, case, sorted(cases))
+
+
+def check_tenses(content: Content) -> None:
+    """Every form belongs to the verb, to its tense and to its person."""
+    names = {"past": "past", "now": "present", "future": "future", "would": "would"}
+    for page in content.tenses:
+        for verb in page.verbs:
+            for tense, item in zip(page.tenses, verb.tenses, strict=True):
+                check_text(f"tenses {verb.verb}", [item.example.text.translate(NO_MARKS)])
+                for place, texts in enumerate(item.forms):
+                    number, person = ("sg", "pl")[place // 3], str(place % 3 + 1)
+                    for text in texts:
+                        [form] = marked_words(text)
+                        lemmas = ["być"] if " " in text else verb.verb.split(", ")
+                        found = verb_forms(form)
+                        forms = set().union(*(found.get(lemma, set()) for lemma in lemmas))
+                        ok = any(
+                            (parts := name.split(":"))[:2] == [names[tense.place], number]
+                            and person in parts
+                            for name in forms
+                        )
+                        report(ok, "tenses", verb.verb, tense.name, text, sorted(forms))
 
 
 def check_sheets(content: Content) -> None:
@@ -467,6 +492,7 @@ def main() -> int:
     check_levels(content)
     check_comparisons(content)
     check_sheets(content)
+    check_tenses(content)
     check_stories(content)
     check_keys(content)
     return 1 if problems else 0

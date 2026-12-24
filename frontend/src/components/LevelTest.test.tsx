@@ -25,7 +25,7 @@ const home: HomeData = {
   levels: [level],
   exams: [],
   sections: [
-    { code: "pl.case", title: "", about: "", has_comparison: false, has_sheet: false, topics: [topic] },
+    { code: "pl.case", title: "", about: "", has_comparison: false, has_sheet: false, has_tenses: false, topics: [topic] },
   ],
   stories: [],
   keys: { found: 0, total: 0 },

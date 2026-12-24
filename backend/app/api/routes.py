@@ -50,6 +50,7 @@ from app.api.schemas import (
     StoryCardOut,
     StoryOut,
     StoryStepIn,
+    TensesOut,
     TestAnswersIn,
     TopicOut,
     WordListOut,
@@ -76,7 +77,14 @@ from app.services.exams import (
     save_draft,
     set_goal,
 )
-from app.services.home import PartProgress, is_level, read_comparison, read_days, read_home
+from app.services.home import (
+    PartProgress,
+    is_level,
+    read_comparison,
+    read_days,
+    read_home,
+    read_tenses,
+)
 from app.services.keys import find_key, list_keys
 from app.services.languages import (
     UnknownLanguageError,
@@ -270,6 +278,7 @@ def read_home_screen(
                 about=section.about[language],
                 has_comparison=section.comparison is not None,
                 has_sheet=bool(section.comparison and section.comparison.get("sheet")),
+                has_tenses=section.tenses is not None,
                 topics=[topic(item, parts) for item, parts in topics],
             )
             for section, topics in home.sections
@@ -325,6 +334,14 @@ def compare_topics(
 ) -> ComparisonOut:
     """One word in every topic of a section."""
     return ComparisonOut.of(read_comparison(session, user, code), language)
+
+
+@router.get("/sections/{code}/tenses")
+def show_tenses(
+    code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
+) -> TensesOut:
+    """A few verbs in all tenses, on one line."""
+    return TensesOut.of(read_tenses(session, user, code), language)
 
 
 def _drafts(

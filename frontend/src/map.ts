@@ -31,6 +31,7 @@ export type Screen =
   | { kind: "section"; section: Section }
   | { kind: "comparison"; section: Section }
   | { kind: "sheet"; section: Section }
+  | { kind: "tenses"; section: Section }
   | { kind: "keys" }
   | { kind: "language" }
   | { kind: "stories" }
@@ -62,6 +63,8 @@ export const comparisonPath = (section: { code: string }) => `${codePath(section
 
 export const sheetPath = (section: { code: string }) => `${codePath(section.code)}/endings`;
 
+export const tensesPath = (section: { code: string }) => `${codePath(section.code)}/tenses`;
+
 export const storiesPath = (home: HomeData) => codePath(`${home.language}.stories`);
 
 /** All sections on one screen: a phone has no place for a tab for each. */
@@ -91,6 +94,8 @@ export function findScreen(home: HomeData, path: string): Screen {
   if (compared) return { kind: "comparison", section: compared };
   const withSheet = home.sections.find((item) => item.has_sheet && sheetPath(item) === path);
   if (withSheet) return { kind: "sheet", section: withSheet };
+  const withTenses = home.sections.find((item) => item.has_tenses && tensesPath(item) === path);
+  if (withTenses) return { kind: "tenses", section: withTenses };
   for (const level of home.levels.filter((item) => item.has_page)) {
     if (path === levelPath(home, level)) return { kind: "level", level };
     if (path === levelTestPath(home, level)) return { kind: "levelTest", level };

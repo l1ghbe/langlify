@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import type { HomeData, Section, Topic } from "../api/client";
 import { useI18n } from "../i18n";
-import { comparisonPath, partPath, sheetPath } from "../map";
+import { comparisonPath, partPath, sheetPath, tensesPath } from "../map";
 import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { BackLink } from "./BackLink";
@@ -102,6 +102,13 @@ export function SectionScreen({ section, level, back }: SectionProps) {
       {back && <BackLink {...back} />}
       <Title id="screen-title" className="screen-title" text={section.title} />
       <p className="screen-about">{section.about}</p>
+      {section.has_tenses && (
+        <div className="section-tools">
+          <Link className="secondary" href={tensesPath(section)}>
+            {t("tenses")}
+          </Link>
+        </div>
+      )}
       {(section.has_comparison || section.has_sheet) && (
         <div className="section-tools">
           {section.has_sheet && (

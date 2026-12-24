@@ -32,10 +32,11 @@ import { SheetScreen } from "./components/SheetScreen";
 import { HomeSkeleton, mayHaveTabs, Skeleton, TabsSkeleton } from "./components/Skeleton";
 import { Stories, StoryScreen } from "./components/Stories";
 import { type Tab, Tabs } from "./components/Tabs";
+import { TensesScreen } from "./components/TensesScreen";
 import { TopicStart } from "./components/TopicStart";
 import { createTranslator, I18nContext, type Language, useI18n } from "./i18n";
 import { guessLanguage, LANGUAGES } from "./languages";
-import { findScreen, partPath, placesByCode, type Screen, storiesPath, topicsPath } from "./map";
+import { findScreen, partPath, placesByCode, type Screen, storiesPath, topicsOf, topicsPath } from "./map";
 import { useIsPhone } from "./phone";
 import { codePath, HOME, Link, navigate, usePath } from "./router";
 import { LettersContext, TargetLanguageContext } from "./targetLanguage";
@@ -86,6 +87,8 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted, onLea
       return <ComparisonScreen section={screen.section} />;
     case "sheet":
       return <SheetScreen section={screen.section} />;
+    case "tenses":
+      return <TensesScreen section={screen.section} topics={topicsOf(home)} />;
     case "keys":
       return <KeysScreen key={me.base_language} known={me.base_language} />;
     case "language":
