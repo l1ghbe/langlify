@@ -41,6 +41,9 @@ function Checkpoint({ checkpoint, home, next, onLevel }: CheckpointProps) {
   const title = t(texts.title, { level: code });
   const level = home.levels.find((item) => item.code === code);
   const exam = home.exams.find((item) => item.level === code && item.has_test);
+  // Nobody is sent back to the alphabet after B1.
+  const codes = home.levels.map((item) => item.code);
+  const isAhead = next && codes.indexOf(next.part.level) >= codes.indexOf(code);
   const href = kind === "exam" ? exam && testPath(exam) : level && levelTestPath(home, level);
   return (
     <section className="today">
@@ -58,7 +61,7 @@ function Checkpoint({ checkpoint, home, next, onLevel }: CheckpointProps) {
             </Link>
           )
         )}
-        {kind !== "next" && next && (
+        {kind !== "next" && isAhead && (
           <Link className="quiet" href={partPath(next.topic, next.part)}>
             {t("checkLater", { name: next.topic.name })}
           </Link>
