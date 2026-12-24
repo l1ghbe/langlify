@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.services",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-srv-001",
+      "kind": "word",
+      "before": "Name, Adresse, Datum: Füllen Sie das ",
+      "after": " aus.",
+      "options": [
+        "Paket",
+        "Konto",
+        "Formular"
+      ],
+      "accepted": [
+        "Formular"
+      ],
+      "translation": {
+        "ru": "Имя, адрес, дата: заполните бланк.",
+        "en": "Name, address, date: fill in the form."
+      },
+      "reason": {
+        "ru": "Das Formular это бланк.",
+        "en": "Das Formular is a form."
+      },
+      "mistakes": {
+        "Paket": {
+          "ru": "Посылку не заполняют.",
+          "en": "You do not fill in a parcel."
+        },
+        "Konto": {
+          "ru": "Счёт не заполняют.",
+          "en": "You do not fill in an account."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-002",
+      "kind": "word",
+      "before": "Ihr Name hier unten, bitte: Sie müssen noch ",
+      "after": ".",
+      "options": [
+        "abholen",
+        "unterschreiben",
+        "abheben"
+      ],
+      "accepted": [
+        "unterschreiben"
+      ],
+      "translation": {
+        "ru": "Ваше имя здесь внизу: вам нужно ещё подписать.",
+        "en": "Your name down here, please: you still have to sign."
+      },
+      "reason": {
+        "ru": "Unter-schreiben: под-писать.",
+        "en": "Unter-schreiben: write under."
+      },
+      "mistakes": {
+        "abholen": {
+          "ru": "Abholen это забирать.",
+          "en": "Abholen is to pick up."
+        },
+        "abheben": {
+          "ru": "Abheben это снимать деньги.",
+          "en": "Abheben is to withdraw money."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-003",
+      "kind": "word",
+      "before": "Ich brauche Bargeld. Wo kann ich Geld ",
+      "after": "?",
+      "options": [
+        "abheben",
+        "überweisen",
+        "unterschreiben"
+      ],
+      "accepted": [
+        "abheben"
+      ],
+      "translation": {
+        "ru": "Мне нужны наличные. Где можно снять деньги?",
+        "en": "I need cash. Where can I withdraw money?"
+      },
+      "reason": {
+        "ru": "Geld abheben это снять деньги.",
+        "en": "Geld abheben is to withdraw money."
+      },
+      "mistakes": {
+        "überweisen": {
+          "ru": "Перевод не даёт наличных.",
+          "en": "A transfer does not give you cash."
+        },
+        "unterschreiben": {
+          "ru": "Деньги не подписывают.",
+          "en": "You do not sign money."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-004",
+      "kind": "word",
+      "before": "Mein Geld ist auf dem ",
+      "after": ".",
+      "options": [
+        "Brief",
+        "Formular",
+        "Konto"
+      ],
+      "accepted": [
+        "Konto"
+      ],
+      "translation": {
+        "ru": "Мои деньги на счёте.",
+        "en": "My money is in the account."
+      },
+      "reason": {
+        "ru": "Das Konto это счёт в банке.",
+        "en": "Das Konto is a bank account."
+      },
+      "mistakes": {
+        "Brief": {
+          "ru": "На письме деньги не держат.",
+          "en": "You do not keep money on a letter."
+        },
+        "Formular": {
+          "ru": "На бланке деньги не держат.",
+          "en": "You do not keep money on a form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-005",
+      "kind": "word",
+      "before": "Das ",
+      "after": " ist schwer. Was ist drin?",
+      "options": [
+        "Adresse",
+        "Paket",
+        "Konto"
+      ],
+      "accepted": [
+        "Paket"
+      ],
+      "translation": {
+        "ru": "Посылка тяжёлая. Что внутри?",
+        "en": "The parcel is heavy. What is inside?"
+      },
+      "reason": {
+        "ru": "Das Paket это посылка.",
+        "en": "Das Paket is a parcel."
+      },
+      "mistakes": {
+        "Adresse": {
+          "ru": "Die Adresse, и она ничего не весит.",
+          "en": "It is die Adresse, and it weighs nothing."
+        },
+        "Konto": {
+          "ru": "Счёт ничего не весит.",
+          "en": "An account weighs nothing."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-006",
+      "kind": "word",
+      "before": "Ich habe eine neue Wohnung und muss mich beim Amt ",
+      "after": ".",
+      "options": [
+        "anmelden",
+        "überweisen",
+        "unterschreiben"
+      ],
+      "accepted": [
+        "anmelden"
+      ],
+      "translation": {
+        "ru": "У меня новая квартира, и мне нужно зарегистрироваться.",
+        "en": "I have a new flat and I have to register at the office."
+      },
+      "reason": {
+        "ru": "Sich anmelden: в Германии регистрируют новый адрес.",
+        "en": "Sich anmelden: in Germany you register a new address."
+      },
+      "mistakes": {
+        "überweisen": {
+          "ru": "Переводят деньги, а не себя.",
+          "en": "You transfer money, not yourself."
+        },
+        "unterschreiben": {
+          "ru": "С mich это не работает.",
+          "en": "It does not work with mich."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-007",
+      "kind": "word",
+      "before": "Ich ",
+      "after": " die 50 Euro online auf Ihr Konto.",
+      "options": [
+        "hebe",
+        "hole",
+        "überweise"
+      ],
+      "accepted": [
+        "überweise"
+      ],
+      "translation": {
+        "ru": "Я переведу 50 евро онлайн на ваш счёт.",
+        "en": "I will transfer the 50 euros online to your account."
+      },
+      "reason": {
+        "ru": "Überweisen это перевести деньги.",
+        "en": "Überweisen is to transfer money."
+      },
+      "mistakes": {
+        "hebe": {
+          "ru": "Abheben это снимать, и там нужно ab.",
+          "en": "Abheben is to withdraw, and it needs ab."
+        },
+        "hole": {
+          "ru": "Abholen это забирать, и там нужно ab.",
+          "en": "Abholen is to pick up, and it needs ab."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-008",
+      "kind": "word",
+      "before": "Ihr Paket ist da. Sie können es bei der Post ",
+      "after": ".",
+      "options": [
+        "ausfüllen",
+        "abholen",
+        "anmelden"
+      ],
+      "accepted": [
+        "abholen"
+      ],
+      "translation": {
+        "ru": "Ваша посылка пришла. Её можно забрать на почте.",
+        "en": "Your parcel is here. You can pick it up at the post office."
+      },
+      "reason": {
+        "ru": "Abholen это забрать.",
+        "en": "Abholen is to pick up."
+      },
+      "mistakes": {
+        "ausfüllen": {
+          "ru": "Заполняют бланк, а не посылку.",
+          "en": "You fill in a form, not a parcel."
+        },
+        "anmelden": {
+          "ru": "Anmelden это регистрировать.",
+          "en": "Anmelden is to register."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-009",
+      "kind": "word",
+      "before": "Pass, Foto, Vertrag: Haben Sie alle ",
+      "after": "?",
+      "options": [
+        "Unterlagen",
+        "Adressen",
+        "Briefe"
+      ],
+      "accepted": [
+        "Unterlagen"
+      ],
+      "translation": {
+        "ru": "Паспорт, фото, договор: у вас все документы?",
+        "en": "Passport, photo, contract: do you have all the papers?"
+      },
+      "reason": {
+        "ru": "Die Unterlagen это все нужные бумаги вместе.",
+        "en": "Die Unterlagen are all the papers that you need."
+      },
+      "mistakes": {
+        "Adressen": {
+          "ru": "Паспорт и фото это не адреса.",
+          "en": "A passport and a photo are not addresses."
+        },
+        "Briefe": {
+          "ru": "Паспорт и фото это не письма.",
+          "en": "A passport and a photo are not letters."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-010",
+      "kind": "word",
+      "before": "Wie ist Ihre ",
+      "after": "? – Gartenstraße 12.",
+      "options": [
+        "Konto",
+        "Brief",
+        "Adresse"
+      ],
+      "accepted": [
+        "Adresse"
+      ],
+      "translation": {
+        "ru": "Какой у вас адрес? – Гартенштрассе, 12.",
+        "en": "What is your address? – Gartenstraße 12."
+      },
+      "reason": {
+        "ru": "Die Adresse, с двумя s и одной d.",
+        "en": "Die Adresse, with one d."
+      },
+      "mistakes": {
+        "Konto": {
+          "ru": "Das Konto: было бы Ihr Konto.",
+          "en": "Das Konto would need Ihr Konto."
+        },
+        "Brief": {
+          "ru": "Der Brief: было бы Ihr Brief.",
+          "en": "Der Brief would need Ihr Brief."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nein, nur einen Brief.",
+        "Ja, um halb zehn.",
+        "Ja, bei der Bank."
+      ],
+      "accepted": [
+        "Ja, um halb zehn."
+      ],
+      "say": "Haben Sie einen Termin?",
+      "translation": {
+        "ru": "Вы записаны?",
+        "en": "Do you have an appointment?"
+      },
+      "reason": {
+        "ru": "«Да, на половину десятого.» Termin это назначенное время.",
+        "en": "“Yes, at half past nine.” Termin is a fixed time."
+      },
+      "mistakes": {
+        "Nein, nur einen Brief.": {
+          "ru": "Это «Нет, только письмо.» Termin это назначенное время.",
+          "en": "This says “No, only a letter.” Termin is a fixed time."
+        },
+        "Ja, bei der Bank.": {
+          "ru": "Это «Да, в банке.» Termin это назначенное время.",
+          "en": "This says “Yes, at the bank.” Termin is a fixed time."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Heute noch, bitte.",
+        "Hier unten rechts.",
+        "Mit der Post."
+      ],
+      "accepted": [
+        "Hier unten rechts."
+      ],
+      "say": "Wo muss ich unterschreiben?",
+      "translation": {
+        "ru": "Где мне подписать?",
+        "en": "Where do I have to sign?"
+      },
+      "reason": {
+        "ru": "«Здесь внизу справа.» Wo спрашивает о месте.",
+        "en": "“Here at the bottom right.” Wo asks for a place."
+      },
+      "mistakes": {
+        "Heute noch, bitte.": {
+          "ru": "Это «Сегодня же, пожалуйста.» Wo спрашивает о месте.",
+          "en": "This says “Today, please.” Wo asks for a place."
+        },
+        "Mit der Post.": {
+          "ru": "Это «По почте.» Wo спрашивает о месте.",
+          "en": "This says “By post.” Wo asks for a place."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-013",
+      "kind": "listen",
+      "accepted": [
+        "Das Paket kommt morgen an."
+      ],
+      "extra": [
+        "eröffnen",
+        "noch"
+      ],
+      "translation": {
+        "ru": "Посылка придёт завтра.",
+        "en": "The parcel arrives tomorrow."
+      },
+      "reason": {
+        "ru": "das Paket: посылка.",
+        "en": "das Paket: parcel."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-srv-014",
+      "kind": "listen",
+      "accepted": [
+        "Haben Sie alle Unterlagen dabei?"
+      ],
+      "extra": [
+        "morgen",
+        "ein"
+      ],
+      "translation": {
+        "ru": "У вас все документы с собой?",
+        "en": "Do you have all your papers with you?"
+      },
+      "reason": {
+        "ru": "die Unterlagen: документы, бумаги.",
+        "en": "die Unterlagen: papers, documents."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

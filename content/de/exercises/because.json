@@ -1,0 +1,483 @@
+{
+  "skill": "de.sentence.because",
+  "sources": [
+    "https://elon.io/grammar/german/syntax/subordinate-clause-verb-final",
+    "https://elon.io/grammar/german/syntax/dass-clauses-and-complement",
+    "https://elon.io/grammar/german/conjunctions/causal-weil-da-denn",
+    "https://elon.io/grammar/german/choosing/als-vs-wenn-vs-wann"
+  ],
+  "exercises": [
+    {
+      "id": "de-bec-001",
+      "kind": "word",
+      "before": "Ich esse, weil ich Hunger ",
+      "after": ".",
+      "options": [
+        "bin",
+        "hat",
+        "habe"
+      ],
+      "accepted": [
+        "habe"
+      ],
+      "translation": {
+        "ru": "Я ем, потому что голоден.",
+        "en": "I am eating because I am hungry."
+      },
+      "reason": {
+        "ru": "Weil отправляет habe в конец.",
+        "en": "Weil sends habe to the end."
+      },
+      "mistakes": {
+        "bin": {
+          "ru": "Голод по-немецки «имеют».",
+          "en": "Hunger is something you have in German."
+        },
+        "hat": {
+          "ru": "Hat говорят er и sie.",
+          "en": "Hat goes with er and sie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-002",
+      "kind": "word",
+      "before": "Er kommt nicht, weil ",
+      "after": ".",
+      "options": [
+        "er ist krank",
+        "er krank ist",
+        "ist er krank"
+      ],
+      "accepted": [
+        "er krank ist"
+      ],
+      "translation": {
+        "ru": "Он не придёт, потому что болеет.",
+        "en": "He is not coming because he is ill."
+      },
+      "reason": {
+        "ru": "Weil er krank ist: ist последнее.",
+        "en": "Weil er krank ist: ist is last."
+      },
+      "mistakes": {
+        "er ist krank": {
+          "ru": "После weil глагол уходит в конец.",
+          "en": "After weil the verb goes to the end."
+        },
+        "ist er krank": {
+          "ru": "Такой порядок у вопроса.",
+          "en": "This is the order of a question."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-003",
+      "kind": "word",
+      "before": "Ich glaube, ",
+      "after": " der Zug um zehn fährt.",
+      "options": [
+        "dass",
+        "das",
+        "weil"
+      ],
+      "accepted": [
+        "dass"
+      ],
+      "translation": {
+        "ru": "Я думаю, что поезд едет в десять.",
+        "en": "I think that the train leaves at ten."
+      },
+      "reason": {
+        "ru": "Dass с двумя s это «что».",
+        "en": "Dass with two s means that."
+      },
+      "mistakes": {
+        "das": {
+          "ru": "Das с одной s это артикль или «это».",
+          "en": "Das with one s is an article or “this”."
+        },
+        "weil": {
+          "ru": "Думают, «что», а не «потому что».",
+          "en": "You think that, not because."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-004",
+      "kind": "word",
+      "before": "",
+      "after": " du Zeit hast, gehen wir ins Kino.",
+      "options": [
+        "Dass",
+        "Denn",
+        "Wenn"
+      ],
+      "accepted": [
+        "Wenn"
+      ],
+      "translation": {
+        "ru": "Если у тебя есть время, пойдём в кино.",
+        "en": "If you have time, we will go to the cinema."
+      },
+      "reason": {
+        "ru": "Wenn это «если» и «когда».",
+        "en": "Wenn is both if and when."
+      },
+      "mistakes": {
+        "Dass": {
+          "ru": "Dass это «что».",
+          "en": "Dass is “that”."
+        },
+        "Denn": {
+          "ru": "Denn не ставят в начало такой фразы.",
+          "en": "Denn does not open a sentence like this."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-005",
+      "kind": "word",
+      "before": "Wenn es regnet, ",
+      "after": " zu Hause.",
+      "options": [
+        "wir bleiben",
+        "bleiben wir",
+        "bleibt wir"
+      ],
+      "accepted": [
+        "bleiben wir"
+      ],
+      "translation": {
+        "ru": "Если идёт дождь, мы остаёмся дома.",
+        "en": "If it rains, we stay at home."
+      },
+      "reason": {
+        "ru": "Вся фраза с wenn это первое место.",
+        "en": "The whole wenn part counts as the first place."
+      },
+      "mistakes": {
+        "wir bleiben": {
+          "ru": "Первое место занято, дальше идёт глагол.",
+          "en": "The first place is taken, so the verb is next."
+        },
+        "bleibt wir": {
+          "ru": "С wir глагол на -en.",
+          "en": "With wir the verb ends in -en."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-006",
+      "kind": "word",
+      "before": "Sie lernt Deutsch, weil sie in Wien arbeiten ",
+      "after": ".",
+      "options": [
+        "will",
+        "wollt",
+        "wollen"
+      ],
+      "accepted": [
+        "will"
+      ],
+      "translation": {
+        "ru": "Она учит немецкий, потому что хочет работать в Вене.",
+        "en": "She is learning German because she wants to work in Vienna."
+      },
+      "reason": {
+        "ru": "Два глагола: arbeiten, а за ним will, самое последнее.",
+        "en": "Two verbs: arbeiten, and then will, the very last."
+      },
+      "mistakes": {
+        "wollt": {
+          "ru": "Wollt говорят ihr.",
+          "en": "Wollt goes with ihr."
+        },
+        "wollen": {
+          "ru": "Она одна: will.",
+          "en": "She is one person: will."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-007",
+      "kind": "word",
+      "before": "Ich weiß, dass du recht ",
+      "after": ".",
+      "options": [
+        "bist",
+        "hat",
+        "hast"
+      ],
+      "accepted": [
+        "hast"
+      ],
+      "translation": {
+        "ru": "Я знаю, что ты прав.",
+        "en": "I know that you are right."
+      },
+      "reason": {
+        "ru": "Du hast recht, а после dass hast в конце.",
+        "en": "Du hast recht, and after dass hast goes to the end."
+      },
+      "mistakes": {
+        "bist": {
+          "ru": "Правоту по-немецки «имеют».",
+          "en": "In German you “have” right."
+        },
+        "hat": {
+          "ru": "Hat говорят er и sie.",
+          "en": "Hat goes with er and sie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-008",
+      "kind": "word",
+      "before": "Ich nehme ein Taxi, ",
+      "after": " ich bin müde.",
+      "options": [
+        "weil",
+        "denn",
+        "dass"
+      ],
+      "accepted": [
+        "denn"
+      ],
+      "translation": {
+        "ru": "Я возьму такси, потому что устал.",
+        "en": "I am taking a taxi because I am tired."
+      },
+      "reason": {
+        "ru": "Глагол остался на месте, значит denn.",
+        "en": "The verb has not moved, so it is denn."
+      },
+      "mistakes": {
+        "weil": {
+          "ru": "После weil было бы ich müde bin.",
+          "en": "After weil it would be ich müde bin."
+        },
+        "dass": {
+          "ru": "Dass это «что».",
+          "en": "Dass is “that”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-009",
+      "kind": "word",
+      "before": "Er sagt, dass er gestern angerufen ",
+      "after": ".",
+      "options": [
+        "hat",
+        "ist",
+        "habt"
+      ],
+      "accepted": [
+        "hat"
+      ],
+      "translation": {
+        "ru": "Он говорит, что вчера звонил.",
+        "en": "He says that he called yesterday."
+      },
+      "reason": {
+        "ru": "Er hat angerufen, а после dass hat в самом конце.",
+        "en": "Er hat angerufen, and after dass hat goes to the very end."
+      },
+      "mistakes": {
+        "ist": {
+          "ru": "Anrufen берёт haben.",
+          "en": "Anrufen takes haben."
+        },
+        "habt": {
+          "ru": "Habt говорят ihr.",
+          "en": "Habt goes with ihr."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-010",
+      "kind": "word",
+      "before": "Ruf mich an, wenn du zu Hause ",
+      "after": ".",
+      "options": [
+        "sein",
+        "hast",
+        "bist"
+      ],
+      "accepted": [
+        "bist"
+      ],
+      "translation": {
+        "ru": "Позвони мне, когда будешь дома.",
+        "en": "Call me when you are at home."
+      },
+      "reason": {
+        "ru": "Wenn отправляет bist в конец.",
+        "en": "Wenn sends bist to the end."
+      },
+      "mistakes": {
+        "sein": {
+          "ru": "С du глагол bist.",
+          "en": "With du the verb is bist."
+        },
+        "hast": {
+          "ru": "Дома «есть», а не «имеют».",
+          "en": "You are at home, you do not have it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-011",
+      "kind": "order",
+      "accepted": [
+        "Ich komme nicht, weil ich keine Zeit habe."
+      ],
+      "extra": [
+        "denn"
+      ],
+      "translation": {
+        "ru": "Я не приду, потому что у меня нет времени.",
+        "en": "I am not coming because I have no time."
+      },
+      "reason": {
+        "ru": "Habe уходит в самый конец.",
+        "en": "Habe goes to the very end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-012",
+      "kind": "order",
+      "accepted": [
+        "Ich hoffe, dass es dir gut geht."
+      ],
+      "extra": [
+        "das"
+      ],
+      "translation": {
+        "ru": "Надеюсь, что у тебя всё хорошо.",
+        "en": "I hope that you are well."
+      },
+      "reason": {
+        "ru": "Dass, а geht последнее.",
+        "en": "Dass, and geht is last."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-013",
+      "kind": "correct",
+      "accepted": [
+        "Ich glaube, dass er zu Hause ist."
+      ],
+      "wrong": "Ich glaube, das er zu Hause ist.",
+      "translation": {
+        "ru": "Я думаю, что он дома.",
+        "en": "I think that he is at home."
+      },
+      "reason": {
+        "ru": "Союз «что» пишут с двумя s: dass.",
+        "en": "Between two parts of a sentence it is dass, with two s."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-bec-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich gehe nach Hause, weil ich müde bin."
+      ],
+      "hint": "weil, müde",
+      "translation": {
+        "ru": "Я иду домой, потому что устал.",
+        "en": "I am going home because I am tired."
+      },
+      "reason": {
+        "ru": "Weil ich müde bin: bin в конце.",
+        "en": "Weil ich müde bin: bin is at the end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

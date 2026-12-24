@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.shopping",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-shp-001",
+      "kind": "word",
+      "before": "2000 Euro für einen Stuhl? Das ist sehr ",
+      "after": "!",
+      "options": [
+        "billig",
+        "offen",
+        "teuer"
+      ],
+      "accepted": [
+        "teuer"
+      ],
+      "translation": {
+        "ru": "2000 евро за стул? Это очень дорого!",
+        "en": "2000 euros for a chair? That is very expensive!"
+      },
+      "reason": {
+        "ru": "Teuer это дорогой.",
+        "en": "Teuer means expensive."
+      },
+      "mistakes": {
+        "billig": {
+          "ru": "Billig это «дешёвый».",
+          "en": "Billig means “cheap”."
+        },
+        "offen": {
+          "ru": "Offen это «открытый».",
+          "en": "Offen means “open”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-002",
+      "kind": "word",
+      "before": "Bitte zahlen Sie an der ",
+      "after": ".",
+      "options": [
+        "Tüte",
+        "Kasse",
+        "Küche"
+      ],
+      "accepted": [
+        "Kasse"
+      ],
+      "translation": {
+        "ru": "Платите, пожалуйста, на кассе.",
+        "en": "Please pay at the checkout."
+      },
+      "reason": {
+        "ru": "Die Kasse это касса.",
+        "en": "Die Kasse is a checkout."
+      },
+      "mistakes": {
+        "Tüte": {
+          "ru": "Tüte это пакет.",
+          "en": "Tüte is a bag."
+        },
+        "Küche": {
+          "ru": "Küche это кухня.",
+          "en": "Küche is a kitchen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-003",
+      "kind": "word",
+      "before": "Ich habe keine Karte. Ich zahle ",
+      "after": ".",
+      "options": [
+        "bar",
+        "teuer",
+        "offen"
+      ],
+      "accepted": [
+        "bar"
+      ],
+      "translation": {
+        "ru": "У меня нет карты. Я плачу наличными.",
+        "en": "I have no card. I pay in cash."
+      },
+      "reason": {
+        "ru": "Bar это наличными.",
+        "en": "Bar means in cash."
+      },
+      "mistakes": {
+        "teuer": {
+          "ru": "Teuer это «дорогой».",
+          "en": "Teuer means “expensive”."
+        },
+        "offen": {
+          "ru": "Offen это «открытый».",
+          "en": "Offen means “open”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-004",
+      "kind": "word",
+      "before": "Ein ",
+      "after": " Kartoffeln, bitte.",
+      "options": [
+        "Preis",
+        "Geld",
+        "Kilo"
+      ],
+      "accepted": [
+        "Kilo"
+      ],
+      "translation": {
+        "ru": "Килограмм картошки, пожалуйста.",
+        "en": "A kilo of potatoes, please."
+      },
+      "reason": {
+        "ru": "Ein Kilo Kartoffeln, без «из».",
+        "en": "Ein Kilo Kartoffeln, with no “of”."
+      },
+      "mistakes": {
+        "Preis": {
+          "ru": "Preis это цена.",
+          "en": "Preis is a price."
+        },
+        "Geld": {
+          "ru": "Geld это деньги.",
+          "en": "Geld is money."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-005",
+      "kind": "word",
+      "before": "Heute ist Sonntag, der Supermarkt ist ",
+      "after": ".",
+      "options": [
+        "billig",
+        "geschlossen",
+        "offen"
+      ],
+      "accepted": [
+        "geschlossen"
+      ],
+      "translation": {
+        "ru": "Сегодня воскресенье, супермаркет закрыт.",
+        "en": "Today is Sunday, and the supermarket is closed."
+      },
+      "reason": {
+        "ru": "Geschlossen это закрытый.",
+        "en": "Geschlossen means closed."
+      },
+      "mistakes": {
+        "billig": {
+          "ru": "Billig это «дешёвый».",
+          "en": "Billig means “cheap”."
+        },
+        "offen": {
+          "ru": "По воскресеньям магазины в Германии обычно закрыты.",
+          "en": "Shops in Germany are usually closed on Sunday."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-006",
+      "kind": "word",
+      "before": "Kaffee für nur 3 Euro! Das ist ein gutes ",
+      "after": ".",
+      "options": [
+        "Angebot",
+        "Geld",
+        "Büro"
+      ],
+      "accepted": [
+        "Angebot"
+      ],
+      "translation": {
+        "ru": "Кофе всего за 3 евро! Это хорошая акция.",
+        "en": "Coffee for only 3 euros! That is a good offer."
+      },
+      "reason": {
+        "ru": "Das Angebot это акция или предложение.",
+        "en": "Das Angebot is an offer."
+      },
+      "mistakes": {
+        "Geld": {
+          "ru": "Geld это деньги.",
+          "en": "Geld is money."
+        },
+        "Büro": {
+          "ru": "Büro это офис.",
+          "en": "Büro is an office."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-007",
+      "kind": "word",
+      "before": "Brauchen Sie eine ",
+      "after": "? – Nein, ich habe eine Tasche.",
+      "options": [
+        "Kasse",
+        "Wohnung",
+        "Tüte"
+      ],
+      "accepted": [
+        "Tüte"
+      ],
+      "translation": {
+        "ru": "Вам нужен пакет? – Нет, у меня есть сумка.",
+        "en": "Do you need a bag? – No, I have a bag of my own."
+      },
+      "reason": {
+        "ru": "Die Tüte это пакет, die Tasche сумка.",
+        "en": "Die Tüte is a carrier bag, die Tasche is your own bag."
+      },
+      "mistakes": {
+        "Kasse": {
+          "ru": "Кассу с собой не берут.",
+          "en": "You do not take a checkout with you."
+        },
+        "Wohnung": {
+          "ru": "Wohnung это квартира.",
+          "en": "Wohnung is a flat."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-008",
+      "kind": "word",
+      "before": "Nur ein Euro? Das ist ja ",
+      "after": "!",
+      "options": [
+        "teuer",
+        "billig",
+        "geschlossen"
+      ],
+      "accepted": [
+        "billig"
+      ],
+      "translation": {
+        "ru": "Всего один евро? Как дёшево!",
+        "en": "Only one euro? That is cheap!"
+      },
+      "reason": {
+        "ru": "Billig это дешёвый.",
+        "en": "Billig means cheap."
+      },
+      "mistakes": {
+        "teuer": {
+          "ru": "Teuer это «дорогой».",
+          "en": "Teuer means “expensive”."
+        },
+        "geschlossen": {
+          "ru": "Geschlossen это «закрытый».",
+          "en": "Geschlossen means “closed”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-009",
+      "kind": "word",
+      "before": "Kann ich mit Karte ",
+      "after": "?",
+      "options": [
+        "bezahlen",
+        "einkaufen",
+        "kosten"
+      ],
+      "accepted": [
+        "bezahlen"
+      ],
+      "translation": {
+        "ru": "Можно заплатить картой?",
+        "en": "Can I pay by card?"
+      },
+      "reason": {
+        "ru": "Bezahlen это платить.",
+        "en": "Bezahlen is to pay."
+      },
+      "mistakes": {
+        "einkaufen": {
+          "ru": "Einkaufen это ходить за покупками, а картой платят.",
+          "en": "Einkaufen is to do the shopping. With a card you pay."
+        },
+        "kosten": {
+          "ru": "Kosten говорят о цене вещи.",
+          "en": "Kosten is about the price of a thing."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-010",
+      "kind": "word",
+      "before": "Ist der Laden noch ",
+      "after": "? – Ja, bis zehn Uhr.",
+      "options": [
+        "geschlossen",
+        "bar",
+        "offen"
+      ],
+      "accepted": [
+        "offen"
+      ],
+      "translation": {
+        "ru": "Магазин ещё открыт? – Да, до десяти.",
+        "en": "Is the shop still open? – Yes, until ten."
+      },
+      "reason": {
+        "ru": "Offen почти как open.",
+        "en": "Offen is nearly the same as open."
+      },
+      "mistakes": {
+        "geschlossen": {
+          "ru": "Ответ «да, до десяти» значит, что он открыт.",
+          "en": "The answer “yes, until ten” means that it is open."
+        },
+        "bar": {
+          "ru": "Bar это «наличными».",
+          "en": "Bar means “in cash”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Mit Karte, bitte.",
+        "Nein, das ist zu teuer.",
+        "Bis zwanzig Uhr."
+      ],
+      "accepted": [
+        "Mit Karte, bitte."
+      ],
+      "say": "Zahlen Sie bar oder mit Karte?",
+      "translation": {
+        "ru": "Вы платите наличными или картой?",
+        "en": "Are you paying in cash or by card?"
+      },
+      "reason": {
+        "ru": "«Картой, пожалуйста.» Oder предлагает выбор из двух.",
+        "en": "“By card, please.” Oder gives you two things to choose from."
+      },
+      "mistakes": {
+        "Nein, das ist zu teuer.": {
+          "ru": "Это «Нет, это слишком дорого.» Oder предлагает выбор из двух.",
+          "en": "This says “No, that is too expensive.” Oder gives you two things to choose from."
+        },
+        "Bis zwanzig Uhr.": {
+          "ru": "Это «До двадцати часов.» Oder предлагает выбор из двух.",
+          "en": "This says “Until eight in the evening.” Oder gives you two things to choose from."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ein Kilo, bitte.",
+        "Ja, sie sind frisch.",
+        "Zwei Euro das Kilo."
+      ],
+      "accepted": [
+        "Zwei Euro das Kilo."
+      ],
+      "say": "Was kosten die Tomaten?",
+      "translation": {
+        "ru": "Сколько стоят помидоры?",
+        "en": "How much are the tomatoes?"
+      },
+      "reason": {
+        "ru": "«Два евро за килограмм.» Was kosten спрашивает о цене.",
+        "en": "“Two euros a kilo.” Was kosten asks for the price."
+      },
+      "mistakes": {
+        "Ein Kilo, bitte.": {
+          "ru": "Это «Килограмм, пожалуйста.» Was kosten спрашивает о цене.",
+          "en": "This says “One kilo, please.” Was kosten asks for the price."
+        },
+        "Ja, sie sind frisch.": {
+          "ru": "Это «Да, они свежие.» Was kosten спрашивает о цене.",
+          "en": "This says “Yes, they are fresh.” Was kosten asks for the price."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-013",
+      "kind": "listen",
+      "accepted": [
+        "Die Kasse ist dort hinten."
+      ],
+      "extra": [
+        "bis",
+        "habe"
+      ],
+      "translation": {
+        "ru": "Касса там, в глубине.",
+        "en": "The checkout is over there at the back."
+      },
+      "reason": {
+        "ru": "die Kasse: касса.",
+        "en": "die Kasse: checkout."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-shp-014",
+      "kind": "listen",
+      "accepted": [
+        "Die Butter ist im Angebot."
+      ],
+      "extra": [
+        "hinten",
+        "alles"
+      ],
+      "translation": {
+        "ru": "Масло сегодня по акции.",
+        "en": "Butter is on offer."
+      },
+      "reason": {
+        "ru": "das Angebot: акция, предложение.",
+        "en": "das Angebot: offer."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

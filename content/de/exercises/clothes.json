@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.clothes",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-clo-001",
+      "kind": "word",
+      "before": "Es ist kalt, zieh deine ",
+      "after": " an!",
+      "options": [
+        "Größe",
+        "Kleid",
+        "Jacke"
+      ],
+      "accepted": [
+        "Jacke"
+      ],
+      "translation": {
+        "ru": "Холодно, надень куртку!",
+        "en": "It is cold, put on your jacket!"
+      },
+      "reason": {
+        "ru": "Die Jacke это куртка.",
+        "en": "Die Jacke is a jacket."
+      },
+      "mistakes": {
+        "Größe": {
+          "ru": "Größe это размер.",
+          "en": "Größe is a size."
+        },
+        "Kleid": {
+          "ru": "Das Kleid: было бы dein Kleid.",
+          "en": "Das Kleid would need dein Kleid."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-002",
+      "kind": "word",
+      "before": "Welche ",
+      "after": " brauchen Sie? – 42.",
+      "options": [
+        "Farbe",
+        "Größe",
+        "Hose"
+      ],
+      "accepted": [
+        "Größe"
+      ],
+      "translation": {
+        "ru": "Какой вам нужен размер? – 42.",
+        "en": "What size do you need? – 42."
+      },
+      "reason": {
+        "ru": "Die Größe это размер.",
+        "en": "Die Größe is a size."
+      },
+      "mistakes": {
+        "Farbe": {
+          "ru": "42 это число, а не цвет.",
+          "en": "42 is a number, not a colour."
+        },
+        "Hose": {
+          "ru": "Ответ 42 это размер.",
+          "en": "The answer 42 is a size."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-003",
+      "kind": "word",
+      "before": "Die Schuhe sind Größe 38, ich habe 41. Sie ",
+      "after": " nicht.",
+      "options": [
+        "passen",
+        "gefallen",
+        "tragen"
+      ],
+      "accepted": [
+        "passen"
+      ],
+      "translation": {
+        "ru": "Туфли 38-го размера, а у меня 41-й. Они не подходят.",
+        "en": "The shoes are size 38, and I take 41. They do not fit."
+      },
+      "reason": {
+        "ru": "Passen это подходить по размеру.",
+        "en": "Passen is to fit."
+      },
+      "mistakes": {
+        "gefallen": {
+          "ru": "Они могут нравиться, но малы.",
+          "en": "You may like them, but they are too small."
+        },
+        "tragen": {
+          "ru": "Туфли сами ничего не носят.",
+          "en": "Shoes do not wear anything."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-004",
+      "kind": "word",
+      "before": "Kann ich die Hose ",
+      "after": "?",
+      "options": [
+        "passen",
+        "gefallen",
+        "anprobieren"
+      ],
+      "accepted": [
+        "anprobieren"
+      ],
+      "translation": {
+        "ru": "Можно примерить брюки?",
+        "en": "Can I try on the trousers?"
+      },
+      "reason": {
+        "ru": "Anprobieren это примерить.",
+        "en": "Anprobieren is to try on."
+      },
+      "mistakes": {
+        "passen": {
+          "ru": "Passen делают брюки, а не ты.",
+          "en": "It is the trousers that fit, not you."
+        },
+        "gefallen": {
+          "ru": "Нравятся брюки, а не ты.",
+          "en": "It is the trousers that you like."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-005",
+      "kind": "word",
+      "before": "Das Kleid ",
+      "after": " mir sehr! Ich nehme es.",
+      "options": [
+        "trägt",
+        "gefällt",
+        "kostet"
+      ],
+      "accepted": [
+        "gefällt"
+      ],
+      "translation": {
+        "ru": "Платье мне очень нравится! Я его беру.",
+        "en": "I like the dress a lot! I will take it."
+      },
+      "reason": {
+        "ru": "Gefallen: es gefällt mir.",
+        "en": "Gefallen: es gefällt mir."
+      },
+      "mistakes": {
+        "trägt": {
+          "ru": "Платье ничего не носит.",
+          "en": "A dress does not wear anything."
+        },
+        "kostet": {
+          "ru": "Kostet требует цену.",
+          "en": "Kostet needs a price."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-006",
+      "kind": "word",
+      "before": "Im Büro trägt er ein weißes ",
+      "after": ".",
+      "options": [
+        "Hemd",
+        "Schuh",
+        "Jacke"
+      ],
+      "accepted": [
+        "Hemd"
+      ],
+      "translation": {
+        "ru": "В офисе он носит белую рубашку.",
+        "en": "He wears a white shirt at the office."
+      },
+      "reason": {
+        "ru": "Das Hemd, ein weißes Hemd.",
+        "en": "Das Hemd, ein weißes Hemd."
+      },
+      "mistakes": {
+        "Schuh": {
+          "ru": "Der Schuh: было бы einen weißen Schuh.",
+          "en": "Der Schuh would need einen weißen Schuh."
+        },
+        "Jacke": {
+          "ru": "Die Jacke: было бы eine weiße Jacke.",
+          "en": "Die Jacke would need eine weiße Jacke."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-007",
+      "kind": "word",
+      "before": "An den Füßen trage ich ",
+      "after": ".",
+      "options": [
+        "Mäntel",
+        "Hemden",
+        "Schuhe"
+      ],
+      "accepted": [
+        "Schuhe"
+      ],
+      "translation": {
+        "ru": "На ногах я ношу туфли.",
+        "en": "I wear shoes on my feet."
+      },
+      "reason": {
+        "ru": "Der Schuh, die Schuhe: как shoe.",
+        "en": "Der Schuh, die Schuhe: like shoe."
+      },
+      "mistakes": {
+        "Mäntel": {
+          "ru": "Пальто на ногах не носят.",
+          "en": "You do not wear coats on your feet."
+        },
+        "Hemden": {
+          "ru": "Рубашки на ногах не носят.",
+          "en": "You do not wear shirts on your feet."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-008",
+      "kind": "word",
+      "before": "Zur Hochzeit trägt sie ein langes ",
+      "after": ".",
+      "options": [
+        "Hose",
+        "Kleid",
+        "Mantel"
+      ],
+      "accepted": [
+        "Kleid"
+      ],
+      "translation": {
+        "ru": "На свадьбу она наденет длинное платье.",
+        "en": "She is wearing a long dress to the wedding."
+      },
+      "reason": {
+        "ru": "Das Kleid, ein langes Kleid.",
+        "en": "Das Kleid, ein langes Kleid."
+      },
+      "mistakes": {
+        "Hose": {
+          "ru": "Die Hose: было бы eine lange Hose.",
+          "en": "Die Hose would need eine lange Hose."
+        },
+        "Mantel": {
+          "ru": "Der Mantel: было бы einen langen Mantel.",
+          "en": "Der Mantel would need einen langen Mantel."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-009",
+      "kind": "word",
+      "before": "Meine Oma macht mir einen warmen ",
+      "after": ".",
+      "options": [
+        "Pullover",
+        "Hemd",
+        "Hose"
+      ],
+      "accepted": [
+        "Pullover"
+      ],
+      "translation": {
+        "ru": "Бабушка делает мне тёплый свитер.",
+        "en": "My grandma is making me a warm jumper."
+      },
+      "reason": {
+        "ru": "Der Pullover, einen warmen Pullover.",
+        "en": "Der Pullover, einen warmen Pullover."
+      },
+      "mistakes": {
+        "Hemd": {
+          "ru": "Das Hemd: было бы ein warmes Hemd.",
+          "en": "Das Hemd would need ein warmes Hemd."
+        },
+        "Hose": {
+          "ru": "Die Hose: было бы eine warme Hose.",
+          "en": "Die Hose would need eine warme Hose."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-010",
+      "kind": "word",
+      "before": "Er ",
+      "after": " heute einen schwarzen Anzug.",
+      "options": [
+        "passt",
+        "gefällt",
+        "trägt"
+      ],
+      "accepted": [
+        "trägt"
+      ],
+      "translation": {
+        "ru": "На нём сегодня чёрный костюм.",
+        "en": "He is wearing a black suit today."
+      },
+      "reason": {
+        "ru": "Tragen, er trägt: носить.",
+        "en": "Tragen, er trägt: to wear."
+      },
+      "mistakes": {
+        "passt": {
+          "ru": "Passt говорят об одежде: der Anzug passt.",
+          "en": "Passt is said about clothes: der Anzug passt."
+        },
+        "gefällt": {
+          "ru": "Gefällt говорят о том, что нравится.",
+          "en": "Gefällt is said about the thing you like."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nein, sie ist zu eng.",
+        "Nein, ich zahle bar.",
+        "Ja, im Winter."
+      ],
+      "accepted": [
+        "Nein, sie ist zu eng."
+      ],
+      "say": "Passt Ihnen die Jacke?",
+      "translation": {
+        "ru": "Куртка вам подходит?",
+        "en": "Does the jacket fit you?"
+      },
+      "reason": {
+        "ru": "«Нет, она тесная.» Passen это про размер.",
+        "en": "“No, it is too tight.” Passen is about the size."
+      },
+      "mistakes": {
+        "Nein, ich zahle bar.": {
+          "ru": "Это «Нет, я плачу наличными.» Passen это про размер.",
+          "en": "This says “No, I pay in cash.” Passen is about the size."
+        },
+        "Ja, im Winter.": {
+          "ru": "Это «Да, зимой.» Passen это про размер.",
+          "en": "This says “Yes, in winter.” Passen is about the size."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Größe 40, bitte.",
+        "Es passt mir gut.",
+        "Leider nur in Weiß."
+      ],
+      "accepted": [
+        "Leider nur in Weiß."
+      ],
+      "say": "Haben Sie das Hemd auch in Blau?",
+      "translation": {
+        "ru": "Эта рубашка есть в синем цвете?",
+        "en": "Do you have this shirt in blue?"
+      },
+      "reason": {
+        "ru": "«К сожалению, только в белом.» Спросили о цвете: in Blau.",
+        "en": "“Only in white, I am afraid.” They asked for a colour: in Blau."
+      },
+      "mistakes": {
+        "Größe 40, bitte.": {
+          "ru": "Это «40-й размер, пожалуйста.» Спросили о цвете: in Blau.",
+          "en": "This says “Size 40, please.” They asked for a colour: in Blau."
+        },
+        "Es passt mir gut.": {
+          "ru": "Это «Мне как раз.» Спросили о цвете: in Blau.",
+          "en": "This says “It fits me well.” They asked for a colour: in Blau."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-013",
+      "kind": "listen",
+      "accepted": [
+        "Das weiße Hemd ist schön."
+      ],
+      "extra": [
+        "nicht",
+        "deine"
+      ],
+      "translation": {
+        "ru": "Белая рубашка красивая.",
+        "en": "The white shirt is nice."
+      },
+      "reason": {
+        "ru": "das Hemd: рубашка.",
+        "en": "das Hemd: shirt."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clo-014",
+      "kind": "listen",
+      "accepted": [
+        "Der Pullover ist sehr warm."
+      ],
+      "extra": [
+        "sind",
+        "immer"
+      ],
+      "translation": {
+        "ru": "Свитер очень тёплый.",
+        "en": "The jumper is very warm."
+      },
+      "reason": {
+        "ru": "der Pullover: свитер.",
+        "en": "der Pullover: jumper."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

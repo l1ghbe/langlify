@@ -1,0 +1,485 @@
+{
+  "skill": "de.article.adjectives",
+  "sources": [
+    "https://elon.io/grammar/german/adjectives/overview",
+    "https://elon.io/grammar/german/adjectives/declension-weak",
+    "https://elon.io/grammar/german/adjectives/declension-mixed",
+    "https://elon.io/grammar/german/adjectives/declension-practice"
+  ],
+  "exercises": [
+    {
+      "id": "de-adj-001",
+      "kind": "word",
+      "before": "Das ist ein ",
+      "after": " Film.",
+      "options": [
+        "gute",
+        "gutes",
+        "guter"
+      ],
+      "accepted": [
+        "guter"
+      ],
+      "translation": {
+        "ru": "Это хороший фильм.",
+        "en": "This is a good film."
+      },
+      "reason": {
+        "ru": "Der Film, ein guter Film.",
+        "en": "Der Film, ein guter Film."
+      },
+      "mistakes": {
+        "gute": {
+          "ru": "Ein не показал род, его должно показать слово: -er.",
+          "en": "Ein does not show the gender, so the word has to: -er."
+        },
+        "gutes": {
+          "ru": "Film мужского рода: der, поэтому -er.",
+          "en": "Film is masculine: der, so -er."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-002",
+      "kind": "word",
+      "before": "Die ",
+      "after": " Lampe gefällt mir.",
+      "options": [
+        "roter",
+        "rote",
+        "rot"
+      ],
+      "accepted": [
+        "rote"
+      ],
+      "translation": {
+        "ru": "Мне нравится красная лампа.",
+        "en": "I like the red lamp."
+      },
+      "reason": {
+        "ru": "После die одна вещь берёт -e.",
+        "en": "After die one thing takes -e."
+      },
+      "mistakes": {
+        "roter": {
+          "ru": "Die уже показало род, хватит -e.",
+          "en": "Die has shown the gender, so -e is enough."
+        },
+        "rot": {
+          "ru": "Перед предметом нужно окончание.",
+          "en": "Before a noun you need an ending."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-003",
+      "kind": "word",
+      "before": "Wir haben ein ",
+      "after": " Auto.",
+      "options": [
+        "neues",
+        "neue",
+        "neuen"
+      ],
+      "accepted": [
+        "neues"
+      ],
+      "translation": {
+        "ru": "У нас новая машина.",
+        "en": "We have a new car."
+      },
+      "reason": {
+        "ru": "Das Auto, ein neues Auto: s от das.",
+        "en": "Das Auto, ein neues Auto: the s of das."
+      },
+      "mistakes": {
+        "neue": {
+          "ru": "Ein не показал род: нужно -es.",
+          "en": "Ein does not show the gender: you need -es."
+        },
+        "neuen": {
+          "ru": "Das Auto среднего рода и здесь не меняется.",
+          "en": "Das Auto is neuter and does not change here."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-004",
+      "kind": "word",
+      "before": "Der Kaffee ist ",
+      "after": ".",
+      "options": [
+        "heißer",
+        "heiße",
+        "heiß"
+      ],
+      "accepted": [
+        "heiß"
+      ],
+      "translation": {
+        "ru": "Кофе горячий.",
+        "en": "The coffee is hot."
+      },
+      "reason": {
+        "ru": "После ist слово как в словаре.",
+        "en": "After ist the word stays as in a dictionary."
+      },
+      "mistakes": {
+        "heißer": {
+          "ru": "После ist окончания нет.",
+          "en": "After ist there is no ending."
+        },
+        "heiße": {
+          "ru": "После ist окончания нет.",
+          "en": "There is no ending after ist."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-005",
+      "kind": "word",
+      "before": "Ich suche einen ",
+      "after": " Job.",
+      "options": [
+        "neuer",
+        "neuen",
+        "neue"
+      ],
+      "accepted": [
+        "neuen"
+      ],
+      "translation": {
+        "ru": "Я ищу новую работу.",
+        "en": "I am looking for a new job."
+      },
+      "reason": {
+        "ru": "Einen neuen Job: -en и -en.",
+        "en": "Einen neuen Job: -en and -en."
+      },
+      "mistakes": {
+        "neuer": {
+          "ru": "Артикль уже изменился: einen, поэтому -en.",
+          "en": "The article has changed to einen, so -en."
+        },
+        "neue": {
+          "ru": "После einen всегда -en.",
+          "en": "After einen it is always -en."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-006",
+      "kind": "word",
+      "before": "Die ",
+      "after": " Kinder spielen draußen.",
+      "options": [
+        "kleinen",
+        "kleine",
+        "kleiner"
+      ],
+      "accepted": [
+        "kleinen"
+      ],
+      "translation": {
+        "ru": "Маленькие дети играют на улице.",
+        "en": "The small children are playing outside."
+      },
+      "reason": {
+        "ru": "Много и die: -en.",
+        "en": "Many things and die: -en."
+      },
+      "mistakes": {
+        "kleine": {
+          "ru": "Детей много: после die нужно -en.",
+          "en": "There are many children: after die you need -en."
+        },
+        "kleiner": {
+          "ru": "Для «много» после die всегда -en.",
+          "en": "For more than one after die it is always -en."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-007",
+      "kind": "word",
+      "before": "Meine ",
+      "after": " Schwester heißt Eva.",
+      "options": [
+        "kleines",
+        "kleinen",
+        "kleine"
+      ],
+      "accepted": [
+        "kleine"
+      ],
+      "translation": {
+        "ru": "Мою младшую сестру зовут Ева.",
+        "en": "My little sister's name is Eva."
+      },
+      "reason": {
+        "ru": "Die Schwester, meine kleine Schwester.",
+        "en": "Die Schwester, meine kleine Schwester."
+      },
+      "mistakes": {
+        "kleines": {
+          "ru": "Die Schwester женского рода.",
+          "en": "Die Schwester is feminine."
+        },
+        "kleinen": {
+          "ru": "Сестра одна, и падеж не изменился.",
+          "en": "There is one sister, and nothing has changed the article."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-008",
+      "kind": "word",
+      "before": "Sie wohnt in einer ",
+      "after": " Wohnung.",
+      "options": [
+        "große",
+        "großen",
+        "großer"
+      ],
+      "accepted": [
+        "großen"
+      ],
+      "translation": {
+        "ru": "Она живёт в большой квартире.",
+        "en": "She lives in a big flat."
+      },
+      "reason": {
+        "ru": "In einer großen Wohnung: Dativ и -en.",
+        "en": "In einer großen Wohnung: Dativ and -en."
+      },
+      "mistakes": {
+        "große": {
+          "ru": "Где? Dativ: всегда -en.",
+          "en": "Where? Dativ: always -en."
+        },
+        "großer": {
+          "ru": "После einer нужно -en.",
+          "en": "After einer you need -en."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-009",
+      "kind": "word",
+      "before": "Ich mag ",
+      "after": " Schuhe.",
+      "options": [
+        "schwarze",
+        "schwarzen",
+        "schwarz"
+      ],
+      "accepted": [
+        "schwarze"
+      ],
+      "translation": {
+        "ru": "Мне нравятся чёрные туфли.",
+        "en": "I like black shoes."
+      },
+      "reason": {
+        "ru": "Без артикля само слово показывает «много»: -e, как в die.",
+        "en": "With no article the word itself shows “many”: -e, as in die."
+      },
+      "mistakes": {
+        "schwarzen": {
+          "ru": "Перед schwarze нет die, поэтому -e.",
+          "en": "There is no die in front, so -e."
+        },
+        "schwarz": {
+          "ru": "Перед предметом нужно окончание.",
+          "en": "Before a noun you need an ending."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-010",
+      "kind": "word",
+      "before": "",
+      "after": " Tag, Frau Meier!",
+      "options": [
+        "Guter",
+        "Gute",
+        "Guten"
+      ],
+      "accepted": [
+        "Guten"
+      ],
+      "translation": {
+        "ru": "Добрый день, госпожа Майер!",
+        "en": "Good afternoon, Mrs Meier!"
+      },
+      "reason": {
+        "ru": "Ich wünsche einen guten Tag, коротко Guten Tag.",
+        "en": "Ich wünsche einen guten Tag, or Guten Tag for short."
+      },
+      "mistakes": {
+        "Guter": {
+          "ru": "Ты желаешь «добрый день»: Akkusativ, -en.",
+          "en": "You wish a good day: Akkusativ, -en."
+        },
+        "Gute": {
+          "ru": "Der Tag мужского рода.",
+          "en": "Der Tag is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-011",
+      "kind": "order",
+      "accepted": [
+        "Ich habe eine neue Jacke gekauft.",
+        "Eine neue Jacke habe ich gekauft."
+      ],
+      "extra": [
+        "neuen"
+      ],
+      "translation": {
+        "ru": "Я купил новую куртку.",
+        "en": "I bought a new jacket."
+      },
+      "reason": {
+        "ru": "Die Jacke, eine neue Jacke.",
+        "en": "Die Jacke, eine neue Jacke."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-012",
+      "kind": "order",
+      "accepted": [
+        "Der alte Mann trinkt schwarzen Tee.",
+        "Schwarzen Tee trinkt der alte Mann."
+      ],
+      "extra": [
+        "schwarzer"
+      ],
+      "translation": {
+        "ru": "Старый мужчина пьёт чёрный чай.",
+        "en": "The old man is drinking black tea."
+      },
+      "reason": {
+        "ru": "Der alte, а пьёт что? Schwarzen Tee.",
+        "en": "Der alte, and what he drinks is schwarzen Tee."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-013",
+      "kind": "correct",
+      "accepted": [
+        "Das ist ein schönes Haus."
+      ],
+      "wrong": "Das ist ein schöne Haus.",
+      "translation": {
+        "ru": "Это красивый дом.",
+        "en": "This is a beautiful house."
+      },
+      "reason": {
+        "ru": "Das Haus, ein schönes Haus.",
+        "en": "Das Haus, ein schönes Haus."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-adj-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich habe einen kleinen Hund."
+      ],
+      "hint": "klein, Hund",
+      "translation": {
+        "ru": "У меня маленькая собака.",
+        "en": "I have a small dog."
+      },
+      "reason": {
+        "ru": "Einen Hund, einen kleinen Hund.",
+        "en": "Einen Hund, einen kleinen Hund."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

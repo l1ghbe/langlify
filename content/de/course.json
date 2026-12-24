@@ -8,8 +8,8 @@
   },
   "hello": "Hallo!",
   "about": {
-    "ru": "От первых букв до простых разговоров на A1. Остальное появится позже.",
-    "en": "From the first letters to simple A1 talks. More comes later."
+    "ru": "От первых букв до B1: познакомиться, снять квартиру, пройти собеседование и объяснить своё мнение.",
+    "en": "From the first letters to B1: meet people, rent a flat, have a job interview and explain your opinion."
   },
   "letters": "äöüß",
   "levels": [
@@ -56,8 +56,8 @@
         "en": "The basics"
       },
       "about": {
-        "ru": "Расскажешь о себе и семье, закажешь еду, договоришься о времени и найдёшь дорогу.",
-        "en": "Talk about yourself and your family, order food, agree on a time and find your way."
+        "ru": "Расскажешь о себе, доме и работе, закажешь еду, сходишь к врачу и скажешь, что делал вчера.",
+        "en": "Talk about yourself, your home and work, order food, see a doctor and say what you did yesterday."
       },
       "start": {
         "ru": "Знаю несколько слов",
@@ -78,13 +78,15 @@
         },
         {
           "title": {
-            "ru": "Рассказать о семье",
-            "en": "Talk about your family"
+            "ru": "Рассказать о семье и доме",
+            "en": "Talk about your family and home"
           },
           "parts": [
             "de.words.family",
             "de.article.definite",
-            "de.sentence.negation"
+            "de.article.possessive",
+            "de.sentence.negation",
+            "de.words.home"
           ]
         },
         {
@@ -96,7 +98,8 @@
             "de.words.food",
             "de.verb.modal",
             "de.case.accusative",
-            "de.words.numbers"
+            "de.words.numbers",
+            "de.words.shopping"
           ]
         },
         {
@@ -108,6 +111,139 @@
             "de.words.time",
             "de.words.town",
             "de.case.dative"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Рассказать про свой день",
+            "en": "Talk about your day"
+          },
+          "parts": [
+            "de.words.work",
+            "de.verb.separable",
+            "de.verb.perfect",
+            "de.words.health"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "A2",
+      "title": {
+        "ru": "Каждый день",
+        "en": "Everyday life"
+      },
+      "about": {
+        "ru": "Расскажешь о поездке, объяснишь причину, сравнишь и выберешь, справишься с бланками.",
+        "en": "Tell about a trip, give a reason, compare and choose, and deal with forms."
+      },
+      "start": {
+        "ru": "Могу немного поговорить",
+        "en": "I can talk a little"
+      },
+      "stages": [
+        {
+          "title": {
+            "ru": "Рассказать, что было",
+            "en": "Tell what happened"
+          },
+          "parts": [
+            "de.verb.movement",
+            "de.verb.was",
+            "de.words.travel"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Позвать в гости",
+            "en": "Invite someone"
+          },
+          "parts": [
+            "de.words.invite",
+            "de.sentence.because",
+            "de.verb.reflexive"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Выбрать и сравнить",
+            "en": "Choose and compare"
+          },
+          "parts": [
+            "de.words.clothes",
+            "de.sentence.comparison",
+            "de.article.adjectives",
+            "de.words.restaurant"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Устроиться на новом месте",
+            "en": "Settle in a new place"
+          },
+          "parts": [
+            "de.case.place",
+            "de.words.services"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "B1",
+      "title": {
+        "ru": "Своими словами",
+        "en": "In your own words"
+      },
+      "about": {
+        "ru": "Расскажешь о людях и чувствах, поспоришь, найдёшь работу и поймёшь официальное письмо.",
+        "en": "Talk about people and feelings, discuss, find a job and understand a formal letter."
+      },
+      "start": {
+        "ru": "Говорю на знакомые темы",
+        "en": "I can talk about familiar things"
+      },
+      "stages": [
+        {
+          "title": {
+            "ru": "Рассказать о людях",
+            "en": "Talk about people"
+          },
+          "parts": [
+            "de.words.feelings",
+            "de.sentence.which"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Найти работу",
+            "en": "Find a job"
+          },
+          "parts": [
+            "de.words.career",
+            "de.verb.conditional",
+            "de.sentence.infinitive"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Объяснить своё мнение",
+            "en": "Explain your opinion"
+          },
+          "parts": [
+            "de.words.opinion",
+            "de.sentence.although",
+            "de.words.media"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Понять официальный текст",
+            "en": "Understand a formal text"
+          },
+          "parts": [
+            "de.words.environment",
+            "de.verb.passive",
+            "de.case.genitive"
           ]
         }
       ]
@@ -242,6 +378,90 @@
               "level": "A1"
             }
           ]
+        },
+        {
+          "code": "de.article.possessive",
+          "name": "mein, dein, sein",
+          "title": {
+            "ru": "Мой, твой, его",
+            "en": "My, your, his"
+          },
+          "example": {
+            "text": "Das ist [meine] Schwester.",
+            "translation": {
+              "ru": "Это моя сестра.",
+              "en": "This is my sister."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.article.possessive",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.case.place",
+          "name": "in, auf, an",
+          "title": {
+            "ru": "Где или куда?",
+            "en": "Where, or where to?"
+          },
+          "example": {
+            "text": "Ich gehe [in den] Park.",
+            "translation": {
+              "ru": "Я иду в парк.",
+              "en": "I am going to the park."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.case.place",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.article.adjectives",
+          "name": "ein neuer Tisch",
+          "title": {
+            "ru": "Какой? Новый стол, новая лампа",
+            "en": "New table, new lamp: the endings"
+          },
+          "example": {
+            "text": "Das ist [ein neuer] Tisch.",
+            "translation": {
+              "ru": "Это новый стол.",
+              "en": "This is a new table."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.article.adjectives",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.case.genitive",
+          "name": "Genitiv: des, der",
+          "title": {
+            "ru": "Чей? Из-за чего?",
+            "en": "Whose? Because of what?"
+          },
+          "example": {
+            "text": "das Auto [des] Lehrer[s]",
+            "translation": {
+              "ru": "машина учителя",
+              "en": "the teacher's car"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.case.genitive",
+              "level": "B1"
+            }
+          ]
         }
       ]
     },
@@ -297,6 +517,153 @@
               "level": "A1"
             }
           ]
+        },
+        {
+          "code": "de.verb.separable",
+          "name": "trennbare Verben",
+          "title": {
+            "ru": "Глаголы, которые разрываются",
+            "en": "Verbs that split"
+          },
+          "example": {
+            "text": "Ich [stehe] um sieben [auf].",
+            "translation": {
+              "ru": "Я встаю в семь.",
+              "en": "I get up at seven."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.separable",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.verb.perfect",
+          "name": "Perfekt mit haben",
+          "title": {
+            "ru": "Что я сделал?",
+            "en": "What did I do?"
+          },
+          "example": {
+            "text": "Ich [habe] Brot [gekauft].",
+            "translation": {
+              "ru": "Я купил хлеб.",
+              "en": "I bought bread."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.perfect",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.verb.movement",
+          "name": "Perfekt mit sein",
+          "title": {
+            "ru": "Я пошёл, приехал, остался",
+            "en": "I went, came, stayed"
+          },
+          "example": {
+            "text": "Ich [bin] nach Hause [gegangen].",
+            "translation": {
+              "ru": "Я пошёл домой.",
+              "en": "I went home."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.movement",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.verb.was",
+          "name": "war, hatte, konnte",
+          "title": {
+            "ru": "Был, имел, мог",
+            "en": "Was, had, could"
+          },
+          "example": {
+            "text": "Ich [war] gestern krank.",
+            "translation": {
+              "ru": "Я вчера болел.",
+              "en": "I was ill yesterday."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.was",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.verb.reflexive",
+          "name": "sich freuen",
+          "title": {
+            "ru": "Радоваться, мыться, встречаться",
+            "en": "Verbs with “myself”"
+          },
+          "example": {
+            "text": "Ich [freue mich].",
+            "translation": {
+              "ru": "Я радуюсь.",
+              "en": "I am happy."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.reflexive",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.verb.conditional",
+          "name": "würde, hätte, wäre",
+          "title": {
+            "ru": "Я бы…",
+            "en": "I would…"
+          },
+          "example": {
+            "text": "Ich [würde] gern mehr [reisen].",
+            "translation": {
+              "ru": "Я бы хотел больше путешествовать.",
+              "en": "I would like to travel more."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.conditional",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.verb.passive",
+          "name": "Passiv: wird gemacht",
+          "title": {
+            "ru": "Что делают, а не кто",
+            "en": "What is done, not who does it"
+          },
+          "example": {
+            "text": "Hier [wird] Brot [gebacken].",
+            "translation": {
+              "ru": "Здесь пекут хлеб.",
+              "en": "Bread is baked here."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.passive",
+              "level": "B1"
+            }
+          ]
         }
       ]
     },
@@ -350,6 +717,111 @@
             {
               "code": "de.sentence.negation",
               "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.sentence.because",
+          "name": "weil, dass, wenn",
+          "title": {
+            "ru": "Потому что, что, если",
+            "en": "Because, that, if"
+          },
+          "example": {
+            "text": "Ich bleibe zu Hause, [weil] ich krank [bin].",
+            "translation": {
+              "ru": "Я остаюсь дома, потому что болею.",
+              "en": "I am staying at home because I am ill."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.because",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.sentence.comparison",
+          "name": "größer, am größten",
+          "title": {
+            "ru": "Больше, лучше, самый",
+            "en": "Bigger, better, the most"
+          },
+          "example": {
+            "text": "Köln ist [größer als] Bonn.",
+            "translation": {
+              "ru": "Кёльн больше Бонна.",
+              "en": "Cologne is bigger than Bonn."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.comparison",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.sentence.which",
+          "name": "der, die, das: который",
+          "title": {
+            "ru": "Человек, который…",
+            "en": "The person who…"
+          },
+          "example": {
+            "text": "Das ist der Mann, [der] hier [wohnt].",
+            "translation": {
+              "ru": "Это мужчина, который здесь живёт.",
+              "en": "This is the man who lives here."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.which",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.sentence.infinitive",
+          "name": "zu, um … zu",
+          "title": {
+            "ru": "Чтобы, пытаюсь, надеюсь",
+            "en": "To do, in order to"
+          },
+          "example": {
+            "text": "Ich versuche, mehr [zu schlafen].",
+            "translation": {
+              "ru": "Я пытаюсь больше спать.",
+              "en": "I am trying to sleep more."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.infinitive",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.sentence.although",
+          "name": "obwohl, trotzdem, deshalb",
+          "title": {
+            "ru": "Хотя, всё равно, поэтому",
+            "en": "Although, still, so"
+          },
+          "example": {
+            "text": "Es regnet, [trotzdem gehen] wir raus.",
+            "translation": {
+              "ru": "Идёт дождь, но мы всё равно идём гулять.",
+              "en": "It is raining, but we are going out anyway."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.although",
+              "level": "B1"
             }
           ]
         }
@@ -531,6 +1003,300 @@
             {
               "code": "de.words.town",
               "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.home",
+          "name": "die Wohnung",
+          "title": {
+            "ru": "Квартира и мебель",
+            "en": "The flat and furniture"
+          },
+          "example": {
+            "text": "Unsere [Wohnung] ist klein.",
+            "translation": {
+              "ru": "Наша квартира маленькая.",
+              "en": "Our flat is small."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.home",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.health",
+          "name": "beim Arzt",
+          "title": {
+            "ru": "Здоровье и врач",
+            "en": "Health and the doctor"
+          },
+          "example": {
+            "text": "Mein [Kopf] tut weh.",
+            "translation": {
+              "ru": "У меня болит голова.",
+              "en": "My head hurts."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.health",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.work",
+          "name": "Alltag und Arbeit",
+          "title": {
+            "ru": "Мой день и работа",
+            "en": "My day and work"
+          },
+          "example": {
+            "text": "Die [Arbeit] macht mir Spaß.",
+            "translation": {
+              "ru": "Работа мне нравится.",
+              "en": "I enjoy my work."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.work",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.shopping",
+          "name": "einkaufen",
+          "title": {
+            "ru": "Покупки",
+            "en": "Shopping"
+          },
+          "example": {
+            "text": "Der [Preis] ist leider zu hoch.",
+            "translation": {
+              "ru": "Цена, к сожалению, слишком высокая.",
+              "en": "The price is too high, unfortunately."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.shopping",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.clothes",
+          "name": "Kleidung",
+          "title": {
+            "ru": "Одежда и обувь",
+            "en": "Clothes and shoes"
+          },
+          "example": {
+            "text": "Diese [Hose] ist zu lang.",
+            "translation": {
+              "ru": "Эти брюки слишком длинные.",
+              "en": "These trousers are too long."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.clothes",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.words.restaurant",
+          "name": "im Restaurant",
+          "title": {
+            "ru": "В ресторане",
+            "en": "At a restaurant"
+          },
+          "example": {
+            "text": "Wir möchten einen [Tisch] für zwei.",
+            "translation": {
+              "ru": "Нам столик на двоих.",
+              "en": "We would like a table for two."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.restaurant",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.words.invite",
+          "name": "Einladung und Telefon",
+          "title": {
+            "ru": "Пригласить и позвонить",
+            "en": "Invite and call"
+          },
+          "example": {
+            "text": "Ich möchte dich [einladen].",
+            "translation": {
+              "ru": "Я хочу тебя пригласить.",
+              "en": "I would like to invite you."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.invite",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.words.travel",
+          "name": "Reisen",
+          "title": {
+            "ru": "Путешествие",
+            "en": "Travelling"
+          },
+          "example": {
+            "text": "Die [Reise] dauert drei Tage.",
+            "translation": {
+              "ru": "Поездка длится три дня.",
+              "en": "The trip takes three days."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.travel",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.words.services",
+          "name": "Amt, Bank und Post",
+          "title": {
+            "ru": "Учреждения, банк и почта",
+            "en": "Offices, bank and post"
+          },
+          "example": {
+            "text": "Füllen Sie bitte dieses [Formular] aus.",
+            "translation": {
+              "ru": "Заполните, пожалуйста, этот бланк.",
+              "en": "Please fill in this form."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.services",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.words.career",
+          "name": "Bewerbung und Beruf",
+          "title": {
+            "ru": "Работа и собеседование",
+            "en": "Jobs and interviews"
+          },
+          "example": {
+            "text": "Die [Stelle] ist noch frei.",
+            "translation": {
+              "ru": "Место ещё свободно.",
+              "en": "The job is still open."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.career",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.opinion",
+          "name": "Meinung und Diskussion",
+          "title": {
+            "ru": "Мнение и спор",
+            "en": "Opinions and discussion"
+          },
+          "example": {
+            "text": "Meiner [Meinung] nach ist das falsch.",
+            "translation": {
+              "ru": "По моему мнению, это неверно.",
+              "en": "In my opinion that is wrong."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.opinion",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.environment",
+          "name": "Umwelt und Wetter",
+          "title": {
+            "ru": "Природа и климат",
+            "en": "Nature and climate"
+          },
+          "example": {
+            "text": "Wir müssen die [Umwelt] schützen.",
+            "translation": {
+              "ru": "Мы должны защищать природу.",
+              "en": "We have to protect the environment."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.environment",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.media",
+          "name": "Medien und Technik",
+          "title": {
+            "ru": "Новости и техника",
+            "en": "News and technology"
+          },
+          "example": {
+            "text": "Ich höre morgens [Nachrichten].",
+            "translation": {
+              "ru": "Утром я слушаю новости.",
+              "en": "I listen to the news in the morning."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.media",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.feelings",
+          "name": "Gefühle und Beziehungen",
+          "title": {
+            "ru": "Чувства и отношения",
+            "en": "Feelings and relationships"
+          },
+          "example": {
+            "text": "Das ist ein schönes [Gefühl].",
+            "translation": {
+              "ru": "Это приятное чувство.",
+              "en": "That is a nice feeling."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.feelings",
+              "level": "B1"
             }
           ]
         }

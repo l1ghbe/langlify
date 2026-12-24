@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.media",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-med-001",
+      "kind": "word",
+      "before": "Der Computer ist kaputt, er ",
+      "after": " nicht mehr.",
+      "options": [
+        "arbeitet",
+        "speichert",
+        "funktioniert"
+      ],
+      "accepted": [
+        "funktioniert"
+      ],
+      "translation": {
+        "ru": "Компьютер сломан, он больше не работает.",
+        "en": "The computer is broken, it does not work any more."
+      },
+      "reason": {
+        "ru": "Человек arbeitet, а прибор funktioniert.",
+        "en": "A person arbeitet, a device funktioniert."
+      },
+      "mistakes": {
+        "arbeitet": {
+          "ru": "О сломанной технике говорят funktionieren.",
+          "en": "For a broken machine you say funktionieren."
+        },
+        "speichert": {
+          "ru": "Он не «не сохраняет», он совсем сломан.",
+          "en": "It is completely broken, not only unable to save."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-002",
+      "kind": "word",
+      "before": "Ich brauche das alte Foto nicht mehr, ich ",
+      "after": " es.",
+      "options": [
+        "speichere",
+        "lösche",
+        "schreibe"
+      ],
+      "accepted": [
+        "lösche"
+      ],
+      "translation": {
+        "ru": "Старое фото мне больше не нужно, я его удалю.",
+        "en": "I do not need the old photo any more, I will delete it."
+      },
+      "reason": {
+        "ru": "Löschen это удалить. Огонь тоже löschen.",
+        "en": "Löschen is to delete. You also löschen a fire."
+      },
+      "mistakes": {
+        "speichere": {
+          "ru": "Ненужное фото не сохраняют.",
+          "en": "You do not save a photo that you do not need."
+        },
+        "schreibe": {
+          "ru": "Фото не пишут.",
+          "en": "You do not write a photo."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-003",
+      "kind": "word",
+      "before": "Zuerst den Text ",
+      "after": ", dann den Computer ausmachen!",
+      "options": [
+        "speichern",
+        "löschen",
+        "funktionieren"
+      ],
+      "accepted": [
+        "speichern"
+      ],
+      "translation": {
+        "ru": "Сначала сохрани текст, потом выключай компьютер!",
+        "en": "First save the text, then turn off the computer!"
+      },
+      "reason": {
+        "ru": "Speichern это сохранить.",
+        "en": "Speichern is to save."
+      },
+      "mistakes": {
+        "löschen": {
+          "ru": "Удалишь, и текст пропадёт.",
+          "en": "If you delete it, the text is gone."
+        },
+        "funktionieren": {
+          "ru": "Funktionieren делает прибор.",
+          "en": "Funktionieren is what a device does."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-004",
+      "kind": "word",
+      "before": "Für die Anmeldung brauchen Sie einen Namen und ein ",
+      "after": ".",
+      "options": [
+        "Werbung",
+        "Zeitung",
+        "Passwort"
+      ],
+      "accepted": [
+        "Passwort"
+      ],
+      "translation": {
+        "ru": "Для входа нужны имя и пароль.",
+        "en": "To log in you need a name and a password."
+      },
+      "reason": {
+        "ru": "Das Passwort это пароль.",
+        "en": "Das Passwort is a password."
+      },
+      "mistakes": {
+        "Werbung": {
+          "ru": "Die Werbung: было бы eine Werbung.",
+          "en": "Die Werbung would need eine Werbung."
+        },
+        "Zeitung": {
+          "ru": "Die Zeitung: было бы eine Zeitung.",
+          "en": "Die Zeitung would need eine Zeitung."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-005",
+      "kind": "word",
+      "before": "Um acht Uhr sehe ich im Fernsehen die ",
+      "after": ".",
+      "options": [
+        "Zeitungen",
+        "Nachrichten",
+        "Geräte"
+      ],
+      "accepted": [
+        "Nachrichten"
+      ],
+      "translation": {
+        "ru": "В восемь я смотрю по телевизору новости.",
+        "en": "At eight I watch the news on TV."
+      },
+      "reason": {
+        "ru": "Die Nachrichten это новости.",
+        "en": "Die Nachrichten are the news."
+      },
+      "mistakes": {
+        "Zeitungen": {
+          "ru": "Газеты читают, а не смотрят по телевизору.",
+          "en": "You read newspapers, you do not watch them on TV."
+        },
+        "Geräte": {
+          "ru": "Приборы по телевизору не ждут к восьми.",
+          "en": "You do not turn on the TV at eight for devices."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-006",
+      "kind": "word",
+      "before": "Kauf dies, kauf das: Ich hasse ",
+      "after": "!",
+      "options": [
+        "Werbung",
+        "Netz",
+        "Passwörter"
+      ],
+      "accepted": [
+        "Werbung"
+      ],
+      "translation": {
+        "ru": "Купи то, купи это: ненавижу рекламу!",
+        "en": "Buy this, buy that: I hate advertising!"
+      },
+      "reason": {
+        "ru": "Die Werbung хочет, чтобы ты купил.",
+        "en": "Die Werbung wants you to buy."
+      },
+      "mistakes": {
+        "Netz": {
+          "ru": "Das Netz ничего не предлагает купить.",
+          "en": "Das Netz does not tell you to buy things."
+        },
+        "Passwörter": {
+          "ru": "Пароль не говорит «купи».",
+          "en": "A password does not say “buy”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-007",
+      "kind": "word",
+      "before": "Ich kann dich nicht hören, mein Handy hat kein ",
+      "after": ".",
+      "options": [
+        "Gerät",
+        "Bildschirm",
+        "Netz"
+      ],
+      "accepted": [
+        "Netz"
+      ],
+      "translation": {
+        "ru": "Я тебя не слышу, у телефона нет сети.",
+        "en": "I cannot hear you, my phone has no signal."
+      },
+      "reason": {
+        "ru": "Das Netz: сеть, как net.",
+        "en": "Das Netz: a net, a network."
+      },
+      "mistakes": {
+        "Gerät": {
+          "ru": "Телефон сам и есть прибор.",
+          "en": "A phone is a device itself."
+        },
+        "Bildschirm": {
+          "ru": "Der Bildschirm: было бы keinen Bildschirm.",
+          "en": "Der Bildschirm would need keinen Bildschirm."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-008",
+      "kind": "word",
+      "before": "Der ",
+      "after": " ist zu dunkel, ich kann nichts lesen.",
+      "options": [
+        "Passwort",
+        "Bildschirm",
+        "Sendung"
+      ],
+      "accepted": [
+        "Bildschirm"
+      ],
+      "translation": {
+        "ru": "Экран слишком тёмный, я ничего не могу прочитать.",
+        "en": "The screen is too dark, I cannot read anything."
+      },
+      "reason": {
+        "ru": "Der Bildschirm: щит с картинкой.",
+        "en": "Der Bildschirm: a shield with a picture."
+      },
+      "mistakes": {
+        "Passwort": {
+          "ru": "Das Passwort среднего рода, и светлым не бывает.",
+          "en": "Das Passwort is neuter, and it has no brightness."
+        },
+        "Sendung": {
+          "ru": "Die Sendung женского рода.",
+          "en": "Die Sendung is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-009",
+      "kind": "word",
+      "before": "Du kannst den Film ",
+      "after": " und später ohne Internet sehen.",
+      "options": [
+        "herunterladen",
+        "löschen",
+        "anrufen"
+      ],
+      "accepted": [
+        "herunterladen"
+      ],
+      "translation": {
+        "ru": "Фильм можно скачать и посмотреть потом без интернета.",
+        "en": "You can download the film and watch it later with no internet."
+      },
+      "reason": {
+        "ru": "Herunter-laden: грузить вниз.",
+        "en": "Herunter-laden: to load down."
+      },
+      "mistakes": {
+        "löschen": {
+          "ru": "Удалённый фильм не посмотришь.",
+          "en": "You cannot watch a film that you deleted."
+        },
+        "anrufen": {
+          "ru": "Фильму не звонят.",
+          "en": "You do not call a film."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-010",
+      "kind": "word",
+      "before": "Meine liebste ",
+      "after": " läuft jeden Freitag im Fernsehen.",
+      "options": [
+        "Zeitung",
+        "Werbung",
+        "Sendung"
+      ],
+      "accepted": [
+        "Sendung"
+      ],
+      "translation": {
+        "ru": "Моя любимая передача идёт по телевизору каждую пятницу.",
+        "en": "My favourite programme is on TV every Friday."
+      },
+      "reason": {
+        "ru": "Die Sendung: то, что посылают в эфир, от senden.",
+        "en": "Die Sendung is what is sent out, from senden."
+      },
+      "mistakes": {
+        "Zeitung": {
+          "ru": "Газета по телевизору не идёт.",
+          "en": "A newspaper is not on TV."
+        },
+        "Werbung": {
+          "ru": "Любимая реклама по пятницам? Вряд ли.",
+          "en": "A favourite advert every Friday is not likely."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Es kostet dreihundert Euro.",
+        "Es geht nicht mehr an.",
+        "Ich rufe dich morgen an."
+      ],
+      "accepted": [
+        "Es geht nicht mehr an."
+      ],
+      "say": "Was ist mit deinem Handy los?",
+      "translation": {
+        "ru": "Что случилось с твоим телефоном?",
+        "en": "What is wrong with your phone?"
+      },
+      "reason": {
+        "ru": "«Он больше не включается.» Was ist los это «что случилось».",
+        "en": "“It does not turn on any more.” Was ist los is “what is wrong”."
+      },
+      "mistakes": {
+        "Es kostet dreihundert Euro.": {
+          "ru": "Это «Он стоит триста евро.» Was ist los это «что случилось».",
+          "en": "This says “It costs three hundred euros.” Was ist los is “what is wrong”."
+        },
+        "Ich rufe dich morgen an.": {
+          "ru": "Это «Я позвоню тебе завтра.» Was ist los это «что случилось».",
+          "en": "This says “I will call you tomorrow.” Was ist los is “what is wrong”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Aus der Zeitung.",
+        "Nach Hause.",
+        "Ich weiß es nicht."
+      ],
+      "accepted": [
+        "Aus der Zeitung."
+      ],
+      "say": "Woher weißt du das?",
+      "translation": {
+        "ru": "Откуда ты это знаешь?",
+        "en": "How do you know that?"
+      },
+      "reason": {
+        "ru": "«Из газеты.» Woher спрашивает «откуда».",
+        "en": "“From the newspaper.” Woher asks “where from”."
+      },
+      "mistakes": {
+        "Nach Hause.": {
+          "ru": "Это «Домой.» Woher спрашивает «откуда».",
+          "en": "This says “Home.” Woher asks “where from”."
+        },
+        "Ich weiß es nicht.": {
+          "ru": "Это «Я не знаю.» Woher спрашивает «откуда».",
+          "en": "This says “I do not know.” Woher asks “where from”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-013",
+      "kind": "listen",
+      "accepted": [
+        "Die Sendung beginnt um acht."
+      ],
+      "extra": [
+        "kein",
+        "mein"
+      ],
+      "translation": {
+        "ru": "Передача начинается в восемь.",
+        "en": "The programme starts at eight."
+      },
+      "reason": {
+        "ru": "die Sendung: передача.",
+        "en": "die Sendung: programme."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-med-014",
+      "kind": "listen",
+      "accepted": [
+        "Hast du die Datei gespeichert?"
+      ],
+      "extra": [
+        "schwarz",
+        "wieder"
+      ],
+      "translation": {
+        "ru": "Ты сохранил файл?",
+        "en": "Have you saved the file?"
+      },
+      "reason": {
+        "ru": "speichern: сохранять.",
+        "en": "speichern: save."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

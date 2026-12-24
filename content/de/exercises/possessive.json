@@ -1,0 +1,483 @@
+{
+  "skill": "de.article.possessive",
+  "sources": [
+    "https://elon.io/grammar/german/determiners/possessives",
+    "https://elon.io/grammar/german/determiners/possessive-pronouns",
+    "https://elon.io/grammar/german/adjectives/possessive-and-demonstrative-adjectives"
+  ],
+  "exercises": [
+    {
+      "id": "de-pos-001",
+      "kind": "word",
+      "before": "Das ist ",
+      "after": " Schwester.",
+      "options": [
+        "mein",
+        "meinen",
+        "meine"
+      ],
+      "accepted": [
+        "meine"
+      ],
+      "translation": {
+        "ru": "Это моя сестра.",
+        "en": "This is my sister."
+      },
+      "reason": {
+        "ru": "Eine Schwester, значит meine Schwester.",
+        "en": "Eine Schwester, so meine Schwester."
+      },
+      "mistakes": {
+        "mein": {
+          "ru": "Die Schwester, поэтому нужно -e.",
+          "en": "Die Schwester needs -e."
+        },
+        "meinen": {
+          "ru": "Meinen для мужского рода в Akkusativ.",
+          "en": "Meinen is for masculine words in Akkusativ."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-002",
+      "kind": "word",
+      "before": "Wie heißt ",
+      "after": " Bruder, Paul?",
+      "options": [
+        "deine",
+        "dein",
+        "deinen"
+      ],
+      "accepted": [
+        "dein"
+      ],
+      "translation": {
+        "ru": "Как зовут твоего брата, Пауль?",
+        "en": "What is your brother's name, Paul?"
+      },
+      "reason": {
+        "ru": "Ein Bruder, значит dein Bruder.",
+        "en": "Ein Bruder, so dein Bruder."
+      },
+      "mistakes": {
+        "deine": {
+          "ru": "Der Bruder мужского рода, -e не нужно.",
+          "en": "Der Bruder is masculine and takes no -e."
+        },
+        "deinen": {
+          "ru": "Der Bruder здесь подлежащее: это он «зовётся».",
+          "en": "Der Bruder is the subject here."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-003",
+      "kind": "word",
+      "before": "Peter wohnt hier. Das ist ",
+      "after": " Haus.",
+      "options": [
+        "sein",
+        "ihr",
+        "seine"
+      ],
+      "accepted": [
+        "sein"
+      ],
+      "translation": {
+        "ru": "Петер живёт здесь. Это его дом.",
+        "en": "Peter lives here. This is his house."
+      },
+      "reason": {
+        "ru": "Er, значит sein.",
+        "en": "Er, so sein."
+      },
+      "mistakes": {
+        "ihr": {
+          "ru": "Ihr это «её», а Peter мужчина.",
+          "en": "Ihr is “her”, and Peter is a man."
+        },
+        "seine": {
+          "ru": "Das Haus, -e не нужно.",
+          "en": "Das Haus takes no -e."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-004",
+      "kind": "word",
+      "before": "Lena hat ein Kind. ",
+      "after": " Kind ist zwei Jahre alt.",
+      "options": [
+        "Sein",
+        "Ihre",
+        "Ihr"
+      ],
+      "accepted": [
+        "Ihr"
+      ],
+      "translation": {
+        "ru": "У Лены есть ребёнок. Её ребёнку два года.",
+        "en": "Lena has a child. Her child is two years old."
+      },
+      "reason": {
+        "ru": "Sie, значит ihr. Большая буква, потому что начало фразы.",
+        "en": "Sie, so ihr. The capital letter is there because the sentence starts."
+      },
+      "mistakes": {
+        "Sein": {
+          "ru": "Sein это «его», а Lena женщина.",
+          "en": "Sein is “his”, and Lena is a woman."
+        },
+        "Ihre": {
+          "ru": "Das Kind, -e не нужно.",
+          "en": "Das Kind takes no -e."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-005",
+      "kind": "word",
+      "before": "Ich suche ",
+      "after": " Pass.",
+      "options": [
+        "mein",
+        "meinen",
+        "meine"
+      ],
+      "accepted": [
+        "meinen"
+      ],
+      "translation": {
+        "ru": "Я ищу свой паспорт.",
+        "en": "I am looking for my passport."
+      },
+      "reason": {
+        "ru": "Einen Pass, значит meinen Pass.",
+        "en": "Einen Pass, so meinen Pass."
+      },
+      "mistakes": {
+        "mein": {
+          "ru": "Pass мужского рода, а «ищу что» это Akkusativ.",
+          "en": "Pass is masculine, and it is what I look for: Akkusativ."
+        },
+        "meine": {
+          "ru": "Meine для женского рода и для «много».",
+          "en": "Meine is for feminine words and for more than one."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-006",
+      "kind": "word",
+      "before": "Das sind ",
+      "after": " Kinder.",
+      "options": [
+        "unsere",
+        "unser",
+        "uns"
+      ],
+      "accepted": [
+        "unsere"
+      ],
+      "translation": {
+        "ru": "Это наши дети.",
+        "en": "These are our children."
+      },
+      "reason": {
+        "ru": "Для «много» всегда -e: unsere Kinder.",
+        "en": "More than one always takes -e: unsere Kinder."
+      },
+      "mistakes": {
+        "unser": {
+          "ru": "Детей много, нужно -e.",
+          "en": "There are several children, so you need -e."
+        },
+        "uns": {
+          "ru": "Uns это «нас» или «нам».",
+          "en": "Uns is “us”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-007",
+      "kind": "word",
+      "before": "Frau Klein, ist das ",
+      "after": " Tasche?",
+      "options": [
+        "deine",
+        "Ihr",
+        "Ihre"
+      ],
+      "accepted": [
+        "Ihre"
+      ],
+      "translation": {
+        "ru": "Госпожа Кляйн, это ваша сумка?",
+        "en": "Mrs Klein, is this your bag?"
+      },
+      "reason": {
+        "ru": "Вежливо: Ihre, с большой буквы.",
+        "en": "The polite form is Ihre, with a capital letter."
+      },
+      "mistakes": {
+        "deine": {
+          "ru": "Deine это «твоя», а с Frau Klein говорят вежливо.",
+          "en": "Deine is for friends. You are polite to Frau Klein."
+        },
+        "Ihr": {
+          "ru": "Die Tasche, нужно -e.",
+          "en": "Die Tasche needs -e."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-008",
+      "kind": "word",
+      "before": "Er liebt ",
+      "after": " Frau.",
+      "options": [
+        "ihre",
+        "seine",
+        "seinen"
+      ],
+      "accepted": [
+        "seine"
+      ],
+      "translation": {
+        "ru": "Он любит свою жену.",
+        "en": "He loves his wife."
+      },
+      "reason": {
+        "ru": "Он, значит sein; die Frau, значит -e.",
+        "en": "Er gives sein, and die Frau adds -e."
+      },
+      "mistakes": {
+        "ihre": {
+          "ru": "Ihre это «её».",
+          "en": "Ihre is “her”."
+        },
+        "seinen": {
+          "ru": "Die Frau женского рода.",
+          "en": "Die Frau is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-009",
+      "kind": "word",
+      "before": "Wo ist ",
+      "after": " Auto, Kinder?",
+      "options": [
+        "euer",
+        "eure",
+        "dein"
+      ],
+      "accepted": [
+        "euer"
+      ],
+      "translation": {
+        "ru": "Где ваша машина, дети?",
+        "en": "Where is your car, children?"
+      },
+      "reason": {
+        "ru": "Ihr, «вы, друзья», даёт euer.",
+        "en": "Ihr, several friends, gives euer."
+      },
+      "mistakes": {
+        "eure": {
+          "ru": "Das Auto, -e не нужно.",
+          "en": "Das Auto takes no -e."
+        },
+        "dein": {
+          "ru": "Детей несколько, а dein для одного.",
+          "en": "There are several children, and dein is for one person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-010",
+      "kind": "word",
+      "before": "Ich wohne bei ",
+      "after": " Mutter.",
+      "options": [
+        "meine",
+        "meinem",
+        "meiner"
+      ],
+      "accepted": [
+        "meiner"
+      ],
+      "translation": {
+        "ru": "Я живу у своей мамы.",
+        "en": "I live with my mother."
+      },
+      "reason": {
+        "ru": "Bei einer Mutter, значит bei meiner Mutter.",
+        "en": "Bei einer Mutter, so bei meiner Mutter."
+      },
+      "mistakes": {
+        "meine": {
+          "ru": "После bei нужен Dativ.",
+          "en": "Bei takes Dativ."
+        },
+        "meinem": {
+          "ru": "Die Mutter женского рода: -er.",
+          "en": "Die Mutter is feminine: -er."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-011",
+      "kind": "order",
+      "accepted": [
+        "Meine Eltern wohnen in Köln.",
+        "In Köln wohnen meine Eltern."
+      ],
+      "extra": [
+        "mein"
+      ],
+      "translation": {
+        "ru": "Мои родители живут в Кёльне.",
+        "en": "My parents live in Cologne."
+      },
+      "reason": {
+        "ru": "Родителей двое, поэтому meine.",
+        "en": "There are two parents, so meine."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-012",
+      "kind": "order",
+      "accepted": [
+        "Wie alt ist deine Tochter?"
+      ],
+      "extra": [
+        "dein"
+      ],
+      "translation": {
+        "ru": "Сколько лет твоей дочери?",
+        "en": "How old is your daughter?"
+      },
+      "reason": {
+        "ru": "Die Tochter, поэтому deine.",
+        "en": "Die Tochter, so deine."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-013",
+      "kind": "correct",
+      "accepted": [
+        "Das ist meine Wohnung."
+      ],
+      "wrong": "Das ist mein Wohnung.",
+      "translation": {
+        "ru": "Это моя квартира.",
+        "en": "This is my flat."
+      },
+      "reason": {
+        "ru": "Die Wohnung, поэтому meine.",
+        "en": "Die Wohnung, so meine."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pos-014",
+      "kind": "translate",
+      "accepted": [
+        "Mein Bruder ist Lehrer."
+      ],
+      "hint": "Bruder, Lehrer",
+      "translation": {
+        "ru": "Мой брат учитель.",
+        "en": "My brother is a teacher."
+      },
+      "reason": {
+        "ru": "Ein Bruder, значит mein Bruder. Профессия без артикля.",
+        "en": "Ein Bruder, so mein Bruder. The job takes no article."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

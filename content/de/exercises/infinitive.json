@@ -1,0 +1,485 @@
+{
+  "skill": "de.sentence.infinitive",
+  "sources": [
+    "https://elon.io/grammar/german/verbs/infinitive/zu-infinitive",
+    "https://elon.io/grammar/german/verbs/infinitive/um-zu-ohne-zu-statt-zu",
+    "https://elon.io/grammar/german/choosing/zu-vs-um-zu-vs-damit",
+    "https://elon.io/grammar/german/syntax/infinitive-clauses"
+  ],
+  "exercises": [
+    {
+      "id": "de-inf-001",
+      "kind": "word",
+      "before": "Ich versuche, jeden Tag Deutsch ",
+      "after": ".",
+      "options": [
+        "lernen",
+        "zu lerne",
+        "zu lernen"
+      ],
+      "accepted": [
+        "zu lernen"
+      ],
+      "translation": {
+        "ru": "Я пытаюсь каждый день учить немецкий.",
+        "en": "I try to learn German every day."
+      },
+      "reason": {
+        "ru": "Versuchen, zu ...: пытаться.",
+        "en": "Versuchen, zu ...: to try to."
+      },
+      "mistakes": {
+        "lernen": {
+          "ru": "После versuchen нужно zu.",
+          "en": "Versuchen needs zu."
+        },
+        "zu lerne": {
+          "ru": "После zu глагол как в словаре.",
+          "en": "After zu the verb is in its dictionary form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-002",
+      "kind": "word",
+      "before": "Sie spart, ",
+      "after": " ein Auto zu kaufen.",
+      "options": [
+        "damit",
+        "um",
+        "weil"
+      ],
+      "accepted": [
+        "um"
+      ],
+      "translation": {
+        "ru": "Она копит, чтобы купить машину.",
+        "en": "She is saving in order to buy a car."
+      },
+      "reason": {
+        "ru": "Цель: um ... zu.",
+        "en": "A purpose: um ... zu."
+      },
+      "mistakes": {
+        "damit": {
+          "ru": "После damit нужен «кто» и обычный глагол.",
+          "en": "Damit needs a person and a normal verb."
+        },
+        "weil": {
+          "ru": "Weil это «потому что», и ему нужен «кто».",
+          "en": "Weil is “because”, and it needs a person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-003",
+      "kind": "word",
+      "before": "Vergiss nicht, mich ",
+      "after": "!",
+      "options": [
+        "anzurufen",
+        "zu anrufen",
+        "anrufen"
+      ],
+      "accepted": [
+        "anzurufen"
+      ],
+      "translation": {
+        "ru": "Не забудь мне позвонить!",
+        "en": "Do not forget to call me!"
+      },
+      "reason": {
+        "ru": "An-zu-rufen, одним словом.",
+        "en": "An-zu-rufen, in one word."
+      },
+      "mistakes": {
+        "zu anrufen": {
+          "ru": "В таких глаголах zu встаёт внутрь.",
+          "en": "In verbs like this zu goes inside."
+        },
+        "anrufen": {
+          "ru": "После vergessen нужно zu.",
+          "en": "Vergessen needs zu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-004",
+      "kind": "word",
+      "before": "Ich kann heute nicht ",
+      "after": ".",
+      "options": [
+        "zu kommen",
+        "gekommen",
+        "kommen"
+      ],
+      "accepted": [
+        "kommen"
+      ],
+      "translation": {
+        "ru": "Я сегодня не могу прийти.",
+        "en": "I cannot come today."
+      },
+      "reason": {
+        "ru": "Kann, muss, will живут без zu.",
+        "en": "Kann, muss, will take no zu."
+      },
+      "mistakes": {
+        "zu kommen": {
+          "ru": "После kann zu не нужно.",
+          "en": "After kann there is no zu."
+        },
+        "gekommen": {
+          "ru": "После kann глагол как в словаре.",
+          "en": "After kann the verb is in its dictionary form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-005",
+      "kind": "word",
+      "before": "Es ist schwer, eine Wohnung ",
+      "after": ".",
+      "options": [
+        "finden",
+        "zu finden",
+        "gefunden"
+      ],
+      "accepted": [
+        "zu finden"
+      ],
+      "translation": {
+        "ru": "Трудно найти квартиру.",
+        "en": "It is hard to find a flat."
+      },
+      "reason": {
+        "ru": "Es ist schwer, zu ...: трудно сделать.",
+        "en": "Es ist schwer, zu ...: it is hard to."
+      },
+      "mistakes": {
+        "finden": {
+          "ru": "После es ist schwer нужно zu.",
+          "en": "After es ist schwer you need zu."
+        },
+        "gefunden": {
+          "ru": "После zu глагол как в словаре.",
+          "en": "You need the dictionary form with zu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-006",
+      "kind": "word",
+      "before": "Hast du ",
+      "after": ", mit uns zu essen?",
+      "options": [
+        "Lust",
+        "Hunger",
+        "müde"
+      ],
+      "accepted": [
+        "Lust"
+      ],
+      "translation": {
+        "ru": "Хочешь поесть с нами?",
+        "en": "Do you feel like eating with us?"
+      },
+      "reason": {
+        "ru": "Lust haben, zu ...: «хотеться». Не похоть!",
+        "en": "Lust haben, zu ...: to feel like. It is not the English lust!"
+      },
+      "mistakes": {
+        "Hunger": {
+          "ru": "Hunger не просит zu: ich habe Hunger, и всё.",
+          "en": "Hunger does not take zu."
+        },
+        "müde": {
+          "ru": "Müde это «уставший», и с haben не стоит.",
+          "en": "Müde is “tired” and does not go with haben."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-007",
+      "kind": "word",
+      "before": "Ich spreche langsam, ",
+      "after": " du mich verstehst.",
+      "options": [
+        "um",
+        "denn",
+        "damit"
+      ],
+      "accepted": [
+        "damit"
+      ],
+      "translation": {
+        "ru": "Я говорю медленно, чтобы ты меня понял.",
+        "en": "I speak slowly so that you understand me."
+      },
+      "reason": {
+        "ru": "Два разных человека, значит damit.",
+        "en": "Two different people, so damit."
+      },
+      "mistakes": {
+        "um": {
+          "ru": "После um не бывает «кто»: du здесь лишнее.",
+          "en": "Um cannot have a person after it, and here is du."
+        },
+        "denn": {
+          "ru": "Denn это «потому что».",
+          "en": "Denn is “because”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-008",
+      "kind": "word",
+      "before": "Er geht, ohne Tschüss ",
+      "after": ".",
+      "options": [
+        "sagen",
+        "zu sagen",
+        "sagt"
+      ],
+      "accepted": [
+        "zu sagen"
+      ],
+      "translation": {
+        "ru": "Он уходит, не попрощавшись.",
+        "en": "He leaves without saying goodbye."
+      },
+      "reason": {
+        "ru": "Ohne ... zu: «не сделав».",
+        "en": "Ohne ... zu: without doing."
+      },
+      "mistakes": {
+        "sagen": {
+          "ru": "Ohne тоже просит zu.",
+          "en": "Ohne needs zu as well."
+        },
+        "sagt": {
+          "ru": "Нужна форма из словаря с zu.",
+          "en": "You need the dictionary form with zu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-009",
+      "kind": "word",
+      "before": "Wir hoffen, euch bald ",
+      "after": ".",
+      "options": [
+        "zu sehen",
+        "sehen",
+        "gesehen"
+      ],
+      "accepted": [
+        "zu sehen"
+      ],
+      "translation": {
+        "ru": "Мы надеемся скоро вас увидеть.",
+        "en": "We hope to see you soon."
+      },
+      "reason": {
+        "ru": "Hoffen, zu ...: надеяться.",
+        "en": "Hoffen, zu ...: to hope to."
+      },
+      "mistakes": {
+        "sehen": {
+          "ru": "После hoffen нужно zu.",
+          "en": "Hoffen needs zu."
+        },
+        "gesehen": {
+          "ru": "После zu глагол как в словаре.",
+          "en": "You need the dictionary form with zu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-010",
+      "kind": "word",
+      "before": "Um gesund ",
+      "after": " bleiben, macht er Sport.",
+      "options": [
+        "und",
+        "für",
+        "zu"
+      ],
+      "accepted": [
+        "zu"
+      ],
+      "translation": {
+        "ru": "Чтобы оставаться здоровым, он занимается спортом.",
+        "en": "To stay healthy, he does sport."
+      },
+      "reason": {
+        "ru": "Um gesund zu bleiben, а потом сразу глагол.",
+        "en": "Um gesund zu bleiben, and then the verb at once."
+      },
+      "mistakes": {
+        "und": {
+          "ru": "Um ищет себе в пару zu.",
+          "en": "Um needs its partner zu."
+        },
+        "für": {
+          "ru": "Um ищет себе в пару zu.",
+          "en": "The partner of um is zu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-011",
+      "kind": "order",
+      "accepted": [
+        "Ich habe vergessen, die Tür zu schließen."
+      ],
+      "extra": [
+        "um"
+      ],
+      "translation": {
+        "ru": "Я забыл закрыть дверь.",
+        "en": "I forgot to close the door."
+      },
+      "reason": {
+        "ru": "Vergessen, zu ...",
+        "en": "Vergessen, zu ..."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-012",
+      "kind": "order",
+      "accepted": [
+        "Er lernt Deutsch, um in Berlin zu studieren.",
+        "Um in Berlin zu studieren, lernt er Deutsch."
+      ],
+      "extra": [
+        "damit"
+      ],
+      "translation": {
+        "ru": "Он учит немецкий, чтобы учиться в Берлине.",
+        "en": "He is learning German in order to study in Berlin."
+      },
+      "reason": {
+        "ru": "Um впереди, zu studieren в конце.",
+        "en": "Um comes first, zu studieren is at the end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-013",
+      "kind": "correct",
+      "accepted": [
+        "Ich habe keine Lust, früh aufzustehen."
+      ],
+      "wrong": "Ich habe keine Lust, früh aufstehen.",
+      "translation": {
+        "ru": "Мне не хочется рано вставать.",
+        "en": "I do not feel like getting up early."
+      },
+      "reason": {
+        "ru": "Lust haben просит zu, и оно встаёт внутрь: auf-zu-stehen.",
+        "en": "Lust haben needs zu, and it goes inside: auf-zu-stehen."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inf-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich versuche, pünktlich zu sein.",
+        "Ich versuche pünktlich zu sein."
+      ],
+      "hint": "versuchen, pünktlich, sein",
+      "translation": {
+        "ru": "Я стараюсь быть вовремя.",
+        "en": "I try to be on time."
+      },
+      "reason": {
+        "ru": "Versuchen, zu sein.",
+        "en": "Versuchen, zu sein."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

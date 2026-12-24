@@ -1,0 +1,171 @@
+{
+  "skill": "de.verb.movement",
+  "name": "Perfekt mit sein",
+  "title": {
+    "ru": "Я пошёл, приехал, остался",
+    "en": "I went, came, stayed"
+  },
+  "idea": {
+    "text": {
+      "ru": "Если ты переместился из точки А в точку Б, вместо haben бери sein. Дословно «я есть уехавший». В старом английском было так же: he is gone.",
+      "en": "If you moved from A to B, take sein instead of haben. It is like the English “he is gone”."
+    },
+    "example": {
+      "text": "Ich [bin] nach Hause [gegangen].",
+      "translation": {
+        "ru": "Я пошёл домой.",
+        "en": "I went home."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Движение куда-то: gehen, fahren, kommen, fliegen.",
+        "en": "Moving somewhere: gehen, fahren, kommen, fliegen."
+      },
+      "example": {
+        "text": "Wir [sind] nach Rom [geflogen].",
+        "translation": {
+          "ru": "Мы полетели в Рим.",
+          "en": "We flew to Rome."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Перемена: заснул, проснулся, вырос.",
+        "en": "A change: fell asleep, woke up, grew up."
+      },
+      "example": {
+        "text": "Das Kind [ist] [eingeschlafen].",
+        "translation": {
+          "ru": "Ребёнок заснул.",
+          "en": "The child has fallen asleep."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Три исключения без движения: sein, bleiben, passieren.",
+        "en": "Three exceptions with no movement: sein, bleiben, passieren."
+      },
+      "example": {
+        "text": "Er [ist] zu Hause [geblieben].",
+        "translation": {
+          "ru": "Он остался дома.",
+          "en": "He stayed at home."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Берут sein",
+        "en": "These take sein"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "идти",
+            "en": "go on foot"
+          },
+          "base": "gehen",
+          "form": "ist [gegangen]"
+        },
+        {
+          "who": {
+            "ru": "ехать",
+            "en": "go by car or train"
+          },
+          "base": "fahren",
+          "form": "ist [gefahren]"
+        },
+        {
+          "who": {
+            "ru": "приходить",
+            "en": "come"
+          },
+          "base": "kommen",
+          "form": "ist [gekommen]"
+        },
+        {
+          "who": {
+            "ru": "лететь",
+            "en": "fly"
+          },
+          "base": "fliegen",
+          "form": "ist [geflogen]"
+        },
+        {
+          "who": {
+            "ru": "вставать",
+            "en": "get up"
+          },
+          "base": "aufstehen",
+          "form": "ist auf[ge]standen"
+        },
+        {
+          "who": {
+            "ru": "оставаться",
+            "en": "stay"
+          },
+          "base": "bleiben",
+          "form": "ist [geblieben]"
+        },
+        {
+          "who": {
+            "ru": "быть",
+            "en": "be"
+          },
+          "base": "sein",
+          "form": "ist [gewesen]",
+          "note": {
+            "ru": "В разговоре чаще говорят war.",
+            "en": "In a talk people say war more often."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Schlafen это не перемена, поэтому haben. А einschlafen, заснуть, это перемена: sein.",
+        "en": "Schlafen is not a change, so it takes haben. Einschlafen, to fall asleep, is a change: sein."
+      },
+      "example": {
+        "text": "Ich [habe] gut [geschlafen].",
+        "translation": {
+          "ru": "Я хорошо спал.",
+          "en": "I slept well."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "У глаголов, которые разрываются, ge- встаёт в середину.",
+        "en": "In verbs that split, ge- goes into the middle."
+      },
+      "example": {
+        "text": "Der Zug [ist] [angekommen].",
+        "translation": {
+          "ru": "Поезд прибыл.",
+          "en": "The train has arrived."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/verbs/perfekt/haben-vs-sein",
+    "https://elon.io/grammar/german/choosing/haben-vs-sein-perfekt",
+    "https://elon.io/grammar/german/verbs/perfekt/participle-strong"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

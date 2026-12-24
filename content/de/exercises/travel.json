@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.travel",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-trv-001",
+      "kind": "word",
+      "before": "Der Zug nach Bonn fährt von ",
+      "after": " drei.",
+      "options": [
+        "Koffer",
+        "Meer",
+        "Gleis"
+      ],
+      "accepted": [
+        "Gleis"
+      ],
+      "translation": {
+        "ru": "Поезд в Бонн отправляется с третьего пути.",
+        "en": "The train to Bonn leaves from platform three."
+      },
+      "reason": {
+        "ru": "Das Gleis это путь.",
+        "en": "Das Gleis is a platform."
+      },
+      "mistakes": {
+        "Koffer": {
+          "ru": "Koffer это чемодан.",
+          "en": "Koffer is a suitcase."
+        },
+        "Meer": {
+          "ru": "Meer это море.",
+          "en": "Meer is the sea."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-002",
+      "kind": "word",
+      "before": "Der Zug kommt später, er hat ",
+      "after": ".",
+      "options": [
+        "Urlaub",
+        "Verspätung",
+        "Ausweis"
+      ],
+      "accepted": [
+        "Verspätung"
+      ],
+      "translation": {
+        "ru": "Поезд придёт позже, он опаздывает.",
+        "en": "The train is coming later, it is delayed."
+      },
+      "reason": {
+        "ru": "Später и Verspätung: один корень.",
+        "en": "Später and Verspätung have the same root."
+      },
+      "mistakes": {
+        "Urlaub": {
+          "ru": "Поезд в отпуск не ходит.",
+          "en": "A train does not go on holiday."
+        },
+        "Ausweis": {
+          "ru": "У поезда нет документа.",
+          "en": "A train has no ID."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-003",
+      "kind": "word",
+      "before": "Es gibt keinen direkten Zug. Sie müssen ",
+      "after": ".",
+      "options": [
+        "umsteigen",
+        "übernachten",
+        "fliegen"
+      ],
+      "accepted": [
+        "umsteigen"
+      ],
+      "translation": {
+        "ru": "Прямого поезда нет. Вам нужно пересесть.",
+        "en": "There is no direct train. You have to change."
+      },
+      "reason": {
+        "ru": "Umsteigen это пересесть.",
+        "en": "Umsteigen is to change trains."
+      },
+      "mistakes": {
+        "übernachten": {
+          "ru": "Без прямого поезда сначала пересаживаются.",
+          "en": "With no direct train, the first thing you do is change."
+        },
+        "fliegen": {
+          "ru": "Поезд есть, просто не прямой.",
+          "en": "There is a train, only not a direct one."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-004",
+      "kind": "word",
+      "before": "Ich packe meinen ",
+      "after": ".",
+      "options": [
+        "Flughafen",
+        "Gleis",
+        "Koffer"
+      ],
+      "accepted": [
+        "Koffer"
+      ],
+      "translation": {
+        "ru": "Я собираю чемодан.",
+        "en": "I am packing my suitcase."
+      },
+      "reason": {
+        "ru": "Der Koffer это чемодан.",
+        "en": "Der Koffer is a suitcase."
+      },
+      "mistakes": {
+        "Flughafen": {
+          "ru": "Аэропорт не собирают.",
+          "en": "You do not pack an airport."
+        },
+        "Gleis": {
+          "ru": "Gleis это путь на вокзале.",
+          "en": "Gleis is a platform."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-005",
+      "kind": "word",
+      "before": "Unser ",
+      "after": " startet um sechs, wir müssen fliegen.",
+      "options": [
+        "Fahrkarte",
+        "Flugzeug",
+        "Zug"
+      ],
+      "accepted": [
+        "Flugzeug"
+      ],
+      "translation": {
+        "ru": "Наш самолёт вылетает в шесть, нам нужно лететь.",
+        "en": "Our plane takes off at six, we have to fly."
+      },
+      "reason": {
+        "ru": "Das Flugzeug, а рядом fliegen.",
+        "en": "Das Flugzeug, and fliegen is next to it."
+      },
+      "mistakes": {
+        "Fahrkarte": {
+          "ru": "Билет не взлетает.",
+          "en": "A ticket does not take off."
+        },
+        "Zug": {
+          "ru": "Поезд не летает.",
+          "en": "A train does not fly."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-006",
+      "kind": "word",
+      "before": "Im Sommer schwimmen wir im ",
+      "after": ".",
+      "options": [
+        "Meer",
+        "Flughafen",
+        "Urlaub"
+      ],
+      "accepted": [
+        "Meer"
+      ],
+      "translation": {
+        "ru": "Летом мы плаваем в море.",
+        "en": "In summer we swim in the sea."
+      },
+      "reason": {
+        "ru": "Das Meer это море. По-русски похоже!",
+        "en": "Das Meer is the sea, like in marine."
+      },
+      "mistakes": {
+        "Flughafen": {
+          "ru": "В аэропорту не плавают.",
+          "en": "You do not swim at an airport."
+        },
+        "Urlaub": {
+          "ru": "Im Urlaub плавают «в отпуске», но здесь место летом.",
+          "en": "You swim in a place, and Urlaub is a time."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-007",
+      "kind": "word",
+      "before": "Ich möchte eine ",
+      "after": " nach Dresden kaufen.",
+      "options": [
+        "Verspätung",
+        "Reise",
+        "Fahrkarte"
+      ],
+      "accepted": [
+        "Fahrkarte"
+      ],
+      "translation": {
+        "ru": "Я хочу купить билет до Дрездена.",
+        "en": "I would like to buy a ticket to Dresden."
+      },
+      "reason": {
+        "ru": "Fahren + Karte: карта, чтобы ехать.",
+        "en": "Fahren + Karte: a card for going somewhere."
+      },
+      "mistakes": {
+        "Verspätung": {
+          "ru": "Опоздание никто не покупает.",
+          "en": "Nobody buys a delay."
+        },
+        "Reise": {
+          "ru": "Поездку покупают в агентстве, а с nach здесь билет.",
+          "en": "You buy a ticket to a place at the station."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-008",
+      "kind": "word",
+      "before": "Wir ",
+      "after": " zwei Nächte im Hotel.",
+      "options": [
+        "umsteigen",
+        "übernachten",
+        "landen"
+      ],
+      "accepted": [
+        "übernachten"
+      ],
+      "translation": {
+        "ru": "Мы две ночи ночуем в отеле.",
+        "en": "We are staying two nights at the hotel."
+      },
+      "reason": {
+        "ru": "Über Nacht: на ночь.",
+        "en": "Über Nacht: overnight."
+      },
+      "mistakes": {
+        "umsteigen": {
+          "ru": "В отеле не пересаживаются.",
+          "en": "You do not change trains in a hotel."
+        },
+        "landen": {
+          "ru": "Landen делает самолёт.",
+          "en": "Landen is what a plane does."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-009",
+      "kind": "word",
+      "before": "Drei Wochen frei! Ich habe endlich ",
+      "after": ".",
+      "options": [
+        "Urlaub",
+        "Verspätung",
+        "Gleis"
+      ],
+      "accepted": [
+        "Urlaub"
+      ],
+      "translation": {
+        "ru": "Три недели свободы! Наконец-то у меня отпуск.",
+        "en": "Three weeks off! I am on holiday at last."
+      },
+      "reason": {
+        "ru": "Der Urlaub это отпуск.",
+        "en": "Der Urlaub is a holiday from work."
+      },
+      "mistakes": {
+        "Verspätung": {
+          "ru": "Опоздание на три недели? Вряд ли.",
+          "en": "A delay of three weeks is not likely."
+        },
+        "Gleis": {
+          "ru": "Gleis это путь на вокзале.",
+          "en": "Gleis is a platform."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-010",
+      "kind": "word",
+      "before": "An der Grenze braucht man einen ",
+      "after": ".",
+      "options": [
+        "Flughafen",
+        "Urlaub",
+        "Ausweis"
+      ],
+      "accepted": [
+        "Ausweis"
+      ],
+      "translation": {
+        "ru": "На границе нужен документ.",
+        "en": "You need an ID at the border."
+      },
+      "reason": {
+        "ru": "Der Ausweis показывает, кто ты.",
+        "en": "Der Ausweis shows who you are."
+      },
+      "mistakes": {
+        "Flughafen": {
+          "ru": "Аэропорт с собой не берут.",
+          "en": "You do not carry an airport."
+        },
+        "Urlaub": {
+          "ru": "На границе смотрят документы.",
+          "en": "At a border they look at your papers."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Mit dem Koffer.",
+        "Ja, ein großes Hotel.",
+        "Hin und zurück, bitte."
+      ],
+      "accepted": [
+        "Hin und zurück, bitte."
+      ],
+      "say": "Hin und zurück oder nur hin?",
+      "translation": {
+        "ru": "Туда и обратно или только туда?",
+        "en": "Return or single?"
+      },
+      "reason": {
+        "ru": "«Туда и обратно, пожалуйста.» Hin это «туда», zurück «обратно».",
+        "en": "“A return, please.” Hin is there, zurück is back."
+      },
+      "mistakes": {
+        "Mit dem Koffer.": {
+          "ru": "Это «С чемоданом.» Hin это «туда», zurück «обратно».",
+          "en": "This says “With the suitcase.” Hin is there, zurück is back."
+        },
+        "Ja, ein großes Hotel.": {
+          "ru": "Это «Да, большой отель.» Hin это «туда», zurück «обратно».",
+          "en": "This says “Yes, a big hotel.” Hin is there, zurück is back."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Etwa zwei Stunden.",
+        "Um zwei Uhr.",
+        "Von Gleis zwei."
+      ],
+      "accepted": [
+        "Etwa zwei Stunden."
+      ],
+      "say": "Wie lange dauert die Fahrt?",
+      "translation": {
+        "ru": "Сколько длится поездка?",
+        "en": "How long does the journey take?"
+      },
+      "reason": {
+        "ru": "«Примерно два часа.» Wie lange спрашивает о длительности.",
+        "en": "“About two hours.” Wie lange asks how long."
+      },
+      "mistakes": {
+        "Um zwei Uhr.": {
+          "ru": "Это «В два часа.» Wie lange спрашивает о длительности.",
+          "en": "This says “At two o'clock.” Wie lange asks how long."
+        },
+        "Von Gleis zwei.": {
+          "ru": "Это «Со второго пути.» Wie lange спрашивает о длительности.",
+          "en": "This says “From platform two.” Wie lange asks how long."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-013",
+      "kind": "listen",
+      "accepted": [
+        "Die Reise dauert drei Tage."
+      ],
+      "extra": [
+        "nach",
+        "kleinen"
+      ],
+      "translation": {
+        "ru": "Поездка длится три дня.",
+        "en": "The trip takes three days."
+      },
+      "reason": {
+        "ru": "die Reise: поездка.",
+        "en": "die Reise: trip."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-trv-014",
+      "kind": "listen",
+      "accepted": [
+        "Das Flugzeug landet um neun."
+      ],
+      "extra": [
+        "nach",
+        "fahren"
+      ],
+      "translation": {
+        "ru": "Самолёт садится в девять.",
+        "en": "The plane lands at nine."
+      },
+      "reason": {
+        "ru": "das Flugzeug: самолёт.",
+        "en": "das Flugzeug: plane."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

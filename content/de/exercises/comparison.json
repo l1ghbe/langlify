@@ -1,0 +1,485 @@
+{
+  "skill": "de.sentence.comparison",
+  "sources": [
+    "https://elon.io/grammar/german/adjectives/comparative",
+    "https://elon.io/grammar/german/adjectives/superlative",
+    "https://elon.io/grammar/german/adjectives/irregular-comparison",
+    "https://elon.io/grammar/german/conjunctions/comparison-als-wie"
+  ],
+  "exercises": [
+    {
+      "id": "de-cmp-001",
+      "kind": "word",
+      "before": "Berlin ist größer ",
+      "after": " Hamburg.",
+      "options": [
+        "wie",
+        "dass",
+        "als"
+      ],
+      "accepted": [
+        "als"
+      ],
+      "translation": {
+        "ru": "Берлин больше Гамбурга.",
+        "en": "Berlin is bigger than Hamburg."
+      },
+      "reason": {
+        "ru": "После -er всегда als.",
+        "en": "After -er it is always als."
+      },
+      "mistakes": {
+        "wie": {
+          "ru": "Wie нужно в so groß wie, «такой же».",
+          "en": "Wie belongs to so groß wie, “as big as”."
+        },
+        "dass": {
+          "ru": "Dass это «что».",
+          "en": "Dass is “that”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-002",
+      "kind": "word",
+      "before": "Mein Bruder ist ",
+      "after": " als ich.",
+      "options": [
+        "alter",
+        "älter",
+        "mehr alt"
+      ],
+      "accepted": [
+        "älter"
+      ],
+      "translation": {
+        "ru": "Мой брат старше меня.",
+        "en": "My brother is older than me."
+      },
+      "reason": {
+        "ru": "Alt, älter: как old, elder.",
+        "en": "Alt, älter: like old, elder."
+      },
+      "mistakes": {
+        "alter": {
+          "ru": "Не хватает точек: alt, älter.",
+          "en": "The dots are missing: alt, älter."
+        },
+        "mehr alt": {
+          "ru": "Mehr здесь не нужно, хватит -er.",
+          "en": "You do not need mehr, -er is enough."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-003",
+      "kind": "word",
+      "before": "Dieses Buch ist ",
+      "after": " als das andere.",
+      "options": [
+        "interessanter",
+        "mehr interessant",
+        "interessant"
+      ],
+      "accepted": [
+        "interessanter"
+      ],
+      "translation": {
+        "ru": "Эта книга интереснее другой.",
+        "en": "This book is more interesting than the other one."
+      },
+      "reason": {
+        "ru": "Interessant + -er, без «more».",
+        "en": "Interessant + -er, with no “more”."
+      },
+      "mistakes": {
+        "mehr interessant": {
+          "ru": "Даже длинное слово берёт -er.",
+          "en": "Even a long word takes -er."
+        },
+        "interessant": {
+          "ru": "Есть als, значит нужно -er.",
+          "en": "There is als, so you need -er."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-004",
+      "kind": "word",
+      "before": "Heute geht es mir ",
+      "after": " als gestern.",
+      "options": [
+        "guter",
+        "gut",
+        "besser"
+      ],
+      "accepted": [
+        "besser"
+      ],
+      "translation": {
+        "ru": "Сегодня мне лучше, чем вчера.",
+        "en": "I feel better today than yesterday."
+      },
+      "reason": {
+        "ru": "Gut, besser: как good, better.",
+        "en": "Gut, besser: like good, better."
+      },
+      "mistakes": {
+        "guter": {
+          "ru": "Gut меняется целиком: besser.",
+          "en": "Gut changes completely: besser."
+        },
+        "gut": {
+          "ru": "Есть als, значит сравниваем.",
+          "en": "There is als, so you compare."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-005",
+      "kind": "word",
+      "before": "Ich bin so groß ",
+      "after": " du.",
+      "options": [
+        "als",
+        "wie",
+        "dass"
+      ],
+      "accepted": [
+        "wie"
+      ],
+      "translation": {
+        "ru": "Я такого же роста, как ты.",
+        "en": "I am as tall as you."
+      },
+      "reason": {
+        "ru": "So ... wie: «такой же, как».",
+        "en": "So ... wie: as ... as."
+      },
+      "mistakes": {
+        "als": {
+          "ru": "Als идёт после -er: größer als.",
+          "en": "Als follows -er: größer als."
+        },
+        "dass": {
+          "ru": "Dass это «что».",
+          "en": "Dass is “that”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-006",
+      "kind": "word",
+      "before": "Ich trinke ",
+      "after": " Tee als Kaffee.",
+      "options": [
+        "lieber",
+        "gerner",
+        "besser"
+      ],
+      "accepted": [
+        "lieber"
+      ],
+      "translation": {
+        "ru": "Я больше люблю чай, чем кофе.",
+        "en": "I prefer tea to coffee."
+      },
+      "reason": {
+        "ru": "Gern, lieber: «охотнее».",
+        "en": "Gern, lieber: “more gladly”."
+      },
+      "mistakes": {
+        "gerner": {
+          "ru": "Gern меняется целиком: lieber.",
+          "en": "Gern changes completely: lieber."
+        },
+        "besser": {
+          "ru": "Besser говорит о качестве, а не о вкусе.",
+          "en": "Besser is about quality, not about what you like."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-007",
+      "kind": "word",
+      "before": "Das Hotel am Bahnhof ist am ",
+      "after": ".",
+      "options": [
+        "billiger",
+        "billigste",
+        "billigsten"
+      ],
+      "accepted": [
+        "billigsten"
+      ],
+      "translation": {
+        "ru": "Отель у вокзала самый дешёвый.",
+        "en": "The hotel by the station is the cheapest."
+      },
+      "reason": {
+        "ru": "Am billigsten: дешевле всех.",
+        "en": "Am billigsten: the cheapest of all."
+      },
+      "mistakes": {
+        "billiger": {
+          "ru": "После am нужно -sten.",
+          "en": "After am you need -sten."
+        },
+        "billigste": {
+          "ru": "После am в конце ещё -n.",
+          "en": "After am there is an -n too."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-008",
+      "kind": "word",
+      "before": "Anna verdient ",
+      "after": " als ihr Chef.",
+      "options": [
+        "vieler",
+        "mehr",
+        "meisten"
+      ],
+      "accepted": [
+        "mehr"
+      ],
+      "translation": {
+        "ru": "Анна зарабатывает больше своего начальника.",
+        "en": "Anna earns more than her boss."
+      },
+      "reason": {
+        "ru": "Viel, mehr: как much, more.",
+        "en": "Viel, mehr: like much, more."
+      },
+      "mistakes": {
+        "vieler": {
+          "ru": "Viel меняется целиком: mehr.",
+          "en": "Viel changes completely: mehr."
+        },
+        "meisten": {
+          "ru": "Meisten это «больше всех»: am meisten.",
+          "en": "Meisten is “the most”: am meisten."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-009",
+      "kind": "word",
+      "before": "Welches Eis schmeckt am ",
+      "after": "?",
+      "options": [
+        "besten",
+        "gutsten",
+        "besser"
+      ],
+      "accepted": [
+        "besten"
+      ],
+      "translation": {
+        "ru": "Какое мороженое самое вкусное?",
+        "en": "Which ice cream tastes best?"
+      },
+      "reason": {
+        "ru": "Am besten это best.",
+        "en": "Am besten is best."
+      },
+      "mistakes": {
+        "gutsten": {
+          "ru": "Gut меняется целиком: am besten.",
+          "en": "Gut changes completely: am besten."
+        },
+        "besser": {
+          "ru": "После am нужна форма «самый».",
+          "en": "After am you need “the most”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-010",
+      "kind": "word",
+      "before": "Der Zug ist ",
+      "after": " als der Bus.",
+      "options": [
+        "am schnellsten",
+        "schnell",
+        "schneller"
+      ],
+      "accepted": [
+        "schneller"
+      ],
+      "translation": {
+        "ru": "Поезд быстрее автобуса.",
+        "en": "The train is faster than the bus."
+      },
+      "reason": {
+        "ru": "Schnell, schneller als.",
+        "en": "Schnell, schneller als."
+      },
+      "mistakes": {
+        "am schnellsten": {
+          "ru": "Есть als: сравниваем двоих, нужно -er.",
+          "en": "There is als: you compare two, so -er."
+        },
+        "schnell": {
+          "ru": "Не хватает -er.",
+          "en": "The -er is missing."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-011",
+      "kind": "order",
+      "accepted": [
+        "Meine Wohnung ist kleiner als deine Wohnung."
+      ],
+      "extra": [
+        "wie"
+      ],
+      "translation": {
+        "ru": "Моя квартира меньше твоей.",
+        "en": "My flat is smaller than yours."
+      },
+      "reason": {
+        "ru": "Kleiner als: меньше, чем.",
+        "en": "Kleiner als: smaller than."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-012",
+      "kind": "order",
+      "accepted": [
+        "Im Sommer ist es hier am schönsten.",
+        "Hier ist es im Sommer am schönsten.",
+        "Am schönsten ist es hier im Sommer."
+      ],
+      "extra": [
+        "schöner"
+      ],
+      "translation": {
+        "ru": "Летом здесь красивее всего.",
+        "en": "It is most beautiful here in summer."
+      },
+      "reason": {
+        "ru": "Am schönsten: красивее всего.",
+        "en": "Am schönsten: the most beautiful."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-013",
+      "kind": "correct",
+      "accepted": [
+        "Das Auto ist teurer als das Fahrrad."
+      ],
+      "wrong": "Das Auto ist teurer wie das Fahrrad.",
+      "translation": {
+        "ru": "Машина дороже велосипеда.",
+        "en": "The car is more expensive than the bike."
+      },
+      "reason": {
+        "ru": "После -er идёт als.",
+        "en": "After -er you need als."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cmp-014",
+      "kind": "translate",
+      "accepted": [
+        "Meine Schwester ist jünger als ich."
+      ],
+      "hint": "jünger, ich",
+      "translation": {
+        "ru": "Моя сестра младше меня.",
+        "en": "My sister is younger than me."
+      },
+      "reason": {
+        "ru": "Jung, jünger als.",
+        "en": "Jung, jünger als."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
