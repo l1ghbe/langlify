@@ -20,7 +20,7 @@ const topic = {
 const home: HomeData = {
   language: "pl",
   letters: "",
-  due: 0,
+  due: 0, due_now: 0, checkpoint: null,
   next_topic: null,
   levels: [level],
   exams: [],

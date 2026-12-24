@@ -2,7 +2,7 @@ import { type CSSProperties, useLayoutEffect, useMemo, useRef, useState } from "
 import type { HomeData, Me, Start } from "../api/client";
 import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
-import { keysPath, languagePath, levelPath, partPath, type Place, placesByCode, practicePath } from "../map";
+import { keysPath, languagePath, levelPath, levelTestPath, partPath, type Place, placesByCode, practicePath, testPath } from "../map";
 import { flyMarks } from "../motion";
 import { codePath, Link, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
@@ -18,6 +18,59 @@ import { Week } from "./Week";
 const lettersInLine = (title: string) =>
   Math.max(Math.ceil(title.length / 3), ...title.split(" ").map((word) => word.length));
 
+const CHECKS = {
+  test: { title: "checkTest", about: "checkTestAbout", action: "levelStart" },
+  again: { title: "checkAgain", about: "checkAgainAbout", action: "checkAgainOpen" },
+  exam: { title: "checkExam", about: "checkExamAbout", action: "testOpen" },
+  next: { title: "checkNext", about: "checkNextAbout", action: "checkNextStart" },
+} as const;
+
+interface CheckpointProps {
+  checkpoint: NonNullable<HomeData["checkpoint"]>;
+  home: HomeData;
+  /** A topic of another level, for somebody who does not want a test now. */
+  next: Place | undefined;
+  onLevel: (level: string) => void;
+}
+
+/** The topics of the level are done. This is a step of the way and not its end. */
+function Checkpoint({ checkpoint, home, next, onLevel }: CheckpointProps) {
+  const { t } = useI18n();
+  const { kind, level: code } = checkpoint;
+  const texts = CHECKS[kind];
+  const title = t(texts.title, { level: code });
+  const level = home.levels.find((item) => item.code === code);
+  const exam = home.exams.find((item) => item.level === code && item.has_test);
+  const href = kind === "exam" ? exam && testPath(exam) : level && levelTestPath(home, level);
+  return (
+    <section className="today">
+      <div>
+        <Title text={title} style={{ "--letters": lettersInLine(title) } as CSSProperties} />
+        <p>{t(texts.about, { level: code })}</p>
+        {kind === "next" ? (
+          <button type="button" className="primary" onClick={() => onLevel(code)}>
+            {t(texts.action, { level: code })}
+          </button>
+        ) : (
+          href && (
+            <Link className="primary" href={href}>
+              {t(texts.action)}
+            </Link>
+          )
+        )}
+        {kind !== "next" && next && (
+          <Link className="quiet" href={partPath(next.topic, next.part)}>
+            {t("checkLater", { name: next.topic.name })}
+          </Link>
+        )}
+      </div>
+      <div className="today-side">
+        <Week />
+      </div>
+    </section>
+  );
+}
+
 /** The next step is the title: it says what to do and not which day it is. */
 function Today({ home, places }: { home: HomeData; places: Map<string, Place> }) {
   const { t, plural } = useI18n();
@@ -32,7 +85,9 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
   const hasAnswers = [...places.values()].some(({ part }) => part.answered > 0);
   const isStarted = Boolean(home.next_topic?.is_started);
   const about = home.due
-    ? t("dueAbout")
+    ? home.due > home.due_now
+      ? t("dueParts", { count: home.due_now })
+      : t("dueAbout")
     : !next
       ? t("allDone")
       : isStarted
@@ -354,7 +409,17 @@ export function Home({ home, me, onStart }: HomeProps) {
 
   return (
     <div className="home">
-      <Today home={home} places={places} />
+      {home.checkpoint && !home.due ? (
+        <Checkpoint
+          key={home.checkpoint.kind + home.checkpoint.level}
+          checkpoint={home.checkpoint}
+          home={home}
+          next={home.next_topic ? places.get(home.next_topic.code) : undefined}
+          onLevel={(code) => onStart({ level: code, exam: me.exam })}
+        />
+      ) : (
+        <Today home={home} places={places} />
+      )}
       <div className="home-links">
         <KeysLink home={home} />
         <LanguageLink home={home} />

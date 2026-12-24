@@ -38,6 +38,8 @@ const home: HomeData = {
   language: "pl",
   letters: "ąę",
   due: 0,
+  due_now: 0,
+  checkpoint: null,
   next_topic: { code: "pl.case.genitive", name: "dopełniacz", is_started: false },
   levels: [
     level("A1", ["pl.case.accusative", "pl.case.genitive"]),
@@ -179,17 +181,34 @@ test("an address opens its screen, and the back button works", async () => {
   expect(await screen.findByText(/Правило pl.case.genitive/)).toBeTruthy();
 });
 
-test("today offers mistakes first, then the next topic", async () => {
+test("today offers repetition first, then the next topic", async () => {
   renderApp();
   const next = await screen.findByRole("link", { name: "Начать" });
   expect(next.getAttribute("href")).toBe("/pl/case/genitive/a1");
   cleanup();
 
-  vi.spyOn(api, "home").mockResolvedValue({ ...home, due: 2 });
+  vi.spyOn(api, "home").mockResolvedValue({ ...home, due: 2, due_now: 2 });
   renderApp();
-  expect(await screen.findByRole("heading", { name: "Повторить 2 ошибки" })).toBeTruthy();
-  await userEvent.click(screen.getByRole("link", { name: "Повторить ошибки" }));
+  expect(await screen.findByRole("heading", { name: "Повторить 2 фразы" })).toBeTruthy();
+  await userEvent.click(screen.getByRole("link", { name: "Начать повторение" }));
   expect(await screen.findByText("Повторять пока нечего.")).toBeTruthy();
+});
+
+test("after the last topic of a level home leads to its test and then to the next level", async () => {
+  const levels = home.levels.map((item) => ({ ...item, has_page: true }));
+  vi.spyOn(api, "home").mockResolvedValue({ ...home, levels, checkpoint: { kind: "test", level: "A1" } });
+  renderApp();
+  expect(await screen.findByRole("heading", { name: "Проверь свой A1" })).toBeTruthy();
+  expect(screen.getByRole("link", { name: "Пройти тест" }).getAttribute("href")).toBe("/pl/level/a1/test");
+  // The test is an offer: there is always a way past it.
+  expect(screen.getByRole("link", { name: "Пока дальше: dopełniacz" })).toBeTruthy();
+  cleanup();
+
+  vi.spyOn(api, "home").mockResolvedValue({ ...home, levels, checkpoint: { kind: "next", level: "A2" } });
+  const setStart = vi.spyOn(api, "setStart").mockResolvedValue({ ...me, level: "A2" });
+  renderApp();
+  await userEvent.click(await screen.findByRole("button", { name: "Перейти на A2" }));
+  expect(setStart.mock.calls[0]?.[0]).toEqual({ level: "A2", exam: null });
 });
 
 test("a tab opens its section, and a topic with several parts shows them by level", async () => {

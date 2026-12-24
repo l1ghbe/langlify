@@ -69,6 +69,13 @@ def read_level(session: Session, user: User, code: str) -> tuple[Level, LevelPag
     return level, page, _try(page, saved) if saved else None
 
 
+def is_passed(page: LevelPage, latest: LevelTry) -> bool:
+    """Every part has to be enough: one strong part must not hide a weak one."""
+    return all(
+        item.right * 100 >= page.pass_percent * len(item.area.questions) for item in latest.areas
+    )
+
+
 def finish_level_test(
     session: Session, user: User, code: str, answers: dict[str, dict[str, str]], now: datetime
 ) -> None:

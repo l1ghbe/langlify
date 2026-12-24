@@ -1,5 +1,6 @@
 """Use cases: which exercises to show, and what happens after an answer."""
 
+from collections import Counter
 from dataclasses import dataclass
 from datetime import datetime
 from typing import Literal
@@ -13,9 +14,12 @@ from app.db.models import Attempt, Exercise, ReviewCard, Rule, Skill, Topic, Use
 from app.domain.answers import Verdict, check_answer
 from app.domain.schedule import Card, after_answer
 
-# new: not answered yet; due: a mistake to repeat now; again: the last answer was wrong, so it is
+# How many phrases one repetition has. The rest wait: a long list after a break scares people away.
+REVIEW_SIZE = 20
+
+# new: not answered yet; due: time to repeat it; again: the last answer was wrong, so it is
 # repeated at the end of this practice, even after a reload; waiting: it will come back later;
-# done: answered correctly, nothing to repeat.
+# done: learned, it does not come back.
 State = Literal["new", "due", "again", "waiting", "done"]
 
 # What the page of the topic is, so that the button to it has the right name.
@@ -98,9 +102,10 @@ def list_practice(
 
 
 def list_due(session: Session, user: User, now: datetime) -> list[PracticeItem]:
-    """Mistakes to repeat now, from all topics of the language. The oldest come first."""
+    """What to repeat now, from all topics of the language. Mistakes come first, then what was
+    right, the oldest first. Topics take turns: guessing by the topic would teach nothing."""
     rows = session.execute(
-        select(Skill, Topic, Exercise, Rule)
+        select(Skill, Topic, Exercise, Rule, ReviewCard.stage)
         .join(Topic, Topic.code == Skill.topic_code)
         .join(Exercise, Exercise.skill_code == Skill.code)
         .join(ReviewCard, ReviewCard.exercise_id == Exercise.id)
@@ -112,8 +117,16 @@ def list_due(session: Session, user: User, now: datetime) -> list[PracticeItem]:
             Exercise.is_active,
             Skill.language == user.target_language,
         )
-        .order_by(ReviewCard.due_at, Exercise.id)
+        .order_by(ReviewCard.stage > 0, ReviewCard.due_at, Exercise.id)
+        .limit(REVIEW_SIZE)
     ).all()
+    seen: Counter[tuple[bool, str]] = Counter()
+    turns: list[tuple[bool, int]] = []
+    for skill, _, _, _, stage in rows:
+        group = (stage > 0, skill.code)
+        turns.append((stage > 0, seen[group]))
+        seen[group] += 1
+    mixed = [row for _, row in sorted(zip(turns, rows, strict=True), key=lambda pair: pair[0])]
     return [
         PracticeItem(
             skill=skill,
@@ -122,7 +135,7 @@ def list_due(session: Session, user: User, now: datetime) -> list[PracticeItem]:
             state="due",
             page=_page_kind(page),
         )
-        for skill, topic, exercise, page in rows
+        for skill, topic, exercise, page, _ in mixed
     ]
 
 
@@ -152,15 +165,14 @@ def answer_exercise(
     )
     stored = session.get(ReviewCard, (user.id, exercise_id))
     card = after_answer(_to_card(stored), is_correct=verdict.is_correct, now=now)
-    if card is not None:
-        session.merge(
-            ReviewCard(
-                user_id=user.id,
-                exercise_id=exercise_id,
-                stage=card.stage,
-                due_at=card.due_at,
-                learned_at=card.learned_at,
-            )
+    session.merge(
+        ReviewCard(
+            user_id=user.id,
+            exercise_id=exercise_id,
+            stage=card.stage,
+            due_at=card.due_at,
+            learned_at=card.learned_at,
         )
-    returns_at = card.due_at if card and card.learned_at is None else None
+    )
+    returns_at = card.due_at if card.learned_at is None else None
     return AnswerResult(exercise, verdict, returns_at)

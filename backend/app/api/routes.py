@@ -12,6 +12,7 @@ from app.api.deps import BaseLanguageDep, NowDep, SessionDep, SettingsDep, UserD
 from app.api.schemas import (
     AttemptIn,
     AttemptOut,
+    CheckpointOut,
     ComparisonOut,
     DayOut,
     ExamAnswerOut,
@@ -89,7 +90,13 @@ from app.services.mock_exam import (
     save_answers,
     start_part,
 )
-from app.services.practice import PracticeItem, answer_exercise, list_due, list_practice
+from app.services.practice import (
+    REVIEW_SIZE,
+    PracticeItem,
+    answer_exercise,
+    list_due,
+    list_practice,
+)
 from app.services.reports import report_mistake
 from app.services.rules import read_page
 from app.services.stories import answer_step, list_stories, read_story, save_step
@@ -218,6 +225,10 @@ def read_home_screen(
         language=user.target_language,
         letters=letters_of(user.target_language),
         due=home.due,
+        due_now=min(home.due, REVIEW_SIZE),
+        checkpoint=CheckpointOut(kind=home.checkpoint.kind, level=home.checkpoint.level)
+        if home.checkpoint
+        else None,
         next_topic=NextTopicOut(
             code=following.skill.code,
             name=following.topic.name,

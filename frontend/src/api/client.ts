@@ -379,6 +379,10 @@ export interface HomeData {
   language: string;
   letters: string;
   due: number;
+  /** How many of them one repetition has. */
+  due_now: number;
+  /** Every topic of the level is done: check it, or go to the level named here. */
+  checkpoint: { kind: "test" | "again" | "exam" | "next"; level: string } | null;
   /** The code of a part. */
   next_topic: { code: string; name: string; is_started: boolean } | null;
   levels: Level[];

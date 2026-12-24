@@ -40,7 +40,7 @@ Section 10 says how each of them can be added later.
    Read the rule of the topic before practice, or open it after a mistake.
 5. Compare the cases on one screen: one word, seven jobs, the ending changes in place.
 6. Learn words by theme and level, together with the forms they take in a phrase.
-7. Come back to their own mistakes from all topics when they are due.
+7. Come back to what they have learned, from all topics, before it is forgotten. Mistakes come first.
 8. Play three A1 stories. Answers are given by tapping or typing.
 9. Prepare for B1 (section 3): set the exam date, see which required topics are still open, and
    practise every part of the exam.
@@ -510,12 +510,16 @@ An attempt and its review card are saved in one transaction.
    message: the ending is the point of the exercise.
 4. Return the correct form and one short reason.
 
-### Bringing mistakes back
+### Bringing phrases back
 
 - A wrong answer creates a card, or resets it: it is due in 1 day.
 - The phrase is also repeated at the end of the same practice, until it is answered correctly.
   This does not move the card: it still comes back in 1 day. An answer cannot be undone.
+- A phrase that was right the first time also comes back: it starts from 7 days. One right answer does
+  not mean that a word stays.
 - A correct answer to a due card moves it on: 1 day, then 7 days, then 30 days, then learned.
+- One repetition has at most 20 phrases, so that a week away does not turn into a wall. Mistakes come
+  first, then the rest from the oldest, and topics take turns: a topic must not give away the answer.
 - A correct answer before the due date is saved, but does not move the card.
 - There are no streaks, lives or penalties.
 
@@ -582,15 +586,20 @@ settings, at `/learn`. The level, the goal, the roadmap, the mistakes and the st
 one starts from its own first question, and everything is in its place after coming back. The list comes
 from the content, so a new language needs no code. The sign-in screen names the languages too.
 
-**Today**, at the top of the home screen: how many mistakes are due, from all topics together, and
+**Today**, at the top of the home screen: how many phrases are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
 roadmap. **The next step is the title** ("Who is it? What is it?"), with one example: the largest words on
 the screen say what to do. After the first answers there is a week: yesterday, today and five days ahead,
 with the number of phrases that come back. It is a reason to return and never a streak.
 
+**The way through a level** has no dead end. When the topics of the user's level are done and nothing is
+due, Today leads to the test of the level (or to the mock exam, if the level has one). After a weak
+result it leads to the topics to repeat and to another try, after a good one to the next level. The test
+is an offer: a link beside it goes on without it.
+
 **A section** shows its topics as large rows on a phone and as a grid on a desktop. Each topic has its
 name, the plain question it answers, one example with the changing part on a block, its levels, and
-its state in words: "4 of 10" or the number of mistakes to repeat. Colour is never the only sign.
+its state in words: "4 of 10" or the number of phrases to repeat. Colour is never the only sign.
 
 A section with more than twelve topics has a filter by level and opens on the level of the user. Its rows
 are compact: only a topic in progress shows its example.
@@ -799,5 +808,9 @@ Two steps, each with its own pull requests:
 12. B1 grammar beyond cases and verbs, in its own section "Sentences", and the first four B1 themes.
     Done. Then the other themes, one pull request for two or three of them.
 13. The missing A1, A2 and B1 topics. Done.
+14. **One language to the end.** No new language starts until Polish goes from zero to B1 without gaps:
+    every level listens, reads, writes and speaks, old phrases come back, and a native speaker has read the
+    texts. In this order: repetition and the way through a level (done), stories for A2 and B1, writing
+    and speaking at every level, a second mock exam. German follows by the same list.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.

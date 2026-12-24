@@ -3,12 +3,14 @@
 from collections import defaultdict
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta
+from typing import Literal
 
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from app.content import Comparison
 from app.db.models import Attempt, Exam, Exercise, Level, ReviewCard, Section, Skill, Topic, User
+from app.services.levels import is_passed, read_level
 from app.services.practice import NotFoundError
 
 
@@ -25,6 +27,20 @@ class PartProgress:
         return self.answered < self.total
 
 
+# test: time to take the test of the level; again: it was taken, and something is missing;
+# exam: this level has a mock exam instead; next: the test is passed, a new level waits.
+CheckpointKind = Literal["test", "again", "exam", "next"]
+
+
+@dataclass(frozen=True, slots=True)
+class Checkpoint:
+    """All topics of the user's level are done. What now?"""
+
+    kind: CheckpointKind
+    # The level to check, or the new one.
+    level: str
+
+
 @dataclass(frozen=True, slots=True)
 class Home:
     sections: list[tuple[Section, list[tuple[Topic, list[PartProgress]]]]]
@@ -34,6 +50,28 @@ class Home:
     # Where to go when nothing is due: the part left in the middle, or the next one in the roadmap.
     next_part: PartProgress | None
     next_is_started: bool
+    checkpoint: Checkpoint | None
+
+
+def _checkpoint(
+    session: Session,
+    user: User,
+    levels: list[Level],
+    exams: list[Exam],
+    roadmap: list[PartProgress],
+) -> Checkpoint | None:
+    parts = [part for part in roadmap if part.skill.level == user.level and part.total]
+    level = next((level for level in levels if level.code == user.level), None)
+    if level is None or not parts or any(part.has_new for part in parts):
+        return None
+    if level.page is not None:
+        _, page, latest = read_level(session, user, level.code)
+        if page.areas and (latest is None or not is_passed(page, latest)):
+            return Checkpoint("again" if latest else "test", level.code)
+        if not page.areas and any(exam.level == level.code and exam.page["test"] for exam in exams):
+            return Checkpoint("exam", level.code)
+    following = levels[levels.index(level) + 1 :]
+    return Checkpoint("next", following[0].code) if following else None
 
 
 def read_home(session: Session, user: User, now: datetime) -> Home:
@@ -106,6 +144,7 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
         due=sum(part.due for part in roadmap),
         next_part=left_last or next(iter(ahead), None),
         next_is_started=left_last is not None,
+        checkpoint=_checkpoint(session, user, list(levels), list(exams), roadmap),
     )
 
 

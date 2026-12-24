@@ -557,10 +557,19 @@ class KeysProgressOut(BaseModel):
     total: int
 
 
+class CheckpointOut(BaseModel):
+    kind: Literal["test", "again", "exam", "next"]
+    level: str
+
+
 class HomeOut(BaseModel):
     language: str
     letters: str
     due: int
+    # How many of them one repetition has.
+    due_now: int
+    # Every topic of the level is done: the test, or the next level.
+    checkpoint: CheckpointOut | None
     next_topic: NextTopicOut | None
     levels: list[LevelOut]
     exams: list[ExamOut]
