@@ -1,0 +1,167 @@
+{
+  "skill": "es.verb.stem",
+  "name": "quiero, puedo",
+  "title": {
+    "ru": "Гласная внутри меняется",
+    "en": "The vowel inside changes"
+  },
+  "idea": {
+    "text": {
+      "ru": "Под ударением гласная «растягивается»: querer, quiero; poder, puedo. А у «мы» и «вы» ударение уходит, и всё спокойно: queremos, podemos.",
+      "en": "Under stress the vowel stretches: querer, quiero; poder, puedo. In “we” and “you, friends” the stress moves away, and nothing changes: queremos, podemos."
+    },
+    "example": {
+      "text": "Qu[ie]ro un café.",
+      "translation": {
+        "ru": "Я хочу кофе.",
+        "en": "I want a coffee."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "E превращается в ie: querer, preferir, empezar, cerrar.",
+        "en": "E turns into ie: querer, preferir, empezar, cerrar."
+      },
+      "example": {
+        "text": "La película emp[ie]za a las ocho.",
+        "translation": {
+          "ru": "Фильм начинается в восемь.",
+          "en": "The film starts at eight."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "O превращается в ue: poder, dormir, volver, costar.",
+        "en": "O turns into ue: poder, dormir, volver, costar."
+      },
+      "example": {
+        "text": "¿Cuánto c[ue]sta?",
+        "translation": {
+          "ru": "Сколько стоит?",
+          "en": "How much is it?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После quiero и puedo второй глагол как в словаре.",
+        "en": "After quiero and puedo the second verb is the dictionary form."
+      },
+      "example": {
+        "text": "¿[Puedes] ayudarme?",
+        "translation": {
+          "ru": "Можешь мне помочь?",
+          "en": "Can you help me?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Сапог: меняются все, кроме «мы» и «вы»",
+        "en": "The boot: all change except “we” and “you, friends”"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "yo",
+          "form": "qu[ie]ro, p[ue]do"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "base": "tú",
+          "form": "qu[ie]res, p[ue]des"
+        },
+        {
+          "who": {
+            "ru": "он, она, вы",
+            "en": "he, she, polite you"
+          },
+          "base": "él, ella, usted",
+          "form": "qu[ie]re, p[ue]de"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "nosotros",
+          "form": "quer[emos], pod[emos]",
+          "note": {
+            "ru": "Здесь без изменений.",
+            "en": "No change here."
+          }
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, friends"
+          },
+          "base": "vosotros",
+          "form": "quer[éis], pod[éis]",
+          "note": {
+            "ru": "И здесь тоже.",
+            "en": "And none here."
+          }
+        },
+        {
+          "who": {
+            "ru": "они, вы",
+            "en": "they, polite you"
+          },
+          "base": "ellos, ustedes",
+          "form": "qu[ie]ren, p[ue]den"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "У nosotros и vosotros гласная обычная: queremos, podéis.",
+        "en": "Nosotros and vosotros keep the plain vowel: queremos, podéis."
+      },
+      "example": {
+        "text": "No pod[emos] ir.",
+        "translation": {
+          "ru": "Мы не можем пойти.",
+          "en": "We cannot go."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Jugar единственный, где u становится ue: juego.",
+        "en": "Jugar is the only one where u turns into ue: juego."
+      },
+      "example": {
+        "text": "J[ue]go al tenis.",
+        "translation": {
+          "ru": "Я играю в теннис.",
+          "en": "I play tennis."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/present-indicative/stem-change-e-ie",
+    "https://elon.io/grammar/spanish-spain/verbs/present-indicative/stem-change-o-ue",
+    "https://elon.io/grammar/spanish-spain/verbs/present-indicative/stem-change-u-ue"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

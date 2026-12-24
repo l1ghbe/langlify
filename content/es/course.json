@@ -1,0 +1,930 @@
+{
+  "language": "es",
+  "position": 3,
+  "name": "español",
+  "title": {
+    "ru": "Испанский",
+    "en": "Spanish"
+  },
+  "hello": "¡Hola!",
+  "about": {
+    "ru": "От первых букв до A1: познакомиться, заказать, спросить дорогу и рассказать, что тебе нравится.",
+    "en": "From the first letters to A1: meet people, order, ask the way and say what you like."
+  },
+  "letters": "ñáéíóúü",
+  "levels": [
+    {
+      "code": "A0",
+      "title": {
+        "ru": "Первые шаги",
+        "en": "First steps"
+      },
+      "about": {
+        "ru": "Узнаешь буквы и звуки, прочитаешь слово вслух и поздороваешься.",
+        "en": "Learn the letters and sounds, read a word aloud and say hello."
+      },
+      "start": {
+        "ru": "Начинаю с нуля",
+        "en": "I am starting from zero"
+      },
+      "stages": [
+        {
+          "title": {
+            "ru": "Буквы и звуки",
+            "en": "Letters and sounds"
+          },
+          "parts": [
+            "es.sounds.marks",
+            "es.sounds.pairs"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Первые слова",
+            "en": "First words"
+          },
+          "parts": [
+            "es.words.start"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "A1",
+      "title": {
+        "ru": "Самое нужное",
+        "en": "The basics"
+      },
+      "about": {
+        "ru": "Расскажешь о себе, семье и своём дне, закажешь еду, спросишь дорогу и скажешь, что тебе нравится.",
+        "en": "Talk about yourself, your family and your day, order food, ask the way and say what you like."
+      },
+      "start": {
+        "ru": "Знаю несколько слов",
+        "en": "I know a few words"
+      },
+      "stages": [
+        {
+          "title": {
+            "ru": "Познакомиться",
+            "en": "Meet people"
+          },
+          "parts": [
+            "es.words.about",
+            "es.verb.present",
+            "es.verb.ser",
+            "es.words.ask",
+            "es.sentence.questions"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Рассказать о семье и доме",
+            "en": "Talk about your family and home"
+          },
+          "parts": [
+            "es.words.family",
+            "es.article.gender",
+            "es.article.possessive",
+            "es.words.looks",
+            "es.article.adjectives",
+            "es.words.home",
+            "es.verb.hay"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Заказать и купить",
+            "en": "Order and buy"
+          },
+          "parts": [
+            "es.words.food",
+            "es.verb.stem",
+            "es.words.numbers",
+            "es.article.plural",
+            "es.words.shopping",
+            "es.article.this"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Договориться и доехать",
+            "en": "Make plans and get there"
+          },
+          "parts": [
+            "es.words.time",
+            "es.words.dates",
+            "es.verb.irregular",
+            "es.words.town",
+            "es.sentence.prepositions",
+            "es.verb.plans"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Рассказать о своём дне",
+            "en": "Talk about your day"
+          },
+          "parts": [
+            "es.words.work",
+            "es.verb.reflexive",
+            "es.words.health"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Поговорить о том, что нравится",
+            "en": "Talk about what you like"
+          },
+          "parts": [
+            "es.verb.gustar",
+            "es.words.leisure",
+            "es.words.weather",
+            "es.words.messages"
+          ]
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "code": "es.sounds",
+      "title": {
+        "ru": "Звуки",
+        "en": "Sounds"
+      },
+      "about": {
+        "ru": "С нуля: какая буква как звучит.",
+        "en": "From zero: what each letter sounds like."
+      },
+      "topics": [
+        {
+          "code": "es.sounds.marks",
+          "name": "ñ, ll, h, á",
+          "title": {
+            "ru": "Особые буквы и знаки",
+            "en": "Special letters and marks"
+          },
+          "example": {
+            "text": "ma[ñ]ana",
+            "translation": {
+              "ru": "завтра",
+              "en": "tomorrow"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sounds.marks",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "es.sounds.pairs",
+          "name": "c, z, qu, g, j",
+          "title": {
+            "ru": "Как читать слова",
+            "en": "How to read words"
+          },
+          "example": {
+            "text": "[qu]eso",
+            "translation": {
+              "ru": "сыр",
+              "en": "cheese"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sounds.pairs",
+              "level": "A0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "es.articles",
+      "title": {
+        "ru": "Артикли и предметы",
+        "en": "Articles and things"
+      },
+      "about": {
+        "ru": "Он или она, один или много, мой или этот.",
+        "en": "He or she, one or many, mine or this one."
+      },
+      "topics": [
+        {
+          "code": "es.article.gender",
+          "name": "el, la, un, una",
+          "title": {
+            "ru": "Он или она?",
+            "en": "Which “the”?"
+          },
+          "example": {
+            "text": "[El] libro y [la] mesa.",
+            "translation": {
+              "ru": "Книга и стол.",
+              "en": "The book and the table."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.article.gender",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.article.plural",
+          "name": "los, las, unos",
+          "title": {
+            "ru": "Когда их много",
+            "en": "More than one"
+          },
+          "example": {
+            "text": "[Los] libro[s] son nuevos.",
+            "translation": {
+              "ru": "Книги новые.",
+              "en": "The books are new."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.article.plural",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.article.adjectives",
+          "name": "bueno, buena",
+          "title": {
+            "ru": "Какой он? Какая она?",
+            "en": "What is it like?"
+          },
+          "example": {
+            "text": "Una casa blanc[a].",
+            "translation": {
+              "ru": "Белый дом.",
+              "en": "A white house."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.article.adjectives",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.article.possessive",
+          "name": "mi, tu, su",
+          "title": {
+            "ru": "Мой, твой, его",
+            "en": "My, your, his"
+          },
+          "example": {
+            "text": "[Mi] madre y [mis] hermanos.",
+            "translation": {
+              "ru": "Моя мама и мои братья.",
+              "en": "My mother and my brothers."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.article.possessive",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.article.this",
+          "name": "este, ese",
+          "title": {
+            "ru": "Этот или тот?",
+            "en": "This or that?"
+          },
+          "example": {
+            "text": "¿Cuánto cuesta [este] bolso?",
+            "translation": {
+              "ru": "Сколько стоит эта сумка?",
+              "en": "How much is this bag?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.article.this",
+              "level": "A1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "es.verbs",
+      "title": {
+        "ru": "Глаголы",
+        "en": "Verbs"
+      },
+      "about": {
+        "ru": "Конец глагола говорит, кто действует.",
+        "en": "The end of the verb says who does it."
+      },
+      "topics": [
+        {
+          "code": "es.verb.present",
+          "name": "presente",
+          "title": {
+            "ru": "Что я делаю?",
+            "en": "What do I do?"
+          },
+          "example": {
+            "text": "Habl[o] español.",
+            "translation": {
+              "ru": "Я говорю по-испански.",
+              "en": "I speak Spanish."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.present",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.verb.ser",
+          "name": "ser, estar",
+          "title": {
+            "ru": "Два глагола «быть»",
+            "en": "Two verbs for “to be”"
+          },
+          "example": {
+            "text": "[Soy] Ana y [estoy] en casa.",
+            "translation": {
+              "ru": "Я Ана, и я дома.",
+              "en": "I am Ana and I am at home."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.ser",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.verb.hay",
+          "name": "hay, está",
+          "title": {
+            "ru": "«Там есть» или «он там»?",
+            "en": "“There is” or “it is there”?"
+          },
+          "example": {
+            "text": "[Hay] un banco aquí.",
+            "translation": {
+              "ru": "Здесь есть банк.",
+              "en": "There is a bank here."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.hay",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.verb.irregular",
+          "name": "tengo, voy, hago",
+          "title": {
+            "ru": "Самые нужные упрямцы",
+            "en": "The most useful rebels"
+          },
+          "example": {
+            "text": "[Tengo] tiempo y [voy] al cine.",
+            "translation": {
+              "ru": "У меня есть время, и я иду в кино.",
+              "en": "I have time and I am going to the cinema."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.irregular",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.verb.stem",
+          "name": "quiero, puedo",
+          "title": {
+            "ru": "Гласная внутри меняется",
+            "en": "The vowel inside changes"
+          },
+          "example": {
+            "text": "Qu[ie]ro un café.",
+            "translation": {
+              "ru": "Я хочу кофе.",
+              "en": "I want a coffee."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.stem",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.verb.gustar",
+          "name": "me gusta",
+          "title": {
+            "ru": "Мне нравится",
+            "en": "What I like"
+          },
+          "example": {
+            "text": "[Me gusta] el café.",
+            "translation": {
+              "ru": "Мне нравится кофе.",
+              "en": "I like coffee."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.gustar",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.verb.reflexive",
+          "name": "me levanto",
+          "title": {
+            "ru": "Встаю, моюсь, ложусь",
+            "en": "I get up, I wash"
+          },
+          "example": {
+            "text": "[Me] levanto a las siete.",
+            "translation": {
+              "ru": "Я встаю в семь.",
+              "en": "I get up at seven."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.reflexive",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.verb.plans",
+          "name": "voy a, tengo que",
+          "title": {
+            "ru": "Собираюсь и должен",
+            "en": "Plans and duties"
+          },
+          "example": {
+            "text": "[Voy a] cocinar.",
+            "translation": {
+              "ru": "Я собираюсь готовить.",
+              "en": "I am going to cook."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.plans",
+              "level": "A1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "es.sentence",
+      "title": {
+        "ru": "Фразы",
+        "en": "Sentences"
+      },
+      "about": {
+        "ru": "Как спросить, сказать «нет» и связать слова.",
+        "en": "How to ask, say no and join words."
+      },
+      "topics": [
+        {
+          "code": "es.sentence.questions",
+          "name": "¿Qué? ¿Dónde? No.",
+          "title": {
+            "ru": "Спросить и сказать «нет»",
+            "en": "Ask and say no"
+          },
+          "example": {
+            "text": "[¿]Vives aquí[?]",
+            "translation": {
+              "ru": "Ты здесь живёшь?",
+              "en": "Do you live here?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sentence.questions",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.sentence.prepositions",
+          "name": "a, de, en, con",
+          "title": {
+            "ru": "Куда, откуда, где",
+            "en": "To, from, in"
+          },
+          "example": {
+            "text": "Voy [a] casa [de] Ana.",
+            "translation": {
+              "ru": "Я иду домой к Ане.",
+              "en": "I am going to Ana's house."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sentence.prepositions",
+              "level": "A1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "es.words",
+      "title": {
+        "ru": "Слова",
+        "en": "Words"
+      },
+      "about": {
+        "ru": "Слова по темам, сразу с артиклем.",
+        "en": "Words by theme, with their articles."
+      },
+      "topics": [
+        {
+          "code": "es.words.start",
+          "name": "primeras palabras",
+          "title": {
+            "ru": "Приветствия и вежливые слова",
+            "en": "Greetings and polite words"
+          },
+          "example": {
+            "text": "[Hola], soy Ana.",
+            "translation": {
+              "ru": "Привет, я Ана.",
+              "en": "Hello, I am Ana."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.start",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "es.words.about",
+          "name": "sobre mí",
+          "title": {
+            "ru": "О себе",
+            "en": "About me"
+          },
+          "example": {
+            "text": "Mi [nombre] es Elena.",
+            "translation": {
+              "ru": "Моё имя Елена.",
+              "en": "My name is Elena."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.about",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.ask",
+          "name": "¿cómo se dice?",
+          "title": {
+            "ru": "Если что-то непонятно",
+            "en": "When you do not understand"
+          },
+          "example": {
+            "text": "¿[Cómo] [se] [dice] «дом» en español?",
+            "translation": {
+              "ru": "Как сказать «дом» по-испански?",
+              "en": "How do you say “дом” in Spanish?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.ask",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.family",
+          "name": "la familia",
+          "title": {
+            "ru": "Семья",
+            "en": "Family"
+          },
+          "example": {
+            "text": "Mi [madre] se llama Carmen.",
+            "translation": {
+              "ru": "Мою маму зовут Кармен.",
+              "en": "My mother is called Carmen."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.family",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.looks",
+          "name": "cómo somos",
+          "title": {
+            "ru": "Внешность и характер",
+            "en": "Looks and character"
+          },
+          "example": {
+            "text": "Mi hijo es muy [alto].",
+            "translation": {
+              "ru": "Мой сын очень высокий.",
+              "en": "My son is very tall."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.looks",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.home",
+          "name": "la casa",
+          "title": {
+            "ru": "Дом и мебель",
+            "en": "Home and furniture"
+          },
+          "example": {
+            "text": "Estoy en [casa].",
+            "translation": {
+              "ru": "Я дома.",
+              "en": "I am at home."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.home",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.food",
+          "name": "comer y beber",
+          "title": {
+            "ru": "Еда и кафе",
+            "en": "Food and cafés"
+          },
+          "example": {
+            "text": "Un vaso de [agua], por favor.",
+            "translation": {
+              "ru": "Стакан воды, пожалуйста.",
+              "en": "A glass of water, please."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.food",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.numbers",
+          "name": "los números",
+          "title": {
+            "ru": "Числа",
+            "en": "Numbers"
+          },
+          "example": {
+            "text": "Solo tengo [uno].",
+            "translation": {
+              "ru": "У меня только один.",
+              "en": "I only have one."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.numbers",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.shopping",
+          "name": "de compras",
+          "title": {
+            "ru": "Покупки",
+            "en": "Shopping"
+          },
+          "example": {
+            "text": "La [tienda] abre a las diez.",
+            "translation": {
+              "ru": "Магазин открывается в десять.",
+              "en": "The shop opens at ten."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.shopping",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.time",
+          "name": "la hora",
+          "title": {
+            "ru": "Время и дни недели",
+            "en": "Time and weekdays"
+          },
+          "example": {
+            "text": "¿Qué [hora] es?",
+            "translation": {
+              "ru": "Который час?",
+              "en": "What time is it?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.time",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.dates",
+          "name": "los meses",
+          "title": {
+            "ru": "Месяцы и даты",
+            "en": "Months and dates"
+          },
+          "example": {
+            "text": "Este [mes] tengo vacaciones.",
+            "translation": {
+              "ru": "В этом месяце у меня отпуск.",
+              "en": "I am on holiday this month."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.dates",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.town",
+          "name": "la ciudad",
+          "title": {
+            "ru": "Город и дорога",
+            "en": "The town and the way"
+          },
+          "example": {
+            "text": "Vivo en la [calle] Mayor.",
+            "translation": {
+              "ru": "Я живу на улице Майор.",
+              "en": "I live in Calle Mayor."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.town",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.work",
+          "name": "mi día",
+          "title": {
+            "ru": "Мой день и работа",
+            "en": "My day and work"
+          },
+          "example": {
+            "text": "Voy al [trabajo] en bici.",
+            "translation": {
+              "ru": "Я езжу на работу на велосипеде.",
+              "en": "I cycle to work."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.work",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.health",
+          "name": "la salud",
+          "title": {
+            "ru": "Здоровье и врач",
+            "en": "Health and the doctor"
+          },
+          "example": {
+            "text": "Me duele la [cabeza].",
+            "translation": {
+              "ru": "У меня болит голова.",
+              "en": "I have a headache."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.health",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.leisure",
+          "name": "tiempo libre",
+          "title": {
+            "ru": "Свободное время",
+            "en": "Free time"
+          },
+          "example": {
+            "text": "No tengo mucho [tiempo] [libre].",
+            "translation": {
+              "ru": "У меня мало свободного времени.",
+              "en": "I do not have much free time."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.leisure",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.weather",
+          "name": "el tiempo",
+          "title": {
+            "ru": "Погода и времена года",
+            "en": "Weather and seasons"
+          },
+          "example": {
+            "text": "¿Qué [tiempo] hace hoy?",
+            "translation": {
+              "ru": "Какая сегодня погода?",
+              "en": "What is the weather like today?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.weather",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.messages",
+          "name": "mensajes",
+          "title": {
+            "ru": "Сообщения и анкета",
+            "en": "Messages and forms"
+          },
+          "example": {
+            "text": "[Hola], Marta: ¿qué tal?",
+            "translation": {
+              "ru": "Привет, Марта! Как дела?",
+              "en": "Hi Marta, how are you?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.messages",
+              "level": "A1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

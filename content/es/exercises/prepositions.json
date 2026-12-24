@@ -1,0 +1,493 @@
+{
+  "skill": "es.sentence.prepositions",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/prepositions/a-direction",
+    "https://elon.io/grammar/spanish-spain/prepositions/en-location",
+    "https://elon.io/grammar/spanish-spain/prepositions/de-possession",
+    "https://elon.io/grammar/spanish-spain/articles/contractions",
+    "https://elon.io/grammar/spanish-spain/prepositions/a-personal"
+  ],
+  "exercises": [
+    {
+      "id": "es-prp-001",
+      "kind": "word",
+      "before": "Vivo ",
+      "after": " Barcelona.",
+      "options": [
+        "a",
+        "de",
+        "en"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "translation": {
+        "ru": "Я живу в Барселоне.",
+        "en": "I live in Barcelona."
+      },
+      "reason": {
+        "ru": "Где? En.",
+        "en": "Where? En."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "A это «куда», а здесь «где».",
+          "en": "A is “to”, but here it is “where”."
+        },
+        "de": {
+          "ru": "De это «откуда».",
+          "en": "De is “from”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-002",
+      "kind": "word",
+      "before": "Mañana voy ",
+      "after": " médico.",
+      "options": [
+        "a el",
+        "al",
+        "en el"
+      ],
+      "accepted": [
+        "al"
+      ],
+      "translation": {
+        "ru": "Завтра я иду к врачу.",
+        "en": "Tomorrow I am going to the doctor."
+      },
+      "reason": {
+        "ru": "A и el дают al.",
+        "en": "A and el make al."
+      },
+      "mistakes": {
+        "a el": {
+          "ru": "A и el сливаются: al.",
+          "en": "A and el merge: al."
+        },
+        "en el": {
+          "ru": "Куда? Нужно a.",
+          "en": "Where to? You need a."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-003",
+      "kind": "word",
+      "before": "Somos ",
+      "after": " Polonia.",
+      "options": [
+        "de",
+        "en",
+        "a"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "Мы из Польши.",
+        "en": "We are from Poland."
+      },
+      "reason": {
+        "ru": "Откуда? De.",
+        "en": "From where? De."
+      },
+      "mistakes": {
+        "en": {
+          "ru": "Говорят, откуда мы: de.",
+          "en": "It says where we are from: de."
+        },
+        "a": {
+          "ru": "A это «куда».",
+          "en": "A is “to”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-004",
+      "kind": "word",
+      "before": "El coche ",
+      "after": " mi padre es azul.",
+      "options": [
+        "a",
+        "con",
+        "de"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "Машина моего папы синяя.",
+        "en": "My father's car is blue."
+      },
+      "reason": {
+        "ru": "По-испански «машина от папы»: de mi padre.",
+        "en": "Spanish has no 's: say “the car of my father”."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Чей? Нужно de.",
+          "en": "Whose? You need de."
+        },
+        "con": {
+          "ru": "Con это «с».",
+          "en": "Con is “with”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-005",
+      "kind": "word",
+      "before": "¿Ves ",
+      "after": " Marta? Está allí.",
+      "options": [
+        "la",
+        "a",
+        "de"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Ты видишь Марту? Она там.",
+        "en": "Can you see Marta? She is over there."
+      },
+      "reason": {
+        "ru": "Перед человеком ставят a.",
+        "en": "Before a person you add a."
+      },
+      "mistakes": {
+        "la": {
+          "ru": "Перед именем в этой фразе нужно a.",
+          "en": "Before a name here you need a."
+        },
+        "de": {
+          "ru": "Видишь кого? A Marta.",
+          "en": "Whom do you see? A Marta."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-006",
+      "kind": "word",
+      "before": "Un café ",
+      "after": " leche, por favor.",
+      "options": [
+        "con",
+        "en",
+        "a"
+      ],
+      "accepted": [
+        "con"
+      ],
+      "translation": {
+        "ru": "Кофе с молоком, пожалуйста.",
+        "en": "A coffee with milk, please."
+      },
+      "reason": {
+        "ru": "Con это «с», sin «без».",
+        "en": "Con is “with”, sin is “without”."
+      },
+      "mistakes": {
+        "en": {
+          "ru": "En это «в».",
+          "en": "En is “in”."
+        },
+        "a": {
+          "ru": "«С молоком»: con.",
+          "en": "“With milk”: con."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-007",
+      "kind": "word",
+      "before": "La puerta ",
+      "after": " banco está cerrada.",
+      "options": [
+        "de el",
+        "al",
+        "del"
+      ],
+      "accepted": [
+        "del"
+      ],
+      "translation": {
+        "ru": "Дверь банка закрыта.",
+        "en": "The door of the bank is closed."
+      },
+      "reason": {
+        "ru": "De и el дают del.",
+        "en": "De and el make del."
+      },
+      "mistakes": {
+        "de el": {
+          "ru": "De и el сливаются: del.",
+          "en": "De and el merge: del."
+        },
+        "al": {
+          "ru": "Al это «к», а здесь «чего».",
+          "en": "Al is “to the”, but here you need “of the”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-008",
+      "kind": "word",
+      "before": "Vamos a Sevilla ",
+      "after": " tren.",
+      "options": [
+        "con",
+        "en",
+        "por el"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "translation": {
+        "ru": "Мы едем в Севилью на поезде.",
+        "en": "We are going to Seville by train."
+      },
+      "reason": {
+        "ru": "En tren, en coche, но a pie, пешком.",
+        "en": "En tren, en coche, but a pie, on foot."
+      },
+      "mistakes": {
+        "con": {
+          "ru": "На транспорте едут en.",
+          "en": "Transport takes en."
+        },
+        "por el": {
+          "ru": "На транспорте едут en, без артикля.",
+          "en": "Transport takes en, with no article."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-009",
+      "kind": "word",
+      "before": "Voy al cine. ¿Vienes ",
+      "after": "?",
+      "options": [
+        "conmigo",
+        "con mí",
+        "con yo"
+      ],
+      "accepted": [
+        "conmigo"
+      ],
+      "translation": {
+        "ru": "Я иду в кино. Пойдёшь со мной?",
+        "en": "I am going to the cinema. Are you coming with me?"
+      },
+      "reason": {
+        "ru": "Conmigo, contigo.",
+        "en": "Conmigo, contigo."
+      },
+      "mistakes": {
+        "con mí": {
+          "ru": "«Со мной» это одно слово: conmigo.",
+          "en": "“With me” is one word: conmigo."
+        },
+        "con yo": {
+          "ru": "«Со мной» это одно слово: conmigo.",
+          "en": "“With me” is one word: conmigo."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-010",
+      "kind": "word",
+      "before": "Este regalo es ",
+      "after": " ti. ¡Ábrelo!",
+      "options": [
+        "con",
+        "en",
+        "para"
+      ],
+      "accepted": [
+        "para"
+      ],
+      "translation": {
+        "ru": "Этот подарок для тебя. Открывай!",
+        "en": "This present is for you. Open it!"
+      },
+      "reason": {
+        "ru": "Para ti это «для тебя».",
+        "en": "Para ti is “for you”."
+      },
+      "mistakes": {
+        "con": {
+          "ru": "Con это «с».",
+          "en": "Con is “with”."
+        },
+        "en": {
+          "ru": "En это «в».",
+          "en": "En is “in”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-011",
+      "kind": "order",
+      "accepted": [
+        "La casa de mis abuelos está en un pueblo.",
+        "En un pueblo está la casa de mis abuelos."
+      ],
+      "extra": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Дом моих бабушки и дедушки в деревне.",
+        "en": "My grandparents' house is in a village."
+      },
+      "reason": {
+        "ru": "Чей? De. Где? En.",
+        "en": "Whose? De. Where? En."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-012",
+      "kind": "order",
+      "accepted": [
+        "Los lunes voy al gimnasio con Pablo.",
+        "Voy al gimnasio con Pablo los lunes.",
+        "Los lunes voy con Pablo al gimnasio.",
+        "Voy los lunes al gimnasio con Pablo.",
+        "Voy con Pablo al gimnasio los lunes."
+      ],
+      "extra": [
+        "a",
+        "el"
+      ],
+      "translation": {
+        "ru": "По понедельникам я хожу в зал с Пабло.",
+        "en": "On Mondays I go to the gym with Pablo."
+      },
+      "reason": {
+        "ru": "A и el gimnasio дают al gimnasio.",
+        "en": "A and el gimnasio make al gimnasio."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-013",
+      "kind": "correct",
+      "accepted": [
+        "Voy a la playa con mis amigos."
+      ],
+      "wrong": "Voy en la playa con mis amigos.",
+      "translation": {
+        "ru": "Я иду на пляж с друзьями.",
+        "en": "I am going to the beach with my friends."
+      },
+      "reason": {
+        "ru": "Куда? A.",
+        "en": "Where to? A."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-prp-014",
+      "kind": "translate",
+      "accepted": [
+        "Agua sin gas.",
+        "Agua sin gas, por favor.",
+        "Un agua sin gas, por favor.",
+        "Un agua sin gas."
+      ],
+      "hint": "agua, gas (sin)",
+      "translation": {
+        "ru": "Вода без газа.",
+        "en": "Still water."
+      },
+      "reason": {
+        "ru": "Sin это «без», артикль не нужен.",
+        "en": "Sin is “without”, and no article follows."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

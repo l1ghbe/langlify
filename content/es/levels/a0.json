@@ -1,0 +1,522 @@
+{
+  "language": "es",
+  "level": "A0",
+  "about": {
+    "ru": "Первый шаг: прочитать слово вслух, поздороваться и понять надпись на двери. В программе Института Сервантеса такой ступени нет, она начинается с A1. В европейской шкале похожая ступень называется Pre-A1.",
+    "en": "The first step: read a word aloud, say hello and understand a sign on a door. The programme of the Instituto Cervantes starts at A1, so this step is not in it. The European scale has a similar one, called Pre-A1."
+  },
+  "beyond": {
+    "ru": "Испанский читается так, как пишется. Читай вслух всё подряд: меню, вывески, тексты песен. Понимать каждое слово пока не нужно.",
+    "en": "Spanish is read as it is written. Read everything aloud: menus, signs, the words of songs. You do not have to understand every word yet."
+  },
+  "pass_percent": 60,
+  "groups": [
+    {
+      "title": {
+        "ru": "Читать",
+        "en": "Reading"
+      },
+      "items": [
+        {
+          "text": {
+            "ru": "прочитать незнакомое слово вслух",
+            "en": "read a new word aloud"
+          },
+          "example": "calle, queso, mañana",
+          "topics": [
+            "es.sounds.marks",
+            "es.sounds.pairs"
+          ]
+        },
+        {
+          "text": {
+            "ru": "понять короткую надпись",
+            "en": "understand a short sign"
+          },
+          "example": "Entrada. Cerrado.",
+          "topics": [
+            "es.words.town",
+            "es.words.shopping"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Говорить",
+        "en": "Speaking"
+      },
+      "items": [
+        {
+          "text": {
+            "ru": "поздороваться, попрощаться, поблагодарить, извиниться",
+            "en": "say hello and goodbye, thank, apologise"
+          },
+          "example": "¡Buenos días! ¡Gracias!",
+          "topics": [
+            "es.words.start"
+          ]
+        },
+        {
+          "text": {
+            "ru": "назвать своё имя и спросить имя",
+            "en": "say your name and ask for a name"
+          },
+          "example": "Me llamo Ana. ¿Y tú?",
+          "topics": [
+            "es.words.start",
+            "es.words.about"
+          ]
+        },
+        {
+          "text": {
+            "ru": "попросить повторить",
+            "en": "ask to say it again"
+          },
+          "example": "Otra vez, por favor.",
+          "topics": [
+            "es.words.ask"
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "title": {
+        "ru": "Совет Европы: описание уровней языка (на английском)",
+        "en": "Council of Europe: what the language levels mean"
+      },
+      "url": "https://rm.coe.int/16809ea0d4"
+    },
+    {
+      "title": {
+        "ru": "Институт Сервантеса: цели A1 и A2 (на испанском)",
+        "en": "Instituto Cervantes: the goals of A1 and A2 (in Spanish)"
+      },
+      "url": "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/01_objetivos_relacion_a1-a2.htm"
+    }
+  ],
+  "areas": [
+    {
+      "code": "listening",
+      "title": {
+        "ru": "Слушаем",
+        "en": "Listening"
+      },
+      "is_heard": true,
+      "tasks": [
+        {
+          "id": "meet",
+          "title": {
+            "ru": "Знакомство",
+            "en": "Meeting"
+          },
+          "lines": [
+            {
+              "speaker": "Ana",
+              "text": "¡Buenos días! Me llamo Ana. ¿Y usted?"
+            },
+            {
+              "speaker": "Pablo",
+              "text": "¡Buenos días! Me llamo Pablo."
+            },
+            {
+              "speaker": "Ana",
+              "text": "¿Quiere un café?"
+            },
+            {
+              "speaker": "Pablo",
+              "text": "Sí, por favor."
+            },
+            {
+              "speaker": "Ana",
+              "text": "Aquí tiene."
+            },
+            {
+              "speaker": "Pablo",
+              "text": "¡Muchas gracias! ¡Adiós!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "1",
+              "text": "Él se llama ...",
+              "options": [
+                "Paco",
+                "Pedro",
+                "Pablo"
+              ],
+              "answer": "Pablo",
+              "why": {
+                "ru": "Me llamo ... это «меня зовут…». Ещё можно сказать soy Pablo.",
+                "en": "Me llamo ... is “my name is ...”. You can also say soy Pablo."
+              },
+              "topic": "es.words.start"
+            },
+            {
+              "id": "2",
+              "text": "Pablo quiere ...",
+              "options": [
+                "un café",
+                "un té",
+                "agua"
+              ],
+              "answer": "un café",
+              "why": {
+                "ru": "Café легко узнать. Чай это té, вода agua.",
+                "en": "Café is easy to recognise. Té is tea and agua is water."
+              },
+              "topic": "es.words.food"
+            },
+            {
+              "id": "3",
+              "text": "Al final Pablo dice:",
+              "options": [
+                "¡Hola!",
+                "¡Perdón!",
+                "¡Adiós!"
+              ],
+              "answer": "¡Adiós!",
+              "why": {
+                "ru": "Adiós это «до свидания». Внутри слово Dios, «Бог», как в «с богом».",
+                "en": "Adiós is “goodbye”. Both words once meant “God be with you”."
+              },
+              "topic": "es.words.start"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "sounds",
+      "title": {
+        "ru": "Буквы и звуки",
+        "en": "Letters and sounds"
+      },
+      "is_heard": false,
+      "tasks": [
+        {
+          "id": "letters",
+          "title": {
+            "ru": "Как это читается",
+            "en": "How it sounds"
+          },
+          "lines": [],
+          "questions": [
+            {
+              "id": "1",
+              "text": "",
+              "prompt": {
+                "ru": "В каком слове слышно «х»?",
+                "en": "Which word has a throaty “h”?"
+              },
+              "options": [
+                "hotel",
+                "hola",
+                "jamón"
+              ],
+              "answer": "jamón",
+              "why": {
+                "ru": "J это «х». А букву h не читают совсем: «ола», «отэль».",
+                "en": "J is a throaty “h”. The letter h itself is always silent."
+              },
+              "topic": "es.sounds.pairs"
+            },
+            {
+              "id": "2",
+              "text": "",
+              "prompt": {
+                "ru": "Какое слово начинается со звука «к»?",
+                "en": "Which word starts with the sound “k”?"
+              },
+              "options": [
+                "queso",
+                "cinco",
+                "zapato"
+              ],
+              "answer": "queso",
+              "why": {
+                "ru": "Que это «ке». А c перед i и z в Испании звучат как «th» в think.",
+                "en": "Que is “ke”. In Spain c before i and the letter z are “th” in think."
+              },
+              "topic": "es.sounds.pairs"
+            },
+            {
+              "id": "3",
+              "text": "",
+              "prompt": {
+                "ru": "Где слышно «нь»?",
+                "en": "Where do you hear “ny”, as in canyon?"
+              },
+              "options": [
+                "llave",
+                "vino",
+                "mañana"
+              ],
+              "answer": "mañana",
+              "why": {
+                "ru": "Ñ это «нь». Ll это почти «й», а v звучит как «б».",
+                "en": "Ñ is “ny”. Ll is “y”, and v sounds like “b”."
+              },
+              "topic": "es.sounds.marks"
+            },
+            {
+              "id": "4",
+              "text": "",
+              "prompt": {
+                "ru": "Какое слово начинается с того же звука, что llave?",
+                "en": "Which word starts with the same sound as llave?"
+              },
+              "options": [
+                "yo",
+                "luna",
+                "chico"
+              ],
+              "answer": "yo",
+              "why": {
+                "ru": "Ll у большинства испанцев звучит как «й»: «яве». Так же читается y в слове yo.",
+                "en": "Most Spaniards say ll like “y” in yes: “YAH-beh”. The y in yo is the same."
+              },
+              "topic": "es.sounds.marks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "reading",
+      "title": {
+        "ru": "Вывески",
+        "en": "Signs"
+      },
+      "is_heard": false,
+      "tasks": [
+        {
+          "id": "doors",
+          "title": {
+            "ru": "Что написано",
+            "en": "What it says"
+          },
+          "lines": [],
+          "questions": [
+            {
+              "id": "1",
+              "text": "",
+              "prompt": {
+                "ru": "Тебе нужно войти. Какую надпись ищешь?",
+                "en": "You want to go in. Which sign do you look for?"
+              },
+              "options": [
+                "Salida",
+                "Caja",
+                "Entrada"
+              ],
+              "answer": "Entrada",
+              "why": {
+                "ru": "Entrar это «входить», salir «выходить».",
+                "en": "Entrar is to enter, salir is to go out."
+              },
+              "topic": "es.words.town"
+            },
+            {
+              "id": "2",
+              "text": "",
+              "prompt": {
+                "ru": "Магазин сейчас не работает. Что на двери?",
+                "en": "The shop is shut. What does the door say?"
+              },
+              "options": [
+                "Cerrado",
+                "Abierto",
+                "Rebajas"
+              ],
+              "answer": "Cerrado",
+              "why": {
+                "ru": "Cerrado это «закрыто», abierto «открыто». Rebajas это распродажа.",
+                "en": "Cerrado is closed, abierto is open. Rebajas are the sales."
+              },
+              "topic": "es.words.shopping"
+            },
+            {
+              "id": "3",
+              "text": "",
+              "prompt": {
+                "ru": "Нужны таблетки от головы. Куда идёшь?",
+                "en": "You need something for a headache. Where do you go?"
+              },
+              "options": [
+                "Estación",
+                "Panadería",
+                "Farmacia"
+              ],
+              "answer": "Farmacia",
+              "why": {
+                "ru": "La farmacia это «аптека», слово знакомо по «фармацевту». В panadería продают pan, хлеб.",
+                "en": "La farmacia is a pharmacy. A panadería sells pan, bread."
+              },
+              "topic": "es.words.town"
+            },
+            {
+              "id": "4",
+              "text": "",
+              "prompt": {
+                "ru": "Дверь не открывается, если её толкать. Что на ней написано?",
+                "en": "The door does not open when you push it. What does it say?"
+              },
+              "options": [
+                "Tirar",
+                "Empujar",
+                "Entrar"
+              ],
+              "answer": "Tirar",
+              "why": {
+                "ru": "Tirar это «на себя», empujar «от себя».",
+                "en": "Tirar is “pull”, empujar is “push”."
+              },
+              "topic": "es.words.town"
+            },
+            {
+              "id": "5",
+              "text": "",
+              "prompt": {
+                "ru": "Ты с покупками. Где платить?",
+                "en": "You have your shopping. Where do you pay?"
+              },
+              "options": [
+                "Salida",
+                "Caja",
+                "Aseos"
+              ],
+              "answer": "Caja",
+              "why": {
+                "ru": "La caja это и «касса», и «коробка». Aseos это туалеты.",
+                "en": "La caja is where you pay, and also a box. Aseos are the toilets."
+              },
+              "topic": "es.words.shopping"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "situations",
+      "title": {
+        "ru": "Что сказать",
+        "en": "What to say"
+      },
+      "is_heard": false,
+      "tasks": [
+        {
+          "id": "say",
+          "title": {
+            "ru": "Выбери фразу",
+            "en": "Choose the phrase"
+          },
+          "lines": [],
+          "questions": [
+            {
+              "id": "1",
+              "text": "",
+              "prompt": {
+                "ru": "Пять часов вечера, ты заходишь в маленький магазин.",
+                "en": "It is five in the afternoon, and you walk into a small shop."
+              },
+              "options": [
+                "¡Buenos días!",
+                "¡Adiós!",
+                "¡Buenas tardes!"
+              ],
+              "answer": "¡Buenas tardes!",
+              "why": {
+                "ru": "После обеда говорят buenas tardes.",
+                "en": "After lunch people say buenas tardes."
+              },
+              "topic": "es.words.start"
+            },
+            {
+              "id": "2",
+              "text": "",
+              "prompt": {
+                "ru": "Ты случайно задеваешь человека в автобусе.",
+                "en": "You bump into someone on the bus."
+              },
+              "options": [
+                "¡Perdón!",
+                "¡De nada!",
+                "¡Gracias!"
+              ],
+              "answer": "¡Perdón!",
+              "why": {
+                "ru": "Perdón это «извините», как pardon.",
+                "en": "Perdón is “sorry”, like pardon."
+              },
+              "topic": "es.words.start"
+            },
+            {
+              "id": "3",
+              "text": "¿Cómo te llamas?",
+              "prompt": {
+                "ru": "Тебя спросили, как тебя зовут.",
+                "en": "Somebody asks your name."
+              },
+              "options": [
+                "Muy bien, gracias.",
+                "Sí, por favor.",
+                "Me llamo Ana."
+              ],
+              "answer": "Me llamo Ana.",
+              "why": {
+                "ru": "Ответ повторяет слово вопроса: llamas, llamo.",
+                "en": "The answer repeats the word of the question: llamas, llamo."
+              },
+              "topic": "es.words.start"
+            },
+            {
+              "id": "4",
+              "text": "",
+              "prompt": {
+                "ru": "Тебе говорят «спасибо». Что ответить?",
+                "en": "Somebody thanks you. What do you answer?"
+              },
+              "options": [
+                "De nada.",
+                "Por favor.",
+                "Hola."
+              ],
+              "answer": "De nada.",
+              "why": {
+                "ru": "De nada это «не за что». Por favor говорят, когда просят.",
+                "en": "De nada is “you are welcome”. Por favor is for asking."
+              },
+              "topic": "es.words.start"
+            },
+            {
+              "id": "5",
+              "text": "",
+              "prompt": {
+                "ru": "Уходишь с работы, завтра снова увидитесь.",
+                "en": "You are leaving work. You will meet again tomorrow."
+              },
+              "options": [
+                "¡Buenos días!",
+                "¡Hasta mañana!",
+                "¡Hola!"
+              ],
+              "answer": "¡Hasta mañana!",
+              "why": {
+                "ru": "Hasta это «до», mañana «завтра».",
+                "en": "Hasta is “until”, mañana is “tomorrow”."
+              },
+              "topic": "es.words.start"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,282 @@
+{
+  "story": "es.story.suitcase",
+  "level": "A1",
+  "position": 3,
+  "title": {
+    "ru": "Красные туфли",
+    "en": "The red shoes"
+  },
+  "about": {
+    "ru": "В чемодане чужие туфли, а до концерта один час.",
+    "en": "There are strange shoes in the suitcase, and the show starts in an hour."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Llegas al hotel a las ocho. Abres la maleta.",
+      "translation": {
+        "ru": "Ты приезжаешь в отель в восемь. Открываешь чемодан.",
+        "en": "You arrive at the hotel at eight. You open the suitcase."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Dentro hay un vestido negro y unos zapatos rojos. ¡No es tu maleta!",
+      "translation": {
+        "ru": "Внутри чёрное платье и красные туфли. Это не твой чемодан!",
+        "en": "Inside there is a black dress and a pair of red shoes. It is not your suitcase!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "En la maleta hay un papel con un número. Llamas.",
+      "translation": {
+        "ru": "В чемодане листок с номером. Ты звонишь.",
+        "en": "There is a piece of paper with a number in the suitcase. You call."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Carla",
+      "text": "¿Sí? ¿Quién es?",
+      "translation": {
+        "ru": "Да? Кто это?",
+        "en": "Yes? Who is it?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что у тебя её чемодан. Слово: tener",
+        "en": "Say that you have her suitcase. The word: tener"
+      },
+      "before": "¡Hola! ",
+      "after": " tu maleta.",
+      "options": [],
+      "accepted": [
+        "Tengo"
+      ],
+      "translation": {
+        "ru": "Привет! У меня твой чемодан.",
+        "en": "Hello! I have your suitcase."
+      },
+      "why": {
+        "ru": "Tener: yo tengo, с буквой g.",
+        "en": "Tener: yo tengo, with a g."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Carla",
+      "text": "¡Mis zapatos! Soy bailaora de flamenco y bailo a las nueve.",
+      "translation": {
+        "ru": "Мои туфли! Я танцую фламенко, и я выступаю в девять.",
+        "en": "My shoes! I am a flamenco dancer and I dance at nine."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, где она",
+        "en": "Ask where she is"
+      },
+      "before": "¿Dónde ",
+      "after": "?",
+      "options": [
+        "eres",
+        "está",
+        "estás"
+      ],
+      "accepted": [
+        "estás"
+      ],
+      "translation": {
+        "ru": "Где ты?",
+        "en": "Where are you?"
+      },
+      "why": {
+        "ru": "О месте говорят с estar. На «ты»: estás.",
+        "en": "Location takes estar. To a friend: estás."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Carla",
+      "text": "En el teatro, en la plaza Mayor. No tengo coche.",
+      "translation": {
+        "ru": "В театре, на площади Майор. У меня нет машины.",
+        "en": "At the theatre, in Plaza Mayor. I do not have a car."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что поедешь в театр",
+        "en": "Say that you are going to the theatre"
+      },
+      "before": "Voy ",
+      "after": " teatro ahora.",
+      "options": [
+        "al",
+        "a el",
+        "en"
+      ],
+      "accepted": [
+        "al"
+      ],
+      "translation": {
+        "ru": "Я сейчас еду в театр.",
+        "en": "I am going to the theatre now."
+      },
+      "why": {
+        "ru": "A и el дают al.",
+        "en": "A and el make al."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Coges un taxi. Hay mucho tráfico.",
+      "translation": {
+        "ru": "Ты берёшь такси. Много машин.",
+        "en": "You take a taxi. There is a lot of traffic."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Taxista",
+      "text": "¿Tiene prisa?",
+      "translation": {
+        "ru": "Вы торопитесь?",
+        "en": "Are you in a hurry?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что надо приехать до девяти",
+        "en": "Say that you have to arrive before nine"
+      },
+      "before": "Sí, tengo ",
+      "after": " llegar antes de las nueve.",
+      "options": [
+        "a",
+        "que",
+        "de"
+      ],
+      "accepted": [
+        "que"
+      ],
+      "translation": {
+        "ru": "Да, мне надо приехать до девяти.",
+        "en": "Yes, I have to arrive before nine."
+      },
+      "why": {
+        "ru": "Надо: tengo que и глагол.",
+        "en": "A duty: tengo que and a verb."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Taxista",
+      "text": "Entonces, por aquí. ¡Rápido!",
+      "translation": {
+        "ru": "Тогда сюда. Быстро!",
+        "en": "This way, then. Quickly!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Son las nueve menos cinco. Carla está en la puerta, sin zapatos.",
+      "translation": {
+        "ru": "Без пяти девять. Карла стоит у двери без туфель.",
+        "en": "It is five to nine. Carla is at the door, without shoes."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Carla",
+      "text": "¡Gracias, gracias! ¡Eres un ángel!",
+      "translation": {
+        "ru": "Спасибо, спасибо! Ты ангел!",
+        "en": "Thank you, thank you! You are an angel!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь на «спасибо»",
+        "en": "Answer the thank-you"
+      },
+      "before": "",
+      "after": ". ¡Suerte!",
+      "options": [
+        "Por favor",
+        "Perdón",
+        "De nada"
+      ],
+      "accepted": [
+        "De nada"
+      ],
+      "translation": {
+        "ru": "Не за что. Удачи!",
+        "en": "You are welcome. Good luck!"
+      },
+      "why": {
+        "ru": "На gracias отвечают de nada.",
+        "en": "The answer to gracias is de nada."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Carla baila con los zapatos rojos. Tú estás en la primera fila.",
+      "translation": {
+        "ru": "Карла танцует в красных туфлях. Ты сидишь в первом ряду.",
+        "en": "Carla dances in the red shoes. You are in the front row."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Carla",
+      "text": "Y tu maleta está en mi casa. ¿Cenamos?",
+      "translation": {
+        "ru": "А твой чемодан у меня дома. Поужинаем?",
+        "en": "And your suitcase is at my place. Shall we have dinner?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Согласись",
+        "en": "Say yes"
+      },
+      "before": "¡",
+      "after": "! ¿A qué hora?",
+      "options": [
+        "Vale",
+        "Nada",
+        "Adiós"
+      ],
+      "accepted": [
+        "Vale"
+      ],
+      "translation": {
+        "ru": "Давай! Во сколько?",
+        "en": "OK! What time?"
+      },
+      "why": {
+        "ru": "Vale это «давай, хорошо».",
+        "en": "Vale is “OK”."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

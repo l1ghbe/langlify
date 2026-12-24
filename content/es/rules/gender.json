@@ -1,0 +1,160 @@
+{
+  "skill": "es.article.gender",
+  "name": "el, la, un, una",
+  "title": {
+    "ru": "Он или она?",
+    "en": "Which “the”?"
+  },
+  "idea": {
+    "text": {
+      "ru": "В испанском только два рода, среднего нет. Смотри на конец слова: -o обычно он, -a обычно она. Почти как «стол» и «лампа», только артикль сразу подсказывает.",
+      "en": "Every Spanish noun is a “he” or a “she”. Look at the end: -o is usually masculine, -a is usually feminine. The small word in front tells you too."
+    },
+    "example": {
+      "text": "[El] libro y [la] mesa.",
+      "translation": {
+        "ru": "Книга и стол.",
+        "en": "The book and the table."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "El и la: предмет уже известен, как английское the.",
+        "en": "El and la are “the”: we know which one."
+      },
+      "example": {
+        "text": "[La] casa es grande.",
+        "translation": {
+          "ru": "Дом большой.",
+          "en": "The house is big."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Un и una: один из многих, говорим о нём впервые.",
+        "en": "Un and una are “a”: one of many, mentioned for the first time."
+      },
+      "example": {
+        "text": "Tengo [un] perro.",
+        "translation": {
+          "ru": "У меня есть собака.",
+          "en": "I have a dog."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После «я» профессию говорят без артикля.",
+        "en": "A job has no article, unlike in English."
+      },
+      "example": {
+        "text": "Ana es [médica].",
+        "translation": {
+          "ru": "Ана врач.",
+          "en": "Ana is a doctor."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Конец слова подсказывает",
+        "en": "The end of the word helps"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "-o: обычно он",
+            "en": "-o: usually masculine"
+          },
+          "base": "libro",
+          "form": "[el] libro"
+        },
+        {
+          "who": {
+            "ru": "-a: обычно она",
+            "en": "-a: usually feminine"
+          },
+          "base": "casa",
+          "form": "[la] casa"
+        },
+        {
+          "who": {
+            "ru": "-ción, -dad: всегда она",
+            "en": "-ción, -dad: always feminine"
+          },
+          "base": "ciudad",
+          "form": "[la] ciudad",
+          "note": {
+            "ru": "Как -ция в русском: la estación, станция.",
+            "en": "Like -tion and -ty in English: la estación, station."
+          }
+        },
+        {
+          "who": {
+            "ru": "-ma: часто он",
+            "en": "-ma: often masculine"
+          },
+          "base": "problema",
+          "form": "[el] problema",
+          "note": {
+            "ru": "Эти слова пришли из греческого.",
+            "en": "These words come from Greek."
+          }
+        },
+        {
+          "who": {
+            "ru": "-e и согласная: учи с артиклем",
+            "en": "-e or a consonant: learn with the article"
+          },
+          "base": "noche",
+          "form": "[la] noche"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Род не совпадает с русским: la mesa это «стол», а el libro это «книга».",
+        "en": "English things have no gender, so learn the article together with the word."
+      },
+      "example": {
+        "text": "[La] mesa es nueva.",
+        "translation": {
+          "ru": "Стол новый.",
+          "en": "The table is new."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Есть обманщики: la mano (рука), la foto, la radio, но el día и el problema.",
+        "en": "A few words trick you: la mano (hand), la foto, la radio, but el día and el problema."
+      },
+      "example": {
+        "text": "Es [un] problema.",
+        "translation": {
+          "ru": "Это проблема.",
+          "en": "It is a problem."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/nouns/gender-overview",
+    "https://elon.io/grammar/spanish-spain/articles/definite-articles",
+    "https://elon.io/grammar/spanish-spain/articles/indefinite-articles",
+    "https://elon.io/grammar/spanish-spain/nouns/gender-exceptions"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,486 @@
+{
+  "skill": "es.article.adjectives",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/adjectives/four-form",
+    "https://elon.io/grammar/spanish-spain/adjectives/two-form",
+    "https://elon.io/grammar/spanish-spain/adjectives/position",
+    "https://elon.io/grammar/spanish-spain/adjectives/nationality"
+  ],
+  "exercises": [
+    {
+      "id": "es-adj-001",
+      "kind": "word",
+      "before": "Es una casa ",
+      "after": ".",
+      "options": [
+        "bonito",
+        "bonitas",
+        "bonita"
+      ],
+      "accepted": [
+        "bonita"
+      ],
+      "translation": {
+        "ru": "Это красивый дом.",
+        "en": "It is a pretty house."
+      },
+      "reason": {
+        "ru": "Una casa bonita: оба слова на -a.",
+        "en": "Una casa bonita: both words end in -a."
+      },
+      "mistakes": {
+        "bonito": {
+          "ru": "Casa женского рода, нужно -a.",
+          "en": "Casa is feminine, so you need -a."
+        },
+        "bonitas": {
+          "ru": "Дом один, -s не нужно.",
+          "en": "There is one house, no -s."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-002",
+      "kind": "word",
+      "before": "Mi coche es ",
+      "after": ".",
+      "options": [
+        "roja",
+        "rojo",
+        "rojos"
+      ],
+      "accepted": [
+        "rojo"
+      ],
+      "translation": {
+        "ru": "Моя машина красная.",
+        "en": "My car is red."
+      },
+      "reason": {
+        "ru": "El coche, поэтому rojo.",
+        "en": "El coche, so rojo."
+      },
+      "mistakes": {
+        "roja": {
+          "ru": "Coche мужского рода.",
+          "en": "Coche is masculine."
+        },
+        "rojos": {
+          "ru": "Машина одна.",
+          "en": "There is one car."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-003",
+      "kind": "word",
+      "before": "Tengo un ",
+      "after": ".",
+      "options": [
+        "coche negro",
+        "negro coche",
+        "coche negra"
+      ],
+      "accepted": [
+        "coche negro"
+      ],
+      "translation": {
+        "ru": "У меня чёрная машина.",
+        "en": "I have a black car."
+      },
+      "reason": {
+        "ru": "Сначала предмет, потом какой он.",
+        "en": "First the thing, then what it is like."
+      },
+      "mistakes": {
+        "negro coche": {
+          "ru": "Цвет стоит после предмета.",
+          "en": "The colour comes after the noun."
+        },
+        "coche negra": {
+          "ru": "Coche мужского рода: negro.",
+          "en": "Coche is masculine: negro."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-004",
+      "kind": "word",
+      "before": "Los tomates están muy ",
+      "after": ".",
+      "options": [
+        "bueno",
+        "buenas",
+        "buenos"
+      ],
+      "accepted": [
+        "buenos"
+      ],
+      "translation": {
+        "ru": "Помидоры очень вкусные.",
+        "en": "The tomatoes are very good."
+      },
+      "reason": {
+        "ru": "Los tomates buenos: -s у всех трёх слов.",
+        "en": "Los tomates buenos: all three words have -s."
+      },
+      "mistakes": {
+        "bueno": {
+          "ru": "Помидоров много, нужно -s.",
+          "en": "There are many tomatoes, so you need -s."
+        },
+        "buenas": {
+          "ru": "Tomate мужского рода.",
+          "en": "Tomate is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-005",
+      "kind": "word",
+      "before": "Es una ciudad ",
+      "after": ".",
+      "options": [
+        "granda",
+        "grande",
+        "grandes"
+      ],
+      "accepted": [
+        "grande"
+      ],
+      "translation": {
+        "ru": "Это большой город.",
+        "en": "It is a big city."
+      },
+      "reason": {
+        "ru": "Grande одно и то же для el и la.",
+        "en": "Grande is the same for el and la."
+      },
+      "mistakes": {
+        "granda": {
+          "ru": "Слова на -e не меняются на -a.",
+          "en": "Words in -e do not change to -a."
+        },
+        "grandes": {
+          "ru": "Город один.",
+          "en": "There is one city."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-006",
+      "kind": "word",
+      "before": "Julia es ",
+      "after": ", de Madrid.",
+      "options": [
+        "española",
+        "español",
+        "españolas"
+      ],
+      "accepted": [
+        "española"
+      ],
+      "translation": {
+        "ru": "Хулия испанка, из Мадрида.",
+        "en": "Julia is Spanish, from Madrid."
+      },
+      "reason": {
+        "ru": "Español, española: национальности меняются.",
+        "en": "Español, española: nationalities change."
+      },
+      "mistakes": {
+        "español": {
+          "ru": "Julia женщина, нужно -a.",
+          "en": "Julia is a woman, so you need -a."
+        },
+        "españolas": {
+          "ru": "Julia одна.",
+          "en": "There is one Julia."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-007",
+      "kind": "word",
+      "before": "Es un ",
+      "after": " hotel.",
+      "options": [
+        "bueno",
+        "buena",
+        "buen"
+      ],
+      "accepted": [
+        "buen"
+      ],
+      "translation": {
+        "ru": "Это хороший отель.",
+        "en": "It is a good hotel."
+      },
+      "reason": {
+        "ru": "Un buen hotel, но un hotel bueno.",
+        "en": "Un buen hotel, but un hotel bueno."
+      },
+      "mistakes": {
+        "bueno": {
+          "ru": "Перед мужским словом -o исчезает.",
+          "en": "Before a masculine noun the -o goes away."
+        },
+        "buena": {
+          "ru": "Hotel мужского рода.",
+          "en": "Hotel is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-008",
+      "kind": "word",
+      "before": "Las calles son ",
+      "after": ".",
+      "options": [
+        "estrechos",
+        "estrechas",
+        "estrecha"
+      ],
+      "accepted": [
+        "estrechas"
+      ],
+      "translation": {
+        "ru": "Улицы узкие.",
+        "en": "The streets are narrow."
+      },
+      "reason": {
+        "ru": "Las calles estrechas: везде -as.",
+        "en": "Las calles estrechas: always -as."
+      },
+      "mistakes": {
+        "estrechos": {
+          "ru": "Calle женского рода.",
+          "en": "Calle is feminine."
+        },
+        "estrecha": {
+          "ru": "Улиц много.",
+          "en": "There are many streets."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-009",
+      "kind": "word",
+      "before": "Es un ejercicio ",
+      "after": ".",
+      "options": [
+        "fácil",
+        "fácila",
+        "fáciles"
+      ],
+      "accepted": [
+        "fácil"
+      ],
+      "translation": {
+        "ru": "Это лёгкое упражнение.",
+        "en": "It is an easy exercise."
+      },
+      "reason": {
+        "ru": "Fácil одинаково для el и la.",
+        "en": "Fácil is the same for el and la."
+      },
+      "mistakes": {
+        "fácila": {
+          "ru": "Слова на согласную не получают -a.",
+          "en": "Words in a consonant do not get -a."
+        },
+        "fáciles": {
+          "ru": "Упражнение одно.",
+          "en": "There is one exercise."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-010",
+      "kind": "word",
+      "before": "Ana y Marta son muy ",
+      "after": ".",
+      "options": [
+        "simpáticos",
+        "simpática",
+        "simpáticas"
+      ],
+      "accepted": [
+        "simpáticas"
+      ],
+      "translation": {
+        "ru": "Ана и Марта очень приятные.",
+        "en": "Ana and Marta are very nice."
+      },
+      "reason": {
+        "ru": "Только женщины: -as. Если есть хоть один мужчина: -os.",
+        "en": "Only women: -as. With at least one man: -os."
+      },
+      "mistakes": {
+        "simpáticos": {
+          "ru": "Обе женщины, поэтому -as.",
+          "en": "Both are women, so -as."
+        },
+        "simpática": {
+          "ru": "Их двое, нужно -s.",
+          "en": "There are two of them, so you need -s."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-011",
+      "kind": "order",
+      "accepted": [
+        "Vivo en una casa pequeña.",
+        "Vivo en una pequeña casa."
+      ],
+      "extra": [
+        "pequeño"
+      ],
+      "translation": {
+        "ru": "Я живу в маленьком доме.",
+        "en": "I live in a small house."
+      },
+      "reason": {
+        "ru": "Обычно сначала дом, потом какой: casa pequeña.",
+        "en": "Usually first the house, then what it is like: casa pequeña."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-012",
+      "kind": "order",
+      "accepted": [
+        "La sopa está muy caliente."
+      ],
+      "extra": [
+        "calienta",
+        "mucho"
+      ],
+      "translation": {
+        "ru": "Суп очень горячий.",
+        "en": "The soup is very hot."
+      },
+      "reason": {
+        "ru": "Caliente на -e, поэтому не меняется.",
+        "en": "Caliente ends in -e, so it does not change."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-013",
+      "kind": "correct",
+      "accepted": [
+        "Marta es muy alta."
+      ],
+      "wrong": "Marta es muy alto.",
+      "translation": {
+        "ru": "Марта очень высокая.",
+        "en": "Marta is very tall."
+      },
+      "reason": {
+        "ru": "Марта женщина, поэтому alta.",
+        "en": "Marta is a woman, so alta."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-adj-014",
+      "kind": "translate",
+      "accepted": [
+        "Tengo un coche blanco.",
+        "Yo tengo un coche blanco."
+      ],
+      "hint": "tener, coche, blanco",
+      "translation": {
+        "ru": "У меня белая машина.",
+        "en": "I have a white car."
+      },
+      "reason": {
+        "ru": "Цвет после предмета: un coche blanco.",
+        "en": "The colour comes after the noun: un coche blanco."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

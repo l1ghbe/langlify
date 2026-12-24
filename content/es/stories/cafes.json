@@ -1,0 +1,273 @@
+{
+  "story": "es.story.cafes",
+  "level": "A1",
+  "position": 1,
+  "title": {
+    "ru": "Двенадцать кофе",
+    "en": "Twelve coffees"
+  },
+  "about": {
+    "ru": "Одна буква, и на столе не два кофе, а двенадцать.",
+    "en": "One small mistake, and there are twelve coffees on the table."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Son las cinco. Estás en un bar pequeño con tu amiga Nuria.",
+      "translation": {
+        "ru": "Пять часов. Ты в маленьком баре с подругой Нурией.",
+        "en": "It is five o'clock. You are in a small bar with your friend Nuria."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Camarero",
+      "text": "¡Buenas tardes! ¿Qué van a tomar?",
+      "translation": {
+        "ru": "Добрый день! Что будете?",
+        "en": "Good afternoon! What will you have?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси два кофе",
+        "en": "Ask for two coffees"
+      },
+      "before": "Quiero dos ",
+      "after": ", por favor.",
+      "options": [
+        "café",
+        "cafées",
+        "cafés"
+      ],
+      "accepted": [
+        "cafés"
+      ],
+      "translation": {
+        "ru": "Два кофе, пожалуйста.",
+        "en": "Two coffees, please."
+      },
+      "why": {
+        "ru": "После dos нужно много. Café кончается на гласную, хватает -s.",
+        "en": "After dos you need the plural. Café ends in a vowel, so add -s."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "El bar está lleno y hay mucho ruido.",
+      "translation": {
+        "ru": "В баре полно людей и очень шумно.",
+        "en": "The bar is full and very noisy."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Camarero",
+      "text": "¿Doce cafés? ¡Muy bien!",
+      "translation": {
+        "ru": "Двенадцать кофе? Отлично!",
+        "en": "Twelve coffees? Very good!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "El camarero no oye bien. Vuelve con una bandeja muy grande.",
+      "translation": {
+        "ru": "Официант плохо слышит. Он возвращается с огромным подносом.",
+        "en": "The waiter cannot hear well. He comes back with a very big tray."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что это ошибка. Слово: ser",
+        "en": "Say that it is a mistake. The word: ser"
+      },
+      "before": "Perdón, ",
+      "after": " un error.",
+      "options": [],
+      "accepted": [
+        "es"
+      ],
+      "translation": {
+        "ru": "Извините, это ошибка.",
+        "en": "Excuse me, it is a mistake."
+      },
+      "why": {
+        "ru": "Что это? Ser: es un error.",
+        "en": "What is it? Ser: es un error."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Nuria",
+      "text": "Queremos dos cafés, no doce.",
+      "translation": {
+        "ru": "Мы хотим два кофе, а не двенадцать.",
+        "en": "We want two coffees, not twelve."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Camarero",
+      "text": "¡Ay! ¡Dos, no doce! ¿Y ahora qué hago?",
+      "translation": {
+        "ru": "Ой! Два, а не двенадцать! И что мне теперь делать?",
+        "en": "Oh! Two, not twelve! And what do I do now?"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "En la mesa de al lado hay un grupo de personas. Parecen cansadas.",
+      "translation": {
+        "ru": "За соседним столом компания. Они выглядят уставшими.",
+        "en": "There is a group of people at the next table. They look tired."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, хотят ли они кофе",
+        "en": "Ask if they want coffee"
+      },
+      "before": "Perdonen, ¿",
+      "after": " un café?",
+      "options": [
+        "quieren",
+        "quiero",
+        "queren"
+      ],
+      "accepted": [
+        "quieren"
+      ],
+      "translation": {
+        "ru": "Извините, хотите кофе?",
+        "en": "Excuse me, would you like a coffee?"
+      },
+      "why": {
+        "ru": "Нескольким незнакомым людям: quieren. Под ударением e становится ie.",
+        "en": "Several strangers: quieren. Under stress e turns into ie."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Señora",
+      "text": "¡Sí, gracias! Somos músicos y tenemos un concierto a las ocho.",
+      "translation": {
+        "ru": "Да, спасибо! Мы музыканты, и у нас концерт в восемь.",
+        "en": "Yes, thank you! We are musicians and have a concert at eight."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, где концерт",
+        "en": "Ask where the concert is"
+      },
+      "before": "¿",
+      "after": " es el concierto?",
+      "options": [
+        "Cuándo",
+        "Dónde",
+        "Quién"
+      ],
+      "accepted": [
+        "Dónde"
+      ],
+      "translation": {
+        "ru": "Где концерт?",
+        "en": "Where is the concert?"
+      },
+      "why": {
+        "ru": "Dónde это «где». О событии говорят es, а не está.",
+        "en": "Dónde is “where”. An event takes es, not está."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Señora",
+      "text": "¡Aquí, en el bar! Y para ustedes es gratis.",
+      "translation": {
+        "ru": "Здесь, в баре! А для вас бесплатно.",
+        "en": "Here, in the bar! And it is free for you."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "A las ocho empieza la música. Nuria baila, y el camarero también.",
+      "translation": {
+        "ru": "В восемь начинается музыка. Нурия танцует, и официант тоже.",
+        "en": "At eight the music starts. Nuria is dancing, and so is the waiter."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что тебе нравится эта музыка",
+        "en": "Say that you like this music"
+      },
+      "before": "Me ",
+      "after": " esta música.",
+      "options": [
+        "gusto",
+        "gustan",
+        "gusta"
+      ],
+      "accepted": [
+        "gusta"
+      ],
+      "translation": {
+        "ru": "Мне нравится эта музыка.",
+        "en": "I like this music."
+      },
+      "why": {
+        "ru": "Музыка одна: gusta.",
+        "en": "The music is one thing: gusta."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Camarero",
+      "text": "¿Otro café?",
+      "translation": {
+        "ru": "Ещё кофе?",
+        "en": "Another coffee?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Вежливо откажись",
+        "en": "Say no politely"
+      },
+      "before": "No, ",
+      "after": ". ¡Doce es mucho!",
+      "options": [
+        "gracias",
+        "de nada",
+        "por favor"
+      ],
+      "accepted": [
+        "gracias"
+      ],
+      "translation": {
+        "ru": "Нет, спасибо. Двенадцать это много!",
+        "en": "No, thank you. Twelve is a lot!"
+      },
+      "why": {
+        "ru": "Отказываются так: no, gracias.",
+        "en": "You turn it down with no, gracias."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

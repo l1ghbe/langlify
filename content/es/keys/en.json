@@ -1,0 +1,276 @@
+{
+  "language": "es",
+  "known": "en",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/expressions/cognates",
+    "https://elon.io/grammar/spanish-spain/expressions/false-friends"
+  ],
+  "keys": [
+    {
+      "code": "es.key.en.cion",
+      "sign": "-ción",
+      "title": "Where Spanish has -ción, English has -tion",
+      "pairs": [
+        {
+          "word": "na[ción]",
+          "meaning": "na[tion]"
+        },
+        {
+          "word": "situa[ción]",
+          "meaning": "situa[tion]"
+        },
+        {
+          "word": "informa[ción]",
+          "meaning": "informa[tion]"
+        }
+      ],
+      "guess": {
+        "word": "aten[ción]",
+        "options": [
+          "attention",
+          "attendant",
+          "tension"
+        ],
+        "answer": "attention"
+      },
+      "rule": "Both languages took these words from Latin. In Spanish the end is always louder, and the word is always feminine: la nación.",
+      "limit": "Some words look right but mean something else.",
+      "opens": [
+        {
+          "word": "tradi[ción]",
+          "meaning": "tradi[tion]"
+        },
+        {
+          "word": "educa[ción]",
+          "meaning": "educa[tion]"
+        },
+        {
+          "word": "solu[ción]",
+          "meaning": "solu[tion]"
+        },
+        {
+          "word": "condi[ción]",
+          "meaning": "condi[tion]"
+        },
+        {
+          "word": "celebra[ción]",
+          "meaning": "celebra[tion]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "can[ción]",
+          "meaning": "song"
+        },
+        {
+          "word": "habita[ción]",
+          "meaning": "room"
+        },
+        {
+          "word": "direc[ción]",
+          "meaning": "address, direction"
+        }
+      ]
+    },
+    {
+      "code": "es.key.en.dad",
+      "sign": "-dad",
+      "title": "Where Spanish has -dad, English has -ty",
+      "pairs": [
+        {
+          "word": "ciu[dad]",
+          "meaning": "ci[ty]"
+        },
+        {
+          "word": "universi[dad]",
+          "meaning": "universi[ty]"
+        },
+        {
+          "word": "reali[dad]",
+          "meaning": "reali[ty]"
+        }
+      ],
+      "guess": {
+        "word": "electrici[dad]",
+        "options": [
+          "electrician",
+          "electricity",
+          "elasticity"
+        ],
+        "answer": "electricity"
+      },
+      "rule": "The Latin ending was -tas. Spanish made -dad from it, English made -ty. These words are always feminine.",
+      "limit": "Short everyday words do not follow it.",
+      "opens": [
+        {
+          "word": "posibili[dad]",
+          "meaning": "possibili[ty]"
+        },
+        {
+          "word": "seguri[dad]",
+          "meaning": "securi[ty]"
+        },
+        {
+          "word": "cali[dad]",
+          "meaning": "quali[ty]"
+        },
+        {
+          "word": "canti[dad]",
+          "meaning": "quanti[ty]"
+        },
+        {
+          "word": "identi[dad]",
+          "meaning": "identi[ty]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "e[dad]",
+          "meaning": "age"
+        },
+        {
+          "word": "ver[dad]",
+          "meaning": "truth"
+        },
+        {
+          "word": "Navi[dad]",
+          "meaning": "Christmas"
+        }
+      ]
+    },
+    {
+      "code": "es.key.en.es",
+      "sign": "es-",
+      "title": "An extra e before st, sp, sc",
+      "pairs": [
+        {
+          "word": "[es]tudiante",
+          "meaning": "[s]tudent"
+        },
+        {
+          "word": "[es]pecial",
+          "meaning": "[s]pecial"
+        },
+        {
+          "word": "[es]cuela",
+          "meaning": "[s]chool"
+        }
+      ],
+      "guess": {
+        "word": "[es]tómago",
+        "options": [
+          "automatic",
+          "estate",
+          "stomach"
+        ],
+        "answer": "stomach"
+      },
+      "rule": "A Spanish word cannot start with st or sp, so an e stands in front. Take it away and look again.",
+      "limit": "Not every es- is extra: in some words it belongs to the root.",
+      "opens": [
+        {
+          "word": "[es]tadio",
+          "meaning": "[s]tadium"
+        },
+        {
+          "word": "[es]pacio",
+          "meaning": "[s]pace"
+        },
+        {
+          "word": "[es]cena",
+          "meaning": "[s]cene"
+        },
+        {
+          "word": "[es]trés",
+          "meaning": "[s]tress"
+        },
+        {
+          "word": "[es]tilo",
+          "meaning": "[s]tyle"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "[es]te",
+          "meaning": "this"
+        },
+        {
+          "word": "[es]perar",
+          "meaning": "wait, hope"
+        },
+        {
+          "word": "[es]tar",
+          "meaning": "to be"
+        },
+        {
+          "word": "[es]cribir",
+          "meaning": "write"
+        }
+      ]
+    },
+    {
+      "code": "es.key.en.mente",
+      "sign": "-mente",
+      "title": "Where Spanish has -mente, English has -ly",
+      "pairs": [
+        {
+          "word": "final[mente]",
+          "meaning": "final[ly]"
+        },
+        {
+          "word": "normal[mente]",
+          "meaning": "normal[ly]"
+        },
+        {
+          "word": "exacta[mente]",
+          "meaning": "exact[ly]"
+        }
+      ],
+      "guess": {
+        "word": "rápida[mente]",
+        "options": [
+          "rapids",
+          "rapidly",
+          "rarely"
+        ],
+        "answer": "rapidly"
+      },
+      "rule": "Mente is “mind”: rápidamente is “with a rapid mind”. The word in front is always feminine: rápida.",
+      "limit": "Some of these words are false friends.",
+      "opens": [
+        {
+          "word": "probable[mente]",
+          "meaning": "probab[ly]"
+        },
+        {
+          "word": "perfecta[mente]",
+          "meaning": "perfect[ly]"
+        },
+        {
+          "word": "total[mente]",
+          "meaning": "total[ly]"
+        },
+        {
+          "word": "general[mente]",
+          "meaning": "general[ly]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "actual[mente]",
+          "meaning": "at the moment"
+        },
+        {
+          "word": "eventual[mente]",
+          "meaning": "possibly, from time to time"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

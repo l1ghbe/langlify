@@ -1,0 +1,516 @@
+{
+  "skill": "es.words.food",
+  "sources": [
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_a1-a2.htm"
+  ],
+  "exercises": [
+    {
+      "id": "es-foo-001",
+      "kind": "word",
+      "before": "Quiero un vaso de ",
+      "after": ".",
+      "options": [
+        "pan",
+        "carne",
+        "agua"
+      ],
+      "accepted": [
+        "agua"
+      ],
+      "translation": {
+        "ru": "Я хочу стакан воды.",
+        "en": "I want a glass of water."
+      },
+      "reason": {
+        "ru": "El agua: в стакане, un vaso.",
+        "en": "El agua comes in a glass, un vaso."
+      },
+      "mistakes": {
+        "pan": {
+          "ru": "Хлеб не наливают в стакан.",
+          "en": "You do not pour bread into a glass."
+        },
+        "carne": {
+          "ru": "Мясо не наливают в стакан.",
+          "en": "You do not pour meat into a glass."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-002",
+      "kind": "word",
+      "before": "Camarero, la ",
+      "after": ", por favor. Queremos pagar.",
+      "options": [
+        "carta",
+        "cuenta",
+        "cena"
+      ],
+      "accepted": [
+        "cuenta"
+      ],
+      "translation": {
+        "ru": "Официант, счёт, пожалуйста. Мы хотим заплатить.",
+        "en": "Waiter, the bill, please. We want to pay."
+      },
+      "reason": {
+        "ru": "La cuenta это «счёт».",
+        "en": "La cuenta is the bill, like account."
+      },
+      "mistakes": {
+        "carta": {
+          "ru": "Carta это меню, а мы уже платим.",
+          "en": "Carta is the menu, but we are paying."
+        },
+        "cena": {
+          "ru": "Cena это «ужин».",
+          "en": "Cena is “dinner”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-003",
+      "kind": "word",
+      "before": "Soy vegetariana. No como ",
+      "after": ".",
+      "options": [
+        "carne",
+        "verdura",
+        "fruta"
+      ],
+      "accepted": [
+        "carne"
+      ],
+      "translation": {
+        "ru": "Я вегетарианка. Я не ем мясо.",
+        "en": "I am a vegetarian. I do not eat meat."
+      },
+      "reason": {
+        "ru": "La carne это «мясо», как «карнивор».",
+        "en": "La carne is meat, as in carnivore."
+      },
+      "mistakes": {
+        "verdura": {
+          "ru": "Овощи вегетарианцы едят.",
+          "en": "Vegetarians do eat vegetables."
+        },
+        "fruta": {
+          "ru": "Фрукты вегетарианцы едят.",
+          "en": "Vegetarians do eat fruit."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-004",
+      "kind": "word",
+      "before": "Por la mañana ",
+      "after": " café y tostadas.",
+      "options": [
+        "ceno",
+        "bebo",
+        "desayuno"
+      ],
+      "accepted": [
+        "desayuno"
+      ],
+      "translation": {
+        "ru": "Утром я завтракаю кофе и тостами.",
+        "en": "In the morning I have coffee and toast for breakfast."
+      },
+      "reason": {
+        "ru": "Desayunar: завтракать чем-то, без con.",
+        "en": "Desayunar needs no “with”."
+      },
+      "mistakes": {
+        "ceno": {
+          "ru": "Ceno это «я ужинаю».",
+          "en": "Ceno is “I have dinner”."
+        },
+        "bebo": {
+          "ru": "Тосты не пьют.",
+          "en": "You do not drink toast."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-005",
+      "kind": "word",
+      "before": "El ",
+      "after": " de hoy es salmón.",
+      "options": [
+        "queso",
+        "pescado",
+        "pez"
+      ],
+      "accepted": [
+        "pescado"
+      ],
+      "translation": {
+        "ru": "Рыба сегодня: лосось.",
+        "en": "Today's fish is salmon."
+      },
+      "reason": {
+        "ru": "El pescado: уже «выловленная» рыба.",
+        "en": "El pescado is a fish that has been caught."
+      },
+      "mistakes": {
+        "queso": {
+          "ru": "Лосось это рыба.",
+          "en": "Salmon is a fish."
+        },
+        "pez": {
+          "ru": "На тарелке говорят pescado.",
+          "en": "On a plate it is pescado."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-006",
+      "kind": "word",
+      "before": "Las manzanas y las naranjas son ",
+      "after": ".",
+      "options": [
+        "fruta",
+        "verdura",
+        "queso"
+      ],
+      "accepted": [
+        "fruta"
+      ],
+      "translation": {
+        "ru": "Яблоки и апельсины это фрукты.",
+        "en": "Apples and oranges are fruit."
+      },
+      "reason": {
+        "ru": "La fruta: обычно в единственном числе, как fruit.",
+        "en": "La fruta is usually singular, like fruit."
+      },
+      "mistakes": {
+        "verdura": {
+          "ru": "Яблоки и апельсины это фрукты.",
+          "en": "Apples and oranges are fruit."
+        },
+        "queso": {
+          "ru": "Queso это «сыр».",
+          "en": "Queso is cheese."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-007",
+      "kind": "word",
+      "before": "¿Quieres el café con ",
+      "after": " o solo?",
+      "options": [
+        "pan",
+        "cuenta",
+        "leche"
+      ],
+      "accepted": [
+        "leche"
+      ],
+      "translation": {
+        "ru": "Тебе кофе с молоком или чёрный?",
+        "en": "Do you want your coffee with milk or black?"
+      },
+      "reason": {
+        "ru": "Café solo это чёрный кофе.",
+        "en": "Café solo is a black coffee."
+      },
+      "mistakes": {
+        "pan": {
+          "ru": "В кофе наливают молоко.",
+          "en": "Milk goes into coffee."
+        },
+        "cuenta": {
+          "ru": "Cuenta это «счёт».",
+          "en": "Cuenta is the bill."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-008",
+      "kind": "word",
+      "before": "Los españoles ",
+      "after": " tarde: a las nueve o a las diez de la noche.",
+      "options": [
+        "desayunan",
+        "cenan",
+        "cenamos"
+      ],
+      "accepted": [
+        "cenan"
+      ],
+      "translation": {
+        "ru": "Испанцы ужинают поздно: в девять или в десять вечера.",
+        "en": "Spaniards have dinner late: at nine or ten at night."
+      },
+      "reason": {
+        "ru": "Cenar это «ужинать», la cena «ужин».",
+        "en": "Cenar is to have dinner, la cena is dinner."
+      },
+      "mistakes": {
+        "desayunan": {
+          "ru": "В девять вечера не завтракают.",
+          "en": "Nobody has breakfast at nine in the evening."
+        },
+        "cenamos": {
+          "ru": "Испанцы это «они».",
+          "en": "Los españoles is “they”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-009",
+      "kind": "word",
+      "before": "Un bocadillo de ",
+      "after": " y tomate, por favor.",
+      "options": [
+        "queso",
+        "leche",
+        "agua"
+      ],
+      "accepted": [
+        "queso"
+      ],
+      "translation": {
+        "ru": "Бутерброд с сыром и помидором, пожалуйста.",
+        "en": "A cheese and tomato sandwich, please."
+      },
+      "reason": {
+        "ru": "Bocadillo de: бутерброд с чем-то.",
+        "en": "Bocadillo de: a sandwich with something."
+      },
+      "mistakes": {
+        "leche": {
+          "ru": "Молоко в бутерброд не кладут.",
+          "en": "Milk does not go into a sandwich."
+        },
+        "agua": {
+          "ru": "Вода в бутерброд не кладётся.",
+          "en": "Water does not go into a sandwich."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-010",
+      "kind": "word",
+      "before": "¿",
+      "after": " algo para beber? – Sí, un zumo.",
+      "options": [
+        "Quiero",
+        "Comen",
+        "Quieren"
+      ],
+      "accepted": [
+        "Quieren"
+      ],
+      "translation": {
+        "ru": "Хотите что-нибудь выпить? – Да, сок.",
+        "en": "Would you like something to drink? – Yes, a juice."
+      },
+      "reason": {
+        "ru": "Нескольким гостям на «вы»: quieren.",
+        "en": "Several guests, politely: quieren."
+      },
+      "mistakes": {
+        "Quiero": {
+          "ru": "Официант спрашивает гостей.",
+          "en": "The waiter is asking the guests."
+        },
+        "Comen": {
+          "ru": "Соки пьют, и спрашивают о желании.",
+          "en": "The question is what they want."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "A las dos y media.",
+        "Una ensalada, por favor.",
+        "Está muy rica."
+      ],
+      "accepted": [
+        "Una ensalada, por favor."
+      ],
+      "say": "¿Qué va a tomar?",
+      "translation": {
+        "ru": "Что будете?",
+        "en": "What will you have?"
+      },
+      "reason": {
+        "ru": "«Салат, пожалуйста.» Tomar это и «есть», и «пить».",
+        "en": "“A salad, please.” Tomar is both to eat and to drink."
+      },
+      "mistakes": {
+        "A las dos y media.": {
+          "ru": "Это «В половине третьего.» Tomar это и «есть», и «пить».",
+          "en": "This says “At half past two.” Tomar is both to eat and to drink."
+        },
+        "Está muy rica.": {
+          "ru": "Это «Она очень вкусная.» Tomar это и «есть», и «пить».",
+          "en": "This says “It is very tasty.” Tomar is both to eat and to drink."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Sí, está cerrado.",
+        "No, no es mi casa.",
+        "No, nada más, gracias."
+      ],
+      "accepted": [
+        "No, nada más, gracias."
+      ],
+      "say": "¿Algo más?",
+      "translation": {
+        "ru": "Что-нибудь ещё?",
+        "en": "Anything else?"
+      },
+      "reason": {
+        "ru": "«Нет, больше ничего, спасибо.» Nada más: «больше ничего».",
+        "en": "“No, nothing else, thank you.” Nada más is “nothing else”."
+      },
+      "mistakes": {
+        "Sí, está cerrado.": {
+          "ru": "Это «Да, закрыто.» Nada más: «больше ничего».",
+          "en": "This says “Yes, it is closed.” Nada más is “nothing else”."
+        },
+        "No, no es mi casa.": {
+          "ru": "Это «Нет, это не мой дом.» Nada más: «больше ничего».",
+          "en": "This says “No, it is not my house.” Nada más is “nothing else”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-013",
+      "kind": "listen",
+      "accepted": [
+        "Compro pan todos los días."
+      ],
+      "extra": [
+        "verdura",
+        "muy"
+      ],
+      "translation": {
+        "ru": "Я покупаю хлеб каждый день.",
+        "en": "I buy bread every day."
+      },
+      "reason": {
+        "ru": "el pan: хлеб.",
+        "en": "el pan: bread."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-foo-014",
+      "kind": "listen",
+      "accepted": [
+        "Como fruta por la mañana."
+      ],
+      "extra": [
+        "todos",
+        "los"
+      ],
+      "translation": {
+        "ru": "Утром я ем фрукты.",
+        "en": "I eat fruit in the morning."
+      },
+      "reason": {
+        "ru": "la fruta: фрукты.",
+        "en": "la fruta: fruit."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "skill": "es.verb.gustar",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/pronouns/gustar-type-verbs",
+    "https://elon.io/grammar/spanish-spain/errors/gustar-inversion",
+    "https://elon.io/grammar/spanish-spain/pronouns/indirect-object"
+  ],
+  "exercises": [
+    {
+      "id": "es-gus-001",
+      "kind": "word",
+      "before": "Me ",
+      "after": " el chocolate.",
+      "options": [
+        "gusto",
+        "gustan",
+        "gusta"
+      ],
+      "accepted": [
+        "gusta"
+      ],
+      "translation": {
+        "ru": "Мне нравится шоколад.",
+        "en": "I like chocolate."
+      },
+      "reason": {
+        "ru": "Один предмет: gusta.",
+        "en": "One thing: gusta."
+      },
+      "mistakes": {
+        "gusto": {
+          "ru": "Нравится шоколад, а не «я нравлюсь».",
+          "en": "The chocolate is what pleases, not “I”."
+        },
+        "gustan": {
+          "ru": "Шоколад один.",
+          "en": "Chocolate is one thing."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-002",
+      "kind": "word",
+      "before": "Me ",
+      "after": " las películas españolas.",
+      "options": [
+        "gusta",
+        "gustan",
+        "gusto"
+      ],
+      "accepted": [
+        "gustan"
+      ],
+      "translation": {
+        "ru": "Мне нравятся испанские фильмы.",
+        "en": "I like Spanish films."
+      },
+      "reason": {
+        "ru": "Много предметов: gustan.",
+        "en": "Many things: gustan."
+      },
+      "mistakes": {
+        "gusta": {
+          "ru": "Фильмов много.",
+          "en": "There are many films."
+        },
+        "gusto": {
+          "ru": "Нравятся фильмы, а не «я».",
+          "en": "The films are what pleases, not “I”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-003",
+      "kind": "word",
+      "before": "¿",
+      "after": " gusta la paella, Carlos?",
+      "options": [
+        "Te",
+        "Tú",
+        "Le"
+      ],
+      "accepted": [
+        "Te"
+      ],
+      "translation": {
+        "ru": "Карлос, тебе нравится паэлья?",
+        "en": "Do you like paella, Carlos?"
+      },
+      "reason": {
+        "ru": "«Тебе»: te.",
+        "en": "“To you”: te."
+      },
+      "mistakes": {
+        "Tú": {
+          "ru": "Нужно «тебе», а не «ты».",
+          "en": "You need “to you”, not “you”."
+        },
+        "Le": {
+          "ru": "К Карлосу обращаются на «ты».",
+          "en": "Carlos is a friend, so te."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-004",
+      "kind": "word",
+      "before": "A Laura ",
+      "after": " gusta leer.",
+      "options": [
+        "la",
+        "se",
+        "le"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "translation": {
+        "ru": "Лауре нравится читать.",
+        "en": "Laura likes reading."
+      },
+      "reason": {
+        "ru": "A Laura ... le: оба слова нужны.",
+        "en": "A Laura ... le: you need both."
+      },
+      "mistakes": {
+        "la": {
+          "ru": "«Ей» здесь le.",
+          "en": "“To her” is le here."
+        },
+        "se": {
+          "ru": "С gustar говорят le.",
+          "en": "With gustar you say le."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-005",
+      "kind": "word",
+      "before": "A mis padres ",
+      "after": " gusta viajar.",
+      "options": [
+        "le",
+        "les",
+        "los"
+      ],
+      "accepted": [
+        "les"
+      ],
+      "translation": {
+        "ru": "Моим родителям нравится путешествовать.",
+        "en": "My parents like travelling."
+      },
+      "reason": {
+        "ru": "«Им»: les.",
+        "en": "“To them”: les."
+      },
+      "mistakes": {
+        "le": {
+          "ru": "Родителей двое: les.",
+          "en": "There are two parents: les."
+        },
+        "los": {
+          "ru": "«Им» здесь les.",
+          "en": "“To them” is les here."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-006",
+      "kind": "word",
+      "before": "No me gusta ",
+      "after": " carne.",
+      "options": [
+        "la",
+        "una",
+        "de la"
+      ],
+      "accepted": [
+        "la"
+      ],
+      "translation": {
+        "ru": "Мне не нравится мясо.",
+        "en": "I do not like meat."
+      },
+      "reason": {
+        "ru": "С gustar артикль обязателен.",
+        "en": "With gustar the article is a must."
+      },
+      "mistakes": {
+        "una": {
+          "ru": "Мясо вообще: la carne.",
+          "en": "Meat in general: la carne."
+        },
+        "de la": {
+          "ru": "De здесь лишнее.",
+          "en": "There is no de here."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-007",
+      "kind": "word",
+      "before": "Me gusta ",
+      "after": " en el mar.",
+      "options": [
+        "nado",
+        "nadando",
+        "nadar"
+      ],
+      "accepted": [
+        "nadar"
+      ],
+      "translation": {
+        "ru": "Мне нравится плавать в море.",
+        "en": "I like swimming in the sea."
+      },
+      "reason": {
+        "ru": "Действие: gusta + nadar.",
+        "en": "An action: gusta + nadar."
+      },
+      "mistakes": {
+        "nado": {
+          "ru": "После gusta глагол как в словаре.",
+          "en": "After gusta the verb is in its dictionary form."
+        },
+        "nadando": {
+          "ru": "«Swimming» здесь nadar.",
+          "en": "“Swimming” is nadar here."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-008",
+      "kind": "word",
+      "before": "A nosotros ",
+      "after": " gusta el fútbol.",
+      "options": [
+        "nosotros",
+        "nos",
+        "os"
+      ],
+      "accepted": [
+        "nos"
+      ],
+      "translation": {
+        "ru": "Нам нравится футбол.",
+        "en": "We like football."
+      },
+      "reason": {
+        "ru": "«Нам»: nos.",
+        "en": "“To us”: nos."
+      },
+      "mistakes": {
+        "nosotros": {
+          "ru": "Перед gusta стоит короткое nos.",
+          "en": "Before gusta you need the short nos."
+        },
+        "os": {
+          "ru": "Os это «вам».",
+          "en": "Os is “to you”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-009",
+      "kind": "word",
+      "before": "Me gusta el té. – A mí ",
+      "after": ".",
+      "options": [
+        "también",
+        "tampoco",
+        "no gusta"
+      ],
+      "accepted": [
+        "también"
+      ],
+      "translation": {
+        "ru": "Мне нравится чай. – Мне тоже.",
+        "en": "I like tea. – Me too."
+      },
+      "reason": {
+        "ru": "«Мне тоже»: a mí también.",
+        "en": "“Me too”: a mí también."
+      },
+      "mistakes": {
+        "tampoco": {
+          "ru": "Tampoco соглашается с «нет».",
+          "en": "Tampoco agrees with a “no”."
+        },
+        "no gusta": {
+          "ru": "Не хватает me: a mí no me gusta.",
+          "en": "Me is missing: a mí no me gusta."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-010",
+      "kind": "word",
+      "before": "Me gusta cantar y bailar. ¿Y a ",
+      "after": "?",
+      "options": [
+        "tú",
+        "te",
+        "ti"
+      ],
+      "accepted": [
+        "ti"
+      ],
+      "translation": {
+        "ru": "Мне нравится петь и танцевать. А тебе?",
+        "en": "I like singing and dancing. And you?"
+      },
+      "reason": {
+        "ru": "¿Y a ti? спрашивает «а тебе?».",
+        "en": "¿Y a ti? is “and you?” after gustar."
+      },
+      "mistakes": {
+        "tú": {
+          "ru": "После a говорят ti.",
+          "en": "After a you say ti."
+        },
+        "te": {
+          "ru": "Te стоит перед глаголом, а здесь нужен ti.",
+          "en": "Te stands before a verb, but here you need ti."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-011",
+      "kind": "order",
+      "accepted": [
+        "A Pablo le gustan los gatos.",
+        "Los gatos le gustan a Pablo.",
+        "Le gustan los gatos a Pablo.",
+        "Le gustan a Pablo los gatos."
+      ],
+      "extra": [
+        "gusta"
+      ],
+      "translation": {
+        "ru": "Пабло нравятся кошки.",
+        "en": "Pablo likes cats."
+      },
+      "reason": {
+        "ru": "Кошек много: gustan.",
+        "en": "There are many cats: gustan."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-012",
+      "kind": "order",
+      "accepted": [
+        "No me gusta trabajar los domingos.",
+        "Los domingos no me gusta trabajar."
+      ],
+      "extra": [
+        "trabajo"
+      ],
+      "translation": {
+        "ru": "Мне не нравится работать по воскресеньям.",
+        "en": "I do not like working on Sundays."
+      },
+      "reason": {
+        "ru": "No стоит перед me gusta.",
+        "en": "No goes before me gusta."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-013",
+      "kind": "correct",
+      "accepted": [
+        "Me gustan los helados."
+      ],
+      "wrong": "Me gusta los helados.",
+      "translation": {
+        "ru": "Мне нравится мороженое.",
+        "en": "I like ice cream."
+      },
+      "reason": {
+        "ru": "Los helados, много: gustan.",
+        "en": "Los helados is plural: gustan."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gus-014",
+      "kind": "translate",
+      "accepted": [
+        "Me gusta la música.",
+        "A mí me gusta la música."
+      ],
+      "hint": "gustar, música (yo)",
+      "translation": {
+        "ru": "Мне нравится музыка.",
+        "en": "I like music."
+      },
+      "reason": {
+        "ru": "Me gusta и артикль: la música.",
+        "en": "Me gusta and the article: la música."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "skill": "es.sentence.prepositions",
+  "name": "a, de, en, con",
+  "title": {
+    "ru": "Куда, откуда, где",
+    "en": "To, from, in"
+  },
+  "idea": {
+    "text": {
+      "ru": "Четыре маленьких слова заменяют наши падежи: a куда, de откуда и чей, en где, con с кем. Сами слова не меняются!",
+      "en": "Four small words do most of the work: a is to, de is from and of, en is in, on and at, con is with."
+    },
+    "example": {
+      "text": "Voy [a] casa [de] Ana.",
+      "translation": {
+        "ru": "Я иду домой к Ане.",
+        "en": "I am going to Ana's house."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "A и el дают al, de и el дают del. Других слияний нет.",
+        "en": "A and el make al, de and el make del. Nothing else merges."
+      },
+      "example": {
+        "text": "Voy [al] cine.",
+        "translation": {
+          "ru": "Я иду в кино.",
+          "en": "I am going to the cinema."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "De это «чей»: el coche de Luis.",
+        "en": "De shows the owner: el coche de Luis."
+      },
+      "example": {
+        "text": "El libro es [de] Marta.",
+        "translation": {
+          "ru": "Это книга Марты.",
+          "en": "The book is Marta's."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "En это «в» и «на».",
+        "en": "En is in, on and at."
+      },
+      "example": {
+        "text": "Las llaves están [en] la mesa.",
+        "translation": {
+          "ru": "Ключи на столе.",
+          "en": "The keys are on the table."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Маленькие слова",
+        "en": "Small words"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "куда",
+            "en": "to"
+          },
+          "base": "a + el",
+          "form": "Voy [al] parque."
+        },
+        {
+          "who": {
+            "ru": "откуда, чей",
+            "en": "from, of"
+          },
+          "base": "de + el",
+          "form": "La puerta [del] hotel."
+        },
+        {
+          "who": {
+            "ru": "где, на чём",
+            "en": "in, on, at, by"
+          },
+          "base": "en",
+          "form": "Vivo [en] España.",
+          "note": {
+            "ru": "И транспорт: en tren, на поезде.",
+            "en": "Transport too: en tren, by train."
+          }
+        },
+        {
+          "who": {
+            "ru": "с кем, с чем",
+            "en": "with"
+          },
+          "base": "con",
+          "form": "Café [con] leche."
+        },
+        {
+          "who": {
+            "ru": "без",
+            "en": "without"
+          },
+          "base": "sin",
+          "form": "Agua [sin] gas."
+        },
+        {
+          "who": {
+            "ru": "для",
+            "en": "for"
+          },
+          "base": "para",
+          "form": "Es [para] ti."
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Перед человеком, которого видишь, ждёшь или зовёшь, ставят a: veo a Ana. В русском здесь тоже особая форма: «вижу Ану».",
+        "en": "Before a person you see, wait for or call, add a: veo a Ana. English has nothing like it."
+      },
+      "example": {
+        "text": "Espero [a] mi hermana.",
+        "translation": {
+          "ru": "Я жду сестру.",
+          "en": "I am waiting for my sister."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Со мной» и «с тобой» это одно слово: conmigo, contigo.",
+        "en": "“With me” and “with you” are one word: conmigo, contigo."
+      },
+      "example": {
+        "text": "¿Vienes [conmigo]?",
+        "translation": {
+          "ru": "Пойдёшь со мной?",
+          "en": "Are you coming with me?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/prepositions/a-direction",
+    "https://elon.io/grammar/spanish-spain/prepositions/en-location",
+    "https://elon.io/grammar/spanish-spain/prepositions/de-possession",
+    "https://elon.io/grammar/spanish-spain/articles/contractions",
+    "https://elon.io/grammar/spanish-spain/prepositions/a-personal"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

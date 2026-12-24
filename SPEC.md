@@ -5,7 +5,7 @@ Status: draft 4.
 ## 1. Goal
 
 A language learning web app that a person can really study with. Polish is the first language,
-German is planned as the second. The app is built for many languages: a language is a folder of
+German is the second and Spanish the third. The app is built for many languages: a language is a folder of
 content, not a copy of the code.
 
 There are two ways through the same content, and one progress history:
@@ -125,7 +125,7 @@ letters and sounds instead of grammar. A level with a mock exam, like the Polish
 - No clock. A question may be skipped. Answers and reasons come at the end, and the reason compares
   with Russian or English where that helps to remember.
 - The result is counted by parts, because one strong part must not hide a weak one: the pass
-  mark is the one of the official exam (50% in Polish, 60% in German), 80% ("confident") is our own measure. Topics with mistakes follow, the
+  mark is the one of the official exam (50% in Polish, 60% in German and Spanish), 80% ("confident") is our own measure. Topics with mistakes follow, the
   ones with more mistakes first.
 - The result is a guide, not a certificate: the test does not check speaking and writing.
 - All tasks are our own. Tasks of official exams and textbooks are never copied.
@@ -198,7 +198,8 @@ reads the text; if there is none either, the text is open for reading.
   downloads it, so the running app needs no network. When the app moves to a cloud, the same files can go to
   its file storage, and only the place where they are read from changes.
 - Only voices with a free origin are used, and that includes the voice each was trained from. `gosia` and
-  `kerstin` start from Hi-Fi TTS (CC BY 4.0), `darkman` and `thorsten` (medium) from `rdh` (CC0). The voice
+  `kerstin` start from Hi-Fi TTS (CC BY 4.0), `darkman`, `thorsten` (medium) and `davefx` from `rdh` (CC0). The
+  Spanish woman is from the Sharvard Corpus (CC BY 3.0), and the page about Spanish names it. The voice
   `thorsten` (high) and the low ones start from data for research or non-commercial use, so they are not.
 - A synthetic voice is slower and cleaner than a real exam, and the page says so next to the link to
   official recordings. Recordings by real people come later.
@@ -408,6 +409,36 @@ parts of the topics that exist, the exam.
 
 Before publishing, LanguageTool checks the spelling and the grammar of all German texts, and the gender of every
 noun is compared with Wiktionary. LanguageTool misses some wrong endings, so it is not enough. No native speaker has read the texts yet.
+
+### Spanish, the first steps
+
+**Which Spanish.** The one of Spain, as in the programme of the Instituto Cervantes: with `vosotros`, `coche` and
+`ordenador`. Where Latin America differs in something important, a note says so.
+
+**What a beginner needs first.**
+
+1. **The end of the verb says who.** `Hablo` is a whole sentence, so `yo` is left out.
+2. **Two verbs for "to be":** `soy` for who and what, `estoy` for how and where. `Hay` is for what exists.
+3. **The article and the adjective follow the noun:** `la casa blanca`, `los coches blancos`.
+4. **Liking works the other way round:** `me gusta`, "it is pleasing to me". Pain works the same: `me duele`.
+5. **A question needs no extra word,** only `¿` and the voice.
+
+`content/es` has 34 topic parts: 3 at A0 and 31 at A1. There is a page about the language, four keys for Russian and
+four for English speakers, a page and a test for each of the two levels (17 and 37 questions, the pass mark is 60%, as
+in the DELE exam) and three stories at A1.
+
+| Level | Grammar | Themes |
+| --- | --- | --- |
+| A1 | gender, plural, adjectives, `mi` and `su`, `este` and `ese`, present tense, `ser` and `estar`, `hay`, verbs with odd forms and with a new vowel, `gustar`, `me levanto`, `voy a` and `tengo que`, questions, small words | about me, questions, family, looks, home, food, numbers, shopping, time, dates, town, my day and work, health, free time, weather, messages |
+
+The goals and the grammar follow the [curriculum of the Instituto Cervantes](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm).
+Verbs with a new vowel, `me levanto` and `voy a` are at A2 there. We teach them at A1, because nobody can talk about
+their day or their plans without them.
+
+**Next, in this order:** A2 with the two past tenses, then B1.
+
+LanguageTool has checked the spelling and the grammar, and the gender of every noun is compared with Wiktionary. No
+native speaker has read the texts yet.
 
 ### Checking the Polish without a native speaker
 
