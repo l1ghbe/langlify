@@ -128,7 +128,7 @@ tests.
 
 ## What is next
 
-- Next: level tests and stories for German, then Spanish and French, and signing in with Google.
+- Next: the topics that the German level pages still miss, then Spanish and French, and signing in with Google.
 
 The full plan is in [SPEC.md](SPEC.md).
 

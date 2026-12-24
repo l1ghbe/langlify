@@ -33,9 +33,16 @@ VOICES = {
     "pl": ("pl_PL-gosia-medium", "pl_PL-darkman-medium"),
     "de": ("de_DE-kerstin-medium", "de_DE-thorsten-medium"),
 }
-MEN = {"On", "Robert", "Kelner", "Marek", "Klient", "Gość", "Pan przy oknie", "Sprzedawca", "B", "D"}
-# "Byłem w domu": a man says it about himself.
-SAID_BY_A_MAN = re.compile(r"łem\b")
+# The names of men in the texts of each language. A new language needs its own line.
+MEN = {
+    "pl": {"On", "Robert", "Kelner", "Marek", "Klient", "Gość", "Pan przy oknie", "Sprzedawca", "B", "D"},
+    "de": {
+        "Alter Mann", "Busfahrer", "Caruso", "Gast", "Herr Krüger", "Herr Lang", "Jonas", "Kellner",
+        "Kollege", "Paul", "Peter", "Pizzabote", "Techniker", "B", "D",
+    },
+}
+# "Byłem w domu": a man says it about himself. German has no such forms.
+SAID_BY_A_MAN = {"pl": re.compile(r"łem\b")}
 # A learner needs a little more time than a native speaker.
 PACE = 1.12
 SILENCE = 0.12
@@ -84,7 +91,8 @@ def main():
         voices = [PiperVoice.load(folder / f"{name}.onnx") for name in names]
 
         def record(line):
-            is_man = line["speaker"] in MEN or bool(SAID_BY_A_MAN.search(line["text"]))
+            form = SAID_BY_A_MAN.get(language)
+            is_man = line["speaker"] in MEN[language] or bool(form and form.search(line["text"]))
             voice = voices[is_man]
             save(read_aloud(voice, line["text"]), voice.config.sample_rate, audio_dir / line["file"])
 

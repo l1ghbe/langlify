@@ -1,0 +1,278 @@
+{
+  "story": "de.story.lift",
+  "level": "B1",
+  "position": 6,
+  "title": {
+    "ru": "Застряли в лифте",
+    "en": "Stuck in the lift"
+  },
+  "about": {
+    "ru": "До собеседования пять минут, а лифт остановился.",
+    "en": "Your interview is in five minutes, and the lift has stopped."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "In fünf Minuten beginnt dein Vorstellungsgespräch. Du steigst in den Aufzug ein.",
+      "translation": {
+        "ru": "Через пять минут начнётся твоё собеседование. Ты заходишь в лифт.",
+        "en": "Your job interview starts in five minutes. You get into the lift."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Zwischen dem dritten und dem vierten Stock bleibt der Aufzug plötzlich stehen.",
+      "translation": {
+        "ru": "Между третьим и четвёртым этажом лифт вдруг останавливается.",
+        "en": "Between the third and the fourth floor the lift suddenly stops."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Neben dir steht eine Frau, die eine Topfpflanze in der Hand hält.",
+      "translation": {
+        "ru": "Рядом с тобой стоит женщина, которая держит в руках цветок в горшке.",
+        "en": "Next to you is a woman who is holding a potted plant."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau",
+      "text": "Nicht schon wieder! Dieser Aufzug wird jede Woche repariert.",
+      "translation": {
+        "ru": "Опять! Этот лифт чинят каждую неделю.",
+        "en": "Not again! This lift is repaired every week."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что лучше пойти пешком. Слово: gehen",
+        "en": "Say that you would rather walk. The word: gehen"
+      },
+      "before": "Ich würde jetzt lieber zu Fuß ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "gehen"
+      ],
+      "translation": {
+        "ru": "Сейчас лучше бы пешком.",
+        "en": "I would rather walk now."
+      },
+      "why": {
+        "ru": "würde – это «бы», а второй глагол стоит в конце, как в словаре.",
+        "en": "würde, and the verb in its basic form at the end."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau",
+      "text": "Wohin müssen Sie denn so dringend?",
+      "translation": {
+        "ru": "Куда же вам так срочно?",
+        "en": "Where do you need to be so urgently?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что волнуешься, хотя подготовка хорошая",
+        "en": "Say that you are nervous although you are well prepared"
+      },
+      "before": "Zu einem Gespräch. Ich bin nervös, ",
+      "after": " ich gut vorbereitet bin.",
+      "options": [
+        "trotzdem",
+        "deshalb",
+        "obwohl"
+      ],
+      "accepted": [
+        "obwohl"
+      ],
+      "translation": {
+        "ru": "На собеседование. Я волнуюсь, хотя подготовка была хорошая.",
+        "en": "To an interview. I am nervous although I am well prepared."
+      },
+      "why": {
+        "ru": "Глагол bin в конце, значит нужен obwohl. После trotzdem он был бы вторым.",
+        "en": "The verb bin is at the end, so it is obwohl. After trotzdem it would be second."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau",
+      "text": "Dann üben wir doch! Warum möchten Sie hier arbeiten?",
+      "translation": {
+        "ru": "Тогда давайте потренируемся! Почему вы хотите здесь работать?",
+        "en": "Then let us practise! Why would you like to work here?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: чтобы научиться новому",
+        "en": "Answer: in order to learn something new"
+      },
+      "before": "",
+      "after": " etwas Neues zu lernen.",
+      "options": [
+        "Um",
+        "Für",
+        "Damit"
+      ],
+      "accepted": [
+        "Um"
+      ],
+      "translation": {
+        "ru": "Чтобы научиться чему-то новому.",
+        "en": "To learn something new."
+      },
+      "why": {
+        "ru": "um … zu – «чтобы», когда речь об одном и том же человеке.",
+        "en": "um … zu is “in order to” when both parts are about the same person."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau",
+      "text": "Gut. Und was machen Sie, wenn etwas nicht funktioniert?",
+      "translation": {
+        "ru": "Хорошо. А что вы делаете, если что-то не работает?",
+        "en": "Good. And what do you do when something does not work?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: ищу человека, который может помочь",
+        "en": "Say: I look for somebody who can help"
+      },
+      "before": "Ich suche jemanden, ",
+      "after": " mir helfen kann.",
+      "options": [
+        "den",
+        "der",
+        "dem"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Ищу человека, который может мне помочь.",
+        "en": "I look for somebody who can help me."
+      },
+      "why": {
+        "ru": "«Который» сам помогает, поэтому Nominativ: der.",
+        "en": "This person does the helping, so it is Nominativ: der."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Du drückst auf den roten Knopf. Eine Stimme meldet sich.",
+      "translation": {
+        "ru": "Ты нажимаешь на красную кнопку. Отвечает голос.",
+        "en": "You press the red button. A voice answers."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Techniker",
+      "text": "Ja, hallo? Wie viele Personen sind im Aufzug?",
+      "translation": {
+        "ru": "Да, алло? Сколько человек в лифте?",
+        "en": "Yes, hello? How many people are in the lift?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: двое и растение. Скажи, что вы ждёте помощи",
+        "en": "Answer: two and a plant. Say that you are waiting for help"
+      },
+      "before": "Zwei und eine Pflanze. Wir warten ",
+      "after": " Hilfe.",
+      "options": [
+        "für",
+        "an",
+        "auf"
+      ],
+      "accepted": [
+        "auf"
+      ],
+      "translation": {
+        "ru": "Двое и растение. Мы ждём помощи.",
+        "en": "Two and a plant. We are waiting for help."
+      },
+      "why": {
+        "ru": "warten всегда с auf: «ждать на». Запоминай их вместе.",
+        "en": "warten always takes auf, where English says wait for. Learn them together."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Zehn Minuten später öffnet sich die Tür. Du läufst los.",
+      "translation": {
+        "ru": "Через десять минут двери открываются. Ты бежишь.",
+        "en": "Ten minutes later the door opens. You start running."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Im Büro wartest du allein. Dann kommt die Chefin herein, mit einer Topfpflanze.",
+      "translation": {
+        "ru": "В кабинете ты ждёшь в одиночестве. Потом входит начальница с цветком в горшке.",
+        "en": "You wait alone in the office. Then the boss comes in, with a potted plant."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau",
+      "text": "Wir kennen uns ja schon. Eigentlich habe ich nur noch eine Frage.",
+      "translation": {
+        "ru": "Мы ведь уже знакомы. Собственно, у меня остался только один вопрос.",
+        "en": "We have already met. In fact I have only one question left."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau",
+      "text": "Wann können Sie anfangen?",
+      "translation": {
+        "ru": "Когда вы можете начать?",
+        "en": "When can you start?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: завтра, если лифт починят. Слово: reparieren",
+        "en": "Say: tomorrow, if the lift is repaired. The word: reparieren"
+      },
+      "before": "Morgen, wenn der Aufzug bis dahin ",
+      "after": " wird.",
+      "options": [],
+      "accepted": [
+        "repariert"
+      ],
+      "translation": {
+        "ru": "Завтра, если лифт к тому времени починят.",
+        "en": "Tomorrow, if the lift is repaired by then."
+      },
+      "why": {
+        "ru": "Пассив: wird … repariert. После wenn оба глагола в конце, а у слов на -ieren нет ge-.",
+        "en": "The passive: wird … repariert. After wenn both verbs go to the end, and verbs in -ieren have no ge-."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

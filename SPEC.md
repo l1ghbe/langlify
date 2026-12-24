@@ -118,14 +118,14 @@ it, or "no topic yet". It also says what no exercise can give, and links to the 
 - The [descriptions of the Council of Europe](https://rm.coe.int/16809ea0d4), the same for every language.
 
 **The test** has parts: listening, reading, grammar, words, and what to say in a situation. A0 has
-letters and sounds instead of grammar. B1 has its mock exam, so there is no second test.
+letters and sounds instead of grammar. A level with a mock exam, like the Polish B1, has no second test.
 
 - It asks what the programme asks, also when the app does not teach it yet. A test that follows our
   topics would only measure our topics.
 - No clock. A question may be skipped. Answers and reasons come at the end, and the reason compares
   with Russian or English where that helps to remember.
-- The result is counted by parts, because one strong part must not hide a weak one: 50% is the
-  minimum of the state exam, 80% ("confident") is our own measure. Topics with mistakes follow, the
+- The result is counted by parts, because one strong part must not hide a weak one: the pass
+  mark is the one of the official exam (50% in Polish, 60% in German), 80% ("confident") is our own measure. Topics with mistakes follow, the
   ones with more mistakes first.
 - The result is a guide, not a certificate: the test does not check speaking and writing.
 - All tasks are our own. Tasks of official exams and textbooks are never copied.
@@ -393,8 +393,24 @@ article. The A1 themes and words follow the word list of the Goethe-Institut; th
 | A2 | the past with `sein`, `war` and `hatte`, `weil`, `dass`, `wenn`, comparison, `sich`, place and direction, endings of adjectives | travel, invitations, clothes, restaurant, forms and offices |
 | B1 | relative clauses, `würde`, passive, Genitiv, `zu` and `um ... zu`, `obwohl` and `trotzdem` | feelings, looking for a job, opinions, media, environment |
 
-This is not a full B1 course yet. **Next, in this order:** a page and a test for each level, stories, one word in
-every case, second parts of the topics that exist, more B1 themes, the exam.
+Every level has a page and a test: 17 questions at A0 and 37 at each of A1, A2 and B1. B1 has its own test because
+German has no mock exam yet. The pass mark is 60%, as in the Goethe-Zertifikat. The abilities and themes follow the
+[programme of the BAMF](https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Integrationskurse/Kurstraeger/KonzepteLeitfaeden/rahmencurriculum-integrationskurs.html)
+and the word lists of the Goethe-Institut. That programme has no grammar by level: for A1 we use the list of the Austrian
+ÖIF, for A2 and B1 the grammar is our own choice.
+
+There are six stories: three at A1, two at A2, one at B1.
+
+**What the level pages say is missing:**
+
+| Level | No topic yet |
+| --- | --- |
+| A1 | short messages and forms, telling somebody to do something, ordinal numbers and dates, free time, weather |
+| A2 | school and exams, looks and character, sport and music |
+| B1 | the past in stories (`ging`, `kam`), `nachdem`, renting and neighbours, school, insurance and money, traditions |
+
+This is not a full B1 course yet. **Next, in this order:** the missing topics above, one word in every case, second
+parts of the topics that exist, the exam.
 
 Before publishing, LanguageTool checks the spelling and the grammar of all German texts, and the gender of every
 noun is compared with Wiktionary. LanguageTool misses some wrong endings, so it is not enough. No native speaker has read the texts yet.

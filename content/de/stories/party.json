@@ -1,0 +1,248 @@
+{
+  "story": "de.story.party",
+  "level": "A2",
+  "position": 5,
+  "title": {
+    "ru": "Сюрприз",
+    "en": "The surprise"
+  },
+  "about": {
+    "ru": "Торт есть, гости есть. Нет только именинника.",
+    "en": "There is a cake, there are guests. Only the birthday boy is missing."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Dein Freund Paul wird heute dreißig. Du hast eine Überraschungsparty organisiert.",
+      "translation": {
+        "ru": "Твоему другу Паулю сегодня тридцать. Ты устраиваешь вечеринку-сюрприз.",
+        "en": "Your friend Paul turns thirty today. You have organised a surprise party."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Zehn Gäste warten im Dunkeln in deiner Wohnung.",
+      "translation": {
+        "ru": "Десять гостей ждут в темноте в твоей квартире.",
+        "en": "Ten guests are waiting in the dark in your flat."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Nina",
+      "text": "Wo bleibt er? Hast du ihn wirklich eingeladen?",
+      "translation": {
+        "ru": "Где же он? Он точно приглашён?",
+        "en": "Where is he? Did you really invite him?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь, что вчера был звонок. Слово: anrufen",
+        "en": "Answer: yes, I called him yesterday. The word: anrufen"
+      },
+      "before": "Ja, ich habe ihn gestern ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "angerufen"
+      ],
+      "translation": {
+        "ru": "Да, мы вчера созванивались.",
+        "en": "Yes, I called him yesterday."
+      },
+      "why": {
+        "ru": "ge- встаёт внутрь слова: an-ge-rufen.",
+        "en": "ge- goes inside the word: an-ge-rufen."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Jemand öffnet die Haustür. Alle sind still.",
+      "translation": {
+        "ru": "Кто-то открывает входную дверь. Все молчат.",
+        "en": "Somebody opens the front door. Everybody is quiet."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Alle",
+      "text": "Überraschung!",
+      "translation": {
+        "ru": "Сюрприз!",
+        "en": "Surprise!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Vor der Tür steht ein Mann mit einer großen Pizza. Er ist nicht Paul.",
+      "translation": {
+        "ru": "За дверью стоит мужчина с большой пиццей. Это не Пауль.",
+        "en": "A man with a big pizza is standing at the door. He is not Paul."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pizzabote",
+      "text": "Oh, danke! Woher wissen Sie, dass ich heute Geburtstag habe?",
+      "translation": {
+        "ru": "Ой, спасибо! Откуда вы знаете, что у меня сегодня день рождения?",
+        "en": "Oh, thank you! How do you know that it is my birthday today?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздравь его",
+        "en": "Congratulate him"
+      },
+      "before": "Alles ",
+      "after": " zum Geburtstag!",
+      "options": [
+        "Guten",
+        "Gut",
+        "Gute"
+      ],
+      "accepted": [
+        "Gute"
+      ],
+      "translation": {
+        "ru": "С днём рождения!",
+        "en": "Happy birthday!"
+      },
+      "why": {
+        "ru": "Alles Gute – «всего хорошего». После alles слово получает -e и большую букву.",
+        "en": "Alles Gute is “all the best”. After alles the word gets -e and a capital letter."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Пригласи его войти",
+        "en": "Invite him in"
+      },
+      "before": "Kommen Sie ",
+      "after": "! Wir haben Kuchen.",
+      "options": [
+        "herein",
+        "heraus",
+        "zurück"
+      ],
+      "accepted": [
+        "herein"
+      ],
+      "translation": {
+        "ru": "Входите! У нас есть торт.",
+        "en": "Come in! We have cake."
+      },
+      "why": {
+        "ru": "herein – внутрь, сюда. Heraus – наружу.",
+        "en": "herein is “in here”. Heraus is “out”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Dein Telefon klingelt. Es ist Paul.",
+      "translation": {
+        "ru": "Звонит твой телефон. Это Пауль.",
+        "en": "Your phone rings. It is Paul."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Paul",
+      "text": "Hallo! Ich stehe vor deinem Büro. Wo bist du?",
+      "translation": {
+        "ru": "Привет! Я стою у твоего офиса. Ты где?",
+        "en": "Hi! I am in front of your office. Where are you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Объясни, что все у тебя дома",
+        "en": "Explain that everybody is at your place"
+      },
+      "before": "Wir sind alle ",
+      "after": " mir zu Hause!",
+      "options": [
+        "zu",
+        "bei",
+        "mit"
+      ],
+      "accepted": [
+        "bei"
+      ],
+      "translation": {
+        "ru": "Мы все у меня дома!",
+        "en": "We are all at my place!"
+      },
+      "why": {
+        "ru": "«У кого-то» – bei: bei mir, beim Arzt. А zu – «к кому».",
+        "en": "bei is “at somebody's place”: bei mir, beim Arzt. Zu is “to”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Paul",
+      "text": "Alle? Warum alle?",
+      "translation": {
+        "ru": "Все? Почему все?",
+        "en": "All? Why all?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, чтобы он пришёл, потому что пицца остывает",
+        "en": "Tell him to come because the pizza is getting cold"
+      },
+      "before": "Komm schnell, weil die Pizza kalt ",
+      "after": "!",
+      "options": [
+        "werden",
+        "wirst",
+        "wird"
+      ],
+      "accepted": [
+        "wird"
+      ],
+      "translation": {
+        "ru": "Приходи скорее, потому что пицца остывает!",
+        "en": "Come quickly, because the pizza is getting cold!"
+      },
+      "why": {
+        "ru": "werden – становиться: es wird kalt. После weil глагол в конце.",
+        "en": "werden is to become: es wird kalt. After weil the verb is last."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Zwanzig Minuten später kommt Paul. Es gibt keine Pizza mehr, aber zwei Geburtstagskinder.",
+      "translation": {
+        "ru": "Через двадцать минут приходит Пауль. Пиццы больше нет, зато именинников двое.",
+        "en": "Twenty minutes later Paul arrives. There is no pizza left, but there are two birthday boys."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Paul",
+      "text": "Das war die beste Party meines Lebens!",
+      "translation": {
+        "ru": "Это была лучшая вечеринка в моей жизни!",
+        "en": "That was the best party of my life!"
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

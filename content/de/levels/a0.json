@@ -1,0 +1,522 @@
+{
+  "language": "de",
+  "level": "A0",
+  "about": {
+    "ru": "Первый шаг: прочитать слово вслух, поздороваться и понять надпись на двери. В программах немецкого такой ступени нет, они начинаются с A1. В европейской шкале похожая ступень называется Pre-A1.",
+    "en": "The first step: read a word aloud, say hello and understand a sign on a door. German programmes start at A1, so this step is not in them. The European scale has a similar one, called Pre-A1."
+  },
+  "beyond": {
+    "ru": "Немецкий читается почти так, как пишется. Читай вслух всё подряд: вывески, упаковки, меню. Понимать каждое слово пока не нужно.",
+    "en": "German is read almost as it is written. Read everything aloud: signs, packets, menus. You do not have to understand every word yet."
+  },
+  "pass_percent": 60,
+  "groups": [
+    {
+      "title": {
+        "ru": "Читать",
+        "en": "Reading"
+      },
+      "items": [
+        {
+          "text": {
+            "ru": "прочитать незнакомое слово вслух",
+            "en": "read a new word aloud"
+          },
+          "example": "Straße, zwei, Wein",
+          "topics": [
+            "de.sounds.marks",
+            "de.sounds.pairs"
+          ]
+        },
+        {
+          "text": {
+            "ru": "понять короткую надпись",
+            "en": "understand a short sign"
+          },
+          "example": "Eingang. Geschlossen.",
+          "topics": [
+            "de.words.town",
+            "de.words.shopping"
+          ]
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Говорить",
+        "en": "Speaking"
+      },
+      "items": [
+        {
+          "text": {
+            "ru": "поздороваться, попрощаться, поблагодарить, извиниться",
+            "en": "say hello and goodbye, thank, apologise"
+          },
+          "example": "Guten Tag! Danke!",
+          "topics": [
+            "de.words.start"
+          ]
+        },
+        {
+          "text": {
+            "ru": "назвать своё имя и спросить имя",
+            "en": "say your name and ask for a name"
+          },
+          "example": "Ich heiße Anna. Und Sie?",
+          "topics": [
+            "de.words.start",
+            "de.words.about"
+          ]
+        },
+        {
+          "text": {
+            "ru": "попросить повторить",
+            "en": "ask to say it again"
+          },
+          "example": "Noch einmal, bitte.",
+          "topics": [
+            "de.words.ask"
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "title": {
+        "ru": "Совет Европы: описание уровней языка (на английском)",
+        "en": "Council of Europe: what the language levels mean"
+      },
+      "url": "https://rm.coe.int/16809ea0d4"
+    },
+    {
+      "title": {
+        "ru": "BAMF: программа курсов немецкого до B1 (на немецком)",
+        "en": "BAMF: the programme of German courses up to B1 (in German)"
+      },
+      "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Integrationskurse/Kurstraeger/KonzepteLeitfaeden/rahmencurriculum-integrationskurs.html"
+    }
+  ],
+  "areas": [
+    {
+      "code": "listening",
+      "title": {
+        "ru": "Слушаем",
+        "en": "Listening"
+      },
+      "is_heard": true,
+      "tasks": [
+        {
+          "id": "meet",
+          "title": {
+            "ru": "Знакомство",
+            "en": "Meeting"
+          },
+          "lines": [
+            {
+              "speaker": "Anna",
+              "text": "Guten Tag! Ich heiße Anna. Und Sie?"
+            },
+            {
+              "speaker": "Peter",
+              "text": "Guten Tag! Ich heiße Peter."
+            },
+            {
+              "speaker": "Anna",
+              "text": "Möchten Sie einen Kaffee?"
+            },
+            {
+              "speaker": "Peter",
+              "text": "Ja, bitte!"
+            },
+            {
+              "speaker": "Anna",
+              "text": "Bitte schön."
+            },
+            {
+              "speaker": "Peter",
+              "text": "Danke! Auf Wiedersehen!"
+            }
+          ],
+          "questions": [
+            {
+              "id": "1",
+              "text": "Er heißt …",
+              "options": [
+                "Paul",
+                "Martin",
+                "Peter"
+              ],
+              "answer": "Peter",
+              "why": {
+                "ru": "Ich heiße … – «меня зовут…». Ещё так говорят: Mein Name ist …",
+                "en": "Ich heiße … is “my name is …”. You can also say: Mein Name ist …"
+              },
+              "topic": "de.words.start"
+            },
+            {
+              "id": "2",
+              "text": "Er möchte …",
+              "options": [
+                "Kaffee",
+                "Tee",
+                "Wasser"
+              ],
+              "answer": "Kaffee",
+              "why": {
+                "ru": "Kaffee легко узнать. Чай по-немецки Tee, вода – Wasser.",
+                "en": "Kaffee is easy to recognise. Tee is tea and Wasser is water."
+              },
+              "topic": "de.words.food"
+            },
+            {
+              "id": "3",
+              "text": "Am Ende sagt Peter:",
+              "options": [
+                "Guten Morgen!",
+                "Entschuldigung!",
+                "Auf Wiedersehen!"
+              ],
+              "answer": "Auf Wiedersehen!",
+              "why": {
+                "ru": "Auf Wiedersehen – «до свидания»: wieder – снова, sehen – видеть.",
+                "en": "Auf Wiedersehen is “until we see each other again”: wieder is again, sehen is to see."
+              },
+              "topic": "de.words.start"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "sounds",
+      "title": {
+        "ru": "Буквы и звуки",
+        "en": "Letters and sounds"
+      },
+      "is_heard": false,
+      "tasks": [
+        {
+          "id": "letters",
+          "title": {
+            "ru": "Как это читается",
+            "en": "How it sounds"
+          },
+          "lines": [],
+          "questions": [
+            {
+              "id": "1",
+              "text": "",
+              "prompt": {
+                "ru": "Какое слово начинается со звука «ц»?",
+                "en": "Which word starts with the sound “ts”?"
+              },
+              "options": [
+                "sieben",
+                "sechs",
+                "zwei"
+              ],
+              "answer": "zwei",
+              "why": {
+                "ru": "z – это всегда «ц»: zwei, zehn. А s перед гласной звучит как «з»: sieben.",
+                "en": "z is always “ts”: zwei, zehn. And s before a vowel is like the English z: sieben."
+              },
+              "topic": "de.sounds.pairs"
+            },
+            {
+              "id": "2",
+              "text": "",
+              "prompt": {
+                "ru": "Какое слово начинается со звука «ф»?",
+                "en": "Which word starts with the sound “f”?"
+              },
+              "options": [
+                "Vater",
+                "Wasser",
+                "Wein"
+              ],
+              "answer": "Vater",
+              "why": {
+                "ru": "v в немецких словах звучит как «ф»: Vater. А w – это «в»: Wasser.",
+                "en": "v in German words is “f”: Vater sounds close to father. And w is the English v: Wasser."
+              },
+              "topic": "de.sounds.pairs"
+            },
+            {
+              "id": "3",
+              "text": "",
+              "prompt": {
+                "ru": "Где слышно «ай»?",
+                "en": "Where do you hear the sound of “my”?"
+              },
+              "options": [
+                "vier",
+                "neu",
+                "mein"
+              ],
+              "answer": "mein",
+              "why": {
+                "ru": "ei читается «ай»: mein. ie – долгое «и»: vier. eu – «ой»: neu.",
+                "en": "ei sounds like “my”: mein. ie is a long “ee”: vier. eu is “oy”: neu."
+              },
+              "topic": "de.sounds.pairs"
+            },
+            {
+              "id": "4",
+              "text": "",
+              "prompt": {
+                "ru": "Какая буква стоит вместо двойного s в слове Straße?",
+                "en": "Which letter stands for a double s in Straße?"
+              },
+              "options": [
+                "ß",
+                "ö",
+                "ä"
+              ],
+              "answer": "ß",
+              "why": {
+                "ru": "ß – это просто «с». Буква похожа на B, но звука «б» в ней нет.",
+                "en": "ß is simply “ss”. It looks like a B but never sounds like one."
+              },
+              "topic": "de.sounds.marks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "reading",
+      "title": {
+        "ru": "Вывески",
+        "en": "Signs"
+      },
+      "is_heard": false,
+      "tasks": [
+        {
+          "id": "doors",
+          "title": {
+            "ru": "Что написано",
+            "en": "What it says"
+          },
+          "lines": [],
+          "questions": [
+            {
+              "id": "1",
+              "text": "",
+              "prompt": {
+                "ru": "Тебе нужно войти. Какую надпись ищешь?",
+                "en": "You want to go in. Which sign do you look for?"
+              },
+              "options": [
+                "Ausgang",
+                "Kasse",
+                "Eingang"
+              ],
+              "answer": "Eingang",
+              "why": {
+                "ru": "ein- ведёт внутрь, aus- наружу. Gang – проход, от gehen.",
+                "en": "ein- leads in, aus- leads out. Compare the English “in” and “out”."
+              },
+              "topic": "de.words.town"
+            },
+            {
+              "id": "2",
+              "text": "",
+              "prompt": {
+                "ru": "Магазин сейчас не работает. Что на двери?",
+                "en": "The shop is shut. What does the door say?"
+              },
+              "options": [
+                "Geschlossen",
+                "Offen",
+                "Angebot"
+              ],
+              "answer": "Geschlossen",
+              "why": {
+                "ru": "Geschlossen – «закрыто», от schließen. Das Schloss – замок. Offen похоже на английское open.",
+                "en": "Geschlossen is “closed”, offen is “open”. Offen and open are relatives."
+              },
+              "topic": "de.words.shopping"
+            },
+            {
+              "id": "3",
+              "text": "",
+              "prompt": {
+                "ru": "Нужны таблетки от головы. Куда идёшь?",
+                "en": "You need something for a headache. Where do you go?"
+              },
+              "options": [
+                "Bahnhof",
+                "Haltestelle",
+                "Apotheke"
+              ],
+              "answer": "Apotheke",
+              "why": {
+                "ru": "Die Apotheke – аптека. Der Bahnhof – вокзал.",
+                "en": "Die Apotheke is a pharmacy, an old word is “apothecary”. Der Bahnhof is a railway station."
+              },
+              "topic": "de.words.town"
+            },
+            {
+              "id": "4",
+              "text": "",
+              "prompt": {
+                "ru": "Ты едешь на автобусе. Где его ждать?",
+                "en": "You are taking a bus. Where do you wait?"
+              },
+              "options": [
+                "Haltestelle",
+                "Eingang",
+                "Kasse"
+              ],
+              "answer": "Haltestelle",
+              "why": {
+                "ru": "Halten – останавливаться, Stelle – место. Halt! значит «стой!».",
+                "en": "halten is to stop, like “halt”, and Stelle is a place."
+              },
+              "topic": "de.words.town"
+            },
+            {
+              "id": "5",
+              "text": "",
+              "prompt": {
+                "ru": "Ты с покупками. Где платить?",
+                "en": "You have your shopping. Where do you pay?"
+              },
+              "options": [
+                "Ausgang",
+                "Kasse",
+                "Apotheke"
+              ],
+              "answer": "Kasse",
+              "why": {
+                "ru": "Die Kasse – касса.",
+                "en": "Die Kasse is where you pay, a relative of “cash”."
+              },
+              "topic": "de.words.shopping"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "situations",
+      "title": {
+        "ru": "Что сказать",
+        "en": "What to say"
+      },
+      "is_heard": false,
+      "tasks": [
+        {
+          "id": "say",
+          "title": {
+            "ru": "Выбери фразу",
+            "en": "Choose the phrase"
+          },
+          "lines": [],
+          "questions": [
+            {
+              "id": "1",
+              "text": "",
+              "prompt": {
+                "ru": "Днём заходишь в маленький магазин.",
+                "en": "You walk into a small shop in the afternoon."
+              },
+              "options": [
+                "Auf Wiedersehen!",
+                "Guten Morgen!",
+                "Guten Tag!"
+              ],
+              "answer": "Guten Tag!",
+              "why": {
+                "ru": "Guten Tag подходит весь день. Guten Morgen говорят утром.",
+                "en": "Guten Tag works all day. Guten Morgen is only for the morning."
+              },
+              "topic": "de.words.start"
+            },
+            {
+              "id": "2",
+              "text": "",
+              "prompt": {
+                "ru": "Ты случайно задеваешь человека в автобусе.",
+                "en": "You bump into someone on the bus."
+              },
+              "options": [
+                "Entschuldigung!",
+                "Bitte!",
+                "Danke!"
+              ],
+              "answer": "Entschuldigung!",
+              "why": {
+                "ru": "Entschuldigung – «извините». Schuld – вина, а слово целиком «снимает вину».",
+                "en": "Entschuldigung is “sorry”, and also “excuse me”. Schuld is guilt, and the word takes it away."
+              },
+              "topic": "de.words.start"
+            },
+            {
+              "id": "3",
+              "text": "Wie heißen Sie?",
+              "prompt": {
+                "ru": "Тебя спросили, как тебя зовут.",
+                "en": "Somebody asks your name."
+              },
+              "options": [
+                "Ja, bitte.",
+                "Auf Wiedersehen!",
+                "Ich heiße Anna."
+              ],
+              "answer": "Ich heiße Anna.",
+              "why": {
+                "ru": "Ответ повторяет слово вопроса: heißen, ich heiße.",
+                "en": "The answer repeats the word of the question: heißen, ich heiße."
+              },
+              "topic": "de.words.start"
+            },
+            {
+              "id": "4",
+              "text": "",
+              "prompt": {
+                "ru": "Тебе говорят «спасибо». Что ответить?",
+                "en": "Somebody thanks you. What do you answer?"
+              },
+              "options": [
+                "Bitte!",
+                "Danke!",
+                "Hallo!"
+              ],
+              "answer": "Bitte!",
+              "why": {
+                "ru": "Bitte – и «пожалуйста» в просьбе, и ответ на «спасибо». Как в русском.",
+                "en": "Bitte is both “please” and “you are welcome”."
+              },
+              "topic": "de.words.start"
+            },
+            {
+              "id": "5",
+              "text": "",
+              "prompt": {
+                "ru": "Знакомый уходит, вы на «ты».",
+                "en": "A friend is leaving."
+              },
+              "options": [
+                "Hallo!",
+                "Tschüs!",
+                "Guten Tag!"
+              ],
+              "answer": "Tschüs!",
+              "why": {
+                "ru": "Tschüs – «пока». С незнакомыми чаще Auf Wiedersehen.",
+                "en": "Tschüs is “bye”. With strangers Auf Wiedersehen is more common."
+              },
+              "topic": "de.words.start"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

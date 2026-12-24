@@ -1,0 +1,253 @@
+{
+  "story": "de.story.suitcase",
+  "level": "A2",
+  "position": 4,
+  "title": {
+    "ru": "Чужой чемодан",
+    "en": "Somebody else's suitcase"
+  },
+  "about": {
+    "ru": "Ты открываешь чемодан, а внутри сорок резиновых уток.",
+    "en": "You open your suitcase and find forty rubber ducks."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Du bist gerade in Hamburg angekommen. Im Hotel öffnest du deinen Koffer.",
+      "translation": {
+        "ru": "Ты только что в Гамбурге. В отеле ты открываешь чемодан.",
+        "en": "You have just arrived in Hamburg. In the hotel you open your suitcase."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Aber das ist nicht dein Koffer. Er ist voll mit gelben Enten!",
+      "translation": {
+        "ru": "Но это не твой чемодан. Он полон жёлтых уток!",
+        "en": "But it is not your suitcase. It is full of yellow ducks!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Im Koffer liegt eine Karte mit einer Telefonnummer. Du rufst an.",
+      "translation": {
+        "ru": "В чемодане лежит карточка с номером телефона. Ты звонишь.",
+        "en": "There is a card with a phone number in it. You call."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau Berg",
+      "text": "Berg, guten Tag!",
+      "translation": {
+        "ru": "Берг, добрый день!",
+        "en": "Berg, hello!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Объясни: я думаю, что у меня ваш чемодан",
+        "en": "Explain: I think that I have your suitcase"
+      },
+      "before": "Guten Tag! Ich glaube, ",
+      "after": " ich Ihren Koffer habe.",
+      "options": [
+        "das",
+        "weil",
+        "dass"
+      ],
+      "accepted": [
+        "dass"
+      ],
+      "translation": {
+        "ru": "Здравствуйте! Я думаю, что у меня ваш чемодан.",
+        "en": "Hello! I think that I have your suitcase."
+      },
+      "why": {
+        "ru": "«Думаю, что» – dass с двумя s, и глагол уходит в конец: habe.",
+        "en": "“I think that” is dass with two s, and the verb goes to the end: habe."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau Berg",
+      "text": "Zum Glück! Sind die Enten noch da?",
+      "translation": {
+        "ru": "Какое счастье! Утки ещё там?",
+        "en": "Thank goodness! Are the ducks still there?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, зачем ей столько уток",
+        "en": "Ask why she needs so many ducks"
+      },
+      "before": "Ja, alle vierzig. ",
+      "after": " brauchen Sie so viele Enten?",
+      "options": [
+        "Warum",
+        "Wann",
+        "Woher"
+      ],
+      "accepted": [
+        "Warum"
+      ],
+      "translation": {
+        "ru": "Да, все сорок. Зачем вам столько уток?",
+        "en": "Yes, all forty. Why do you need so many ducks?"
+      },
+      "why": {
+        "ru": "Warum – почему, зачем. Woher – откуда.",
+        "en": "Warum is why. Woher is where from."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau Berg",
+      "text": "Ich bin Künstlerin. Morgen schwimmen sie auf der Elbe.",
+      "translation": {
+        "ru": "Я художница. Завтра они поплывут по Эльбе.",
+        "en": "I am an artist. Tomorrow they will swim on the Elbe."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau Berg",
+      "text": "Und ich habe Ihren Koffer. Der Pullover ist übrigens schön!",
+      "translation": {
+        "ru": "А у меня ваш чемодан. Свитер, кстати, красивый!",
+        "en": "And I have your suitcase. The pullover is lovely, by the way!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Предложи встретиться на вокзале",
+        "en": "Suggest meeting at the station"
+      },
+      "before": "Können wir ",
+      "after": " am Bahnhof treffen?",
+      "options": [
+        "sich",
+        "uns",
+        "euch"
+      ],
+      "accepted": [
+        "uns"
+      ],
+      "translation": {
+        "ru": "Можем встретиться на вокзале?",
+        "en": "Can we meet at the station?"
+      },
+      "why": {
+        "ru": "sich treffen: wir treffen uns, как «мы встретимся» с -ся.",
+        "en": "sich treffen: wir treffen uns, word for word “we meet ourselves”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau Berg",
+      "text": "Ja, um sechs vor dem Eingang. Ich trage einen roten Hut.",
+      "translation": {
+        "ru": "Да, в шесть перед входом. На мне красная шляпа.",
+        "en": "Yes, at six in front of the entrance. I am wearing a red hat."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Um sechs stehen fünf Frauen mit roten Hüten vor dem Bahnhof.",
+      "translation": {
+        "ru": "В шесть перед вокзалом стоят пять женщин в красных шляпах.",
+        "en": "At six there are five women in red hats in front of the station."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Один чемодан тебе не подходит: твой меньше. Слово: klein",
+        "en": "One suitcase is not yours: yours is smaller. The word: klein"
+      },
+      "before": "Mein Koffer ist ",
+      "after": " als dieser hier.",
+      "options": [],
+      "accepted": [
+        "kleiner"
+      ],
+      "translation": {
+        "ru": "Мой чемодан меньше, чем этот.",
+        "en": "My suitcase is smaller than this one."
+      },
+      "why": {
+        "ru": "klein, kleiner als: сравнение почти как в английском.",
+        "en": "klein, kleiner als works like small, smaller than."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Du nimmst eine Ente aus dem Koffer und hältst sie hoch.",
+      "translation": {
+        "ru": "Ты достаёшь из чемодана утку и поднимаешь её.",
+        "en": "You take a duck out of the suitcase and hold it up."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau Berg",
+      "text": "Hier! Hier bin ich! Sie haben mich gerettet!",
+      "translation": {
+        "ru": "Я здесь! Вы меня спасли!",
+        "en": "Here! Here I am! You have saved me!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что это было легко. Слово: sein",
+        "en": "Say that it was easy. The word: sein"
+      },
+      "before": "Kein Problem, das ",
+      "after": " einfach.",
+      "options": [],
+      "accepted": [
+        "war"
+      ],
+      "translation": {
+        "ru": "Не проблема, это было легко.",
+        "en": "No problem, that was easy."
+      },
+      "why": {
+        "ru": "war – прошедшее от sein, как was.",
+        "en": "war is the past of sein. It is a relative of was."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau Berg",
+      "text": "Dann behalten Sie bitte diese Ente. Sie heißt Hamburg.",
+      "translation": {
+        "ru": "Тогда оставьте себе эту утку. Её зовут Гамбург.",
+        "en": "Then please keep this duck. Her name is Hamburg."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Am nächsten Tag schwimmen neununddreißig Enten auf der Elbe.",
+      "translation": {
+        "ru": "На следующий день по Эльбе плывут тридцать девять уток.",
+        "en": "The next day thirty-nine ducks swim on the Elbe."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
