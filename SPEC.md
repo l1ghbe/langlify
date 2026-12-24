@@ -397,7 +397,7 @@ and not with a full table of cases:
 the family, order and buy, make plans and get there. Each stage mixes words with the one rule that they need.
 Every word and phrase can be heard, and every word topic ends with short talks.
 
-`content/de` has 61 topic parts: 3 at A0, 26 at A1, 15 at A2 and 17 at B1. Nouns are always shown with their
+`content/de` has 64 topic parts: 3 at A0, 27 at A1, 16 at A2 and 18 at B1. Nouns are always shown with their
 article. The A1 themes and words follow the word list of the Goethe-Institut; the sentences are our own.
 
 | Level | Grammar | Themes |
@@ -407,17 +407,17 @@ article. The A1 themes and words follow the word list of the Goethe-Institut; th
 | B1 | relative clauses, `würde`, passive, Genitiv, `zu` and `um ... zu`, `obwohl` and `trotzdem`, the past in stories (`ging`, `kam`), `nachdem`, `bevor` and `als` | feelings, looking for a job, opinions, media, environment, renting and neighbours, education, insurance and money, traditions and society |
 
 Every level has a page and a test: 17 questions at A0 and 37 at each of A1, A2 and B1. B1 has its own test because
-German has no mock exam yet. The pass mark is 60%, as in the Goethe-Zertifikat. The abilities and themes follow the
+German has no mock exam: only Polish prepares for a state exam. The pass mark is 60%, as in the Goethe-Zertifikat. The abilities and themes follow the
 [programme of the BAMF](https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Integrationskurse/Kurstraeger/KonzepteLeitfaeden/rahmencurriculum-integrationskurs.html)
 and the word lists of the Goethe-Institut. That programme has no grammar by level: for A1 we use the list of the Austrian
 ÖIF, for A2 and B1 the grammar is our own choice.
 
-There are six stories: three at A1, two at A2, one at B1.
+There are 13 stories: one at A0, three at A1, five at A2 and four at B1. Every level has writing and speaking tasks
+(24 in all), and A1, A2 and B1 end with a topic that mixes everything before it.
 
 Every ability on the four level pages now leads to a topic.
 
-This is not a full B1 course yet. **Next, in this order:** one word in every case, second
-parts of the topics that exist, the exam.
+**Next, in this order:** a native speaker reads the texts, one word in every case, second parts of the topics that exist.
 
 Before publishing, LanguageTool checks the spelling and the grammar of all German texts, and the gender of every
 noun is compared with Wiktionary. LanguageTool misses some wrong endings, so it is not enough. No native speaker has read the texts yet.
@@ -869,6 +869,6 @@ Two steps, each with its own pull requests:
     every level listens, reads, writes and speaks, old phrases come back, and a native speaker has read the
     texts. Done: repetition and the way through a level, stories at every level, writing and speaking at
     every level, mixed topics, a full-length mock exam. Left for people: a native speaker. German follows by
-    the same list.
+    the same list. Done, except the native speaker; it has level tests and no mock exam.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.
