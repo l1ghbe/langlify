@@ -1,0 +1,248 @@
+{
+  "story": "de.story.bakery",
+  "level": "A1",
+  "position": 1,
+  "title": {
+    "ru": "В пекарне",
+    "en": "At the bakery"
+  },
+  "about": {
+    "ru": "Осталась одна булочка. Кто её съест?",
+    "en": "There is one roll left. Who will eat it?"
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Es ist sieben Uhr. Du gehst in eine kleine Bäckerei.",
+      "translation": {
+        "ru": "Семь часов. Ты идёшь в маленькую пекарню.",
+        "en": "It is seven o'clock. You go into a small bakery."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Verkäuferin",
+      "text": "Guten Morgen! Was möchten Sie?",
+      "translation": {
+        "ru": "Доброе утро! Что вы хотите?",
+        "en": "Good morning! What would you like?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси кофе",
+        "en": "Ask for a coffee"
+      },
+      "before": "Ich möchte ",
+      "after": " Kaffee, bitte.",
+      "options": [
+        "ein",
+        "eine",
+        "einen"
+      ],
+      "accepted": [
+        "einen"
+      ],
+      "translation": {
+        "ru": "Можно мне кофе, пожалуйста.",
+        "en": "I would like a coffee, please."
+      },
+      "why": {
+        "ru": "Что хочу? Это Akkusativ, а Kaffee мужского рода: ein → einen.",
+        "en": "You want a thing, so it is Akkusativ, and Kaffee is masculine: ein → einen."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Verkäuferin",
+      "text": "Gern. Möchten Sie auch etwas essen?",
+      "translation": {
+        "ru": "С удовольствием. Хотите что-нибудь съесть?",
+        "en": "Certainly. Would you like something to eat too?"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Du siehst nur noch ein Brötchen mit Käse.",
+      "translation": {
+        "ru": "Ты видишь только одну булочку с сыром.",
+        "en": "You see only one roll with cheese."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: да, эту булочку. Das Brötchen",
+        "en": "Say: yes, this roll. Das Brötchen"
+      },
+      "before": "Ja, ",
+      "after": " Brötchen, bitte.",
+      "options": [
+        "das",
+        "der",
+        "die"
+      ],
+      "accepted": [
+        "das"
+      ],
+      "translation": {
+        "ru": "Да, эту булочку, пожалуйста.",
+        "en": "Yes, the roll, please."
+      },
+      "why": {
+        "ru": "Всё на -chen среднего рода: das Brötchen, das Mädchen.",
+        "en": "Every word in -chen is neuter: das Brötchen, das Mädchen."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Verkäuferin",
+      "text": "Das sind vier Euro zwanzig.",
+      "translation": {
+        "ru": "С вас четыре евро двадцать.",
+        "en": "That is four euros twenty."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, можно ли картой. Слово: können",
+        "en": "Ask if you can pay by card. The word: können"
+      },
+      "before": "",
+      "after": " ich mit Karte bezahlen?",
+      "options": [],
+      "accepted": [
+        "Kann"
+      ],
+      "translation": {
+        "ru": "Можно мне заплатить картой?",
+        "en": "Can I pay by card?"
+      },
+      "why": {
+        "ru": "können меняется: ich kann, du kannst. В вопросе глагол стоит первым.",
+        "en": "können changes: ich kann, du kannst. In a question the verb is first."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Verkäuferin",
+      "text": "Ja, natürlich.",
+      "translation": {
+        "ru": "Да, конечно.",
+        "en": "Yes, of course."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Du stellst den Kaffee auf den Tisch. Unter dem Tisch sitzt ein Hund.",
+      "translation": {
+        "ru": "Ты ставишь кофе на стол. Под столом сидит собака.",
+        "en": "You put the coffee on the table. A dog is sitting under the table."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Der Hund ist schnell. Das Brötchen ist weg!",
+      "translation": {
+        "ru": "Собака быстрая. Булочки нет!",
+        "en": "The dog is quick. The roll is gone!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Alter Mann",
+      "text": "Oh nein! Bruno! Entschuldigung!",
+      "translation": {
+        "ru": "О нет! Бруно! Извините!",
+        "en": "Oh no! Bruno! I am so sorry!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, его ли это собака",
+        "en": "Ask if it is his dog"
+      },
+      "before": "Ist das ",
+      "after": " Hund?",
+      "options": [
+        "Ihre",
+        "Ihr",
+        "Sie"
+      ],
+      "accepted": [
+        "Ihr"
+      ],
+      "translation": {
+        "ru": "Это ваша собака?",
+        "en": "Is that your dog?"
+      },
+      "why": {
+        "ru": "«Ваш» – Ihr с большой буквы. Der Hund мужского рода, поэтому без -e.",
+        "en": "The polite “your” is Ihr with a capital letter. Der Hund is masculine, so there is no -e."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Alter Mann",
+      "text": "Ja, und er hat immer Hunger. Kommen Sie, ich habe Kuchen zu Hause!",
+      "translation": {
+        "ru": "Да, и он всегда голодный. Пойдёмте, у меня дома есть пирог!",
+        "en": "Yes, and he is always hungry. Come, I have cake at home!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Verkäuferin",
+      "text": "Nein, nein. Hier ist ein neues Brötchen. Bruno kommt jeden Tag.",
+      "translation": {
+        "ru": "Нет-нет. Вот новая булочка. Бруно приходит каждый день.",
+        "en": "No, no. Here is a new roll. Bruno comes every day."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поблагодари",
+        "en": "Say thank you"
+      },
+      "before": "Vielen ",
+      "after": "!",
+      "options": [
+        "danke",
+        "Bitte",
+        "Dank"
+      ],
+      "accepted": [
+        "Dank"
+      ],
+      "translation": {
+        "ru": "Большое спасибо!",
+        "en": "Thank you very much!"
+      },
+      "why": {
+        "ru": "Vielen Dank – «большое спасибо». Здесь Dank – существительное, с большой буквы.",
+        "en": "Vielen Dank is “many thanks”. Here Dank is a noun, with a capital letter."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Du trinkst den Kaffee und isst schnell. Bruno wartet schon.",
+      "translation": {
+        "ru": "Ты пьёшь кофе и быстро ешь. Бруно уже ждёт.",
+        "en": "You drink the coffee and eat quickly. Bruno is already waiting."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

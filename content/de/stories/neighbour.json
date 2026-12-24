@@ -1,0 +1,244 @@
+{
+  "story": "de.story.neighbour",
+  "level": "A1",
+  "position": 2,
+  "title": {
+    "ru": "Кто там поёт?",
+    "en": "Who is singing?"
+  },
+  "about": {
+    "ru": "Ночью за стеной кто-то поёт. Пора познакомиться.",
+    "en": "Somebody sings behind the wall at night. Time to meet."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Es ist elf Uhr am Abend. Du bist müde und möchtest schlafen.",
+      "translation": {
+        "ru": "Одиннадцать вечера. Ты хочешь спать.",
+        "en": "It is eleven in the evening. You are tired and want to sleep."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Aber jemand singt. Laut!",
+      "translation": {
+        "ru": "Но кто-то поёт. Громко!",
+        "en": "But somebody is singing. Loudly!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Du gehst zur Tür nebenan. Ein Mann öffnet.",
+      "translation": {
+        "ru": "Ты идёшь к соседней двери. Открывает мужчина.",
+        "en": "You go to the door next to yours. A man opens."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Lang",
+      "text": "Guten Abend! Wer sind Sie?",
+      "translation": {
+        "ru": "Добрый вечер! Вы кто?",
+        "en": "Good evening! Who are you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что живёшь рядом. Слово: wohnen",
+        "en": "Say that you live next door. The word: wohnen"
+      },
+      "before": "Guten Abend! Ich ",
+      "after": " nebenan.",
+      "options": [],
+      "accepted": [
+        "wohne"
+      ],
+      "translation": {
+        "ru": "Добрый вечер! Я живу рядом.",
+        "en": "Good evening! I live next door."
+      },
+      "why": {
+        "ru": "С «я» глагол кончается на -e: ich wohne.",
+        "en": "With “I” the verb ends in -e: ich wohne."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Lang",
+      "text": "Ach so! Freut mich! Ich heiße Lang.",
+      "translation": {
+        "ru": "А, вот как! Очень приятно! Меня зовут Ланг.",
+        "en": "Oh, I see! Nice to meet you! My name is Lang."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что не можешь спать",
+        "en": "Say that you cannot sleep"
+      },
+      "before": "Ich kann ",
+      "after": " schlafen.",
+      "options": [
+        "kein",
+        "nein",
+        "nicht"
+      ],
+      "accepted": [
+        "nicht"
+      ],
+      "translation": {
+        "ru": "Я не могу спать.",
+        "en": "I cannot sleep."
+      },
+      "why": {
+        "ru": "С глаголом говорят nicht. Kein стоит только перед существительным.",
+        "en": "A verb takes nicht. Kein stands only before a noun."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Lang",
+      "text": "Oh! Ist es zu laut?",
+      "translation": {
+        "ru": "Ой! Слишком громко?",
+        "en": "Oh! Is it too loud?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, кто поёт",
+        "en": "Ask who is singing"
+      },
+      "before": "",
+      "after": " singt hier?",
+      "options": [
+        "Wer",
+        "Wo",
+        "Was"
+      ],
+      "accepted": [
+        "Wer"
+      ],
+      "translation": {
+        "ru": "Кто здесь поёт?",
+        "en": "Who is singing here?"
+      },
+      "why": {
+        "ru": "Wer – кто, wo – где. По-английски наоборот: who и where.",
+        "en": "Wer is who and wo is where. They look mixed up for an English speaker."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Lang",
+      "text": "Das ist Caruso. Kommen Sie, er ist in der Küche.",
+      "translation": {
+        "ru": "Это Карузо. Заходите, он на кухне.",
+        "en": "That is Caruso. Come in, he is in the kitchen."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "In der Küche steht ein großer Käfig. Dort sitzt ein grüner Papagei.",
+      "translation": {
+        "ru": "На кухне стоит большая клетка. Там сидит зелёный попугай.",
+        "en": "There is a big cage in the kitchen. A green parrot is sitting in it."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Caruso",
+      "text": "Guten Abend! Guten Abend!",
+      "translation": {
+        "ru": "Добрый вечер! Добрый вечер!",
+        "en": "Good evening! Good evening!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, сколько ему лет",
+        "en": "Ask how old he is"
+      },
+      "before": "Wie ",
+      "after": " ist er?",
+      "options": [
+        "spät",
+        "alt",
+        "viel"
+      ],
+      "accepted": [
+        "alt"
+      ],
+      "translation": {
+        "ru": "Сколько ему лет?",
+        "en": "How old is he?"
+      },
+      "why": {
+        "ru": "«Насколько старый?» – wie alt. А wie spät спрашивают о времени.",
+        "en": "Wie alt is “how old”. Wie spät asks about the time."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Lang",
+      "text": "Vierzig! Er singt nur am Abend. Dann braucht er Licht.",
+      "translation": {
+        "ru": "Сорок! Он поёт только вечером. Тогда ему нужен свет.",
+        "en": "Forty! He sings only in the evening. Then he needs light."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Предложи выключить свет. Слово: machen",
+        "en": "Suggest turning the light off. The word: machen"
+      },
+      "before": "",
+      "after": " wir das Licht aus?",
+      "options": [],
+      "accepted": [
+        "Machen"
+      ],
+      "translation": {
+        "ru": "Выключим свет?",
+        "en": "Shall we turn the light off?"
+      },
+      "why": {
+        "ru": "ausmachen разрывается: machen … aus. С «мы» форма как в словаре.",
+        "en": "ausmachen splits: machen … aus. With “we” the form is the one from the dictionary."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Herr Lang macht das Licht aus. Es ist still.",
+      "translation": {
+        "ru": "Господин Ланг выключает свет. Тихо.",
+        "en": "Mr Lang turns the light off. It is quiet."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Caruso",
+      "text": "Gute Nacht!",
+      "translation": {
+        "ru": "Спокойной ночи!",
+        "en": "Good night!"
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

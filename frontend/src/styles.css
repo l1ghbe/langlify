@@ -3187,6 +3187,8 @@ li:not(:last-child) > .step::before {
 }
 
 .story-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
   font-size: 24px;
   line-height: 32px;
   font-weight: 700;
@@ -3559,7 +3561,8 @@ li:not(:last-child) > .step::before {
 }
 
 /* German joins words into one: a phone has to break Vorstellungsgespräch, and only words this long. */
-.words [lang] {
+.words [lang],
+.story-text {
   hyphens: auto;
   hyphenate-limit-chars: 14 5 5;
 }
