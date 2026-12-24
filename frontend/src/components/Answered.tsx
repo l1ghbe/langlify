@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import type { AttemptResult, Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { burst } from "../motion";
+import { playSound } from "../sound";
 import { ListenButton } from "./ListenButton";
 import { Report } from "./Report";
 
@@ -58,6 +59,7 @@ export function NextActions({ exercise, result, isLast, onNext, onOpenRule }: Ne
   useEffect(() => {
     if (!result) return;
     nextButton.current?.focus();
+    playSound(isCorrect ? "right" : "wrong");
     if (!isCorrect) return;
     // The ending lands first.
     const slot = document.querySelector(".slot-right");

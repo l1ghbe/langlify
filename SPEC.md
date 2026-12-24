@@ -714,6 +714,15 @@ language of motion, not a set of fades:
   about the battery. `/?motion=on` and `/?motion=off` change it too.
 - No library: the browser's own animations and one variable font are enough.
 
+### Sound
+
+- After an answer in practice, in a story and in the language keys there is a short sound. Right: two
+  warm notes that go up. Wrong: one low, soft note. It never replaces the text.
+- Tests and the mock exam are silent, because they show the results only at the end.
+- A phrase that is being read aloud always wins: the sound does not play over it.
+- The switch is in the settings and belongs to the device. The sounds are on until they are turned off.
+- The browser makes the sounds itself: no files, no licences.
+
 ### Controls
 
 Controls are drawn in the style of the app, the language select included. A custom select must do
@@ -827,7 +836,7 @@ comes right after sign-up.
 | Sign-up | Name, email, password. The language of explanations can be chosen here, because nothing is known about the user yet |
 | Sign-in | Email and password. A wrong email and a wrong password give the same message |
 | Profile | Name, first letter, level and goal, what has been learned |
-| Settings | Language of explanations, language of buttons, motion (as the system, on, off), password, delete the account |
+| Settings | Language of explanations, language of buttons, motion (as the system, on, off), sound after an answer (on, off), password, delete the account |
 
 **The header.** An icon and the name of the user take the place of the language select. They open a
 menu: "Profile", "Settings", "Sign out". It follows the rules of "Controls". The final layout is

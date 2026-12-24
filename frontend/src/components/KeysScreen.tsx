@@ -4,6 +4,7 @@ import { api, type FoundKey, type KeyPair, type LanguageKey } from "../api/clien
 import { useI18n } from "../i18n";
 import { burst } from "../motion";
 import { HOME, Link } from "../router";
+import { playSound } from "../sound";
 import { useTargetLanguage } from "../targetLanguage";
 import { BackLink } from "./BackLink";
 import { MarkedText } from "./MarkedText";
@@ -40,6 +41,7 @@ function KeyGame({ item, known, next, onFound, onNext }: KeyGameProps) {
   const guess = useMutation({
     mutationFn: (answer: string) => api.guessKey(item.code, answer),
     onSuccess: (result) => {
+      playSound(result.is_right ? "right" : "wrong");
       if (result.is_right)
         burst(answers.current?.querySelector('[aria-pressed="true"]') ?? null);
       onFound(item.code, result.found);
