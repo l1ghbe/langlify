@@ -1,0 +1,318 @@
+{
+  "story": "pl.story.parcel",
+  "level": "A2",
+  "position": 5,
+  "title": {
+    "ru": "Говорящая посылка",
+    "en": "The talking parcel"
+  },
+  "about": {
+    "ru": "Курьер принёс коробку. Коробка здоровается.",
+    "en": "A courier has brought a box. The box says hello."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Kurier dzwoni do drzwi o ósmej rano.",
+      "translation": {
+        "ru": "Курьер звонит в дверь в восемь утра.",
+        "en": "A courier rings the bell at eight in the morning."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kurier",
+      "text": "Dzień dobry! Mam dla pana Nowaka dużą paczkę.",
+      "translation": {
+        "ru": "Добрый день! У меня большая посылка для пана Новака.",
+        "en": "Good morning! I have a big parcel for Mr Nowak."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что пан Новак живёт этажом выше",
+        "en": "Say that Mr Nowak lives one floor up"
+      },
+      "before": "Pan Nowak mieszka piętro ",
+      "after": ".",
+      "options": [
+        "wysoko",
+        "wysoki",
+        "wyżej"
+      ],
+      "accepted": [
+        "wyżej"
+      ],
+      "translation": {
+        "ru": "Пан Новак живёт этажом выше.",
+        "en": "Mr Nowak lives one floor up."
+      },
+      "why": {
+        "ru": "Сравниваем два этажа, поэтому wyżej, «выше». Wysoko это просто «высоко».",
+        "en": "You compare two floors, so it is wyżej, “higher”. Wysoko is just “high”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kurier",
+      "text": "Wiem, ale nikt nie otwiera. Czy mogę zostawić tę paczkę tutaj?",
+      "translation": {
+        "ru": "Знаю, но никто не открывает. Можно оставить эту посылку здесь?",
+        "en": "I know, but nobody opens. Can I leave this parcel here?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Согласись: «хорошо, я ему её отдам»",
+        "en": "Agree: “all right, I will give it to him”"
+      },
+      "before": "Dobrze, oddam ",
+      "after": " ją wieczorem.",
+      "options": [
+        "mu",
+        "go",
+        "nim"
+      ],
+      "accepted": [
+        "mu"
+      ],
+      "translation": {
+        "ru": "Хорошо, отдам ему её вечером.",
+        "en": "All right, I will give it to him in the evening."
+      },
+      "why": {
+        "ru": "Отдать кому? Celownik: on → mu. Go значит «его».",
+        "en": "Give to whom? The dative: on → mu. Go means “him” as an object."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Kurier wychodzi. Pudełko stoi na podłodze.",
+      "translation": {
+        "ru": "Курьер уходит. Коробка стоит на полу.",
+        "en": "The courier leaves. The box stands on the floor."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pudełko",
+      "text": "Dzień dobry!",
+      "translation": {
+        "ru": "Добрый день!",
+        "en": "Good morning!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Nikogo tu nie ma. Tylko ty i pudełko.",
+      "translation": {
+        "ru": "Здесь никого нет. Только ты и коробка.",
+        "en": "There is nobody here. Only you and the box."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, кто это говорит",
+        "en": "Ask who is speaking"
+      },
+      "before": "Kto to ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "mówi"
+      ],
+      "translation": {
+        "ru": "Кто это говорит?",
+        "en": "Who is speaking?"
+      },
+      "why": {
+        "ru": "Kto всегда как «он»: kto mówi.",
+        "en": "Kto always goes with the “he” form: kto mówi."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pudełko",
+      "text": "Jestem głodny! Gdzie jest moja kolacja?",
+      "translation": {
+        "ru": "Я голодный! Где мой ужин?",
+        "en": "I am hungry! Where is my dinner?"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Dzwonisz do firmy kurierskiej.",
+      "translation": {
+        "ru": "Ты звонишь в курьерскую фирму.",
+        "en": "You call the courier company."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Konsultantka",
+      "text": "Dzień dobry, w czym mogę pomóc?",
+      "translation": {
+        "ru": "Добрый день, чем могу помочь?",
+        "en": "Good morning, how can I help you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Объясни, что в посылке кто-то есть. Слово: paczka",
+        "en": "Explain that there is somebody in the parcel. The word: paczka"
+      },
+      "before": "W tej ",
+      "after": " ktoś jest!",
+      "options": [],
+      "accepted": [
+        "paczce"
+      ],
+      "translation": {
+        "ru": "В этой посылке кто-то есть!",
+        "en": "There is somebody in this parcel!"
+      },
+      "why": {
+        "ru": "Где? Miejscownik: paczka → w paczce. К перед -e меняется на c, как в ręka → w ręce.",
+        "en": "Where? The locative: paczka → w paczce. K turns into c before -e."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Konsultantka",
+      "text": "Proszę powoli otworzyć pudełko.",
+      "translation": {
+        "ru": "Пожалуйста, медленно откройте коробку.",
+        "en": "Please open the box slowly."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ты боишься",
+        "en": "Say that you are afraid"
+      },
+      "before": "Trochę się ",
+      "after": ".",
+      "options": [
+        "boi",
+        "boję",
+        "boisz"
+      ],
+      "accepted": [
+        "boję"
+      ],
+      "translation": {
+        "ru": "Я немного боюсь.",
+        "en": "I am a little afraid."
+      },
+      "why": {
+        "ru": "Bać się: ja się boję, on się boi.",
+        "en": "Bać się: ja się boję, on się boi."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "W pudełku siedzi zielona papuga i patrzy na ciebie.",
+      "translation": {
+        "ru": "В коробке сидит зелёный попугай и смотрит на тебя.",
+        "en": "A green parrot sits in the box and looks at you."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "O szóstej wraca pan Nowak.",
+      "translation": {
+        "ru": "В шесть возвращается пан Новак.",
+        "en": "At six Mr Nowak comes back."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pan Nowak",
+      "text": "Szukam Kuby! Wczoraj zapomniałem zamknąć okno.",
+      "translation": {
+        "ru": "Я ищу Кубу! Вчера я забыл закрыть окно.",
+        "en": "I am looking for Kuba! Yesterday I forgot to close the window."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, почему он был в посылке",
+        "en": "Ask why he was in the parcel"
+      },
+      "before": "A dlaczego on ",
+      "after": " w paczce?",
+      "options": [
+        "była",
+        "było",
+        "był"
+      ],
+      "accepted": [
+        "był"
+      ],
+      "translation": {
+        "ru": "А почему он был в посылке?",
+        "en": "And why was he in the parcel?"
+      },
+      "why": {
+        "ru": "Речь о «нём», поэтому był. Papuga была бы była.",
+        "en": "You ask about “him”, so it is był."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pan Nowak",
+      "text": "Bo sam ją zamówił. Kuba bardzo dobrze naśladuje mój głos.",
+      "translation": {
+        "ru": "Потому что он сам её заказал. Куба очень хорошо подражает моему голосу.",
+        "en": "Because he ordered it himself. Kuba imitates my voice very well."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что эта птица умнее тебя",
+        "en": "Say that the bird is smarter than you"
+      },
+      "before": "On jest mądrzejszy ",
+      "after": " ja!",
+      "options": [],
+      "accepted": [
+        "niż"
+      ],
+      "translation": {
+        "ru": "Он умнее меня!",
+        "en": "He is smarter than me!"
+      },
+      "why": {
+        "ru": "После сравнения стоит niż: mądrzejszy niż ja.",
+        "en": "After a comparison comes niż: mądrzejszy niż ja."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kuba",
+      "text": "Dziękuję. Poproszę jeszcze pizzę.",
+      "translation": {
+        "ru": "Спасибо. И ещё пиццу, пожалуйста.",
+        "en": "Thank you. And a pizza, please."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

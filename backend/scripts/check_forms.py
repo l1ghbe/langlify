@@ -346,7 +346,7 @@ def check_exam_texts(content: Content) -> None:
             }
             for name, texts in groups.items():
                 check_text(f"{practice.part} {name}", texts)
-        for test, part in ((test, part) for test in page.tests for part in test.parts):
+        for test, part in ((item, part) for item in page.tests for part in item.parts):
             for task in part.tasks:
                 texts = [line.text for line in task.lines]
                 for item in task.questions:

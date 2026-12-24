@@ -1,0 +1,136 @@
+{
+  "skill": "pl.sentence.mix",
+  "name": "powtórka",
+  "title": {
+    "ru": "Всё вместе: какая здесь форма?",
+    "en": "All together: which form is it?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Одна тема за раз это тренировка. В жизни падежи и глаголы приходят вперемешку, поэтому ищи подсказку рядом: предлог, глагол, «нет».",
+      "en": "One topic at a time is training. In life cases and verbs come mixed, so look for the clue next to the word: a preposition, a verb, a “not”."
+    },
+    "example": {
+      "text": "Nie ma [chleba], ale jest [masło].",
+      "translation": {
+        "ru": "Хлеба нет, но есть масло.",
+        "en": "There is no bread, but there is butter."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Шаг 1: посмотри на предлог. Do, bez, dla, od тянут dopełniacz, z «с кем» narzędnik, w «где» miejscownik.",
+        "en": "Step 1: look at the preposition. Do, bez, dla, od take the genitive, z “with” the instrumental, w “where” the locative."
+      },
+      "example": {
+        "text": "Idę do [sklepu].",
+        "translation": {
+          "ru": "Я иду в магазин.",
+          "en": "I am going to the shop."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Шаг 2: предлога нет? Смотри на глагол. Mam, lubię, kupuję берут biernik, а с nie сразу dopełniacz.",
+        "en": "Step 2: no preposition? Look at the verb. Mam, lubię, kupuję take the accusative, and with nie the genitive."
+      },
+      "example": {
+        "text": "Mam [psa]. Nie mam [kota].",
+        "translation": {
+          "ru": "У меня есть собака. Кота нет.",
+          "en": "I have a dog. I do not have a cat."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Шаг 3: jestem кто? Профессия и роль стоят в narzędnik.",
+        "en": "Step 3: jestem who? A job or a role goes into the instrumental."
+      },
+      "example": {
+        "text": "Jestem [studentem].",
+        "translation": {
+          "ru": "Я студент.",
+          "en": "I am a student."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Подсказка рядом со словом",
+        "en": "The clue next to the word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "куда, без, для",
+            "en": "where to, without, for"
+          },
+          "base": "do, bez, dla",
+          "form": "do sklep[u], bez cukr[u]"
+        },
+        {
+          "who": {
+            "ru": "с кем, кем",
+            "en": "with whom, as whom"
+          },
+          "base": "z, być",
+          "form": "z siostr[ą], jestem studentk[ą]"
+        },
+        {
+          "who": {
+            "ru": "где",
+            "en": "where"
+          },
+          "base": "w, na",
+          "form": "w dom[u], na stol[e]"
+        },
+        {
+          "who": {
+            "ru": "люблю, вижу, покупаю",
+            "en": "I like, see, buy"
+          },
+          "base": "lubię, widzę, kupuję",
+          "form": "lubię kaw[ę]"
+        },
+        {
+          "who": {
+            "ru": "нет, не люблю",
+            "en": "there is no, I do not like"
+          },
+          "base": "nie ma, nie lubię",
+          "form": "nie ma kaw[y]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«В» по-русски одно, а по-польски два: do sklepu, куда, и w sklepie, где.",
+        "en": "Russian has one word for “to” and “in”, and Polish has two: do sklepu, where to, and w sklepie, where."
+      },
+      "example": {
+        "text": "Jestem w [sklepie].",
+        "translation": {
+          "ru": "Я в магазине.",
+          "en": "I am in the shop."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

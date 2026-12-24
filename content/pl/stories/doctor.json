@@ -1,0 +1,266 @@
+{
+  "story": "pl.story.doctor",
+  "level": "A2",
+  "position": 7,
+  "title": {
+    "ru": "У врача",
+    "en": "At the doctor's"
+  },
+  "about": {
+    "ru": "Болит спина. В очереди все почему-то с животными.",
+    "en": "Your back hurts. Everybody in the queue has an animal."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Od trzech dni bolą cię plecy. Szukasz lekarza blisko domu.",
+      "translation": {
+        "ru": "У тебя уже три дня болит спина. Ты ищешь врача недалеко от дома.",
+        "en": "Your back has been hurting for three days. You look for a doctor near your home."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Recepcjonistka",
+      "text": "Dzień dobry, przychodnia „Zdrowa Łapa”. Słucham?",
+      "translation": {
+        "ru": "Добрый день, клиника «Здоровая лапа». Слушаю вас?",
+        "en": "Good morning, the Healthy Paw clinic. How can I help?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что хочешь записаться к врачу. Слово: lekarz",
+        "en": "Say that you want to see a doctor. The word: lekarz"
+      },
+      "before": "Chcę się zapisać do ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "lekarza"
+      ],
+      "translation": {
+        "ru": "Хочу записаться к врачу.",
+        "en": "I would like to see a doctor."
+      },
+      "why": {
+        "ru": "После do нужен dopełniacz: lekarz → do lekarza.",
+        "en": "After do comes the genitive: lekarz → do lekarza."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Recepcjonistka",
+      "text": "Dziś o piętnastej jest wolny termin. Ile lat ma pacjent?",
+      "translation": {
+        "ru": "Сегодня в три есть свободное время. Сколько лет пациенту?",
+        "en": "There is a free slot today at three. How old is the patient?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «тридцать лет»",
+        "en": "Say: “thirty”"
+      },
+      "before": "Trzydzieści ",
+      "after": ".",
+      "options": [
+        "lata",
+        "rok",
+        "lat"
+      ],
+      "accepted": [
+        "lat"
+      ],
+      "translation": {
+        "ru": "Тридцать лет.",
+        "en": "Thirty."
+      },
+      "why": {
+        "ru": "Rok, dwa lata, pięć lat. С тридцатью тоже lat, как «тридцать лет».",
+        "en": "Rok, dwa lata, pięć lat. With thirty it is lat."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Recepcjonistka",
+      "text": "Ojej, to bardzo dużo! Proszę przyjść punktualnie.",
+      "translation": {
+        "ru": "Ого, это очень много! Приходите, пожалуйста, вовремя.",
+        "en": "Oh, that is a lot! Please come on time."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "W poczekalni siedzą dwa psy, jeden kot i żółw.",
+      "translation": {
+        "ru": "В приёмной сидят две собаки, один кот и черепаха.",
+        "en": "Two dogs, a cat and a tortoise are sitting in the waiting room."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pani z kotem",
+      "text": "A gdzie jest państwa zwierzę?",
+      "translation": {
+        "ru": "А где ваше животное?",
+        "en": "And where is your animal?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что у тебя нет животного",
+        "en": "Say that you have no animal"
+      },
+      "before": "Nie mam ",
+      "after": ".",
+      "options": [
+        "zwierzęcia",
+        "zwierzę",
+        "zwierzęciem"
+      ],
+      "accepted": [
+        "zwierzęcia"
+      ],
+      "translation": {
+        "ru": "У меня нет животного.",
+        "en": "I have no animal."
+      },
+      "why": {
+        "ru": "После nie mam нужен dopełniacz: zwierzę → zwierzęcia.",
+        "en": "After nie mam comes the genitive: zwierzę → zwierzęcia."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pani z kotem",
+      "text": "To po co pani tu jest? Albo pan? Przepraszam, nie mam okularów.",
+      "translation": {
+        "ru": "Тогда зачем вы здесь? Извините, я без очков.",
+        "en": "Then why are you here? Sorry, I do not have my glasses."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Drzwi się otwierają.",
+      "translation": {
+        "ru": "Дверь открывается.",
+        "en": "The door opens."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Weterynarz",
+      "text": "Następny proszę! Co dolega pieskowi?",
+      "translation": {
+        "ru": "Следующий, пожалуйста! Что беспокоит собачку?",
+        "en": "Next, please! What is wrong with the dog?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Объясни, что спина болит у тебя",
+        "en": "Explain that it is your back that hurts"
+      },
+      "before": "To ",
+      "after": " bolą plecy!",
+      "options": [
+        "ja",
+        "mnie",
+        "mną"
+      ],
+      "accepted": [
+        "mnie"
+      ],
+      "translation": {
+        "ru": "Это у меня болит спина!",
+        "en": "It is my back that hurts!"
+      },
+      "why": {
+        "ru": "Болит «кого»: biernik, mnie bolą plecy. Не «у меня», а «меня болят».",
+        "en": "In Polish the back hurts “me”: mnie bolą plecy."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Weterynarz",
+      "text": "Hm. Zwykle leczę konie i krowy. One też mają plecy.",
+      "translation": {
+        "ru": "Хм. Обычно я лечу лошадей и коров. У них тоже есть спина.",
+        "en": "Hm. I usually treat horses and cows. They have backs too."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, что нужно делать. Слово: robić",
+        "en": "Ask what you should do. The word: robić"
+      },
+      "before": "Co mam ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "robić"
+      ],
+      "translation": {
+        "ru": "Что мне делать?",
+        "en": "What should I do?"
+      },
+      "why": {
+        "ru": "Co mam robić? После mam в значении «должен» стоит инфинитив.",
+        "en": "Co mam robić? After mam meaning “should” comes the infinitive."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Weterynarz",
+      "text": "Proszę codziennie spacerować i mniej siedzieć przy komputerze. Tak mówię wszystkim.",
+      "translation": {
+        "ru": "Гуляйте каждый день и меньше сидите за компьютером. Я всем так говорю.",
+        "en": "Take a walk every day and sit less at the computer. I tell that to everybody."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поблагодари за помощь. Слово: pomoc",
+        "en": "Thank him for the help. The word: pomoc"
+      },
+      "before": "Dziękuję za ",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "pomoc"
+      ],
+      "translation": {
+        "ru": "Спасибо за помощь!",
+        "en": "Thank you for the help!"
+      },
+      "why": {
+        "ru": "Dziękuję za + biernik. Женское слово на согласный не меняется: za pomoc.",
+        "en": "Dziękuję za + accusative. A feminine word that ends in a consonant stays the same: za pomoc."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Na recepcie jest napisane: „Spacer dwa razy dziennie. Nie ciągnąć smyczy”.",
+      "translation": {
+        "ru": "В рецепте написано: «Гулять два раза в день. Не тянуть поводок».",
+        "en": "The prescription says: “A walk twice a day. Do not pull the lead”."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,309 @@
+{
+  "story": "pl.story.flat",
+  "level": "B1",
+  "position": 9,
+  "title": {
+    "ru": "Слишком дешёвая квартира",
+    "en": "The flat that was too cheap"
+  },
+  "about": {
+    "ru": "Центр, балкон, вид на парк и половина обычной цены. В чём подвох?",
+    "en": "The centre, a balcony, a view of the park and half the usual price. What is the catch?"
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Od miesiąca szukasz mieszkania. Dzisiaj oglądasz piąte.",
+      "translation": {
+        "ru": "Ты уже месяц ищешь квартиру. Сегодня смотришь пятую.",
+        "en": "You have been looking for a flat for a month. Today you are seeing the fifth one."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Właścicielka",
+      "text": "Zapraszam! Dwa pokoje, balkon, widok na park. Kuchnia została wyremontowana w zeszłym roku.",
+      "translation": {
+        "ru": "Проходите! Две комнаты, балкон, вид на парк. Кухню отремонтировали в прошлом году.",
+        "en": "Come in! Two rooms, a balcony, a view of the park. The kitchen was renovated last year."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, входят ли в цену счета",
+        "en": "Ask if the bills are included in the price"
+      },
+      "before": "Czy rachunki są wliczone w ",
+      "after": "?",
+      "options": [
+        "cenie",
+        "ceną",
+        "cenę"
+      ],
+      "accepted": [
+        "cenę"
+      ],
+      "translation": {
+        "ru": "Счета входят в цену?",
+        "en": "Are the bills included in the price?"
+      },
+      "why": {
+        "ru": "Wliczone «во что»: biernik, w cenę. Почти «включены в цену».",
+        "en": "Included “into what”: the accusative, w cenę."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Właścicielka",
+      "text": "Tak, prąd, woda i internet. Wszystko razem tysiąc dwieście złotych.",
+      "translation": {
+        "ru": "Да, электричество, вода и интернет. Всё вместе тысяча двести злотых.",
+        "en": "Yes, electricity, water and the internet. Twelve hundred zlotys altogether."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "To połowa normalnej ceny. Coś jest nie tak.",
+      "translation": {
+        "ru": "Это половина обычной цены. Что-то не так.",
+        "en": "That is half the normal price. Something is wrong."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, почему так дёшево",
+        "en": "Ask why it is so cheap"
+      },
+      "before": "Dlaczego jest tak ",
+      "after": "?",
+      "options": [
+        "tanio",
+        "tani",
+        "tania"
+      ],
+      "accepted": [
+        "tanio"
+      ],
+      "translation": {
+        "ru": "Почему так дёшево?",
+        "en": "Why is it so cheap?"
+      },
+      "why": {
+        "ru": "О ситуации в целом, а не о предмете: наречие tanio.",
+        "en": "You speak about the whole situation, so you need the adverb tanio."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Właścicielka",
+      "text": "Bo... najważniejsze jest dla mnie, żeby lokator był miły. I żeby lubił muzykę.",
+      "translation": {
+        "ru": "Потому что... для меня самое важное, чтобы жилец был приятный. И чтобы любил музыку.",
+        "en": "Because... the most important thing for me is that the tenant is nice. And likes music."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, какую музыку. Слово: jaka",
+        "en": "Ask what kind of music. The word: jaka"
+      },
+      "before": "",
+      "after": " muzykę?",
+      "options": [],
+      "accepted": [
+        "Jaką"
+      ],
+      "translation": {
+        "ru": "Какую музыку?",
+        "en": "What kind of music?"
+      },
+      "why": {
+        "ru": "Музыка тут объект, поэтому biernik: jaka → jaką muzykę.",
+        "en": "The music is the object, so the accusative: jaka → jaką muzykę."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Za ścianą ktoś zaczyna grać na trąbce. Bardzo głośno i bardzo źle.",
+      "translation": {
+        "ru": "За стеной кто-то начинает играть на трубе. Очень громко и очень плохо.",
+        "en": "Behind the wall somebody starts to play the trumpet. Very loudly and very badly."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Właścicielka",
+      "text": "O właśnie. To sąsiad. Gra codziennie od siódmej do ósmej, chociaż wszyscy go prosili, żeby przestał.",
+      "translation": {
+        "ru": "Вот именно. Это сосед. Он играет каждый день с семи до восьми, хотя все просили его перестать.",
+        "en": "That is it. It is the neighbour. He plays every day from seven to eight, although everybody has asked him to stop."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, можно ли с ним поговорить",
+        "en": "Ask if you can talk to him"
+      },
+      "before": "Czy można z ",
+      "after": " porozmawiać?",
+      "options": [
+        "niego",
+        "nim",
+        "nią"
+      ],
+      "accepted": [
+        "nim"
+      ],
+      "translation": {
+        "ru": "С ним можно поговорить?",
+        "en": "Is it possible to talk to him?"
+      },
+      "why": {
+        "ru": "Z «с кем» требует narzędnik: on → z nim.",
+        "en": "Z meaning “with” needs the instrumental: on → z nim."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Właścicielka",
+      "text": "Proszę spróbować. Ja już nie mam siły.",
+      "translation": {
+        "ru": "Попробуйте. У меня уже нет сил.",
+        "en": "Please try. I have no strength left."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Pukasz do drzwi obok. Otwiera starszy pan z trąbką w ręce.",
+      "translation": {
+        "ru": "Ты стучишь в соседнюю дверь. Открывает пожилой мужчина с трубой в руке.",
+        "en": "You knock at the next door. An elderly man with a trumpet in his hand opens it."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiad",
+      "text": "Przepraszam, wiem, że to okropne. Uczę się dopiero od roku. Żona zawsze chciała, żebym jej coś zagrał.",
+      "translation": {
+        "ru": "Простите, я знаю, что это ужасно. Я учусь всего год. Жена всегда хотела, чтобы я ей что-нибудь сыграл.",
+        "en": "I am sorry, I know it is terrible. I have been learning for only a year. My wife always wanted me to play something for her."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, нравится ли это ей",
+        "en": "Ask if she likes it"
+      },
+      "before": "I co, podoba ",
+      "after": " się?",
+      "options": [
+        "ją",
+        "ona",
+        "jej"
+      ],
+      "accepted": [
+        "jej"
+      ],
+      "translation": {
+        "ru": "И как, ей нравится?",
+        "en": "And does she like it?"
+      },
+      "why": {
+        "ru": "Нравится «кому»: celownik, ona → jej.",
+        "en": "Something appeals “to” somebody: the dative, ona → jej."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiad",
+      "text": "Wraca jutro. Pół roku pracowała za granicą. To ma być niespodzianka.",
+      "translation": {
+        "ru": "Она возвращается завтра. Полгода работала за границей. Это должен быть сюрприз.",
+        "en": "She is coming back tomorrow. She worked abroad for half a year. It is meant to be a surprise."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Предложи песню попроще. Слово: łatwy",
+        "en": "Suggest an easier song. The word: łatwy"
+      },
+      "before": "Może niech pan zagra coś ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "łatwiejszego"
+      ],
+      "translation": {
+        "ru": "Может, сыграете что-нибудь попроще?",
+        "en": "Maybe you could play something easier?"
+      },
+      "why": {
+        "ru": "После coś прилагательное стоит в dopełniacz: coś łatwiejszego, как «чего-нибудь лёгкого».",
+        "en": "After coś the adjective takes the genitive: coś łatwiejszego."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Następnego dnia cały blok słucha. Sąsiad gra „Sto lat”. Powoli, ale prawie bez błędów.",
+      "translation": {
+        "ru": "На следующий день слушает весь дом. Сосед играет «Sto lat», песню ко дню рождения. Медленно, но почти без ошибок.",
+        "en": "The next day the whole building listens. The neighbour plays “Sto lat”, the birthday song. Slowly, but almost without mistakes."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiad",
+      "text": "Udało się! Już nie muszę ćwiczyć!",
+      "translation": {
+        "ru": "Получилось! Мне больше не нужно репетировать!",
+        "en": "It worked! I do not have to practise any more!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи хозяйке, что берёшь квартиру. Слово: mieszkanie",
+        "en": "Tell the owner that you are taking the flat. The word: mieszkanie"
+      },
+      "before": "Biorę to ",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "mieszkanie"
+      ],
+      "translation": {
+        "ru": "Беру эту квартиру!",
+        "en": "I am taking this flat!"
+      },
+      "why": {
+        "ru": "Средний род в biernik не меняется: to mieszkanie.",
+        "en": "A neuter word does not change in the accusative: to mieszkanie."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Właścicielka",
+      "text": "Cudownie! Tylko że teraz, bez trąbki, cena jest trochę wyższa.",
+      "translation": {
+        "ru": "Чудесно! Только теперь, без трубы, цена немного выше.",
+        "en": "Wonderful! Only now, without the trumpet, the price is a little higher."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

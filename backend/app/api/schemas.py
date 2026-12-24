@@ -1239,7 +1239,6 @@ class ExamPageOut(BaseModel):
                             title=item.title.in_language(language) if item.title else None,
                             example=item.example,
                             topics=item.topics,
-                            stories=item.stories,
                         )
                         for item in group.items
                     ],

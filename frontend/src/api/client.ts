@@ -331,6 +331,8 @@ export interface TestPart {
 export interface ExamTest {
   title: string;
   pass_percent: number;
+  /** As long as the real exam. */
+  is_full: boolean;
   is_started: boolean;
   is_finished: boolean;
   parts: TestPart[];

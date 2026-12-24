@@ -33,7 +33,11 @@ VOICES = {
     "pl": ("pl_PL-gosia-medium", "pl_PL-darkman-medium"),
     "de": ("de_DE-kerstin-medium", "de_DE-thorsten-medium"),
 }
-MEN = {"On", "Robert", "Kelner", "Marek", "Klient", "Gość", "Pan przy oknie", "Sprzedawca", "B", "D"}
+MEN = {
+    "On", "Robert", "Kelner", "Marek", "Klient", "Gość", "Pan przy oknie", "Sprzedawca", "B", "D",
+    "Janek", "Kuba", "Kurier", "Olek", "Pan Nowak", "Paweł", "Pudełko", "Sąsiad", "Tomek",
+    "Weterynarz", "Wujek", "Zawiadowca",
+}
 # "Byłem w domu": a man says it about himself.
 SAID_BY_A_MAN = re.compile(r"łem\b")
 # A learner needs a little more time than a native speaker.
@@ -86,7 +90,7 @@ def main():
         def record(line):
             is_man = line["speaker"] in MEN or bool(SAID_BY_A_MAN.search(line["text"]))
             voice = voices[is_man]
-            save(read_aloud(voice, line["text"]), voice.config.sample_rate, audio_dir / line["file"])
+            save(read_aloud(voice, line["text"], 1.0 if line.get("is_natural") else PACE), voice.config.sample_rate, audio_dir / line["file"])
 
         with ThreadPoolExecutor(4) as pool:
             list(pool.map(record, new))

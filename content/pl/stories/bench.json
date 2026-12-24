@@ -1,0 +1,282 @@
+{
+  "story": "pl.story.bench",
+  "level": "A1",
+  "position": 4,
+  "title": {
+    "ru": "Знакомство в парке",
+    "en": "Meeting in the park"
+  },
+  "about": {
+    "ru": "Простой разговор с незнакомым человеком. Или вы уже знакомы?",
+    "en": "A simple talk with a stranger. Or have you met before?"
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Jest niedziela. Siedzisz w parku na ławce.",
+      "translation": {
+        "ru": "Воскресенье. Ты сидишь в парке на скамейке.",
+        "en": "It is Sunday. You are sitting on a bench in the park."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Tomek",
+      "text": "Cześć! Czy to miejsce jest wolne?",
+      "translation": {
+        "ru": "Привет! Это место свободно?",
+        "en": "Hi! Is this seat free?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «да, пожалуйста»",
+        "en": "Say: “yes, please do”"
+      },
+      "before": "Tak, ",
+      "after": ".",
+      "options": [
+        "dziękuję",
+        "przepraszam",
+        "proszę"
+      ],
+      "accepted": [
+        "proszę"
+      ],
+      "translation": {
+        "ru": "Да, пожалуйста.",
+        "en": "Yes, please."
+      },
+      "why": {
+        "ru": "Когда что-то разрешают или дают, говорят proszę. Dziękuję это «спасибо».",
+        "en": "When you offer something, you say proszę. Dziękuję is “thank you”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Tomek",
+      "text": "Jestem Tomek. Jak masz na imię?",
+      "translation": {
+        "ru": "Я Томек. Как тебя зовут?",
+        "en": "I am Tomek. What is your name?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что тебя зовут Саша",
+        "en": "Say that your name is Sasza"
+      },
+      "before": "",
+      "after": " na imię Sasza.",
+      "options": [],
+      "accepted": [
+        "Mam"
+      ],
+      "translation": {
+        "ru": "Меня зовут Саша.",
+        "en": "My name is Sasza."
+      },
+      "why": {
+        "ru": "Имя по-польски «имеют»: mam na imię.",
+        "en": "In Polish you “have” a name: mam na imię."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Tomek",
+      "text": "Miło mi. Skąd jesteś?",
+      "translation": {
+        "ru": "Приятно познакомиться. Откуда ты?",
+        "en": "Nice to meet you. Where are you from?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ты из Украины",
+        "en": "Say that you are from Ukraine"
+      },
+      "before": "Jestem z ",
+      "after": ".",
+      "options": [
+        "Ukrainy",
+        "Ukraina",
+        "Ukrainę"
+      ],
+      "accepted": [
+        "Ukrainy"
+      ],
+      "translation": {
+        "ru": "Я из Украины.",
+        "en": "I am from Ukraine."
+      },
+      "why": {
+        "ru": "Z со значением «откуда» требует dopełniacz: Ukraina → z Ukrainy. Как в русском «из Украины».",
+        "en": "Z meaning “from” needs the genitive: Ukraina → z Ukrainy."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Tomek",
+      "text": "A gdzie mieszkasz?",
+      "translation": {
+        "ru": "А где ты живёшь?",
+        "en": "And where do you live?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «я живу в Варшаве». Слово: Warszawa",
+        "en": "Say that you live in Warsaw. The word: Warszawa"
+      },
+      "before": "Mieszkam w ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "Warszawie"
+      ],
+      "translation": {
+        "ru": "Я живу в Варшаве.",
+        "en": "I live in Warsaw."
+      },
+      "why": {
+        "ru": "Где? Miejscownik: Warszawa → w Warszawie. В русском тоже -е: в Варшаве.",
+        "en": "Where? The locative: Warszawa → w Warszawie."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Tomek",
+      "text": "Ja też! Co robisz? Pracujesz?",
+      "translation": {
+        "ru": "Я тоже! Чем занимаешься? Работаешь?",
+        "en": "Me too! What do you do? Do you work?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ты учишь польский",
+        "en": "Say that you are learning Polish"
+      },
+      "before": "Uczę się ",
+      "after": ".",
+      "options": [
+        "polski",
+        "polskiego",
+        "polskim"
+      ],
+      "accepted": [
+        "polskiego"
+      ],
+      "translation": {
+        "ru": "Я учу польский.",
+        "en": "I am learning Polish."
+      },
+      "why": {
+        "ru": "Uczyć się требует dopełniacz: uczę się polskiego. По-русски «учусь» тоже чему-то.",
+        "en": "Uczyć się needs the genitive: uczę się polskiego."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Tomek",
+      "text": "Mówisz bardzo dobrze! Lubisz psy?",
+      "translation": {
+        "ru": "Ты очень хорошо говоришь! Любишь собак?",
+        "en": "You speak very well! Do you like dogs?"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Duży pies biegnie do ławki.",
+      "translation": {
+        "ru": "К скамейке бежит большая собака.",
+        "en": "A big dog is running to the bench."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ты очень любишь собак. Слово: psy",
+        "en": "Say that you like dogs very much. The word: psy"
+      },
+      "before": "Tak, bardzo ",
+      "after": " psy.",
+      "options": [],
+      "accepted": [
+        "lubię"
+      ],
+      "translation": {
+        "ru": "Да, я очень люблю собак.",
+        "en": "Yes, I like dogs very much."
+      },
+      "why": {
+        "ru": "Lubić → ja lubię.",
+        "en": "Lubić → ja lubię."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Tomek",
+      "text": "To dobrze. On lubi twoją kanapkę.",
+      "translation": {
+        "ru": "Это хорошо. Ему нравится твой бутерброд.",
+        "en": "Good. He likes your sandwich."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Kanapki już nie ma.",
+      "translation": {
+        "ru": "Бутерброда уже нет.",
+        "en": "The sandwich is gone."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, как зовут собаку",
+        "en": "Ask what the dog is called"
+      },
+      "before": "Jak on ",
+      "after": " na imię?",
+      "options": [
+        "mam",
+        "masz",
+        "ma"
+      ],
+      "accepted": [
+        "ma"
+      ],
+      "translation": {
+        "ru": "Как его зовут?",
+        "en": "What is his name?"
+      },
+      "why": {
+        "ru": "Он: ma. Я: mam. Ты: masz.",
+        "en": "He: ma. I: mam. You: masz."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Tomek",
+      "text": "Obiad!",
+      "translation": {
+        "ru": "Обед!",
+        "en": "Lunch!"
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
