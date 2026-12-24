@@ -322,7 +322,8 @@ def check_text(name: str, texts: list[str]) -> None:
         for text in texts
         # A gap is not a word.
         for _, _, (word, _, tag, _, _) in dictionary.analyse(text.replace("_", ""))
-        if tag == "ign"
+        # "A" to "H" name the pieces of a task.
+        if tag == "ign" and not (len(word) == 1 and word.isupper())
     }
     report(not unknown, name, *sorted(unknown))
 
