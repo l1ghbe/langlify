@@ -106,7 +106,11 @@ function Answer({ code, number, step, onDone }: AnswerProps) {
         {step.after}
       </p>
       {step.options.length > 0 ? (
-        <div className="story-options">
+        <div
+          className="story-options"
+          // Longer than an ending: a whole word needs a wider button.
+          data-words={step.options.some((option) => option.length > 5)}
+        >
           {step.options.map((option) => (
             <button
               key={option}

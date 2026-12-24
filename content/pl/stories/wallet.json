@@ -1,0 +1,325 @@
+{
+  "story": "pl.story.wallet",
+  "level": "B1",
+  "position": 10,
+  "title": {
+    "ru": "Старый кошелёк",
+    "en": "The old wallet"
+  },
+  "about": {
+    "ru": "В пальто из секонд-хенда лежит чужое письмо. Ему больше тридцати лет.",
+    "en": "There is a letter in a second-hand coat. It is more than thirty years old."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Kupujesz na targu stary płaszcz. W kieszeni jest coś twardego.",
+      "translation": {
+        "ru": "Ты покупаешь на рынке старое пальто. В кармане что-то твёрдое.",
+        "en": "You buy an old coat at the market. There is something hard in the pocket."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "To skórzany portfel. W środku nie ma pieniędzy, są tylko bilet do kina i list.",
+      "translation": {
+        "ru": "Это кожаный кошелёк. Внутри нет денег, только билет в кино и письмо.",
+        "en": "It is a leather wallet. There is no money inside, only a cinema ticket and a letter."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "„Droga Haniu, jeśli chcesz ze mną być, przyjdź w sobotę pod kino o szóstej. Będę czekał. Janek. Maj 1989”.",
+      "translation": {
+        "ru": "«Дорогая Ханя, если хочешь быть со мной, приходи в субботу к кинотеатру в шесть. Буду ждать. Янек. Май 1989».",
+        "en": "“Dear Hania, if you want to be with me, come to the cinema on Saturday at six. I will be waiting. Janek. May 1989.”"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Ten list nigdy nie został wysłany.",
+      "translation": {
+        "ru": "Это письмо так и не было отправлено.",
+        "en": "This letter was never sent."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси продавца, чьё было это пальто",
+        "en": "Ask the seller whose coat it was"
+      },
+      "before": "",
+      "after": " był ten płaszcz?",
+      "options": [
+        "Czyja",
+        "Czyje",
+        "Czyj"
+      ],
+      "accepted": [
+        "Czyj"
+      ],
+      "translation": {
+        "ru": "Чьё было это пальто?",
+        "en": "Whose coat was it?"
+      },
+      "why": {
+        "ru": "Płaszcz по-польски «он», поэтому czyj. По-русски «чьё», а тут «чей».",
+        "en": "Płaszcz is masculine, so czyj."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sprzedawca",
+      "text": "Przyniosła go pani z ulicy Ogrodowej. Mówiła, że porządkuje szafę ojca.",
+      "translation": {
+        "ru": "Его принесла женщина с улицы Огродовой. Говорила, что разбирает шкаф отца.",
+        "en": "A woman from Ogrodowa Street brought it. She said she was tidying her father's wardrobe."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси адрес. Слово: adres",
+        "en": "Ask for the address. The word: adres"
+      },
+      "before": "Czy może mi pan podać jej ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "adres"
+      ],
+      "translation": {
+        "ru": "Вы можете дать мне её адрес?",
+        "en": "Could you give me her address?"
+      },
+      "why": {
+        "ru": "Неживое мужское слово в biernik не меняется: adres.",
+        "en": "A masculine thing does not change in the accusative: adres."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Godzinę później stoisz przed starym domem. Drzwi otwiera starszy mężczyzna.",
+      "translation": {
+        "ru": "Через час ты стоишь перед старым домом. Дверь открывает пожилой мужчина.",
+        "en": "An hour later you are standing in front of an old house. An elderly man opens the door."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что у тебя есть что-то, что принадлежит ему",
+        "en": "Say that you have something that belongs to him"
+      },
+      "before": "Mam coś, co należy do ",
+      "after": ".",
+      "options": [
+        "pana",
+        "pan",
+        "panu"
+      ],
+      "accepted": [
+        "pana"
+      ],
+      "translation": {
+        "ru": "У меня есть кое-что, что принадлежит вам.",
+        "en": "I have something that belongs to you."
+      },
+      "why": {
+        "ru": "Należeć do требует dopełniacz: do pana.",
+        "en": "Należeć do needs the genitive: do pana."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Janek",
+      "text": "Mój portfel! Myślałem, że go zgubiłem. Szukałem go cały dzień, a potem było już za późno.",
+      "translation": {
+        "ru": "Мой кошелёк! Я думал, что потерял его. Искал его целый день, а потом было уже слишком поздно.",
+        "en": "My wallet! I thought I had lost it. I looked for it all day, and then it was too late."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, пришла ли она к кинотеатру",
+        "en": "Ask if she came to the cinema"
+      },
+      "before": "Czy ona ",
+      "after": " pod kino?",
+      "options": [
+        "przyszedł",
+        "przyszła",
+        "przyszło"
+      ],
+      "accepted": [
+        "przyszła"
+      ],
+      "translation": {
+        "ru": "Она пришла к кинотеатру?",
+        "en": "Did she come to the cinema?"
+      },
+      "why": {
+        "ru": "Она: przyszła. Он: przyszedł. Как «пришла» и «пришёл».",
+        "en": "She: przyszła. He: przyszedł."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Janek",
+      "text": "Nie mogła. Przecież nigdy nie dostała tego listu. Tydzień później wyjechała do Gdańska.",
+      "translation": {
+        "ru": "Не могла. Она ведь так и не получила это письмо. Через неделю она уехала в Гданьск.",
+        "en": "She could not. She never got the letter. A week later she left for Gdansk."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, пробовал ли он её найти. Слово: szukać",
+        "en": "Ask if he ever looked for her. The word: szukać"
+      },
+      "before": "Nigdy jej pan nie ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "szukał"
+      ],
+      "translation": {
+        "ru": "Вы никогда её не искали?",
+        "en": "Did you never look for her?"
+      },
+      "why": {
+        "ru": "Pan + форма для «он»: szukał. И двойное отрицание: nigdy nie.",
+        "en": "Pan + the form for “he”: szukał. And two negatives: nigdy nie."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Janek",
+      "text": "Bałem się. Łatwiej jest żyć z pytaniem niż ze złą odpowiedzią.",
+      "translation": {
+        "ru": "Я боялся. Легче жить с вопросом, чем с плохим ответом.",
+        "en": "I was afraid. It is easier to live with a question than with a bad answer."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Предложи отправить письмо сейчас",
+        "en": "Suggest sending the letter now"
+      },
+      "before": "Niech pan ",
+      "after": " ten list teraz!",
+      "options": [
+        "wysłać",
+        "wysłał",
+        "wyśle"
+      ],
+      "accepted": [
+        "wyśle"
+      ],
+      "translation": {
+        "ru": "Отправьте это письмо сейчас!",
+        "en": "Send this letter now!"
+      },
+      "why": {
+        "ru": "Вежливая просьба: niech pan + форма для «он», wyśle.",
+        "en": "A polite suggestion: niech pan + the form for “he”, wyśle."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Po dwóch tygodniach dzwoni twój telefon.",
+      "translation": {
+        "ru": "Через две недели звонит твой телефон.",
+        "en": "Two weeks later your phone rings."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Janek",
+      "text": "Odpisała! Nigdy nie wyszła za mąż. Pyta, dlaczego list szedł ponad trzydzieści lat.",
+      "translation": {
+        "ru": "Она ответила! Она так и не вышла замуж. Спрашивает, почему письмо шло больше тридцати лет.",
+        "en": "She has written back! She never got married. She asks why the letter took more than thirty years."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Порадуйся за него",
+        "en": "Say that you are happy for him"
+      },
+      "before": "Bardzo się ",
+      "after": "!",
+      "options": [
+        "cieszę",
+        "cieszy",
+        "cieszysz"
+      ],
+      "accepted": [
+        "cieszę"
+      ],
+      "translation": {
+        "ru": "Я очень рад за вас!",
+        "en": "I am so happy!"
+      },
+      "why": {
+        "ru": "Cieszyć się: ja się cieszę. Дословно «радуюсь».",
+        "en": "Cieszyć się: ja się cieszę."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Janek",
+      "text": "W sobotę o szóstej spotykamy się pod kinem. Tylko że tam jest teraz bank.",
+      "translation": {
+        "ru": "В субботу в шесть мы встречаемся у кинотеатра. Только там теперь банк.",
+        "en": "We are meeting at the cinema on Saturday at six. Only now there is a bank there."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что это не важно, главное, что она придёт",
+        "en": "Say that it does not matter, what counts is that she comes"
+      },
+      "before": "To nieważne. Ważne, ",
+      "after": " ona przyjdzie.",
+      "options": [],
+      "accepted": [
+        "że"
+      ],
+      "translation": {
+        "ru": "Это неважно. Важно, что она придёт.",
+        "en": "It does not matter. What matters is that she will come."
+      },
+      "why": {
+        "ru": "«Что» между частями фразы это że. Перед ним запятая, как в русском.",
+        "en": "“That” between two clauses is że, with a comma before it."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "W sobotę przechodzisz obok banku. Na schodach siedzi dwoje starszych ludzi i je lody.",
+      "translation": {
+        "ru": "В субботу ты проходишь мимо банка. На ступеньках сидят двое пожилых людей и едят мороженое.",
+        "en": "On Saturday you walk past the bank. Two elderly people are sitting on the steps, eating ice cream."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -327,7 +327,7 @@ export function ExamTest({ exam, test: testId }: { exam: Exam; test: string }) {
         </>
       ) : (
         <>
-          <p className="screen-about">{t("testIntro", { count: total })}</p>
+          <p className="screen-about">{t(test.is_full ? "testIntroFull" : "testIntro", { count: total })}</p>
           <ol className="test-parts">
             {test.parts.map((part) => (
               <li key={part.code} data-state={part.state} data-next={part === next}>

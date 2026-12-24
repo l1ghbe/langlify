@@ -1,0 +1,483 @@
+{
+  "skill": "pl.sentence.mix",
+  "sources": [
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-pma-001",
+      "kind": "word",
+      "before": "Idę do ",
+      "after": ".",
+      "options": [
+        "szkołę",
+        "szkole",
+        "szkoły"
+      ],
+      "accepted": [
+        "szkoły"
+      ],
+      "translation": {
+        "ru": "Я иду в школу.",
+        "en": "I am going to school."
+      },
+      "reason": {
+        "ru": "Подсказка это do: после него dopełniacz, szkoła → szkoły.",
+        "en": "The clue is do: it takes the genitive, szkoła → szkoły."
+      },
+      "mistakes": {
+        "szkołę": {
+          "ru": "Это biernik. Do всегда требует dopełniacz: szkoły.",
+          "en": "This is the accusative. Do always takes the genitive: szkoły."
+        },
+        "szkole": {
+          "ru": "Szkole отвечает на «где»: w szkole. А здесь «куда» с do.",
+          "en": "Szkole answers “where”: w szkole. Here it is “where to” with do."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-002",
+      "kind": "word",
+      "before": "Lubię ",
+      "after": " z mlekiem.",
+      "options": [
+        "herbata",
+        "herbatę",
+        "herbaty"
+      ],
+      "accepted": [
+        "herbatę"
+      ],
+      "translation": {
+        "ru": "Я люблю чай с молоком.",
+        "en": "I like tea with milk."
+      },
+      "reason": {
+        "ru": "Подсказка это lubię без nie: biernik, herbatę.",
+        "en": "The clue is lubię without nie: the accusative, herbatę."
+      },
+      "mistakes": {
+        "herbata": {
+          "ru": "Herbata это форма из словаря. Lubię «что»: herbatę.",
+          "en": "Herbata is the dictionary form. You like something: herbatę."
+        },
+        "herbaty": {
+          "ru": "Herbaty нужно после «нет»: nie lubię herbaty.",
+          "en": "Herbaty comes after a “not”: nie lubię herbaty."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-003",
+      "kind": "word",
+      "before": "Nie lubię ",
+      "after": ".",
+      "options": [
+        "kawy",
+        "kawę",
+        "kawa"
+      ],
+      "accepted": [
+        "kawy"
+      ],
+      "translation": {
+        "ru": "Я не люблю кофе.",
+        "en": "I do not like coffee."
+      },
+      "reason": {
+        "ru": "Nie меняет biernik на dopełniacz: lubię kawę, но nie lubię kawy.",
+        "en": "Nie turns the accusative into the genitive: lubię kawę, but nie lubię kawy."
+      },
+      "mistakes": {
+        "kawę": {
+          "ru": "Kawę было бы без nie: lubię kawę.",
+          "en": "Kawę would be right without nie: lubię kawę."
+        },
+        "kawa": {
+          "ru": "Kawa это форма из словаря.",
+          "en": "Kawa is the dictionary form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-004",
+      "kind": "word",
+      "before": "Moja mama jest ",
+      "after": ".",
+      "options": [
+        "lekarka",
+        "lekarkę",
+        "lekarką"
+      ],
+      "accepted": [
+        "lekarką"
+      ],
+      "translation": {
+        "ru": "Моя мама врач.",
+        "en": "My mother is a doctor."
+      },
+      "reason": {
+        "ru": "Jest кем? Lekarką, как русское «работает врачом».",
+        "en": "After jest the job takes the instrumental: lekarką."
+      },
+      "mistakes": {
+        "lekarka": {
+          "ru": "После jest профессия стоит в narzędnik: lekarką.",
+          "en": "After jest a job goes into the instrumental: lekarką."
+        },
+        "lekarkę": {
+          "ru": "Lekarkę это biernik: znam lekarkę.",
+          "en": "Lekarkę is the accusative: znam lekarkę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-005",
+      "kind": "word",
+      "before": "Mieszkam w ",
+      "after": ".",
+      "options": [
+        "Kraków",
+        "Krakowie",
+        "Krakowa"
+      ],
+      "accepted": [
+        "Krakowie"
+      ],
+      "translation": {
+        "ru": "Я живу в Кракове.",
+        "en": "I live in Krakow."
+      },
+      "reason": {
+        "ru": "W «где» требует miejscownik: w Krakowie. В русском тоже -е.",
+        "en": "W meaning “where” takes the locative: w Krakowie."
+      },
+      "mistakes": {
+        "Kraków": {
+          "ru": "Kraków это форма из словаря. Где? W Krakowie.",
+          "en": "Kraków is the dictionary form. Where? W Krakowie."
+        },
+        "Krakowa": {
+          "ru": "Krakowa нужно после do или z: jadę do Krakowa.",
+          "en": "Krakowa comes after do or z: jadę do Krakowa."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-006",
+      "kind": "word",
+      "before": "Jadę do pracy ",
+      "after": ".",
+      "options": [
+        "autobusem",
+        "autobus",
+        "autobusie"
+      ],
+      "accepted": [
+        "autobusem"
+      ],
+      "translation": {
+        "ru": "Я еду на работу на автобусе.",
+        "en": "I go to work by bus."
+      },
+      "reason": {
+        "ru": "Транспорт стоит в narzędnik без предлога: autobusem, как «автобусом».",
+        "en": "Transport takes the instrumental with no preposition: autobusem."
+      },
+      "mistakes": {
+        "autobus": {
+          "ru": "Едем «чем»: autobusem.",
+          "en": "You go “by” something: autobusem."
+        },
+        "autobusie": {
+          "ru": "Autobusie отвечает на «где»: w autobusie.",
+          "en": "Autobusie answers “where”: w autobusie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-007",
+      "kind": "word",
+      "before": "Mój brat ",
+      "after": " po polsku.",
+      "options": [
+        "mówię",
+        "mówią",
+        "mówi"
+      ],
+      "accepted": [
+        "mówi"
+      ],
+      "translation": {
+        "ru": "Мой брат говорит по-польски.",
+        "en": "My brother speaks Polish."
+      },
+      "reason": {
+        "ru": "Брат это «он»: mówi.",
+        "en": "A brother is “he”: mówi."
+      },
+      "mistakes": {
+        "mówię": {
+          "ru": "Mówię говорю я.",
+          "en": "Mówię goes with ja."
+        },
+        "mówią": {
+          "ru": "Mówią говорят они.",
+          "en": "Mówią goes with oni."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-008",
+      "kind": "word",
+      "before": "Rozmawiam z ",
+      "after": ".",
+      "options": [
+        "siostrę",
+        "siostrą",
+        "siostry"
+      ],
+      "accepted": [
+        "siostrą"
+      ],
+      "translation": {
+        "ru": "Я разговариваю с сестрой.",
+        "en": "I am talking to my sister."
+      },
+      "reason": {
+        "ru": "Z «с кем» требует narzędnik: z siostrą.",
+        "en": "Z meaning “with” takes the instrumental: z siostrą."
+      },
+      "mistakes": {
+        "siostrę": {
+          "ru": "Siostrę это biernik: mam siostrę.",
+          "en": "Siostrę is the accusative: mam siostrę."
+        },
+        "siostry": {
+          "ru": "Siostry значит «сёстры» или «сестры».",
+          "en": "Siostry is “sisters” or “of a sister”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-009",
+      "kind": "word",
+      "before": "Poproszę wodę bez ",
+      "after": ".",
+      "options": [
+        "gazu",
+        "gaz",
+        "gazem"
+      ],
+      "accepted": [
+        "gazu"
+      ],
+      "translation": {
+        "ru": "Воду без газа, пожалуйста.",
+        "en": "Still water, please."
+      },
+      "reason": {
+        "ru": "Bez + dopełniacz: gaz → gazu.",
+        "en": "Bez + genitive: gaz → gazu."
+      },
+      "mistakes": {
+        "gaz": {
+          "ru": "После bez всегда dopełniacz: gazu.",
+          "en": "After bez it is always the genitive: gazu."
+        },
+        "gazem": {
+          "ru": "Gazem это «с газом»: z gazem.",
+          "en": "Gazem is “with gas”: z gazem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-010",
+      "kind": "word",
+      "before": "W domu są dwa ",
+      "after": ".",
+      "options": [
+        "pokój",
+        "pokoi",
+        "pokoje"
+      ],
+      "accepted": [
+        "pokoje"
+      ],
+      "translation": {
+        "ru": "В доме две комнаты.",
+        "en": "There are two rooms in the house."
+      },
+      "reason": {
+        "ru": "Два, три, четыре: обычное множественное, pokoje.",
+        "en": "Two, three and four take the plain plural: pokoje."
+      },
+      "mistakes": {
+        "pokój": {
+          "ru": "Pokój это одна комната.",
+          "en": "Pokój is one room."
+        },
+        "pokoi": {
+          "ru": "Pokoi нужно с пяти: pięć pokoi.",
+          "en": "Pokoi comes from five up: pięć pokoi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-011",
+      "kind": "order",
+      "accepted": [
+        "To jest prezent dla mamy"
+      ],
+      "extra": [
+        "mama"
+      ],
+      "translation": {
+        "ru": "Это подарок для мамы.",
+        "en": "This is a present for mum."
+      },
+      "reason": {
+        "ru": "Dla + dopełniacz: mama → mamy.",
+        "en": "Dla + genitive: mama → mamy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-012",
+      "kind": "order",
+      "accepted": [
+        "Nie mam dzisiaj czasu",
+        "Dzisiaj nie mam czasu",
+        "Nie mam czasu dzisiaj"
+      ],
+      "extra": [
+        "czas"
+      ],
+      "translation": {
+        "ru": "У меня сегодня нет времени.",
+        "en": "I have no time today."
+      },
+      "reason": {
+        "ru": "Nie mam требует dopełniacz: czas → czasu.",
+        "en": "Nie mam takes the genitive: czas → czasu."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-013",
+      "kind": "correct",
+      "accepted": [
+        "Kupuję chleb i wodę."
+      ],
+      "wrong": "Kupuję chleb i woda.",
+      "translation": {
+        "ru": "Я покупаю хлеб и воду.",
+        "en": "I am buying bread and water."
+      },
+      "reason": {
+        "ru": "Покупаю «что»: biernik, woda → wodę. Chleb не меняется.",
+        "en": "You buy something: the accusative, woda → wodę. Chleb stays the same."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pma-014",
+      "kind": "translate",
+      "accepted": [
+        "Pracuję w banku.",
+        "Ja pracuję w banku."
+      ],
+      "hint": "pracować, bank",
+      "translation": {
+        "ru": "Я работаю в банке.",
+        "en": "I work at a bank."
+      },
+      "reason": {
+        "ru": "Pracować → pracuję, а «где» это miejscownik: w banku.",
+        "en": "Pracować → pracuję, and “where” is the locative: w banku."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

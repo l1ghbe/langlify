@@ -1,4 +1,5 @@
 from datetime import timedelta
+from typing import Any
 
 from fastapi.testclient import TestClient
 
@@ -34,12 +35,17 @@ def test_a_typed_answer_needs_its_marks(client: TestClient) -> None:
 
 
 def test_a_finished_story_stays_finished(client: TestClient, clock: Clock) -> None:
-    first, *_ = client.get("/api/home").json()["stories"]
-    assert (first["code"], first["step"]) == ("pl.story.cafe", 0)
+    def cafe() -> dict[str, Any]:
+        stories = client.get("/api/home").json()["stories"]
+        found: dict[str, Any] = next(x for x in stories if x["code"] == "pl.story.cafe")
+        return found
+
+    first = cafe()
+    assert first["step"] == 0
     client.put(f"{URL}/progress", json={"step": first["total"]})
     clock.now += timedelta(days=1)
     client.put(f"{URL}/progress", json={"step": 0})
-    first, *_ = client.get("/api/home").json()["stories"]
+    first = cafe()
     assert (first["step"], first["is_completed"]) == (0, True)
     assert client.put(f"{URL}/progress", json={"step": 99}).status_code == 404
     assert client.get("/api/stories/nope").status_code == 404

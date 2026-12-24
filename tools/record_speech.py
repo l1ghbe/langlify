@@ -35,7 +35,11 @@ VOICES = {
 }
 # The names of men in the texts of each language. A new language needs its own line.
 MEN = {
-    "pl": {"On", "Robert", "Kelner", "Marek", "Klient", "Gość", "Pan przy oknie", "Sprzedawca", "B", "D"},
+    "pl": {
+        "On", "Robert", "Kelner", "Marek", "Klient", "Gość", "Pan przy oknie", "Sprzedawca", "B", "D",
+        "Janek", "Kuba", "Kurier", "Olek", "Pan Nowak", "Paweł", "Pudełko", "Sąsiad", "Tomek",
+        "Weterynarz", "Wujek", "Zawiadowca",
+    },
     "de": {
         "Alter Mann", "Busfahrer", "Caruso", "Dieter", "Gast", "Herr Krüger", "Herr Lang", "Herr Otto",
         "Herr Yilmaz", "Jonas", "Kellner", "Kollege", "Lehrer", "Mann", "Moderator", "Murat", "Paul",
@@ -95,7 +99,7 @@ def main():
             form = SAID_BY_A_MAN.get(language)
             is_man = line["speaker"] in MEN[language] or bool(form and form.search(line["text"]))
             voice = voices[is_man]
-            save(read_aloud(voice, line["text"]), voice.config.sample_rate, audio_dir / line["file"])
+            save(read_aloud(voice, line["text"], 1.0 if line.get("is_natural") else PACE), voice.config.sample_rate, audio_dir / line["file"])
 
         with ThreadPoolExecutor(4) as pool:
             list(pool.map(record, new))

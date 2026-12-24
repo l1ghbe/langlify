@@ -102,6 +102,22 @@ def test_an_unfinished_try_can_be_dropped(client: TestClient) -> None:
 
 
 def test_right_options_are_not_always_in_the_same_place() -> None:
-    for part in mock_exam().parts:
-        places = [q.options.index(q.answer) for q in part.questions.values() if q.options]
-        assert max(places.count(place) for place in set(places)) <= len(places) / 2, part.part
+    [page] = read_content(get_settings().content_dir).exams
+    for test in page.tests:
+        for part in test.parts:
+            places = [q.options.index(q.answer) for q in part.questions.values() if q.options]
+            most = max(places.count(place) for place in set(places))
+            assert most <= len(places) / 2, (test.id, part.part)
+
+
+def test_the_second_test_is_as_long_as_the_exam_and_has_its_own_result(client: TestClient) -> None:
+    [page] = read_content(get_settings().content_dir).exams
+    minutes = {part.code: (part.minutes, part.points) for part in page.parts}
+    for part in page.tests[1].parts:
+        # One point for one answer, as many as at the exam.
+        assert (part.minutes, len(part.questions)) == minutes[part.part]
+
+    start(client, "listening")
+    second = client.get(URL.replace("first", "second")).json()
+    assert not second["is_started"]
+    assert client.get(URL).json()["is_started"]

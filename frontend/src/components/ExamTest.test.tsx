@@ -41,6 +41,7 @@ const running = (seconds: number) => part({ state: "running", seconds_left: seco
 const mockExam = (parts: TestPart[], changes: Partial<Test> = {}): Test => ({
   title: "Экзамен B1",
   pass_percent: 50,
+  is_full: false,
   is_started: true,
   is_finished: false,
   parts,
@@ -98,6 +99,7 @@ test("answers of one part are sent together, and the result follows", async () =
   expect(save.mock.calls).toEqual([
     [
       "pl.exam.b1",
+      "first",
       "reading",
       { answers: { "notice/a": "Lampa.", "notice/b": "siostry" }, is_finished: true },
     ],
@@ -116,7 +118,7 @@ test("the part is closed when its time is over", async () => {
   fireEvent.click(await screen.findByLabelText("Winda."));
   await act(() => vi.advanceTimersByTimeAsync(2500));
   await waitFor(() => expect(screen.getByRole("heading", { name: "Результат" })).toBeTruthy());
-  expect(save.mock.lastCall?.[2]).toEqual({ answers: { "notice/a": "Winda." }, is_finished: true });
+  expect(save.mock.lastCall?.[3]).toEqual({ answers: { "notice/a": "Winda." }, is_finished: true });
 });
 
 test("an answer is not lost when the screen is closed at once", async () => {
@@ -124,5 +126,5 @@ test("an answer is not lost when the screen is closed at once", async () => {
   const { unmount } = show(mockExam([running(60)]));
   fireEvent.click(await screen.findByLabelText("Winda."));
   unmount();
-  expect(save.mock.calls[0]?.[2]).toEqual({ answers: { "notice/a": "Winda." }, is_finished: false });
+  expect(save.mock.calls[0]?.[3]).toEqual({ answers: { "notice/a": "Winda." }, is_finished: false });
 });

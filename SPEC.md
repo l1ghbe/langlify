@@ -129,6 +129,14 @@ letters and sounds instead of grammar. A level with a mock exam, like the Polish
   ones with more mistakes first.
 - The result is a guide, not a certificate: the test does not check speaking and writing.
 - All tasks are our own. Tasks of official exams and textbooks are never copied.
+- Only Polish has a copy of a state exam. The other languages have level tests, and that is enough.
+
+**Writing and speaking.** The page of A0, A1 and A2 also has short tasks to write and to say, like the ones for
+B1 on the exam tab: the points to cover, useful phrases, a checklist and a sample. A text is saved as a draft. A
+spoken sample can be heard. The user assesses both, and nothing is recorded.
+
+**Everything together.** Each level from A1 ends with a mixed topic: cases and verbs in new sentences, not told
+which rule is needed. It is what a real sentence asks.
 
 **For a new language** it is one file for each level, `content/<language>/levels/<level>.json`, written from
 the official programme of that language, for example the Goethe-Institut for German, the Instituto
@@ -179,15 +187,19 @@ The exam tab has, in this order:
 4. **Mock test:** listening, reading and grammar, one after another, each with its own time. The
    server keeps the time, so a reload does not stop it. A recording can be played twice. Nothing tells
    how it goes until the last part is finished. Then: right answers in each part, whether that is the
-   needed 50%, and every answer with its reason. Our tasks are fewer than at the exam, so the time is
-   shorter too, and the screen says so.
+   needed 50%, and every answer with its reason. There are two versions. The first is short, with less
+   time, and the screen says so. The second is as long as the exam: 25, 45 and 45 minutes, 30 questions in
+   each part, 5 + 5 + 8 tasks. Its kinds of tasks follow the sheets that the State Commission publishes from
+   past sessions (short texts with a, b, c; TAK or NIE; missing pieces; titles; comparing; changing a
+   sentence; prepositions from a box with one extra). The texts are our own.
 
 The app never shows a predicted exam result. It reports only what it measured: listening, reading
 and grammar.
 
 **Recorded speech.** Every text with a button to listen has a file in `content/<language>/audio/`. The files are
 made once, on a laptop, with the free program Piper (`tools/record_speech.py`), so listening sends nothing
-to other services, costs nothing and sounds the same on every device. Each language has a woman's and a
+to other services, costs nothing and sounds the same on every device. Recordings are a
+little slower than real speech, except the B1 stories, which have its speed. Each language has a woman's and a
 man's voice, and people in a dialogue get the one that fits. If a file is missing, the voice of the device
 reads the text; if there is none either, the text is open for reading.
 
@@ -221,7 +233,7 @@ are not shown.
 
 | Content | Amount |
 | --- | --- |
-| A1 stories | 3 |
+| Stories | 11: one for A0, four for A1, three for A2, three for B1 |
 | Case topics | 7: nominative, genitive, dative, accusative, instrumental, locative, vocative |
 | Verb topics | 7: present, past and future tense, verb aspect, the imperative, the conditional, verbs of motion. Aspect has a second part, how to form a pair |
 | Sentence topics | 8: adjectives (A1, A2), pronouns and linking words (A1, A2, B1), groups with a man and comparing (A2), `który`, conditions and reported speech (B1) |
@@ -550,11 +562,12 @@ An attempt and its review card are saved in one transaction.
 | `POST /api/exercises/{id}/attempts` | Check an answer and save it |
 | `GET /api/reviews/due` | Cards that are due now |
 | `GET /api/sections/{code}/comparison` | One word in every topic of a section |
-| `GET /api/exams/{code}/test` | The latest try. Tasks only of the part that is running, results only at the end |
-| `POST /api/exams/{code}/test/parts/{part}/start` | Start a part. The first one starts a new try |
-| `PUT /api/exams/{code}/test/parts/{part}/answers` | Save or finish; the server decides whether time is up |
-| `DELETE /api/exams/{code}/test` | Forget an unfinished try |
+| `GET /api/exams/{code}/tests/{test}` | The latest try. Tasks only of the part that is running, results only at the end |
+| `POST /api/exams/{code}/tests/{test}/parts/{part}/start` | Start a part. The first one starts a new try |
+| `PUT /api/exams/{code}/tests/{test}/parts/{part}/answers` | Save or finish; the server decides whether time is up |
+| `DELETE /api/exams/{code}/tests/{test}` | Forget an unfinished try |
 | `PUT /api/exams/{code}/parts/{part}/prompts/{prompt}/draft` | Save the draft of a text and its checklist |
+| `PUT /api/levels/{code}/prompts/{prompt}/draft` | Save the draft of a text for a level |
 | `GET /api/progress` | Results by skill |
 | `PATCH /api/me` | Change the interface or explanation language, the level, the exam or its date |
 | `POST /api/reports` | Report a mistake in the content |
@@ -820,7 +833,8 @@ Two steps, each with its own pull requests:
 13. The missing A1, A2 and B1 topics. Done.
 14. **One language to the end.** No new language starts until Polish goes from zero to B1 without gaps:
     every level listens, reads, writes and speaks, old phrases come back, and a native speaker has read the
-    texts. In this order: repetition and the way through a level (done), stories for A2 and B1, writing
-    and speaking at every level, a second mock exam. German follows by the same list.
+    texts. Done: repetition and the way through a level, stories at every level, writing and speaking at
+    every level, mixed topics, a full-length mock exam. Left for people: a native speaker. German follows by
+    the same list.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.

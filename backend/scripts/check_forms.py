@@ -322,7 +322,8 @@ def check_text(name: str, texts: list[str]) -> None:
         for text in texts
         # A gap is not a word.
         for _, _, (word, _, tag, _, _) in dictionary.analyse(text.replace("_", ""))
-        if tag == "ign"
+        # "A" to "H" name the pieces of a task.
+        if tag == "ign" and not (len(word) == 1 and word.isupper())
     }
     report(not unknown, name, *sorted(unknown))
 
@@ -346,7 +347,7 @@ def check_exam_texts(content: Content) -> None:
             }
             for name, texts in groups.items():
                 check_text(f"{practice.part} {name}", texts)
-        for test, part in ((test, part) for test in page.tests for part in test.parts):
+        for test, part in ((item, part) for item in page.tests for part in item.parts):
             for task in part.tasks:
                 texts = [line.text for line in task.lines]
                 for item in task.questions:
