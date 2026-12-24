@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.school",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-sch-001",
+      "kind": "word",
+      "before": "Ich habe die Prüfung ",
+      "after": ". Jetzt feiern wir!",
+      "options": [
+        "gemacht",
+        "durchgefallen",
+        "bestanden"
+      ],
+      "accepted": [
+        "bestanden"
+      ],
+      "translation": {
+        "ru": "Я сдал экзамен. Теперь празднуем!",
+        "en": "I have passed the exam. Now let us celebrate!"
+      },
+      "reason": {
+        "ru": "Bestehen: сдать успешно.",
+        "en": "Bestehen: to pass."
+      },
+      "mistakes": {
+        "gemacht": {
+          "ru": "Gemacht значит только «сдавал». А праздновать стоит результат.",
+          "en": "Gemacht only says that you took it. The party is for the result."
+        },
+        "durchgefallen": {
+          "ru": "Провал не празднуют, и нужно было бы bin.",
+          "en": "Nobody celebrates failing, and it would need bin."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-002",
+      "kind": "word",
+      "before": "Der Lehrer hat in meinem Text zwei ",
+      "after": " gefunden.",
+      "options": [
+        "Noten",
+        "Fehler",
+        "Klassen"
+      ],
+      "accepted": [
+        "Fehler"
+      ],
+      "translation": {
+        "ru": "Учитель нашёл в моём тексте две ошибки.",
+        "en": "The teacher found two mistakes in my text."
+      },
+      "reason": {
+        "ru": "Der Fehler, die Fehler: слово не меняется.",
+        "en": "Der Fehler, die Fehler: the word stays the same."
+      },
+      "mistakes": {
+        "Noten": {
+          "ru": "Оценки ставят, а не находят в тексте.",
+          "en": "A teacher gives marks and does not find them in a text."
+        },
+        "Klassen": {
+          "ru": "Klasse это класс с учениками.",
+          "en": "Klasse is a class of pupils."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-003",
+      "kind": "word",
+      "before": "Am Nachmittag mache ich meine ",
+      "after": ".",
+      "options": [
+        "Hausaufgaben",
+        "Schule",
+        "Klasse"
+      ],
+      "accepted": [
+        "Hausaufgaben"
+      ],
+      "translation": {
+        "ru": "После обеда я делаю домашнее задание.",
+        "en": "In the afternoon I do my homework."
+      },
+      "reason": {
+        "ru": "Haus дом, Aufgabe задание.",
+        "en": "Haus is a house, Aufgabe is a task."
+      },
+      "mistakes": {
+        "Schule": {
+          "ru": "В школу ходят, а делают задания.",
+          "en": "You go to school, but you do homework."
+        },
+        "Klasse": {
+          "ru": "Klasse это класс.",
+          "en": "Klasse is a class."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-004",
+      "kind": "word",
+      "before": "In Deutschland ist die Eins die beste ",
+      "after": ".",
+      "options": [
+        "Prüfung",
+        "Fach",
+        "Note"
+      ],
+      "accepted": [
+        "Note"
+      ],
+      "translation": {
+        "ru": "В Германии единица лучшая оценка.",
+        "en": "In Germany a one is the best mark."
+      },
+      "reason": {
+        "ru": "Eins sehr gut, sechs sehr schlecht.",
+        "en": "Eins is very good, sechs is very bad."
+      },
+      "mistakes": {
+        "Prüfung": {
+          "ru": "Единица это не экзамен, а оценка.",
+          "en": "A one is not an exam but a mark."
+        },
+        "Fach": {
+          "ru": "Das Fach среднего рода, это предмет.",
+          "en": "Das Fach is neuter and means a subject."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-005",
+      "kind": "word",
+      "before": "Biologie ist ein interessantes ",
+      "after": ".",
+      "options": [
+        "Klasse",
+        "Fach",
+        "Unterricht"
+      ],
+      "accepted": [
+        "Fach"
+      ],
+      "translation": {
+        "ru": "Биология интересный предмет.",
+        "en": "Biology is an interesting subject."
+      },
+      "reason": {
+        "ru": "Das Fach это школьный предмет, а ещё полка.",
+        "en": "Das Fach is a school subject, and also a compartment."
+      },
+      "mistakes": {
+        "Klasse": {
+          "ru": "Die Klasse женского рода, а здесь ein interessantes.",
+          "en": "Die Klasse is feminine, and here it says ein interessantes."
+        },
+        "Unterricht": {
+          "ru": "Der Unterricht мужского рода и без ein.",
+          "en": "Der Unterricht is masculine and has no ein."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-006",
+      "kind": "word",
+      "before": "Er hat nicht gelernt und ist ",
+      "after": ".",
+      "options": [
+        "durchgefallen",
+        "bestanden",
+        "gelernt"
+      ],
+      "accepted": [
+        "durchgefallen"
+      ],
+      "translation": {
+        "ru": "Он не учил и провалился.",
+        "en": "He did not study, and he failed."
+      },
+      "reason": {
+        "ru": "Durchfallen: ist durchgefallen.",
+        "en": "Durchfallen: ist durchgefallen."
+      },
+      "mistakes": {
+        "bestanden": {
+          "ru": "Bestanden стоит с haben, и это успех.",
+          "en": "Bestanden takes haben, and it means success."
+        },
+        "gelernt": {
+          "ru": "Он как раз не учил.",
+          "en": "He did not study at all."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-007",
+      "kind": "word",
+      "before": "Heute fällt der ",
+      "after": " aus, die Lehrerin ist krank.",
+      "options": [
+        "Fehler",
+        "Note",
+        "Unterricht"
+      ],
+      "accepted": [
+        "Unterricht"
+      ],
+      "translation": {
+        "ru": "Сегодня уроков не будет, учительница болеет.",
+        "en": "There are no lessons today, the teacher is ill."
+      },
+      "reason": {
+        "ru": "Ausfallen: отменяться.",
+        "en": "Ausfallen: to be cancelled."
+      },
+      "mistakes": {
+        "Fehler": {
+          "ru": "Ошибка не отменяется.",
+          "en": "A mistake is not cancelled."
+        },
+        "Note": {
+          "ru": "Die Note женского рода.",
+          "en": "Die Note is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-008",
+      "kind": "word",
+      "before": "Wir müssen für den Test ",
+      "after": ".",
+      "options": [
+        "bestehen",
+        "lernen",
+        "durchfallen"
+      ],
+      "accepted": [
+        "lernen"
+      ],
+      "translation": {
+        "ru": "Нам нужно готовиться к тесту.",
+        "en": "We have to study for the test."
+      },
+      "reason": {
+        "ru": "Lernen für: готовиться к.",
+        "en": "Lernen für: to study for."
+      },
+      "mistakes": {
+        "bestehen": {
+          "ru": "Сдают сам тест, а для него учат.",
+          "en": "You pass the test itself, but you study for it."
+        },
+        "durchfallen": {
+          "ru": "Провалиться никто не обязан.",
+          "en": "Nobody has to fail."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-009",
+      "kind": "word",
+      "before": "Am letzten Schultag gibt es das ",
+      "after": ".",
+      "options": [
+        "Zeugnis",
+        "Prüfung",
+        "Hausaufgabe"
+      ],
+      "accepted": [
+        "Zeugnis"
+      ],
+      "translation": {
+        "ru": "В последний день учёбы выдают табель.",
+        "en": "On the last day of school you get your report."
+      },
+      "reason": {
+        "ru": "Das Zeugnis: оценки на одном листе.",
+        "en": "Das Zeugnis: all your marks on one sheet."
+      },
+      "mistakes": {
+        "Prüfung": {
+          "ru": "Die Prüfung женского рода и бывает раньше.",
+          "en": "Die Prüfung is feminine and comes earlier."
+        },
+        "Hausaufgabe": {
+          "ru": "Die Hausaufgabe женского рода.",
+          "en": "Die Hausaufgabe is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-010",
+      "kind": "word",
+      "before": "Mein Sohn geht in die dritte ",
+      "after": ".",
+      "options": [
+        "Note",
+        "Fach",
+        "Klasse"
+      ],
+      "accepted": [
+        "Klasse"
+      ],
+      "translation": {
+        "ru": "Мой сын ходит в третий класс.",
+        "en": "My son is in the third class."
+      },
+      "reason": {
+        "ru": "In die dritte Klasse gehen: учиться в третьем классе.",
+        "en": "In die dritte Klasse gehen: to be in the third year."
+      },
+      "mistakes": {
+        "Note": {
+          "ru": "Оценку получают, а не ходят в неё.",
+          "en": "You get a mark, you do not go into it."
+        },
+        "Fach": {
+          "ru": "Das Fach среднего рода.",
+          "en": "Das Fach is neuter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Um neun Uhr.",
+        "In der Schule.",
+        "Schwer, aber ich habe bestanden."
+      ],
+      "accepted": [
+        "Schwer, aber ich habe bestanden."
+      ],
+      "say": "Wie war die Prüfung?",
+      "translation": {
+        "ru": "Как прошёл экзамен?",
+        "en": "How was the exam?"
+      },
+      "reason": {
+        "ru": "«Трудно, но я сдал.» Wie war спрашивает о впечатлении.",
+        "en": "“Hard, but I passed.” Wie war asks for your impression."
+      },
+      "mistakes": {
+        "Um neun Uhr.": {
+          "ru": "Это «В девять часов.» Wie war спрашивает о впечатлении.",
+          "en": "This says “At nine o'clock.” Wie war asks for your impression."
+        },
+        "In der Schule.": {
+          "ru": "Это «В школе.» Wie war спрашивает о впечатлении.",
+          "en": "This says “At school.” Wie war asks for your impression."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ja, ich habe eine Eins.",
+        "Nein, die Schule ist groß.",
+        "Klar, was verstehst du nicht?"
+      ],
+      "accepted": [
+        "Klar, was verstehst du nicht?"
+      ],
+      "say": "Kannst du mir bei den Hausaufgaben helfen?",
+      "translation": {
+        "ru": "Можешь помочь мне с домашним заданием?",
+        "en": "Can you help me with my homework?"
+      },
+      "reason": {
+        "ru": "«Конечно, что тебе непонятно?» Helfen bei: помочь с чем-то.",
+        "en": "“Sure, what do you not understand?” Helfen bei: to help with something."
+      },
+      "mistakes": {
+        "Ja, ich habe eine Eins.": {
+          "ru": "Это «Да, у меня единица.» Helfen bei: помочь с чем-то.",
+          "en": "This says “Yes, I have got a one.” Helfen bei: to help with something."
+        },
+        "Nein, die Schule ist groß.": {
+          "ru": "Это «Нет, школа большая.» Helfen bei: помочь с чем-то.",
+          "en": "This says “No, the school is big.” Helfen bei: to help with something."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-013",
+      "kind": "listen",
+      "accepted": [
+        "Die Prüfung dauert zwei Stunden."
+      ],
+      "extra": [
+        "acht",
+        "zwanzig"
+      ],
+      "translation": {
+        "ru": "Экзамен длится два часа.",
+        "en": "The exam takes two hours."
+      },
+      "reason": {
+        "ru": "die Prüfung: экзамен.",
+        "en": "die Prüfung: exam."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sch-014",
+      "kind": "listen",
+      "accepted": [
+        "Sie hat die Prüfung bestanden."
+      ],
+      "extra": [
+        "ist",
+        "gehen"
+      ],
+      "translation": {
+        "ru": "Она сдала экзамен.",
+        "en": "She has passed the exam."
+      },
+      "reason": {
+        "ru": "bestehen: успешно сдать.",
+        "en": "bestehen: pass (an exam)."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.renting",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-rnt-001",
+      "kind": "word",
+      "before": "Es ist kalt, weil die ",
+      "after": " nicht funktioniert.",
+      "options": [
+        "Kaution",
+        "Miete",
+        "Heizung"
+      ],
+      "accepted": [
+        "Heizung"
+      ],
+      "translation": {
+        "ru": "Холодно, потому что отопление не работает.",
+        "en": "It is cold because the heating does not work."
+      },
+      "reason": {
+        "ru": "Heizen топить, die Heizung отопление.",
+        "en": "Heizen is to heat, die Heizung is the heating."
+      },
+      "mistakes": {
+        "Kaution": {
+          "ru": "Kaution это залог, деньги.",
+          "en": "Kaution is a deposit, money."
+        },
+        "Miete": {
+          "ru": "Miete платят, она не работает и не ломается.",
+          "en": "You pay the Miete, it does not work or break."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-002",
+      "kind": "word",
+      "before": "Wir haben keine eigene Wohnung, wir ",
+      "after": " eine.",
+      "options": [
+        "vermieten",
+        "mieten",
+        "kaufen"
+      ],
+      "accepted": [
+        "mieten"
+      ],
+      "translation": {
+        "ru": "У нас нет своей квартиры, мы снимаем.",
+        "en": "We do not own a flat, we rent one."
+      },
+      "reason": {
+        "ru": "Mieten снимать, vermieten сдавать.",
+        "en": "Mieten is to rent, vermieten is to let."
+      },
+      "mistakes": {
+        "vermieten": {
+          "ru": "Vermieten может тот, у кого квартира есть.",
+          "en": "Only an owner can vermieten."
+        },
+        "kaufen": {
+          "ru": "Купленная была бы своей.",
+          "en": "If you bought it, it would be your own."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-003",
+      "kind": "word",
+      "before": "Beim Einzug bezahlt man eine ",
+      "after": " von zwei Monatsmieten.",
+      "options": [
+        "Kaution",
+        "Nebenkosten",
+        "Heizung"
+      ],
+      "accepted": [
+        "Kaution"
+      ],
+      "translation": {
+        "ru": "При въезде платят залог в размере аренды за два месяца.",
+        "en": "When you move in you pay a deposit of two months' rent."
+      },
+      "reason": {
+        "ru": "Die Kaution: залог, его возвращают.",
+        "en": "Die Kaution: a deposit, you get it back."
+      },
+      "mistakes": {
+        "Nebenkosten": {
+          "ru": "Nebenkosten платят каждый месяц, и это множественное число.",
+          "en": "Nebenkosten are paid every month, and they are plural."
+        },
+        "Heizung": {
+          "ru": "Отопление это не сумма.",
+          "en": "Heating is not a sum of money."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-004",
+      "kind": "word",
+      "before": "Die Musik ist zu laut. Der Nachbar will sich ",
+      "after": ".",
+      "options": [
+        "umziehen",
+        "bewerben",
+        "beschweren"
+      ],
+      "accepted": [
+        "beschweren"
+      ],
+      "translation": {
+        "ru": "Музыка слишком громкая. Сосед хочет пожаловаться.",
+        "en": "The music is too loud. The neighbour wants to complain."
+      },
+      "reason": {
+        "ru": "Sich beschweren über: жаловаться на.",
+        "en": "Sich beschweren über: to complain about."
+      },
+      "mistakes": {
+        "umziehen": {
+          "ru": "Sich umziehen это переодеться.",
+          "en": "Sich umziehen is to change clothes."
+        },
+        "bewerben": {
+          "ru": "Sich bewerben это подать заявку на работу.",
+          "en": "Sich bewerben is to apply for a job."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-005",
+      "kind": "word",
+      "before": "Wir ",
+      "after": " im Mai um, die neue Wohnung ist größer.",
+      "options": [
+        "wohnen",
+        "ziehen",
+        "fahren"
+      ],
+      "accepted": [
+        "ziehen"
+      ],
+      "translation": {
+        "ru": "В мае мы переезжаем, новая квартира больше.",
+        "en": "We are moving in May, the new flat is bigger."
+      },
+      "reason": {
+        "ru": "Umziehen: wir ziehen ... um.",
+        "en": "Umziehen: wir ziehen ... um."
+      },
+      "mistakes": {
+        "wohnen": {
+          "ru": "Wohnen не бывает с um.",
+          "en": "Wohnen does not go with um."
+        },
+        "fahren": {
+          "ru": "Umfahren это «объехать».",
+          "en": "Umfahren is to drive round something."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-006",
+      "kind": "word",
+      "before": "Die Miete ist 600 Euro, dazu kommen 150 Euro ",
+      "after": ".",
+      "options": [
+        "Nebenkosten",
+        "Kaution",
+        "Vermieter"
+      ],
+      "accepted": [
+        "Nebenkosten"
+      ],
+      "translation": {
+        "ru": "Аренда 600 евро, плюс 150 евро коммунальных.",
+        "en": "The rent is 600 euros, plus 150 euros for additional costs."
+      },
+      "reason": {
+        "ru": "Neben рядом, Kosten расходы.",
+        "en": "Neben is beside, Kosten are costs."
+      },
+      "mistakes": {
+        "Kaution": {
+          "ru": "Залог платят один раз.",
+          "en": "You pay a deposit only once."
+        },
+        "Vermieter": {
+          "ru": "Vermieter это человек.",
+          "en": "Vermieter is a person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-007",
+      "kind": "word",
+      "before": "Der Aufzug ist ",
+      "after": ", wir müssen die Treppe nehmen.",
+      "options": [
+        "offen",
+        "neu",
+        "kaputt"
+      ],
+      "accepted": [
+        "kaputt"
+      ],
+      "translation": {
+        "ru": "Лифт сломан, придётся идти по лестнице.",
+        "en": "The lift is broken, we have to take the stairs."
+      },
+      "reason": {
+        "ru": "Kaputt: сломан.",
+        "en": "Kaputt: broken."
+      },
+      "mistakes": {
+        "offen": {
+          "ru": "В открытый лифт можно войти.",
+          "en": "You can get into a lift that is open."
+        },
+        "neu": {
+          "ru": "Новый лифт работал бы.",
+          "en": "A new lift would work."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-008",
+      "kind": "word",
+      "before": "Unsere Nachbarn feiern jede Nacht. Der ",
+      "after": " ist furchtbar!",
+      "options": [
+        "Vermieter",
+        "Lärm",
+        "Stock"
+      ],
+      "accepted": [
+        "Lärm"
+      ],
+      "translation": {
+        "ru": "Соседи празднуют каждую ночь. Шум ужасный!",
+        "en": "Our neighbours have a party every night. The noise is terrible!"
+      },
+      "reason": {
+        "ru": "Der Lärm: неприятный шум.",
+        "en": "Der Lärm: unpleasant noise."
+      },
+      "mistakes": {
+        "Vermieter": {
+          "ru": "Шумят соседи, а не хозяин.",
+          "en": "The neighbours make the noise, not the landlord."
+        },
+        "Stock": {
+          "ru": "Stock это этаж.",
+          "en": "Stock is a floor."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-009",
+      "kind": "word",
+      "before": "Meine Oma wohnt im ",
+      "after": ", sie muss keine Treppen steigen.",
+      "options": [
+        "Erdgeschoss",
+        "dritten Stock",
+        "Aufzug"
+      ],
+      "accepted": [
+        "Erdgeschoss"
+      ],
+      "translation": {
+        "ru": "Бабушка живёт на первом этаже, ей не нужно подниматься по лестнице.",
+        "en": "My grandmother lives on the ground floor and has no stairs to climb."
+      },
+      "reason": {
+        "ru": "Erde земля: этаж на уровне земли.",
+        "en": "Erde is earth: the floor at the level of the ground."
+      },
+      "mistakes": {
+        "dritten Stock": {
+          "ru": "На третий этаж нужно подниматься.",
+          "en": "To the third floor you have to climb."
+        },
+        "Aufzug": {
+          "ru": "В лифте не живут.",
+          "en": "Nobody lives in a lift."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-010",
+      "kind": "word",
+      "before": "Fragen Sie den ",
+      "after": ", ob Sie einen Hund haben dürfen.",
+      "options": [
+        "Lärm",
+        "Vertrag",
+        "Vermieter"
+      ],
+      "accepted": [
+        "Vermieter"
+      ],
+      "translation": {
+        "ru": "Спросите хозяина, можно ли вам держать собаку.",
+        "en": "Ask the landlord if you may keep a dog."
+      },
+      "reason": {
+        "ru": "Der Vermieter сдаёт, der Mieter снимает.",
+        "en": "Der Vermieter lets, der Mieter rents."
+      },
+      "mistakes": {
+        "Lärm": {
+          "ru": "Шум не ответит.",
+          "en": "Noise will not answer."
+        },
+        "Vertrag": {
+          "ru": "Договор можно прочитать, а спрашивают человека.",
+          "en": "You can read a contract, but you ask a person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nein, sie hat drei Zimmer.",
+        "Ja, Sie können sie morgen besichtigen.",
+        "Im dritten Stock."
+      ],
+      "accepted": [
+        "Ja, Sie können sie morgen besichtigen."
+      ],
+      "say": "Ist die Wohnung noch frei?",
+      "translation": {
+        "ru": "Квартира ещё свободна?",
+        "en": "Is the flat still available?"
+      },
+      "reason": {
+        "ru": "«Да, завтра можете её посмотреть.» Eine Wohnung besichtigen это посмотреть квартиру.",
+        "en": "“Yes, you can see it tomorrow.” Eine Wohnung besichtigen is to view a flat."
+      },
+      "mistakes": {
+        "Nein, sie hat drei Zimmer.": {
+          "ru": "Это «Нет, в ней три комнаты.» Eine Wohnung besichtigen это посмотреть квартиру.",
+          "en": "This says “No, it has three rooms.” Eine Wohnung besichtigen is to view a flat."
+        },
+        "Im dritten Stock.": {
+          "ru": "Это «На третьем этаже.» Eine Wohnung besichtigen это посмотреть квартиру.",
+          "en": "This says “On the third floor.” Eine Wohnung besichtigen is to view a flat."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ja, ich höre gern Musik.",
+        "Oh, Entschuldigung, natürlich!",
+        "Die Miete ist hoch."
+      ],
+      "accepted": [
+        "Oh, Entschuldigung, natürlich!"
+      ],
+      "say": "Könnten Sie bitte die Musik leiser machen?",
+      "translation": {
+        "ru": "Не могли бы вы сделать музыку тише?",
+        "en": "Could you please turn the music down?"
+      },
+      "reason": {
+        "ru": "«Ой, извините, конечно!» Könnten Sie это вежливая просьба, на неё соглашаются.",
+        "en": "“Oh, sorry, of course!” Könnten Sie is a polite request, and you agree to it."
+      },
+      "mistakes": {
+        "Ja, ich höre gern Musik.": {
+          "ru": "Это «Да, я люблю слушать музыку.» Könnten Sie это вежливая просьба, на неё соглашаются.",
+          "en": "This says “Yes, I like listening to music.” Könnten Sie is a polite request, and you agree to it."
+        },
+        "Die Miete ist hoch.": {
+          "ru": "Это «Аренда высокая.» Könnten Sie это вежливая просьба, на неё соглашаются.",
+          "en": "This says “The rent is high.” Könnten Sie is a polite request, and you agree to it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-013",
+      "kind": "listen",
+      "accepted": [
+        "Ein Nachbar hat sich beschwert."
+      ],
+      "extra": [
+        "schlafen",
+        "den"
+      ],
+      "translation": {
+        "ru": "Один сосед пожаловался.",
+        "en": "A neighbour has complained."
+      },
+      "reason": {
+        "ru": "der Nachbar: сосед.",
+        "en": "der Nachbar: neighbour."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rnt-014",
+      "kind": "listen",
+      "accepted": [
+        "Das Büro ist im Erdgeschoss."
+      ],
+      "extra": [
+        "kann",
+        "mich"
+      ],
+      "translation": {
+        "ru": "Офис на первом этаже.",
+        "en": "The office is on the ground floor."
+      },
+      "reason": {
+        "ru": "das Erdgeschoss: первый этаж.",
+        "en": "das Erdgeschoss: ground floor."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

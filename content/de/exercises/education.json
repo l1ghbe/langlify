@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.education",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-edu-001",
+      "kind": "word",
+      "before": "Meine Tochter ",
+      "after": " an der Universität Wien.",
+      "options": [
+        "lernt",
+        "arbeitet sich",
+        "studiert"
+      ],
+      "accepted": [
+        "studiert"
+      ],
+      "translation": {
+        "ru": "Моя дочь учится в Венском университете.",
+        "en": "My daughter is studying at the University of Vienna."
+      },
+      "reason": {
+        "ru": "Studieren: только в вузе.",
+        "en": "Studieren: only at a university."
+      },
+      "mistakes": {
+        "lernt": {
+          "ru": "О вузе говорят studieren.",
+          "en": "For a university use studieren."
+        },
+        "arbeitet sich": {
+          "ru": "Arbeiten стоит без sich.",
+          "en": "Arbeiten does not take sich."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-002",
+      "kind": "word",
+      "before": "Nach dem ",
+      "after": " kann man an der Universität studieren.",
+      "options": [
+        "Kindergarten",
+        "Abitur",
+        "Erfolg"
+      ],
+      "accepted": [
+        "Abitur"
+      ],
+      "translation": {
+        "ru": "После абитура можно учиться в университете.",
+        "en": "After the Abitur you can study at a university."
+      },
+      "reason": {
+        "ru": "Das Abitur: экзамен в конце гимназии.",
+        "en": "Das Abitur: the exam at the end of grammar school."
+      },
+      "mistakes": {
+        "Kindergarten": {
+          "ru": "После садика идут в школу.",
+          "en": "After kindergarten you go to school."
+        },
+        "Erfolg": {
+          "ru": "Успех это не экзамен.",
+          "en": "Success is not an exam."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-003",
+      "kind": "word",
+      "before": "Unser Sohn ist vier und geht in den ",
+      "after": ".",
+      "options": [
+        "Kindergarten",
+        "Abschluss",
+        "Praktikum"
+      ],
+      "accepted": [
+        "Kindergarten"
+      ],
+      "translation": {
+        "ru": "Нашему сыну четыре, и он ходит в детский сад.",
+        "en": "Our son is four and goes to kindergarten."
+      },
+      "reason": {
+        "ru": "Der Kindergarten: «сад детей».",
+        "en": "Der Kindergarten: a “garden of children”."
+      },
+      "mistakes": {
+        "Abschluss": {
+          "ru": "Диплом в четыре года не получают.",
+          "en": "Nobody has a degree at four."
+        },
+        "Praktikum": {
+          "ru": "Das Praktikum среднего рода, и это для взрослых.",
+          "en": "Das Praktikum is neuter, and it is for adults."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-004",
+      "kind": "word",
+      "before": "Ich möchte an dem Kurs ",
+      "after": ".",
+      "options": [
+        "vorbereiten",
+        "besuchen",
+        "teilnehmen"
+      ],
+      "accepted": [
+        "teilnehmen"
+      ],
+      "translation": {
+        "ru": "Я хочу участвовать в курсе.",
+        "en": "I would like to take part in the course."
+      },
+      "reason": {
+        "ru": "Teil часть, nehmen брать: take part.",
+        "en": "Teil is part, nehmen is take: take part."
+      },
+      "mistakes": {
+        "vorbereiten": {
+          "ru": "Vorbereiten требует mich и auf.",
+          "en": "Vorbereiten needs mich and auf."
+        },
+        "besuchen": {
+          "ru": "Besuchen стоит без an: den Kurs besuchen.",
+          "en": "Besuchen has no an: den Kurs besuchen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-005",
+      "kind": "word",
+      "before": "Er bereitet sich ",
+      "after": " die Prüfung vor.",
+      "options": [
+        "für",
+        "auf",
+        "an"
+      ],
+      "accepted": [
+        "auf"
+      ],
+      "translation": {
+        "ru": "Он готовится к экзамену.",
+        "en": "He is preparing for the exam."
+      },
+      "reason": {
+        "ru": "Sich vorbereiten auf: запоминай вместе с auf.",
+        "en": "Sich vorbereiten auf: learn it together with auf."
+      },
+      "mistakes": {
+        "für": {
+          "ru": "Lernen für, но sich vorbereiten auf.",
+          "en": "Lernen für, but sich vorbereiten auf."
+        },
+        "an": {
+          "ru": "An стоит с teilnehmen.",
+          "en": "An goes with teilnehmen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-006",
+      "kind": "word",
+      "before": "In den Ferien macht sie ein ",
+      "after": " in einer Bank.",
+      "options": [
+        "Praktikum",
+        "Studium",
+        "Weiterbildung"
+      ],
+      "accepted": [
+        "Praktikum"
+      ],
+      "translation": {
+        "ru": "На каникулах она проходит практику в банке.",
+        "en": "In the holidays she is doing an internship in a bank."
+      },
+      "reason": {
+        "ru": "Das Praktikum: поработать, чтобы научиться.",
+        "en": "Das Praktikum: working to learn."
+      },
+      "mistakes": {
+        "Studium": {
+          "ru": "Учатся в вузе, а не в банке.",
+          "en": "You study at a university, not in a bank."
+        },
+        "Weiterbildung": {
+          "ru": "Die Weiterbildung женского рода.",
+          "en": "Die Weiterbildung is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-007",
+      "kind": "word",
+      "before": "Viel ",
+      "after": " bei der Prüfung!",
+      "options": [
+        "Fähigkeit",
+        "Abschluss",
+        "Erfolg"
+      ],
+      "accepted": [
+        "Erfolg"
+      ],
+      "translation": {
+        "ru": "Успехов на экзамене!",
+        "en": "Good luck with the exam!"
+      },
+      "reason": {
+        "ru": "Viel Erfolg: так желают удачи в деле.",
+        "en": "Viel Erfolg: this is how you wish success."
+      },
+      "mistakes": {
+        "Fähigkeit": {
+          "ru": "Желают успеха, а не навыка.",
+          "en": "You wish somebody success, not a skill."
+        },
+        "Abschluss": {
+          "ru": "Диплом дают после экзамена.",
+          "en": "You get the degree after the exam."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-008",
+      "kind": "word",
+      "before": "Sie ist seit Juni fertig und hat jetzt einen guten ",
+      "after": ".",
+      "options": [
+        "Universität",
+        "Abschluss",
+        "Studium"
+      ],
+      "accepted": [
+        "Abschluss"
+      ],
+      "translation": {
+        "ru": "Она закончила в июне, и теперь у неё хороший диплом.",
+        "en": "She finished in June and now has a good degree."
+      },
+      "reason": {
+        "ru": "Der Abschluss: то, с чем заканчивают учёбу.",
+        "en": "Der Abschluss: what you finish your studies with."
+      },
+      "mistakes": {
+        "Universität": {
+          "ru": "Die Universität женского рода.",
+          "en": "Die Universität is feminine."
+        },
+        "Studium": {
+          "ru": "Das Studium среднего рода и уже позади.",
+          "en": "Das Studium is neuter and already over."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-009",
+      "kind": "word",
+      "before": "Für den neuen Computerkurs bekomme ich frei, die ",
+      "after": " ist wichtig für die Firma.",
+      "options": [
+        "Weiterbildung",
+        "Kindergarten",
+        "Abitur"
+      ],
+      "accepted": [
+        "Weiterbildung"
+      ],
+      "translation": {
+        "ru": "На новые компьютерные курсы меня отпускают: фирме важно моё обучение.",
+        "en": "I get time off for the new computer course, the training is important for the company."
+      },
+      "reason": {
+        "ru": "Weiter дальше, Bildung образование.",
+        "en": "Weiter is further, Bildung is education."
+      },
+      "mistakes": {
+        "Kindergarten": {
+          "ru": "Kindergarten для детей.",
+          "en": "A Kindergarten is for children."
+        },
+        "Abitur": {
+          "ru": "Das Abitur среднего рода, и это школа.",
+          "en": "Das Abitur is neuter and belongs to school."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-010",
+      "kind": "word",
+      "before": "Gut zuhören ist eine wichtige ",
+      "after": ".",
+      "options": [
+        "Universität",
+        "Erfolg",
+        "Fähigkeit"
+      ],
+      "accepted": [
+        "Fähigkeit"
+      ],
+      "translation": {
+        "ru": "Умение слушать важный навык.",
+        "en": "Listening well is an important skill."
+      },
+      "reason": {
+        "ru": "Fähig способный, die Fähigkeit способность.",
+        "en": "Fähig is able, die Fähigkeit is an ability."
+      },
+      "mistakes": {
+        "Universität": {
+          "ru": "Слушать это не заведение.",
+          "en": "Listening is not a place."
+        },
+        "Erfolg": {
+          "ru": "Der Erfolg мужского рода.",
+          "en": "Der Erfolg is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ich gehe in die zweite Klasse.",
+        "Die Schule ist aus.",
+        "Ich mache eine Ausbildung zum Koch."
+      ],
+      "accepted": [
+        "Ich mache eine Ausbildung zum Koch."
+      ],
+      "say": "Was machst du nach der Schule?",
+      "translation": {
+        "ru": "Что ты будешь делать после школы?",
+        "en": "What are you going to do after school?"
+      },
+      "reason": {
+        "ru": "«Я буду учиться на повара.» Nach der Schule здесь о планах на жизнь.",
+        "en": "“I am going to train as a cook.” Nach der Schule is about plans for life here."
+      },
+      "mistakes": {
+        "Ich gehe in die zweite Klasse.": {
+          "ru": "Это «Я хожу во второй класс.» Nach der Schule здесь о планах на жизнь.",
+          "en": "This says “I am in the second class.” Nach der Schule is about plans for life here."
+        },
+        "Die Schule ist aus.": {
+          "ru": "Это «Уроки закончились.» Nach der Schule здесь о планах на жизнь.",
+          "en": "This says “School is over.” Nach der Schule is about plans for life here."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ich habe zwei Kinder.",
+        "Um halb neun.",
+        "Ich habe Informatik studiert."
+      ],
+      "accepted": [
+        "Ich habe Informatik studiert."
+      ],
+      "say": "Welchen Abschluss haben Sie?",
+      "translation": {
+        "ru": "Какое у вас образование?",
+        "en": "What qualification do you have?"
+      },
+      "reason": {
+        "ru": "«Я изучал информатику.» Так спрашивают на собеседовании.",
+        "en": "“I studied computer science.” You will hear this at an interview."
+      },
+      "mistakes": {
+        "Ich habe zwei Kinder.": {
+          "ru": "Это «У меня двое детей.» Так спрашивают на собеседовании.",
+          "en": "This says “I have two children.” You will hear this at an interview."
+        },
+        "Um halb neun.": {
+          "ru": "Это «В половине девятого.» Так спрашивают на собеседовании.",
+          "en": "This says “At half past eight.” You will hear this at an interview."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-013",
+      "kind": "listen",
+      "accepted": [
+        "Er studiert in Leipzig Medizin."
+      ],
+      "extra": [
+        "man",
+        "ist"
+      ],
+      "translation": {
+        "ru": "Он изучает медицину в Лейпциге.",
+        "en": "He is studying medicine in Leipzig."
+      },
+      "reason": {
+        "ru": "studieren: учиться в вузе.",
+        "en": "studieren: study at university."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-edu-014",
+      "kind": "listen",
+      "accepted": [
+        "Ohne Abschluss ist es schwierig."
+      ],
+      "extra": [
+        "studiert",
+        "kann"
+      ],
+      "translation": {
+        "ru": "Без диплома сложно.",
+        "en": "It is difficult without a qualification."
+      },
+      "reason": {
+        "ru": "der Abschluss: диплом, окончание учёбы.",
+        "en": "der Abschluss: degree, qualification."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

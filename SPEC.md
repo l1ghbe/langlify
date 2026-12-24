@@ -384,14 +384,14 @@ and not with a full table of cases:
 the family, order and buy, make plans and get there. Each stage mixes words with the one rule that they need.
 Every word and phrase can be heard, and every word topic ends with short talks.
 
-`content/de` has 47 topic parts: 3 at A0, 21 at A1, 12 at A2 and 11 at B1. Nouns are always shown with their
+`content/de` has 61 topic parts: 3 at A0, 26 at A1, 15 at A2 and 17 at B1. Nouns are always shown with their
 article. The A1 themes and words follow the word list of the Goethe-Institut; the sentences are our own.
 
 | Level | Grammar | Themes |
 | --- | --- | --- |
-| A1 | articles, present tense, word order, `nicht` and `kein`, Akkusativ, Dativ, `mein`, verbs that split, the past with `haben` | about me, questions, family, home, food, numbers, shopping, time, town, my day and work, health |
-| A2 | the past with `sein`, `war` and `hatte`, `weil`, `dass`, `wenn`, comparison, `sich`, place and direction, endings of adjectives | travel, invitations, clothes, restaurant, forms and offices |
-| B1 | relative clauses, `würde`, passive, Genitiv, `zu` and `um ... zu`, `obwohl` and `trotzdem` | feelings, looking for a job, opinions, media, environment |
+| A1 | articles, present tense, word order, `nicht` and `kein`, Akkusativ, Dativ, `mein`, verbs that split, requests (`Komm!`), the past with `haben` | about me, questions, family, home, food, numbers, shopping, time, town, my day and work, health, months and dates, messages and forms, free time, weather |
+| A2 | the past with `sein`, `war` and `hatte`, `weil`, `dass`, `wenn`, comparison, `sich`, place and direction, endings of adjectives | travel, invitations, clothes, restaurant, forms and offices, school and exams, looks and character, music, films and sport |
+| B1 | relative clauses, `würde`, passive, Genitiv, `zu` and `um ... zu`, `obwohl` and `trotzdem`, the past in stories (`ging`, `kam`), `nachdem`, `bevor` and `als` | feelings, looking for a job, opinions, media, environment, renting and neighbours, education, insurance and money, traditions and society |
 
 Every level has a page and a test: 17 questions at A0 and 37 at each of A1, A2 and B1. B1 has its own test because
 German has no mock exam yet. The pass mark is 60%, as in the Goethe-Zertifikat. The abilities and themes follow the
@@ -401,15 +401,9 @@ and the word lists of the Goethe-Institut. That programme has no grammar by leve
 
 There are six stories: three at A1, two at A2, one at B1.
 
-**What the level pages say is missing:**
+Every ability on the four level pages now leads to a topic.
 
-| Level | No topic yet |
-| --- | --- |
-| A1 | short messages and forms, telling somebody to do something, ordinal numbers and dates, free time, weather |
-| A2 | school and exams, looks and character, sport and music |
-| B1 | the past in stories (`ging`, `kam`), `nachdem`, renting and neighbours, school, insurance and money, traditions |
-
-This is not a full B1 course yet. **Next, in this order:** the missing topics above, one word in every case, second
+This is not a full B1 course yet. **Next, in this order:** one word in every case, second
 parts of the topics that exist, the exam.
 
 Before publishing, LanguageTool checks the spelling and the grammar of all German texts, and the gender of every

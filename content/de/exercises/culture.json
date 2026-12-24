@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.culture",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-clt-001",
+      "kind": "word",
+      "before": "Unsere Mannschaft hat ",
+      "after": "! Wir sind die Besten!",
+      "options": [
+        "verloren",
+        "gesungen",
+        "gewonnen"
+      ],
+      "accepted": [
+        "gewonnen"
+      ],
+      "translation": {
+        "ru": "Наша команда выиграла! Мы лучшие!",
+        "en": "Our team has won! We are the best!"
+      },
+      "reason": {
+        "ru": "Gewinnen, gewonnen, как win, won.",
+        "en": "Gewinnen, gewonnen, like win, won."
+      },
+      "mistakes": {
+        "verloren": {
+          "ru": "Проигравшие не лучшие.",
+          "en": "The best team did not lose."
+        },
+        "gesungen": {
+          "ru": "Gesungen это «пели».",
+          "en": "Gesungen is “sung”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-002",
+      "kind": "word",
+      "before": "Ich bin fast eingeschlafen, der Film war so ",
+      "after": ".",
+      "options": [
+        "spannend",
+        "langweilig",
+        "lustig"
+      ],
+      "accepted": [
+        "langweilig"
+      ],
+      "translation": {
+        "ru": "Я чуть не заснул, такой скучный был фильм.",
+        "en": "I nearly fell asleep, the film was so boring."
+      },
+      "reason": {
+        "ru": "Langweilig: скучный.",
+        "en": "Langweilig: boring."
+      },
+      "mistakes": {
+        "spannend": {
+          "ru": "На захватывающем фильме не засыпают.",
+          "en": "You do not fall asleep in an exciting film."
+        },
+        "lustig": {
+          "ru": "Когда смешно, спать не хочется.",
+          "en": "You are not sleepy when you laugh."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-003",
+      "kind": "word",
+      "before": "Ohne ",
+      "after": " dürfen Sie nicht in den Saal.",
+      "options": [
+        "Eintrittskarte",
+        "Mannschaft",
+        "Fahrkarte"
+      ],
+      "accepted": [
+        "Eintrittskarte"
+      ],
+      "translation": {
+        "ru": "Без билета вам нельзя в зал.",
+        "en": "You may not enter the hall without a ticket."
+      },
+      "reason": {
+        "ru": "Eintritt вход, Karte билет.",
+        "en": "Eintritt is entry, Karte is a ticket."
+      },
+      "mistakes": {
+        "Mannschaft": {
+          "ru": "Команда в зал не пропуск.",
+          "en": "A team is not a pass for the hall."
+        },
+        "Fahrkarte": {
+          "ru": "Fahrkarte это билет на поезд или автобус.",
+          "en": "A Fahrkarte is for a train or a bus."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-004",
+      "kind": "word",
+      "before": "Meine Oma hat mir dieses ",
+      "after": " oft gesungen.",
+      "options": [
+        "Konzert",
+        "Museum",
+        "Lied"
+      ],
+      "accepted": [
+        "Lied"
+      ],
+      "translation": {
+        "ru": "Бабушка часто пела мне эту песню.",
+        "en": "My grandmother often sang me this song."
+      },
+      "reason": {
+        "ru": "Das Lied: песня.",
+        "en": "Das Lied: a song."
+      },
+      "mistakes": {
+        "Konzert": {
+          "ru": "Поют песню, а концерт дают.",
+          "en": "You sing a song, but you give a concert."
+        },
+        "Museum": {
+          "ru": "Музей не поют.",
+          "en": "You cannot sing a museum."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-005",
+      "kind": "word",
+      "before": "Ich spiele ",
+      "after": " zwei Jahren Gitarre.",
+      "options": [
+        "vor",
+        "seit",
+        "für"
+      ],
+      "accepted": [
+        "seit"
+      ],
+      "translation": {
+        "ru": "Я уже два года играю на гитаре.",
+        "en": "I have been playing the guitar for two years."
+      },
+      "reason": {
+        "ru": "Seit + настоящее время: всё ещё играю.",
+        "en": "Seit + the present: I still play."
+      },
+      "mistakes": {
+        "vor": {
+          "ru": "Vor zwei Jahren это «два года назад».",
+          "en": "Vor zwei Jahren is “two years ago”."
+        },
+        "für": {
+          "ru": "Für говорят о сроке впереди.",
+          "en": "Für is about time that is still to come."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-006",
+      "kind": "word",
+      "before": "Der ",
+      "after": " hat in dem Film einen Polizisten gespielt.",
+      "options": [
+        "Schauspieler",
+        "Sänger",
+        "Zuschauer"
+      ],
+      "accepted": [
+        "Schauspieler"
+      ],
+      "translation": {
+        "ru": "Актёр сыграл в фильме полицейского.",
+        "en": "The actor played a policeman in the film."
+      },
+      "reason": {
+        "ru": "Schau показ, Spieler игрок.",
+        "en": "Schau is a show, Spieler is a player."
+      },
+      "mistakes": {
+        "Sänger": {
+          "ru": "Певец поёт, а роль играет актёр.",
+          "en": "A singer sings, and an actor plays a part."
+        },
+        "Zuschauer": {
+          "ru": "Зритель смотрит, а не играет.",
+          "en": "A spectator watches and does not act."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-007",
+      "kind": "word",
+      "before": "Wir haben null zu vier ",
+      "after": ". Wie schade!",
+      "options": [
+        "gewonnen",
+        "trainiert",
+        "verloren"
+      ],
+      "accepted": [
+        "verloren"
+      ],
+      "translation": {
+        "ru": "Мы проиграли ноль четыре. Как жаль!",
+        "en": "We lost nil to four. What a pity!"
+      },
+      "reason": {
+        "ru": "Verlieren, verloren: без ge-.",
+        "en": "Verlieren, verloren: no ge-."
+      },
+      "mistakes": {
+        "gewonnen": {
+          "ru": "Ноль четыре это поражение.",
+          "en": "Nil to four is a defeat."
+        },
+        "trainiert": {
+          "ru": "Счёт бывает в игре, а не на тренировке.",
+          "en": "A score belongs to a match, not to training."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-008",
+      "kind": "word",
+      "before": "Im ",
+      "after": " kann man alte Bilder sehen.",
+      "options": [
+        "Konzert",
+        "Museum",
+        "Lied"
+      ],
+      "accepted": [
+        "Museum"
+      ],
+      "translation": {
+        "ru": "В музее можно посмотреть старые картины.",
+        "en": "You can see old pictures in the museum."
+      },
+      "reason": {
+        "ru": "Das Museum, im Museum.",
+        "en": "Das Museum, im Museum."
+      },
+      "mistakes": {
+        "Konzert": {
+          "ru": "На концерте слушают музыку.",
+          "en": "At a concert you listen to music."
+        },
+        "Lied": {
+          "ru": "Lied это песня.",
+          "en": "Lied is a song."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-009",
+      "kind": "word",
+      "before": "Vor dem großen Spiel müssen wir viel ",
+      "after": ".",
+      "options": [
+        "trainieren",
+        "verlieren",
+        "singen"
+      ],
+      "accepted": [
+        "trainieren"
+      ],
+      "translation": {
+        "ru": "Перед большой игрой нам нужно много тренироваться.",
+        "en": "We have to train a lot before the big match."
+      },
+      "reason": {
+        "ru": "Trainieren, в прошедшем без ge-: trainiert.",
+        "en": "Trainieren, with no ge- in the past: trainiert."
+      },
+      "mistakes": {
+        "verlieren": {
+          "ru": "Проигрывать никто не должен.",
+          "en": "Nobody has to lose."
+        },
+        "singen": {
+          "ru": "К игре готовятся иначе.",
+          "en": "That is not how you prepare for a match."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-010",
+      "kind": "word",
+      "before": "Ich konnte nicht aufhören zu lesen, das Buch war so ",
+      "after": "!",
+      "options": [
+        "langweilig",
+        "ruhig",
+        "spannend"
+      ],
+      "accepted": [
+        "spannend"
+      ],
+      "translation": {
+        "ru": "Я не мог оторваться, такая захватывающая была книга!",
+        "en": "I could not stop reading, the book was so exciting!"
+      },
+      "reason": {
+        "ru": "Spannend: держит в напряжении.",
+        "en": "Spannend: it keeps you in suspense."
+      },
+      "mistakes": {
+        "langweilig": {
+          "ru": "Скучную книгу бросают.",
+          "en": "You put a boring book down."
+        },
+        "ruhig": {
+          "ru": "Ruhig это «тихий».",
+          "en": "Ruhig is “quiet”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Am Freitagabend.",
+        "Zwei Karten, bitte.",
+        "Sehr gut, die Musik war toll."
+      ],
+      "accepted": [
+        "Sehr gut, die Musik war toll."
+      ],
+      "say": "Wie hat dir das Konzert gefallen?",
+      "translation": {
+        "ru": "Как тебе понравился концерт?",
+        "en": "How did you like the concert?"
+      },
+      "reason": {
+        "ru": "«Очень, музыка была классная.» Wie hat dir ... gefallen спрашивает о впечатлении.",
+        "en": "“Very much, the music was great.” Wie hat dir ... gefallen asks for your impression."
+      },
+      "mistakes": {
+        "Am Freitagabend.": {
+          "ru": "Это «В пятницу вечером.» Wie hat dir ... gefallen спрашивает о впечатлении.",
+          "en": "This says “On Friday evening.” Wie hat dir ... gefallen asks for your impression."
+        },
+        "Zwei Karten, bitte.": {
+          "ru": "Это «Два билета, пожалуйста.» Wie hat dir ... gefallen спрашивает о впечатлении.",
+          "en": "This says “Two tickets, please.” Wie hat dir ... gefallen asks for your impression."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Seit fünf Jahren.",
+        "Jeden Abend.",
+        "Mit meiner Schwester."
+      ],
+      "accepted": [
+        "Seit fünf Jahren."
+      ],
+      "say": "Wie lange spielst du schon Klavier?",
+      "translation": {
+        "ru": "Как давно ты играешь на пианино?",
+        "en": "How long have you been playing the piano?"
+      },
+      "reason": {
+        "ru": "«Пять лет.» Wie lange schon и seit всегда вместе.",
+        "en": "“For five years.” Wie lange schon and seit belong together."
+      },
+      "mistakes": {
+        "Jeden Abend.": {
+          "ru": "Это «Каждый вечер.» Wie lange schon и seit всегда вместе.",
+          "en": "This says “Every evening.” Wie lange schon and seit belong together."
+        },
+        "Mit meiner Schwester.": {
+          "ru": "Это «С моей сестрой.» Wie lange schon и seit всегда вместе.",
+          "en": "This says “With my sister.” Wie lange schon and seit belong together."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-013",
+      "kind": "listen",
+      "accepted": [
+        "Sie singt in einem Chor."
+      ],
+      "extra": [
+        "spielt",
+        "war"
+      ],
+      "translation": {
+        "ru": "Она поёт в хоре.",
+        "en": "She sings in a choir."
+      },
+      "reason": {
+        "ru": "singen: петь.",
+        "en": "singen: sing."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clt-014",
+      "kind": "listen",
+      "accepted": [
+        "Der Krimi ist wirklich spannend."
+      ],
+      "extra": [
+        "trainiere",
+        "kennt"
+      ],
+      "translation": {
+        "ru": "Детектив правда захватывающий.",
+        "en": "The crime story is really exciting."
+      },
+      "reason": {
+        "ru": "spannend: захватывающий.",
+        "en": "spannend: exciting."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
