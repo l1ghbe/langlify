@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Dwie godziny.",
+        "W parku.",
+        "W sobotę rano."
+      ],
+      "accepted": [
+        "W sobotę rano."
+      ],
+      "say": "Kiedy masz czas?",
+      "translation": {
+        "ru": "Когда у тебя есть время?",
+        "en": "When are you free?"
+      },
+      "reason": {
+        "ru": "«В субботу утром.» Kiedy это «когда», здесь подходит день недели.",
+        "en": "“On Saturday morning.” Kiedy is “when”, and a day answers it."
+      },
+      "mistakes": {
+        "Dwie godziny.": {
+          "ru": "Это «Два часа.» Kiedy это «когда», здесь подходит день недели.",
+          "en": "This says “Two hours.” Kiedy is “when”, and a day answers it."
+        },
+        "W parku.": {
+          "ru": "Это «В парке.» Kiedy это «когда», здесь подходит день недели.",
+          "en": "This says “In the park.” Kiedy is “when”, and a day answers it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Dzisiaj jest zimno.",
+        "Dzisiaj pracuję.",
+        "Dzisiaj jest środa."
+      ],
+      "accepted": [
+        "Dzisiaj jest środa."
+      ],
+      "say": "Jaki jest dzisiaj dzień?",
+      "translation": {
+        "ru": "Какой сегодня день?",
+        "en": "What day is it today?"
+      },
+      "reason": {
+        "ru": "«Сегодня среда.» Dzień здесь про день недели.",
+        "en": "“Today is Wednesday.” Dzień here is the day of the week."
+      },
+      "mistakes": {
+        "Dzisiaj jest zimno.": {
+          "ru": "Это «Сегодня холодно.» Dzień здесь про день недели.",
+          "en": "This says “It is cold today.” Dzień here is the day of the week."
+        },
+        "Dzisiaj pracuję.": {
+          "ru": "Это «Сегодня я работаю.» Dzień здесь про день недели.",
+          "en": "This says “I am working today.” Dzień here is the day of the week."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-013",
+      "kind": "listen",
+      "accepted": [
+        "W piątek idziemy do kina."
+      ],
+      "extra": [
+        "jest",
+        "wtorek"
+      ],
+      "translation": {
+        "ru": "В пятницу мы идём в кино.",
+        "en": "On Friday we are going to the cinema."
+      },
+      "reason": {
+        "ru": "piątek: пятница.",
+        "en": "piątek: Friday."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wek-014",
+      "kind": "listen",
+      "accepted": [
+        "Sklep jest otwarty w czwartek."
+      ],
+      "extra": [
+        "wieczoru",
+        "siedem"
+      ],
+      "translation": {
+        "ru": "Магазин открыт в четверг.",
+        "en": "The shop is open on Thursday."
+      },
+      "reason": {
+        "ru": "czwartek: четверг.",
+        "en": "czwartek: Thursday."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

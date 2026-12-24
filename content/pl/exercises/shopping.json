@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, jest tani.",
+        "Kartą, proszę.",
+        "Dwa kilogramy, proszę."
+      ],
+      "accepted": [
+        "Kartą, proszę."
+      ],
+      "say": "Płaci pan kartą czy gotówką?",
+      "translation": {
+        "ru": "Вы платите картой или наличными?",
+        "en": "Are you paying by card or in cash?"
+      },
+      "reason": {
+        "ru": "«Картой, пожалуйста.» Нужно выбрать, как платить.",
+        "en": "“By card, please.” You have to choose how to pay."
+      },
+      "mistakes": {
+        "Tak, jest tani.": {
+          "ru": "Это «Да, он дешёвый.» Нужно выбрать, как платить.",
+          "en": "This says “Yes, it is cheap.” You have to choose how to pay."
+        },
+        "Dwa kilogramy, proszę.": {
+          "ru": "Это «Два килограмма, пожалуйста.» Нужно выбрать, как платить.",
+          "en": "This says “Two kilograms, please.” You have to choose how to pay."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nie, zapłacę kartą.",
+        "Tak, to dobra cena.",
+        "Nie, mam swoją."
+      ],
+      "accepted": [
+        "Nie, mam swoją."
+      ],
+      "say": "Czy potrzebuje pani torby?",
+      "translation": {
+        "ru": "Вам нужен пакет?",
+        "en": "Do you need a bag?"
+      },
+      "reason": {
+        "ru": "«Нет, у меня есть своя сумка.» Torba это сумка или пакет. На кассе спрашивают об этом.",
+        "en": "“No, I have my own.” Torba is a bag. They ask this at the checkout."
+      },
+      "mistakes": {
+        "Nie, zapłacę kartą.": {
+          "ru": "Это «Нет, я заплачу картой.» Torba это сумка или пакет. На кассе спрашивают об этом.",
+          "en": "This says “No, I will pay by card.” Torba is a bag. They ask this at the checkout."
+        },
+        "Tak, to dobra cena.": {
+          "ru": "Это «Да, это хорошая цена.» Torba это сумка или пакет. На кассе спрашивают об этом.",
+          "en": "This says “Yes, that is a good price.” Torba is a bag. They ask this at the checkout."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-013",
+      "kind": "listen",
+      "accepted": [
+        "To jest moje nowe ubranie."
+      ],
+      "extra": [
+        "mydło",
+        "szampon"
+      ],
+      "translation": {
+        "ru": "Это моя новая одежда.",
+        "en": "These are my new clothes."
+      },
+      "reason": {
+        "ru": "ubranie: одежда.",
+        "en": "ubranie: clothes."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-shp-014",
+      "kind": "listen",
+      "accepted": [
+        "Gdzie jest mydło?"
+      ],
+      "extra": [
+        "gotówką",
+        "moje"
+      ],
+      "translation": {
+        "ru": "Где мыло?",
+        "en": "Where is the soap?"
+      },
+      "reason": {
+        "ru": "mydło: мыло.",
+        "en": "mydło: soap."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

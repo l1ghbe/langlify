@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oczywiście: ulica Długa 5.",
+        "Tak, rozumiem.",
+        "Nie, dziękuję, mam już."
+      ],
+      "accepted": [
+        "Oczywiście: ulica Długa 5."
+      ],
+      "say": "Czy może pani powtórzyć?",
+      "translation": {
+        "ru": "Вы можете повторить?",
+        "en": "Could you repeat that?"
+      },
+      "reason": {
+        "ru": "«Конечно: улица Длуга, 5.» Человек не расслышал, поэтому адрес говорят ещё раз.",
+        "en": "“Of course: 5 Długa Street.” The person did not catch it, so you say the address again."
+      },
+      "mistakes": {
+        "Tak, rozumiem.": {
+          "ru": "Это «Да, я понимаю.» Человек не расслышал, поэтому адрес говорят ещё раз.",
+          "en": "This says “Yes, I understand.” The person did not catch it, so you say the address again."
+        },
+        "Nie, dziękuję, mam już.": {
+          "ru": "Это «Нет, спасибо, у меня уже есть.» Человек не расслышал, поэтому адрес говорят ещё раз.",
+          "en": "This says “No, thank you, I already have one.” The person did not catch it, so you say the address again."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Od stycznia.",
+        "Bo mieszkam w Polsce.",
+        "Bardzo wolno."
+      ],
+      "accepted": [
+        "Bo mieszkam w Polsce."
+      ],
+      "say": "Dlaczego uczysz się polskiego?",
+      "translation": {
+        "ru": "Почему ты учишь польский?",
+        "en": "Why are you learning Polish?"
+      },
+      "reason": {
+        "ru": "«Потому что я живу в Польше.» Dlaczego это «почему», ответ с bo.",
+        "en": "“Because I live in Poland.” Dlaczego is “why”, and the answer has bo."
+      },
+      "mistakes": {
+        "Od stycznia.": {
+          "ru": "Это «С января.» Dlaczego это «почему», ответ с bo.",
+          "en": "This says “Since January.” Dlaczego is “why”, and the answer has bo."
+        },
+        "Bardzo wolno.": {
+          "ru": "Это «Очень медленно.» Dlaczego это «почему», ответ с bo.",
+          "en": "This says “Very slowly.” Dlaczego is “why”, and the answer has bo."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-013",
+      "kind": "listen",
+      "accepted": [
+        "Czy mówi pan po angielsku?"
+      ],
+      "extra": [
+        "kosztuje",
+        "jesz"
+      ],
+      "translation": {
+        "ru": "Вы говорите по-английски?",
+        "en": "Do you speak English? (To a man.)"
+      },
+      "reason": {
+        "ru": "czy: вопрос «да или нет».",
+        "en": "czy: a yes-or-no question."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ask-014",
+      "kind": "listen",
+      "accepted": [
+        "Czy może pani to napisać?"
+      ],
+      "extra": [
+        "powtórzyć",
+        "idziesz"
+      ],
+      "translation": {
+        "ru": "Вы можете это написать?",
+        "en": "Can you write it down? (To a woman.)"
+      },
+      "reason": {
+        "ru": "napisać: написать.",
+        "en": "napisać: to write down."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

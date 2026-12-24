@@ -1,0 +1,236 @@
+{
+  "skill": "de.case.dative",
+  "name": "Dativ",
+  "title": {
+    "ru": "Кому? С кем? Где?",
+    "en": "To whom? With whom? Where?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Dativ отвечает на три простых вопроса: кому, с кем, где. Запомни три буквы на конце: -m, -r, -m. Der и das становятся dem, а die становится der.",
+      "en": "Dativ answers three simple questions: to whom, with whom, where. Remember the last letters: der and das turn into dem, die turns into der. English keeps the same -m in him and whom."
+    },
+    "example": {
+      "text": "Ich fahre mit [dem] Bus.",
+      "translation": {
+        "ru": "Я еду на автобусе.",
+        "en": "I go by bus."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "После mit (с), bei (у), von (от), zu (к), aus (из), nach (после).",
+        "en": "After mit (with), bei (at), von (from), zu (to), aus (out of), nach (after)."
+      },
+      "example": {
+        "text": "Er spielt mit [dem] Kind.",
+        "translation": {
+          "ru": "Он играет с ребёнком.",
+          "en": "He is playing with the child."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Где? После in, auf, an, если никто никуда не движется.",
+        "en": "Where? After in, auf, an, when nothing moves there."
+      },
+      "example": {
+        "text": "Das Buch liegt auf [dem] Tisch.",
+        "translation": {
+          "ru": "Книга лежит на столе.",
+          "en": "The book is on the table."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кому? После helfen (помогать), danken (благодарить), geben (давать).",
+        "en": "To whom? After helfen (help), danken (thank), geben (give)."
+      },
+      "example": {
+        "text": "Ich helfe [der] Mutter.",
+        "translation": {
+          "ru": "Я помогаю маме.",
+          "en": "I am helping my mother."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Тот самый",
+        "en": "The"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мужской",
+            "en": "masculine"
+          },
+          "base": "der Mann",
+          "form": "[dem] Mann"
+        },
+        {
+          "who": {
+            "ru": "женский",
+            "en": "feminine"
+          },
+          "base": "die Frau",
+          "form": "[der] Frau",
+          "note": {
+            "ru": "Да, та же буква r, что у der.",
+            "en": "Yes, it looks like the masculine der."
+          }
+        },
+        {
+          "who": {
+            "ru": "средний",
+            "en": "neuter"
+          },
+          "base": "das Kind",
+          "form": "[dem] Kind"
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "many"
+          },
+          "base": "die Kinder",
+          "form": "[den] Kinder[n]",
+          "note": {
+            "ru": "И к слову добавляется -n.",
+            "en": "The word itself takes -n too."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Какой-то один",
+        "en": "A"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мужской",
+            "en": "masculine"
+          },
+          "base": "ein Mann",
+          "form": "[einem] Mann",
+          "note": {
+            "ru": "Так же meinem, keinem.",
+            "en": "The same: meinem, keinem."
+          }
+        },
+        {
+          "who": {
+            "ru": "женский",
+            "en": "feminine"
+          },
+          "base": "eine Frau",
+          "form": "[einer] Frau"
+        },
+        {
+          "who": {
+            "ru": "средний",
+            "en": "neuter"
+          },
+          "base": "ein Kind",
+          "form": "[einem] Kind"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Мне, тебе, ему",
+        "en": "Me, you, him"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мне",
+            "en": "to me"
+          },
+          "base": "ich",
+          "form": "[mir]"
+        },
+        {
+          "who": {
+            "ru": "тебе",
+            "en": "to you"
+          },
+          "base": "du",
+          "form": "[dir]"
+        },
+        {
+          "who": {
+            "ru": "ему",
+            "en": "to him"
+          },
+          "base": "er",
+          "form": "[ihm]"
+        },
+        {
+          "who": {
+            "ru": "ей",
+            "en": "to her"
+          },
+          "base": "sie",
+          "form": "[ihr]"
+        },
+        {
+          "who": {
+            "ru": "вам вежливо",
+            "en": "to you, polite"
+          },
+          "base": "Sie",
+          "form": "[Ihnen]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "In dem почти всегда сливается в im, а an dem в am.",
+        "en": "In dem nearly always becomes im, and an dem becomes am."
+      },
+      "example": {
+        "text": "Ich bin [im] Büro.",
+        "translation": {
+          "ru": "Я в офисе.",
+          "en": "I am at the office."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Где или куда? Где: in der Schule. Куда: in die Schule, это Akkusativ.",
+        "en": "Where or where to? Where: in der Schule. Where to: in die Schule, and that is Akkusativ."
+      },
+      "example": {
+        "text": "Das Kind ist in [der] Schule.",
+        "translation": {
+          "ru": "Ребёнок в школе.",
+          "en": "The child is at school."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/cases/dative/functions",
+    "https://elon.io/grammar/german/cases/dative/prepositions",
+    "https://elon.io/grammar/german/cases/dative/dative-verbs",
+    "https://elon.io/grammar/german/choosing/akkusativ-vs-dativ-two-way"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

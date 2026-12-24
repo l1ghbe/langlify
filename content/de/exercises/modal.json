@@ -1,0 +1,485 @@
+{
+  "skill": "de.verb.modal",
+  "sources": [
+    "https://elon.io/grammar/german/verbs/modals/overview",
+    "https://elon.io/grammar/german/verbs/fundamentals/satzklammer",
+    "https://elon.io/grammar/german/errors/modal-and-negation-traps"
+  ],
+  "exercises": [
+    {
+      "id": "de-mod-001",
+      "kind": "word",
+      "before": "Ich ",
+      "after": " einen Tee, bitte.",
+      "options": [
+        "möchten",
+        "möchtest",
+        "möchte"
+      ],
+      "accepted": [
+        "möchte"
+      ],
+      "translation": {
+        "ru": "Я бы хотел чай, пожалуйста.",
+        "en": "I would like a tea, please."
+      },
+      "reason": {
+        "ru": "Ich möchte: так вежливо заказывают.",
+        "en": "Ich möchte is the polite way to order."
+      },
+      "mistakes": {
+        "möchten": {
+          "ru": "Möchten говорят wir и Sie.",
+          "en": "Möchten goes with wir and Sie."
+        },
+        "möchtest": {
+          "ru": "Möchtest это форма для du.",
+          "en": "Möchtest goes with du."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-002",
+      "kind": "word",
+      "before": "Er ",
+      "after": " gut schwimmen.",
+      "options": [
+        "kannt",
+        "kann",
+        "können"
+      ],
+      "accepted": [
+        "kann"
+      ],
+      "translation": {
+        "ru": "Он хорошо плавает.",
+        "en": "He can swim well."
+      },
+      "reason": {
+        "ru": "Ich kann, er kann: одна форма.",
+        "en": "Ich kann, er kann: the same form."
+      },
+      "mistakes": {
+        "kannt": {
+          "ru": "У «он» здесь нет окончания -t.",
+          "en": "There is no -t here."
+        },
+        "können": {
+          "ru": "Können это «мы» или «они».",
+          "en": "Können is for we or they."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-003",
+      "kind": "word",
+      "before": "Ich muss heute ",
+      "after": ".",
+      "options": [
+        "arbeiten",
+        "arbeite",
+        "arbeitet"
+      ],
+      "accepted": [
+        "arbeiten"
+      ],
+      "translation": {
+        "ru": "Мне сегодня нужно работать.",
+        "en": "I have to work today."
+      },
+      "reason": {
+        "ru": "Действие стоит в конце и в форме из словаря.",
+        "en": "The action stands at the end in its dictionary form."
+      },
+      "mistakes": {
+        "arbeite": {
+          "ru": "Изменился уже muss, второй глагол стоит как в словаре.",
+          "en": "Muss has changed already. The second verb stays as in a dictionary."
+        },
+        "arbeitet": {
+          "ru": "Второй глагол не меняется.",
+          "en": "The second verb does not change."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-004",
+      "kind": "word",
+      "before": "",
+      "after": " du mir helfen?",
+      "options": [
+        "Kann",
+        "Können",
+        "Kannst"
+      ],
+      "accepted": [
+        "Kannst"
+      ],
+      "translation": {
+        "ru": "Ты можешь мне помочь?",
+        "en": "Can you help me?"
+      },
+      "reason": {
+        "ru": "Du kannst, а в вопросе глагол первый.",
+        "en": "Du kannst, and in a question the verb is first."
+      },
+      "mistakes": {
+        "Kann": {
+          "ru": "Kann для ich и er, с du нужно -st.",
+          "en": "Kann is for ich and er. With du you need -st."
+        },
+        "Können": {
+          "ru": "Können для wir и Sie.",
+          "en": "Können is for wir and Sie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-005",
+      "kind": "word",
+      "before": "Wir ",
+      "after": " jetzt gehen.",
+      "options": [
+        "muss",
+        "müssen",
+        "müsst"
+      ],
+      "accepted": [
+        "müssen"
+      ],
+      "translation": {
+        "ru": "Нам пора идти.",
+        "en": "We have to go now."
+      },
+      "reason": {
+        "ru": "С wir форма как в словаре: müssen.",
+        "en": "With wir it is the dictionary form: müssen."
+      },
+      "mistakes": {
+        "muss": {
+          "ru": "Muss для ich и er.",
+          "en": "Muss is for ich and er."
+        },
+        "müsst": {
+          "ru": "Müsst для ihr, «вы, друзья».",
+          "en": "Müsst is for ihr, several friends."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-006",
+      "kind": "word",
+      "before": "Hier ",
+      "after": " man nicht rauchen.",
+      "options": [
+        "darf",
+        "dürfen",
+        "darfst"
+      ],
+      "accepted": [
+        "darf"
+      ],
+      "translation": {
+        "ru": "Здесь нельзя курить.",
+        "en": "You may not smoke here."
+      },
+      "reason": {
+        "ru": "Man darf nicht это «нельзя».",
+        "en": "Man darf nicht means “it is not allowed”."
+      },
+      "mistakes": {
+        "dürfen": {
+          "ru": "Man это «кто угодно», один человек: darf.",
+          "en": "Man means “anybody” and counts as one person: darf."
+        },
+        "darfst": {
+          "ru": "Darfst для du.",
+          "en": "Darfst goes with du."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-007",
+      "kind": "word",
+      "before": "Möchtest du etwas ",
+      "after": "?",
+      "options": [
+        "trinkst",
+        "trinke",
+        "trinken"
+      ],
+      "accepted": [
+        "trinken"
+      ],
+      "translation": {
+        "ru": "Хочешь что-нибудь выпить?",
+        "en": "Would you like something to drink?"
+      },
+      "reason": {
+        "ru": "Скобки: möchtest в начале, trinken в конце.",
+        "en": "Brackets: möchtest at the start, trinken at the end."
+      },
+      "mistakes": {
+        "trinkst": {
+          "ru": "Изменился уже möchtest.",
+          "en": "Möchtest has changed already."
+        },
+        "trinke": {
+          "ru": "Второй глагол стоит как в словаре.",
+          "en": "The second verb is in its dictionary form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-008",
+      "kind": "word",
+      "before": "Meine Tochter ",
+      "after": " noch nicht lesen.",
+      "options": [
+        "kannst",
+        "kann",
+        "könnt"
+      ],
+      "accepted": [
+        "kann"
+      ],
+      "translation": {
+        "ru": "Моя дочь ещё не умеет читать.",
+        "en": "My daughter cannot read yet."
+      },
+      "reason": {
+        "ru": "Meine Tochter это «она»: kann.",
+        "en": "Meine Tochter is “she”: kann."
+      },
+      "mistakes": {
+        "kannst": {
+          "ru": "Kannst для du.",
+          "en": "Kannst goes with du."
+        },
+        "könnt": {
+          "ru": "Könnt для ihr, «вы, друзья».",
+          "en": "Könnt is for ihr, several friends."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-009",
+      "kind": "word",
+      "before": "Ich möchte mit Karte ",
+      "after": ".",
+      "options": [
+        "zahlen",
+        "zahle",
+        "zahlt"
+      ],
+      "accepted": [
+        "zahlen"
+      ],
+      "translation": {
+        "ru": "Я хочу заплатить картой.",
+        "en": "I would like to pay by card."
+      },
+      "reason": {
+        "ru": "Действие в конце: zahlen.",
+        "en": "The action goes to the end: zahlen."
+      },
+      "mistakes": {
+        "zahle": {
+          "ru": "Zahle было бы без möchte: ich zahle.",
+          "en": "Zahle goes without möchte: ich zahle."
+        },
+        "zahlt": {
+          "ru": "Второй глагол не меняется.",
+          "en": "The second verb does not change."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-010",
+      "kind": "word",
+      "before": "Du ",
+      "after": " nicht warten.",
+      "options": [
+        "muss",
+        "müssen",
+        "musst"
+      ],
+      "accepted": [
+        "musst"
+      ],
+      "translation": {
+        "ru": "Тебе не обязательно ждать.",
+        "en": "You do not have to wait."
+      },
+      "reason": {
+        "ru": "Du musst nicht это «не обязательно».",
+        "en": "Du musst nicht means “you do not have to”."
+      },
+      "mistakes": {
+        "muss": {
+          "ru": "Muss для ich и er.",
+          "en": "Muss is for ich and er."
+        },
+        "müssen": {
+          "ru": "Müssen для wir и Sie.",
+          "en": "Müssen is for wir and Sie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-011",
+      "kind": "order",
+      "accepted": [
+        "Kann ich hier mit Karte zahlen?",
+        "Kann ich mit Karte hier zahlen?"
+      ],
+      "extra": [
+        "zahle"
+      ],
+      "translation": {
+        "ru": "Можно здесь заплатить картой?",
+        "en": "Can I pay by card here?"
+      },
+      "reason": {
+        "ru": "Kann впереди, zahlen в самом конце.",
+        "en": "Kann comes first, zahlen at the very end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-012",
+      "kind": "order",
+      "accepted": [
+        "Heute muss ich lange arbeiten.",
+        "Ich muss heute lange arbeiten."
+      ],
+      "extra": [
+        "arbeite"
+      ],
+      "translation": {
+        "ru": "Сегодня мне нужно долго работать.",
+        "en": "I have to work long today."
+      },
+      "reason": {
+        "ru": "Muss на втором месте, arbeiten в конце.",
+        "en": "Muss is second, arbeiten is at the end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-013",
+      "kind": "correct",
+      "accepted": [
+        "Er kann gut kochen."
+      ],
+      "wrong": "Er kannt gut kochen.",
+      "translation": {
+        "ru": "Он хорошо готовит.",
+        "en": "He can cook well."
+      },
+      "reason": {
+        "ru": "У er здесь нет -t: er kann, как he can.",
+        "en": "Er takes no -t here: er kann, like he can."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mod-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich möchte Deutsch lernen.",
+        "Ich will Deutsch lernen."
+      ],
+      "hint": "möchten, Deutsch, lernen",
+      "translation": {
+        "ru": "Я хочу учить немецкий.",
+        "en": "I want to learn German."
+      },
+      "reason": {
+        "ru": "Möchte второе, lernen в конце.",
+        "en": "Möchte is second, lernen is at the end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

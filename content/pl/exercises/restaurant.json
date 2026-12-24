@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oczywiście, już przynoszę.",
+        "Tak, deser jest słodki.",
+        "Stolik jest przy oknie."
+      ],
+      "accepted": [
+        "Oczywiście, już przynoszę."
+      ],
+      "say": "Czy mogę prosić o rachunek?",
+      "translation": {
+        "ru": "Можно счёт?",
+        "en": "Could I have the bill?"
+      },
+      "reason": {
+        "ru": "«Конечно, сейчас принесу.» Гость просит счёт, и официант его приносит.",
+        "en": "“Of course, I will bring it now.” A guest asks for the bill, and the waiter brings it."
+      },
+      "mistakes": {
+        "Tak, deser jest słodki.": {
+          "ru": "Это «Да, десерт сладкий.» Гость просит счёт, и официант его приносит.",
+          "en": "This says “Yes, the dessert is sweet.” A guest asks for the bill, and the waiter brings it."
+        },
+        "Stolik jest przy oknie.": {
+          "ru": "Это «Столик у окна.» Гость просит счёт, и официант его приносит.",
+          "en": "This says “The table is by the window.” A guest asks for the bill, and the waiter brings it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, zupa dnia.",
+        "Nie, bez cebuli.",
+        "Tak, dla ilu osób?"
+      ],
+      "accepted": [
+        "Tak, dla ilu osób?"
+      ],
+      "say": "Mają państwo wolny stolik?",
+      "translation": {
+        "ru": "У вас есть свободный столик?",
+        "en": "Do you have a free table?"
+      },
+      "reason": {
+        "ru": "«Да, на сколько человек?» Для столика важно, сколько вас.",
+        "en": "“Yes, for how many people?” For a table it matters how many you are."
+      },
+      "mistakes": {
+        "Tak, zupa dnia.": {
+          "ru": "Это «Да, суп дня.» Для столика важно, сколько вас.",
+          "en": "This says “Yes, the soup of the day.” For a table it matters how many you are."
+        },
+        "Nie, bez cebuli.": {
+          "ru": "Это «Нет, без лука.» Для столика важно, сколько вас.",
+          "en": "This says “No, without onion.” For a table it matters how many you are."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-013",
+      "kind": "listen",
+      "accepted": [
+        "Czy ten stolik jest wolny?"
+      ],
+      "extra": [
+        "talerz",
+        "jemy"
+      ],
+      "translation": {
+        "ru": "Этот столик свободен?",
+        "en": "Is this table free?"
+      },
+      "reason": {
+        "ru": "stolik: столик.",
+        "en": "stolik: table (in a café)."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rst-014",
+      "kind": "listen",
+      "accepted": [
+        "Na drugie danie jest ryba."
+      ],
+      "extra": [
+        "deser",
+        "widelca"
+      ],
+      "translation": {
+        "ru": "На второе рыба.",
+        "en": "The main course is fish."
+      },
+      "reason": {
+        "ru": "danie: блюдо.",
+        "en": "danie: dish."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

@@ -67,6 +67,8 @@ class LearnedLanguage(Base):
     title: Mapped[dict[str, Any]]
     hello: Mapped[str]
     about: Mapped[dict[str, Any]]
+    # The flag and the facts, see LanguagePage.
+    page: Mapped[dict[str, Any]]
 
 
 class RefreshToken(Base):

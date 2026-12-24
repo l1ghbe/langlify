@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Świeci słońce.",
+        "Dzisiaj jest piątek.",
+        "Bardzo ładna kurtka."
+      ],
+      "accepted": [
+        "Świeci słońce."
+      ],
+      "say": "Jaka jest dzisiaj pogoda?",
+      "translation": {
+        "ru": "Какая сегодня погода?",
+        "en": "What is the weather like today?"
+      },
+      "reason": {
+        "ru": "«Светит солнце.» Pogoda это погода.",
+        "en": "“The sun is shining.” Pogoda is the weather."
+      },
+      "mistakes": {
+        "Dzisiaj jest piątek.": {
+          "ru": "Это «Сегодня пятница.» Pogoda это погода.",
+          "en": "This says “Today is Friday.” Pogoda is the weather."
+        },
+        "Bardzo ładna kurtka.": {
+          "ru": "Это «Очень красивая куртка.» Pogoda это погода.",
+          "en": "This says “A very nice jacket.” Pogoda is the weather."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, jest bardzo słonecznie.",
+        "Tak, lubię lato.",
+        "Tak, weź parasol."
+      ],
+      "accepted": [
+        "Tak, weź parasol."
+      ],
+      "say": "Czy pada deszcz?",
+      "translation": {
+        "ru": "Идёт дождь?",
+        "en": "Is it raining?"
+      },
+      "reason": {
+        "ru": "«Да, возьми зонт.» В дождь нужен зонт, parasol.",
+        "en": "“Yes, take an umbrella.” You need an umbrella, parasol, in the rain."
+      },
+      "mistakes": {
+        "Tak, jest bardzo słonecznie.": {
+          "ru": "Это «Да, очень солнечно.» В дождь нужен зонт, parasol.",
+          "en": "This says “Yes, it is very sunny.” You need an umbrella, parasol, in the rain."
+        },
+        "Tak, lubię lato.": {
+          "ru": "Это «Да, я люблю лето.» В дождь нужен зонт, parasol.",
+          "en": "This says “Yes, I like summer.” You need an umbrella, parasol, in the rain."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-013",
+      "kind": "listen",
+      "accepted": [
+        "W Polsce zima jest zimna."
+      ],
+      "extra": [
+        "była",
+        "burza"
+      ],
+      "translation": {
+        "ru": "В Польше зима холодная.",
+        "en": "Winter in Poland is cold."
+      },
+      "reason": {
+        "ru": "zima: зима.",
+        "en": "zima: winter."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wea-014",
+      "kind": "listen",
+      "accepted": [
+        "W górach leży śnieg."
+      ],
+      "extra": [
+        "była",
+        "deszcz"
+      ],
+      "translation": {
+        "ru": "В горах лежит снег.",
+        "en": "There is snow in the mountains."
+      },
+      "reason": {
+        "ru": "śnieg: снег.",
+        "en": "śnieg: snow."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

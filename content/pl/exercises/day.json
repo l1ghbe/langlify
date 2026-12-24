@@ -389,6 +389,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-day-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Siedem godzin.",
+        "O siódmej.",
+        "W sypialni."
+      ],
+      "accepted": [
+        "O siódmej."
+      ],
+      "say": "O której wstajesz?",
+      "translation": {
+        "ru": "Во сколько ты встаёшь?",
+        "en": "What time do you get up?"
+      },
+      "reason": {
+        "ru": "«В семь.» O której спрашивает о времени на часах.",
+        "en": "“At seven.” O której asks for the time on the clock."
+      },
+      "mistakes": {
+        "Siedem godzin.": {
+          "ru": "Это «Семь часов.» O której спрашивает о времени на часах.",
+          "en": "This says “Seven hours.” O której asks for the time on the clock."
+        },
+        "W sypialni.": {
+          "ru": "Это «В спальне.» O której спрашивает о времени на часах.",
+          "en": "This says “In the bedroom.” O której asks for the time on the clock."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-day-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "O dziewiątej.",
+        "Tak, codziennie.",
+        "Odpoczywam i gotuję."
+      ],
+      "accepted": [
+        "Odpoczywam i gotuję."
+      ],
+      "say": "Co robisz wieczorem?",
+      "translation": {
+        "ru": "Что ты делаешь вечером?",
+        "en": "What do you do in the evening?"
+      },
+      "reason": {
+        "ru": "«Отдыхаю и готовлю.» Co robisz ждёт действие.",
+        "en": "“I rest and cook.” Co robisz wants an action."
+      },
+      "mistakes": {
+        "O dziewiątej.": {
+          "ru": "Это «В девять.» Co robisz ждёт действие.",
+          "en": "This says “At nine.” Co robisz wants an action."
+        },
+        "Tak, codziennie.": {
+          "ru": "Это «Да, каждый день.» Co robisz ждёт действие.",
+          "en": "This says “Yes, every day.” Co robisz wants an action."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-day-013",
+      "kind": "listen",
+      "accepted": [
+        "Rano myję się i jem."
+      ],
+      "extra": [
+        "spać",
+        "autobusem"
+      ],
+      "translation": {
+        "ru": "Утром я умываюсь и ем.",
+        "en": "In the morning I wash and eat."
+      },
+      "reason": {
+        "ru": "myję się: я умываюсь.",
+        "en": "myję się: I wash."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-day-014",
+      "kind": "listen",
+      "accepted": [
+        "W niedzielę gotuję obiad."
+      ],
+      "extra": [
+        "wcześnie",
+        "wstaję"
+      ],
+      "translation": {
+        "ru": "В воскресенье я готовлю обед.",
+        "en": "On Sunday I cook dinner."
+      },
+      "reason": {
+        "ru": "gotuję: я готовлю.",
+        "en": "gotuję: I cook."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

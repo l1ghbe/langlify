@@ -73,6 +73,7 @@ backend/app/services/   use cases
 backend/app/api/        HTTP
 backend/app/db/         tables
 content/pl/             rules, words, exercises and exam practice
+tools/                  records the texts that are read aloud, downloads the recordings
 frontend/src/           interface
 docs/python/            notes about the backend (in Russian)
 docs/ci-cd.md           the pipeline, step by step (in Russian)
@@ -95,6 +96,7 @@ Backend, from `backend/`:
 
 ```sh
 uv sync
+uv run python ../tools/audio.py fetch   # the recorded speech
 uv run alembic upgrade head && uv run python -m app.content
 uv run uvicorn app.main:app --reload
 docker compose exec db createdb -U app app_test   # once, for the tests

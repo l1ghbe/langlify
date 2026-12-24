@@ -41,6 +41,7 @@ def test_solution_is_not_sent_before_the_answer(client: TestClient) -> None:
         "wrong",
         "hint",
         "translation",
+        "is_translation_hidden",
         "state",
         "page",
     }

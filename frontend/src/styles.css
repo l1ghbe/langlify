@@ -296,13 +296,13 @@ main {
 }
 
 /* After an answer: the right one is white, as in the word, and the wrong one is crossed out. */
-:is(.endings, .story-options, .key-options) button[data-result="right"] {
+:is(.endings, .replies, .story-options, .key-options) button[data-result="right"] {
   border-color: white;
   background: white;
   color: var(--green);
 }
 
-:is(.endings, .story-options, .key-options) button[data-result="wrong"] {
+:is(.endings, .replies, .story-options, .key-options) button[data-result="wrong"] {
   border-color: rgb(255 255 255 / 0.6);
   border-style: dashed;
   background: transparent;
@@ -311,7 +311,7 @@ main {
   text-decoration-thickness: 0.09em;
 }
 
-:is(.endings, .story-options, .key-options) button[data-result="other"] {
+:is(.endings, .replies, .story-options, .key-options) button[data-result="other"] {
   opacity: 0.45;
 }
 
@@ -421,6 +421,9 @@ main {
 }
 
 .learn-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   font-size: 24px;
   line-height: 30px;
   font-weight: 700;
@@ -437,6 +440,11 @@ main {
     transform var(--time-content) var(--bounce),
     color var(--time-control);
   transform-origin: left bottom;
+}
+
+.learn-fact {
+  font-size: 20px;
+  font-weight: 700;
 }
 
 .learn-now {
@@ -713,6 +721,21 @@ main {
 
 /* A short phone: the phrase and the answers need the place of the header. The way back stays. */
 @media (max-width: 899px) and (max-height: 780px) {
+  /* The answers have to be seen together with the question. */
+  .exercise {
+    gap: 12px;
+    padding-top: 12px;
+  }
+
+  .practice-head ~ .exercise .feedback {
+    min-height: 32px;
+  }
+
+  .replies .ending {
+    min-height: 52px;
+    padding: 4px 14px 8px;
+  }
+
   .page:has(.practice-head) > header {
     display: none;
   }
@@ -873,6 +896,163 @@ main {
 }
 .keys {
   max-width: 1200px;
+}
+
+.home-links {
+  display: grid;
+  gap: 16px;
+}
+
+.home-links .keys-link {
+  margin-top: 0;
+}
+
+@media (min-width: 900px) {
+  .home-links {
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  }
+}
+
+/* A flag. The thin line keeps its edges visible on any background. */
+.flag {
+  display: inline-flex;
+  flex: none;
+  flex-direction: column;
+  width: 42px;
+  height: 27px;
+  border: 2px solid white;
+  overflow: hidden;
+}
+
+.flag[data-direction="columns"] {
+  flex-direction: row;
+}
+
+.flag > span {
+  flex: 1 1 0;
+}
+
+.language-link .flag {
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  width: 66px;
+  height: 42px;
+}
+
+.option-learn .flag {
+  width: 27px;
+  height: 18px;
+  margin-left: auto;
+}
+
+/* The bands unroll one after another. */
+.flag-wide {
+  display: flex;
+  width: 100%;
+  height: clamp(84px, 14vw, 150px);
+  margin: 12px 0 24px;
+}
+
+.flag-wide > span {
+  transform-origin: left;
+  animation: unroll 700ms var(--ease) backwards;
+}
+
+.flag-wide > :nth-child(2) {
+  animation-delay: 110ms;
+}
+
+.flag-wide > :nth-child(3) {
+  animation-delay: 220ms;
+}
+
+@keyframes unroll {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.language-page {
+  font-size: 19px;
+  line-height: 28px;
+}
+
+.language-page ul,
+.language-page ol,
+.language-page dl {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.language-numbers {
+  display: grid;
+  gap: 24px 40px;
+}
+
+.language-numbers strong {
+  display: block;
+  font-family: var(--display);
+  font-size: clamp(76px, 9vw, 128px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+}
+
+.language-part {
+  display: grid;
+  gap: 16px;
+  margin-top: 56px;
+}
+
+.language-part dl > div + div,
+.language-words > li + li,
+.language-history > li + li {
+  margin-top: 22px;
+}
+
+.language-part dt,
+.language-words b {
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.language-part dd {
+  margin: 0;
+}
+
+.language-words strong,
+.language-history strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1.1;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+}
+
+.language-part p,
+.language-part dd {
+  max-width: 34em;
+}
+
+@media (min-width: 900px) {
+  .language-numbers {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .language-part {
+    grid-template-columns: minmax(220px, 1fr) 2.4fr;
+    gap: 40px;
+  }
+
+  .language-history > li {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    align-items: start;
+  }
 }
 .key-shelf {
   display: grid;
@@ -1213,6 +1393,44 @@ h1.sentence-task {
 .hint span {
   font-weight: 700;
   color: var(--pink);
+}
+
+/* A whole sentence is read, not looked at, so its letters are calmer than those of an ending. */
+.reply-said {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: clamp(44px, 12vw, 76px);
+  line-height: 1.02;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+  text-wrap: balance;
+}
+
+.reply .translation,
+.sentence .reply-said ~ .translation {
+  margin-top: 14px;
+}
+
+.translation-open {
+  min-height: 44px;
+  padding: 0;
+}
+
+.replies {
+  display: grid;
+  gap: 10px;
+}
+
+.replies .ending {
+  height: auto;
+  min-height: 60px;
+  padding: 8px 18px 12px;
+  font-family: inherit;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 28px;
+  letter-spacing: normal;
+  text-align: left;
 }
 
 .endings-words .ending {
@@ -3332,6 +3550,31 @@ li:not(:last-child) > .step::before {
 
 .words .signal {
   font-size: 30px;
+}
+
+.words li {
+  position: relative;
+}
+
+/* The word is heard next to where it is read, and no text runs under the button. */
+.words li:has(.listen) > :not(.word-listen) {
+  padding-right: 76px;
+}
+
+.word-listen {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.story-line > .listen {
+  justify-self: start;
+  margin-top: 10px;
+}
+
+.story-line[data-by="me"] > .listen {
+  border-color: currentcolor;
+  color: inherit;
 }
 
 /* The first steps: the sign is the picture. */

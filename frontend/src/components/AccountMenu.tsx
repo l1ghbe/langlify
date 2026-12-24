@@ -1,6 +1,8 @@
 import { type FocusEvent, useEffect, useId, useRef, useState } from "react";
+import type { Flag as FlagData } from "../api/client";
 import { useI18n } from "../i18n";
 import { LEARN, Link, PROFILE, SETTINGS } from "../router";
+import { Flag } from "./Flag";
 
 export const Avatar = ({ name }: { name: string }) => (
   <span className="avatar" aria-hidden="true">
@@ -11,7 +13,7 @@ export const Avatar = ({ name }: { name: string }) => (
 interface Props {
   name: string;
   /** The language that is learned now. A new user has none. */
-  learned?: string | undefined;
+  learned?: { title: string; flag: FlagData } | undefined;
   onSignOut: () => void;
 }
 
@@ -68,7 +70,8 @@ export function AccountMenu({ name, learned, onSignOut }: Props) {
           <li onClick={close}>
             <Link className="option option-learn" href={LEARN}>
               <span>{t("learning")}</span>
-              <b>{learned}</b>
+              <b>{learned.title}</b>
+              <Flag flag={learned.flag} />
             </Link>
           </li>
         )}

@@ -383,6 +383,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "de-fam-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ja, eine Schwester.",
+        "Ja, einen Sohn.",
+        "Ja, einen Mann."
+      ],
+      "accepted": [
+        "Ja, eine Schwester."
+      ],
+      "say": "Hast du Geschwister?",
+      "translation": {
+        "ru": "У тебя есть братья или сёстры?",
+        "en": "Do you have any brothers or sisters?"
+      },
+      "reason": {
+        "ru": "«Да, сестра.» Geschwister это братья и сёстры вместе.",
+        "en": "“Yes, a sister.” Geschwister means brothers and sisters together."
+      },
+      "mistakes": {
+        "Ja, einen Sohn.": {
+          "ru": "Это «Да, сын.» Geschwister это братья и сёстры вместе.",
+          "en": "This says “Yes, a son.” Geschwister means brothers and sisters together."
+        },
+        "Ja, einen Mann.": {
+          "ru": "Это «Да, муж.» Geschwister это братья и сёстры вместе.",
+          "en": "This says “Yes, a husband.” Geschwister means brothers and sisters together."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-fam-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Das ist meine Großmutter.",
+        "Das ist mein Haus.",
+        "Das ist heute."
+      ],
+      "accepted": [
+        "Das ist meine Großmutter."
+      ],
+      "say": "Wer ist das auf dem Foto?",
+      "translation": {
+        "ru": "Кто это на фото?",
+        "en": "Who is that in the photo?"
+      },
+      "reason": {
+        "ru": "«Это моя бабушка.» Wer это «кто», а не «где», хотя похоже на английское where.",
+        "en": "“That is my grandmother.” Wer is “who”. It only looks like the English “where”."
+      },
+      "mistakes": {
+        "Das ist mein Haus.": {
+          "ru": "Это «Это мой дом.» Wer это «кто», а не «где», хотя похоже на английское where.",
+          "en": "This says “That is my house.” Wer is “who”. It only looks like the English “where”."
+        },
+        "Das ist heute.": {
+          "ru": "Это «Это сегодня.» Wer это «кто», а не «где», хотя похоже на английское where.",
+          "en": "This says “That is today.” Wer is “who”. It only looks like the English “where”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-fam-013",
+      "kind": "listen",
+      "accepted": [
+        "Meine Eltern wohnen in Köln."
+      ],
+      "extra": [
+        "gern",
+        "ist"
+      ],
+      "translation": {
+        "ru": "Мои родители живут в Кёльне.",
+        "en": "My parents live in Cologne."
+      },
+      "reason": {
+        "ru": "die Eltern: родители.",
+        "en": "die Eltern: parents."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-fam-014",
+      "kind": "listen",
+      "accepted": [
+        "Mein Mann kommt aus Polen."
+      ],
+      "extra": [
+        "schläft",
+        "arbeitet"
+      ],
+      "translation": {
+        "ru": "Мой муж из Польши.",
+        "en": "My husband is from Poland."
+      },
+      "reason": {
+        "ru": "der Mann: мужчина; муж.",
+        "en": "der Mann: man; husband."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

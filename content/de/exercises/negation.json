@@ -1,0 +1,483 @@
+{
+  "skill": "de.sentence.negation",
+  "sources": [
+    "https://elon.io/grammar/german/choosing/nicht-vs-kein",
+    "https://elon.io/grammar/german/negation/nicht-position",
+    "https://elon.io/grammar/german/articles/kein"
+  ],
+  "exercises": [
+    {
+      "id": "de-neg-001",
+      "kind": "word",
+      "before": "Ich habe ",
+      "after": " Auto.",
+      "options": [
+        "nicht",
+        "keine",
+        "kein"
+      ],
+      "accepted": [
+        "kein"
+      ],
+      "translation": {
+        "ru": "У меня нет машины.",
+        "en": "I do not have a car."
+      },
+      "reason": {
+        "ru": "Ein Auto, значит kein Auto.",
+        "en": "Ein Auto, so kein Auto."
+      },
+      "mistakes": {
+        "nicht": {
+          "ru": "Перед предметом без артикля нужно kein.",
+          "en": "Before a noun without an article you need kein."
+        },
+        "keine": {
+          "ru": "Keine для женского рода, а Auto среднего.",
+          "en": "Keine is for feminine words. Auto is neuter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-002",
+      "kind": "word",
+      "before": "Ich arbeite heute ",
+      "after": ".",
+      "options": [
+        "kein",
+        "nicht",
+        "nein"
+      ],
+      "accepted": [
+        "nicht"
+      ],
+      "translation": {
+        "ru": "Я сегодня не работаю.",
+        "en": "I am not working today."
+      },
+      "reason": {
+        "ru": "Отрицаем действие: nicht.",
+        "en": "You deny an action: nicht."
+      },
+      "mistakes": {
+        "kein": {
+          "ru": "Kein стоит перед предметом, а здесь его нет.",
+          "en": "Kein stands before a noun, and there is none here."
+        },
+        "nein": {
+          "ru": "Nein это отдельный ответ «нет».",
+          "en": "Nein is a separate answer, “no”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-003",
+      "kind": "word",
+      "before": "Das ist ",
+      "after": " richtig.",
+      "options": [
+        "nicht",
+        "kein",
+        "nein"
+      ],
+      "accepted": [
+        "nicht"
+      ],
+      "translation": {
+        "ru": "Это неправильно.",
+        "en": "That is not right."
+      },
+      "reason": {
+        "ru": "Не предмет, поэтому nicht.",
+        "en": "It is not a noun, so nicht."
+      },
+      "mistakes": {
+        "kein": {
+          "ru": "Richtig это «правильно», а не предмет.",
+          "en": "Richtig means “right”. It is not a noun."
+        },
+        "nein": {
+          "ru": "Nein отвечает на вопрос, внутри фразы его нет.",
+          "en": "Nein answers a question. It does not go inside a sentence."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-004",
+      "kind": "word",
+      "before": "Wir haben ",
+      "after": " Milch.",
+      "options": [
+        "nicht",
+        "kein",
+        "keine"
+      ],
+      "accepted": [
+        "keine"
+      ],
+      "translation": {
+        "ru": "У нас нет молока.",
+        "en": "We have no milk."
+      },
+      "reason": {
+        "ru": "Die Milch, поэтому keine.",
+        "en": "Die Milch, so keine."
+      },
+      "mistakes": {
+        "nicht": {
+          "ru": "Milch это предмет без артикля: нужно kein.",
+          "en": "Milch is a noun without an article, so it needs kein."
+        },
+        "kein": {
+          "ru": "Die Milch женского рода, нужно -e.",
+          "en": "Die Milch is feminine and needs -e."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-005",
+      "kind": "word",
+      "before": "",
+      "after": ", danke.",
+      "options": [
+        "Nicht",
+        "Nein",
+        "Kein"
+      ],
+      "accepted": [
+        "Nein"
+      ],
+      "translation": {
+        "ru": "Нет, спасибо.",
+        "en": "No, thank you."
+      },
+      "reason": {
+        "ru": "Отдельное «нет» это nein.",
+        "en": "A separate “no” is nein."
+      },
+      "mistakes": {
+        "Nicht": {
+          "ru": "Nicht работает только внутри фразы.",
+          "en": "Nicht works only inside a sentence."
+        },
+        "Kein": {
+          "ru": "После kein нужен предмет.",
+          "en": "Kein needs a noun after it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-006",
+      "kind": "word",
+      "before": "Er wohnt ",
+      "after": " in Berlin.",
+      "options": [
+        "nicht",
+        "kein",
+        "nein"
+      ],
+      "accepted": [
+        "nicht"
+      ],
+      "translation": {
+        "ru": "Он живёт не в Берлине.",
+        "en": "He does not live in Berlin."
+      },
+      "reason": {
+        "ru": "Nicht стоит прямо перед тем, что неправда.",
+        "en": "Nicht stands right before the part that is not true."
+      },
+      "mistakes": {
+        "kein": {
+          "ru": "Berlin здесь место с предлогом in, а не «какой-то предмет».",
+          "en": "Here Berlin is a place with in, not “a thing”."
+        },
+        "nein": {
+          "ru": "Nein это отдельный ответ.",
+          "en": "Nein is a separate answer."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-007",
+      "kind": "word",
+      "before": "Ich trinke ",
+      "after": " Kaffee.",
+      "options": [
+        "kein",
+        "nicht",
+        "keinen"
+      ],
+      "accepted": [
+        "keinen"
+      ],
+      "translation": {
+        "ru": "Я не пью кофе.",
+        "en": "I do not drink coffee."
+      },
+      "reason": {
+        "ru": "Einen Kaffee, значит keinen Kaffee.",
+        "en": "Einen Kaffee, so keinen Kaffee."
+      },
+      "mistakes": {
+        "kein": {
+          "ru": "Der Kaffee мужского рода, а ты его пьёшь: Akkusativ, -en.",
+          "en": "Der Kaffee is masculine, and you drink it: Akkusativ, -en."
+        },
+        "nicht": {
+          "ru": "Перед предметом без артикля нужно kein.",
+          "en": "Before a noun without an article you need kein."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-008",
+      "kind": "word",
+      "before": "Das ist ",
+      "after": " Problem.",
+      "options": [
+        "nicht",
+        "kein",
+        "keinen"
+      ],
+      "accepted": [
+        "kein"
+      ],
+      "translation": {
+        "ru": "Это не проблема.",
+        "en": "That is not a problem."
+      },
+      "reason": {
+        "ru": "Ein Problem, значит kein Problem.",
+        "en": "Ein Problem, so kein Problem."
+      },
+      "mistakes": {
+        "nicht": {
+          "ru": "Problem это предмет, ему нужно kein.",
+          "en": "Problem is a noun and needs kein."
+        },
+        "keinen": {
+          "ru": "После ist ничего не меняется, и Problem среднего рода.",
+          "en": "Nothing changes after ist, and Problem is neuter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-009",
+      "kind": "word",
+      "before": "Ich verstehe das ",
+      "after": ".",
+      "options": [
+        "nicht",
+        "kein",
+        "nein"
+      ],
+      "accepted": [
+        "nicht"
+      ],
+      "translation": {
+        "ru": "Я этого не понимаю.",
+        "en": "I do not understand that."
+      },
+      "reason": {
+        "ru": "Отрицаем «понимаю»: nicht в конце.",
+        "en": "You deny “understand”: nicht at the end."
+      },
+      "mistakes": {
+        "kein": {
+          "ru": "После kein нужен предмет.",
+          "en": "Kein needs a noun after it."
+        },
+        "nein": {
+          "ru": "Nein это отдельный ответ «нет».",
+          "en": "Nein is a separate answer, “no”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-010",
+      "kind": "word",
+      "before": "Sie hat ",
+      "after": " Geschwister.",
+      "options": [
+        "kein",
+        "nicht",
+        "keine"
+      ],
+      "accepted": [
+        "keine"
+      ],
+      "translation": {
+        "ru": "У неё нет братьев и сестёр.",
+        "en": "She has no brothers or sisters."
+      },
+      "reason": {
+        "ru": "Для «много» всегда keine.",
+        "en": "For more than one it is always keine."
+      },
+      "mistakes": {
+        "kein": {
+          "ru": "Geschwister это несколько человек, нужно -e.",
+          "en": "Geschwister means several people and needs -e."
+        },
+        "nicht": {
+          "ru": "Это предмет без артикля: нужно kein.",
+          "en": "It is a noun without an article, so it needs kein."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-011",
+      "kind": "order",
+      "accepted": [
+        "Ich spreche nicht gut Deutsch."
+      ],
+      "extra": [
+        "kein"
+      ],
+      "translation": {
+        "ru": "Я плохо говорю по-немецки.",
+        "en": "I do not speak German well."
+      },
+      "reason": {
+        "ru": "Дословно «говорю не хорошо»: nicht стоит перед gut.",
+        "en": "Nicht stands right before gut, “well”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-012",
+      "kind": "order",
+      "accepted": [
+        "Wir haben heute keine Zeit.",
+        "Heute haben wir keine Zeit."
+      ],
+      "extra": [
+        "nicht"
+      ],
+      "translation": {
+        "ru": "У нас сегодня нет времени.",
+        "en": "We have no time today."
+      },
+      "reason": {
+        "ru": "Die Zeit это предмет: keine Zeit.",
+        "en": "Die Zeit is a noun: keine Zeit."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-013",
+      "kind": "correct",
+      "accepted": [
+        "Ich habe keinen Hunger."
+      ],
+      "wrong": "Ich habe nicht Hunger.",
+      "translation": {
+        "ru": "Я не голоден.",
+        "en": "I am not hungry."
+      },
+      "reason": {
+        "ru": "Немец говорит «у меня нет голода»: der Hunger, поэтому keinen Hunger.",
+        "en": "German says “I have no hunger”: der Hunger, so keinen Hunger."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-neg-014",
+      "kind": "translate",
+      "accepted": [
+        "Das ist nicht mein Auto."
+      ],
+      "hint": "nicht, mein, Auto",
+      "translation": {
+        "ru": "Это не моя машина.",
+        "en": "This is not my car."
+      },
+      "reason": {
+        "ru": "Перед mein стоит nicht: kein и mein вместе не бывают.",
+        "en": "Before mein you use nicht: kein and mein never stand together."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,9 +1,11 @@
 import { useMutation } from "@tanstack/react-query";
-import { type FormEvent, useState } from "react";
+import { type FormEvent, useMemo, useState } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
+import { useSpeech } from "../speech";
 import { useTargetLanguage } from "../targetLanguage";
 import { Feedback, NextActions } from "./Answered";
+import { Translation } from "./Translation";
 import { TypedInput } from "./TypedInput";
 
 interface Props {
@@ -157,10 +159,45 @@ function Translate({ exercise, isPending, onAnswer }: TaskProps) {
   );
 }
 
+/** The sentence is only heard. Its text comes with the answer. */
+function Hear({ exercise }: { exercise: Exercise }) {
+  const { t } = useI18n();
+  const lines = useMemo(
+    () => [{ speaker: null, text: "", src: `/api/exercises/${exercise.id}/speech` }],
+    [exercise.id],
+  );
+  const { hasVoice, isPlaying, play, stop } = useSpeech(useTargetLanguage() ?? "", lines);
+  // Without the recording the translation is enough to put the sentence together.
+  if (!hasVoice) return <h1 className="translation sentence-task">{exercise.translation}</h1>;
+  return (
+    <>
+      <h1 className="reply-said">{t("listenTitle")}</h1>
+      <div className="exam-player">
+        {isPlaying ? (
+          <button type="button" className="primary" onClick={stop}>
+            {t("stop")}
+          </button>
+        ) : (
+          <>
+            <button type="button" className="primary" onClick={() => play(1)}>
+              {t("listen")}
+            </button>
+            <button type="button" className="secondary" onClick={() => play(0.75)}>
+              {t("listenSlowly")}
+            </button>
+          </>
+        )}
+      </div>
+      <Translation exercise={exercise} isAnswered={false} />
+    </>
+  );
+}
+
 const TASKS = {
   order: { Task: Order, text: "orderTask" },
   correct: { Task: Correct, text: "correctTask" },
   translate: { Task: Translate, text: "translateTask" },
+  listen: { Task: Order, text: "listenTask" },
 } as const;
 
 /** The whole sentence is the answer: put it together, correct it or translate it. */
@@ -174,9 +211,13 @@ export function SentenceExercise({ exercise, isLast, onNext, onOpenRule }: Props
   return (
     <section className="exercise sentence">
       <div className="phrase-side">
-        <h1 className={result ? "translation" : "translation sentence-task"}>
-          {exercise.translation}
-        </h1>
+        {exercise.kind === "listen" && !result ? (
+          <Hear exercise={exercise} />
+        ) : (
+          <h1 className={result ? "translation" : "translation sentence-task"}>
+            {exercise.translation}
+          </h1>
+        )}
         {result && (
           <>
             <p className="sentence-right" lang={language}>

@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Jasne, powiem wszystkim.",
+        "Jasne, nikomu nie powiem.",
+        "To było małżeństwo."
+      ],
+      "accepted": [
+        "Jasne, nikomu nie powiem."
+      ],
+      "say": "Mogę ci coś powiedzieć w tajemnicy?",
+      "translation": {
+        "ru": "Можно рассказать тебе кое-что по секрету?",
+        "en": "Can I tell you something in secret?"
+      },
+      "reason": {
+        "ru": "«Конечно, никому не скажу.» Tajemnica это тайна, её хранят.",
+        "en": "“Of course, I will not tell anyone.” Tajemnica is a secret, and you keep it."
+      },
+      "mistakes": {
+        "Jasne, powiem wszystkim.": {
+          "ru": "Это «Конечно, расскажу всем.» Tajemnica это тайна, её хранят.",
+          "en": "This says “Of course, I will tell everyone.” Tajemnica is a secret, and you keep it."
+        },
+        "To było małżeństwo.": {
+          "ru": "Это «Это был брак.» Tajemnica это тайна, её хранят.",
+          "en": "This says “It was a marriage.” Tajemnica is a secret, and you keep it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ślub był w maju.",
+        "To mój przyjaciel ze szkoły.",
+        "On złamał obietnicę."
+      ],
+      "accepted": [
+        "On złamał obietnicę."
+      ],
+      "say": "Dlaczego się pokłóciliście?",
+      "translation": {
+        "ru": "Почему вы поссорились?",
+        "en": "Why did you two quarrel?"
+      },
+      "reason": {
+        "ru": "«Он нарушил обещание.» Нарушенное обещание это причина ссоры.",
+        "en": "“He broke a promise.” A broken promise is a reason for a quarrel."
+      },
+      "mistakes": {
+        "Ślub był w maju.": {
+          "ru": "Это «Свадьба была в мае.» Нарушенное обещание это причина ссоры.",
+          "en": "This says “The wedding was in May.” A broken promise is a reason for a quarrel."
+        },
+        "To mój przyjaciel ze szkoły.": {
+          "ru": "Это «Это мой друг со школы.» Нарушенное обещание это причина ссоры.",
+          "en": "This says “He is my friend from school.” A broken promise is a reason for a quarrel."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-013",
+      "kind": "listen",
+      "accepted": [
+        "Nasza przyjaźń trwa dziesięć lat."
+      ],
+      "extra": [
+        "miłość",
+        "jest"
+      ],
+      "translation": {
+        "ru": "Наша дружба длится десять лет.",
+        "en": "Our friendship has lasted ten years."
+      },
+      "reason": {
+        "ru": "przyjaźń: дружба.",
+        "en": "przyjaźń: friendship."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-rel-014",
+      "kind": "listen",
+      "accepted": [
+        "To była miłość od pierwszego wejrzenia."
+      ],
+      "extra": [
+        "nasza",
+        "przyjaciel"
+      ],
+      "translation": {
+        "ru": "Это была любовь с первого взгляда.",
+        "en": "It was love at first sight."
+      },
+      "reason": {
+        "ru": "miłość: любовь.",
+        "en": "miłość: love."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

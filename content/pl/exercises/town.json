@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Proszę iść prosto.",
+        "Pociąg jest o ósmej.",
+        "Dworzec jest stary."
+      ],
+      "accepted": [
+        "Proszę iść prosto."
+      ],
+      "say": "Przepraszam, jak dojść do dworca?",
+      "translation": {
+        "ru": "Извините, как пройти к вокзалу?",
+        "en": "Excuse me, how do I get to the station?"
+      },
+      "reason": {
+        "ru": "«Идите прямо.» Jak dojść спрашивает дорогу.",
+        "en": "“Go straight on.” Jak dojść asks the way."
+      },
+      "mistakes": {
+        "Pociąg jest o ósmej.": {
+          "ru": "Это «Поезд в восемь.» Jak dojść спрашивает дорогу.",
+          "en": "This says “The train is at eight.” Jak dojść asks the way."
+        },
+        "Dworzec jest stary.": {
+          "ru": "Это «Вокзал старый.» Jak dojść спрашивает дорогу.",
+          "en": "This says “The station is old.” Jak dojść asks the way."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, przy ulicy Długiej.",
+        "Tak, mam konto.",
+        "Nie, w szpitalu."
+      ],
+      "accepted": [
+        "Tak, przy ulicy Długiej."
+      ],
+      "say": "Czy jest tu blisko bank?",
+      "translation": {
+        "ru": "Есть здесь рядом банк?",
+        "en": "Is there a bank near here?"
+      },
+      "reason": {
+        "ru": "«Да, на улице Длугой.» Ищут банк, поэтому помогает улица.",
+        "en": "“Yes, on Długa Street.” They are looking for a bank, so a street helps."
+      },
+      "mistakes": {
+        "Tak, mam konto.": {
+          "ru": "Это «Да, у меня есть счёт.» Ищут банк, поэтому помогает улица.",
+          "en": "This says “Yes, I have an account.” They are looking for a bank, so a street helps."
+        },
+        "Nie, w szpitalu.": {
+          "ru": "Это «Нет, в больнице.» Ищут банк, поэтому помогает улица.",
+          "en": "This says “No, at the hospital.” They are looking for a bank, so a street helps."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-013",
+      "kind": "listen",
+      "accepted": [
+        "Dzieci bawią się w parku."
+      ],
+      "extra": [
+        "mostem",
+        "fryzjera"
+      ],
+      "translation": {
+        "ru": "Дети играют в парке.",
+        "en": "The children are playing in the park."
+      },
+      "reason": {
+        "ru": "park: парк.",
+        "en": "park: park."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-twn-014",
+      "kind": "listen",
+      "accepted": [
+        "Bank jest po lewej stronie."
+      ],
+      "extra": [
+        "poczta",
+        "rynek"
+      ],
+      "translation": {
+        "ru": "Банк слева.",
+        "en": "The bank is on the left."
+      },
+      "reason": {
+        "ru": "bank: банк.",
+        "en": "bank: bank."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

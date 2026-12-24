@@ -383,6 +383,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-dsc-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Pracuję od poniedziałku.",
+        "Zgadzam się tylko częściowo.",
+        "Na przykład w domu."
+      ],
+      "accepted": [
+        "Zgadzam się tylko częściowo."
+      ],
+      "say": "Uważam, że praca zdalna jest lepsza.",
+      "translation": {
+        "ru": "Я считаю, что удалённая работа лучше.",
+        "en": "I think that working from home is better."
+      },
+      "reason": {
+        "ru": "«Соглашусь лишь отчасти.» Это мнение, и на него отвечают мнением.",
+        "en": "“I agree only partly.” It is an opinion, and you answer with yours."
+      },
+      "mistakes": {
+        "Pracuję od poniedziałku.": {
+          "ru": "Это «Я работаю с понедельника.» Это мнение, и на него отвечают мнением.",
+          "en": "This says “I have been working since Monday.” It is an opinion, and you answer with yours."
+        },
+        "Na przykład w domu.": {
+          "ru": "Это «Например, дома.» Это мнение, и на него отвечают мнением.",
+          "en": "This says “For example, at home.” It is an opinion, and you answer with yours."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dsc-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Z drugiej strony ulicy.",
+        "Przede wszystkim dlatego, że oszczędzam czas.",
+        "Masz rację, dziękuję."
+      ],
+      "accepted": [
+        "Przede wszystkim dlatego, że oszczędzam czas."
+      ],
+      "say": "Dlaczego tak myślisz?",
+      "translation": {
+        "ru": "Почему ты так думаешь?",
+        "en": "Why do you think so?"
+      },
+      "reason": {
+        "ru": "«Прежде всего потому, что я экономлю время.» Просят причину, она после dlatego, że.",
+        "en": "“Above all because I save time.” They want a reason, and it follows dlatego, że."
+      },
+      "mistakes": {
+        "Z drugiej strony ulicy.": {
+          "ru": "Это «С другой стороны улицы.» Просят причину, она после dlatego, że.",
+          "en": "This says “From the other side of the street.” They want a reason, and it follows dlatego, że."
+        },
+        "Masz rację, dziękuję.": {
+          "ru": "Это «Верно, спасибо.» Просят причину, она после dlatego, że.",
+          "en": "This says “You are right, thank you.” They want a reason, and it follows dlatego, że."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dsc-013",
+      "kind": "listen",
+      "accepted": [
+        "Lubię sport, na przykład tenis."
+      ],
+      "extra": [
+        "odpocząć",
+        "blisko"
+      ],
+      "translation": {
+        "ru": "Я люблю спорт, например теннис.",
+        "en": "I like sport, for example tennis."
+      },
+      "reason": {
+        "ru": "na przykład: например.",
+        "en": "na przykład: for example."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dsc-014",
+      "kind": "listen",
+      "accepted": [
+        "Moim zdaniem to za drogo."
+      ],
+      "extra": [
+        "możliwe",
+        "tym"
+      ],
+      "translation": {
+        "ru": "По-моему, это слишком дорого.",
+        "en": "In my opinion it is too expensive."
+      },
+      "reason": {
+        "ru": "moim zdaniem: по-моему.",
+        "en": "moim zdaniem: in my opinion."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

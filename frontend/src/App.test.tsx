@@ -85,8 +85,8 @@ beforeEach(() => {
   window.scrollTo = vi.fn();
   vi.spyOn(api, "me").mockResolvedValue(me);
   vi.spyOn(api, "languages").mockResolvedValue([
-    { code: "pl", name: "polski", title: { ru: "Польский", en: "Polish" }, hello: "Cześć!", about: { ru: "От букв", en: "From letters" } },
-    { code: "de", name: "Deutsch", title: { ru: "Немецкий", en: "German" }, hello: "Hallo!", about: { ru: "Начало", en: "The start" } },
+    { code: "pl", name: "polski", title: { ru: "Польский", en: "Polish" }, hello: "Cześć!", about: { ru: "От букв", en: "From letters" }, flag: { direction: "rows", bands: [{ color: "#FFFFFF", size: 1 }, { color: "#D4213D", size: 1 }] }, fact: { ru: "Родной для 40 миллионов", en: "40 million people" } },
+    { code: "de", name: "Deutsch", title: { ru: "Немецкий", en: "German" }, hello: "Hallo!", about: { ru: "Начало", en: "The start" }, flag: { direction: "rows", bands: [{ color: "#000000", size: 1 }, { color: "#DD0000", size: 1 }] }, fact: { ru: "Самый частый в ЕС", en: "Most common in the EU" } },
   ]);
   vi.spyOn(api, "home").mockResolvedValue(home);
   vi.spyOn(api, "activity").mockResolvedValue([
@@ -113,6 +113,7 @@ beforeEach(() => {
         topic: code,
         kind: "ending",
         page: "rule",
+        is_translation_hidden: false,
         state: "due",
         before: "Piję kaw",
         after: ".",

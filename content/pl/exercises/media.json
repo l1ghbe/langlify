@@ -19,7 +19,7 @@
       "id": "pl-mda-001",
       "kind": "word",
       "before": "Jakie jest ",
-      "after": " do wifi?",
+      "after": " do Wi-Fi?",
       "options": [
         "radio",
         "konto",
@@ -30,7 +30,7 @@
       ],
       "translation": {
         "ru": "Какой пароль от вайфая?",
-        "en": "What is the wifi password?"
+        "en": "What is the Wi-Fi password?"
       },
       "reason": {
         "ru": "Hasło это пароль.",
@@ -387,6 +387,134 @@
           "ru": "Artykuł это статья.",
           "en": "Artykuł means: article."
         }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Komputer jest nowy.",
+        "Tak, mam internet.",
+        "Jest na kartce przy kasie."
+      ],
+      "accepted": [
+        "Jest na kartce przy kasie."
+      ],
+      "say": "Jakie jest hasło do Wi-Fi?",
+      "translation": {
+        "ru": "Какой пароль от вайфая?",
+        "en": "What is the Wi-Fi password?"
+      },
+      "reason": {
+        "ru": "«Он на листке у кассы.» Hasło это пароль, его и показывают.",
+        "en": "“It is on the note by the till.” Hasło is a password, so you say where to find it."
+      },
+      "mistakes": {
+        "Komputer jest nowy.": {
+          "ru": "Это «Компьютер новый.» Hasło это пароль, его и показывают.",
+          "en": "This says “The computer is new.” Hasło is a password, so you say where to find it."
+        },
+        "Tak, mam internet.": {
+          "ru": "Это «Да, у меня есть интернет.» Hasło это пароль, его и показывают.",
+          "en": "This says “Yes, I have internet.” Hasło is a password, so you say where to find it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "W telewizji będzie film.",
+        "Z gazety.",
+        "W piątek wieczorem."
+      ],
+      "accepted": [
+        "Z gazety."
+      ],
+      "say": "Skąd wiesz o koncercie?",
+      "translation": {
+        "ru": "Откуда ты знаешь о концерте?",
+        "en": "How do you know about the concert?"
+      },
+      "reason": {
+        "ru": "«Из газеты.» Skąd wiesz спрашивает об источнике.",
+        "en": "“From the newspaper.” Skąd wiesz asks for the source."
+      },
+      "mistakes": {
+        "W telewizji będzie film.": {
+          "ru": "Это «По телевизору будет фильм.» Skąd wiesz спрашивает об источнике.",
+          "en": "This says “There will be a film on TV.” Skąd wiesz asks for the source."
+        },
+        "W piątek wieczorem.": {
+          "ru": "Это «В пятницу вечером.» Skąd wiesz спрашивает об источнике.",
+          "en": "This says “On Friday evening.” Skąd wiesz asks for the source."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-013",
+      "kind": "listen",
+      "accepted": [
+        "Komputer jest za wolny."
+      ],
+      "extra": [
+        "działa",
+        "mój"
+      ],
+      "translation": {
+        "ru": "Компьютер слишком медленный.",
+        "en": "The computer is too slow."
+      },
+      "reason": {
+        "ru": "komputer: компьютер.",
+        "en": "komputer: computer."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mda-014",
+      "kind": "listen",
+      "accepted": [
+        "Słucham radia w samochodzie."
+      ],
+      "extra": [
+        "wolny",
+        "hasła"
+      ],
+      "translation": {
+        "ru": "Я слушаю радио в машине.",
+        "en": "I listen to the radio in the car."
+      },
+      "reason": {
+        "ru": "radio: радио.",
+        "en": "radio: radio."
       },
       "checks": [
         "dictionary",

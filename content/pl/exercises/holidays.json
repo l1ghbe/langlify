@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Wszystkiego najlepszego!",
+        "Wesołych Świąt!",
+        "Dobranoc!"
+      ],
+      "accepted": [
+        "Wszystkiego najlepszego!"
+      ],
+      "say": "Mam dzisiaj urodziny!",
+      "translation": {
+        "ru": "У меня сегодня день рождения!",
+        "en": "It is my birthday today!"
+      },
+      "reason": {
+        "ru": "«Всего самого лучшего!» Wesołych Świąt говорят на Рождество и Пасху, а не на день рождения.",
+        "en": "“Happy birthday!” Wesołych Świąt is for Christmas and Easter, not for a birthday."
+      },
+      "mistakes": {
+        "Wesołych Świąt!": {
+          "ru": "Это «Весёлых праздников!» Wesołych Świąt говорят на Рождество и Пасху, а не на день рождения.",
+          "en": "This says “Merry Christmas!” Wesołych Świąt is for Christmas and Easter, not for a birthday."
+        },
+        "Dobranoc!": {
+          "ru": "Это «Спокойной ночи!» Wesołych Świąt говорят на Рождество и Пасху, а не на день рождения.",
+          "en": "This says “Good night!” Wesołych Świąt is for Christmas and Easter, not for a birthday."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Może w sobotę.",
+        "Tort jest smaczny.",
+        "Może książkę i kwiaty."
+      ],
+      "accepted": [
+        "Może książkę i kwiaty."
+      ],
+      "say": "Co kupić Oli na urodziny?",
+      "translation": {
+        "ru": "Что купить Оле на день рождения?",
+        "en": "What should I buy Ola for her birthday?"
+      },
+      "reason": {
+        "ru": "«Может, книгу и цветы.» Просят идею для подарка.",
+        "en": "“Maybe a book and flowers.” They need an idea for a present."
+      },
+      "mistakes": {
+        "Może w sobotę.": {
+          "ru": "Это «Может, в субботу.» Просят идею для подарка.",
+          "en": "This says “Maybe on Saturday.” They need an idea for a present."
+        },
+        "Tort jest smaczny.": {
+          "ru": "Это «Торт вкусный.» Просят идею для подарка.",
+          "en": "This says “The cake is tasty.” They need an idea for a present."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-013",
+      "kind": "listen",
+      "accepted": [
+        "W piątek jest impreza."
+      ],
+      "extra": [
+        "życzenia",
+        "choinka"
+      ],
+      "translation": {
+        "ru": "В пятницу вечеринка.",
+        "en": "There is a party on Friday."
+      },
+      "reason": {
+        "ru": "impreza: вечеринка.",
+        "en": "impreza: party."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hol-014",
+      "kind": "listen",
+      "accepted": [
+        "W domu stoi choinka."
+      ],
+      "extra": [
+        "ciebie",
+        "urodziny"
+      ],
+      "translation": {
+        "ru": "Дома стоит ёлка.",
+        "en": "There is a Christmas tree at home."
+      },
+      "reason": {
+        "ru": "choinka: ёлка.",
+        "en": "choinka: Christmas tree."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "W szafie na ubrania.",
+        "Tak, z mlekiem.",
+        "W lodówce."
+      ],
+      "accepted": [
+        "W lodówce."
+      ],
+      "say": "Gdzie jest mleko?",
+      "translation": {
+        "ru": "Где молоко?",
+        "en": "Where is the milk?"
+      },
+      "reason": {
+        "ru": "«В холодильнике.» Молоко стоит в холодильнике: lodówka.",
+        "en": "“In the fridge.” Milk is kept in the fridge: lodówka."
+      },
+      "mistakes": {
+        "W szafie na ubrania.": {
+          "ru": "Это «В шкафу для одежды.» Молоко стоит в холодильнике: lodówka.",
+          "en": "This says “In the wardrobe.” Milk is kept in the fridge: lodówka."
+        },
+        "Tak, z mlekiem.": {
+          "ru": "Это «Да, с молоком.» Молоко стоит в холодильнике: lodówka.",
+          "en": "This says “Yes, with milk.” Milk is kept in the fridge: lodówka."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Dobrze, jest tu gorąco.",
+        "Dobrze, już siedzę.",
+        "Nie, to jest krzesło."
+      ],
+      "accepted": [
+        "Dobrze, jest tu gorąco."
+      ],
+      "say": "Czy możesz otworzyć okno?",
+      "translation": {
+        "ru": "Можешь открыть окно?",
+        "en": "Can you open the window?"
+      },
+      "reason": {
+        "ru": "«Хорошо, здесь жарко.» Окно открывают, когда жарко.",
+        "en": "“All right, it is hot in here.” You open a window when it is hot."
+      },
+      "mistakes": {
+        "Dobrze, już siedzę.": {
+          "ru": "Это «Хорошо, я уже сижу.» Окно открывают, когда жарко.",
+          "en": "This says “All right, I am already sitting.” You open a window when it is hot."
+        },
+        "Nie, to jest krzesło.": {
+          "ru": "Это «Нет, это стул.» Окно открывают, когда жарко.",
+          "en": "This says “No, this is a chair.” You open a window when it is hot."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-013",
+      "kind": "listen",
+      "accepted": [
+        "Lampa stoi obok łóżka."
+      ],
+      "extra": [
+        "domem",
+        "dom"
+      ],
+      "translation": {
+        "ru": "Лампа стоит возле кровати.",
+        "en": "The lamp is next to the bed."
+      },
+      "reason": {
+        "ru": "lampa: лампа.",
+        "en": "lampa: lamp."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hma-014",
+      "kind": "listen",
+      "accepted": [
+        "Obiad jest na stole."
+      ],
+      "extra": [
+        "łóżka",
+        "domem"
+      ],
+      "translation": {
+        "ru": "Обед на столе.",
+        "en": "Dinner is on the table."
+      },
+      "reason": {
+        "ru": "stół: стол.",
+        "en": "stół: table."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

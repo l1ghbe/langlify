@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Autobus jest duży.",
+        "Na lewo, przy sklepie.",
+        "Za pięć minut."
+      ],
+      "accepted": [
+        "Na lewo, przy sklepie."
+      ],
+      "say": "Gdzie jest przystanek?",
+      "translation": {
+        "ru": "Где остановка?",
+        "en": "Where is the stop?"
+      },
+      "reason": {
+        "ru": "«Налево, у магазина.» Gdzie ждёт место, а не время.",
+        "en": "“On the left, by the shop.” Gdzie wants a place, not a time."
+      },
+      "mistakes": {
+        "Autobus jest duży.": {
+          "ru": "Это «Автобус большой.» Gdzie ждёт место, а не время.",
+          "en": "This says “The bus is big.” Gdzie wants a place, not a time."
+        },
+        "Za pięć minut.": {
+          "ru": "Это «Через пять минут.» Gdzie ждёт место, а не время.",
+          "en": "This says “In five minutes.” Gdzie wants a place, not a time."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "O ósmej.",
+        "Tramwajem.",
+        "Do centrum."
+      ],
+      "accepted": [
+        "Tramwajem."
+      ],
+      "say": "Czym jedziesz do pracy?",
+      "translation": {
+        "ru": "На чём ты едешь на работу?",
+        "en": "How do you get to work?"
+      },
+      "reason": {
+        "ru": "«На трамвае.» Czym это «чем»: tramwajem, metrem.",
+        "en": "“By tram.” Czym asks for the means: tramwajem, metrem."
+      },
+      "mistakes": {
+        "O ósmej.": {
+          "ru": "Это «В восемь.» Czym это «чем»: tramwajem, metrem.",
+          "en": "This says “At eight.” Czym asks for the means: tramwajem, metrem."
+        },
+        "Do centrum.": {
+          "ru": "Это «В центр.» Czym это «чем»: tramwajem, metrem.",
+          "en": "This says “To the centre.” Czym asks for the means: tramwajem, metrem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-013",
+      "kind": "listen",
+      "accepted": [
+        "To jest następna stacja."
+      ],
+      "extra": [
+        "numer",
+        "mapę"
+      ],
+      "translation": {
+        "ru": "Это следующая станция.",
+        "en": "This is the next station."
+      },
+      "reason": {
+        "ru": "stacja: станция.",
+        "en": "stacja: station, stop."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tva-014",
+      "kind": "listen",
+      "accepted": [
+        "Proszę skręcić w prawo."
+      ],
+      "extra": [
+        "miejsce",
+        "pięć"
+      ],
+      "translation": {
+        "ru": "Поверните направо.",
+        "en": "Turn right, please."
+      },
+      "reason": {
+        "ru": "prawo: право, правая сторона.",
+        "en": "prawo: right."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.ask",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-ask-001",
+      "kind": "word",
+      "before": "",
+      "after": " ist das? – Das ist mein Bruder.",
+      "options": [
+        "Was",
+        "Wo",
+        "Wer"
+      ],
+      "accepted": [
+        "Wer"
+      ],
+      "translation": {
+        "ru": "Кто это? – Это мой брат.",
+        "en": "Who is this? – This is my brother."
+      },
+      "reason": {
+        "ru": "Про человека: wer.",
+        "en": "About a person: wer."
+      },
+      "mistakes": {
+        "Was": {
+          "ru": "Was спрашивает о предмете.",
+          "en": "Was asks about a thing."
+        },
+        "Wo": {
+          "ru": "Wo это «где», хоть и похоже на who.",
+          "en": "Wo is “where”, even if it looks like who."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-002",
+      "kind": "word",
+      "before": "",
+      "after": " wohnst du? – In Bonn.",
+      "options": [
+        "Wer",
+        "Wo",
+        "Wann"
+      ],
+      "accepted": [
+        "Wo"
+      ],
+      "translation": {
+        "ru": "Где ты живёшь? – В Бонне.",
+        "en": "Where do you live? – In Bonn."
+      },
+      "reason": {
+        "ru": "В ответе место, значит wo.",
+        "en": "The answer is a place, so wo."
+      },
+      "mistakes": {
+        "Wer": {
+          "ru": "Wer это «кто», хоть и похоже на where.",
+          "en": "Wer is “who”, even if it looks like where."
+        },
+        "Wann": {
+          "ru": "Wann это «когда».",
+          "en": "Wann means “when”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-003",
+      "kind": "word",
+      "before": "",
+      "after": " kommt der Bus? – Um acht.",
+      "options": [
+        "Wann",
+        "Warum",
+        "Wer"
+      ],
+      "accepted": [
+        "Wann"
+      ],
+      "translation": {
+        "ru": "Когда придёт автобус? – В восемь.",
+        "en": "When does the bus come? – At eight."
+      },
+      "reason": {
+        "ru": "В ответе время, значит wann.",
+        "en": "The answer is a time, so wann."
+      },
+      "mistakes": {
+        "Warum": {
+          "ru": "Warum это «почему».",
+          "en": "Warum means “why”."
+        },
+        "Wer": {
+          "ru": "Wer это «кто».",
+          "en": "Wer means “who”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-004",
+      "kind": "word",
+      "before": "",
+      "after": " kostet das Brot?",
+      "options": [
+        "Wer",
+        "Wann",
+        "Wie viel"
+      ],
+      "accepted": [
+        "Wie viel"
+      ],
+      "translation": {
+        "ru": "Сколько стоит хлеб?",
+        "en": "How much is the bread?"
+      },
+      "reason": {
+        "ru": "Цена: wie viel.",
+        "en": "A price: wie viel."
+      },
+      "mistakes": {
+        "Wer": {
+          "ru": "Wer это «кто».",
+          "en": "Wer means “who”."
+        },
+        "Wann": {
+          "ru": "Wann это «когда».",
+          "en": "Wann means “when”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-005",
+      "kind": "word",
+      "before": "",
+      "after": " lernst du Deutsch? – Ich arbeite in Wien.",
+      "options": [
+        "Wo",
+        "Warum",
+        "Was"
+      ],
+      "accepted": [
+        "Warum"
+      ],
+      "translation": {
+        "ru": "Почему ты учишь немецкий? – Я работаю в Вене.",
+        "en": "Why are you learning German? – I work in Vienna."
+      },
+      "reason": {
+        "ru": "В ответе причина, значит warum.",
+        "en": "The answer is a reason, so warum."
+      },
+      "mistakes": {
+        "Wo": {
+          "ru": "Wo это «где», но в ответе причина.",
+          "en": "Wo means “where”, but the answer is a reason."
+        },
+        "Was": {
+          "ru": "Was это «что».",
+          "en": "Was means “what”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-006",
+      "kind": "word",
+      "before": "Bitte noch ",
+      "after": ".",
+      "options": [
+        "einmal",
+        "langsam",
+        "helfen"
+      ],
+      "accepted": [
+        "einmal"
+      ],
+      "translation": {
+        "ru": "Ещё раз, пожалуйста.",
+        "en": "Once more, please."
+      },
+      "reason": {
+        "ru": "Noch einmal это «ещё раз».",
+        "en": "Noch einmal means “once more”."
+      },
+      "mistakes": {
+        "langsam": {
+          "ru": "Langsam это «медленно».",
+          "en": "Langsam means “slowly”."
+        },
+        "helfen": {
+          "ru": "Helfen это «помогать».",
+          "en": "Helfen means “to help”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-007",
+      "kind": "word",
+      "before": "",
+      "after": ", ist hier frei?",
+      "options": [
+        "Tschüss",
+        "Danke",
+        "Entschuldigung"
+      ],
+      "accepted": [
+        "Entschuldigung"
+      ],
+      "translation": {
+        "ru": "Извините, здесь свободно?",
+        "en": "Excuse me, is this seat free?"
+      },
+      "reason": {
+        "ru": "Так начинают разговор с незнакомым.",
+        "en": "This is how you start talking to a stranger."
+      },
+      "mistakes": {
+        "Tschüss": {
+          "ru": "Tschüss это «пока».",
+          "en": "Tschüss means “bye”."
+        },
+        "Danke": {
+          "ru": "Danke это «спасибо».",
+          "en": "Danke means “thank you”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-008",
+      "kind": "word",
+      "before": "Sprechen Sie bitte ",
+      "after": ".",
+      "options": [
+        "schnell",
+        "langsam",
+        "viel"
+      ],
+      "accepted": [
+        "langsam"
+      ],
+      "translation": {
+        "ru": "Говорите, пожалуйста, медленно.",
+        "en": "Please speak slowly."
+      },
+      "reason": {
+        "ru": "Langsam это «медленно».",
+        "en": "Langsam means “slowly”."
+      },
+      "mistakes": {
+        "schnell": {
+          "ru": "Schnell это «быстро».",
+          "en": "Schnell means “fast”."
+        },
+        "viel": {
+          "ru": "Viel это «много».",
+          "en": "Viel means “a lot”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-009",
+      "kind": "word",
+      "before": "Was ",
+      "after": " das Wort?",
+      "options": [
+        "bedeutet",
+        "versteht",
+        "hilft"
+      ],
+      "accepted": [
+        "bedeutet"
+      ],
+      "translation": {
+        "ru": "Что значит это слово?",
+        "en": "What does the word mean?"
+      },
+      "reason": {
+        "ru": "Bedeuten это «значить».",
+        "en": "Bedeuten means “to mean”."
+      },
+      "mistakes": {
+        "versteht": {
+          "ru": "Verstehen это «понимать».",
+          "en": "Verstehen means “to understand”."
+        },
+        "hilft": {
+          "ru": "Helfen это «помогать».",
+          "en": "Helfen means “to help”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-010",
+      "kind": "word",
+      "before": "Ich ",
+      "after": " Sie nicht.",
+      "options": [
+        "heiße",
+        "wohne",
+        "verstehe"
+      ],
+      "accepted": [
+        "verstehe"
+      ],
+      "translation": {
+        "ru": "Я вас не понимаю.",
+        "en": "I do not understand you."
+      },
+      "reason": {
+        "ru": "Verstehen это «понимать».",
+        "en": "Verstehen means “to understand”."
+      },
+      "mistakes": {
+        "heiße": {
+          "ru": "Heiße это «меня зовут».",
+          "en": "Heiße is for your name."
+        },
+        "wohne": {
+          "ru": "Wohne это «живу».",
+          "en": "Wohne means “I live”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nein, bitte noch einmal.",
+        "Nein, aus Bonn.",
+        "Ja, um acht."
+      ],
+      "accepted": [
+        "Nein, bitte noch einmal."
+      ],
+      "say": "Verstehen Sie mich?",
+      "translation": {
+        "ru": "Вы меня понимаете?",
+        "en": "Do you understand me?"
+      },
+      "reason": {
+        "ru": "«Нет, ещё раз, пожалуйста.» Verstehen это понимать.",
+        "en": "“No, once more, please.” Verstehen is to understand."
+      },
+      "mistakes": {
+        "Nein, aus Bonn.": {
+          "ru": "Это «Нет, из Бонна.» Verstehen это понимать.",
+          "en": "This says “No, from Bonn.” Verstehen is to understand."
+        },
+        "Ja, um acht.": {
+          "ru": "Это «Да, в восемь.» Verstehen это понимать.",
+          "en": "This says “Yes, at eight.” Verstehen is to understand."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ich arbeite in Berlin.",
+        "Am Montag und am Freitag.",
+        "Nein, sehr langsam."
+      ],
+      "accepted": [
+        "Ich arbeite in Berlin."
+      ],
+      "say": "Warum lernen Sie Deutsch?",
+      "translation": {
+        "ru": "Почему вы учите немецкий?",
+        "en": "Why are you learning German?"
+      },
+      "reason": {
+        "ru": "«Я работаю в Берлине.» Warum спрашивает о причине.",
+        "en": "“I work in Berlin.” Warum asks for a reason."
+      },
+      "mistakes": {
+        "Am Montag und am Freitag.": {
+          "ru": "Это «В понедельник и в пятницу.» Warum спрашивает о причине.",
+          "en": "This says “On Monday and on Friday.” Warum asks for a reason."
+        },
+        "Nein, sehr langsam.": {
+          "ru": "Это «Нет, очень медленно.» Warum спрашивает о причине.",
+          "en": "This says “No, very slowly.” Warum asks for a reason."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-013",
+      "kind": "listen",
+      "accepted": [
+        "Entschuldigung, wo ist die Toilette?"
+      ],
+      "extra": [
+        "bedeutet",
+        "dieses"
+      ],
+      "translation": {
+        "ru": "Извините, где туалет?",
+        "en": "Excuse me, where is the toilet?"
+      },
+      "reason": {
+        "ru": "Entschuldigung: извините.",
+        "en": "Entschuldigung: excuse me."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ask-014",
+      "kind": "listen",
+      "accepted": [
+        "Warum lernst du Deutsch?"
+      ],
+      "extra": [
+        "dieses",
+        "ist"
+      ],
+      "translation": {
+        "ru": "Почему ты учишь немецкий?",
+        "en": "Why are you learning German?"
+      },
+      "reason": {
+        "ru": "warum: почему.",
+        "en": "warum: why."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

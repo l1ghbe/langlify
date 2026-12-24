@@ -386,6 +386,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-start-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Dobranoc.",
+        "Proszę.",
+        "Przepraszam."
+      ],
+      "accepted": [
+        "Proszę."
+      ],
+      "say": "Dziękuję!",
+      "translation": {
+        "ru": "Спасибо!",
+        "en": "Thank you!"
+      },
+      "reason": {
+        "ru": "«Пожалуйста.» На «спасибо» отвечают proszę.",
+        "en": "“You are welcome.” The answer to “thank you” is proszę."
+      },
+      "mistakes": {
+        "Dobranoc.": {
+          "ru": "Это «Спокойной ночи.» На «спасибо» отвечают proszę.",
+          "en": "This says “Good night.” The answer to “thank you” is proszę."
+        },
+        "Przepraszam.": {
+          "ru": "Это «Извините.» На «спасибо» отвечают proszę.",
+          "en": "This says “I am sorry.” The answer to “thank you” is proszę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-start-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Do widzenia.",
+        "Mam na imię Ola.",
+        "Nie, dziękuję."
+      ],
+      "accepted": [
+        "Mam na imię Ola."
+      ],
+      "say": "Jak masz na imię?",
+      "translation": {
+        "ru": "Как тебя зовут?",
+        "en": "What is your name?"
+      },
+      "reason": {
+        "ru": "«Меня зовут Оля.» Imię это имя, поэтому и в ответе mam na imię.",
+        "en": "“My name is Ola.” Imię is a name, so the answer starts with mam na imię."
+      },
+      "mistakes": {
+        "Do widzenia.": {
+          "ru": "Это «До свидания.» Imię это имя, поэтому и в ответе mam na imię.",
+          "en": "This says “Goodbye.” Imię is a name, so the answer starts with mam na imię."
+        },
+        "Nie, dziękuję.": {
+          "ru": "Это «Нет, спасибо.» Imię это имя, поэтому и в ответе mam na imię.",
+          "en": "This says “No, thank you.” Imię is a name, so the answer starts with mam na imię."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-start-013",
+      "kind": "listen",
+      "accepted": [
+        "Mówię trochę po polsku."
+      ],
+      "extra": [
+        "imię",
+        "wieczór"
+      ],
+      "translation": {
+        "ru": "Я немного говорю по-польски.",
+        "en": "I speak a little Polish."
+      },
+      "reason": {
+        "ru": "po polsku: по-польски.",
+        "en": "po polsku: in Polish."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-start-014",
+      "kind": "listen",
+      "accepted": [
+        "Mam na imię Anna."
+      ],
+      "extra": [
+        "rezerwację",
+        "mamo"
+      ],
+      "translation": {
+        "ru": "Меня зовут Анна.",
+        "en": "My name is Anna."
+      },
+      "reason": {
+        "ru": "imię: имя.",
+        "en": "imię: first name."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

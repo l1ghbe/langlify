@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-env-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Do pojemnika na papier.",
+        "Z powodu suszy.",
+        "Do pojemnika na szkło."
+      ],
+      "accepted": [
+        "Do pojemnika na szkło."
+      ],
+      "say": "Gdzie wyrzucić tę butelkę?",
+      "translation": {
+        "ru": "Куда выбросить эту бутылку?",
+        "en": "Where should I throw this bottle?"
+      },
+      "reason": {
+        "ru": "«В контейнер для стекла.» Бутылка из стекла: szkło.",
+        "en": "“Into the glass container.” The bottle is made of glass: szkło."
+      },
+      "mistakes": {
+        "Do pojemnika na papier.": {
+          "ru": "Это «В контейнер для бумаги.» Бутылка из стекла: szkło.",
+          "en": "This says “Into the paper container.” The bottle is made of glass: szkło."
+        },
+        "Z powodu suszy.": {
+          "ru": "Это «Из-за засухи.» Бутылка из стекла: szkło.",
+          "en": "This says “Because of the drought.” The bottle is made of glass: szkło."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-env-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Gaś światło, kiedy wychodzisz.",
+        "Powietrze jest dziś czyste.",
+        "Zapal światło w każdym pokoju."
+      ],
+      "accepted": [
+        "Gaś światło, kiedy wychodzisz."
+      ],
+      "say": "Jak mogę oszczędzać energię?",
+      "translation": {
+        "ru": "Как я могу экономить энергию?",
+        "en": "How can I save energy?"
+      },
+      "reason": {
+        "ru": "«Выключай свет, когда уходишь.» Свет гасят, чтобы тратить меньше: gaś.",
+        "en": "“Turn off the light when you leave.” You turn the light off to use less: gaś."
+      },
+      "mistakes": {
+        "Powietrze jest dziś czyste.": {
+          "ru": "Это «Воздух сегодня чистый.» Свет гасят, чтобы тратить меньше: gaś.",
+          "en": "This says “The air is clean today.” You turn the light off to use less: gaś."
+        },
+        "Zapal światło w każdym pokoju.": {
+          "ru": "Это «Включи свет в каждой комнате.» Свет гасят, чтобы тратить меньше: gaś.",
+          "en": "This says “Turn on the light in every room.” You turn the light off to use less: gaś."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-env-013",
+      "kind": "listen",
+      "accepted": [
+        "Papier wrzucamy do niebieskiego pojemnika."
+      ],
+      "extra": [
+        "pojemnik",
+        "środowisko"
+      ],
+      "translation": {
+        "ru": "Бумагу мы бросаем в синий контейнер.",
+        "en": "Paper goes into the blue bin."
+      },
+      "reason": {
+        "ru": "papier: бумага.",
+        "en": "papier: paper."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-env-014",
+      "kind": "listen",
+      "accepted": [
+        "Szkło wrzucamy do zielonego pojemnika."
+      ],
+      "extra": [
+        "środowisko",
+        "pożar"
+      ],
+      "translation": {
+        "ru": "Стекло мы бросаем в зелёный контейнер.",
+        "en": "Glass goes into the green bin."
+      },
+      "reason": {
+        "ru": "szkło: стекло.",
+        "en": "szkło: glass."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

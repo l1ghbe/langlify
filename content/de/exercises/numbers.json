@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.numbers",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-num-001",
+      "kind": "word",
+      "before": "3, 4, 5: drei, vier, ",
+      "after": ".",
+      "options": [
+        "acht",
+        "zwölf",
+        "fünf"
+      ],
+      "accepted": [
+        "fünf"
+      ],
+      "translation": {
+        "ru": "Три, четыре, пять.",
+        "en": "Three, four, five."
+      },
+      "reason": {
+        "ru": "Fünf это пять.",
+        "en": "Fünf is five."
+      },
+      "mistakes": {
+        "acht": {
+          "ru": "Acht это восемь.",
+          "en": "Acht is eight."
+        },
+        "zwölf": {
+          "ru": "Zwölf это двенадцать.",
+          "en": "Zwölf is twelve."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-002",
+      "kind": "word",
+      "before": "10 + 2: Zehn und zwei ist ",
+      "after": ".",
+      "options": [
+        "elf",
+        "zwölf",
+        "zwanzig"
+      ],
+      "accepted": [
+        "zwölf"
+      ],
+      "translation": {
+        "ru": "Десять и два будет двенадцать.",
+        "en": "Ten and two is twelve."
+      },
+      "reason": {
+        "ru": "Zwölf похоже на twelve.",
+        "en": "Zwölf looks like twelve."
+      },
+      "mistakes": {
+        "elf": {
+          "ru": "Elf это одиннадцать.",
+          "en": "Elf is eleven."
+        },
+        "zwanzig": {
+          "ru": "Zwanzig это двадцать.",
+          "en": "Zwanzig is twenty."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-003",
+      "kind": "word",
+      "before": "21: ",
+      "after": "",
+      "options": [
+        "einundzwanzig",
+        "zwanzigeins",
+        "zwölf"
+      ],
+      "accepted": [
+        "einundzwanzig"
+      ],
+      "translation": {
+        "ru": "Двадцать один.",
+        "en": "Twenty-one."
+      },
+      "reason": {
+        "ru": "Ein und zwanzig, вместе.",
+        "en": "Ein und zwanzig, written together."
+      },
+      "mistakes": {
+        "zwanzigeins": {
+          "ru": "Немцы начинают с единиц: «один и двадцать».",
+          "en": "Germans start with the small number: “one and twenty”."
+        },
+        "zwölf": {
+          "ru": "Zwölf это двенадцать.",
+          "en": "Zwölf is twelve."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-004",
+      "kind": "word",
+      "before": "45: ",
+      "after": "",
+      "options": [
+        "vierundfünfzig",
+        "vierzigfünf",
+        "fünfundvierzig"
+      ],
+      "accepted": [
+        "fünfundvierzig"
+      ],
+      "translation": {
+        "ru": "Сорок пять.",
+        "en": "Forty-five."
+      },
+      "reason": {
+        "ru": "Пять и сорок: fünf und vierzig.",
+        "en": "Five and forty: fünf und vierzig."
+      },
+      "mistakes": {
+        "vierundfünfzig": {
+          "ru": "Это 54: четыре и пятьдесят.",
+          "en": "This is 54: four and fifty."
+        },
+        "vierzigfünf": {
+          "ru": "Немцы начинают с единиц.",
+          "en": "Germans start with the small number."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-005",
+      "kind": "word",
+      "before": "13: ",
+      "after": "",
+      "options": [
+        "dreißig",
+        "dreizehn",
+        "dreiundzehn"
+      ],
+      "accepted": [
+        "dreizehn"
+      ],
+      "translation": {
+        "ru": "Тринадцать.",
+        "en": "Thirteen."
+      },
+      "reason": {
+        "ru": "Drei + zehn.",
+        "en": "Drei + zehn, like thir + teen."
+      },
+      "mistakes": {
+        "dreißig": {
+          "ru": "Dreißig это тридцать.",
+          "en": "Dreißig is thirty."
+        },
+        "dreiundzehn": {
+          "ru": "До двадцати und не нужно.",
+          "en": "Below twenty there is no und."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-006",
+      "kind": "word",
+      "before": "Ein Tag hat vierundzwanzig ",
+      "after": ".",
+      "options": [
+        "Stunden",
+        "Minuten",
+        "Euro"
+      ],
+      "accepted": [
+        "Stunden"
+      ],
+      "translation": {
+        "ru": "В сутках двадцать четыре часа.",
+        "en": "A day has twenty-four hours."
+      },
+      "reason": {
+        "ru": "Vierundzwanzig это 24, а Stunde это час.",
+        "en": "Vierundzwanzig is 24, and Stunde is an hour."
+      },
+      "mistakes": {
+        "Minuten": {
+          "ru": "Минут в дне намного больше.",
+          "en": "A day has many more minutes."
+        },
+        "Euro": {
+          "ru": "Euro это деньги.",
+          "en": "Euro is money."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-007",
+      "kind": "word",
+      "before": "Heute ist der ",
+      "after": " März.",
+      "options": [
+        "eins",
+        "zehn",
+        "erste"
+      ],
+      "accepted": [
+        "erste"
+      ],
+      "translation": {
+        "ru": "Сегодня первое марта.",
+        "en": "Today is the first of March."
+      },
+      "reason": {
+        "ru": "Дата: der erste März.",
+        "en": "A date: der erste März."
+      },
+      "mistakes": {
+        "eins": {
+          "ru": "Для даты нужно «первый», а не «один».",
+          "en": "A date needs “first”, not “one”."
+        },
+        "zehn": {
+          "ru": "Zehn это «десять», а не «десятое».",
+          "en": "Zehn is “ten”, not “tenth”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-008",
+      "kind": "word",
+      "before": "30: ",
+      "after": "",
+      "options": [
+        "dreizehn",
+        "dreißig",
+        "dreizig"
+      ],
+      "accepted": [
+        "dreißig"
+      ],
+      "translation": {
+        "ru": "Тридцать.",
+        "en": "Thirty."
+      },
+      "reason": {
+        "ru": "Zwanzig, vierzig с z, а dreißig с ß.",
+        "en": "Zwanzig and vierzig have z, but dreißig has ß."
+      },
+      "mistakes": {
+        "dreizehn": {
+          "ru": "Dreizehn это тринадцать.",
+          "en": "Dreizehn is thirteen."
+        },
+        "dreizig": {
+          "ru": "Почти. Только у тридцати пишут ß вместо z.",
+          "en": "Nearly. Thirty is the only one with ß instead of z."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-009",
+      "kind": "word",
+      "before": "16: ",
+      "after": "",
+      "options": [
+        "sechzehn",
+        "sechszehn",
+        "sechzig"
+      ],
+      "accepted": [
+        "sechzehn"
+      ],
+      "translation": {
+        "ru": "Шестнадцать.",
+        "en": "Sixteen."
+      },
+      "reason": {
+        "ru": "Sechs теряет s: sechzehn.",
+        "en": "Sechs loses its s: sechzehn."
+      },
+      "mistakes": {
+        "sechszehn": {
+          "ru": "Буква s из sechs здесь выпадает.",
+          "en": "The last s of sechs drops out here."
+        },
+        "sechzig": {
+          "ru": "Sechzig это шестьдесят.",
+          "en": "Sechzig is sixty."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-010",
+      "kind": "word",
+      "before": "100: ",
+      "after": "",
+      "options": [
+        "tausend",
+        "zehn",
+        "hundert"
+      ],
+      "accepted": [
+        "hundert"
+      ],
+      "translation": {
+        "ru": "Сто.",
+        "en": "A hundred."
+      },
+      "reason": {
+        "ru": "Hundert почти как hundred.",
+        "en": "Hundert is nearly the same as hundred."
+      },
+      "mistakes": {
+        "tausend": {
+          "ru": "Tausend это тысяча.",
+          "en": "Tausend is a thousand."
+        },
+        "zehn": {
+          "ru": "Zehn это десять.",
+          "en": "Zehn is ten."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Er ist zwölf.",
+        "Um zwölf Uhr.",
+        "Zwölf Euro, bitte."
+      ],
+      "accepted": [
+        "Er ist zwölf."
+      ],
+      "say": "Wie alt ist Ihr Sohn?",
+      "translation": {
+        "ru": "Сколько лет вашему сыну?",
+        "en": "How old is your son?"
+      },
+      "reason": {
+        "ru": "«Ему двенадцать.» Спросили о возрасте: wie alt.",
+        "en": "“He is twelve.” They asked about age: wie alt."
+      },
+      "mistakes": {
+        "Um zwölf Uhr.": {
+          "ru": "Это «В двенадцать часов.» Спросили о возрасте: wie alt.",
+          "en": "This says “At twelve o'clock.” They asked about age: wie alt."
+        },
+        "Zwölf Euro, bitte.": {
+          "ru": "Это «Двенадцать евро, пожалуйста.» Спросили о возрасте: wie alt.",
+          "en": "This says “Twelve euros, please.” They asked about age: wie alt."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Zwanzig Minuten.",
+        "Ich bin zwanzig.",
+        "Zwanzig Euro."
+      ],
+      "accepted": [
+        "Zwanzig Euro."
+      ],
+      "say": "Was kostet das?",
+      "translation": {
+        "ru": "Сколько это стоит?",
+        "en": "How much is this?"
+      },
+      "reason": {
+        "ru": "«Двадцать евро.» Kosten это стоить, значит в ответе деньги.",
+        "en": "“Twenty euros.” Kosten is to cost, so the answer is about money."
+      },
+      "mistakes": {
+        "Zwanzig Minuten.": {
+          "ru": "Это «Двадцать минут.» Kosten это стоить, значит в ответе деньги.",
+          "en": "This says “Twenty minutes.” Kosten is to cost, so the answer is about money."
+        },
+        "Ich bin zwanzig.": {
+          "ru": "Это «Мне двадцать.» Kosten это стоить, значит в ответе деньги.",
+          "en": "This says “I am twenty.” Kosten is to cost, so the answer is about money."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-013",
+      "kind": "listen",
+      "accepted": [
+        "Der Zug fährt um zwölf."
+      ],
+      "extra": [
+        "zwei",
+        "kostet"
+      ],
+      "translation": {
+        "ru": "Поезд едет в двенадцать.",
+        "en": "The train leaves at twelve."
+      },
+      "reason": {
+        "ru": "zwölf: двенадцать.",
+        "en": "zwölf: twelve."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-num-014",
+      "kind": "listen",
+      "accepted": [
+        "Das Handy kostet tausend Euro."
+      ],
+      "extra": [
+        "dreizehn",
+        "zwei"
+      ],
+      "translation": {
+        "ru": "Телефон стоит тысячу евро.",
+        "en": "The phone costs a thousand euros."
+      },
+      "reason": {
+        "ru": "tausend: тысяча.",
+        "en": "tausend: thousand."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -54,10 +54,11 @@ class ChoiceExercise(StrictModel):
     """Choose what is missing: an ending ("Poproszę kaw" + "ę") or a word ("Poproszę " + "kawę").
 
     sound: choose how something is written or read, for the first steps ("" + "rz" + "eka").
+    reply: somebody says `say`, and the options are whole answers to it.
     """
 
     id: str
-    kind: Literal["ending", "word", "sound"]
+    kind: Literal["ending", "word", "sound", "reply"]
     before: str
     after: str
     options: list[str] = Field(min_length=2)
@@ -70,8 +71,8 @@ class ChoiceExercise(StrictModel):
     translation: LocalizedText
     reason: LocalizedText
     mistakes: dict[str, LocalizedText] = {}
-    # sound: what can be heard before the answer. The question has to make sense without it,
-    # because not every device has a voice.
+    # sound: what can be heard before the answer. The question has to make sense without it.
+    # reply: what the other person says. It can be read as well.
     say: str | None = None
     checks: list[Check] = []
     human_reviewed: bool = False
@@ -85,8 +86,10 @@ class ChoiceExercise(StrictModel):
             raise ValueError(f"{self.id}: an accepted ending is missing from the options")
         if set(self.mistakes) != set(self.options) - set(self.accepted):
             raise ValueError(f"{self.id}: every wrong option needs its own explanation")
-        if self.say and self.kind != "sound":
-            raise ValueError(f"{self.id}: only a question about a sound is read aloud first")
+        if self.say and self.kind not in ("sound", "reply"):
+            raise ValueError(f"{self.id}: only a sound or a reply starts with something to hear")
+        if self.kind == "reply" and (not self.say or self.before or self.after):
+            raise ValueError(f"{self.id}: a reply needs what was said, and nothing around it")
         return self
 
     @property
@@ -97,14 +100,15 @@ class ChoiceExercise(StrictModel):
 class SentenceExercise(StrictModel):
     """The whole sentence is the answer. Harder than a choice, so these come last in a topic.
 
-    order: put the words together; correct: find the wrong word and replace it; translate.
+    order: put the words together; correct: find the wrong word and replace it; translate;
+    listen: hear the sentence and put it together.
     """
 
     id: str
-    kind: Literal["order", "correct", "translate"]
+    kind: Literal["order", "correct", "translate", "listen"]
     # The first one is shown. The others are different orders or words that are right as well.
     accepted: list[str] = Field(min_length=1)
-    # order: words that do not belong to the sentence.
+    # order, listen: words that do not belong to the sentence.
     extra: list[str] = []
     # correct: the sentence with one wrong word.
     wrong: str | None = None
@@ -127,7 +131,9 @@ class SentenceExercise(StrictModel):
             pairs = zip(self.wrong.split(), self.accepted[0].split(), strict=True)
             if sum(shown != right for shown, right in pairs) != 1:
                 raise ValueError(f"{self.id}: exactly one word has to be wrong")
-        if self.kind == "order":
+        if self.kind == "listen" and len(self.accepted) != 1:
+            raise ValueError(f"{self.id}: only one sentence can be heard")
+        if self.has_tiles:
             tiles = [word.lower() for word in self.tiles]
             for sentence in self.accepted:
                 if not {word.lower() for word in words_of(sentence)} <= set(tiles):
@@ -139,7 +145,7 @@ class SentenceExercise(StrictModel):
     def check(self, answer: str) -> Verdict:
         verdict = check_sentence(answer, self.accepted)
         # A tile is picked, not typed: "kawa" there is another form, not a forgotten mark.
-        if self.kind == "order" and verdict is Verdict.MISSING_MARKS:
+        if self.has_tiles and verdict is Verdict.MISSING_MARKS:
             return Verdict.WRONG
         if self.kind == "correct" and verdict is Verdict.WRONG:
             return self._check_word_elsewhere(answer)
@@ -161,9 +167,13 @@ class SentenceExercise(StrictModel):
         return check_sentence(" ".join(fixed), self.accepted)
 
     @property
+    def has_tiles(self) -> bool:
+        return self.kind in ("order", "listen")
+
+    @property
     def tiles(self) -> list[str]:
         """The words in an order that is always the same and tells nothing."""
-        if self.kind != "order":
+        if not self.has_tiles:
             return []
         first, *rest = words_of(self.accepted[0])
         # A capital letter would show where the sentence starts.
@@ -917,6 +927,65 @@ class CourseSection(StrictModel):
     topics: list[CourseTopic] = Field(min_length=1)
 
 
+class FlagBand(StrictModel):
+    color: str = Field(pattern="^#[0-9A-F]{6}$")
+    # How wide the band is next to the others: the middle of the Spanish flag is 2.
+    size: int = Field(ge=1, le=9)
+
+
+class Flag(StrictModel):
+    """Bands are enough for many flags. Another kind of flag needs its own drawing."""
+
+    direction: Literal["rows", "columns"]
+    bands: list[FlagBand] = Field(min_length=2, max_length=5)
+
+
+class LanguageNumber(StrictModel):
+    value: LocalizedText
+    label: LocalizedText
+
+
+class LanguagePlace(StrictModel):
+    name: LocalizedText
+    note: LocalizedText
+
+
+class FamiliarWord(StrictModel):
+    """A word that the reader half knows already."""
+
+    word: str = Field(min_length=1)
+    meaning: LocalizedText
+    note: LocalizedText
+
+
+class LanguageMoment(StrictModel):
+    when: LocalizedText
+    text: LocalizedText
+
+
+class LanguageStory(StrictModel):
+    title: LocalizedText
+    text: LocalizedText
+
+
+class LanguagePage(StrictModel):
+    """Why this language is interesting: short facts, each with a source."""
+
+    language: str
+    flag: Flag
+    # One line for the list of languages.
+    fact: LocalizedText
+    lead: LocalizedText
+    numbers: list[LanguageNumber] = Field(min_length=3, max_length=3)
+    places: list[LanguagePlace] = Field(min_length=1)
+    words: list[FamiliarWord] = Field(min_length=1)
+    history: list[LanguageMoment] = Field(min_length=1)
+    famous: list[LanguageStory] = Field(min_length=1)
+    links: list[ExamLink] = Field(min_length=1)
+    checked_on: date
+    human_reviewed: bool = False
+
+
 class Course(StrictModel):
     """The map of one language: the same parts of topics, by level and by section."""
 
@@ -972,6 +1041,7 @@ class Content(NamedTuple):
     comparisons: list[Comparison]
     stories: list[StoryFile]
     keys: list[KeyFile]
+    languages: list[LanguagePage]
 
     @property
     def pages(self) -> list[Page]:
@@ -1005,9 +1075,23 @@ def read_content(content_dir: Path, language: str = "*") -> Content:
     stories = _read(content_dir, f"{language}/stories/*.json", StoryFile)
     comparisons = _read(content_dir, f"{language}/comparisons/*.json", Comparison)
     keys = _read(content_dir, f"{language}/keys/*.json", KeyFile)
+    languages = _read(content_dir, f"{language}/about.json", LanguagePage)
     content = Content(
-        courses, skills, rules, words, letters, exams, levels, comparisons, stories, keys
+        courses,
+        skills,
+        rules,
+        words,
+        letters,
+        exams,
+        levels,
+        comparisons,
+        stories,
+        keys,
+        languages,
     )
+
+    if sorted(page.language for page in languages) != sorted(course.language for course in courses):
+        raise ValueError("every language needs exactly one page about it")
 
     parts = [part.code for course in courses for part in course.parts]
     topics = [topic.code for course in courses for topic in course.topics]
@@ -1078,7 +1162,8 @@ def load_content(session: Session, content: Content) -> None:
         level_pages = {
             page.level: page for page in content.levels if page.language == course.language
         }
-        _load_course(session, course, exam_pages, level_pages, comparisons)
+        page = next(item for item in content.languages if item.language == course.language)
+        _load_course(session, course, page, exam_pages, level_pages, comparisons)
     for file in content.skills:
         for position, exercise in enumerate(file.exercises):
             row = {
@@ -1120,6 +1205,7 @@ def load_content(session: Session, content: Content) -> None:
 def _load_course(
     session: Session,
     course: Course,
+    page: LanguagePage,
     exam_pages: dict[str, ExamPage],
     level_pages: dict[str, LevelPage],
     comparisons: dict[str, Comparison],
@@ -1132,6 +1218,7 @@ def _load_course(
             title=course.title.model_dump(),
             hello=course.hello,
             about=course.about.model_dump(),
+            page=page.model_dump(mode="json"),
         )
     )
     session.add_all(
