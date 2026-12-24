@@ -1,0 +1,168 @@
+{
+  "skill": "de.article.adjectives",
+  "name": "ein neuer Tisch",
+  "title": {
+    "ru": "Какой? Новый стол, новая лампа",
+    "en": "New table, new lamp: the endings"
+  },
+  "idea": {
+    "text": {
+      "ru": "Кто-то один должен показать род. Der это уже сделал, поэтому слово берёт простое -e. А ein молчит, поэтому показывает само слово: neuer, как der.",
+      "en": "Somebody has to show the gender. Der has done it already, so the word takes a simple -e. Ein says nothing, so the word shows it: neuer, like der."
+    },
+    "example": {
+      "text": "Das ist [ein neuer] Tisch.",
+      "translation": {
+        "ru": "Это новый стол.",
+        "en": "This is a new table."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "После ist ничего не добавляй.",
+        "en": "After ist you add nothing."
+      },
+      "example": {
+        "text": "Der Tisch ist [neu].",
+        "translation": {
+          "ru": "Стол новый.",
+          "en": "The table is new."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После der, die, das: -e.",
+        "en": "After der, die, das: -e."
+      },
+      "example": {
+        "text": "[Der neue] Tisch ist groß.",
+        "translation": {
+          "ru": "Новый стол большой.",
+          "en": "The new table is big."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После ein, mein, kein: последняя буква от der, die, das.",
+        "en": "After ein, mein, kein: the last letter of der, die, das."
+      },
+      "example": {
+        "text": "Wir haben ein [kleines] Haus.",
+        "translation": {
+          "ru": "У нас маленький дом.",
+          "en": "We have a small house."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Кто показывает род",
+        "en": "Who shows the gender"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мужской",
+            "en": "masculine"
+          },
+          "base": "der neu[e] Tisch",
+          "form": "ein neu[er] Tisch"
+        },
+        {
+          "who": {
+            "ru": "женский",
+            "en": "feminine"
+          },
+          "base": "die neu[e] Lampe",
+          "form": "eine neu[e] Lampe"
+        },
+        {
+          "who": {
+            "ru": "средний",
+            "en": "neuter"
+          },
+          "base": "das neu[e] Bett",
+          "form": "ein neu[es] Bett"
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "many"
+          },
+          "base": "die neu[en] Stühle",
+          "form": "neu[e] Stühle",
+          "note": {
+            "ru": "Справа артикля нет.",
+            "en": "On the right there is no article."
+          }
+        },
+        {
+          "who": {
+            "ru": "покупаю, мужской",
+            "en": "I buy, masculine"
+          },
+          "base": "den neu[en] Tisch",
+          "form": "einen neu[en] Tisch"
+        },
+        {
+          "who": {
+            "ru": "с кем, где",
+            "en": "with whom, where"
+          },
+          "base": "mit dem neu[en] Auto",
+          "form": "in einer neu[en] Wohnung",
+          "note": {
+            "ru": "После Dativ всегда -en.",
+            "en": "After Dativ it is always -en."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Если артикль изменился или предметов много, почти всегда -en.",
+        "en": "If the article has changed, or there are many things, it is nearly always -en."
+      },
+      "example": {
+        "text": "Ich kaufe [einen neuen] Tisch.",
+        "translation": {
+          "ru": "Я покупаю новый стол.",
+          "en": "I am buying a new table."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Без артикля всё показывает само слово.",
+        "en": "With no article the word shows everything."
+      },
+      "example": {
+        "text": "Ich trinke gern [kalten] Tee.",
+        "translation": {
+          "ru": "Я люблю холодный чай.",
+          "en": "I like cold tea."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/adjectives/overview",
+    "https://elon.io/grammar/german/adjectives/declension-weak",
+    "https://elon.io/grammar/german/adjectives/declension-mixed",
+    "https://elon.io/grammar/german/adjectives/declension-practice"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

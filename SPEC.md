@@ -384,14 +384,17 @@ and not with a full table of cases:
 the family, order and buy, make plans and get there. Each stage mixes words with the one rule that they need.
 Every word and phrase can be heard, and every word topic ends with short talks.
 
-`content/de` has A0 (special letters, how to read, greetings) and these A1 topics. Nouns are always shown
-with their article. The themes and words follow the word list of the Goethe-Institut for A1; the sentences
-are our own.
+`content/de` has 47 topic parts: 3 at A0, 21 at A1, 12 at A2 and 11 at B1. Nouns are always shown with their
+article. The A1 themes and words follow the word list of the Goethe-Institut; the sentences are our own.
 
-**Next, in this order:** verbs that split (`aufstehen`), `mein` and `dein`, the past with `haben`
-(`ich habe gekauft`), the themes home, health, work and shopping, a page and a test of A0 and A1, three
-stories, one word in every case. The Perfekt comes before the A2 themes, because people tell about their day
-with it.
+| Level | Grammar | Themes |
+| --- | --- | --- |
+| A1 | articles, present tense, word order, `nicht` and `kein`, Akkusativ, Dativ, `mein`, verbs that split, the past with `haben` | about me, questions, family, home, food, numbers, shopping, time, town, my day and work, health |
+| A2 | the past with `sein`, `war` and `hatte`, `weil`, `dass`, `wenn`, comparison, `sich`, place and direction, endings of adjectives | travel, invitations, clothes, restaurant, forms and offices |
+| B1 | relative clauses, `würde`, passive, Genitiv, `zu` and `um ... zu`, `obwohl` and `trotzdem` | feelings, looking for a job, opinions, media, environment |
+
+This is not a full B1 course yet. **Next, in this order:** a page and a test for each level, stories, one word in
+every case, second parts of the topics that exist, more B1 themes, the exam.
 
 Before publishing, LanguageTool checks the spelling and the grammar of all German texts, and the gender of every
 noun is compared with Wiktionary. LanguageTool misses some wrong endings, so it is not enough. No native speaker has read the texts yet.

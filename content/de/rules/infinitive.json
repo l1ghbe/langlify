@@ -1,0 +1,140 @@
+{
+  "skill": "de.sentence.infinitive",
+  "name": "zu, um … zu",
+  "title": {
+    "ru": "Чтобы, пытаюсь, надеюсь",
+    "en": "To do, in order to"
+  },
+  "idea": {
+    "text": {
+      "ru": "Второй глагол часто просит перед собой zu, почти как английское to: I try to sleep. Только в немецком эта пара стоит в самом конце.",
+      "en": "The second verb often wants zu in front, much like to in “I try to sleep”. In German this pair stands at the very end."
+    },
+    "example": {
+      "text": "Ich versuche, mehr [zu schlafen].",
+      "translation": {
+        "ru": "Я пытаюсь больше спать.",
+        "en": "I am trying to sleep more."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "После versuchen, hoffen, vergessen, anfangen, Lust haben.",
+        "en": "After versuchen, hoffen, vergessen, anfangen, Lust haben."
+      },
+      "example": {
+        "text": "Hast du Lust, ins Kino [zu gehen]?",
+        "translation": {
+          "ru": "Хочешь пойти в кино?",
+          "en": "Do you feel like going to the cinema?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Цель: um ... zu, «чтобы».",
+        "en": "A purpose: um ... zu, in order to."
+      },
+      "example": {
+        "text": "Ich lerne, [um] in Wien [zu arbeiten].",
+        "translation": {
+          "ru": "Я учусь, чтобы работать в Вене.",
+          "en": "I am studying in order to work in Vienna."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После «это важно», «это трудно».",
+        "en": "After “it is important”, “it is hard”."
+      },
+      "example": {
+        "text": "Es ist wichtig, Pausen [zu machen].",
+        "translation": {
+          "ru": "Важно делать перерывы.",
+          "en": "It is important to take breaks."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Где стоит zu",
+        "en": "Where zu goes"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "обычный глагол",
+            "en": "a plain verb"
+          },
+          "base": "lernen",
+          "form": "[zu] lernen"
+        },
+        {
+          "who": {
+            "ru": "глагол, который разрывается",
+            "en": "a verb that splits"
+          },
+          "base": "anrufen",
+          "form": "an[zu]rufen",
+          "note": {
+            "ru": "Одним словом, zu внутри.",
+            "en": "One word, with zu inside."
+          }
+        },
+        {
+          "who": {
+            "ru": "чтобы",
+            "en": "in order to"
+          },
+          "base": "lernen",
+          "form": "[um zu] lernen"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "После kann, muss, will, möchte zu не нужно.",
+        "en": "After kann, muss, will, möchte there is no zu."
+      },
+      "example": {
+        "text": "Ich [möchte] jetzt [schlafen].",
+        "translation": {
+          "ru": "Я хочу сейчас спать.",
+          "en": "I would like to sleep now."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если «чтобы» для другого человека, нужно damit.",
+        "en": "If the purpose is for somebody else, take damit."
+      },
+      "example": {
+        "text": "Ich helfe ihm, [damit] er Zeit [hat].",
+        "translation": {
+          "ru": "Я помогаю ему, чтобы у него было время.",
+          "en": "I am helping him so that he has time."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/verbs/infinitive/zu-infinitive",
+    "https://elon.io/grammar/german/verbs/infinitive/um-zu-ohne-zu-statt-zu",
+    "https://elon.io/grammar/german/choosing/zu-vs-um-zu-vs-damit",
+    "https://elon.io/grammar/german/syntax/infinitive-clauses"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

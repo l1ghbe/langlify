@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.work",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-wrk-001",
+      "kind": "word",
+      "before": "Ich arbeite im ",
+      "after": ".",
+      "options": [
+        "Pause",
+        "Feierabend",
+        "Büro"
+      ],
+      "accepted": [
+        "Büro"
+      ],
+      "translation": {
+        "ru": "Я работаю в офисе.",
+        "en": "I work in an office."
+      },
+      "reason": {
+        "ru": "Das Büro это офис.",
+        "en": "Das Büro is an office."
+      },
+      "mistakes": {
+        "Pause": {
+          "ru": "Pause это перерыв.",
+          "en": "Pause is a break."
+        },
+        "Feierabend": {
+          "ru": "Feierabend это конец работы.",
+          "en": "Feierabend is the end of work."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-002",
+      "kind": "word",
+      "before": "Um zwölf Uhr machen wir ",
+      "after": " und essen.",
+      "options": [
+        "Arbeit",
+        "Pause",
+        "Kollegen"
+      ],
+      "accepted": [
+        "Pause"
+      ],
+      "translation": {
+        "ru": "В двенадцать у нас перерыв, и мы едим.",
+        "en": "At twelve we have a break and eat."
+      },
+      "reason": {
+        "ru": "Pause machen это «делать перерыв».",
+        "en": "Pause machen is “to have a break”."
+      },
+      "mistakes": {
+        "Arbeit": {
+          "ru": "На работе не едят, едят в перерыв.",
+          "en": "You eat in the break, not at work."
+        },
+        "Kollegen": {
+          "ru": "Kollegen это коллеги.",
+          "en": "Kollegen are colleagues."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-003",
+      "kind": "word",
+      "before": "Mein ",
+      "after": " sagt: Sie haben morgen frei.",
+      "options": [
+        "Chef",
+        "Arzt",
+        "Kind"
+      ],
+      "accepted": [
+        "Chef"
+      ],
+      "translation": {
+        "ru": "Мой начальник говорит: завтра у вас выходной.",
+        "en": "My boss says: you have the day off tomorrow."
+      },
+      "reason": {
+        "ru": "Der Chef это начальник.",
+        "en": "Der Chef is a boss, not a cook."
+      },
+      "mistakes": {
+        "Arzt": {
+          "ru": "Выходной даёт начальник.",
+          "en": "It is the boss who gives a day off."
+        },
+        "Kind": {
+          "ru": "Ребёнок выходных не даёт.",
+          "en": "A child does not give days off."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-004",
+      "kind": "word",
+      "before": "Ich habe zehn Stunden gearbeitet und bin ",
+      "after": ".",
+      "options": [
+        "gesund",
+        "ledig",
+        "müde"
+      ],
+      "accepted": [
+        "müde"
+      ],
+      "translation": {
+        "ru": "Я работал десять часов и устал.",
+        "en": "I worked for ten hours and I am tired."
+      },
+      "reason": {
+        "ru": "Müde это уставший.",
+        "en": "Müde means tired."
+      },
+      "mistakes": {
+        "gesund": {
+          "ru": "Gesund это «здоровый».",
+          "en": "Gesund means “healthy”."
+        },
+        "ledig": {
+          "ru": "Ledig это «не женат».",
+          "en": "Ledig means “single”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-005",
+      "kind": "word",
+      "before": "Es ist fünf Uhr. Endlich ",
+      "after": "!",
+      "options": [
+        "Montag",
+        "Feierabend",
+        "Büro"
+      ],
+      "accepted": [
+        "Feierabend"
+      ],
+      "translation": {
+        "ru": "Пять часов. Наконец-то работа закончилась!",
+        "en": "It is five o'clock. Work is over at last!"
+      },
+      "reason": {
+        "ru": "Feierabend начинается, когда заканчивается работа.",
+        "en": "Feierabend starts when work ends."
+      },
+      "mistakes": {
+        "Montag": {
+          "ru": "Endlich это «наконец-то»: ждут конца работы.",
+          "en": "Endlich is “at last”: people wait for the end of work."
+        },
+        "Büro": {
+          "ru": "Офису вечером не радуются.",
+          "en": "Nobody is happy about the office in the evening."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-006",
+      "kind": "word",
+      "before": "Die Arbeit ",
+      "after": " um neun Uhr an.",
+      "options": [
+        "fängt",
+        "steht",
+        "ruft"
+      ],
+      "accepted": [
+        "fängt"
+      ],
+      "translation": {
+        "ru": "Работа начинается в девять.",
+        "en": "Work starts at nine."
+      },
+      "reason": {
+        "ru": "Anfangen: fängt ... an.",
+        "en": "Anfangen: fängt ... an."
+      },
+      "mistakes": {
+        "steht": {
+          "ru": "Aufstehen это вставать, и там auf.",
+          "en": "Aufstehen is to get up, and it has auf."
+        },
+        "ruft": {
+          "ru": "Anrufen это звонить.",
+          "en": "Anrufen is to call."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-007",
+      "kind": "word",
+      "before": "Mein Mann ",
+      "after": " heute eine Suppe.",
+      "options": [
+        "putzt",
+        "wohnt",
+        "kocht"
+      ],
+      "accepted": [
+        "kocht"
+      ],
+      "translation": {
+        "ru": "Мой муж сегодня готовит суп.",
+        "en": "My husband is making a soup today."
+      },
+      "reason": {
+        "ru": "Kochen это готовить.",
+        "en": "Kochen is to cook."
+      },
+      "mistakes": {
+        "putzt": {
+          "ru": "Putzen это убирать.",
+          "en": "Putzen is to clean."
+        },
+        "wohnt": {
+          "ru": "Wohnen это жить.",
+          "en": "Wohnen is to live."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-008",
+      "kind": "word",
+      "before": "Das Bad ist nicht sauber. Ich muss es ",
+      "after": ".",
+      "options": [
+        "kochen",
+        "putzen",
+        "frühstücken"
+      ],
+      "accepted": [
+        "putzen"
+      ],
+      "translation": {
+        "ru": "Ванная грязная. Мне нужно её убрать.",
+        "en": "The bathroom is not clean. I have to clean it."
+      },
+      "reason": {
+        "ru": "Putzen это убирать.",
+        "en": "Putzen is to clean."
+      },
+      "mistakes": {
+        "kochen": {
+          "ru": "Ванную не готовят.",
+          "en": "You do not cook a bathroom."
+        },
+        "frühstücken": {
+          "ru": "Frühstücken это завтракать.",
+          "en": "Frühstücken is to have breakfast."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-009",
+      "kind": "word",
+      "before": "Von Montag bis Sonntag, jeden Tag: Ich stehe ",
+      "after": " um sechs auf.",
+      "options": [
+        "immer",
+        "manchmal",
+        "morgen"
+      ],
+      "accepted": [
+        "immer"
+      ],
+      "translation": {
+        "ru": "С понедельника по воскресенье, каждый день: я всегда встаю в шесть.",
+        "en": "Monday to Sunday, every day: I always get up at six."
+      },
+      "reason": {
+        "ru": "Каждый день, значит immer.",
+        "en": "Every day, so immer."
+      },
+      "mistakes": {
+        "manchmal": {
+          "ru": "Manchmal это «иногда», а здесь каждый день.",
+          "en": "Manchmal is “sometimes”, but this is every day."
+        },
+        "morgen": {
+          "ru": "Morgen это «завтра».",
+          "en": "Morgen is “tomorrow”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-010",
+      "kind": "word",
+      "before": "Nicht oft, nur ",
+      "after": " gehe ich ins Kino.",
+      "options": [
+        "immer",
+        "gestern",
+        "manchmal"
+      ],
+      "accepted": [
+        "manchmal"
+      ],
+      "translation": {
+        "ru": "Не часто, только иногда я хожу в кино.",
+        "en": "Not often, only sometimes I go to the cinema."
+      },
+      "reason": {
+        "ru": "Manchmal это иногда.",
+        "en": "Manchmal is sometimes."
+      },
+      "mistakes": {
+        "immer": {
+          "ru": "Immer это «всегда».",
+          "en": "Immer is “always”."
+        },
+        "gestern": {
+          "ru": "Gestern это «вчера».",
+          "en": "Gestern is “yesterday”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Im Büro.",
+        "Mein Chef ist nett.",
+        "Um halb sechs."
+      ],
+      "accepted": [
+        "Um halb sechs."
+      ],
+      "say": "Wann haben Sie Feierabend?",
+      "translation": {
+        "ru": "Когда вы заканчиваете работу?",
+        "en": "When do you finish work?"
+      },
+      "reason": {
+        "ru": "«В половине шестого.» Wann спрашивает о времени.",
+        "en": "“At half past five.” Wann asks about time."
+      },
+      "mistakes": {
+        "Im Büro.": {
+          "ru": "Это «В офисе.» Wann спрашивает о времени.",
+          "en": "This says “At the office.” Wann asks about time."
+        },
+        "Mein Chef ist nett.": {
+          "ru": "Это «Мой начальник приятный.» Wann спрашивает о времени.",
+          "en": "This says “My boss is nice.” Wann asks about time."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ich koche und sehe fern.",
+        "Um acht Uhr.",
+        "Mein Kollege heißt Tim."
+      ],
+      "accepted": [
+        "Ich koche und sehe fern."
+      ],
+      "say": "Was machst du nach der Arbeit?",
+      "translation": {
+        "ru": "Что ты делаешь после работы?",
+        "en": "What do you do after work?"
+      },
+      "reason": {
+        "ru": "«Готовлю и смотрю телевизор.» Was machst du спрашивает о занятии.",
+        "en": "“I cook and watch TV.” Was machst du asks what you do."
+      },
+      "mistakes": {
+        "Um acht Uhr.": {
+          "ru": "Это «В восемь часов.» Was machst du спрашивает о занятии.",
+          "en": "This says “At eight o'clock.” Was machst du asks what you do."
+        },
+        "Mein Kollege heißt Tim.": {
+          "ru": "Это «Моего коллегу зовут Тим.» Was machst du спрашивает о занятии.",
+          "en": "This says “My colleague's name is Tim.” Was machst du asks what you do."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-013",
+      "kind": "listen",
+      "accepted": [
+        "Die Arbeit macht mir Spaß."
+      ],
+      "extra": [
+        "machen",
+        "fünf"
+      ],
+      "translation": {
+        "ru": "Работа мне нравится.",
+        "en": "I enjoy my work."
+      },
+      "reason": {
+        "ru": "die Arbeit: работа.",
+        "en": "die Arbeit: work."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wrk-014",
+      "kind": "listen",
+      "accepted": [
+        "Unser Chef ist sehr nett."
+      ],
+      "extra": [
+        "fünf",
+        "habe"
+      ],
+      "translation": {
+        "ru": "Наш начальник очень приятный.",
+        "en": "Our boss is very nice."
+      },
+      "reason": {
+        "ru": "der Chef: начальник.",
+        "en": "der Chef: boss."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

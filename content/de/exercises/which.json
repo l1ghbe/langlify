@@ -1,0 +1,483 @@
+{
+  "skill": "de.sentence.which",
+  "sources": [
+    "https://elon.io/grammar/german/syntax/relative-clauses",
+    "https://elon.io/grammar/german/pronouns/relative/der-die-das",
+    "https://elon.io/grammar/german/pronouns/relative/prepositional-relatives"
+  ],
+  "exercises": [
+    {
+      "id": "de-whc-001",
+      "kind": "word",
+      "before": "Das ist die Kollegin, ",
+      "after": " aus Rom kommt.",
+      "options": [
+        "der",
+        "das",
+        "die"
+      ],
+      "accepted": [
+        "die"
+      ],
+      "translation": {
+        "ru": "Это коллега, которая приехала из Рима.",
+        "en": "This is the colleague who comes from Rome."
+      },
+      "reason": {
+        "ru": "Die Kollegin, die ... kommt.",
+        "en": "Die Kollegin, die ... kommt."
+      },
+      "mistakes": {
+        "der": {
+          "ru": "Die Kollegin женского рода, и она сама приехала.",
+          "en": "Die Kollegin is feminine, and she is the one who comes."
+        },
+        "das": {
+          "ru": "Das для среднего рода.",
+          "en": "Das is for neuter words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-002",
+      "kind": "word",
+      "before": "Der Mann, ",
+      "after": " ich gestern gesehen habe, heißt Jan.",
+      "options": [
+        "der",
+        "den",
+        "dem"
+      ],
+      "accepted": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Мужчину, которого я вчера видел, зовут Ян.",
+        "en": "The man whom I saw yesterday is called Jan."
+      },
+      "reason": {
+        "ru": "Ich habe den Mann gesehen: den.",
+        "en": "Ich habe den Mann gesehen: den."
+      },
+      "mistakes": {
+        "der": {
+          "ru": "Кого я видел? Akkusativ: den.",
+          "en": "Whom did I see? Akkusativ: den."
+        },
+        "dem": {
+          "ru": "Dem было бы «которому».",
+          "en": "Dem would be “to whom”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-003",
+      "kind": "word",
+      "before": "Das Haus, ",
+      "after": " dort steht, ist alt.",
+      "options": [
+        "das",
+        "der",
+        "dass"
+      ],
+      "accepted": [
+        "das"
+      ],
+      "translation": {
+        "ru": "Дом, который там стоит, старый.",
+        "en": "The house that stands there is old."
+      },
+      "reason": {
+        "ru": "Das Haus, das ... steht.",
+        "en": "Das Haus, das ... steht."
+      },
+      "mistakes": {
+        "der": {
+          "ru": "Das Haus среднего рода.",
+          "en": "Das Haus is neuter."
+        },
+        "dass": {
+          "ru": "Dass с двумя s это «что».",
+          "en": "Dass with two s is “that” after a verb."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-004",
+      "kind": "word",
+      "before": "Das ist der Freund, ",
+      "after": " ich helfe.",
+      "options": [
+        "den",
+        "der",
+        "dem"
+      ],
+      "accepted": [
+        "dem"
+      ],
+      "translation": {
+        "ru": "Это друг, которому я помогаю.",
+        "en": "This is the friend whom I am helping."
+      },
+      "reason": {
+        "ru": "Ich helfe dem Freund: dem.",
+        "en": "Ich helfe dem Freund: dem."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "Помогают «кому»: Dativ.",
+          "en": "Helfen takes Dativ."
+        },
+        "der": {
+          "ru": "Помогаю я, а не он.",
+          "en": "I am the one who helps."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-005",
+      "kind": "word",
+      "before": "Die Stadt, in ",
+      "after": " ich wohne, ist klein.",
+      "options": [
+        "die",
+        "der",
+        "dem"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Город, в котором я живу, маленький.",
+        "en": "The town that I live in is small."
+      },
+      "reason": {
+        "ru": "Ich wohne in der Stadt: in der.",
+        "en": "Ich wohne in der Stadt: in der."
+      },
+      "mistakes": {
+        "die": {
+          "ru": "Где? После in нужен Dativ.",
+          "en": "Where? In takes Dativ here."
+        },
+        "dem": {
+          "ru": "Die Stadt женского рода.",
+          "en": "Die Stadt is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-006",
+      "kind": "word",
+      "before": "Kennst du jemanden, der gut kochen ",
+      "after": "?",
+      "options": [
+        "kann",
+        "können",
+        "kannst"
+      ],
+      "accepted": [
+        "kann"
+      ],
+      "translation": {
+        "ru": "Ты знаешь кого-нибудь, кто хорошо готовит?",
+        "en": "Do you know anybody who can cook well?"
+      },
+      "reason": {
+        "ru": "Der gut kochen kann: kann в самом конце.",
+        "en": "Der gut kochen kann: kann is at the very end."
+      },
+      "mistakes": {
+        "können": {
+          "ru": "Jemand это один человек.",
+          "en": "Jemand is one person."
+        },
+        "kannst": {
+          "ru": "Kannst говорит du.",
+          "en": "Kannst goes with du."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-007",
+      "kind": "word",
+      "before": "Die Leute, ",
+      "after": " nebenan wohnen, sind laut.",
+      "options": [
+        "der",
+        "denen",
+        "die"
+      ],
+      "accepted": [
+        "die"
+      ],
+      "translation": {
+        "ru": "Люди, которые живут по соседству, шумные.",
+        "en": "The people who live next door are loud."
+      },
+      "reason": {
+        "ru": "Die Leute, die ... wohnen.",
+        "en": "Die Leute, die ... wohnen."
+      },
+      "mistakes": {
+        "der": {
+          "ru": "Людей много: die.",
+          "en": "There are several people: die."
+        },
+        "denen": {
+          "ru": "Denen это «которым».",
+          "en": "Denen is “to whom”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-008",
+      "kind": "word",
+      "before": "Der Zug, mit ",
+      "after": " ich fahre, hat Verspätung.",
+      "options": [
+        "den",
+        "dem",
+        "der"
+      ],
+      "accepted": [
+        "dem"
+      ],
+      "translation": {
+        "ru": "Поезд, на котором я еду, опаздывает.",
+        "en": "The train that I am taking is late."
+      },
+      "reason": {
+        "ru": "Ich fahre mit dem Zug: mit dem.",
+        "en": "Ich fahre mit dem Zug: mit dem."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "После mit всегда Dativ.",
+          "en": "After mit it is always Dativ."
+        },
+        "der": {
+          "ru": "После mit артикль der меняется.",
+          "en": "After mit the article der changes."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-009",
+      "kind": "word",
+      "before": "Ich suche eine Wohnung, die nicht so teuer ",
+      "after": ".",
+      "options": [
+        "ist",
+        "sind",
+        "hat"
+      ],
+      "accepted": [
+        "ist"
+      ],
+      "translation": {
+        "ru": "Я ищу квартиру, которая не такая дорогая.",
+        "en": "I am looking for a flat that is not so expensive."
+      },
+      "reason": {
+        "ru": "Глагол в конце: ist.",
+        "en": "The verb is at the end: ist."
+      },
+      "mistakes": {
+        "sind": {
+          "ru": "Квартира одна.",
+          "en": "There is one flat."
+        },
+        "hat": {
+          "ru": "Дорогой «есть», а не «имеет».",
+          "en": "A flat is expensive, it does not have it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-010",
+      "kind": "word",
+      "before": "Das sind die Freunde, mit ",
+      "after": " ich gern reise.",
+      "options": [
+        "den",
+        "die",
+        "denen"
+      ],
+      "accepted": [
+        "denen"
+      ],
+      "translation": {
+        "ru": "Это друзья, с которыми я люблю путешествовать.",
+        "en": "These are the friends I like to travel with."
+      },
+      "reason": {
+        "ru": "Mit den Freunden, а «который» здесь denen.",
+        "en": "Mit den Freunden, but “whom” here is denen."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "Для «много» в Dativ форма длиннее: denen.",
+          "en": "For more than one in Dativ the form is longer: denen."
+        },
+        "die": {
+          "ru": "После mit нужен Dativ.",
+          "en": "After mit you need Dativ."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-011",
+      "kind": "order",
+      "accepted": [
+        "Das ist das Buch, das ich dir geben wollte."
+      ],
+      "extra": [
+        "dass"
+      ],
+      "translation": {
+        "ru": "Это книга, которую я хотел тебе дать.",
+        "en": "This is the book that I wanted to give you."
+      },
+      "reason": {
+        "ru": "Das Buch, das ... wollte.",
+        "en": "Das Buch, das ... wollte."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-012",
+      "kind": "order",
+      "accepted": [
+        "Die Frau, die gerade spricht, ist meine Chefin."
+      ],
+      "extra": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Женщина, которая сейчас говорит, моя начальница.",
+        "en": "The woman who is speaking now is my boss."
+      },
+      "reason": {
+        "ru": "Die Frau, die ... spricht, а потом главный глагол.",
+        "en": "Die Frau, die ... spricht, and then the main verb."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-013",
+      "kind": "correct",
+      "accepted": [
+        "Der Film, den ich gesehen habe, war gut."
+      ],
+      "wrong": "Der Film, der ich gesehen habe, war gut.",
+      "translation": {
+        "ru": "Фильм, который я посмотрел, был хорошим.",
+        "en": "The film that I saw was good."
+      },
+      "reason": {
+        "ru": "Ich habe den Film gesehen: den.",
+        "en": "Ich habe den Film gesehen: den."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whc-014",
+      "kind": "translate",
+      "accepted": [
+        "Der Mann, der dort steht, ist mein Vater.",
+        "Der Mann, der dort steht, ist mein Papa."
+      ],
+      "hint": "Mann, der, dort, stehen",
+      "translation": {
+        "ru": "Мужчина, который там стоит, мой папа.",
+        "en": "The man who is standing there is my father."
+      },
+      "reason": {
+        "ru": "Der Mann, der ... steht.",
+        "en": "Der Mann, der ... steht."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

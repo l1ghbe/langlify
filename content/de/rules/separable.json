@@ -1,0 +1,151 @@
+{
+  "skill": "de.verb.separable",
+  "name": "trennbare Verben",
+  "title": {
+    "ru": "Глаголы, которые разрываются",
+    "en": "Verbs that split"
+  },
+  "idea": {
+    "text": {
+      "ru": "У некоторых глаголов приставка отрывается и улетает в самый конец. Как в английском get up: «I get the children up». Услышал конец фразы, понял весь глагол.",
+      "en": "Some verbs have a small front part that breaks off and flies to the very end. It works like get up in “I get the children up”. The end of the sentence tells you the whole verb."
+    },
+    "example": {
+      "text": "Ich [stehe] um sieben [auf].",
+      "translation": {
+        "ru": "Я встаю в семь.",
+        "en": "I get up at seven."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "В обычной фразе и в вопросе части стоят отдельно.",
+        "en": "In a plain sentence and in a question the parts stand apart."
+      },
+      "example": {
+        "text": "Wann [fängt] der Film [an]?",
+        "translation": {
+          "ru": "Когда начинается фильм?",
+          "en": "When does the film start?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После kann, muss, möchte глагол снова целый и стоит в конце.",
+        "en": "After kann, muss, möchte the verb is whole again and stands at the end."
+      },
+      "example": {
+        "text": "Ich muss früh [aufstehen].",
+        "translation": {
+          "ru": "Мне нужно рано вставать.",
+          "en": "I have to get up early."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В просьбе глагол первый, а приставка последняя.",
+        "en": "When you ask for something, the verb is first and the front part is last."
+      },
+      "example": {
+        "text": "[Ruf] mich bitte [an]!",
+        "translation": {
+          "ru": "Позвони мне, пожалуйста!",
+          "en": "Call me, please!"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Приставка в конце",
+        "en": "The front part at the end"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "вставать",
+            "en": "get up"
+          },
+          "base": "aufstehen",
+          "form": "Ich [stehe] um sieben [auf]."
+        },
+        {
+          "who": {
+            "ru": "звонить",
+            "en": "call"
+          },
+          "base": "anrufen",
+          "form": "Ich [rufe] dich [an]."
+        },
+        {
+          "who": {
+            "ru": "делать покупки",
+            "en": "do the shopping"
+          },
+          "base": "einkaufen",
+          "form": "Wir [kaufen] heute [ein]."
+        },
+        {
+          "who": {
+            "ru": "смотреть телевизор",
+            "en": "watch TV"
+          },
+          "base": "fernsehen",
+          "form": "Er [sieht] abends [fern]."
+        },
+        {
+          "who": {
+            "ru": "брать с собой",
+            "en": "take along"
+          },
+          "base": "mitnehmen",
+          "form": "Ich [nehme] Wasser [mit]."
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Приставка меняет смысл: kaufen это покупать, а einkaufen ходить за продуктами.",
+        "en": "The front part changes the meaning: kaufen is to buy, einkaufen is to do the shopping."
+      },
+      "example": {
+        "text": "Ich [kaufe] am Samstag [ein].",
+        "translation": {
+          "ru": "В субботу я хожу за покупками.",
+          "en": "I do the shopping on Saturday."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Be-, ge-, er-, ver- никогда не отрываются. Их и произносят слабо.",
+        "en": "Be-, ge-, er-, ver- never break off. They are also said weakly."
+      },
+      "example": {
+        "text": "Ich [verstehe] dich.",
+        "translation": {
+          "ru": "Я тебя понимаю.",
+          "en": "I understand you."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/verbs/separable/overview",
+    "https://elon.io/grammar/german/verbs/separable/common-separable-verbs",
+    "https://elon.io/grammar/german/syntax/v2-word-order"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

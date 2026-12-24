@@ -1,0 +1,485 @@
+{
+  "skill": "de.sentence.although",
+  "sources": [
+    "https://elon.io/grammar/german/conjunctions/subordinating-overview",
+    "https://elon.io/grammar/german/syntax/coordinating-vs-subordinating",
+    "https://elon.io/grammar/german/conjunctions/multiword-and-connectors",
+    "https://elon.io/grammar/german/discourse/formal-connectors"
+  ],
+  "exercises": [
+    {
+      "id": "de-alt-001",
+      "kind": "word",
+      "before": "",
+      "after": " es kalt ist, trägt er keine Jacke.",
+      "options": [
+        "Trotzdem",
+        "Weil",
+        "Obwohl"
+      ],
+      "accepted": [
+        "Obwohl"
+      ],
+      "translation": {
+        "ru": "Хотя холодно, он не носит куртку.",
+        "en": "Although it is cold, he is not wearing a jacket."
+      },
+      "reason": {
+        "ru": "Obwohl ... ist: глагол в конце.",
+        "en": "Obwohl ... ist: the verb is at the end."
+      },
+      "mistakes": {
+        "Trotzdem": {
+          "ru": "После trotzdem глагол шёл бы сразу.",
+          "en": "After trotzdem the verb would come at once."
+        },
+        "Weil": {
+          "ru": "Без куртки ходят не «потому что холодно».",
+          "en": "Cold is not a reason to wear no jacket."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-002",
+      "kind": "word",
+      "before": "Der Kurs ist teuer, ",
+      "after": " ich lerne dort viel.",
+      "options": [
+        "deshalb",
+        "aber",
+        "obwohl"
+      ],
+      "accepted": [
+        "aber"
+      ],
+      "translation": {
+        "ru": "Курс дорогой, но я многому там учусь.",
+        "en": "The course is expensive, but I learn a lot there."
+      },
+      "reason": {
+        "ru": "Aber места не занимает: дальше ich, потом глагол.",
+        "en": "Aber takes no place: next comes ich, then the verb."
+      },
+      "mistakes": {
+        "deshalb": {
+          "ru": "После deshalb глагол шёл бы сразу.",
+          "en": "After deshalb the verb would come at once."
+        },
+        "obwohl": {
+          "ru": "После obwohl глагол ушёл бы в конец.",
+          "en": "After obwohl the verb would go to the end."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-003",
+      "kind": "word",
+      "before": "Ich bin krank, ",
+      "after": " bleibe ich zu Hause.",
+      "options": [
+        "deshalb",
+        "trotzdem",
+        "weil"
+      ],
+      "accepted": [
+        "deshalb"
+      ],
+      "translation": {
+        "ru": "Я болею, поэтому остаюсь дома.",
+        "en": "I am ill, so I am staying at home."
+      },
+      "reason": {
+        "ru": "Причина, потом deshalb и результат.",
+        "en": "The reason, then deshalb and the result."
+      },
+      "mistakes": {
+        "trotzdem": {
+          "ru": "Больной остаётся дома «поэтому», а не «всё равно».",
+          "en": "You stay at home because of the illness, not in spite of it."
+        },
+        "weil": {
+          "ru": "После weil глагол ушёл бы в конец.",
+          "en": "After weil the verb would go to the end."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-004",
+      "kind": "word",
+      "before": "Das Hotel war laut, trotzdem ",
+      "after": " gut geschlafen.",
+      "options": [
+        "ich habe",
+        "bin ich",
+        "habe ich"
+      ],
+      "accepted": [
+        "habe ich"
+      ],
+      "translation": {
+        "ru": "В отеле было шумно, но я всё равно хорошо спал.",
+        "en": "The hotel was loud, but I still slept well."
+      },
+      "reason": {
+        "ru": "Trotzdem, глагол, ich.",
+        "en": "Trotzdem, the verb, ich."
+      },
+      "mistakes": {
+        "ich habe": {
+          "ru": "Trotzdem заняло первое место, дальше глагол.",
+          "en": "Trotzdem has taken the first place, so the verb is next."
+        },
+        "bin ich": {
+          "ru": "Schlafen берёт haben.",
+          "en": "Schlafen takes haben."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-005",
+      "kind": "word",
+      "before": "Obwohl sie viel Geld ",
+      "after": ", ist sie nicht glücklich.",
+      "options": [
+        "ist",
+        "hat",
+        "haben"
+      ],
+      "accepted": [
+        "hat"
+      ],
+      "translation": {
+        "ru": "Хотя у неё много денег, она не счастлива.",
+        "en": "Although she has a lot of money, she is not happy."
+      },
+      "reason": {
+        "ru": "Obwohl ... hat, и после запятой сразу глагол.",
+        "en": "Obwohl ... hat, and after the comma the verb at once."
+      },
+      "mistakes": {
+        "ist": {
+          "ru": "Деньги «имеют».",
+          "en": "Money is something you have."
+        },
+        "haben": {
+          "ru": "Она одна.",
+          "en": "She is one person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-006",
+      "kind": "word",
+      "before": "Der Bus kam nicht, deshalb ",
+      "after": " zu Fuß gegangen.",
+      "options": [
+        "sind wir",
+        "wir sind",
+        "haben wir"
+      ],
+      "accepted": [
+        "sind wir"
+      ],
+      "translation": {
+        "ru": "Автобус не пришёл, поэтому мы пошли пешком.",
+        "en": "The bus did not come, so we went on foot."
+      },
+      "reason": {
+        "ru": "Deshalb, глагол, wir.",
+        "en": "Deshalb, the verb, wir."
+      },
+      "mistakes": {
+        "wir sind": {
+          "ru": "Deshalb заняло первое место, дальше глагол.",
+          "en": "Deshalb has taken the first place, so the verb is next."
+        },
+        "haben wir": {
+          "ru": "Gehen берёт sein.",
+          "en": "Gehen takes sein."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-007",
+      "kind": "word",
+      "before": "Ich mag ihn, ",
+      "after": " er manchmal nervt.",
+      "options": [
+        "trotzdem",
+        "deshalb",
+        "obwohl"
+      ],
+      "accepted": [
+        "obwohl"
+      ],
+      "translation": {
+        "ru": "Он мне нравится, хотя иногда раздражает.",
+        "en": "I like him, although he is annoying at times."
+      },
+      "reason": {
+        "ru": "Глагол в конце, значит obwohl.",
+        "en": "The verb is at the end, so it is obwohl."
+      },
+      "mistakes": {
+        "trotzdem": {
+          "ru": "После trotzdem глагол шёл бы сразу.",
+          "en": "After trotzdem the verb would come at once."
+        },
+        "deshalb": {
+          "ru": "После deshalb глагол шёл бы сразу.",
+          "en": "After deshalb the verb would come at once."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-008",
+      "kind": "word",
+      "before": "Sie hat keine Zeit, ",
+      "after": " hilft sie mir.",
+      "options": [
+        "obwohl",
+        "trotzdem",
+        "weil"
+      ],
+      "accepted": [
+        "trotzdem"
+      ],
+      "translation": {
+        "ru": "У неё нет времени, но она всё равно мне помогает.",
+        "en": "She has no time, but she helps me anyway."
+      },
+      "reason": {
+        "ru": "Глагол сразу после, значит trotzdem.",
+        "en": "The verb comes at once, so it is trotzdem."
+      },
+      "mistakes": {
+        "obwohl": {
+          "ru": "После obwohl глагол ушёл бы в конец.",
+          "en": "After obwohl the verb would go to the end."
+        },
+        "weil": {
+          "ru": "После weil глагол ушёл бы в конец.",
+          "en": "After weil the verb would go to the end."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-009",
+      "kind": "word",
+      "before": "",
+      "after": " des schlechten Wetters war es schön.",
+      "options": [
+        "Trotz",
+        "Obwohl",
+        "Trotzdem"
+      ],
+      "accepted": [
+        "Trotz"
+      ],
+      "translation": {
+        "ru": "Несмотря на плохую погоду, было хорошо.",
+        "en": "In spite of the bad weather it was nice."
+      },
+      "reason": {
+        "ru": "Перед предметом trotz.",
+        "en": "Before a noun you need trotz."
+      },
+      "mistakes": {
+        "Obwohl": {
+          "ru": "После obwohl нужна фраза с глаголом.",
+          "en": "Obwohl needs a sentence with a verb."
+        },
+        "Trotzdem": {
+          "ru": "Trotzdem стоит само, без предмета за ним.",
+          "en": "Trotzdem stands alone, with no noun after it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-010",
+      "kind": "word",
+      "before": "Ich lerne jeden Tag, ",
+      "after": " ich bald eine Prüfung habe.",
+      "options": [
+        "deshalb",
+        "obwohl",
+        "weil"
+      ],
+      "accepted": [
+        "weil"
+      ],
+      "translation": {
+        "ru": "Я учусь каждый день, потому что у меня скоро экзамен.",
+        "en": "I study every day because I have an exam soon."
+      },
+      "reason": {
+        "ru": "Причина и глагол в конце: weil.",
+        "en": "A reason and the verb at the end: weil."
+      },
+      "mistakes": {
+        "deshalb": {
+          "ru": "После deshalb глагол шёл бы сразу.",
+          "en": "After deshalb the verb would come at once."
+        },
+        "obwohl": {
+          "ru": "Экзамен это причина учиться, а не помеха.",
+          "en": "An exam is a reason to study, not a problem for it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-011",
+      "kind": "order",
+      "accepted": [
+        "Es war spät, trotzdem haben wir weitergearbeitet."
+      ],
+      "extra": [
+        "obwohl"
+      ],
+      "translation": {
+        "ru": "Было поздно, но мы всё равно продолжили работать.",
+        "en": "It was late, but we carried on working anyway."
+      },
+      "reason": {
+        "ru": "Trotzdem, haben, wir.",
+        "en": "Trotzdem, haben, wir."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-012",
+      "kind": "order",
+      "accepted": [
+        "Obwohl er wenig schläft, ist er nie müde.",
+        "Er ist nie müde, obwohl er wenig schläft."
+      ],
+      "extra": [
+        "trotzdem"
+      ],
+      "translation": {
+        "ru": "Хотя он мало спит, он никогда не устаёт.",
+        "en": "Although he sleeps little, he is never tired."
+      },
+      "reason": {
+        "ru": "Schläft в конце части с obwohl.",
+        "en": "Schläft is at the end of the obwohl part."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-013",
+      "kind": "correct",
+      "accepted": [
+        "Ich hatte Hunger, deshalb habe ich gekocht."
+      ],
+      "wrong": "Ich hatte Hunger, weil habe ich gekocht.",
+      "translation": {
+        "ru": "Я был голоден, поэтому приготовил еду.",
+        "en": "I was hungry, so I cooked."
+      },
+      "reason": {
+        "ru": "Еда это результат, и глагол стоит сразу: deshalb.",
+        "en": "Cooking is the result, and the verb comes at once: deshalb."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-alt-014",
+      "kind": "translate",
+      "accepted": [
+        "Obwohl es regnet, gehe ich spazieren.",
+        "Ich gehe spazieren, obwohl es regnet."
+      ],
+      "hint": "obwohl, regnen, spazieren gehen",
+      "translation": {
+        "ru": "Хотя идёт дождь, я иду гулять.",
+        "en": "Although it is raining, I am going for a walk."
+      },
+      "reason": {
+        "ru": "Obwohl es regnet, gehe ich.",
+        "en": "Obwohl es regnet, gehe ich."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

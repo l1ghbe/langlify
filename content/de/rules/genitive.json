@@ -1,0 +1,139 @@
+{
+  "skill": "de.case.genitive",
+  "name": "Genitiv: des, der",
+  "title": {
+    "ru": "Чей? Из-за чего?",
+    "en": "Whose? Because of what?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Genitiv отвечает на «чей» и любит официальные тексты. Der и das становятся des, а слово получает -s, как в английском my friend's.",
+      "en": "Genitiv answers “whose” and likes official texts. Der and das become des, and the word takes -s, like my friend's."
+    },
+    "example": {
+      "text": "das Auto [des] Lehrer[s]",
+      "translation": {
+        "ru": "машина учителя",
+        "en": "the teacher's car"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Чей, чего: официально и в письме.",
+        "en": "Whose, of what: in formal texts and in writing."
+      },
+      "example": {
+        "text": "Am Ende [des] Monat[s] ziehe ich um.",
+        "translation": {
+          "ru": "В конце месяца я переезжаю.",
+          "en": "I am moving at the end of the month."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После wegen (из-за), trotz (несмотря на), während (во время).",
+        "en": "After wegen (because of), trotz (in spite of), während (during)."
+      },
+      "example": {
+        "text": "[Wegen des] Regen[s] bleiben wir hier.",
+        "translation": {
+          "ru": "Из-за дождя мы остаёмся здесь.",
+          "en": "Because of the rain we are staying here."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Чей",
+        "en": "Whose"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мужской",
+            "en": "masculine"
+          },
+          "base": "der Mann",
+          "form": "[des] Mann[es]",
+          "note": {
+            "ru": "Короткие слова часто берут -es.",
+            "en": "Short words often take -es."
+          }
+        },
+        {
+          "who": {
+            "ru": "средний",
+            "en": "neuter"
+          },
+          "base": "das Kind",
+          "form": "[des] Kind[es]"
+        },
+        {
+          "who": {
+            "ru": "женский",
+            "en": "feminine"
+          },
+          "base": "die Frau",
+          "form": "[der] Frau",
+          "note": {
+            "ru": "Слово не меняется.",
+            "en": "The word itself does not change."
+          }
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "many"
+          },
+          "base": "die Kinder",
+          "form": "[der] Kinder"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "В разговоре часто говорят von + Dativ.",
+        "en": "In a talk people often say von + Dativ."
+      },
+      "example": {
+        "text": "Das ist das Auto [von meinem] Bruder.",
+        "translation": {
+          "ru": "Это машина моего брата.",
+          "en": "This is my brother's car."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С именем просто -s, без апострофа.",
+        "en": "With a name just add -s, with no apostrophe."
+      },
+      "example": {
+        "text": "Das ist [Annas] Fahrrad.",
+        "translation": {
+          "ru": "Это велосипед Анны.",
+          "en": "This is Anna's bike."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/cases/genitive/functions",
+    "https://elon.io/grammar/german/cases/genitive/prepositions",
+    "https://elon.io/grammar/german/cases/genitive/decline-in-spoken-german",
+    "https://elon.io/grammar/german/prepositions/genitive-prepositions"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

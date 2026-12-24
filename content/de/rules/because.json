@@ -1,0 +1,136 @@
+{
+  "skill": "de.sentence.because",
+  "name": "weil, dass, wenn",
+  "title": {
+    "ru": "Потому что, что, если",
+    "en": "Because, that, if"
+  },
+  "idea": {
+    "text": {
+      "ru": "Weil, dass и wenn выталкивают глагол в самый конец. Представь, что они толкают его локтем: «подвинься, я тут главный».",
+      "en": "Weil, dass and wenn push the verb to the very end. Imagine them elbowing it out: “move over, I am in charge here”."
+    },
+    "example": {
+      "text": "Ich bleibe zu Hause, [weil] ich krank [bin].",
+      "translation": {
+        "ru": "Я остаюсь дома, потому что болею.",
+        "en": "I am staying at home because I am ill."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Weil: потому что.",
+        "en": "Weil: because."
+      },
+      "example": {
+        "text": "Er lernt, [weil] er morgen einen Test [hat].",
+        "translation": {
+          "ru": "Он учит, потому что завтра тест.",
+          "en": "He is studying because he has a test tomorrow."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Dass: «что» в середине фразы.",
+        "en": "Dass: that."
+      },
+      "example": {
+        "text": "Ich glaube, [dass] sie in Bonn [wohnt].",
+        "translation": {
+          "ru": "Я думаю, что она живёт в Бонне.",
+          "en": "I think that she lives in Bonn."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Wenn: если, когда.",
+        "en": "Wenn: if, when."
+      },
+      "example": {
+        "text": "[Wenn] es [regnet], nehme ich den Bus.",
+        "translation": {
+          "ru": "Если идёт дождь, я еду на автобусе.",
+          "en": "If it rains, I take the bus."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Куда делся глагол",
+        "en": "Where the verb went"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "без weil",
+            "en": "without weil"
+          },
+          "base": "Ich bin müde.",
+          "form": "weil ich müde [bin]"
+        },
+        {
+          "who": {
+            "ru": "с двумя глаголами",
+            "en": "with two verbs"
+          },
+          "base": "Ich muss arbeiten.",
+          "form": "weil ich arbeiten [muss]"
+        },
+        {
+          "who": {
+            "ru": "в прошлом",
+            "en": "in the past"
+          },
+          "base": "Er hat angerufen.",
+          "form": "weil er angerufen [hat]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Denn тоже «потому что», но порядок не меняет.",
+        "en": "Denn is also “because”, but it does not change the order."
+      },
+      "example": {
+        "text": "Ich bleibe hier, [denn] ich [bin] müde.",
+        "translation": {
+          "ru": "Я остаюсь здесь, потому что устал.",
+          "en": "I am staying here because I am tired."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Фраза с wenn впереди занимает первое место, поэтому дальше сразу глагол.",
+        "en": "When the wenn part comes first, it takes the first place, so the verb follows at once."
+      },
+      "example": {
+        "text": "Wenn ich Zeit habe, [komme] ich.",
+        "translation": {
+          "ru": "Если будет время, я приду.",
+          "en": "If I have time, I will come."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/syntax/subordinate-clause-verb-final",
+    "https://elon.io/grammar/german/syntax/dass-clauses-and-complement",
+    "https://elon.io/grammar/german/conjunctions/causal-weil-da-denn",
+    "https://elon.io/grammar/german/choosing/als-vs-wenn-vs-wann"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

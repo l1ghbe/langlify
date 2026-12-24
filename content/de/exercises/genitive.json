@@ -1,0 +1,485 @@
+{
+  "skill": "de.case.genitive",
+  "sources": [
+    "https://elon.io/grammar/german/cases/genitive/functions",
+    "https://elon.io/grammar/german/cases/genitive/prepositions",
+    "https://elon.io/grammar/german/cases/genitive/decline-in-spoken-german",
+    "https://elon.io/grammar/german/prepositions/genitive-prepositions"
+  ],
+  "exercises": [
+    {
+      "id": "de-gen-001",
+      "kind": "word",
+      "before": "Die Farbe ",
+      "after": " Autos gefällt mir.",
+      "options": [
+        "dem",
+        "der",
+        "des"
+      ],
+      "accepted": [
+        "des"
+      ],
+      "translation": {
+        "ru": "Мне нравится цвет машины.",
+        "en": "I like the colour of the car."
+      },
+      "reason": {
+        "ru": "Das Auto, des Autos.",
+        "en": "Das Auto, des Autos."
+      },
+      "mistakes": {
+        "dem": {
+          "ru": "Dem это «которому», а здесь «чей цвет».",
+          "en": "Dem is “to the”, but here you ask whose colour."
+        },
+        "der": {
+          "ru": "Das Auto среднего рода: des.",
+          "en": "Das Auto is neuter: des."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-002",
+      "kind": "word",
+      "before": "Die Tasche ",
+      "after": " Frau ist weg.",
+      "options": [
+        "die",
+        "der",
+        "des"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Сумка женщины пропала.",
+        "en": "The woman's bag is gone."
+      },
+      "reason": {
+        "ru": "Die Frau, der Frau.",
+        "en": "Die Frau, der Frau."
+      },
+      "mistakes": {
+        "die": {
+          "ru": "Чья сумка? Genitiv: der.",
+          "en": "Whose bag? Genitiv: der."
+        },
+        "des": {
+          "ru": "Des для мужского и среднего рода.",
+          "en": "Des is for masculine and neuter words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-003",
+      "kind": "word",
+      "before": "",
+      "after": " des Regens bleiben wir zu Hause.",
+      "options": [
+        "Wegen",
+        "Weil",
+        "Trotz"
+      ],
+      "accepted": [
+        "Wegen"
+      ],
+      "translation": {
+        "ru": "Из-за дождя мы остаёмся дома.",
+        "en": "Because of the rain we are staying at home."
+      },
+      "reason": {
+        "ru": "Wegen + Genitiv: из-за.",
+        "en": "Wegen + Genitiv: because of."
+      },
+      "mistakes": {
+        "Weil": {
+          "ru": "После weil нужна целая фраза с глаголом.",
+          "en": "Weil needs a whole sentence with a verb."
+        },
+        "Trotz": {
+          "ru": "Trotz это «несмотря на».",
+          "en": "Trotz is “in spite of”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-004",
+      "kind": "word",
+      "before": "",
+      "after": " des Regens gehen wir spazieren.",
+      "options": [
+        "Wegen",
+        "Obwohl",
+        "Trotz"
+      ],
+      "accepted": [
+        "Trotz"
+      ],
+      "translation": {
+        "ru": "Несмотря на дождь, мы идём гулять.",
+        "en": "In spite of the rain we are going for a walk."
+      },
+      "reason": {
+        "ru": "Trotz + Genitiv: несмотря на.",
+        "en": "Trotz + Genitiv: in spite of."
+      },
+      "mistakes": {
+        "Wegen": {
+          "ru": "Из-за дождя обычно не гуляют.",
+          "en": "People do not usually go for a walk because of rain."
+        },
+        "Obwohl": {
+          "ru": "После obwohl нужна целая фраза с глаголом.",
+          "en": "Obwohl needs a whole sentence with a verb."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-005",
+      "kind": "word",
+      "before": "Während ",
+      "after": " Kurses sprechen wir nur Deutsch.",
+      "options": [
+        "den",
+        "des",
+        "der"
+      ],
+      "accepted": [
+        "des"
+      ],
+      "translation": {
+        "ru": "Во время курса мы говорим только по-немецки.",
+        "en": "During the course we speak only German."
+      },
+      "reason": {
+        "ru": "Während des Kurses.",
+        "en": "Während des Kurses."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "Während требует Genitiv.",
+          "en": "Während takes Genitiv."
+        },
+        "der": {
+          "ru": "Der Kurs мужского рода: des.",
+          "en": "Der Kurs is masculine: des."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-006",
+      "kind": "word",
+      "before": "Das ist ",
+      "after": " Handy.",
+      "options": [
+        "Peters",
+        "Peter's",
+        "Peter"
+      ],
+      "accepted": [
+        "Peters"
+      ],
+      "translation": {
+        "ru": "Это телефон Петера.",
+        "en": "This is Peter's phone."
+      },
+      "reason": {
+        "ru": "Имя + s, без апострофа.",
+        "en": "The name + s, with no apostrophe."
+      },
+      "mistakes": {
+        "Peter's": {
+          "ru": "В немецком апострофа здесь нет.",
+          "en": "German has no apostrophe here."
+        },
+        "Peter": {
+          "ru": "Нужна -s, чтобы показать, чей он.",
+          "en": "You need -s to show whose it is."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-007",
+      "kind": "word",
+      "before": "Am Anfang des ",
+      "after": " hatte ich Angst.",
+      "options": [
+        "Kurs",
+        "Kurse",
+        "Kurses"
+      ],
+      "accepted": [
+        "Kurses"
+      ],
+      "translation": {
+        "ru": "В начале курса мне было страшно.",
+        "en": "I was afraid at the start of the course."
+      },
+      "reason": {
+        "ru": "Des и -es: пара.",
+        "en": "Des and -es are a pair."
+      },
+      "mistakes": {
+        "Kurs": {
+          "ru": "После des слово тоже берёт окончание.",
+          "en": "After des the word takes an ending too."
+        },
+        "Kurse": {
+          "ru": "Kurse это «курсы».",
+          "en": "Kurse is “courses”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-008",
+      "kind": "word",
+      "before": "Das ist die Wohnung ",
+      "after": " Eltern.",
+      "options": [
+        "meine",
+        "meiner",
+        "meinen"
+      ],
+      "accepted": [
+        "meiner"
+      ],
+      "translation": {
+        "ru": "Это квартира моих родителей.",
+        "en": "This is my parents' flat."
+      },
+      "reason": {
+        "ru": "Для «много»: der Eltern, meiner Eltern.",
+        "en": "More than one: der Eltern, meiner Eltern."
+      },
+      "mistakes": {
+        "meine": {
+          "ru": "Чья квартира? Genitiv: -er.",
+          "en": "Whose flat? Genitiv: -er."
+        },
+        "meinen": {
+          "ru": "Meinen стояло бы после von.",
+          "en": "Meinen would follow von."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-009",
+      "kind": "word",
+      "before": "Das ist der Hund ",
+      "after": " meinem Nachbarn.",
+      "options": [
+        "von",
+        "wegen",
+        "des"
+      ],
+      "accepted": [
+        "von"
+      ],
+      "translation": {
+        "ru": "Это собака моего соседа.",
+        "en": "This is my neighbour's dog."
+      },
+      "reason": {
+        "ru": "В разговоре: von + Dativ.",
+        "en": "In a talk: von + Dativ."
+      },
+      "mistakes": {
+        "wegen": {
+          "ru": "Wegen это «из-за».",
+          "en": "Wegen is “because of”."
+        },
+        "des": {
+          "ru": "После des было бы Nachbarn без meinem.",
+          "en": "After des there would be no meinem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-010",
+      "kind": "word",
+      "before": "Trotz ",
+      "after": " Krankheit hat sie gearbeitet.",
+      "options": [
+        "ihre",
+        "ihres",
+        "ihrer"
+      ],
+      "accepted": [
+        "ihrer"
+      ],
+      "translation": {
+        "ru": "Несмотря на болезнь, она работала.",
+        "en": "She worked in spite of her illness."
+      },
+      "reason": {
+        "ru": "Trotz der Krankheit, trotz ihrer Krankheit.",
+        "en": "Trotz der Krankheit, trotz ihrer Krankheit."
+      },
+      "mistakes": {
+        "ihre": {
+          "ru": "Trotz требует Genitiv: -er.",
+          "en": "Trotz takes Genitiv: -er."
+        },
+        "ihres": {
+          "ru": "Die Krankheit женского рода.",
+          "en": "Die Krankheit is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-011",
+      "kind": "order",
+      "accepted": [
+        "Wegen des Wetters fliegt das Flugzeug später.",
+        "Das Flugzeug fliegt wegen des Wetters später."
+      ],
+      "extra": [
+        "weil"
+      ],
+      "translation": {
+        "ru": "Из-за погоды самолёт вылетит позже.",
+        "en": "Because of the weather the plane is leaving later."
+      },
+      "reason": {
+        "ru": "Wegen des Wetters занимает первое место целиком.",
+        "en": "Wegen des Wetters takes the whole first place."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-012",
+      "kind": "order",
+      "accepted": [
+        "Der Name des Kindes ist Emil."
+      ],
+      "extra": [
+        "dem"
+      ],
+      "translation": {
+        "ru": "Имя ребёнка Эмиль.",
+        "en": "The child's name is Emil."
+      },
+      "reason": {
+        "ru": "Das Kind, des Kindes.",
+        "en": "Das Kind, des Kindes."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-013",
+      "kind": "correct",
+      "accepted": [
+        "Trotz des Regens gehen wir raus."
+      ],
+      "wrong": "Trotz des Regen gehen wir raus.",
+      "translation": {
+        "ru": "Несмотря на дождь, мы идём на улицу.",
+        "en": "In spite of the rain we are going out."
+      },
+      "reason": {
+        "ru": "Trotz des Regens: des и -s.",
+        "en": "Trotz des Regens: des and -s."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-gen-014",
+      "kind": "translate",
+      "accepted": [
+        "Am Ende des Jahres ziehe ich um.",
+        "Ich ziehe am Ende des Jahres um."
+      ],
+      "hint": "Ende, Jahr, umziehen",
+      "translation": {
+        "ru": "В конце года я переезжаю.",
+        "en": "I am moving at the end of the year."
+      },
+      "reason": {
+        "ru": "Das Jahr, des Jahres.",
+        "en": "Das Jahr, des Jahres."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

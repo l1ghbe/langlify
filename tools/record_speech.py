@@ -71,6 +71,8 @@ def save(audio, rate, target):
 
 def main():
     lines = [json.loads(line) for line in Path(sys.argv[1]).read_text("utf-8").splitlines()]
+    if not lines:
+        raise SystemExit("No texts: list_speech has failed. Nothing is changed.")
     folder = Path(sys.argv[2])
     for language, names in VOICES.items():
         audio_dir = CONTENT / language / "audio"

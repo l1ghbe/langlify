@@ -1,0 +1,483 @@
+{
+  "skill": "de.verb.movement",
+  "sources": [
+    "https://elon.io/grammar/german/verbs/perfekt/haben-vs-sein",
+    "https://elon.io/grammar/german/choosing/haben-vs-sein-perfekt",
+    "https://elon.io/grammar/german/verbs/perfekt/participle-strong"
+  ],
+  "exercises": [
+    {
+      "id": "de-mov-001",
+      "kind": "word",
+      "before": "Wir ",
+      "after": " nach Berlin gefahren.",
+      "options": [
+        "haben",
+        "seid",
+        "sind"
+      ],
+      "accepted": [
+        "sind"
+      ],
+      "translation": {
+        "ru": "Мы поехали в Берлин.",
+        "en": "We went to Berlin."
+      },
+      "reason": {
+        "ru": "Движение, значит sein: wir sind gefahren.",
+        "en": "A movement takes sein: wir sind gefahren."
+      },
+      "mistakes": {
+        "haben": {
+          "ru": "Ехать это движение из А в Б: нужно sein.",
+          "en": "Fahren is a movement from A to B, so it takes sein."
+        },
+        "seid": {
+          "ru": "Seid говорят ihr, «вы, друзья».",
+          "en": "Seid goes with ihr, several friends."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-002",
+      "kind": "word",
+      "before": "Ich bin um sieben ",
+      "after": ".",
+      "options": [
+        "geaufstanden",
+        "aufgestanden",
+        "aufstehen"
+      ],
+      "accepted": [
+        "aufgestanden"
+      ],
+      "translation": {
+        "ru": "Я встал в семь.",
+        "en": "I got up at seven."
+      },
+      "reason": {
+        "ru": "Aufstehen, aufgestanden: ge- в середине.",
+        "en": "Aufstehen, aufgestanden: ge- is in the middle."
+      },
+      "mistakes": {
+        "geaufstanden": {
+          "ru": "Ge- встаёт внутрь: auf-ge-standen.",
+          "en": "Ge- goes inside: auf-ge-standen."
+        },
+        "aufstehen": {
+          "ru": "Это форма из словаря.",
+          "en": "This is the dictionary form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-003",
+      "kind": "word",
+      "before": "Er ",
+      "after": " zu Hause geblieben.",
+      "options": [
+        "ist",
+        "hat",
+        "bist"
+      ],
+      "accepted": [
+        "ist"
+      ],
+      "translation": {
+        "ru": "Он остался дома.",
+        "en": "He stayed at home."
+      },
+      "reason": {
+        "ru": "Bleiben всегда с sein.",
+        "en": "Bleiben always takes sein."
+      },
+      "mistakes": {
+        "hat": {
+          "ru": "Bleiben исключение: движения нет, а нужно sein.",
+          "en": "Bleiben is an exception: nothing moves, but it takes sein."
+        },
+        "bist": {
+          "ru": "Bist говорит du.",
+          "en": "Bist goes with du."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-004",
+      "kind": "word",
+      "before": "Wann bist du nach Hause ",
+      "after": "?",
+      "options": [
+        "kommen",
+        "gekommt",
+        "gekommen"
+      ],
+      "accepted": [
+        "gekommen"
+      ],
+      "translation": {
+        "ru": "Когда ты пришёл домой?",
+        "en": "When did you come home?"
+      },
+      "reason": {
+        "ru": "Kommen, gekommen.",
+        "en": "Kommen, gekommen."
+      },
+      "mistakes": {
+        "kommen": {
+          "ru": "Не хватает ge-.",
+          "en": "The ge- is missing."
+        },
+        "gekommt": {
+          "ru": "Kommen особый глагол, в конце -en.",
+          "en": "Kommen is irregular and ends in -en."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-005",
+      "kind": "word",
+      "before": "Ich ",
+      "after": " zehn Stunden geschlafen.",
+      "options": [
+        "bin",
+        "habe",
+        "hat"
+      ],
+      "accepted": [
+        "habe"
+      ],
+      "translation": {
+        "ru": "Я спал десять часов.",
+        "en": "I slept for ten hours."
+      },
+      "reason": {
+        "ru": "Schlafen берёт haben.",
+        "en": "Schlafen takes haben."
+      },
+      "mistakes": {
+        "bin": {
+          "ru": "Пока спишь, ты никуда не движешься: haben.",
+          "en": "You do not go anywhere while you sleep: haben."
+        },
+        "hat": {
+          "ru": "Hat говорят er и sie.",
+          "en": "Hat goes with er and sie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-006",
+      "kind": "word",
+      "before": "Meine Eltern sind nach Spanien ",
+      "after": ".",
+      "options": [
+        "geflogen",
+        "gefliegen",
+        "geflogt"
+      ],
+      "accepted": [
+        "geflogen"
+      ],
+      "translation": {
+        "ru": "Мои родители улетели в Испанию.",
+        "en": "My parents flew to Spain."
+      },
+      "reason": {
+        "ru": "Fliegen, geflogen: сравни fly, flown.",
+        "en": "Fliegen, geflogen: compare fly, flown."
+      },
+      "mistakes": {
+        "gefliegen": {
+          "ru": "Гласная меняется: fliegen, geflogen.",
+          "en": "The vowel changes: fliegen, geflogen."
+        },
+        "geflogt": {
+          "ru": "В конце -en.",
+          "en": "It ends in -en."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-007",
+      "kind": "word",
+      "before": "Was ist ",
+      "after": "?",
+      "options": [
+        "gepassiert",
+        "passieren",
+        "passiert"
+      ],
+      "accepted": [
+        "passiert"
+      ],
+      "translation": {
+        "ru": "Что случилось?",
+        "en": "What has happened?"
+      },
+      "reason": {
+        "ru": "Passieren берёт sein и не берёт ge-.",
+        "en": "Passieren takes sein and no ge-."
+      },
+      "mistakes": {
+        "gepassiert": {
+          "ru": "Глаголы на -ieren живут без ge-.",
+          "en": "Verbs in -ieren take no ge-."
+        },
+        "passieren": {
+          "ru": "Это форма из словаря.",
+          "en": "This is the dictionary form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-008",
+      "kind": "word",
+      "before": "Wir haben im Park ",
+      "after": ".",
+      "options": [
+        "gegangen",
+        "gegessen",
+        "geblieben"
+      ],
+      "accepted": [
+        "gegessen"
+      ],
+      "translation": {
+        "ru": "Мы поели в парке.",
+        "en": "We ate in the park."
+      },
+      "reason": {
+        "ru": "С haben стоит gegessen. Два других требуют sein.",
+        "en": "Haben goes with gegessen. The other two need sein."
+      },
+      "mistakes": {
+        "gegangen": {
+          "ru": "Gegangen требует sein: wir sind gegangen.",
+          "en": "Gegangen needs sein: wir sind gegangen."
+        },
+        "geblieben": {
+          "ru": "Geblieben требует sein: wir sind geblieben.",
+          "en": "Geblieben needs sein: wir sind geblieben."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-009",
+      "kind": "word",
+      "before": "Der Zug ist schon ",
+      "after": ".",
+      "options": [
+        "abgefahren",
+        "abfahren",
+        "geabfahren"
+      ],
+      "accepted": [
+        "abgefahren"
+      ],
+      "translation": {
+        "ru": "Поезд уже уехал.",
+        "en": "The train has already left."
+      },
+      "reason": {
+        "ru": "Abfahren, abgefahren.",
+        "en": "Abfahren, abgefahren."
+      },
+      "mistakes": {
+        "abfahren": {
+          "ru": "Не хватает ge- в середине.",
+          "en": "The ge- in the middle is missing."
+        },
+        "geabfahren": {
+          "ru": "Ge- встаёт внутрь: ab-ge-fahren.",
+          "en": "Ge- goes inside: ab-ge-fahren."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-010",
+      "kind": "word",
+      "before": "Das Kind ",
+      "after": " um acht eingeschlafen.",
+      "options": [
+        "hat",
+        "sind",
+        "ist"
+      ],
+      "accepted": [
+        "ist"
+      ],
+      "translation": {
+        "ru": "Ребёнок заснул в восемь.",
+        "en": "The child fell asleep at eight."
+      },
+      "reason": {
+        "ru": "Перемена берёт sein: ist eingeschlafen.",
+        "en": "A change takes sein: ist eingeschlafen."
+      },
+      "mistakes": {
+        "hat": {
+          "ru": "Заснуть это перемена: не спал и вот уже спит.",
+          "en": "Falling asleep is a change: awake, and then not."
+        },
+        "sind": {
+          "ru": "Ребёнок один.",
+          "en": "There is one child."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-011",
+      "kind": "order",
+      "accepted": [
+        "Gestern bin ich ins Kino gegangen.",
+        "Ich bin gestern ins Kino gegangen."
+      ],
+      "extra": [
+        "habe"
+      ],
+      "translation": {
+        "ru": "Вчера я ходил в кино.",
+        "en": "I went to the cinema yesterday."
+      },
+      "reason": {
+        "ru": "Gehen это движение: bin ... gegangen.",
+        "en": "Gehen is a movement: bin ... gegangen."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-012",
+      "kind": "order",
+      "accepted": [
+        "Seid ihr mit dem Auto gekommen?"
+      ],
+      "extra": [
+        "habt"
+      ],
+      "translation": {
+        "ru": "Вы приехали на машине?",
+        "en": "Did you come by car?"
+      },
+      "reason": {
+        "ru": "Ihr seid gekommen, в вопросе seid впереди.",
+        "en": "Ihr seid gekommen, and in a question seid comes first."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-013",
+      "kind": "correct",
+      "accepted": [
+        "Ich bin nach Hause gegangen."
+      ],
+      "wrong": "Ich habe nach Hause gegangen.",
+      "translation": {
+        "ru": "Я пошёл домой.",
+        "en": "I went home."
+      },
+      "reason": {
+        "ru": "Из А в Б, значит sein: ich bin gegangen.",
+        "en": "From A to B, so sein: ich bin gegangen."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mov-014",
+      "kind": "translate",
+      "accepted": [
+        "Wir sind nach Köln gefahren."
+      ],
+      "hint": "fahren, nach Köln",
+      "translation": {
+        "ru": "Мы поехали в Кёльн.",
+        "en": "We went to Cologne."
+      },
+      "reason": {
+        "ru": "Fahren берёт sein: sind ... gefahren.",
+        "en": "Fahren takes sein: sind ... gefahren."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
