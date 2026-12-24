@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.invite",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-inv-001",
+      "kind": "word",
+      "before": "Ich werde dreißig! Am Samstag feiere ich ",
+      "after": ".",
+      "options": [
+        "Nachricht",
+        "Einladung",
+        "Geburtstag"
+      ],
+      "accepted": [
+        "Geburtstag"
+      ],
+      "translation": {
+        "ru": "Мне исполняется тридцать! В субботу я праздную день рождения.",
+        "en": "I am turning thirty! On Saturday I am celebrating my birthday."
+      },
+      "reason": {
+        "ru": "Geburts-tag: день рождения, по частям.",
+        "en": "Geburts-tag: birth and day."
+      },
+      "mistakes": {
+        "Nachricht": {
+          "ru": "Сообщение не празднуют.",
+          "en": "You do not celebrate a message."
+        },
+        "Einladung": {
+          "ru": "Приглашение не празднуют.",
+          "en": "You do not celebrate an invitation."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-002",
+      "kind": "word",
+      "before": "Ich habe ",
+      "after": " keine Zeit, ich muss arbeiten.",
+      "options": [
+        "gern",
+        "leider",
+        "vielleicht"
+      ],
+      "accepted": [
+        "leider"
+      ],
+      "translation": {
+        "ru": "У меня, к сожалению, нет времени, мне нужно работать.",
+        "en": "I am afraid I have no time, I have to work."
+      },
+      "reason": {
+        "ru": "Leider смягчает отказ.",
+        "en": "Leider makes a “no” softer."
+      },
+      "mistakes": {
+        "gern": {
+          "ru": "Gern говорят, когда рады.",
+          "en": "Gern is for something you like."
+        },
+        "vielleicht": {
+          "ru": "Работа уже точно есть.",
+          "en": "The work is certain, not a maybe."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-003",
+      "kind": "word",
+      "before": "Kommst du mit ins Kino? – Ja, ",
+      "after": "!",
+      "options": [
+        "gern",
+        "leider",
+        "zurück"
+      ],
+      "accepted": [
+        "gern"
+      ],
+      "translation": {
+        "ru": "Пойдёшь с нами в кино? – Да, с удовольствием!",
+        "en": "Are you coming to the cinema? – Yes, I would love to!"
+      },
+      "reason": {
+        "ru": "Gern это «охотно».",
+        "en": "Gern means gladly."
+      },
+      "mistakes": {
+        "leider": {
+          "ru": "Leider значит, что ты не пойдёшь.",
+          "en": "Leider means that you are not going."
+        },
+        "zurück": {
+          "ru": "Zurück это «назад».",
+          "en": "Zurück is “back”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-004",
+      "kind": "word",
+      "before": "Danke für das ",
+      "after": "! Das Buch ist toll.",
+      "options": [
+        "Einladung",
+        "Geburtstag",
+        "Geschenk"
+      ],
+      "accepted": [
+        "Geschenk"
+      ],
+      "translation": {
+        "ru": "Спасибо за подарок! Книга отличная.",
+        "en": "Thank you for the present! The book is great."
+      },
+      "reason": {
+        "ru": "Das Geschenk это подарок.",
+        "en": "Das Geschenk is a present."
+      },
+      "mistakes": {
+        "Einladung": {
+          "ru": "Die Einladung: было бы für die Einladung.",
+          "en": "Die Einladung would need für die."
+        },
+        "Geburtstag": {
+          "ru": "Der Geburtstag: было бы für den.",
+          "en": "Der Geburtstag would need für den."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-005",
+      "kind": "word",
+      "before": "Ich lade dich zum Essen ",
+      "after": ".",
+      "options": [
+        "ab",
+        "ein",
+        "an"
+      ],
+      "accepted": [
+        "ein"
+      ],
+      "translation": {
+        "ru": "Я приглашаю тебя поесть.",
+        "en": "I invite you to a meal."
+      },
+      "reason": {
+        "ru": "Einladen: ich lade ... ein. Обычно это значит, что платишь ты.",
+        "en": "Einladen: ich lade ... ein. It usually means that you pay."
+      },
+      "mistakes": {
+        "ab": {
+          "ru": "Ab бывает у absagen, отменять.",
+          "en": "Ab belongs to absagen, to cancel."
+        },
+        "an": {
+          "ru": "An бывает у anrufen, звонить.",
+          "en": "An belongs to anrufen, to call."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-006",
+      "kind": "word",
+      "before": "Ich bin krank und muss die Party leider ",
+      "after": ".",
+      "options": [
+        "absagen",
+        "feiern",
+        "einladen"
+      ],
+      "accepted": [
+        "absagen"
+      ],
+      "translation": {
+        "ru": "Я болею и, к сожалению, должен отменить вечеринку.",
+        "en": "I am ill and I am afraid I have to cancel the party."
+      },
+      "reason": {
+        "ru": "Absagen это отменить.",
+        "en": "Absagen is to cancel."
+      },
+      "mistakes": {
+        "feiern": {
+          "ru": "Больной не празднует.",
+          "en": "An ill person does not celebrate."
+        },
+        "einladen": {
+          "ru": "На вечеринку приглашают людей, а не её саму.",
+          "en": "You invite people, not the party."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-007",
+      "kind": "word",
+      "before": "Frau Lang ist nicht da. Kann sie Sie ",
+      "after": "?",
+      "options": [
+        "feiern",
+        "absagen",
+        "zurückrufen"
+      ],
+      "accepted": [
+        "zurückrufen"
+      ],
+      "translation": {
+        "ru": "Госпожи Ланг нет. Она может вам перезвонить?",
+        "en": "Mrs Lang is not here. Can she call you back?"
+      },
+      "reason": {
+        "ru": "Zurück это «назад»: звонить назад.",
+        "en": "Zurück is back: to call back."
+      },
+      "mistakes": {
+        "feiern": {
+          "ru": "Feiern это праздновать.",
+          "en": "Feiern is to celebrate."
+        },
+        "absagen": {
+          "ru": "Отменяют встречу, а не человека.",
+          "en": "You cancel a meeting, not a person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-008",
+      "kind": "word",
+      "before": "Ich weiß es noch nicht. ",
+      "after": " komme ich.",
+      "options": [
+        "Leider",
+        "Vielleicht",
+        "Bescheid"
+      ],
+      "accepted": [
+        "Vielleicht"
+      ],
+      "translation": {
+        "ru": "Я ещё не знаю. Может быть, приду.",
+        "en": "I do not know yet. Maybe I will come."
+      },
+      "reason": {
+        "ru": "Vielleicht это «может быть».",
+        "en": "Vielleicht is maybe."
+      },
+      "mistakes": {
+        "Leider": {
+          "ru": "Leider ich komme значило бы, что ты не рад прийти.",
+          "en": "Leider would mean that you are sorry to come."
+        },
+        "Bescheid": {
+          "ru": "Bescheid живёт только с sagen или wissen.",
+          "en": "Bescheid goes only with sagen or wissen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-009",
+      "kind": "word",
+      "before": "Sag mir bitte ",
+      "after": ", ob du kommst.",
+      "options": [
+        "Bescheid",
+        "Nachricht",
+        "Geschenk"
+      ],
+      "accepted": [
+        "Bescheid"
+      ],
+      "translation": {
+        "ru": "Дай мне, пожалуйста, знать, придёшь ли ты.",
+        "en": "Please let me know if you are coming."
+      },
+      "reason": {
+        "ru": "Bescheid sagen это «дать знать», готовая фраза.",
+        "en": "Bescheid sagen is a fixed phrase: to let somebody know."
+      },
+      "mistakes": {
+        "Nachricht": {
+          "ru": "Сообщение пишут: eine Nachricht schreiben.",
+          "en": "You write a message: eine Nachricht schreiben."
+        },
+        "Geschenk": {
+          "ru": "Подарок не говорят.",
+          "en": "You do not say a present."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-010",
+      "kind": "word",
+      "before": "Wir ",
+      "after": " heute, denn Paul hat Geburtstag!",
+      "options": [
+        "sagen",
+        "rufen",
+        "feiern"
+      ],
+      "accepted": [
+        "feiern"
+      ],
+      "translation": {
+        "ru": "Мы сегодня празднуем, ведь у Пауля день рождения!",
+        "en": "We are celebrating today because it is Paul's birthday!"
+      },
+      "reason": {
+        "ru": "Feiern это праздновать. Отсюда Feierabend.",
+        "en": "Feiern is to celebrate. Feierabend comes from it."
+      },
+      "mistakes": {
+        "sagen": {
+          "ru": "В день рождения празднуют.",
+          "en": "On a birthday people celebrate."
+        },
+        "rufen": {
+          "ru": "Rufen это «звать, кричать».",
+          "en": "Rufen is to call out."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Es ist halb drei.",
+        "Leider nicht, ich arbeite.",
+        "Danke für das Geschenk."
+      ],
+      "accepted": [
+        "Leider nicht, ich arbeite."
+      ],
+      "say": "Hast du am Samstag Zeit?",
+      "translation": {
+        "ru": "У тебя есть время в субботу?",
+        "en": "Are you free on Saturday?"
+      },
+      "reason": {
+        "ru": "«К сожалению, нет, я работаю.» Zeit haben это быть свободным.",
+        "en": "“I am afraid not, I am working.” Zeit haben is to be free."
+      },
+      "mistakes": {
+        "Es ist halb drei.": {
+          "ru": "Это «Половина третьего.» Zeit haben это быть свободным.",
+          "en": "This says “It is half past two.” Zeit haben is to be free."
+        },
+        "Danke für das Geschenk.": {
+          "ru": "Это «Спасибо за подарок.» Zeit haben это быть свободным.",
+          "en": "This says “Thank you for the present.” Zeit haben is to be free."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Er ist gerade nicht da.",
+        "Ja, ich spreche Deutsch.",
+        "Herzlichen Glückwunsch!"
+      ],
+      "accepted": [
+        "Er ist gerade nicht da."
+      ],
+      "say": "Kann ich bitte Herrn Braun sprechen?",
+      "translation": {
+        "ru": "Можно поговорить с господином Брауном?",
+        "en": "Can I speak to Mr Braun, please?"
+      },
+      "reason": {
+        "ru": "«Его сейчас нет.» Просят позвать человека к телефону.",
+        "en": "“He is not here at the moment.” They ask for a person on the phone."
+      },
+      "mistakes": {
+        "Ja, ich spreche Deutsch.": {
+          "ru": "Это «Да, я говорю по-немецки.» Просят позвать человека к телефону.",
+          "en": "This says “Yes, I speak German.” They ask for a person on the phone."
+        },
+        "Herzlichen Glückwunsch!": {
+          "ru": "Это «Поздравляю!» Просят позвать человека к телефону.",
+          "en": "This says “Congratulations!” They ask for a person on the phone."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-013",
+      "kind": "listen",
+      "accepted": [
+        "Ich schreibe dir eine Nachricht."
+      ],
+      "extra": [
+        "nicht",
+        "für"
+      ],
+      "translation": {
+        "ru": "Я напишу тебе сообщение.",
+        "en": "I will write you a message."
+      },
+      "reason": {
+        "ru": "die Nachricht: сообщение.",
+        "en": "die Nachricht: message."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-inv-014",
+      "kind": "listen",
+      "accepted": [
+        "Ich muss den Termin absagen."
+      ],
+      "extra": [
+        "bei",
+        "einladen"
+      ],
+      "translation": {
+        "ru": "Мне нужно отменить встречу.",
+        "en": "I have to cancel the appointment."
+      },
+      "reason": {
+        "ru": "absagen: отменить, отказаться.",
+        "en": "absagen: cancel."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

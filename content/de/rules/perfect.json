@@ -1,0 +1,195 @@
+{
+  "skill": "de.verb.perfect",
+  "name": "Perfekt mit haben",
+  "title": {
+    "ru": "Что я сделал?",
+    "en": "What did I do?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Прошедшее собирается из двух частей: haben на втором месте, а в конце глагол с ge-. Похоже на английское I have bought, только немец говорит так и про вчера.",
+      "en": "The past is made of two parts: haben is second, and a verb with ge- stands at the end. It looks like “I have bought”, but Germans use it for yesterday too."
+    },
+    "example": {
+      "text": "Ich [habe] Brot [gekauft].",
+      "translation": {
+        "ru": "Я купил хлеб.",
+        "en": "I bought bread."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Рассказываешь, что было: вчера, утром, в субботу.",
+        "en": "You tell what happened: yesterday, in the morning, on Saturday."
+      },
+      "example": {
+        "text": "Gestern [habe] ich [gearbeitet].",
+        "translation": {
+          "ru": "Вчера я работал.",
+          "en": "I worked yesterday."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Спрашиваешь, что человек делал.",
+        "en": "You ask what somebody did."
+      },
+      "example": {
+        "text": "Was [hast] du [gemacht]?",
+        "translation": {
+          "ru": "Что ты делал?",
+          "en": "What did you do?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Большинство: ge- и -t",
+        "en": "Most verbs: ge- and -t"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "делать",
+            "en": "do"
+          },
+          "base": "machen",
+          "form": "[ge]mach[t]"
+        },
+        {
+          "who": {
+            "ru": "покупать",
+            "en": "buy"
+          },
+          "base": "kaufen",
+          "form": "[ge]kauf[t]"
+        },
+        {
+          "who": {
+            "ru": "работать",
+            "en": "work"
+          },
+          "base": "arbeiten",
+          "form": "[ge]arbeit[et]",
+          "note": {
+            "ru": "Чтобы легче произнести, добавили e.",
+            "en": "The e makes it easier to say."
+          }
+        },
+        {
+          "who": {
+            "ru": "учить",
+            "en": "learn"
+          },
+          "base": "lernen",
+          "form": "[ge]lern[t]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Эти запомни: ge- и -en",
+        "en": "Learn these: ge- and -en"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "есть",
+            "en": "eat"
+          },
+          "base": "essen",
+          "form": "[gegessen]"
+        },
+        {
+          "who": {
+            "ru": "пить",
+            "en": "drink"
+          },
+          "base": "trinken",
+          "form": "[getrunken]",
+          "note": {
+            "ru": "Почти как drink и drunk.",
+            "en": "Nearly like drink and drunk."
+          }
+        },
+        {
+          "who": {
+            "ru": "видеть",
+            "en": "see"
+          },
+          "base": "sehen",
+          "form": "[gesehen]"
+        },
+        {
+          "who": {
+            "ru": "читать",
+            "en": "read"
+          },
+          "base": "lesen",
+          "form": "[gelesen]"
+        },
+        {
+          "who": {
+            "ru": "спать",
+            "en": "sleep"
+          },
+          "base": "schlafen",
+          "form": "[geschlafen]"
+        },
+        {
+          "who": {
+            "ru": "писать",
+            "en": "write"
+          },
+          "base": "schreiben",
+          "form": "[geschrieben]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Глаголы на -ieren живут без ge-.",
+        "en": "Verbs in -ieren take no ge-."
+      },
+      "example": {
+        "text": "Ich habe in Wien [studiert].",
+        "translation": {
+          "ru": "Я учился в Вене.",
+          "en": "I studied in Vienna."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С be-, ver-, er- тоже нет ge-.",
+        "en": "After be-, ver-, er- there is no ge- either."
+      },
+      "example": {
+        "text": "Ich habe alles [verstanden].",
+        "translation": {
+          "ru": "Я всё понял.",
+          "en": "I understood everything."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/verbs/perfekt/overview",
+    "https://elon.io/grammar/german/verbs/perfekt/participle-weak",
+    "https://elon.io/grammar/german/verbs/perfekt/participle-strong",
+    "https://elon.io/grammar/german/verbs/perfekt/word-order-and-mittelfeld"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

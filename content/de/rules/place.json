@@ -1,0 +1,176 @@
+{
+  "skill": "de.case.place",
+  "name": "in, auf, an",
+  "title": {
+    "ru": "Где или куда?",
+    "en": "Where, or where to?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Один вопрос решает всё. Куда? Akkusativ: in den Park. Где? Dativ: im Park. В русском то же самое: «в парк» и «в парке». Английский различает into и in.",
+      "en": "One question decides everything. Where to? Akkusativ: in den Park. Where? Dativ: im Park. English does it with into and in."
+    },
+    "example": {
+      "text": "Ich gehe [in den] Park.",
+      "translation": {
+        "ru": "Я иду в парк.",
+        "en": "I am going to the park."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Куда? Что-то меняет место: Akkusativ.",
+        "en": "Where to? Something changes its place: Akkusativ."
+      },
+      "example": {
+        "text": "Ich lege das Buch [auf den] Tisch.",
+        "translation": {
+          "ru": "Я кладу книгу на стол.",
+          "en": "I am putting the book on the table."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Где? Всё уже на месте: Dativ.",
+        "en": "Where? Everything is already there: Dativ."
+      },
+      "example": {
+        "text": "Das Buch liegt [auf dem] Tisch.",
+        "translation": {
+          "ru": "Книга лежит на столе.",
+          "en": "The book is on the table."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Так работают in, an, auf, unter, über, vor, hinter, neben, zwischen.",
+        "en": "This is how in, an, auf, unter, über, vor, hinter, neben, zwischen work."
+      },
+      "example": {
+        "text": "Die Katze sitzt [unter dem] Bett.",
+        "translation": {
+          "ru": "Кошка сидит под кроватью.",
+          "en": "The cat is under the bed."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Одно место, два вопроса",
+        "en": "One place, two questions"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мужской",
+            "en": "masculine"
+          },
+          "base": "in [den] Park",
+          "form": "[im] Park",
+          "note": {
+            "ru": "Слева куда, справа где.",
+            "en": "Left: where to. Right: where."
+          }
+        },
+        {
+          "who": {
+            "ru": "женский",
+            "en": "feminine"
+          },
+          "base": "in [die] Schule",
+          "form": "in [der] Schule"
+        },
+        {
+          "who": {
+            "ru": "средний",
+            "en": "neuter"
+          },
+          "base": "[ins] Kino",
+          "form": "[im] Kino"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Пары глаголов",
+        "en": "Pairs of verbs"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "класть и лежать",
+            "en": "lay and lie"
+          },
+          "base": "legen",
+          "form": "[liegen]"
+        },
+        {
+          "who": {
+            "ru": "ставить и стоять",
+            "en": "put and stand"
+          },
+          "base": "stellen",
+          "form": "[stehen]"
+        },
+        {
+          "who": {
+            "ru": "вешать и висеть",
+            "en": "hang up and hang"
+          },
+          "base": "hängen",
+          "form": "[hängen]",
+          "note": {
+            "ru": "Слово одно и то же.",
+            "en": "The word is the same."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Гулять по парку это тоже «где»: ты не покидаешь парк.",
+        "en": "Walking around in a park is still “where”: you do not leave it."
+      },
+      "example": {
+        "text": "Wir laufen [im] Park.",
+        "translation": {
+          "ru": "Мы бегаем в парке.",
+          "en": "We are running in the park."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "In das сливается в ins, an das в ans, in dem в im.",
+        "en": "In das becomes ins, an das becomes ans, in dem becomes im."
+      },
+      "example": {
+        "text": "Wir gehen [ins] Kino.",
+        "translation": {
+          "ru": "Мы идём в кино.",
+          "en": "We are going to the cinema."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/cases/two-way/overview",
+    "https://elon.io/grammar/german/cases/two-way/the-motion-test",
+    "https://elon.io/grammar/german/cases/two-way/positional-verb-pairs",
+    "https://elon.io/grammar/german/choosing/akkusativ-vs-dativ-two-way"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

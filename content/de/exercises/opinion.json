@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.opinion",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-opn-001",
+      "kind": "word",
+      "before": "Meiner ",
+      "after": " nach sollte man weniger fliegen.",
+      "options": [
+        "Vorschlag",
+        "Grund",
+        "Meinung"
+      ],
+      "accepted": [
+        "Meinung"
+      ],
+      "translation": {
+        "ru": "По моему мнению, нужно меньше летать.",
+        "en": "In my opinion people should fly less."
+      },
+      "reason": {
+        "ru": "Meiner Meinung nach: готовая фраза.",
+        "en": "Meiner Meinung nach is a fixed phrase."
+      },
+      "mistakes": {
+        "Vorschlag": {
+          "ru": "Der Vorschlag мужского рода, а готовая фраза другая.",
+          "en": "Der Vorschlag is masculine, and the fixed phrase is another one."
+        },
+        "Grund": {
+          "ru": "Grund это причина.",
+          "en": "Grund is a reason."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-002",
+      "kind": "word",
+      "before": "Du hast recht, ich ",
+      "after": " dir zu.",
+      "options": [
+        "überzeuge",
+        "stimme",
+        "sage"
+      ],
+      "accepted": [
+        "stimme"
+      ],
+      "translation": {
+        "ru": "Ты прав, я с тобой согласен.",
+        "en": "You are right, I agree with you."
+      },
+      "reason": {
+        "ru": "Zustimmen: ich stimme ... zu.",
+        "en": "Zustimmen: ich stimme ... zu."
+      },
+      "mistakes": {
+        "überzeuge": {
+          "ru": "Überzeugen не разрывается, zu лишнее.",
+          "en": "Überzeugen does not split, so zu is not needed."
+        },
+        "sage": {
+          "ru": "Zusagen это пообещать прийти.",
+          "en": "Zusagen is to say you will come."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-003",
+      "kind": "word",
+      "before": "Ein großer ",
+      "after": " der Stadt: Man braucht kein Auto.",
+      "options": [
+        "Vorteil",
+        "Nachteil",
+        "Grund"
+      ],
+      "accepted": [
+        "Vorteil"
+      ],
+      "translation": {
+        "ru": "Большое преимущество города: машина не нужна.",
+        "en": "A big advantage of the city: you do not need a car."
+      },
+      "reason": {
+        "ru": "Vor-teil: то, что ставит тебя вперёд.",
+        "en": "Vor-teil: the part that puts you in front."
+      },
+      "mistakes": {
+        "Nachteil": {
+          "ru": "Без машины можно обойтись, это плюс.",
+          "en": "Not needing a car is a plus."
+        },
+        "Grund": {
+          "ru": "Это не причина города, а его плюс.",
+          "en": "It is not the reason for a city, it is a plus."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-004",
+      "kind": "word",
+      "before": "Das Handy ist gut, aber es hat einen ",
+      "after": ": Der Akku ist schwach.",
+      "options": [
+        "Vorteil",
+        "Vorschlag",
+        "Nachteil"
+      ],
+      "accepted": [
+        "Nachteil"
+      ],
+      "translation": {
+        "ru": "Телефон хороший, но у него есть недостаток: слабая батарея.",
+        "en": "The phone is good, but it has a disadvantage: the battery is weak."
+      },
+      "reason": {
+        "ru": "Nach-teil: то, из-за чего отстаёшь.",
+        "en": "Nach-teil: the part that leaves you behind."
+      },
+      "mistakes": {
+        "Vorteil": {
+          "ru": "Слабая батарея это минус.",
+          "en": "A weak battery is a minus."
+        },
+        "Vorschlag": {
+          "ru": "Телефон ничего не предлагает.",
+          "en": "A phone does not suggest anything."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-005",
+      "kind": "word",
+      "before": "Ich esse gern Obst, zum ",
+      "after": " Äpfel und Birnen.",
+      "options": [
+        "Grund",
+        "Beispiel",
+        "Vorteil"
+      ],
+      "accepted": [
+        "Beispiel"
+      ],
+      "translation": {
+        "ru": "Я люблю фрукты, например яблоки и груши.",
+        "en": "I like fruit, for example apples and pears."
+      },
+      "reason": {
+        "ru": "Zum Beispiel, коротко z. B.",
+        "en": "Zum Beispiel, or z. B. for short."
+      },
+      "mistakes": {
+        "Grund": {
+          "ru": "Яблоки это пример, а не причина.",
+          "en": "Apples are an example, not a reason."
+        },
+        "Vorteil": {
+          "ru": "Яблоки это пример, а не плюс.",
+          "en": "Apples are an example, not a plus."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-006",
+      "kind": "word",
+      "before": "Ich habe einen ",
+      "after": ": Wir treffen uns um acht.",
+      "options": [
+        "Vorschlag",
+        "Nachteil",
+        "Beispiel"
+      ],
+      "accepted": [
+        "Vorschlag"
+      ],
+      "translation": {
+        "ru": "У меня предложение: встречаемся в восемь.",
+        "en": "I have a suggestion: let us meet at eight."
+      },
+      "reason": {
+        "ru": "Der Vorschlag это идея для всех.",
+        "en": "Der Vorschlag is an idea for everybody."
+      },
+      "mistakes": {
+        "Nachteil": {
+          "ru": "Встреча в восемь это идея, а не минус.",
+          "en": "Meeting at eight is an idea, not a minus."
+        },
+        "Beispiel": {
+          "ru": "Das Beispiel: было бы ein Beispiel.",
+          "en": "Das Beispiel would need ein Beispiel."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-007",
+      "kind": "word",
+      "before": "Rauchen im Restaurant? Nein, ich bin ",
+      "after": "!",
+      "options": [
+        "dafür",
+        "einerseits",
+        "dagegen"
+      ],
+      "accepted": [
+        "dagegen"
+      ],
+      "translation": {
+        "ru": "Курить в ресторане? Нет, я против!",
+        "en": "Smoking in a restaurant? No, I am against it!"
+      },
+      "reason": {
+        "ru": "Gegen это против: dagegen.",
+        "en": "Gegen is against: dagegen."
+      },
+      "mistakes": {
+        "dafür": {
+          "ru": "Nein говорит, что ты против.",
+          "en": "Nein tells that you are against it."
+        },
+        "einerseits": {
+          "ru": "Einerseits это «с одной стороны».",
+          "en": "Einerseits is “on the one hand”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-008",
+      "kind": "word",
+      "before": "Einerseits möchte ich reisen, ",
+      "after": " habe ich kein Geld.",
+      "options": [
+        "einerseits",
+        "andererseits",
+        "dafür"
+      ],
+      "accepted": [
+        "andererseits"
+      ],
+      "translation": {
+        "ru": "С одной стороны, я хочу путешествовать, с другой, у меня нет денег.",
+        "en": "On the one hand I want to travel, on the other hand I have no money."
+      },
+      "reason": {
+        "ru": "Einerseits, andererseits: пара.",
+        "en": "Einerseits, andererseits: a pair."
+      },
+      "mistakes": {
+        "einerseits": {
+          "ru": "Вторая сторона это andererseits.",
+          "en": "The other hand is andererseits."
+        },
+        "dafür": {
+          "ru": "Einerseits ищет себе пару.",
+          "en": "Einerseits needs its partner."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-009",
+      "kind": "word",
+      "before": "Der ",
+      "after": " für die Verspätung ist der Schnee.",
+      "options": [
+        "Grund",
+        "Vorschlag",
+        "Vorteil"
+      ],
+      "accepted": [
+        "Grund"
+      ],
+      "translation": {
+        "ru": "Причина опоздания это снег.",
+        "en": "The reason for the delay is the snow."
+      },
+      "reason": {
+        "ru": "Der Grund für: причина чего-то.",
+        "en": "Der Grund für: the reason for something."
+      },
+      "mistakes": {
+        "Vorschlag": {
+          "ru": "Снег ничего не предлагает.",
+          "en": "Snow does not suggest anything."
+        },
+        "Vorteil": {
+          "ru": "Опоздание из-за снега не плюс.",
+          "en": "A delay because of snow is not a plus."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-010",
+      "kind": "word",
+      "before": "Deine Idee ist gut. Du hast mich ",
+      "after": ".",
+      "options": [
+        "geüberzeugt",
+        "zugestimmt",
+        "überzeugt"
+      ],
+      "accepted": [
+        "überzeugt"
+      ],
+      "translation": {
+        "ru": "Твоя идея хорошая. Ты меня убедил.",
+        "en": "Your idea is good. You have convinced me."
+      },
+      "reason": {
+        "ru": "Überzeugen, überzeugt.",
+        "en": "Überzeugen, überzeugt."
+      },
+      "mistakes": {
+        "geüberzeugt": {
+          "ru": "После über- здесь нет ge-.",
+          "en": "With über- here there is no ge-."
+        },
+        "zugestimmt": {
+          "ru": "Zustimmen говорят с dir, а не с mich.",
+          "en": "Zustimmen goes with dir, not mich."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ich bin hier.",
+        "Ich bin dafür.",
+        "Zum Beispiel Obst."
+      ],
+      "accepted": [
+        "Ich bin dafür."
+      ],
+      "say": "Bist du dafür oder dagegen?",
+      "translation": {
+        "ru": "Ты за или против?",
+        "en": "Are you for it or against it?"
+      },
+      "reason": {
+        "ru": "«Я за.» Oder предлагает выбор: за или против.",
+        "en": "“I am in favour.” Oder gives a choice: for or against."
+      },
+      "mistakes": {
+        "Ich bin hier.": {
+          "ru": "Это «Я здесь.» Oder предлагает выбор: за или против.",
+          "en": "This says “I am here.” Oder gives a choice: for or against."
+        },
+        "Zum Beispiel Obst.": {
+          "ru": "Это «Например, фрукты.» Oder предлагает выбор: за или против.",
+          "en": "This says “Fruit, for example.” Oder gives a choice: for or against."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ich finde sie sehr gut.",
+        "Ich halte hier an.",
+        "Sie kommt aus Bremen."
+      ],
+      "accepted": [
+        "Ich finde sie sehr gut."
+      ],
+      "say": "Was halten Sie von dieser Idee?",
+      "translation": {
+        "ru": "Что вы думаете об этой идее?",
+        "en": "What do you think of this idea?"
+      },
+      "reason": {
+        "ru": "«Я считаю её очень хорошей.» Halten von это «думать о».",
+        "en": "“I think it is very good.” Halten von is to think of."
+      },
+      "mistakes": {
+        "Ich halte hier an.": {
+          "ru": "Это «Я здесь остановлюсь.» Halten von это «думать о».",
+          "en": "This says “I will stop here.” Halten von is to think of."
+        },
+        "Sie kommt aus Bremen.": {
+          "ru": "Это «Она из Бремена.» Halten von это «думать о».",
+          "en": "This says “She is from Bremen.” Halten von is to think of."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-013",
+      "kind": "listen",
+      "accepted": [
+        "Wir müssen das Problem lösen."
+      ],
+      "extra": [
+        "der",
+        "einen"
+      ],
+      "translation": {
+        "ru": "Нам нужно решить проблему.",
+        "en": "We have to solve the problem."
+      },
+      "reason": {
+        "ru": "das Problem: проблема.",
+        "en": "das Problem: problem."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-opn-014",
+      "kind": "listen",
+      "accepted": [
+        "Dein Argument überzeugt mich nicht."
+      ],
+      "extra": [
+        "wir",
+        "für"
+      ],
+      "translation": {
+        "ru": "Твой аргумент меня не убеждает.",
+        "en": "Your argument does not convince me."
+      },
+      "reason": {
+        "ru": "überzeugen: убеждать.",
+        "en": "überzeugen: convince."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

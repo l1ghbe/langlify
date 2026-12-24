@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.environment",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-env-001",
+      "kind": "word",
+      "before": "Papier hier, Glas dort: Wir ",
+      "after": " den Müll.",
+      "options": [
+        "sparen",
+        "schützen",
+        "trennen"
+      ],
+      "accepted": [
+        "trennen"
+      ],
+      "translation": {
+        "ru": "Бумага сюда, стекло туда: мы сортируем мусор.",
+        "en": "Paper here, glass there: we separate our rubbish."
+      },
+      "reason": {
+        "ru": "Trennen это разделять.",
+        "en": "Trennen is to separate."
+      },
+      "mistakes": {
+        "sparen": {
+          "ru": "Экономят энергию, а мусор сортируют.",
+          "en": "You save energy, but you separate rubbish."
+        },
+        "schützen": {
+          "ru": "Мусор не защищают.",
+          "en": "You do not protect rubbish."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-002",
+      "kind": "word",
+      "before": "Mach das Licht aus, wir müssen Strom ",
+      "after": "!",
+      "options": [
+        "trennen",
+        "sparen",
+        "verschmutzen"
+      ],
+      "accepted": [
+        "sparen"
+      ],
+      "translation": {
+        "ru": "Выключи свет, нам нужно экономить электричество!",
+        "en": "Turn off the light, we have to save electricity!"
+      },
+      "reason": {
+        "ru": "Sparen: и деньги, и энергию.",
+        "en": "Sparen: money, and energy too."
+      },
+      "mistakes": {
+        "trennen": {
+          "ru": "Trennen это сортировать мусор.",
+          "en": "Trennen is for rubbish."
+        },
+        "verschmutzen": {
+          "ru": "Verschmutzen это загрязнять.",
+          "en": "Verschmutzen is to pollute."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-003",
+      "kind": "word",
+      "before": "In den Bergen ist die ",
+      "after": " frisch und sauber.",
+      "options": [
+        "Luft",
+        "Müll",
+        "Strom"
+      ],
+      "accepted": [
+        "Luft"
+      ],
+      "translation": {
+        "ru": "В горах воздух свежий и чистый.",
+        "en": "In the mountains the air is fresh and clean."
+      },
+      "reason": {
+        "ru": "Die Luft это воздух. Lufthansa оттуда же.",
+        "en": "Die Luft is air. Lufthansa has it in its name."
+      },
+      "mistakes": {
+        "Müll": {
+          "ru": "Der Müll мужского рода, и он не свежий.",
+          "en": "Der Müll is masculine, and it is not fresh."
+        },
+        "Strom": {
+          "ru": "Der Strom мужского рода.",
+          "en": "Der Strom is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-004",
+      "kind": "word",
+      "before": "Es blitzt und donnert: Ein ",
+      "after": " kommt.",
+      "options": [
+        "Klima",
+        "Wald",
+        "Gewitter"
+      ],
+      "accepted": [
+        "Gewitter"
+      ],
+      "translation": {
+        "ru": "Сверкает и гремит: идёт гроза.",
+        "en": "There is lightning and thunder: a storm is coming."
+      },
+      "reason": {
+        "ru": "Das Gewitter это гроза.",
+        "en": "Das Gewitter is a thunderstorm."
+      },
+      "mistakes": {
+        "Klima": {
+          "ru": "Молния и гром это погода сейчас, а не климат.",
+          "en": "Lightning and thunder are weather now, not the climate."
+        },
+        "Wald": {
+          "ru": "Лес не приходит с громом.",
+          "en": "A forest does not come with thunder."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-005",
+      "kind": "word",
+      "before": "Im ",
+      "after": " wachsen viele alte Bäume.",
+      "options": [
+        "Strom",
+        "Wald",
+        "Gewitter"
+      ],
+      "accepted": [
+        "Wald"
+      ],
+      "translation": {
+        "ru": "В лесу растёт много старых деревьев.",
+        "en": "Many old trees grow in the forest."
+      },
+      "reason": {
+        "ru": "Der Wald это лес.",
+        "en": "Der Wald is a forest."
+      },
+      "mistakes": {
+        "Strom": {
+          "ru": "Strom это электричество.",
+          "en": "Strom is electricity."
+        },
+        "Gewitter": {
+          "ru": "В грозе деревья не растут.",
+          "en": "Trees do not grow in a storm."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-006",
+      "kind": "word",
+      "before": "Der Computer geht nicht, wir haben keinen ",
+      "after": ".",
+      "options": [
+        "Strom",
+        "Müll",
+        "Wald"
+      ],
+      "accepted": [
+        "Strom"
+      ],
+      "translation": {
+        "ru": "Компьютер не работает, у нас нет электричества.",
+        "en": "The computer does not work, we have no electricity."
+      },
+      "reason": {
+        "ru": "Der Strom это электричество.",
+        "en": "Der Strom is electricity."
+      },
+      "mistakes": {
+        "Müll": {
+          "ru": "Без мусора компьютер работает.",
+          "en": "A computer works with no rubbish."
+        },
+        "Wald": {
+          "ru": "Без леса компьютер работает.",
+          "en": "A computer works with no forest."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-007",
+      "kind": "word",
+      "before": "Alte Batterien darf man nicht einfach ",
+      "after": ".",
+      "options": [
+        "sparen",
+        "schützen",
+        "wegwerfen"
+      ],
+      "accepted": [
+        "wegwerfen"
+      ],
+      "translation": {
+        "ru": "Старые батарейки нельзя просто выбрасывать.",
+        "en": "You must not simply throw old batteries away."
+      },
+      "reason": {
+        "ru": "Weg-werfen: бросить прочь.",
+        "en": "Weg-werfen: to throw away."
+      },
+      "mistakes": {
+        "sparen": {
+          "ru": "Старые батарейки не экономят, их сдают.",
+          "en": "You do not save old batteries, you hand them in."
+        },
+        "schützen": {
+          "ru": "Батарейки не защищают.",
+          "en": "You do not protect batteries."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-008",
+      "kind": "word",
+      "before": "Die Fabrik ",
+      "after": " den Fluss, die Fische sterben.",
+      "options": [
+        "schützt",
+        "verschmutzt",
+        "spart"
+      ],
+      "accepted": [
+        "verschmutzt"
+      ],
+      "translation": {
+        "ru": "Завод загрязняет реку, рыба умирает.",
+        "en": "The factory pollutes the river, and the fish are dying."
+      },
+      "reason": {
+        "ru": "Schmutz это грязь: verschmutzen.",
+        "en": "Schmutz is dirt: verschmutzen."
+      },
+      "mistakes": {
+        "schützt": {
+          "ru": "Если рыба умирает, реку не защищают.",
+          "en": "If the fish die, nobody is protecting the river."
+        },
+        "spart": {
+          "ru": "Реку не экономят.",
+          "en": "You do not save up a river."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-009",
+      "kind": "word",
+      "before": "Fahrrad statt Auto: Das ist gut für die ",
+      "after": ".",
+      "options": [
+        "Umwelt",
+        "Gewitter",
+        "Müll"
+      ],
+      "accepted": [
+        "Umwelt"
+      ],
+      "translation": {
+        "ru": "Велосипед вместо машины: это хорошо для природы.",
+        "en": "A bike instead of a car: that is good for the environment."
+      },
+      "reason": {
+        "ru": "Um-welt: мир вокруг.",
+        "en": "Um-welt: the world around us."
+      },
+      "mistakes": {
+        "Gewitter": {
+          "ru": "Das Gewitter среднего рода, и велосипед ему не поможет.",
+          "en": "Das Gewitter is neuter, and a bike does nothing for it."
+        },
+        "Müll": {
+          "ru": "Der Müll мужского рода.",
+          "en": "Der Müll is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-010",
+      "kind": "word",
+      "before": "Eine Sonnencreme ",
+      "after": " die Haut.",
+      "options": [
+        "trennt",
+        "verschmutzt",
+        "schützt"
+      ],
+      "accepted": [
+        "schützt"
+      ],
+      "translation": {
+        "ru": "Солнцезащитный крем защищает кожу.",
+        "en": "Sun cream protects the skin."
+      },
+      "reason": {
+        "ru": "Schützen: защищать.",
+        "en": "Schützen: to protect."
+      },
+      "mistakes": {
+        "trennt": {
+          "ru": "Крем кожу не разделяет.",
+          "en": "A cream does not separate your skin."
+        },
+        "verschmutzt": {
+          "ru": "Крем нужен не для грязи.",
+          "en": "A cream is not there to make you dirty."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Aus dem Supermarkt.",
+        "Zurück in den Supermarkt.",
+        "Sie kostet zwei Euro."
+      ],
+      "accepted": [
+        "Zurück in den Supermarkt."
+      ],
+      "say": "Wohin kommt die leere Flasche?",
+      "translation": {
+        "ru": "Куда идёт пустая бутылка?",
+        "en": "Where does the empty bottle go?"
+      },
+      "reason": {
+        "ru": "«Обратно в супермаркет.» Wohin спрашивает «куда».",
+        "en": "“Back to the supermarket.” Wohin asks “where to”."
+      },
+      "mistakes": {
+        "Aus dem Supermarkt.": {
+          "ru": "Это «Из супермаркета.» Wohin спрашивает «куда».",
+          "en": "This says “From the supermarket.” Wohin asks “where to”."
+        },
+        "Sie kostet zwei Euro.": {
+          "ru": "Это «Она стоит два евро.» Wohin спрашивает «куда».",
+          "en": "This says “It costs two euros.” Wohin asks “where to”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Sonnig und warm.",
+        "Gestern war es kalt.",
+        "Ich finde es langweilig."
+      ],
+      "accepted": [
+        "Sonnig und warm."
+      ],
+      "say": "Wie wird das Wetter morgen?",
+      "translation": {
+        "ru": "Какая завтра будет погода?",
+        "en": "What will the weather be like tomorrow?"
+      },
+      "reason": {
+        "ru": "«Солнечно и тепло.» Morgen это завтра.",
+        "en": "“Sunny and warm.” Morgen is tomorrow."
+      },
+      "mistakes": {
+        "Gestern war es kalt.": {
+          "ru": "Это «Вчера было холодно.» Morgen это завтра.",
+          "en": "This says “It was cold yesterday.” Morgen is tomorrow."
+        },
+        "Ich finde es langweilig.": {
+          "ru": "Это «Мне это кажется скучным.» Morgen это завтра.",
+          "en": "This says “I find it boring.” Morgen is tomorrow."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-013",
+      "kind": "listen",
+      "accepted": [
+        "Das Klima wird immer wärmer."
+      ],
+      "extra": [
+        "sparen",
+        "verschmutzen"
+      ],
+      "translation": {
+        "ru": "Климат становится всё теплее.",
+        "en": "The climate is getting warmer and warmer."
+      },
+      "reason": {
+        "ru": "das Klima: климат.",
+        "en": "das Klima: climate."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-env-014",
+      "kind": "listen",
+      "accepted": [
+        "Wir wollen mehr Energie sparen."
+      ],
+      "extra": [
+        "schützen",
+        "raus"
+      ],
+      "translation": {
+        "ru": "Мы хотим экономить больше энергии.",
+        "en": "We want to save more energy."
+      },
+      "reason": {
+        "ru": "sparen: экономить, копить.",
+        "en": "sparen: save."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

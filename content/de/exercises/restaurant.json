@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.restaurant",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-rst-001",
+      "kind": "word",
+      "before": "Guten Abend, wir haben einen Tisch ",
+      "after": ".",
+      "options": [
+        "bestellt",
+        "geschmeckt",
+        "reserviert"
+      ],
+      "accepted": [
+        "reserviert"
+      ],
+      "translation": {
+        "ru": "Добрый вечер, мы бронировали столик.",
+        "en": "Good evening, we have booked a table."
+      },
+      "reason": {
+        "ru": "Reservieren, reserviert, без ge-.",
+        "en": "Reservieren, reserviert, with no ge-."
+      },
+      "mistakes": {
+        "bestellt": {
+          "ru": "В ресторане столик обычно reservieren, а bestellen еду.",
+          "en": "You usually reservieren a table and bestellen food."
+        },
+        "geschmeckt": {
+          "ru": "Schmecken говорят о вкусе.",
+          "en": "Schmecken is about taste."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-002",
+      "kind": "word",
+      "before": "Ich weiß nicht, was es gibt. Bringen Sie mir bitte die ",
+      "after": "!",
+      "options": [
+        "Rechnung",
+        "Speisekarte",
+        "Vorspeise"
+      ],
+      "accepted": [
+        "Speisekarte"
+      ],
+      "translation": {
+        "ru": "Я не знаю, что у вас есть. Принесите, пожалуйста, меню!",
+        "en": "I do not know what you have. Please bring me the menu!"
+      },
+      "reason": {
+        "ru": "Die Speisekarte это список блюд.",
+        "en": "Die Speisekarte is the list of dishes."
+      },
+      "mistakes": {
+        "Rechnung": {
+          "ru": "Счёт приносят в конце.",
+          "en": "The bill comes at the end."
+        },
+        "Vorspeise": {
+          "ru": "Сначала нужно посмотреть, что есть.",
+          "en": "First you need to see what there is."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-003",
+      "kind": "word",
+      "before": "Wir sind fertig und möchten zahlen. Die ",
+      "after": ", bitte!",
+      "options": [
+        "Rechnung",
+        "Speisekarte",
+        "Vorspeise"
+      ],
+      "accepted": [
+        "Rechnung"
+      ],
+      "translation": {
+        "ru": "Мы закончили и хотим заплатить. Счёт, пожалуйста!",
+        "en": "We have finished and would like to pay. The bill, please!"
+      },
+      "reason": {
+        "ru": "Die Rechnung это счёт.",
+        "en": "Die Rechnung is the bill."
+      },
+      "mistakes": {
+        "Speisekarte": {
+          "ru": "Меню нужно в начале.",
+          "en": "The menu is for the start."
+        },
+        "Vorspeise": {
+          "ru": "Закуска бывает в начале.",
+          "en": "A starter comes at the start."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-004",
+      "kind": "word",
+      "before": "Zuerst nehme ich eine Suppe als ",
+      "after": ".",
+      "options": [
+        "Nachtisch",
+        "Trinkgeld",
+        "Vorspeise"
+      ],
+      "accepted": [
+        "Vorspeise"
+      ],
+      "translation": {
+        "ru": "Сначала я возьму суп на закуску.",
+        "en": "First I will have a soup as a starter."
+      },
+      "reason": {
+        "ru": "Vor-speise: еда перед главным блюдом.",
+        "en": "Vor-speise: the food before the main course."
+      },
+      "mistakes": {
+        "Nachtisch": {
+          "ru": "Zuerst это «сначала», а десерт в конце.",
+          "en": "Zuerst is “first”, and dessert is last."
+        },
+        "Trinkgeld": {
+          "ru": "Trinkgeld это чаевые.",
+          "en": "Trinkgeld is a tip."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-005",
+      "kind": "word",
+      "before": "Zum ",
+      "after": " möchte ich Eis.",
+      "options": [
+        "Kellner",
+        "Nachtisch",
+        "Tisch"
+      ],
+      "accepted": [
+        "Nachtisch"
+      ],
+      "translation": {
+        "ru": "На десерт я хочу мороженое.",
+        "en": "I would like ice cream for dessert."
+      },
+      "reason": {
+        "ru": "Nach-tisch: после еды.",
+        "en": "Nach-tisch: after the meal."
+      },
+      "mistakes": {
+        "Kellner": {
+          "ru": "Kellner это официант.",
+          "en": "Kellner is a waiter."
+        },
+        "Tisch": {
+          "ru": "Zum Tisch это «к столу».",
+          "en": "Zum Tisch is “to the table”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-006",
+      "kind": "word",
+      "before": "",
+      "after": " es Ihnen? – Ja, sehr gut!",
+      "options": [
+        "Schmeckt",
+        "Bestellt",
+        "Passt"
+      ],
+      "accepted": [
+        "Schmeckt"
+      ],
+      "translation": {
+        "ru": "Вам вкусно? – Да, очень!",
+        "en": "Is the food good? – Yes, very!"
+      },
+      "reason": {
+        "ru": "Schmeckt es? спрашивают, когда ты уже ешь.",
+        "en": "Schmeckt es? is what a waiter asks when you are eating."
+      },
+      "mistakes": {
+        "Bestellt": {
+          "ru": "Bestellen это заказывать.",
+          "en": "Bestellen is to order."
+        },
+        "Passt": {
+          "ru": "Passt спросили бы о куртке.",
+          "en": "Passt is a question about a jacket."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-007",
+      "kind": "word",
+      "before": "Vorsicht, die Suppe ist mit viel Chili und sehr ",
+      "after": "!",
+      "options": [
+        "billig",
+        "geschlossen",
+        "scharf"
+      ],
+      "accepted": [
+        "scharf"
+      ],
+      "translation": {
+        "ru": "Осторожно, в супе много чили, он очень острый!",
+        "en": "Careful, the soup has a lot of chilli and is very spicy!"
+      },
+      "reason": {
+        "ru": "Scharf это острый: и нож, и еда.",
+        "en": "Scharf is sharp: a knife, and food too."
+      },
+      "mistakes": {
+        "billig": {
+          "ru": "Billig это «дешёвый».",
+          "en": "Billig means “cheap”."
+        },
+        "geschlossen": {
+          "ru": "Geschlossen это «закрытый».",
+          "en": "Geschlossen means “closed”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-008",
+      "kind": "word",
+      "before": "Der ",
+      "after": " war sehr nett, er bekommt fünf Euro Trinkgeld.",
+      "options": [
+        "Nachtisch",
+        "Kellner",
+        "Tisch"
+      ],
+      "accepted": [
+        "Kellner"
+      ],
+      "translation": {
+        "ru": "Официант был очень приятный, он получит пять евро чаевых.",
+        "en": "The waiter was very nice, he gets a five euro tip."
+      },
+      "reason": {
+        "ru": "Der Kellner это официант.",
+        "en": "Der Kellner is a waiter."
+      },
+      "mistakes": {
+        "Nachtisch": {
+          "ru": "Десерт чаевых не получает.",
+          "en": "A dessert does not get a tip."
+        },
+        "Tisch": {
+          "ru": "Стол чаевых не получает.",
+          "en": "A table does not get a tip."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-009",
+      "kind": "word",
+      "before": "Ich möchte bitte einen Kaffee ",
+      "after": ".",
+      "options": [
+        "bestellen",
+        "reservieren",
+        "schmecken"
+      ],
+      "accepted": [
+        "bestellen"
+      ],
+      "translation": {
+        "ru": "Я хочу заказать кофе.",
+        "en": "I would like to order a coffee."
+      },
+      "reason": {
+        "ru": "Bestellen это заказать.",
+        "en": "Bestellen is to order."
+      },
+      "mistakes": {
+        "reservieren": {
+          "ru": "Столик бронируют, а кофе заказывают.",
+          "en": "You book a table, but you order a coffee."
+        },
+        "schmecken": {
+          "ru": "Schmecken делает кофе, а не ты.",
+          "en": "It is the coffee that tastes good."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-010",
+      "kind": "word",
+      "before": "Als ",
+      "after": " nehme ich Fisch mit Reis.",
+      "options": [
+        "Rechnung",
+        "Speisekarte",
+        "Hauptgericht"
+      ],
+      "accepted": [
+        "Hauptgericht"
+      ],
+      "translation": {
+        "ru": "На главное блюдо я возьму рыбу с рисом.",
+        "en": "I will have fish with rice as a main course."
+      },
+      "reason": {
+        "ru": "Haupt это «главный»: Hauptbahnhof, главный вокзал.",
+        "en": "Haupt means main: Hauptbahnhof is the main station."
+      },
+      "mistakes": {
+        "Rechnung": {
+          "ru": "Rechnung это счёт.",
+          "en": "Rechnung is a bill."
+        },
+        "Speisekarte": {
+          "ru": "Speisekarte это меню.",
+          "en": "Speisekarte is a menu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ein Wasser, bitte.",
+        "Einen Salat, bitte.",
+        "Für vier Personen."
+      ],
+      "accepted": [
+        "Ein Wasser, bitte."
+      ],
+      "say": "Was möchten Sie trinken?",
+      "translation": {
+        "ru": "Что вы будете пить?",
+        "en": "What would you like to drink?"
+      },
+      "reason": {
+        "ru": "«Воду, пожалуйста.» Trinken это пить.",
+        "en": "“A water, please.” Trinken is to drink."
+      },
+      "mistakes": {
+        "Einen Salat, bitte.": {
+          "ru": "Это «Салат, пожалуйста.» Trinken это пить.",
+          "en": "This says “A salad, please.” Trinken is to drink."
+        },
+        "Für vier Personen.": {
+          "ru": "Это «На четверых.» Trinken это пить.",
+          "en": "This says “For four people.” Trinken is to drink."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nein, danke, ich bin satt.",
+        "Es hat gut geschmeckt.",
+        "Getrennt, bitte."
+      ],
+      "accepted": [
+        "Getrennt, bitte."
+      ],
+      "say": "Zahlen Sie zusammen oder getrennt?",
+      "translation": {
+        "ru": "Вы платите вместе или отдельно?",
+        "en": "Are you paying together or separately?"
+      },
+      "reason": {
+        "ru": "«Отдельно, пожалуйста.» Oder предлагает выбор из двух.",
+        "en": "“Separately, please.” Oder gives you two things to choose from."
+      },
+      "mistakes": {
+        "Nein, danke, ich bin satt.": {
+          "ru": "Это «Нет, спасибо, я сыт.» Oder предлагает выбор из двух.",
+          "en": "This says “No, thank you, I am full.” Oder gives you two things to choose from."
+        },
+        "Es hat gut geschmeckt.": {
+          "ru": "Это «Было вкусно.» Oder предлагает выбор из двух.",
+          "en": "This says “It tasted good.” Oder gives you two things to choose from."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-013",
+      "kind": "listen",
+      "accepted": [
+        "Das Trinkgeld ist für Sie."
+      ],
+      "extra": [
+        "möchte",
+        "schon"
+      ],
+      "translation": {
+        "ru": "Чаевые для вас.",
+        "en": "The tip is for you."
+      },
+      "reason": {
+        "ru": "das Trinkgeld: чаевые.",
+        "en": "das Trinkgeld: tip."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-rst-014",
+      "kind": "listen",
+      "accepted": [
+        "Als Vorspeise nehme ich Salat."
+      ],
+      "extra": [
+        "scharf",
+        "war"
+      ],
+      "translation": {
+        "ru": "На закуску я возьму салат.",
+        "en": "I will have a salad as a starter."
+      },
+      "reason": {
+        "ru": "die Vorspeise: закуска.",
+        "en": "die Vorspeise: starter."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

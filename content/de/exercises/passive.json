@@ -1,0 +1,488 @@
+{
+  "skill": "de.verb.passive",
+  "sources": [
+    "https://elon.io/grammar/german/verbs/passive/werden-passive",
+    "https://elon.io/grammar/german/verbs/passive/passive-overview-and-when-to-use",
+    "https://elon.io/grammar/german/verbs/passive/passive-with-modals",
+    "https://elon.io/grammar/german/choosing/man-vs-passive"
+  ],
+  "exercises": [
+    {
+      "id": "de-pas-001",
+      "kind": "word",
+      "before": "In dieser Fabrik ",
+      "after": " Autos gebaut.",
+      "options": [
+        "wird",
+        "haben",
+        "werden"
+      ],
+      "accepted": [
+        "werden"
+      ],
+      "translation": {
+        "ru": "На этом заводе строят машины.",
+        "en": "Cars are built in this factory."
+      },
+      "reason": {
+        "ru": "Autos werden gebaut.",
+        "en": "Autos werden gebaut."
+      },
+      "mistakes": {
+        "wird": {
+          "ru": "Машин много: werden.",
+          "en": "There are many cars: werden."
+        },
+        "haben": {
+          "ru": "Машины сами ничего не строили.",
+          "en": "The cars have not built anything."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-002",
+      "kind": "word",
+      "before": "Das Fenster wird morgen ",
+      "after": ".",
+      "options": [
+        "reparieren",
+        "repariert",
+        "gerepariert"
+      ],
+      "accepted": [
+        "repariert"
+      ],
+      "translation": {
+        "ru": "Окно завтра починят.",
+        "en": "The window is being repaired tomorrow."
+      },
+      "reason": {
+        "ru": "Wird ... repariert.",
+        "en": "Wird ... repariert."
+      },
+      "mistakes": {
+        "reparieren": {
+          "ru": "После wird здесь нужна форма «сделан».",
+          "en": "After wird you need the “done” form here."
+        },
+        "gerepariert": {
+          "ru": "Глаголы на -ieren живут без ge-.",
+          "en": "Verbs in -ieren take no ge-."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-003",
+      "kind": "word",
+      "before": "Die Brücke ",
+      "after": " 1990 gebaut.",
+      "options": [
+        "wurde",
+        "wird",
+        "hat"
+      ],
+      "accepted": [
+        "wurde"
+      ],
+      "translation": {
+        "ru": "Мост построили в 1990 году.",
+        "en": "The bridge was built in 1990."
+      },
+      "reason": {
+        "ru": "В прошлом wurde ... gebaut.",
+        "en": "In the past: wurde ... gebaut."
+      },
+      "mistakes": {
+        "wird": {
+          "ru": "1990 это прошлое.",
+          "en": "1990 is the past."
+        },
+        "hat": {
+          "ru": "Мост сам ничего не строил.",
+          "en": "The bridge did not build anything."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-004",
+      "kind": "word",
+      "before": "Das Buch wurde ",
+      "after": " einem Lehrer geschrieben.",
+      "options": [
+        "mit",
+        "bei",
+        "von"
+      ],
+      "accepted": [
+        "von"
+      ],
+      "translation": {
+        "ru": "Книга написана учителем.",
+        "en": "The book was written by a teacher."
+      },
+      "reason": {
+        "ru": "Кто сделал: von + Dativ.",
+        "en": "Who did it: von + Dativ."
+      },
+      "mistakes": {
+        "mit": {
+          "ru": "Mit это «вместе с» или «чем».",
+          "en": "Mit is “with”."
+        },
+        "bei": {
+          "ru": "Bei это «у».",
+          "en": "Bei is “at”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-005",
+      "kind": "word",
+      "before": "Hier darf nicht geraucht ",
+      "after": ".",
+      "options": [
+        "sein",
+        "werden",
+        "wird"
+      ],
+      "accepted": [
+        "werden"
+      ],
+      "translation": {
+        "ru": "Здесь нельзя курить.",
+        "en": "Smoking is not allowed here."
+      },
+      "reason": {
+        "ru": "Darf geraucht werden: на табличках любят так писать.",
+        "en": "Darf geraucht werden: signs love this form."
+      },
+      "mistakes": {
+        "sein": {
+          "ru": "Процесс требует werden.",
+          "en": "An action needs werden."
+        },
+        "wird": {
+          "ru": "После darf глагол как в словаре.",
+          "en": "After darf the verb is in its dictionary form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-006",
+      "kind": "word",
+      "before": "Der Brief ",
+      "after": " heute noch geschickt.",
+      "options": [
+        "wird",
+        "werden",
+        "hat"
+      ],
+      "accepted": [
+        "wird"
+      ],
+      "translation": {
+        "ru": "Письмо отправят ещё сегодня.",
+        "en": "The letter is being sent today."
+      },
+      "reason": {
+        "ru": "Der Brief wird geschickt.",
+        "en": "Der Brief wird geschickt."
+      },
+      "mistakes": {
+        "werden": {
+          "ru": "Письмо одно.",
+          "en": "There is one letter."
+        },
+        "hat": {
+          "ru": "Письмо само ничего не посылало.",
+          "en": "The letter did not send anything."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-007",
+      "kind": "word",
+      "before": "In Österreich ",
+      "after": " man Deutsch.",
+      "options": [
+        "wird",
+        "sprechen",
+        "spricht"
+      ],
+      "accepted": [
+        "spricht"
+      ],
+      "translation": {
+        "ru": "В Австрии говорят по-немецки.",
+        "en": "German is spoken in Austria."
+      },
+      "reason": {
+        "ru": "Man spricht: говорят.",
+        "en": "Man spricht: people speak."
+      },
+      "mistakes": {
+        "wird": {
+          "ru": "После man обычный глагол.",
+          "en": "After man you need a normal verb."
+        },
+        "sprechen": {
+          "ru": "Man считается одним человеком.",
+          "en": "Man counts as one person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-008",
+      "kind": "word",
+      "before": "Die Rechnung muss sofort bezahlt ",
+      "after": ".",
+      "options": [
+        "wird",
+        "werden",
+        "haben"
+      ],
+      "accepted": [
+        "werden"
+      ],
+      "translation": {
+        "ru": "Счёт нужно оплатить сразу.",
+        "en": "The bill has to be paid at once."
+      },
+      "reason": {
+        "ru": "Muss bezahlt werden.",
+        "en": "Muss bezahlt werden."
+      },
+      "mistakes": {
+        "wird": {
+          "ru": "После muss глагол как в словаре.",
+          "en": "After muss the verb is in its dictionary form."
+        },
+        "haben": {
+          "ru": "Счёт сам ничего не платил.",
+          "en": "The bill has not paid anything."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-009",
+      "kind": "word",
+      "before": "Die Bilder wurden gestern ",
+      "after": ".",
+      "options": [
+        "gestohlen",
+        "gestehlt",
+        "stehlen"
+      ],
+      "accepted": [
+        "gestohlen"
+      ],
+      "translation": {
+        "ru": "Картины вчера украли.",
+        "en": "The pictures were stolen yesterday."
+      },
+      "reason": {
+        "ru": "Stehlen, gestohlen: как steal, stolen.",
+        "en": "Stehlen, gestohlen: like steal, stolen."
+      },
+      "mistakes": {
+        "gestehlt": {
+          "ru": "Stehlen особый глагол: gestohlen.",
+          "en": "Stehlen is irregular: gestohlen."
+        },
+        "stehlen": {
+          "ru": "После wurden нужна форма «сделан».",
+          "en": "After wurden you need the “done” form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-010",
+      "kind": "word",
+      "before": "Wann ",
+      "after": " das Museum eröffnet? – 1905.",
+      "options": [
+        "wird",
+        "ist",
+        "wurde"
+      ],
+      "accepted": [
+        "wurde"
+      ],
+      "translation": {
+        "ru": "Когда открыли музей? – В 1905 году.",
+        "en": "When was the museum opened? – In 1905."
+      },
+      "reason": {
+        "ru": "Событие в прошлом: wurde eröffnet.",
+        "en": "An event in the past: wurde eröffnet."
+      },
+      "mistakes": {
+        "wird": {
+          "ru": "1905 это прошлое.",
+          "en": "1905 is the past."
+        },
+        "ist": {
+          "ru": "Когда спрашивают о событии, нужно wurde.",
+          "en": "You ask about an event, so you need wurde."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-011",
+      "kind": "order",
+      "accepted": [
+        "Das Auto wird gerade repariert.",
+        "Gerade wird das Auto repariert."
+      ],
+      "extra": [
+        "hat"
+      ],
+      "translation": {
+        "ru": "Машину сейчас чинят.",
+        "en": "The car is being repaired right now."
+      },
+      "reason": {
+        "ru": "Wird второе, repariert в конце.",
+        "en": "Wird is second, repariert is at the end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-012",
+      "kind": "order",
+      "accepted": [
+        "Der Kurs wurde leider abgesagt.",
+        "Leider wurde der Kurs abgesagt."
+      ],
+      "extra": [
+        "hat"
+      ],
+      "translation": {
+        "ru": "Курс, к сожалению, отменили.",
+        "en": "Unfortunately the course was cancelled."
+      },
+      "reason": {
+        "ru": "Wurde ... abgesagt.",
+        "en": "Wurde ... abgesagt."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-013",
+      "kind": "correct",
+      "accepted": [
+        "Das Haus wurde 1950 gebaut."
+      ],
+      "wrong": "Das Haus hat 1950 gebaut.",
+      "translation": {
+        "ru": "Дом построили в 1950 году.",
+        "en": "The house was built in 1950."
+      },
+      "reason": {
+        "ru": "Дом сам ничего не строил, его построили: wurde gebaut.",
+        "en": "The house did not build anything, it was built: wurde gebaut."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-pas-014",
+      "kind": "translate",
+      "accepted": [
+        "Hier wird Kaffee verkauft.",
+        "Kaffee wird hier verkauft.",
+        "Hier verkauft man Kaffee.",
+        "Man verkauft hier Kaffee."
+      ],
+      "hint": "hier, Kaffee, verkaufen",
+      "translation": {
+        "ru": "Здесь продают кофе.",
+        "en": "Coffee is sold here."
+      },
+      "reason": {
+        "ru": "Wird ... verkauft, без ge- из-за ver-.",
+        "en": "Wird ... verkauft, with no ge- because of ver-."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

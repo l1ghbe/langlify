@@ -1,0 +1,167 @@
+{
+  "skill": "de.sentence.which",
+  "name": "der, die, das: который",
+  "title": {
+    "ru": "Человек, который…",
+    "en": "The person who…"
+  },
+  "idea": {
+    "text": {
+      "ru": "«Который» по-немецки это просто der, die, das ещё раз. А глагол, как после weil, уходит в конец. Перед ним всегда запятая.",
+      "en": "“Who” and “which” are simply der, die, das once more. The verb goes to the end, as after weil. There is always a comma in front."
+    },
+    "example": {
+      "text": "Das ist der Mann, [der] hier [wohnt].",
+      "translation": {
+        "ru": "Это мужчина, который здесь живёт.",
+        "en": "This is the man who lives here."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Род берёшь от слова, о котором говоришь.",
+        "en": "The gender comes from the word that you talk about."
+      },
+      "example": {
+        "text": "Die Frau, [die] dort steht, ist Ärztin.",
+        "translation": {
+          "ru": "Женщина, которая там стоит, врач.",
+          "en": "The woman who is standing there is a doctor."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Падеж берёшь из второй части: вижу кого? den.",
+        "en": "The case comes from the second part: whom do I see? den."
+      },
+      "example": {
+        "text": "Der Film, [den] ich sehe, ist lang.",
+        "translation": {
+          "ru": "Фильм, который я смотрю, длинный.",
+          "en": "The film that I am watching is long."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Предлог стоит впереди: mit dem, in der.",
+        "en": "The preposition goes in front: mit dem, in der."
+      },
+      "example": {
+        "text": "Der Kollege, [mit dem] ich arbeite, ist nett.",
+        "translation": {
+          "ru": "Коллега, с которым я работаю, приятный.",
+          "en": "The colleague I work with is nice."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Который",
+        "en": "Who, which"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он делает",
+            "en": "he does it"
+          },
+          "base": null,
+          "form": "der Mann, [der] kommt"
+        },
+        {
+          "who": {
+            "ru": "его вижу",
+            "en": "I see him"
+          },
+          "base": null,
+          "form": "der Mann, [den] ich sehe"
+        },
+        {
+          "who": {
+            "ru": "ему помогаю",
+            "en": "I help him"
+          },
+          "base": null,
+          "form": "der Mann, [dem] ich helfe"
+        },
+        {
+          "who": {
+            "ru": "она делает; её вижу",
+            "en": "she does it; I see her"
+          },
+          "base": null,
+          "form": "die Frau, [die] kommt"
+        },
+        {
+          "who": {
+            "ru": "ей помогаю",
+            "en": "I help her"
+          },
+          "base": null,
+          "form": "die Frau, [der] ich helfe"
+        },
+        {
+          "who": {
+            "ru": "оно делает; его вижу",
+            "en": "it does it; I see it"
+          },
+          "base": null,
+          "form": "das Kind, [das] kommt"
+        },
+        {
+          "who": {
+            "ru": "им помогаю",
+            "en": "I help them"
+          },
+          "base": null,
+          "form": "die Kinder, [denen] ich helfe"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "В английском «that» можно выбросить. В немецком der, die, das нужны всегда.",
+        "en": "English can drop “that”. German never drops der, die, das."
+      },
+      "example": {
+        "text": "Das Buch, [das] ich lese, ist gut.",
+        "translation": {
+          "ru": "Книга, которую я читаю, хорошая.",
+          "en": "The book I am reading is good."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Со многими и в Dativ это denen, а не den.",
+        "en": "For more than one in Dativ it is denen, not den."
+      },
+      "example": {
+        "text": "Die Freunde, mit [denen] ich reise, kommen heute.",
+        "translation": {
+          "ru": "Друзья, с которыми я путешествую, приедут сегодня.",
+          "en": "The friends I am travelling with are coming today."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/syntax/relative-clauses",
+    "https://elon.io/grammar/german/pronouns/relative/der-die-das",
+    "https://elon.io/grammar/german/pronouns/relative/prepositional-relatives"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

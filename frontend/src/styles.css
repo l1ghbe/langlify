@@ -3554,6 +3554,14 @@ li:not(:last-child) > .step::before {
 
 .words li {
   position: relative;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* German joins words into one: a phone has to break Vorstellungsgespräch, and only words this long. */
+.words [lang] {
+  hyphens: auto;
+  hyphenate-limit-chars: 14 5 5;
 }
 
 /* The word is heard next to where it is read, and no text runs under the button. */

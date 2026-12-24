@@ -1,0 +1,168 @@
+{
+  "skill": "de.sentence.comparison",
+  "name": "größer, am größten",
+  "title": {
+    "ru": "Больше, лучше, самый",
+    "en": "Bigger, better, the most"
+  },
+  "idea": {
+    "text": {
+      "ru": "Чтобы сравнить, добавь -er, как в английском: klein, kleiner. Длинных слов не бойся: «more» в немецком не нужно.",
+      "en": "To compare, add -er, just as in English: klein, kleiner. Long words work the same way: German has no “more interesting”."
+    },
+    "example": {
+      "text": "Köln ist [größer als] Bonn.",
+      "translation": {
+        "ru": "Кёльн больше Бонна.",
+        "en": "Cologne is bigger than Bonn."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Больше, чем: -er + als.",
+        "en": "More than: -er + als."
+      },
+      "example": {
+        "text": "Der Bus ist [billiger als] das Taxi.",
+        "translation": {
+          "ru": "Автобус дешевле такси.",
+          "en": "The bus is cheaper than a taxi."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Такой же: so ... wie.",
+        "en": "The same: so ... wie."
+      },
+      "example": {
+        "text": "Er ist [so] alt [wie] ich.",
+        "translation": {
+          "ru": "Ему столько же лет, сколько мне.",
+          "en": "He is as old as I am."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Самый: am ...-sten.",
+        "en": "The most: am ...-sten."
+      },
+      "example": {
+        "text": "Im Mai ist es hier [am schönsten].",
+        "translation": {
+          "ru": "В мае здесь красивее всего.",
+          "en": "It is most beautiful here in May."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Особые слова",
+        "en": "Special words"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "хороший",
+            "en": "good"
+          },
+          "base": "gut",
+          "form": "[besser], am [besten]",
+          "note": {
+            "ru": "Как better и best.",
+            "en": "Like better and best."
+          }
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "a lot"
+          },
+          "base": "viel",
+          "form": "[mehr], am [meisten]"
+        },
+        {
+          "who": {
+            "ru": "охотно",
+            "en": "gladly"
+          },
+          "base": "gern",
+          "form": "[lieber], am [liebsten]",
+          "note": {
+            "ru": "Ich trinke lieber Tee: я больше люблю чай.",
+            "en": "Ich trinke lieber Tee: I prefer tea."
+          }
+        },
+        {
+          "who": {
+            "ru": "большой",
+            "en": "big"
+          },
+          "base": "groß",
+          "form": "[größer], am [größten]"
+        },
+        {
+          "who": {
+            "ru": "высокий",
+            "en": "high"
+          },
+          "base": "hoch",
+          "form": "[höher], am [höchsten]"
+        },
+        {
+          "who": {
+            "ru": "близкий",
+            "en": "near"
+          },
+          "base": "nah",
+          "form": "[näher], am [nächsten]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Короткие слова часто получают точки: alt, älter; groß, größer.",
+        "en": "Short words often get dots: alt, älter; groß, größer."
+      },
+      "example": {
+        "text": "Meine Schwester ist [älter] als ich.",
+        "translation": {
+          "ru": "Моя сестра старше меня.",
+          "en": "My sister is older than me."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Als это «чем», а wie это «как». Не путай.",
+        "en": "Als is than, wie is as. Do not mix them up."
+      },
+      "example": {
+        "text": "Tee ist [besser als] Kaffee.",
+        "translation": {
+          "ru": "Чай лучше кофе.",
+          "en": "Tea is better than coffee."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/adjectives/comparative",
+    "https://elon.io/grammar/german/adjectives/superlative",
+    "https://elon.io/grammar/german/adjectives/irregular-comparison",
+    "https://elon.io/grammar/german/conjunctions/comparison-als-wie"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,486 @@
+{
+  "skill": "de.case.place",
+  "sources": [
+    "https://elon.io/grammar/german/cases/two-way/overview",
+    "https://elon.io/grammar/german/cases/two-way/the-motion-test",
+    "https://elon.io/grammar/german/cases/two-way/positional-verb-pairs",
+    "https://elon.io/grammar/german/choosing/akkusativ-vs-dativ-two-way"
+  ],
+  "exercises": [
+    {
+      "id": "de-plc-001",
+      "kind": "word",
+      "before": "Ich gehe in ",
+      "after": " Park.",
+      "options": [
+        "dem",
+        "der",
+        "den"
+      ],
+      "accepted": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Я иду в парк.",
+        "en": "I am going to the park."
+      },
+      "reason": {
+        "ru": "Куда? Der Park, in den Park.",
+        "en": "Where to? Der Park, in den Park."
+      },
+      "mistakes": {
+        "dem": {
+          "ru": "In dem было бы «в парке», где.",
+          "en": "In dem would answer “where”."
+        },
+        "der": {
+          "ru": "После in артикль der меняется.",
+          "en": "After in the article der changes."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-002",
+      "kind": "word",
+      "before": "Die Kinder spielen ",
+      "after": " Park.",
+      "options": [
+        "in den",
+        "im",
+        "ins"
+      ],
+      "accepted": [
+        "im"
+      ],
+      "translation": {
+        "ru": "Дети играют в парке.",
+        "en": "The children are playing in the park."
+      },
+      "reason": {
+        "ru": "Где? Im Park.",
+        "en": "Where? Im Park."
+      },
+      "mistakes": {
+        "in den": {
+          "ru": "In den отвечает на «куда», а дети уже там.",
+          "en": "In den answers “where to”, but the children are there already."
+        },
+        "ins": {
+          "ru": "Ins это in das, и это «куда».",
+          "en": "Ins is in das, and it means “where to”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-003",
+      "kind": "word",
+      "before": "Stell die Flasche bitte auf ",
+      "after": " Tisch!",
+      "options": [
+        "den",
+        "dem",
+        "das"
+      ],
+      "accepted": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Поставь, пожалуйста, бутылку на стол!",
+        "en": "Please put the bottle on the table!"
+      },
+      "reason": {
+        "ru": "Куда? Auf den Tisch.",
+        "en": "Where to? Auf den Tisch."
+      },
+      "mistakes": {
+        "dem": {
+          "ru": "Auf dem Tisch было бы «на столе».",
+          "en": "Auf dem Tisch would be where it is, not where to."
+        },
+        "das": {
+          "ru": "Der Tisch мужского рода.",
+          "en": "Der Tisch is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-004",
+      "kind": "word",
+      "before": "Das Bild hängt an ",
+      "after": " Wand.",
+      "options": [
+        "die",
+        "dem",
+        "der"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Картина висит на стене.",
+        "en": "The picture is on the wall."
+      },
+      "reason": {
+        "ru": "Где? Die Wand, an der Wand.",
+        "en": "Where? Die Wand, an der Wand."
+      },
+      "mistakes": {
+        "die": {
+          "ru": "An die Wand было бы «на стену», куда.",
+          "en": "An die Wand would be where to."
+        },
+        "dem": {
+          "ru": "Die Wand женского рода.",
+          "en": "Die Wand is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-005",
+      "kind": "word",
+      "before": "Heute Abend gehen wir ",
+      "after": " Theater.",
+      "options": [
+        "im",
+        "ins",
+        "in den"
+      ],
+      "accepted": [
+        "ins"
+      ],
+      "translation": {
+        "ru": "Сегодня вечером мы идём в театр.",
+        "en": "We are going to the theatre tonight."
+      },
+      "reason": {
+        "ru": "Куда? In das, коротко ins.",
+        "en": "Where to? In das, or ins for short."
+      },
+      "mistakes": {
+        "im": {
+          "ru": "Im Theater это «в театре».",
+          "en": "Im Theater is “in the theatre”."
+        },
+        "in den": {
+          "ru": "Das Theater среднего рода.",
+          "en": "Das Theater is neuter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-006",
+      "kind": "word",
+      "before": "Die Schuhe stehen unter ",
+      "after": " Bett.",
+      "options": [
+        "dem",
+        "das",
+        "der"
+      ],
+      "accepted": [
+        "dem"
+      ],
+      "translation": {
+        "ru": "Туфли стоят под кроватью.",
+        "en": "The shoes are under the bed."
+      },
+      "reason": {
+        "ru": "Где? Unter dem Bett.",
+        "en": "Where? Unter dem Bett."
+      },
+      "mistakes": {
+        "das": {
+          "ru": "Unter das Bett было бы «под кровать».",
+          "en": "Unter das Bett would be where to."
+        },
+        "der": {
+          "ru": "Das Bett среднего рода.",
+          "en": "Das Bett is neuter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-007",
+      "kind": "word",
+      "before": "Er ",
+      "after": " das Buch auf den Tisch.",
+      "options": [
+        "liegt",
+        "steht",
+        "legt"
+      ],
+      "accepted": [
+        "legt"
+      ],
+      "translation": {
+        "ru": "Он кладёт книгу на стол.",
+        "en": "He puts the book on the table."
+      },
+      "reason": {
+        "ru": "Legen это класть, liegen лежать.",
+        "en": "Legen is to lay, liegen is to lie."
+      },
+      "mistakes": {
+        "liegt": {
+          "ru": "Liegt это «лежит», а он кладёт.",
+          "en": "Liegt means it lies there, but he is putting it."
+        },
+        "steht": {
+          "ru": "Steht это «стоит».",
+          "en": "Steht is “stands”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-008",
+      "kind": "word",
+      "before": "Wir sitzen vor ",
+      "after": " Fernseher.",
+      "options": [
+        "den",
+        "dem",
+        "der"
+      ],
+      "accepted": [
+        "dem"
+      ],
+      "translation": {
+        "ru": "Мы сидим перед телевизором.",
+        "en": "We are sitting in front of the TV."
+      },
+      "reason": {
+        "ru": "Где? Vor dem Fernseher.",
+        "en": "Where? Vor dem Fernseher."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "Мы уже сидим: это «где».",
+          "en": "We are sitting already, so it is “where”."
+        },
+        "der": {
+          "ru": "После vor артикль der меняется.",
+          "en": "After vor the article der changes."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-009",
+      "kind": "word",
+      "before": "Am Sonntag fahren wir ans ",
+      "after": ".",
+      "options": [
+        "Meer",
+        "See",
+        "Stadt"
+      ],
+      "accepted": [
+        "Meer"
+      ],
+      "translation": {
+        "ru": "В воскресенье мы едем на море.",
+        "en": "On Sunday we are going to the sea."
+      },
+      "reason": {
+        "ru": "Ans это an das, значит слово с das: das Meer.",
+        "en": "Ans is an das, so the word takes das: das Meer."
+      },
+      "mistakes": {
+        "See": {
+          "ru": "Озеро der See: an den See.",
+          "en": "The lake is der See: an den See."
+        },
+        "Stadt": {
+          "ru": "Die Stadt: in die Stadt.",
+          "en": "Die Stadt: in die Stadt."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-010",
+      "kind": "word",
+      "before": "Die Bank ist neben ",
+      "after": " Post.",
+      "options": [
+        "die",
+        "dem",
+        "der"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Банк рядом с почтой.",
+        "en": "The bank is next to the post office."
+      },
+      "reason": {
+        "ru": "Где? Neben der Post.",
+        "en": "Where? Neben der Post."
+      },
+      "mistakes": {
+        "die": {
+          "ru": "Банк никуда не движется: где?",
+          "en": "The bank does not move: where?"
+        },
+        "dem": {
+          "ru": "Die Post женского рода.",
+          "en": "Die Post is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-011",
+      "kind": "order",
+      "accepted": [
+        "Der Hund schläft unter dem Tisch.",
+        "Unter dem Tisch schläft der Hund."
+      ],
+      "extra": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Собака спит под столом.",
+        "en": "The dog is sleeping under the table."
+      },
+      "reason": {
+        "ru": "Где? Unter dem Tisch.",
+        "en": "Where? Unter dem Tisch."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-012",
+      "kind": "order",
+      "accepted": [
+        "Ich hänge das Bild an die Wand.",
+        "Das Bild hänge ich an die Wand."
+      ],
+      "extra": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Я вешаю картину на стену.",
+        "en": "I am hanging the picture on the wall."
+      },
+      "reason": {
+        "ru": "Куда? An die Wand.",
+        "en": "Where to? An die Wand."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-013",
+      "kind": "correct",
+      "accepted": [
+        "Ich gehe in die Schule, tschüss!"
+      ],
+      "wrong": "Ich gehe in der Schule, tschüss!",
+      "translation": {
+        "ru": "Я иду в школу, пока!",
+        "en": "I am going to school, bye!"
+      },
+      "reason": {
+        "ru": "Куда? In die Schule.",
+        "en": "Where to? In die Schule."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-plc-014",
+      "kind": "translate",
+      "accepted": [
+        "Das Auto steht vor dem Haus.",
+        "Das Auto ist vor dem Haus."
+      ],
+      "hint": "Auto, vor, Haus",
+      "translation": {
+        "ru": "Машина стоит перед домом.",
+        "en": "The car is in front of the house."
+      },
+      "reason": {
+        "ru": "Где? Das Haus, vor dem Haus.",
+        "en": "Where? Das Haus, vor dem Haus."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

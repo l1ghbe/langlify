@@ -1,0 +1,484 @@
+{
+  "skill": "de.verb.separable",
+  "sources": [
+    "https://elon.io/grammar/german/verbs/separable/overview",
+    "https://elon.io/grammar/german/verbs/separable/common-separable-verbs",
+    "https://elon.io/grammar/german/syntax/v2-word-order"
+  ],
+  "exercises": [
+    {
+      "id": "de-sep-001",
+      "kind": "word",
+      "before": "Ich stehe um sechs ",
+      "after": ".",
+      "options": [
+        "an",
+        "ein",
+        "auf"
+      ],
+      "accepted": [
+        "auf"
+      ],
+      "translation": {
+        "ru": "Я встаю в шесть.",
+        "en": "I get up at six."
+      },
+      "reason": {
+        "ru": "Aufstehen: auf улетает в конец.",
+        "en": "Aufstehen: auf flies to the end."
+      },
+      "mistakes": {
+        "an": {
+          "ru": "Aufstehen это вставать. С an было бы anrufen, звонить.",
+          "en": "Aufstehen is to get up. With an it would be anrufen, to call."
+        },
+        "ein": {
+          "ru": "Ein бывает у einkaufen, делать покупки.",
+          "en": "Ein belongs to einkaufen, to do the shopping."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-002",
+      "kind": "word",
+      "before": "Ich rufe dich morgen ",
+      "after": ".",
+      "options": [
+        "auf",
+        "an",
+        "mit"
+      ],
+      "accepted": [
+        "an"
+      ],
+      "translation": {
+        "ru": "Я позвоню тебе завтра.",
+        "en": "I will call you tomorrow."
+      },
+      "reason": {
+        "ru": "Anrufen это звонить: ich rufe ... an.",
+        "en": "Anrufen is to call: ich rufe ... an."
+      },
+      "mistakes": {
+        "auf": {
+          "ru": "Auf бывает у aufstehen, вставать.",
+          "en": "Auf belongs to aufstehen, to get up."
+        },
+        "mit": {
+          "ru": "Mit бывает у mitnehmen, брать с собой.",
+          "en": "Mit belongs to mitnehmen, to take along."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-003",
+      "kind": "word",
+      "before": "Wann ",
+      "after": " der Kurs an?",
+      "options": [
+        "fängt",
+        "anfängt",
+        "fangen"
+      ],
+      "accepted": [
+        "fängt"
+      ],
+      "translation": {
+        "ru": "Когда начинается курс?",
+        "en": "When does the course start?"
+      },
+      "reason": {
+        "ru": "Anfangen: fängt на втором месте, an в конце.",
+        "en": "Anfangen: fängt is second, an is at the end."
+      },
+      "mistakes": {
+        "anfängt": {
+          "ru": "Приставка уже стоит в конце: an. Второй раз она не нужна.",
+          "en": "The front part is already at the end: an. It is not needed twice."
+        },
+        "fangen": {
+          "ru": "Курс один, поэтому fängt.",
+          "en": "There is one course, so fängt."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-004",
+      "kind": "word",
+      "before": "Ich muss heute ",
+      "after": ".",
+      "options": [
+        "kaufe ein",
+        "ein kaufen",
+        "einkaufen"
+      ],
+      "accepted": [
+        "einkaufen"
+      ],
+      "translation": {
+        "ru": "Мне сегодня нужно за покупками.",
+        "en": "I have to do the shopping today."
+      },
+      "reason": {
+        "ru": "После muss глагол целый и в конце: einkaufen.",
+        "en": "After muss the verb is whole and at the end: einkaufen."
+      },
+      "mistakes": {
+        "kaufe ein": {
+          "ru": "После muss глагол стоит целиком.",
+          "en": "After muss the verb stands whole."
+        },
+        "ein kaufen": {
+          "ru": "После muss части пишутся вместе.",
+          "en": "After muss the parts are written together."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-005",
+      "kind": "word",
+      "before": "Abends ",
+      "after": " er fern.",
+      "options": [
+        "seht",
+        "sieht",
+        "siehst"
+      ],
+      "accepted": [
+        "sieht"
+      ],
+      "translation": {
+        "ru": "Вечером он смотрит телевизор.",
+        "en": "In the evening he watches TV."
+      },
+      "reason": {
+        "ru": "Fernsehen: er sieht ... fern. Fern это «далеко», как теле-.",
+        "en": "Fernsehen: er sieht ... fern. Fern means “far”, like tele-."
+      },
+      "mistakes": {
+        "seht": {
+          "ru": "Seht говорят ihr, «вы, друзья».",
+          "en": "Seht goes with ihr, several friends."
+        },
+        "siehst": {
+          "ru": "Siehst говорят du.",
+          "en": "Siehst goes with du."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-006",
+      "kind": "word",
+      "before": "Nimm bitte Wasser ",
+      "after": "!",
+      "options": [
+        "mit",
+        "an",
+        "fern"
+      ],
+      "accepted": [
+        "mit"
+      ],
+      "translation": {
+        "ru": "Возьми с собой воду, пожалуйста!",
+        "en": "Take some water with you, please!"
+      },
+      "reason": {
+        "ru": "Mitnehmen: взять с собой. Mit в конце.",
+        "en": "Mitnehmen: to take along. Mit is at the end."
+      },
+      "mistakes": {
+        "an": {
+          "ru": "Annehmen это «принимать».",
+          "en": "Annehmen is “to accept”."
+        },
+        "fern": {
+          "ru": "Fern бывает у fernsehen, смотреть телевизор.",
+          "en": "Fern belongs to fernsehen, to watch TV."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-007",
+      "kind": "word",
+      "before": "Der Zug kommt um acht Uhr ",
+      "after": ".",
+      "options": [
+        "auf",
+        "ein",
+        "an"
+      ],
+      "accepted": [
+        "an"
+      ],
+      "translation": {
+        "ru": "Поезд прибывает в восемь часов.",
+        "en": "The train arrives at eight o'clock."
+      },
+      "reason": {
+        "ru": "Ankommen это прибывать: kommt ... an.",
+        "en": "Ankommen is to arrive: kommt ... an."
+      },
+      "mistakes": {
+        "auf": {
+          "ru": "Auf бывает у aufstehen, вставать.",
+          "en": "Auf belongs to aufstehen, to get up."
+        },
+        "ein": {
+          "ru": "Ein бывает у einkaufen, делать покупки.",
+          "en": "Ein belongs to einkaufen, to do the shopping."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-008",
+      "kind": "word",
+      "before": "Ich ",
+      "after": " dich gut.",
+      "options": [
+        "stehe ver",
+        "verstehe",
+        "verstehen"
+      ],
+      "accepted": [
+        "verstehe"
+      ],
+      "translation": {
+        "ru": "Я тебя хорошо понимаю.",
+        "en": "I understand you well."
+      },
+      "reason": {
+        "ru": "Verstehen не разрывается: ver- держится крепко.",
+        "en": "Verstehen does not split: ver- holds on."
+      },
+      "mistakes": {
+        "stehe ver": {
+          "ru": "Ver- никогда не отрывается.",
+          "en": "Ver- never breaks off."
+        },
+        "verstehen": {
+          "ru": "С ich глагол на -e.",
+          "en": "With ich the verb ends in -e."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-009",
+      "kind": "word",
+      "before": "Kannst du mich heute ",
+      "after": "?",
+      "options": [
+        "anrufen",
+        "rufst an",
+        "rufen an"
+      ],
+      "accepted": [
+        "anrufen"
+      ],
+      "translation": {
+        "ru": "Можешь мне сегодня позвонить?",
+        "en": "Can you call me today?"
+      },
+      "reason": {
+        "ru": "С kannst глагол целый: anrufen.",
+        "en": "With kannst the verb is whole: anrufen."
+      },
+      "mistakes": {
+        "rufst an": {
+          "ru": "После kannst глагол стоит как в словаре.",
+          "en": "After kannst the verb is in its dictionary form."
+        },
+        "rufen an": {
+          "ru": "После kannst части пишутся вместе.",
+          "en": "After kannst the parts are written together."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-010",
+      "kind": "word",
+      "before": "Mach bitte das Fenster ",
+      "after": "!",
+      "options": [
+        "fern",
+        "ein",
+        "zu"
+      ],
+      "accepted": [
+        "zu"
+      ],
+      "translation": {
+        "ru": "Закрой окно, пожалуйста!",
+        "en": "Close the window, please!"
+      },
+      "reason": {
+        "ru": "Zumachen это закрыть, aufmachen открыть.",
+        "en": "Zumachen is to close, aufmachen is to open."
+      },
+      "mistakes": {
+        "fern": {
+          "ru": "Fern бывает у fernsehen, смотреть телевизор.",
+          "en": "Fern belongs to fernsehen, to watch TV."
+        },
+        "ein": {
+          "ru": "Einmachen это «консервировать».",
+          "en": "Einmachen is “to preserve food”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-011",
+      "kind": "order",
+      "accepted": [
+        "Ich stehe am Montag früh auf.",
+        "Am Montag stehe ich früh auf."
+      ],
+      "extra": [
+        "an"
+      ],
+      "translation": {
+        "ru": "В понедельник я рано встаю.",
+        "en": "I get up early on Monday."
+      },
+      "reason": {
+        "ru": "Stehe на втором месте, auf в конце.",
+        "en": "Stehe is second, auf is at the end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-012",
+      "kind": "order",
+      "accepted": [
+        "Wann rufst du mich an?"
+      ],
+      "extra": [
+        "auf"
+      ],
+      "translation": {
+        "ru": "Когда ты мне позвонишь?",
+        "en": "When will you call me?"
+      },
+      "reason": {
+        "ru": "Rufst второе, an последнее.",
+        "en": "Rufst is second, an is last."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-013",
+      "kind": "correct",
+      "accepted": [
+        "Der Film fängt um acht an."
+      ],
+      "wrong": "Der Film fängt um acht auf.",
+      "translation": {
+        "ru": "Фильм начинается в восемь.",
+        "en": "The film starts at eight."
+      },
+      "reason": {
+        "ru": "Anfangen: в конец уходит an.",
+        "en": "Anfangen: it is an that goes to the end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sep-014",
+      "kind": "translate",
+      "accepted": [
+        "Wir kaufen heute ein.",
+        "Heute kaufen wir ein."
+      ],
+      "hint": "einkaufen, heute",
+      "translation": {
+        "ru": "Мы сегодня идём за покупками.",
+        "en": "We are doing the shopping today."
+      },
+      "reason": {
+        "ru": "Kaufen на втором месте, ein в конце.",
+        "en": "Kaufen is second, ein is at the end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

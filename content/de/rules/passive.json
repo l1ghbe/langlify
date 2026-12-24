@@ -1,0 +1,136 @@
+{
+  "skill": "de.verb.passive",
+  "name": "Passiv: wird gemacht",
+  "title": {
+    "ru": "Что делают, а не кто",
+    "en": "What is done, not who does it"
+  },
+  "idea": {
+    "text": {
+      "ru": "Когда неважно, кто делает, бери werden и форму с ge-. По-английски «is made», а по-немецки дословно «становится сделанным».",
+      "en": "When it does not matter who does it, take werden and the ge- form. English says “is made”, German says “becomes made”."
+    },
+    "example": {
+      "text": "Hier [wird] Brot [gebacken].",
+      "translation": {
+        "ru": "Здесь пекут хлеб.",
+        "en": "Bread is baked here."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Процессы, правила, новости.",
+        "en": "Processes, rules, news."
+      },
+      "example": {
+        "text": "Das Haus [wird] [verkauft].",
+        "translation": {
+          "ru": "Дом продаётся.",
+          "en": "The house is being sold."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В прошлом: wurde.",
+        "en": "In the past: wurde."
+      },
+      "example": {
+        "text": "Die Stadt [wurde] 1200 [gegründet].",
+        "translation": {
+          "ru": "Город основали в 1200 году.",
+          "en": "The town was founded in 1200."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После muss, kann: gemacht werden.",
+        "en": "After muss, kann: gemacht werden."
+      },
+      "example": {
+        "text": "Das muss heute [gemacht werden].",
+        "translation": {
+          "ru": "Это нужно сделать сегодня.",
+          "en": "This has to be done today."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Кто или что",
+        "en": "Who or what"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сейчас",
+            "en": "now"
+          },
+          "base": "Man baut ein Haus.",
+          "form": "Ein Haus [wird gebaut]."
+        },
+        {
+          "who": {
+            "ru": "в прошлом",
+            "en": "in the past"
+          },
+          "base": "Man baute ein Haus.",
+          "form": "Ein Haus [wurde gebaut]."
+        },
+        {
+          "who": {
+            "ru": "нужно",
+            "en": "has to be"
+          },
+          "base": "Man muss ein Haus bauen.",
+          "form": "Ein Haus [muss gebaut werden]."
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Кто сделал, говорят с von.",
+        "en": "You name the person with von."
+      },
+      "example": {
+        "text": "Das Buch wurde [von] einer Ärztin geschrieben.",
+        "translation": {
+          "ru": "Книга написана женщиной врачом.",
+          "en": "The book was written by a doctor."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В разговоре проще сказать man: «делают».",
+        "en": "In a talk it is easier to say man, “people”."
+      },
+      "example": {
+        "text": "Hier spricht [man] Deutsch.",
+        "translation": {
+          "ru": "Здесь говорят по-немецки.",
+          "en": "German is spoken here."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/verbs/passive/werden-passive",
+    "https://elon.io/grammar/german/verbs/passive/passive-overview-and-when-to-use",
+    "https://elon.io/grammar/german/verbs/passive/passive-with-modals",
+    "https://elon.io/grammar/german/choosing/man-vs-passive"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

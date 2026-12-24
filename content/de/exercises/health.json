@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.health",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-hea-001",
+      "kind": "word",
+      "before": "Ich habe Kopfschmerzen. Mein ",
+      "after": " tut weh.",
+      "options": [
+        "Bauch",
+        "Zahn",
+        "Kopf"
+      ],
+      "accepted": [
+        "Kopf"
+      ],
+      "translation": {
+        "ru": "У меня головная боль. Болит голова.",
+        "en": "I have a headache. My head hurts."
+      },
+      "reason": {
+        "ru": "Kopf это голова, Schmerzen боль.",
+        "en": "Kopf is the head, Schmerzen is pain."
+      },
+      "mistakes": {
+        "Bauch": {
+          "ru": "Bauch это живот.",
+          "en": "Bauch is the stomach."
+        },
+        "Zahn": {
+          "ru": "Zahn это зуб.",
+          "en": "Zahn is a tooth."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-002",
+      "kind": "word",
+      "before": "Mein Zahn tut ",
+      "after": ".",
+      "options": [
+        "krank",
+        "weh",
+        "Fieber"
+      ],
+      "accepted": [
+        "weh"
+      ],
+      "translation": {
+        "ru": "У меня болит зуб.",
+        "en": "My tooth hurts."
+      },
+      "reason": {
+        "ru": "Wehtun: tut ... weh.",
+        "en": "Wehtun: tut ... weh."
+      },
+      "mistakes": {
+        "krank": {
+          "ru": "Krank бывает человек. Зуб «делает больно».",
+          "en": "A person is krank. A tooth “does pain”."
+        },
+        "Fieber": {
+          "ru": "Fieber это температура.",
+          "en": "Fieber is a fever."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-003",
+      "kind": "word",
+      "before": "39 Grad! Du hast ",
+      "after": ".",
+      "options": [
+        "Fieber",
+        "Husten",
+        "Tabletten"
+      ],
+      "accepted": [
+        "Fieber"
+      ],
+      "translation": {
+        "ru": "39 градусов! У тебя температура.",
+        "en": "39 degrees! You have a fever."
+      },
+      "reason": {
+        "ru": "Das Fieber это жар, как fever.",
+        "en": "Das Fieber is a fever, and the words are relatives."
+      },
+      "mistakes": {
+        "Husten": {
+          "ru": "39 градусов говорят о температуре, а не о кашле.",
+          "en": "39 degrees tells about a fever, not a cough."
+        },
+        "Tabletten": {
+          "ru": "Градусы говорят о температуре.",
+          "en": "Degrees tell about a fever."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-004",
+      "kind": "word",
+      "before": "Ich möchte einen ",
+      "after": " beim Arzt.",
+      "options": [
+        "Husten",
+        "Hals",
+        "Termin"
+      ],
+      "accepted": [
+        "Termin"
+      ],
+      "translation": {
+        "ru": "Я хочу записаться к врачу.",
+        "en": "I would like an appointment with the doctor."
+      },
+      "reason": {
+        "ru": "Der Termin это назначенное время.",
+        "en": "Der Termin is an appointment."
+      },
+      "mistakes": {
+        "Husten": {
+          "ru": "Кашель у врача не просят.",
+          "en": "You do not ask a doctor for a cough."
+        },
+        "Hals": {
+          "ru": "Hals это горло.",
+          "en": "Hals is the throat."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-005",
+      "kind": "word",
+      "before": "Er bleibt zu Hause, er ist ",
+      "after": ".",
+      "options": [
+        "gesund",
+        "krank",
+        "hell"
+      ],
+      "accepted": [
+        "krank"
+      ],
+      "translation": {
+        "ru": "Он остаётся дома, он болен.",
+        "en": "He is staying at home, he is ill."
+      },
+      "reason": {
+        "ru": "Krank это больной.",
+        "en": "Krank means ill."
+      },
+      "mistakes": {
+        "gesund": {
+          "ru": "Gesund это «здоровый».",
+          "en": "Gesund means “healthy”."
+        },
+        "hell": {
+          "ru": "Hell это «светлый».",
+          "en": "Hell means “bright”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-006",
+      "kind": "word",
+      "before": "Nehmen Sie diese ",
+      "after": " nach dem Essen.",
+      "options": [
+        "Tablette",
+        "Termin",
+        "Ärztin"
+      ],
+      "accepted": [
+        "Tablette"
+      ],
+      "translation": {
+        "ru": "Примите эту таблетку после еды.",
+        "en": "Take this tablet after the meal."
+      },
+      "reason": {
+        "ru": "Tabletten «берут»: nehmen.",
+        "en": "German also “takes” tablets: nehmen."
+      },
+      "mistakes": {
+        "Termin": {
+          "ru": "Termin не принимают после еды.",
+          "en": "You do not take an appointment after a meal."
+        },
+        "Ärztin": {
+          "ru": "Ärztin это женщина врач.",
+          "en": "Ärztin is a woman doctor."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-007",
+      "kind": "word",
+      "before": "Ich habe zu viel gegessen. Mein ",
+      "after": " tut weh.",
+      "options": [
+        "Kopf",
+        "Hals",
+        "Bauch"
+      ],
+      "accepted": [
+        "Bauch"
+      ],
+      "translation": {
+        "ru": "Я слишком много съел. У меня болит живот.",
+        "en": "I ate too much. My stomach hurts."
+      },
+      "reason": {
+        "ru": "Der Bauch это живот.",
+        "en": "Der Bauch is the stomach."
+      },
+      "mistakes": {
+        "Kopf": {
+          "ru": "От еды болит живот, а не голова.",
+          "en": "Too much food hurts the stomach, not the head."
+        },
+        "Hals": {
+          "ru": "Hals это горло.",
+          "en": "Hals is the throat."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-008",
+      "kind": "word",
+      "before": "Rauchen ist nicht ",
+      "after": ".",
+      "options": [
+        "krank",
+        "gesund",
+        "weh"
+      ],
+      "accepted": [
+        "gesund"
+      ],
+      "translation": {
+        "ru": "Курить вредно.",
+        "en": "Smoking is not healthy."
+      },
+      "reason": {
+        "ru": "Nicht gesund: вредно.",
+        "en": "Nicht gesund: bad for you."
+      },
+      "mistakes": {
+        "krank": {
+          "ru": "Krank бывает человек.",
+          "en": "A person can be krank."
+        },
+        "weh": {
+          "ru": "Weh работает только с tun.",
+          "en": "Weh works only with tun."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-009",
+      "kind": "word",
+      "before": "Mein ",
+      "after": " ist rot, ich kann nicht gut sprechen.",
+      "options": [
+        "Hals",
+        "Bauch",
+        "Termin"
+      ],
+      "accepted": [
+        "Hals"
+      ],
+      "translation": {
+        "ru": "У меня красное горло, мне трудно говорить.",
+        "en": "My throat is red, and I cannot speak well."
+      },
+      "reason": {
+        "ru": "Der Hals это и горло, и шея.",
+        "en": "Der Hals is both the throat and the neck."
+      },
+      "mistakes": {
+        "Bauch": {
+          "ru": "Говорить мешает горло, а не живот.",
+          "en": "It is the throat that stops you from speaking."
+        },
+        "Termin": {
+          "ru": "Termin это запись к врачу.",
+          "en": "Termin is an appointment."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-010",
+      "kind": "word",
+      "before": "Du bist krank? Geh bitte zum ",
+      "after": "!",
+      "options": [
+        "Bahnhof",
+        "Supermarkt",
+        "Arzt"
+      ],
+      "accepted": [
+        "Arzt"
+      ],
+      "translation": {
+        "ru": "Ты болеешь? Иди, пожалуйста, к врачу!",
+        "en": "Are you ill? Please go to the doctor!"
+      },
+      "reason": {
+        "ru": "К врачу: zum Arzt.",
+        "en": "To the doctor: zum Arzt."
+      },
+      "mistakes": {
+        "Bahnhof": {
+          "ru": "Bahnhof это вокзал.",
+          "en": "Bahnhof is a station."
+        },
+        "Supermarkt": {
+          "ru": "В супермаркете не лечат.",
+          "en": "A supermarket does not treat people."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Mein Rücken.",
+        "Am Freitag.",
+        "Sehr gut, danke."
+      ],
+      "accepted": [
+        "Mein Rücken."
+      ],
+      "say": "Was tut Ihnen weh?",
+      "translation": {
+        "ru": "Что у вас болит?",
+        "en": "What hurts?"
+      },
+      "reason": {
+        "ru": "«Спина.» Weh это боль.",
+        "en": "“My back.” Weh means pain."
+      },
+      "mistakes": {
+        "Am Freitag.": {
+          "ru": "Это «В пятницу.» Weh это боль.",
+          "en": "This says “On Friday.” Weh means pain."
+        },
+        "Sehr gut, danke.": {
+          "ru": "Это «Очень хорошо, спасибо.» Weh это боль.",
+          "en": "This says “Very well, thank you.” Weh means pain."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Seit gestern.",
+        "Um neun Uhr beim Arzt.",
+        "Nein, nur Husten."
+      ],
+      "accepted": [
+        "Seit gestern."
+      ],
+      "say": "Seit wann haben Sie Fieber?",
+      "translation": {
+        "ru": "С каких пор у вас температура?",
+        "en": "How long have you had a fever?"
+      },
+      "reason": {
+        "ru": "«Со вчерашнего дня.» Seit wann это «с каких пор».",
+        "en": "“Since yesterday.” Seit wann means “since when”."
+      },
+      "mistakes": {
+        "Um neun Uhr beim Arzt.": {
+          "ru": "Это «В девять у врача.» Seit wann это «с каких пор».",
+          "en": "This says “At nine at the doctor's.” Seit wann means “since when”."
+        },
+        "Nein, nur Husten.": {
+          "ru": "Это «Нет, только кашель.» Seit wann это «с каких пор».",
+          "en": "This says “No, only a cough.” Seit wann means “since when”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-013",
+      "kind": "listen",
+      "accepted": [
+        "Der Zahn tut sehr weh."
+      ],
+      "extra": [
+        "gesund",
+        "rot"
+      ],
+      "translation": {
+        "ru": "Зуб очень болит.",
+        "en": "The tooth hurts a lot."
+      },
+      "reason": {
+        "ru": "der Zahn: зуб.",
+        "en": "der Zahn: tooth."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hea-014",
+      "kind": "listen",
+      "accepted": [
+        "Obst und Gemüse sind gesund."
+      ],
+      "extra": [
+        "gehe",
+        "hat"
+      ],
+      "translation": {
+        "ru": "Фрукты и овощи полезны.",
+        "en": "Fruit and vegetables are healthy."
+      },
+      "reason": {
+        "ru": "gesund: здоровый.",
+        "en": "gesund: healthy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

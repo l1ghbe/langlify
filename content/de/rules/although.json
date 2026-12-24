@@ -1,0 +1,156 @@
+{
+  "skill": "de.sentence.although",
+  "name": "obwohl, trotzdem, deshalb",
+  "title": {
+    "ru": "Хотя, всё равно, поэтому",
+    "en": "Although, still, so"
+  },
+  "idea": {
+    "text": {
+      "ru": "Есть две команды слов. Obwohl отправляет глагол в конец, как weil. А trotzdem и deshalb сами садятся на первое место, и глагол идёт сразу за ними.",
+      "en": "There are two teams of words. Obwohl sends the verb to the end, like weil. Trotzdem and deshalb take the first place themselves, and the verb follows at once."
+    },
+    "example": {
+      "text": "Es regnet, [trotzdem gehen] wir raus.",
+      "translation": {
+        "ru": "Идёт дождь, но мы всё равно идём гулять.",
+        "en": "It is raining, but we are going out anyway."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Obwohl: хотя.",
+        "en": "Obwohl: although."
+      },
+      "example": {
+        "text": "[Obwohl] er müde [ist], arbeitet er.",
+        "translation": {
+          "ru": "Хотя он устал, он работает.",
+          "en": "Although he is tired, he is working."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Trotzdem: всё равно.",
+        "en": "Trotzdem: still, anyway."
+      },
+      "example": {
+        "text": "Er ist krank, [trotzdem kommt] er.",
+        "translation": {
+          "ru": "Он болен, но всё равно придёт.",
+          "en": "He is ill, but he is coming anyway."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Deshalb: поэтому.",
+        "en": "Deshalb: that is why, so."
+      },
+      "example": {
+        "text": "Ich habe Hunger, [deshalb koche] ich.",
+        "translation": {
+          "ru": "Я голоден, поэтому готовлю.",
+          "en": "I am hungry, so I am cooking."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Где глагол",
+        "en": "Where the verb is"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "потому что",
+            "en": "because"
+          },
+          "base": "weil",
+          "form": "weil ich müde [bin]"
+        },
+        {
+          "who": {
+            "ru": "хотя",
+            "en": "although"
+          },
+          "base": "obwohl",
+          "form": "obwohl ich müde [bin]"
+        },
+        {
+          "who": {
+            "ru": "поэтому",
+            "en": "so, that is why"
+          },
+          "base": "deshalb",
+          "form": "deshalb [gehe] ich"
+        },
+        {
+          "who": {
+            "ru": "всё равно",
+            "en": "anyway"
+          },
+          "base": "trotzdem",
+          "form": "trotzdem [gehe] ich"
+        },
+        {
+          "who": {
+            "ru": "но",
+            "en": "but"
+          },
+          "base": "aber",
+          "form": "aber ich [gehe]",
+          "note": {
+            "ru": "Aber места не занимает.",
+            "en": "Aber takes no place."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Weil называет причину, deshalb результат.",
+        "en": "Weil gives the reason, deshalb gives the result."
+      },
+      "example": {
+        "text": "Ich bin müde, [deshalb] gehe ich ins Bett.",
+        "translation": {
+          "ru": "Я устал, поэтому иду спать.",
+          "en": "I am tired, so I am going to bed."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Trotz и obwohl это почти одно и то же, но после trotz стоит предмет, а не фраза.",
+        "en": "Trotz and obwohl mean nearly the same, but trotz takes a noun, not a sentence."
+      },
+      "example": {
+        "text": "[Trotz] der Kälte geht er schwimmen.",
+        "translation": {
+          "ru": "Несмотря на холод, он идёт плавать.",
+          "en": "In spite of the cold he goes swimming."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/conjunctions/subordinating-overview",
+    "https://elon.io/grammar/german/syntax/coordinating-vs-subordinating",
+    "https://elon.io/grammar/german/conjunctions/multiword-and-connectors",
+    "https://elon.io/grammar/german/discourse/formal-connectors"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

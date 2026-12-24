@@ -1,0 +1,144 @@
+{
+  "skill": "de.verb.conditional",
+  "name": "würde, hätte, wäre",
+  "title": {
+    "ru": "Я бы…",
+    "en": "I would…"
+  },
+  "idea": {
+    "text": {
+      "ru": "Две точки над буквой делают реальность мечтой: hatte это «имел», а hätte «имел бы». Для остальных глаголов бери würde, оно работает как would.",
+      "en": "Two dots turn a fact into a dream: hatte is “had”, hätte is “would have”. For other verbs take würde, which works like would."
+    },
+    "example": {
+      "text": "Ich [würde] gern mehr [reisen].",
+      "translation": {
+        "ru": "Я бы хотел больше путешествовать.",
+        "en": "I would like to travel more."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Мечтаешь: было бы, имел бы.",
+        "en": "You dream: would be, would have."
+      },
+      "example": {
+        "text": "Ich [hätte] gern einen Hund.",
+        "translation": {
+          "ru": "Я бы хотел собаку.",
+          "en": "I would like to have a dog."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Просишь вежливо: könnten Sie, hätten Sie.",
+        "en": "You ask politely: könnten Sie, hätten Sie."
+      },
+      "example": {
+        "text": "[Könnten] Sie mir helfen?",
+        "translation": {
+          "ru": "Не могли бы вы мне помочь?",
+          "en": "Could you help me?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Советуешь: an deiner Stelle würde ich.",
+        "en": "You give advice: an deiner Stelle würde ich."
+      },
+      "example": {
+        "text": "An deiner Stelle [würde] ich [warten].",
+        "translation": {
+          "ru": "На твоём месте я бы подождал.",
+          "en": "If I were you, I would wait."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Я бы",
+        "en": "I would"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я; он, она",
+            "en": "I; he, she"
+          },
+          "base": null,
+          "form": "ich, er [würde]; [hätte]; [wäre]"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, one person"
+          },
+          "base": null,
+          "form": "du [würdest]; [hättest]; [wärst]"
+        },
+        {
+          "who": {
+            "ru": "мы; они; вы вежливо",
+            "en": "we; they; you, polite"
+          },
+          "base": null,
+          "form": "wir, sie, Sie [würden]; [hätten]; [wären]"
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, several friends"
+          },
+          "base": null,
+          "form": "ihr [würdet]; [hättet]; [wärt]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "С wenn «бы» нужно в обеих частях.",
+        "en": "With wenn you need it in both parts."
+      },
+      "example": {
+        "text": "Wenn ich Zeit [hätte], [würde] ich kommen.",
+        "translation": {
+          "ru": "Если бы у меня было время, я бы пришёл.",
+          "en": "If I had time, I would come."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С haben и sein würde обычно не берут: hätte и wäre короче.",
+        "en": "With haben and sein people do not usually take würde: hätte and wäre are shorter."
+      },
+      "example": {
+        "text": "Das [wäre] schön!",
+        "translation": {
+          "ru": "Это было бы здорово!",
+          "en": "That would be nice!"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/verbs/konjunktiv-2/overview",
+    "https://elon.io/grammar/german/verbs/konjunktiv-2/wuerde-form",
+    "https://elon.io/grammar/german/verbs/konjunktiv-2/in-conversation",
+    "https://elon.io/grammar/german/verbs/konjunktiv-2/modals"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

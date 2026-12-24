@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.home",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-hom-001",
+      "kind": "word",
+      "before": "Ich schlafe im ",
+      "after": ".",
+      "options": [
+        "Bad",
+        "Schrank",
+        "Bett"
+      ],
+      "accepted": [
+        "Bett"
+      ],
+      "translation": {
+        "ru": "Я сплю в кровати.",
+        "en": "I sleep in the bed."
+      },
+      "reason": {
+        "ru": "Das Bett это кровать.",
+        "en": "Das Bett is a bed."
+      },
+      "mistakes": {
+        "Bad": {
+          "ru": "В ванной моются.",
+          "en": "You wash in the bathroom."
+        },
+        "Schrank": {
+          "ru": "Schrank это шкаф.",
+          "en": "Schrank is a wardrobe."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-002",
+      "kind": "word",
+      "before": "Wir kochen in der ",
+      "after": ".",
+      "options": [
+        "Tür",
+        "Küche",
+        "Miete"
+      ],
+      "accepted": [
+        "Küche"
+      ],
+      "translation": {
+        "ru": "Мы готовим на кухне.",
+        "en": "We cook in the kitchen."
+      },
+      "reason": {
+        "ru": "Die Küche и kochen родственники, как kitchen и cook.",
+        "en": "Die Küche and kochen are relatives, like kitchen and cook."
+      },
+      "mistakes": {
+        "Tür": {
+          "ru": "Tür это дверь.",
+          "en": "Tür is a door."
+        },
+        "Miete": {
+          "ru": "Miete это плата за квартиру.",
+          "en": "Miete is what you pay for a flat."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-003",
+      "kind": "word",
+      "before": "Die Dusche ist im ",
+      "after": ".",
+      "options": [
+        "Bad",
+        "Bett",
+        "Fenster"
+      ],
+      "accepted": [
+        "Bad"
+      ],
+      "translation": {
+        "ru": "Душ в ванной.",
+        "en": "The shower is in the bathroom."
+      },
+      "reason": {
+        "ru": "Das Bad это ванная.",
+        "en": "Das Bad is a bathroom."
+      },
+      "mistakes": {
+        "Bett": {
+          "ru": "Bett это кровать.",
+          "en": "Bett is a bed."
+        },
+        "Fenster": {
+          "ru": "Fenster это окно.",
+          "en": "Fenster is a window."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-004",
+      "kind": "word",
+      "before": "Unsere Wohnung hat drei ",
+      "after": ".",
+      "options": [
+        "Miete",
+        "Wohnungen",
+        "Zimmer"
+      ],
+      "accepted": [
+        "Zimmer"
+      ],
+      "translation": {
+        "ru": "В нашей квартире три комнаты.",
+        "en": "Our flat has three rooms."
+      },
+      "reason": {
+        "ru": "Ein Zimmer, drei Zimmer: слово не меняется.",
+        "en": "Ein Zimmer, drei Zimmer: the word stays the same."
+      },
+      "mistakes": {
+        "Miete": {
+          "ru": "Плата за квартиру одна.",
+          "en": "A flat has one rent."
+        },
+        "Wohnungen": {
+          "ru": "В квартире не бывает квартир.",
+          "en": "There are no flats inside a flat."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-005",
+      "kind": "word",
+      "before": "Es ist kalt. Mach bitte das ",
+      "after": " zu.",
+      "options": [
+        "Bett",
+        "Fenster",
+        "Zimmer"
+      ],
+      "accepted": [
+        "Fenster"
+      ],
+      "translation": {
+        "ru": "Холодно. Закрой, пожалуйста, окно.",
+        "en": "It is cold. Please close the window."
+      },
+      "reason": {
+        "ru": "Das Fenster это окно.",
+        "en": "Das Fenster is a window."
+      },
+      "mistakes": {
+        "Bett": {
+          "ru": "Кровать не закрывают.",
+          "en": "You do not close a bed."
+        },
+        "Zimmer": {
+          "ru": "Закрывают окно или дверь, а не комнату от холода.",
+          "en": "Against the cold you close a window, not a room."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-006",
+      "kind": "word",
+      "before": "Die ",
+      "after": " ist 800 Euro im Monat.",
+      "options": [
+        "Miete",
+        "Küche",
+        "Tür"
+      ],
+      "accepted": [
+        "Miete"
+      ],
+      "translation": {
+        "ru": "Арендная плата 800 евро в месяц.",
+        "en": "The rent is 800 euros a month."
+      },
+      "reason": {
+        "ru": "Die Miete платят каждый месяц.",
+        "en": "You pay die Miete every month."
+      },
+      "mistakes": {
+        "Küche": {
+          "ru": "Кухню не оплачивают каждый месяц.",
+          "en": "You do not pay for a kitchen every month."
+        },
+        "Tür": {
+          "ru": "Tür это дверь.",
+          "en": "Tür is a door."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-007",
+      "kind": "word",
+      "before": "Die Kleider sind im ",
+      "after": ".",
+      "options": [
+        "Schlüssel",
+        "Stuhl",
+        "Schrank"
+      ],
+      "accepted": [
+        "Schrank"
+      ],
+      "translation": {
+        "ru": "Одежда в шкафу.",
+        "en": "The clothes are in the wardrobe."
+      },
+      "reason": {
+        "ru": "Der Schrank это шкаф.",
+        "en": "Der Schrank is a wardrobe."
+      },
+      "mistakes": {
+        "Schlüssel": {
+          "ru": "Schlüssel это ключ.",
+          "en": "Schlüssel is a key."
+        },
+        "Stuhl": {
+          "ru": "На стуле было бы auf dem Stuhl.",
+          "en": "On the chair would be auf dem Stuhl."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-008",
+      "kind": "word",
+      "before": "Ich kann die Tür nicht aufmachen. Wo ist der ",
+      "after": "?",
+      "options": [
+        "Stuhl",
+        "Schlüssel",
+        "Schrank"
+      ],
+      "accepted": [
+        "Schlüssel"
+      ],
+      "translation": {
+        "ru": "Я не могу открыть дверь. Где ключ?",
+        "en": "I cannot open the door. Where is the key?"
+      },
+      "reason": {
+        "ru": "Der Schlüssel это ключ.",
+        "en": "Der Schlüssel is a key."
+      },
+      "mistakes": {
+        "Stuhl": {
+          "ru": "Стулом дверь не открывают.",
+          "en": "You do not open a door with a chair."
+        },
+        "Schrank": {
+          "ru": "Schrank это шкаф.",
+          "en": "Schrank is a wardrobe."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-009",
+      "kind": "word",
+      "before": "Am Tisch stehen vier ",
+      "after": ".",
+      "options": [
+        "Stühle",
+        "Betten",
+        "Türen"
+      ],
+      "accepted": [
+        "Stühle"
+      ],
+      "translation": {
+        "ru": "У стола стоят четыре стула.",
+        "en": "There are four chairs at the table."
+      },
+      "reason": {
+        "ru": "Der Stuhl, die Stühle.",
+        "en": "Der Stuhl, die Stühle."
+      },
+      "mistakes": {
+        "Betten": {
+          "ru": "Кровати у стола не ставят.",
+          "en": "You do not put beds at a table."
+        },
+        "Türen": {
+          "ru": "Türen это двери.",
+          "en": "Türen are doors."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-010",
+      "kind": "word",
+      "before": "Das Zimmer hat große Fenster und ist sehr ",
+      "after": ".",
+      "options": [
+        "kaputt",
+        "ledig",
+        "hell"
+      ],
+      "accepted": [
+        "hell"
+      ],
+      "translation": {
+        "ru": "В комнате большие окна, и она очень светлая.",
+        "en": "The room has big windows and is very bright."
+      },
+      "reason": {
+        "ru": "Hell это светлый.",
+        "en": "Hell means bright. It has nothing to do with the English word."
+      },
+      "mistakes": {
+        "kaputt": {
+          "ru": "Kaputt это «сломанный».",
+          "en": "Kaputt means “broken”."
+        },
+        "ledig": {
+          "ru": "Ledig это «не женат».",
+          "en": "Ledig means “single”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Drei Zimmer und eine Küche.",
+        "Die Tür ist offen.",
+        "Am Montag um acht."
+      ],
+      "accepted": [
+        "Drei Zimmer und eine Küche."
+      ],
+      "say": "Wie groß ist die Wohnung?",
+      "translation": {
+        "ru": "Какого размера квартира?",
+        "en": "How big is the flat?"
+      },
+      "reason": {
+        "ru": "«Три комнаты и кухня.» Wie groß спрашивает о размере.",
+        "en": "“Three rooms and a kitchen.” Wie groß asks about the size."
+      },
+      "mistakes": {
+        "Die Tür ist offen.": {
+          "ru": "Это «Дверь открыта.» Wie groß спрашивает о размере.",
+          "en": "This says “The door is open.” Wie groß asks about the size."
+        },
+        "Am Montag um acht.": {
+          "ru": "Это «В понедельник в восемь.» Wie groß спрашивает о размере.",
+          "en": "This says “On Monday at eight.” Wie groß asks about the size."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Sechs Zimmer.",
+        "Sechshundert Euro.",
+        "Um sechs Uhr."
+      ],
+      "accepted": [
+        "Sechshundert Euro."
+      ],
+      "say": "Wie hoch ist die Miete?",
+      "translation": {
+        "ru": "Сколько стоит аренда?",
+        "en": "How much is the rent?"
+      },
+      "reason": {
+        "ru": "«Шестьсот евро.» Miete это деньги за квартиру.",
+        "en": "“Six hundred euros.” Miete is the money for a flat."
+      },
+      "mistakes": {
+        "Sechs Zimmer.": {
+          "ru": "Это «Шесть комнат.» Miete это деньги за квартиру.",
+          "en": "This says “Six rooms.” Miete is the money for a flat."
+        },
+        "Um sechs Uhr.": {
+          "ru": "Это «В шесть часов.» Miete это деньги за квартиру.",
+          "en": "This says “At six o'clock.” Miete is the money for a flat."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-013",
+      "kind": "listen",
+      "accepted": [
+        "Bitte mach das Fenster zu."
+      ],
+      "extra": [
+        "sehr",
+        "meinen"
+      ],
+      "translation": {
+        "ru": "Закрой, пожалуйста, окно.",
+        "en": "Please close the window."
+      },
+      "reason": {
+        "ru": "das Fenster: окно.",
+        "en": "das Fenster: window."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-hom-014",
+      "kind": "listen",
+      "accepted": [
+        "Ich finde meinen Schlüssel nicht."
+      ],
+      "extra": [
+        "bequem",
+        "offen"
+      ],
+      "translation": {
+        "ru": "Я не могу найти свой ключ.",
+        "en": "I cannot find my key."
+      },
+      "reason": {
+        "ru": "der Schlüssel: ключ.",
+        "en": "der Schlüssel: key."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

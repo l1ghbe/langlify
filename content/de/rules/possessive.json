@@ -1,0 +1,167 @@
+{
+  "skill": "de.article.possessive",
+  "name": "mein, dein, sein",
+  "title": {
+    "ru": "Мой, твой, его",
+    "en": "My, your, his"
+  },
+  "idea": {
+    "text": {
+      "ru": "Mein ведёт себя точно как ein. Перед die-словами добавь -e, перед der и das ничего. Один раз выучил ein, и все «мои, твои, его» готовы.",
+      "en": "Mein behaves exactly like ein. Add -e before die words, and nothing before der and das. Learn ein once and you have my, your and his for free."
+    },
+    "example": {
+      "text": "Das ist [meine] Schwester.",
+      "translation": {
+        "ru": "Это моя сестра.",
+        "en": "This is my sister."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Mein, dein: мой, твой.",
+        "en": "Mein, dein: my, your."
+      },
+      "example": {
+        "text": "Wo ist [dein] Handy?",
+        "translation": {
+          "ru": "Где твой телефон?",
+          "en": "Where is your phone?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Sein, ihr: его, её. Смотри, чьё это.",
+        "en": "Sein, ihr: his, her. Look at the owner."
+      },
+      "example": {
+        "text": "Anna sucht [ihren] Schlüssel.",
+        "translation": {
+          "ru": "Анна ищет свой ключ.",
+          "en": "Anna is looking for her key."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ihr с большой буквы: вежливое «ваш».",
+        "en": "Ihr with a capital letter: the polite “your”."
+      },
+      "example": {
+        "text": "Wie ist [Ihr] Name?",
+        "translation": {
+          "ru": "Как ваше имя?",
+          "en": "What is your name?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Чьё?",
+        "en": "Whose?"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мой",
+            "en": "my"
+          },
+          "base": "ich",
+          "form": "[mein] Bruder, [meine] Schwester"
+        },
+        {
+          "who": {
+            "ru": "твой",
+            "en": "your"
+          },
+          "base": "du",
+          "form": "[dein] Bruder, [deine] Schwester"
+        },
+        {
+          "who": {
+            "ru": "его",
+            "en": "his"
+          },
+          "base": "er",
+          "form": "[sein] Bruder, [seine] Schwester"
+        },
+        {
+          "who": {
+            "ru": "её",
+            "en": "her"
+          },
+          "base": "sie",
+          "form": "[ihr] Bruder, [ihre] Schwester"
+        },
+        {
+          "who": {
+            "ru": "наш",
+            "en": "our"
+          },
+          "base": "wir",
+          "form": "[unser] Bruder, [unsere] Schwester"
+        },
+        {
+          "who": {
+            "ru": "ваш, вежливо",
+            "en": "your, polite"
+          },
+          "base": "Sie",
+          "form": "[Ihr] Bruder, [Ihre] Schwester"
+        },
+        {
+          "who": {
+            "ru": "ваш, друзья",
+            "en": "your, several friends"
+          },
+          "base": "ihr",
+          "form": "[euer] Bruder, [eure] Schwester"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Свой» в немецком нет. Говори «мой», «твой», «его», как в английском.",
+        "en": "Russian has a special word for “one's own”. German does not, just like English."
+      },
+      "example": {
+        "text": "Ich rufe [meine] Mutter an.",
+        "translation": {
+          "ru": "Я звоню своей маме.",
+          "en": "I am calling my mother."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В Akkusativ меняется только мужской род: meinen.",
+        "en": "In Akkusativ only the masculine changes: meinen."
+      },
+      "example": {
+        "text": "Ich suche [meinen] Pass.",
+        "translation": {
+          "ru": "Я ищу свой паспорт.",
+          "en": "I am looking for my passport."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/determiners/possessives",
+    "https://elon.io/grammar/german/determiners/possessive-pronouns",
+    "https://elon.io/grammar/german/adjectives/possessive-and-demonstrative-adjectives"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
