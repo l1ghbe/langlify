@@ -17,6 +17,9 @@ RUN python tools/audio.py fetch
 FROM python:3.13-slim
 COPY --from=ghcr.io/astral-sh/uv:0.11 /uv /bin/uv
 ENV PYTHONUNBUFFERED=1 PATH="/srv/backend/.venv/bin:$PATH"
+# Checking a password takes 19 MB. Without this, every thread keeps that memory after the check, and
+# a dozen sign-ins fill the container. Blocks over 1 MB now go straight back to the system.
+ENV MALLOC_MMAP_THRESHOLD_=1048576
 WORKDIR /srv/backend
 COPY backend/pyproject.toml backend/uv.lock ./
 RUN uv sync --frozen --no-dev --no-cache
