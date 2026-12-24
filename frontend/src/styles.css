@@ -1988,6 +1988,13 @@ html[data-motion="off"] .finish::before {
   margin-top: 8px;
 }
 
+.prompt-said {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: 0 16px;
+}
+
 .exam-tasks {
   margin: 16px 0 0;
   padding: 0;

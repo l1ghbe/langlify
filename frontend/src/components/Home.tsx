@@ -40,7 +40,7 @@ function Checkpoint({ checkpoint, home, next, onLevel }: CheckpointProps) {
   const texts = CHECKS[kind];
   const title = t(texts.title, { level: code });
   const level = home.levels.find((item) => item.code === code);
-  const exam = home.exams.find((item) => item.level === code && item.has_test);
+  const exam = home.exams.find((item) => item.level === code && item.tests.length > 0);
   // Nobody is sent back to the alphabet after B1.
   const codes = home.levels.map((item) => item.code);
   const isAhead = next && codes.indexOf(next.part.level) >= codes.indexOf(code);

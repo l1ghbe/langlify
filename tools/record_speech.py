@@ -41,11 +41,11 @@ PACE = 1.12
 SILENCE = 0.12
 
 
-def read_aloud(voice, text):
+def read_aloud(voice, text, pace=PACE):
     """Some voices know "ç" as one sign, others as a letter with a mark. A sign that the voice
     does not know would be left out silently, and "ich" would be said wrong."""
     known = voice.config.phoneme_id_map
-    config = SynthesisConfig(length_scale=PACE, noise_scale=0.5, noise_w_scale=0.333)
+    config = SynthesisConfig(length_scale=pace, noise_scale=0.5, noise_w_scale=0.333)
     audio = b""
     for sentence in voice.phonemize(text):
         if any(sign not in known for sign in sentence):

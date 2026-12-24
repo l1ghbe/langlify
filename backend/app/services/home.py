@@ -68,7 +68,9 @@ def _checkpoint(
         _, page, latest = read_level(session, user, level.code)
         if page.areas and (latest is None or not is_passed(page, latest)):
             return Checkpoint("again" if latest else "test", level.code)
-        if not page.areas and any(exam.level == level.code and exam.page["test"] for exam in exams):
+        if not page.areas and any(
+            exam.level == level.code and exam.page["tests"] for exam in exams
+        ):
             return Checkpoint("exam", level.code)
     following = levels[levels.index(level) + 1 :]
     return Checkpoint("next", following[0].code) if following else None

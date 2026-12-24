@@ -1,12 +1,12 @@
-import { keepPreviousData, useMutation, useQuery } from "@tanstack/react-query";
+import { keepPreviousData, useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { type FormEvent, useState } from "react";
-import { api, type Exam, type ExamTask } from "../api/client";
+import { api, type Exam, type ExamPracticeData, type ExamTask } from "../api/client";
 import { useI18n } from "../i18n";
 import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { BackLink } from "./BackLink";
 import { Notice } from "./Notice";
-import { Prompt } from "./ExamPrompt";
+import { Prompt, PromptLinks, withDraft } from "./ExamPrompt";
 import { ExamQuestions } from "./ExamQuestions";
 import { Recording, TaskText } from "./ExamTexts";
 import { HomeSkeleton } from "./Skeleton";
@@ -100,6 +100,7 @@ interface Props {
 export function ExamPractice({ exam, part, taskId }: Props) {
   const { t, language } = useI18n();
   const targetLanguage = useTargetLanguage();
+  const queryClient = useQueryClient();
   const query = useQuery({
     queryKey: ["exam-part", exam.code, part, language],
     queryFn: () => api.examPractice(exam.code, part),
@@ -130,7 +131,18 @@ export function ExamPractice({ exam, part, taskId }: Props) {
           next={following ? `${path}/${following.id}` : null}
         />
       ) : prompt ? (
-        <Prompt key={prompt.id} exam={exam} part={part} prompt={prompt} />
+        <Prompt
+          key={prompt.id}
+          id={`${exam.code}-${part}-${prompt.id}`}
+          prompt={prompt}
+          save={(draft) => api.saveDraft(exam.code, part, prompt.id, draft)}
+          onSaved={(draft) =>
+            queryClient.setQueriesData<ExamPracticeData>(
+              { queryKey: ["exam-part", exam.code, part] },
+              (data) => data && { ...data, prompts: withDraft(data.prompts, prompt.id, draft) },
+            )
+          }
+        />
       ) : (
         <>
           <p className="exam-part-name" lang={targetLanguage}>
@@ -158,18 +170,7 @@ export function ExamPractice({ exam, part, taskId }: Props) {
                     </Link>
                   </li>
                 ))}
-                {prompts.map((item) => (
-                  <li key={item.id}>
-                    <Link className="exam-task" href={`${path}/${item.id}`}>
-                      {item.title}
-                      <span>
-                        {t(item.draft.text ? "draftStarted" : "examMinutes", {
-                          count: item.minutes,
-                        })}
-                      </span>
-                    </Link>
-                  </li>
-                ))}
+                <PromptLinks prompts={prompts} path={(id) => `${path}/${id}`} />
               </ol>
             </section>
           </div>

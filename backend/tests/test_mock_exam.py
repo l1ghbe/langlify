@@ -7,13 +7,12 @@ from app.config import get_settings
 from app.content import ExamTest, read_content
 from tests.conftest import Clock
 
-URL = "/api/exams/pl.exam.b1/test"
+URL = "/api/exams/pl.exam.b1/tests/first"
 
 
 def mock_exam() -> ExamTest:
     [page] = read_content(get_settings().content_dir).exams
-    assert page.test
-    return page.test
+    return page.tests[0]
 
 
 def right_answers(part: str) -> dict[str, str]:
@@ -99,7 +98,7 @@ def test_an_unfinished_try_can_be_dropped(client: TestClient) -> None:
     test = client.delete(URL).json()
     assert test["is_finished"]
     assert [part["right"] for part in test["parts"]] == [0, 0, 0]
-    assert client.get("/api/exams/nope/test").status_code == 404
+    assert client.get("/api/exams/nope/tests/first").status_code == 404
 
 
 def test_right_options_are_not_always_in_the_same_place() -> None:

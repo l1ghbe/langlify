@@ -33,7 +33,13 @@ def sign_in(client: TestClient, password: str = ANNA["password"]) -> int:
 
 def test_nothing_works_before_signing_in(visitor: TestClient) -> None:
     assert visitor.get("/api/app").json() == {"product_name": "Langlify"}
-    for url in ("me", "home", "reviews/due", "exams/pl.exam.b1/test", "stories/pl.story.cafe"):
+    for url in (
+        "me",
+        "home",
+        "reviews/due",
+        "exams/pl.exam.b1/tests/first",
+        "stories/pl.story.cafe",
+    ):
         assert visitor.get(f"/api/{url}").status_code == 401, url
     assert visitor.patch("/api/me", json={"level": "A1"}).status_code == 401
 
@@ -160,7 +166,7 @@ def test_users_do_not_see_each_other(visitor: TestClient, connection: Connection
     exercise = f"/api/exercises/{first}/attempts"
     visitor.post(exercise, json={"answer": "a"})
     visitor.put("/api/stories/pl.story.cafe/progress", json={"step": 3})
-    visitor.post("/api/exams/pl.exam.b1/test/parts/listening/start")
+    visitor.post("/api/exams/pl.exam.b1/tests/first/parts/listening/start")
     draft = "/api/exams/pl.exam.b1/parts/writing"
     prompt = visitor.get(draft).json()["prompts"][0]["id"]
     visitor.put(f"{draft}/prompts/{prompt}/draft", json={"text": "Moje", "checked": []})
@@ -170,7 +176,7 @@ def test_users_do_not_see_each_other(visitor: TestClient, connection: Connection
     states = {x["state"] for x in visitor.get("/api/skills/pl.case.accusative").json()["exercises"]}
     assert states == {"new"}
     assert visitor.get("/api/stories/pl.story.cafe").json()["step"] == 0
-    assert not visitor.get("/api/exams/pl.exam.b1/test").json()["is_started"]
+    assert not visitor.get("/api/exams/pl.exam.b1/tests/first").json()["is_started"]
     assert visitor.get(draft).json()["prompts"][0]["draft"] in (
         None,
         "",

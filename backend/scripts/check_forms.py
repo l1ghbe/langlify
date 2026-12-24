@@ -346,18 +346,21 @@ def check_exam_texts(content: Content) -> None:
             }
             for name, texts in groups.items():
                 check_text(f"{practice.part} {name}", texts)
-        for part in page.test.parts if page.test else []:
+        for test, part in ((test, part) for test in page.tests for part in test.parts):
             for task in part.tasks:
                 texts = [line.text for line in task.lines]
                 for item in task.questions:
                     texts += [item.text, *item.options, item.answer, *item.also]
-                check_text(f"test {part.part} {task.id}", texts)
+                check_text(f"test {test.id} {part.part} {task.id}", texts)
 
 
 def check_levels(content: Content) -> None:
     for page in content.levels:
         name = f"level {page.level}"
         check_text(name, [item.example for group in page.groups for item in group.items])
+        for prompt in page.prompts:
+            texts = [prompt.task, *prompt.points, *prompt.sample]
+            check_text(f"{name} {prompt.id}", texts + [phrase.text for phrase in prompt.phrases])
         for area in page.areas:
             for task in area.tasks:
                 texts = [line.text for line in task.lines]

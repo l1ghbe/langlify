@@ -57,6 +57,7 @@ from app.api.schemas import (
 from app.content import (
     BaseLanguage,
     ChoiceExercise,
+    ExamPrompt,
     LetterPage,
     SentenceExercise,
     WordPage,
@@ -68,6 +69,7 @@ from app.domain.schedule import days_until
 from app.services.exams import (
     WrongGoalError,
     find_task,
+    practice_scope,
     read_drafts,
     read_exam,
     read_practice,
@@ -82,7 +84,7 @@ from app.services.languages import (
     list_languages,
     read_language,
 )
-from app.services.levels import finish_level_test, read_level
+from app.services.levels import finish_level_test, level_scope, read_level
 from app.services.mock_exam import (
     WrongMomentError,
     drop_test,
@@ -257,7 +259,7 @@ def read_home_screen(
                 title=exam.title[language],
                 start=exam.start[language],
                 practice=[item["part"] for item in exam.page["practice"]],
-                has_test=exam.page["test"] is not None,
+                tests=[item["id"] for item in exam.page["tests"]],
             )
             for exam in home.exams
         ],
@@ -325,11 +327,37 @@ def compare_topics(
     return ComparisonOut.of(read_comparison(session, user, code), language)
 
 
+def _drafts(
+    session: Session, user: User, scope: str, prompts: list[ExamPrompt]
+) -> dict[str, ExamDraft]:
+    return {
+        prompt: ExamDraft(text=draft.text, checked=draft.checked)
+        for prompt, draft in read_drafts(session, user, scope, prompts).items()
+    }
+
+
+def _level(session: Session, user: User, code: str, language: BaseLanguage) -> LevelPageOut:
+    level, page, latest = read_level(session, user, code)
+    drafts = _drafts(session, user, level_scope(level), page.prompts)
+    return LevelPageOut.of(level, page, latest, drafts, language)
+
+
 @router.get("/levels/{code}")
 def read_level_page(
     code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
 ) -> LevelPageOut:
-    return LevelPageOut.of(*read_level(session, user, code), language)
+    return _level(session, user, code, language)
+
+
+@router.put("/levels/{code}/prompts/{prompt}/draft")
+def save_level_draft(
+    code: str, prompt: str, sent: ExamDraft, session: SessionDep, user: UserDep, now: NowDep
+) -> ExamDraft:
+    level, page, _ = read_level(session, user, code)
+    draft = save_draft(
+        session, user, level_scope(level), page.prompts, prompt, sent.text, sent.checked, now
+    )
+    return ExamDraft(text=draft.text, checked=draft.checked)
 
 
 @router.post("/levels/{code}/test", status_code=201)
@@ -342,7 +370,7 @@ def take_level_test(
     now: NowDep,
 ) -> LevelPageOut:
     finish_level_test(session, user, code, sent.answers, now)
-    return LevelPageOut.of(*read_level(session, user, code), language)
+    return _level(session, user, code, language)
 
 
 @router.get("/exams/{code}")
@@ -475,10 +503,7 @@ def read_exam_practice(
     code: str, part: str, session: SessionDep, user: UserDep, language: BaseLanguageDep
 ) -> ExamPracticeOut:
     description, practice = read_practice(session, user, code, part)
-    drafts = {
-        prompt: ExamDraft(text=draft.text, checked=draft.checked)
-        for prompt, draft in read_drafts(session, user, practice).items()
-    }
+    drafts = _drafts(session, user, practice_scope(practice), practice.prompts)
     return ExamPracticeOut.of(description, practice, drafts, language)
 
 
@@ -493,7 +518,16 @@ def save_exam_draft(
     now: NowDep,
 ) -> ExamDraft:
     _, practice = read_practice(session, user, code, part)
-    draft = save_draft(session, user, practice, prompt, sent.text, sent.checked, now)
+    draft = save_draft(
+        session,
+        user,
+        practice_scope(practice),
+        practice.prompts,
+        prompt,
+        sent.text,
+        sent.checked,
+        now,
+    )
     return ExamDraft(text=draft.text, checked=draft.checked)
 
 
@@ -519,22 +553,25 @@ def check_exam_task(
 
 
 def _test(
-    session: Session, user: User, code: str, now: datetime, language: BaseLanguage
+    session: Session, user: User, code: str, test: str, now: datetime, language: BaseLanguage
 ) -> ExamTestOut:
     exam, _ = read_exam(session, user, code)
-    return ExamTestOut.of(exam.title[language], *read_test(session, user, code, now), now, language)
+    return ExamTestOut.of(
+        exam.title[language], *read_test(session, user, code, test, now), now, language
+    )
 
 
-@router.get("/exams/{code}/test")
+@router.get("/exams/{code}/tests/{test}")
 def read_mock_exam(
-    code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
+    code: str, test: str, session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
 ) -> ExamTestOut:
-    return _test(session, user, code, now, language)
+    return _test(session, user, code, test, now, language)
 
 
-@router.post("/exams/{code}/test/parts/{part}/start")
+@router.post("/exams/{code}/tests/{test}/parts/{part}/start")
 def start_mock_exam_part(
     code: str,
+    test: str,
     part: str,
     session: SessionDep,
     user: UserDep,
@@ -543,16 +580,17 @@ def start_mock_exam_part(
 ) -> ExamTestOut:
     """The first part starts a new try. The server keeps the time, so a reload does not stop it."""
     try:
-        start_part(session, user, code, part, now)
+        start_part(session, user, code, test, part, now)
     except WrongMomentError as error:
         raise HTTPException(status_code=409, detail=str(error)) from error
     session.flush()
-    return _test(session, user, code, now, language)
+    return _test(session, user, code, test, now, language)
 
 
-@router.put("/exams/{code}/test/parts/{part}/answers")
+@router.put("/exams/{code}/tests/{test}/parts/{part}/answers")
 def save_mock_exam_answers(
     code: str,
+    test: str,
     part: str,
     sent: TestAnswersIn,
     session: SessionDep,
@@ -561,17 +599,17 @@ def save_mock_exam_answers(
     now: NowDep,
 ) -> ExamTestOut:
     try:
-        save_answers(session, user, code, part, sent.answers, sent.is_finished, now)
+        save_answers(session, user, code, test, part, sent.answers, sent.is_finished, now)
     except WrongMomentError as error:
         raise HTTPException(status_code=409, detail=str(error)) from error
     session.flush()
-    return _test(session, user, code, now, language)
+    return _test(session, user, code, test, now, language)
 
 
-@router.delete("/exams/{code}/test")
+@router.delete("/exams/{code}/tests/{test}")
 def drop_mock_exam(
-    code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
+    code: str, test: str, session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
 ) -> ExamTestOut:
-    drop_test(session, user, code, now)
+    drop_test(session, user, code, test, now)
     session.flush()
-    return _test(session, user, code, now, language)
+    return _test(session, user, code, test, now, language)

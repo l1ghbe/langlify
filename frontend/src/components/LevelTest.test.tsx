@@ -46,12 +46,13 @@ const page: LevelPage = {
     {
       title: "Грамматика",
       items: [
-        { text: "падежи", example: "Nie mam czasu.", topics: ["pl.case.genitive"] },
-        { text: "погода", example: "Pada.", topics: [] },
+        { text: "падежи", example: "Nie mam czasu.", topics: ["pl.case.genitive"], stories: [] },
+        { text: "погода", example: "Pada.", topics: [], stories: [] },
       ],
     },
   ],
   links: [],
+  prompts: [],
   areas: [
     {
       code: "grammar",

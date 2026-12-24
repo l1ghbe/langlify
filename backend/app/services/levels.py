@@ -43,6 +43,11 @@ class LevelTry:
         return sorted(dict.fromkeys(wrong), key=lambda topic: -wrong.count(topic))
 
 
+def level_scope(level: Level) -> str:
+    """Where the drafts of this level are kept."""
+    return f"{level.language}.level.{level.code.lower()}/practice"
+
+
 def _code(user: User, level: str) -> str:
     return f"{user.target_language}.level.{level.lower()}"
 
