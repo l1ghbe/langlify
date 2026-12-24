@@ -3343,6 +3343,12 @@ li:not(:last-child) > .step::before {
   color: var(--mint);
 }
 
+.today .primary + .quiet {
+  display: block;
+  width: fit-content;
+  margin-top: 20px;
+}
+
 .today-side {
   margin-top: 36px;
 }
