@@ -1,0 +1,172 @@
+{
+  "skill": "de.sentence.mix.b1",
+  "name": "alles zusammen",
+  "title": {
+    "ru": "Всё вместе: длинная фраза по частям",
+    "en": "All together: a long sentence in pieces"
+  },
+  "idea": {
+    "text": {
+      "ru": "Длинная немецкая фраза это несколько коротких, и запятая показывает границы. У каждой части свой глагол: найди его, и фраза откроется.",
+      "en": "A long German sentence is a few short ones, and commas show the borders. Each part has its own verb: find it and the sentence opens up."
+    },
+    "example": {
+      "text": "Der Mann, [der] nebenan wohnt, [ist] Arzt.",
+      "translation": {
+        "ru": "Мужчина, который живёт рядом, врач.",
+        "en": "The man who lives next door is a doctor."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "«Который» берёт род от слова перед запятой, а падеж от своей части.",
+        "en": "“Who” or “which” takes its gender from the word before the comma and its case from its own part."
+      },
+      "example": {
+        "text": "Der Film, [den] wir gesehen haben, war lang.",
+        "translation": {
+          "ru": "Фильм, который мы посмотрели, был длинный.",
+          "en": "The film that we saw was long."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Мечта или вежливость: hätte, wäre, könnte или würde + глагол.",
+        "en": "A dream or a polite tone: hätte, wäre, könnte or würde + a verb."
+      },
+      "example": {
+        "text": "Ich [würde] gern länger [bleiben].",
+        "translation": {
+          "ru": "Я бы с радостью остался подольше.",
+          "en": "I would love to stay longer."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Важно дело, а не кто: werden + форма с ge-.",
+        "en": "The thing matters, not who does it: werden + the form with ge-."
+      },
+      "example": {
+        "text": "Hier [wird] eine Schule [gebaut].",
+        "translation": {
+          "ru": "Здесь строят школу.",
+          "en": "A school is being built here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Цель: um … zu, если герой один, и damit, если разные.",
+        "en": "A purpose: um … zu for one person, and damit for two different ones."
+      },
+      "example": {
+        "text": "Ich rufe an, [damit] du dich nicht sorgst.",
+        "translation": {
+          "ru": "Я звоню, чтобы ты не волновался.",
+          "en": "I am calling so that you do not worry."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Где глагол",
+        "en": "Where the verb is"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "хотя",
+            "en": "although"
+          },
+          "base": "obwohl",
+          "form": "obwohl es [regnet]",
+          "note": {
+            "ru": "В конце.",
+            "en": "At the end."
+          }
+        },
+        {
+          "who": {
+            "ru": "всё равно",
+            "en": "anyway"
+          },
+          "base": "trotzdem",
+          "form": "trotzdem [gehe] ich",
+          "note": {
+            "ru": "Сразу после.",
+            "en": "Right after it."
+          }
+        },
+        {
+          "who": {
+            "ru": "после того как",
+            "en": "after"
+          },
+          "base": "nachdem",
+          "form": "nachdem ich gegessen [hatte]",
+          "note": {
+            "ru": "В конце, и это более раннее прошлое.",
+            "en": "At the end, and it is an earlier past."
+          }
+        },
+        {
+          "who": {
+            "ru": "чтобы",
+            "en": "in order to"
+          },
+          "base": "um … zu",
+          "form": "um Geld [zu sparen]",
+          "note": {
+            "ru": "В конце, zu прямо перед ним.",
+            "en": "At the end, with zu right before it."
+          }
+        },
+        {
+          "who": {
+            "ru": "ли",
+            "en": "whether"
+          },
+          "base": "ob",
+          "form": "ob er [kommt]",
+          "note": {
+            "ru": "В конце.",
+            "en": "At the end."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Trotzdem и obwohl говорят об одном, но стоят с разных сторон: obwohl перед помехой, trotzdem после неё.",
+        "en": "Trotzdem and obwohl tell the same story from two sides: obwohl comes before the obstacle and trotzdem after it."
+      },
+      "example": {
+        "text": "Es regnet. [Trotzdem] gehen wir.",
+        "translation": {
+          "ru": "Идёт дождь. Мы всё равно идём.",
+          "en": "It is raining. We are going anyway."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/syntax/relative-clauses",
+    "https://elon.io/grammar/german/verbs/konjunktiv-2/overview",
+    "https://elon.io/grammar/german/verbs/passive/werden-passive",
+    "https://elon.io/grammar/german/conjunctions/subordinating-overview"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

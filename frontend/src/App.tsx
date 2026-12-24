@@ -20,7 +20,7 @@ import { Home } from "./components/Home";
 import { LanguageChoice, useLanguages } from "./components/LanguageChoice";
 import { LanguageScreen } from "./components/LanguageScreen";
 import { KeysScreen } from "./components/KeysScreen";
-import { LevelScreen } from "./components/LevelScreen";
+import { LevelPrompt, LevelScreen } from "./components/LevelScreen";
 import { LevelTest } from "./components/LevelTest";
 import { Notice } from "./components/Notice";
 import { Practice } from "./components/Practice";
@@ -98,12 +98,16 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted, onLea
       return <LevelScreen key={screen.level.code} level={screen.level} home={home} />;
     case "levelTest":
       return <LevelTest key={screen.level.code} level={screen.level} home={home} />;
+    case "levelPrompt":
+      return (
+        <LevelPrompt key={screen.prompt} level={screen.level} home={home} promptId={screen.prompt} />
+      );
     case "exam":
       return <ExamScreen exam={screen.exam} home={home} me={me} onGoal={onGoal} />;
     case "examPart":
       return <ExamPractice exam={screen.exam} part={screen.part} taskId={screen.task} />;
     case "examTest":
-      return <ExamTest exam={screen.exam} />;
+      return <ExamTest key={screen.test} exam={screen.exam} test={screen.test} />;
     case "topic":
       return <TopicScreen topic={screen.topic} />;
     case "today":

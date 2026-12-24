@@ -241,16 +241,22 @@ export function ExamScreen({ exam, home, me, onGoal }: Props) {
         </div>
       </section>
 
-      {exam.has_test && (
+      {exam.tests.length > 0 && (
         <section className="exam-split">
           <div>
             <h2>{t("test")}</h2>
             <p>{t("testAbout")}</p>
           </div>
           <div className="exam-player">
-            <Link className="primary" href={testPath(exam)}>
-              {t("testOpen")}
-            </Link>
+            {exam.tests.map((test, index) => (
+              <Link
+                key={test}
+                className={index ? "secondary" : "primary"}
+                href={testPath(exam, test)}
+              >
+                {exam.tests.length > 1 ? t("testVariant", { count: index + 1 }) : t("testOpen")}
+              </Link>
+            ))}
           </div>
         </section>
       )}

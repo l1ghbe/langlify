@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { api, type Exam, type ExamTask, type ExamTest as Test, type TestPart } from "../api/client";
 import { formatDates } from "../dates";
 import { useI18n } from "../i18n";
+import { testPath } from "../map";
 import { codePath, Link } from "../router";
 import { BackLink } from "./BackLink";
 import { ExamQuestions } from "./ExamQuestions";
@@ -44,11 +45,12 @@ function useCountdown(seconds: number) {
 
 interface RunningProps {
   exam: Exam;
+  test: string;
   part: TestPart;
   onChange: (test: Test) => void;
 }
 
-function RunningPart({ exam, part, onChange }: RunningProps) {
+function RunningPart({ exam, test: testId, part, onChange }: RunningProps) {
   const { t } = useI18n();
   const [answers, setAnswers] = useState(part.answers);
   const [plays, setPlays] = useState<Record<string, number>>({});
@@ -59,9 +61,9 @@ function RunningPart({ exam, part, onChange }: RunningProps) {
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const save = useMutation({
     // One after another: older answers must not arrive last.
-    scope: { id: `test-${exam.code}` },
+    scope: { id: `test-${exam.code}-${testId}` },
     mutationFn: (isFinished: boolean) =>
-      api.saveTestAnswers(exam.code, part.code, {
+      api.saveTestAnswers(exam.code, testId, part.code, {
         answers: latest.current,
         is_finished: isFinished,
       }),
@@ -71,7 +73,7 @@ function RunningPart({ exam, part, onChange }: RunningProps) {
       onChange(test);
     },
     // The server may have closed this part already, for example while the device was asleep.
-    onError: () => queryClient.invalidateQueries({ queryKey: ["exam-test", exam.code] }),
+    onError: () => queryClient.invalidateQueries({ queryKey: ["exam-test", exam.code, testId] }),
   });
 
   const answer = (key: string, value: string) => {
@@ -101,6 +103,7 @@ function RunningPart({ exam, part, onChange }: RunningProps) {
           void api
             .saveTestAnswers(
               exam.code,
+              testId,
               part.code,
               { answers: latest.current, is_finished: false },
               true,
@@ -218,13 +221,13 @@ function Review({ part, passPercent }: { part: TestPart; passPercent: number }) 
 }
 
 /** A mock exam: parts in their order, each with its own time, and one result at the end. */
-export function ExamTest({ exam }: { exam: Exam }) {
+export function ExamTest({ exam, test: testId }: { exam: Exam; test: string }) {
   const { t, language } = useI18n();
   const queryClient = useQueryClient();
-  const queryKey = ["exam-test", exam.code, language];
+  const queryKey = ["exam-test", exam.code, testId, language];
   const query = useQuery({
     queryKey,
-    queryFn: () => api.examTest(exam.code),
+    queryFn: () => api.examTest(exam.code, testId),
     placeholderData: keepPreviousData,
     // The time goes on while the screen is closed.
     gcTime: 0,
@@ -234,10 +237,10 @@ export function ExamTest({ exam }: { exam: Exam }) {
     window.scrollTo(0, 0);
   };
   const start = useMutation({
-    mutationFn: (part: string) => api.startTestPart(exam.code, part),
+    mutationFn: (part: string) => api.startTestPart(exam.code, testId, part),
     onSuccess: show,
   });
-  const drop = useMutation({ mutationFn: () => api.dropTest(exam.code), onSuccess: show });
+  const drop = useMutation({ mutationFn: () => api.dropTest(exam.code, testId), onSuccess: show });
   if (query.isError && !query.data)
     return <Notice text={t("loadFailed")} action={t("retry")} onAction={() => query.refetch()} />;
   if (!query.data) return <HomeSkeleton />;
@@ -248,6 +251,7 @@ export function ExamTest({ exam }: { exam: Exam }) {
   const first = test.parts[0];
   const total = test.parts.reduce((sum, part) => sum + part.minutes, 0);
   const self = exam.practice.filter((code) => !test.parts.some((part) => part.code === code));
+  const other = exam.tests.find((id) => id !== testId);
   const failed = start.isError || drop.isError;
 
   return (
@@ -256,12 +260,13 @@ export function ExamTest({ exam }: { exam: Exam }) {
       <Title
         id="screen-title"
         className="screen-title"
-        text={running ? running.title : t(test.is_finished ? "testResult" : "test")}
+        text={running ? running.title : `${t(test.is_finished ? "testResult" : "test")}${exam.tests.length > 1 ? ` ${exam.tests.indexOf(testId) + 1}` : ""}`}
       />
       {running ? (
         <RunningPart
           key={running.code}
           exam={exam}
+          test={testId}
           part={running}
           onChange={(changed) => show(changed)}
         />
@@ -312,12 +317,17 @@ export function ExamTest({ exam }: { exam: Exam }) {
               >
                 {t("testAgain")}
               </button>
+              {other && (
+                <Link className="secondary" href={testPath(exam, other)}>
+                  {t("testVariant", { count: exam.tests.indexOf(other) + 1 })}
+                </Link>
+              )}
             </div>
           </section>
         </>
       ) : (
         <>
-          <p className="screen-about">{t("testIntro", { count: total })}</p>
+          <p className="screen-about">{t(test.is_full ? "testIntroFull" : "testIntro", { count: total })}</p>
           <ol className="test-parts">
             {test.parts.map((part) => (
               <li key={part.code} data-state={part.state} data-next={part === next}>

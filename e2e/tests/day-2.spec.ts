@@ -10,7 +10,7 @@ test("the mistake comes back, in any language", async ({ page }) => {
   await page.getByLabel("Почта").fill(ANNA.email);
   await page.getByLabel("Пароль", { exact: true }).fill(ANNA.password);
   await page.getByRole("button", { name: "Войти" }).click();
-  await expect(page.getByRole("heading", { name: "Повторить 1 ошибку" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Повторить 1 фразу" })).toBeVisible();
 
   await page.getByRole("button", { name: `Аккаунт: ${ANNA.name}` }).click();
   await page.getByRole("link", { name: "Настройки" }).click();
@@ -21,11 +21,11 @@ test("the mistake comes back, in any language", async ({ page }) => {
   await page.getByRole("option", { name: "Русский" }).click();
   await page.getByRole("link", { name: "Langlify" }).click();
 
-  await page.getByRole("link", { name: "Повторить ошибки" }).click();
+  await page.getByRole("link", { name: "Начать повторение" }).click();
   await page.getByRole("button", { name: "ę", exact: true }).click();
   await expect(page.getByText("Вернётся через 7 дней")).toBeVisible();
   await page.getByRole("button", { name: "Закончить" }).click();
-  await expect(page.getByText("Ошибки повторены", { exact: true })).toBeVisible();
+  await expect(page.getByText("Повторение закончено", { exact: true })).toBeVisible();
 
   await page.getByRole("link", { name: "На главный экран" }).click();
   await expect(page.getByText("Осталось 13 фраз")).toBeVisible();

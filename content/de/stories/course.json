@@ -1,0 +1,236 @@
+{
+  "story": "de.story.course",
+  "level": "A2",
+  "position": 7,
+  "title": {
+    "ru": "Кто здесь учитель?",
+    "en": "Who is the teacher here?"
+  },
+  "about": {
+    "ru": "Ты приходишь на кулинарный курс, и все почему-то ждут, что скажешь ты.",
+    "en": "You come to a cooking class, and for some reason everybody is waiting for you to speak."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Du hast einen Kochkurs gebucht, weil du immer nur Nudeln kochst.",
+      "translation": {
+        "ru": "Ты записываешься на кулинарный курс, потому что всегда готовишь только макароны.",
+        "en": "You have booked a cooking class, because you only ever cook pasta."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "In der Küche stehen zehn Leute. Sie sehen dich an und werden still.",
+      "translation": {
+        "ru": "На кухне стоят десять человек. Они смотрят на тебя и замолкают.",
+        "en": "There are ten people in the kitchen. They look at you and go quiet."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Olga",
+      "text": "Guten Abend! Wir freuen uns schon auf den Kurs. Womit fangen wir an?",
+      "translation": {
+        "ru": "Добрый вечер! Мы так ждём занятия. С чего начнём?",
+        "en": "Good evening! We are looking forward to the class. What do we start with?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «я думаю, что это ошибка»",
+        "en": "Say: “I think that this is a mistake”"
+      },
+      "before": "Ich glaube, dass das ein Fehler ",
+      "after": ".",
+      "options": [
+        "sein",
+        "bist",
+        "ist"
+      ],
+      "accepted": [
+        "ist"
+      ],
+      "translation": {
+        "ru": "Я думаю, что это ошибка.",
+        "en": "I think that this is a mistake."
+      },
+      "why": {
+        "ru": "После dass глагол уходит в конец: dass das ein Fehler ist.",
+        "en": "After dass the verb goes to the end: dass das ein Fehler ist."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Olga",
+      "text": "Ein Fehler? Gut! Aus Fehlern lernt man. Schreibt das auf!",
+      "translation": {
+        "ru": "Ошибка? Отлично! На ошибках учатся. Запишите!",
+        "en": "A mistake? Good! You learn from mistakes. Write that down!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Alle schreiben. Auf dem Tisch liegen Kartoffeln, Zwiebeln und ein Fisch.",
+      "translation": {
+        "ru": "Все пишут. На столе лежат картошка, лук и рыба.",
+        "en": "Everybody writes. There are potatoes, onions and a fish on the table."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси всех сначала помыть руки",
+        "en": "Ask everybody to wash their hands first"
+      },
+      "before": "Zuerst waschen wir ",
+      "after": " die Hände.",
+      "options": [
+        "uns",
+        "sich",
+        "euch"
+      ],
+      "accepted": [
+        "uns"
+      ],
+      "translation": {
+        "ru": "Сначала помоем руки.",
+        "en": "First we wash our hands."
+      },
+      "why": {
+        "ru": "Wir и uns ходят парой: wir waschen uns die Hände.",
+        "en": "Wir and uns go together: wir waschen uns die Hände."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Otto",
+      "text": "Sehr gut! Und was machen wir mit dem Fisch?",
+      "translation": {
+        "ru": "Очень хорошо! А что делать с рыбой?",
+        "en": "Very good! And what do we do with the fish?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «положите его в холодильник»",
+        "en": "Say: “put it in the fridge”"
+      },
+      "before": "Legen Sie ihn in ",
+      "after": " Kühlschrank.",
+      "options": [
+        "dem",
+        "den",
+        "der"
+      ],
+      "accepted": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Положите её в холодильник.",
+        "en": "Put it in the fridge."
+      },
+      "why": {
+        "ru": "Куда? Akkusativ: in den Kühlschrank. Где он лежит? Im Kühlschrank.",
+        "en": "Where to? The accusative: in den Kühlschrank. Where is it? Im Kühlschrank."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Предложи: «сегодня готовим макароны»",
+        "en": "Suggest: “today we are cooking pasta”"
+      },
+      "before": "Heute ",
+      "after": " wir Nudeln.",
+      "options": [],
+      "accepted": [
+        "kochen"
+      ],
+      "translation": {
+        "ru": "Сегодня мы готовим макароны.",
+        "en": "Today we are cooking pasta."
+      },
+      "why": {
+        "ru": "Heute стоит первым, глагол сразу за ним: heute kochen wir.",
+        "en": "Heute comes first and the verb right after it: heute kochen wir."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Olga",
+      "text": "Nudeln! Endlich etwas Einfaches!",
+      "translation": {
+        "ru": "Макароны! Наконец что-то простое!",
+        "en": "Pasta! Something simple at last!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Eine Stunde später riecht es in der Küche wunderbar. Da geht die Tür auf.",
+      "translation": {
+        "ru": "Через час на кухне чудесно пахнет. Тут открывается дверь.",
+        "en": "An hour later the kitchen smells wonderful. Then the door opens."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lehrer",
+      "text": "Entschuldigung! Mein Zug hatte Verspätung. Oh, wer hat denn das gekocht?",
+      "translation": {
+        "ru": "Извините! Мой поезд опоздал. Ой, а кто это приготовил?",
+        "en": "Sorry! My train was late. Oh, who cooked this?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «мы все вместе»",
+        "en": "Say: “all of us together”"
+      },
+      "before": "Wir haben alle zusammen ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "gekocht"
+      ],
+      "translation": {
+        "ru": "Мы все вместе готовили.",
+        "en": "We all cooked together."
+      },
+      "why": {
+        "ru": "Kochen, gekocht: ge- впереди, -t в конце.",
+        "en": "Kochen, gekocht: ge- at the front and -t at the end."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Er probiert eine Nudel. Dann probiert er noch eine.",
+      "translation": {
+        "ru": "Он пробует макаронину. Потом ещё одну.",
+        "en": "He tries a piece of pasta. Then he tries another one."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lehrer",
+      "text": "Haben Sie nächsten Dienstag Zeit? Ich suche jemanden für den Anfängerkurs.",
+      "translation": {
+        "ru": "У вас есть время в следующий вторник? Я ищу человека для курса начинающих.",
+        "en": "Are you free next Tuesday? I am looking for somebody for the beginners' class."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

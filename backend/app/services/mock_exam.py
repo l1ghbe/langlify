@@ -76,11 +76,12 @@ def _of(page: ExamPage, test: ExamTest, saved: TestSession | None, now: datetime
     )
 
 
-def _read_test(session: Session, user: User, code: str) -> tuple[ExamPage, ExamTest]:
+def _read_test(session: Session, user: User, code: str, test_id: str) -> tuple[ExamPage, ExamTest]:
     _, page = read_exam(session, user, code)
-    if page.test is None:
-        raise NotFoundError(code)
-    return page, page.test
+    test = next((item for item in page.tests if item.id == test_id), None)
+    if test is None:
+        raise NotFoundError(test_id)
+    return page, test
 
 
 def _tries(session: Session, user: User, test: ExamTest) -> list[TestSession]:
@@ -99,10 +100,10 @@ def _tries(session: Session, user: User, test: ExamTest) -> list[TestSession]:
 
 
 def read_test(
-    session: Session, user: User, code: str, now: datetime
+    session: Session, user: User, code: str, test_id: str, now: datetime
 ) -> tuple[TestProgress, list[TestProgress]]:
     """The latest try, and the finished ones before it."""
-    page, test = _read_test(session, user, code)
+    page, test = _read_test(session, user, code, test_id)
     latest, *earlier = [_of(page, test, item, now) for item in _tries(session, user, test)] or [
         _of(page, test, None, now)
     ]
@@ -114,9 +115,11 @@ def _lock(session: Session, user: User) -> None:
     session.execute(select(User.id).where(User.id == user.id).with_for_update())
 
 
-def start_part(session: Session, user: User, code: str, part: str, now: datetime) -> None:
+def start_part(
+    session: Session, user: User, code: str, test_id: str, part: str, now: datetime
+) -> None:
     _lock(session, user)
-    page, test = _read_test(session, user, code)
+    page, test = _read_test(session, user, code, test_id)
     if part not in [item.part for item in test.parts]:
         raise NotFoundError(part)
     latest = next(iter(_tries(session, user, test)), None)
@@ -140,13 +143,14 @@ def save_answers(
     session: Session,
     user: User,
     code: str,
+    test_id: str,
     part: str,
     answers: dict[str, str],
     is_finished: bool,
     now: datetime,
 ) -> None:
     _lock(session, user)
-    page, test = _read_test(session, user, code)
+    page, test = _read_test(session, user, code, test_id)
     latest = next(iter(_tries(session, user, test)), None)
     progress = next(
         (item for item in _of(page, test, latest, now).parts if item.part.part == part), None
@@ -160,10 +164,10 @@ def save_answers(
     latest.parts = {**latest.parts, part: saved}
 
 
-def drop_test(session: Session, user: User, code: str, now: datetime) -> None:
+def drop_test(session: Session, user: User, code: str, test_id: str, now: datetime) -> None:
     """Forgets a try that was not finished. Finished ones stay."""
     _lock(session, user)
-    page, test = _read_test(session, user, code)
+    page, test = _read_test(session, user, code, test_id)
     latest = next(iter(_tries(session, user, test)), None)
     if latest is not None and not _of(page, test, latest, now).is_finished:
         session.delete(latest)
