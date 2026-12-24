@@ -47,6 +47,8 @@ jobs:
           enable-cache: true
           cache-dependency-glob: uv.lock
       - run: uv sync --frozen
+      - name: Download the recorded speech
+        run: uv run python ../tools/audio.py fetch
       - run: uv run ruff format --check .
       - run: uv run ruff check .
       - run: uv run mypy

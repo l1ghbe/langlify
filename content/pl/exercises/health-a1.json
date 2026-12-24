@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Mam wizytę o ósmej.",
+        "Biorę tabletki.",
+        "Boli mnie gardło."
+      ],
+      "accepted": [
+        "Boli mnie gardło."
+      ],
+      "say": "Co pana boli?",
+      "translation": {
+        "ru": "Что у вас болит?",
+        "en": "What hurts?"
+      },
+      "reason": {
+        "ru": "«У меня болит горло.» Boli спрашивает о месте боли.",
+        "en": "“I have a sore throat.” Boli asks where the pain is."
+      },
+      "mistakes": {
+        "Mam wizytę o ósmej.": {
+          "ru": "Это «У меня приём в восемь.» Boli спрашивает о месте боли.",
+          "en": "This says “I have an appointment at eight.” Boli asks where the pain is."
+        },
+        "Biorę tabletki.": {
+          "ru": "Это «Я принимаю таблетки.» Boli спрашивает о месте боли.",
+          "en": "This says “I am taking tablets.” Boli asks where the pain is."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Umyj ręce i nogi.",
+        "Masz ładne oczy.",
+        "Weź tabletkę i odpocznij."
+      ],
+      "accepted": [
+        "Weź tabletkę i odpocznij."
+      ],
+      "say": "Boli mnie głowa.",
+      "translation": {
+        "ru": "У меня болит голова.",
+        "en": "I have a headache."
+      },
+      "reason": {
+        "ru": "«Прими таблетку и отдохни.» Человеку плохо, ему дают совет.",
+        "en": "“Take a tablet and rest.” Somebody feels ill, so you give advice."
+      },
+      "mistakes": {
+        "Umyj ręce i nogi.": {
+          "ru": "Это «Помой руки и ноги.» Человеку плохо, ему дают совет.",
+          "en": "This says “Wash your hands and feet.” Somebody feels ill, so you give advice."
+        },
+        "Masz ładne oczy.": {
+          "ru": "Это «У тебя красивые глаза.» Человеку плохо, ему дают совет.",
+          "en": "This says “You have beautiful eyes.” Somebody feels ill, so you give advice."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-013",
+      "kind": "listen",
+      "accepted": [
+        "Boli mnie lewa noga."
+      ],
+      "extra": [
+        "głowa",
+        "brzuch"
+      ],
+      "translation": {
+        "ru": "У меня болит левая нога.",
+        "en": "My left leg hurts."
+      },
+      "reason": {
+        "ru": "noga: нога.",
+        "en": "noga: leg, foot."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hla-014",
+      "kind": "listen",
+      "accepted": [
+        "Mam zimny nos."
+      ],
+      "extra": [
+        "głowa",
+        "jest"
+      ],
+      "translation": {
+        "ru": "У меня холодный нос.",
+        "en": "My nose is cold."
+      },
+      "reason": {
+        "ru": "nos: нос.",
+        "en": "nos: nose."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

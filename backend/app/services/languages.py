@@ -14,12 +14,18 @@ def list_languages(session: Session) -> list[LearnedLanguage]:
     return list(session.scalars(select(LearnedLanguage).order_by(LearnedLanguage.position)))
 
 
+def read_language(session: Session, code: str) -> LearnedLanguage:
+    language = session.get(LearnedLanguage, code)
+    if language is None:
+        raise UnknownLanguageError(code)
+    return language
+
+
 def learn_language(session: Session, user: User, code: str) -> None:
     """The level and the goal belong to a language, so they change together with it."""
     if code == user.target_language:
         return
-    if session.get(LearnedLanguage, code) is None:
-        raise UnknownLanguageError(code)
+    read_language(session, code)
     if user.target_language is not None:
         session.merge(
             PausedLanguage(

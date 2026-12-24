@@ -162,7 +162,7 @@ the official sample tests and can differ a little between sessions.
 
 | Part | Time | Points | In the MVP |
 | --- | --- | --- | --- |
-| Listening | 25 min | 30 | Original texts read aloud by the voice of the device, with questions, checked by code |
+| Listening | 25 min | 30 | Original texts read aloud by a recorded voice, with questions, checked by code |
 | Reading | 45 min | 30 | Texts with questions, checked by code |
 | Grammar | 45 min | 30 | Topic practice and the mock test, checked by code |
 | Writing | 75 min | 30 | Prompt, timer, word count, checklist and a sample answer; the user assesses it |
@@ -185,12 +185,23 @@ The exam tab has, in this order:
 The app never shows a predicted exam result. It reports only what it measured: listening, reading
 and grammar.
 
-**Listening without recordings.** The MVP uses speech built into the browser and only a Polish voice
-installed on the device, so nothing is sent anywhere and nothing costs money. If there is no such voice,
-the app says so and explains how to install one. A synthetic voice is slower and cleaner than a
-real exam, and the page says that too, next to the link to official recordings. Audio files made with a
-free voice were considered: the licence of the Polish voices of Piper is unclear for a public
-product. Recordings by real people come after the MVP.
+**Recorded speech.** Every text with a button to listen has a file in `content/<language>/audio/`. The files are
+made once, on a laptop, with the free program Piper (`tools/record_speech.py`), so listening sends nothing
+to other services, costs nothing and sounds the same on every device. Each language has a woman's and a
+man's voice, and people in a dialogue get the one that fits. If a file is missing, the voice of the device
+reads the text; if there is none either, the text is open for reading.
+
+- The name of a file is a hash of its text. A phrase that was edited has no recording until it is made, and
+  a test fails, so an old recording can never be played with a new text.
+- The files are not in git: thousands of them for each language would stay in its history for ever. Each
+  language has one archive in GitHub Releases, and `content/audio.json` names it by its checksum. The build
+  downloads it, so the running app needs no network. When the app moves to a cloud, the same files can go to
+  its file storage, and only the place where they are read from changes.
+- Only voices with a free origin are used, and that includes the voice each was trained from. `gosia` and
+  `kerstin` start from Hi-Fi TTS (CC BY 4.0), `darkman` and `thorsten` (medium) from `rdh` (CC0). The voice
+  `thorsten` (high) and the low ones start from data for research or non-commercial use, so they are not.
+- A synthetic voice is slower and cleaner than a real exam, and the page says so next to the link to
+  official recordings. Recordings by real people come later.
 
 **The rules are about to change.** The amended law on the Polish language
 ([Dz.U. 2026 poz. 676](https://eli.gov.pl/eli/DU/2026/676/ogl)) applies from 1 January 2027, and the
@@ -201,7 +212,7 @@ table above and the levels are compared with it, and the notice is removed.
 
 **Our own texts.** `content/<language>/exams/practice/` has one file for each part that can be
 practised: how to approach it, texts and questions. Official tasks are never copied. The text of a
-recording is shown after the answers are checked, or at once if the device has no voice.
+recording is shown after the answers are checked, or at once if nothing can read it.
 
 The user chooses the exam date from the official sessions, which are content too. Sessions in the past
 are not shown.
@@ -217,7 +228,7 @@ are not shown.
 | Word topics | 39 after the three of A0; the list for A1 is in "What a level means"; about 12 words in each part |
 | Rule pages | 1 per grammar topic |
 | Word lists | 1 per word topic |
-| Exercises | 10 choices per topic, and 4 whole sentences in every grammar topic |
+| Exercises | 10 choices per topic; then 4 whole sentences in a grammar topic, or 2 replies and 2 sentences to hear in a word topic |
 | First steps (A0) | 7: the alphabet, letters with marks, pairs of letters, greetings, reading, first sentences, signs |
 | Listening texts | 3 |
 | Reading texts | 3 |
@@ -227,8 +238,27 @@ are not shown.
 
 All content is original. Official exam texts are not copied into the repository.
 
+**From easy to hard inside a word topic.** Seven words are chosen, the last three are written from memory
+(the options stay one press away). Then the words are used: two short talks, "what do you say back?", and
+two sentences to hear and put together. The text of a sentence to hear is never sent before the answer.
+
+**The translation must not be the answer.** It is hidden behind a button where the phrase itself says
+enough: in replies, in sentences to hear, and in grammar topics from A2 where a whole word is chosen ("___
+jestem zmęczony": `bo` or `ale`). In a word topic it stays, because it is the question: only the meaning
+decides between "chleb" and "ser".
+
 The table counts the first part of each topic. More parts are added where the B1 list needs them, one
 pull request each.
+
+### A page about the language
+
+`content/<language>/about.json` is required for every language. It has a flag, one line for the list of
+languages, three numbers, familiar words, places, four dates, what the language is famous for, and sources.
+Every fact needs a source, and the page shows the day when we checked them. The texts are short and
+friendly: this is a reason to like the language, not an article.
+
+A flag is made of bands with a colour and a size, in rows or in columns. It is drawn next to the name of the
+language and never instead of it, because a flag means a country, and many countries share a language.
 
 ### Rule pages
 
@@ -339,13 +369,32 @@ The words are reused in grammar topics: `kawa` learned in drinks is the `kawę` 
 
 ### German, the first steps
 
-`content/de` has A0 (special letters, how to read, greetings) and the first of A1: the articles, the
-present tense, the accusative, family, food. Nouns are always shown with their article. The themes and
-words follow the word list of the Goethe-Institut for A1; the sentences are our own. The dative and the
-numbers are in the course as "soon". There is no exam, no stories and no level test yet.
+**What a beginner needs first.** Seven things block the first real talk in German, so A1 starts with them,
+and not with a full table of cases:
 
-Before publishing, every German word is looked up in the LibreOffice dictionary, and the gender of
-every noun in `german-nouns`, made from Wiktionary. No native speaker has read the texts yet.
+1. **The article is a part of the word.** `der Tisch`, never `Tisch`. Every word list shows it.
+2. **The verb is always second.** Without this rule even a simple "today I am..." is wrong.
+3. **Two verbs make brackets:** `Ich möchte einen Tee trinken`. The listener has to wait for the end.
+4. **Two kinds of "not":** `nicht` and `kein`.
+5. **Phrases that save a talk:** "once more, please", "slowly, please", "what does it mean?".
+6. **Numbers are said backwards:** `einundzwanzig` is "one and twenty", and `halb acht` is 7:30.
+7. **Only two changed cases at first:** `den` for what you see or buy, `dem` for with whom and where.
+
+**What the page shows.** The way through A1 is made of things to do, not of grammar: meet people, talk about
+the family, order and buy, make plans and get there. Each stage mixes words with the one rule that they need.
+Every word and phrase can be heard, and every word topic ends with short talks.
+
+`content/de` has A0 (special letters, how to read, greetings) and these A1 topics. Nouns are always shown
+with their article. The themes and words follow the word list of the Goethe-Institut for A1; the sentences
+are our own.
+
+**Next, in this order:** verbs that split (`aufstehen`), `mein` and `dein`, the past with `haben`
+(`ich habe gekauft`), the themes home, health, work and shopping, a page and a test of A0 and A1, three
+stories, one word in every case. The Perfekt comes before the A2 themes, because people tell about their day
+with it.
+
+Before publishing, LanguageTool checks the spelling and the grammar of all German texts, and the gender of every
+noun is compared with Wiktionary. LanguageTool misses some wrong endings, so it is not enough. No native speaker has read the texts yet.
 
 ### Checking the Polish without a native speaker
 

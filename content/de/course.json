@@ -8,8 +8,8 @@
   },
   "hello": "Hallo!",
   "about": {
-    "ru": "Начало: звуки, приветствия и первые темы A1. Остальное появится позже.",
-    "en": "The start: sounds, greetings and the first A1 topics. More comes later."
+    "ru": "От первых букв до простых разговоров на A1. Остальное появится позже.",
+    "en": "From the first letters to simple A1 talks. More comes later."
   },
   "letters": "äöüß",
   "levels": [
@@ -56,8 +56,8 @@
         "en": "The basics"
       },
       "about": {
-        "ru": "Скажешь, кто ты, расскажешь о семье и закажешь еду.",
-        "en": "Say who you are, talk about your family and order food."
+        "ru": "Расскажешь о себе и семье, закажешь еду, договоришься о времени и найдёшь дорогу.",
+        "en": "Talk about yourself and your family, order food, agree on a time and find your way."
       },
       "start": {
         "ru": "Знаю несколько слов",
@@ -66,32 +66,47 @@
       "stages": [
         {
           "title": {
-            "ru": "Я и моя семья",
-            "en": "My family and I"
+            "ru": "Познакомиться",
+            "en": "Meet people"
           },
           "parts": [
+            "de.words.about",
             "de.verb.present",
-            "de.words.family",
-            "de.article.definite"
+            "de.words.ask",
+            "de.sentence.order"
           ]
         },
         {
           "title": {
-            "ru": "В магазине и кафе",
-            "en": "In a shop and a café"
+            "ru": "Рассказать о семье",
+            "en": "Talk about your family"
+          },
+          "parts": [
+            "de.words.family",
+            "de.article.definite",
+            "de.sentence.negation"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Заказать и купить",
+            "en": "Order and buy"
           },
           "parts": [
             "de.words.food",
-            "de.case.accusative"
+            "de.verb.modal",
+            "de.case.accusative",
+            "de.words.numbers"
           ]
         },
         {
           "title": {
-            "ru": "Числа и место",
-            "en": "Numbers and places"
+            "ru": "Договориться и дойти",
+            "en": "Make plans and get there"
           },
           "parts": [
-            "de.words.numbers",
+            "de.words.time",
+            "de.words.town",
             "de.case.dative"
           ]
         }
@@ -261,6 +276,82 @@
               "level": "A1"
             }
           ]
+        },
+        {
+          "code": "de.verb.modal",
+          "name": "können, müssen, möchten",
+          "title": {
+            "ru": "Могу, должен, хочу",
+            "en": "Can, must, would like"
+          },
+          "example": {
+            "text": "Ich [möchte] einen Tee.",
+            "translation": {
+              "ru": "Я бы хотел чай.",
+              "en": "I would like a tea."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.modal",
+              "level": "A1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "de.sentence",
+      "title": {
+        "ru": "Фразы",
+        "en": "Sentences"
+      },
+      "about": {
+        "ru": "Где стоит глагол и как сказать «нет».",
+        "en": "Where the verb stands and how to say no."
+      },
+      "topics": [
+        {
+          "code": "de.sentence.order",
+          "name": "Wortstellung",
+          "title": {
+            "ru": "Кто на каком месте?",
+            "en": "Which word comes second?"
+          },
+          "example": {
+            "text": "Heute [trinke] ich Tee.",
+            "translation": {
+              "ru": "Сегодня я пью чай.",
+              "en": "Today I am drinking tea."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.order",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.sentence.negation",
+          "name": "nicht, kein",
+          "title": {
+            "ru": "Как сказать «нет»?",
+            "en": "How do I say no?"
+          },
+          "example": {
+            "text": "Ich habe [kein] Auto.",
+            "translation": {
+              "ru": "У меня нет машины.",
+              "en": "I do not have a car."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.negation",
+              "level": "A1"
+            }
+          ]
         }
       ]
     },
@@ -355,6 +446,90 @@
           "parts": [
             {
               "code": "de.words.numbers",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.about",
+          "name": "über mich",
+          "title": {
+            "ru": "О себе",
+            "en": "About me"
+          },
+          "example": {
+            "text": "Ich [heiße] Anna.",
+            "translation": {
+              "ru": "Меня зовут Анна.",
+              "en": "My name is Anna."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.about",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.ask",
+          "name": "Fragen und Bitten",
+          "title": {
+            "ru": "Вопросы и «ещё раз, пожалуйста»",
+            "en": "Questions and “once more, please”"
+          },
+          "example": {
+            "text": "Bitte [noch einmal].",
+            "translation": {
+              "ru": "Ещё раз, пожалуйста.",
+              "en": "Once more, please."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.ask",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.time",
+          "name": "Tag und Uhrzeit",
+          "title": {
+            "ru": "Время и дни",
+            "en": "Time and days"
+          },
+          "example": {
+            "text": "Es ist [halb] acht.",
+            "translation": {
+              "ru": "Половина восьмого.",
+              "en": "It is half past seven."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.time",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.town",
+          "name": "in der Stadt",
+          "title": {
+            "ru": "В городе",
+            "en": "In town"
+          },
+          "example": {
+            "text": "Die Bank ist [links].",
+            "translation": {
+              "ru": "Банк слева.",
+              "en": "The bank is on the left."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.town",
               "level": "A1"
             }
           ]

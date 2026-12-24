@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Od poniedziałku do piątku.",
+        "Umowa jest w biurze.",
+        "Trzy lata pracy w sklepie."
+      ],
+      "accepted": [
+        "Trzy lata pracy w sklepie."
+      ],
+      "say": "Jakie ma pani doświadczenie?",
+      "translation": {
+        "ru": "Какой у вас опыт?",
+        "en": "What experience do you have?"
+      },
+      "reason": {
+        "ru": "«Три года работы в магазине.» Doświadczenie это опыт: где и сколько.",
+        "en": "“Three years of work in a shop.” Doświadczenie is experience: where and how long."
+      },
+      "mistakes": {
+        "Od poniedziałku do piątku.": {
+          "ru": "Это «С понедельника по пятницу.» Doświadczenie это опыт: где и сколько.",
+          "en": "This says “From Monday to Friday.” Doświadczenie is experience: where and how long."
+        },
+        "Umowa jest w biurze.": {
+          "ru": "Это «Договор в офисе.» Doświadczenie это опыт: где и сколько.",
+          "en": "This says “The contract is at the office.” Doświadczenie is experience: where and how long."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Osiem godzin dziennie.",
+        "Jako kucharz.",
+        "Od przyszłego miesiąca."
+      ],
+      "accepted": [
+        "Od przyszłego miesiąca."
+      ],
+      "say": "Kiedy może pan zacząć?",
+      "translation": {
+        "ru": "Когда вы можете начать?",
+        "en": "When can you start?"
+      },
+      "reason": {
+        "ru": "«Со следующего месяца.» Спрашивают о дате начала, а не о длине дня.",
+        "en": "“From next month.” They ask for the starting date, not the length of the day."
+      },
+      "mistakes": {
+        "Osiem godzin dziennie.": {
+          "ru": "Это «Восемь часов в день.» Спрашивают о дате начала, а не о длине дня.",
+          "en": "This says “Eight hours a day.” They ask for the starting date, not the length of the day."
+        },
+        "Jako kucharz.": {
+          "ru": "Это «Поваром.» Спрашивают о дате начала, а не о длине дня.",
+          "en": "This says “As a cook.” They ask for the starting date, not the length of the day."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-013",
+      "kind": "listen",
+      "accepted": [
+        "Mój szef jest na urlopie."
+      ],
+      "extra": [
+        "pod",
+        "nowego"
+      ],
+      "translation": {
+        "ru": "Мой начальник в отпуске.",
+        "en": "My boss is on holiday."
+      },
+      "reason": {
+        "ru": "szef: начальник.",
+        "en": "szef: boss."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-wrk-014",
+      "kind": "listen",
+      "accepted": [
+        "W sierpniu mam urlop."
+      ],
+      "extra": [
+        "wysłać",
+        "życiorys"
+      ],
+      "translation": {
+        "ru": "В августе у меня отпуск.",
+        "en": "I have time off in August."
+      },
+      "reason": {
+        "ru": "urlop: отпуск.",
+        "en": "urlop: time off."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

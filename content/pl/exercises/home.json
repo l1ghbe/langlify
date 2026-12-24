@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Tak, jest winda.",
+        "Nie, na trzecim piętrze.",
+        "Tak, są wszystkie meble."
+      ],
+      "accepted": [
+        "Tak, są wszystkie meble."
+      ],
+      "say": "Czy mieszkanie jest umeblowane?",
+      "translation": {
+        "ru": "Квартира с мебелью?",
+        "en": "Is the flat furnished?"
+      },
+      "reason": {
+        "ru": "«Да, вся мебель есть.» В umeblowane слышно meble, мебель.",
+        "en": "“Yes, all the furniture is there.” You can hear meble, furniture, in umeblowane."
+      },
+      "mistakes": {
+        "Tak, jest winda.": {
+          "ru": "Это «Да, есть лифт.» В umeblowane слышно meble, мебель.",
+          "en": "This says “Yes, there is a lift.” You can hear meble, furniture, in umeblowane."
+        },
+        "Nie, na trzecim piętrze.": {
+          "ru": "Это «Нет, на третьем этаже.» В umeblowane слышно meble, мебель.",
+          "en": "This says “No, on the third floor.” You can hear meble, furniture, in umeblowane."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Dwa pokoje z kuchnią.",
+        "Od pierwszego maja.",
+        "Dwa tysiące miesięcznie."
+      ],
+      "accepted": [
+        "Dwa tysiące miesięcznie."
+      ],
+      "say": "Ile wynosi czynsz?",
+      "translation": {
+        "ru": "Сколько платить за квартиру?",
+        "en": "How much is the rent?"
+      },
+      "reason": {
+        "ru": "«Две тысячи в месяц.» Czynsz это плата за жильё, нужна сумма.",
+        "en": "“Two thousand a month.” Czynsz is rent, so they want a sum."
+      },
+      "mistakes": {
+        "Dwa pokoje z kuchnią.": {
+          "ru": "Это «Две комнаты с кухней.» Czynsz это плата за жильё, нужна сумма.",
+          "en": "This says “Two rooms and a kitchen.” Czynsz is rent, so they want a sum."
+        },
+        "Od pierwszego maja.": {
+          "ru": "Это «С первого мая.» Czynsz это плата за жильё, нужна сумма.",
+          "en": "This says “From the first of May.” Czynsz is rent, so they want a sum."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-013",
+      "kind": "listen",
+      "accepted": [
+        "Mój sąsiad jest bardzo miły."
+      ],
+      "extra": [
+        "drugim",
+        "bloku"
+      ],
+      "translation": {
+        "ru": "Мой сосед очень приятный.",
+        "en": "My neighbour is very nice."
+      },
+      "reason": {
+        "ru": "sąsiad: сосед.",
+        "en": "sąsiad: neighbour."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-hom-014",
+      "kind": "listen",
+      "accepted": [
+        "W bloku jest remont."
+      ],
+      "extra": [
+        "mój",
+        "mieszkanie"
+      ],
+      "translation": {
+        "ru": "В доме ремонт.",
+        "en": "The building is being renovated."
+      },
+      "reason": {
+        "ru": "remont: ремонт.",
+        "en": "remont: renovation."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

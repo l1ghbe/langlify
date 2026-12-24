@@ -383,6 +383,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "de-sta-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Guten Abend!",
+        "Ich heiße Tom.",
+        "Bitte!"
+      ],
+      "accepted": [
+        "Bitte!"
+      ],
+      "say": "Danke!",
+      "translation": {
+        "ru": "Спасибо!",
+        "en": "Thank you!"
+      },
+      "reason": {
+        "ru": "«Пожалуйста!» На danke отвечают bitte.",
+        "en": "“You are welcome!” The answer to danke is bitte."
+      },
+      "mistakes": {
+        "Guten Abend!": {
+          "ru": "Это «Добрый вечер!» На danke отвечают bitte.",
+          "en": "This says “Good evening!” The answer to danke is bitte."
+        },
+        "Ich heiße Tom.": {
+          "ru": "Это «Меня зовут Том.» На danke отвечают bitte.",
+          "en": "This says “My name is Tom.” The answer to danke is bitte."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sta-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Auf Wiedersehen.",
+        "Ich heiße Lena.",
+        "Ja, bitte."
+      ],
+      "accepted": [
+        "Ich heiße Lena."
+      ],
+      "say": "Wie heißt du?",
+      "translation": {
+        "ru": "Как тебя зовут?",
+        "en": "What is your name?"
+      },
+      "reason": {
+        "ru": "«Меня зовут Лена.» В вопросе heißt, в ответе heiße: это одно слово.",
+        "en": "“My name is Lena.” Heißt in the question and heiße in the answer are the same verb."
+      },
+      "mistakes": {
+        "Auf Wiedersehen.": {
+          "ru": "Это «До свидания.» В вопросе heißt, в ответе heiße: это одно слово.",
+          "en": "This says “Goodbye.” Heißt in the question and heiße in the answer are the same verb."
+        },
+        "Ja, bitte.": {
+          "ru": "Это «Да, пожалуйста.» В вопросе heißt, в ответе heiße: это одно слово.",
+          "en": "This says “Yes, please.” Heißt in the question and heiße in the answer are the same verb."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sta-013",
+      "kind": "listen",
+      "accepted": [
+        "Guten Tag, ich habe einen Termin."
+      ],
+      "extra": [
+        "morgen",
+        "gern"
+      ],
+      "translation": {
+        "ru": "Добрый день, у меня запись.",
+        "en": "Hello, I have an appointment."
+      },
+      "reason": {
+        "ru": "guten Tag: добрый день.",
+        "en": "guten Tag: good day, hello."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sta-014",
+      "kind": "listen",
+      "accepted": [
+        "Guten Morgen, Frau Weber!"
+      ],
+      "extra": [
+        "gern",
+        "zwei"
+      ],
+      "translation": {
+        "ru": "Доброе утро, фрау Вебер!",
+        "en": "Good morning, Mrs Weber!"
+      },
+      "reason": {
+        "ru": "guten Morgen: доброе утро.",
+        "en": "guten Morgen: good morning."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

@@ -12,16 +12,21 @@ CONTENT = REPO_ROOT / "content"
 RULE = Path("pl/rules/accusative.json")
 
 
-def test_every_topic_has_ten_choices_and_a_rule() -> None:
+def test_every_topic_goes_from_easy_to_hard() -> None:
     content = read_content(CONTENT)
     assert content.rules
     for file in content.skills:
-        assert len(file.choices) == 10, file.skill
+        replies = [item for item in file.choices if item.kind == "reply"]
+        assert len(file.choices) - len(replies) == 10, file.skill
         # From easy to hard: the whole sentences come after the choices.
         assert file.exercises == [*file.choices, *file.sentences], file.skill
-        is_grammar = file.skill.split(".")[1] not in ("words", "sounds")
+        section = file.skill.split(".")[1]
         kinds = [item.kind for item in file.sentences]
-        assert kinds == (["order", "order", "correct", "translate"] if is_grammar else []), kinds
+        assert len(replies) == (2 if section == "words" else 0), file.skill
+        if section == "words":
+            assert kinds == ["listen", "listen"], file.skill
+        elif section != "sounds":
+            assert kinds == ["order", "order", "correct", "translate"], file.skill
 
 
 def test_tiles_tell_nothing() -> None:
@@ -85,7 +90,7 @@ def test_only_a_sound_is_read_aloud_before_the_answer() -> None:
     exercise = sounds[0].choices[0]
     assert exercise.kind == "sound"
     assert exercise.say
-    with pytest.raises(ValueError, match="read aloud first"):
+    with pytest.raises(ValueError, match="something to hear"):
         ChoiceExercise.model_validate(exercise.model_dump() | {"kind": "ending"})
 
 

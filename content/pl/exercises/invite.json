@@ -388,6 +388,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-inv-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Chętnie! O której?",
+        "Tak, piję kawę teraz.",
+        "Nic nie szkodzi."
+      ],
+      "accepted": [
+        "Chętnie! O której?"
+      ],
+      "say": "Masz ochotę na kawę jutro?",
+      "translation": {
+        "ru": "Хочешь завтра выпить кофе?",
+        "en": "Do you fancy a coffee tomorrow?"
+      },
+      "reason": {
+        "ru": "«С удовольствием! Во сколько?» Это приглашение, и ты соглашаешься.",
+        "en": "“I would love to! What time?” It is an invitation, and you accept it."
+      },
+      "mistakes": {
+        "Tak, piję kawę teraz.": {
+          "ru": "Это «Да, я сейчас пью кофе.» Это приглашение, и ты соглашаешься.",
+          "en": "This says “Yes, I am drinking coffee now.” It is an invitation, and you accept it."
+        },
+        "Nic nie szkodzi.": {
+          "ru": "Это «Ничего страшного.» Это приглашение, и ты соглашаешься.",
+          "en": "This says “Never mind.” It is an invitation, and you accept it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-inv-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Szkoda, może innym razem.",
+        "Świetnie, do zobaczenia dziś!",
+        "Dziękuję, bardzo smaczne."
+      ],
+      "accepted": [
+        "Szkoda, może innym razem."
+      ],
+      "say": "Przepraszam, nie mogę przyjść.",
+      "translation": {
+        "ru": "Извини, я не смогу прийти.",
+        "en": "I am sorry, I cannot come."
+      },
+      "reason": {
+        "ru": "«Жаль, может, в другой раз.» Человек отказался, поэтому «жаль».",
+        "en": "“That is a pity, maybe another time.” The person said no, so you say it is a pity."
+      },
+      "mistakes": {
+        "Świetnie, do zobaczenia dziś!": {
+          "ru": "Это «Отлично, увидимся сегодня!» Человек отказался, поэтому «жаль».",
+          "en": "This says “Great, see you today!” The person said no, so you say it is a pity."
+        },
+        "Dziękuję, bardzo smaczne.": {
+          "ru": "Это «Спасибо, очень вкусно.» Человек отказался, поэтому «жаль».",
+          "en": "This says “Thank you, very tasty.” The person said no, so you say it is a pity."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-inv-013",
+      "kind": "listen",
+      "accepted": [
+        "Może pójdziemy do kina?"
+      ],
+      "extra": [
+        "szóstej",
+        "zajęty"
+      ],
+      "translation": {
+        "ru": "Может, сходим в кино?",
+        "en": "How about going to the cinema?"
+      },
+      "reason": {
+        "ru": "może: может быть, давай.",
+        "en": "może: maybe, how about."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-inv-014",
+      "kind": "listen",
+      "accepted": [
+        "Masz ochotę na kawę?"
+      ],
+      "extra": [
+        "pomysł",
+        "innym"
+      ],
+      "translation": {
+        "ru": "Хочешь кофе?",
+        "en": "Do you feel like a coffee?"
+      },
+      "reason": {
+        "ru": "masz ochotę: хочешь.",
+        "en": "masz ochotę: do you feel like."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

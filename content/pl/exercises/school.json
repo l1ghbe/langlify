@@ -295,7 +295,7 @@
         "studia"
       ],
       "translation": {
-        "ru": "Он закончил университет.",
+        "ru": "Он окончил университет.",
         "en": "He finished university."
       },
       "reason": {
@@ -387,6 +387,134 @@
           "ru": "Kursie от слова kurs: курс.",
           "en": "Kursie comes from kurs: course."
         }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Jest w sali numer pięć.",
+        "Dobrze, mam piątkę.",
+        "Zaczyna się o piątej."
+      ],
+      "accepted": [
+        "Dobrze, mam piątkę."
+      ],
+      "say": "Jak ci poszedł egzamin?",
+      "translation": {
+        "ru": "Как прошёл экзамен?",
+        "en": "How did your exam go?"
+      },
+      "reason": {
+        "ru": "«Хорошо, у меня пятёрка.» Спрашивают о результате, а piątka это оценка.",
+        "en": "“Well, I got a five.” They ask about the result, and piątka is a mark."
+      },
+      "mistakes": {
+        "Jest w sali numer pięć.": {
+          "ru": "Это «Он в кабинете номер пять.» Спрашивают о результате, а piątka это оценка.",
+          "en": "This says “It is in room number five.” They ask about the result, and piątka is a mark."
+        },
+        "Zaczyna się o piątej.": {
+          "ru": "Это «Он начинается в пять.» Спрашивают о результате, а piątka это оценка.",
+          "en": "This says “It starts at five.” They ask about the result, and piątka is a mark."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Jasne, proszę.",
+        "Tak, mam lekcję.",
+        "Zadanie jest trudne."
+      ],
+      "accepted": [
+        "Jasne, proszę."
+      ],
+      "say": "Pożyczysz mi długopis?",
+      "translation": {
+        "ru": "Одолжишь мне ручку?",
+        "en": "Can you lend me a pen?"
+      },
+      "reason": {
+        "ru": "«Конечно, держи.» Это просьба, и вещь дают со словом proszę.",
+        "en": "“Sure, here you are.” It is a request, and you hand things over with proszę."
+      },
+      "mistakes": {
+        "Tak, mam lekcję.": {
+          "ru": "Это «Да, у меня урок.» Это просьба, и вещь дают со словом proszę.",
+          "en": "This says “Yes, I have a lesson.” It is a request, and you hand things over with proszę."
+        },
+        "Zadanie jest trudne.": {
+          "ru": "Это «Задание трудное.» Это просьба, и вещь дают со словом proszę.",
+          "en": "This says “The task is difficult.” It is a request, and you hand things over with proszę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-013",
+      "kind": "listen",
+      "accepted": [
+        "Lekcja zaczyna się o ósmej."
+      ],
+      "extra": [
+        "ocenę",
+        "ciekawa"
+      ],
+      "translation": {
+        "ru": "Урок начинается в восемь.",
+        "en": "The lesson starts at eight."
+      },
+      "reason": {
+        "ru": "lekcja: урок.",
+        "en": "lekcja: lesson."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sch-014",
+      "kind": "listen",
+      "accepted": [
+        "Jaki jest twój ulubiony przedmiot?"
+      ],
+      "extra": [
+        "ciekawa",
+        "maju"
+      ],
+      "translation": {
+        "ru": "Какой твой любимый предмет?",
+        "en": "What is your favourite subject?"
+      },
+      "reason": {
+        "ru": "przedmiot: предмет.",
+        "en": "przedmiot: school subject."
       },
       "checks": [
         "dictionary",

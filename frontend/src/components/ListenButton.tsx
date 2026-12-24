@@ -3,7 +3,7 @@ import { useI18n } from "../i18n";
 import { useSpeech } from "../speech";
 import { useTargetLanguage } from "../targetLanguage";
 
-/** Reads a phrase aloud with a voice of the device. Without such a voice there is no button. */
+/** Reads a text aloud. If nothing can read it, the button goes away. */
 export function ListenButton({ text }: { text: string }) {
   const { t } = useI18n();
   const language = useTargetLanguage() ?? "";
@@ -16,7 +16,7 @@ export function ListenButton({ text }: { text: string }) {
       className="secondary listen"
       aria-label={t(isPlaying ? "stopListening" : "listen")}
       data-playing={isPlaying}
-      onClick={() => (isPlaying ? stop() : play(0.9))}
+      onClick={() => (isPlaying ? stop() : play(1))}
     >
       <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
         <path d="M3 9v6h4l5 5V4L7 9z" fill="currentColor" />

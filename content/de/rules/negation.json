@@ -1,0 +1,164 @@
+{
+  "skill": "de.sentence.negation",
+  "name": "nicht, kein",
+  "title": {
+    "ru": "Как сказать «нет»",
+    "en": "How to say no"
+  },
+  "idea": {
+    "text": {
+      "ru": "Есть предмет с ein или без артикля? Бери kein, «ни одного». Всё остальное отрицает nicht.",
+      "en": "Is there a noun with ein or with no article? Take kein, “not a, no”. Everything else takes nicht, “not”."
+    },
+    "example": {
+      "text": "Ich habe [kein] Auto.",
+      "translation": {
+        "ru": "У меня нет машины.",
+        "en": "I do not have a car."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Kein: перед предметом, вместо ein.",
+        "en": "Kein: before a noun, instead of ein."
+      },
+      "example": {
+        "text": "Das ist [kein] Problem.",
+        "translation": {
+          "ru": "Это не проблема.",
+          "en": "That is not a problem."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Nicht: действие. Встаёт ближе к концу.",
+        "en": "Nicht: an action. It goes near the end."
+      },
+      "example": {
+        "text": "Ich arbeite heute [nicht].",
+        "translation": {
+          "ru": "Я сегодня не работаю.",
+          "en": "I am not working today."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Nicht: перед тем, что неправда.",
+        "en": "Nicht: before the part that is not true."
+      },
+      "example": {
+        "text": "Er wohnt [nicht] in Berlin.",
+        "translation": {
+          "ru": "Он живёт не в Берлине.",
+          "en": "He does not live in Berlin."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Nein: ответ на вопрос.",
+        "en": "Nein: the answer to a question."
+      },
+      "example": {
+        "text": "[Nein], danke.",
+        "translation": {
+          "ru": "Нет, спасибо.",
+          "en": "No, thank you."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Было и стало",
+        "en": "Yes and no"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мужской, Akkusativ",
+            "en": "masculine, Akkusativ"
+          },
+          "base": "einen Kaffee",
+          "form": "[keinen] Kaffee"
+        },
+        {
+          "who": {
+            "ru": "женский",
+            "en": "feminine"
+          },
+          "base": "eine Lampe",
+          "form": "[keine] Lampe"
+        },
+        {
+          "who": {
+            "ru": "средний",
+            "en": "neuter"
+          },
+          "base": "ein Auto",
+          "form": "[kein] Auto"
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "many"
+          },
+          "base": "Kinder",
+          "form": "[keine] Kinder"
+        },
+        {
+          "who": {
+            "ru": "действие",
+            "en": "an action"
+          },
+          "base": "Ich schlafe.",
+          "form": "Ich schlafe [nicht]."
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "В русском «не» стоит перед глаголом, в немецком nicht идёт после него.",
+        "en": "English needs “do not”. German has no “do”: nicht simply follows the verb."
+      },
+      "example": {
+        "text": "Ich weiß es [nicht].",
+        "translation": {
+          "ru": "Я этого не знаю.",
+          "en": "I do not know it."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Kein меняется, как ein: der Hund, поэтому keinen Hund.",
+        "en": "Kein changes like ein: der Hund, so keinen Hund."
+      },
+      "example": {
+        "text": "Ich habe [keinen] Hund.",
+        "translation": {
+          "ru": "У меня нет собаки.",
+          "en": "I do not have a dog."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/choosing/nicht-vs-kein",
+    "https://elon.io/grammar/german/negation/nicht-position",
+    "https://elon.io/grammar/german/articles/kein"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

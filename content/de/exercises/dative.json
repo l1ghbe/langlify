@@ -1,0 +1,487 @@
+{
+  "skill": "de.case.dative",
+  "sources": [
+    "https://elon.io/grammar/german/cases/dative/functions",
+    "https://elon.io/grammar/german/cases/dative/prepositions",
+    "https://elon.io/grammar/german/cases/dative/dative-verbs",
+    "https://elon.io/grammar/german/choosing/akkusativ-vs-dativ-two-way"
+  ],
+  "exercises": [
+    {
+      "id": "de-dat-001",
+      "kind": "word",
+      "before": "Ich fahre mit ",
+      "after": " Bus.",
+      "options": [
+        "den",
+        "der",
+        "dem"
+      ],
+      "accepted": [
+        "dem"
+      ],
+      "translation": {
+        "ru": "Я еду на автобусе.",
+        "en": "I go by bus."
+      },
+      "reason": {
+        "ru": "Mit требует Dativ: der Bus, mit dem Bus.",
+        "en": "Mit takes Dativ: der Bus, mit dem Bus."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "Den это Akkusativ, а после mit всегда Dativ.",
+          "en": "Den is Akkusativ. After mit it is always Dativ."
+        },
+        "der": {
+          "ru": "После mit артикль der меняется.",
+          "en": "After mit the article der changes."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-002",
+      "kind": "word",
+      "before": "Ich bin in ",
+      "after": " Schule.",
+      "options": [
+        "die",
+        "der",
+        "dem"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Я в школе.",
+        "en": "I am at school."
+      },
+      "reason": {
+        "ru": "Где? In der Schule.",
+        "en": "Where? In der Schule."
+      },
+      "mistakes": {
+        "die": {
+          "ru": "In die Schule это «в школу», куда. А здесь где.",
+          "en": "In die Schule means “to school”. Here you are already there."
+        },
+        "dem": {
+          "ru": "Dem для мужского и среднего рода.",
+          "en": "Dem is for masculine and neuter words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-003",
+      "kind": "word",
+      "before": "Das Buch liegt auf ",
+      "after": " Tisch.",
+      "options": [
+        "dem",
+        "den",
+        "der"
+      ],
+      "accepted": [
+        "dem"
+      ],
+      "translation": {
+        "ru": "Книга лежит на столе.",
+        "en": "The book is on the table."
+      },
+      "reason": {
+        "ru": "Лежит, не движется: auf dem Tisch.",
+        "en": "It lies there and does not move: auf dem Tisch."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "Auf den Tisch это «на стол», куда.",
+          "en": "Auf den Tisch means onto the table, a movement."
+        },
+        "der": {
+          "ru": "После auf артикль der меняется.",
+          "en": "After auf the article der changes."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-004",
+      "kind": "word",
+      "before": "Ich helfe ",
+      "after": " Mutter.",
+      "options": [
+        "die",
+        "dem",
+        "der"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Я помогаю маме.",
+        "en": "I am helping my mother."
+      },
+      "reason": {
+        "ru": "Помогаю кому? Die Mutter становится der Mutter.",
+        "en": "Helfen takes Dativ: die Mutter turns into der Mutter."
+      },
+      "mistakes": {
+        "die": {
+          "ru": "Помогают кому? Нужен Dativ.",
+          "en": "Helfen takes Dativ, not the form for an object."
+        },
+        "dem": {
+          "ru": "Dem для мужского и среднего рода.",
+          "en": "Dem is for masculine and neuter words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-005",
+      "kind": "word",
+      "before": "Wir essen in ",
+      "after": " Restaurant.",
+      "options": [
+        "ein",
+        "einem",
+        "einer"
+      ],
+      "accepted": [
+        "einem"
+      ],
+      "translation": {
+        "ru": "Мы едим в ресторане.",
+        "en": "We are eating in a restaurant."
+      },
+      "reason": {
+        "ru": "Das Restaurant, поэтому in einem Restaurant.",
+        "en": "Das Restaurant, so in einem Restaurant."
+      },
+      "mistakes": {
+        "ein": {
+          "ru": "Где? После in нужен Dativ.",
+          "en": "Where? After in you need Dativ."
+        },
+        "einer": {
+          "ru": "Einer для женского рода, а Restaurant среднего.",
+          "en": "Einer is for feminine words. Restaurant is neuter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-006",
+      "kind": "word",
+      "before": "Sie kommt aus ",
+      "after": " Türkei.",
+      "options": [
+        "der",
+        "die",
+        "dem"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Она из Турции.",
+        "en": "She is from Turkey."
+      },
+      "reason": {
+        "ru": "Die Türkei одна из немногих стран с артиклем: aus der Türkei.",
+        "en": "Die Türkei is one of the few countries with an article: aus der Türkei."
+      },
+      "mistakes": {
+        "die": {
+          "ru": "Aus всегда требует Dativ.",
+          "en": "Aus always takes Dativ."
+        },
+        "dem": {
+          "ru": "Die Türkei женского рода.",
+          "en": "Die Türkei is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-007",
+      "kind": "word",
+      "before": "Kannst du ",
+      "after": " helfen?",
+      "options": [
+        "mich",
+        "ich",
+        "mir"
+      ],
+      "accepted": [
+        "mir"
+      ],
+      "translation": {
+        "ru": "Ты можешь мне помочь?",
+        "en": "Can you help me?"
+      },
+      "reason": {
+        "ru": "Помочь кому? Мне: mir.",
+        "en": "Helfen takes Dativ: mir."
+      },
+      "mistakes": {
+        "mich": {
+          "ru": "Mich это «меня». Помогают «мне».",
+          "en": "Mich is me as an object. Helfen takes mir."
+        },
+        "ich": {
+          "ru": "Ich это «я».",
+          "en": "Ich is “I”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-008",
+      "kind": "word",
+      "before": "Er spielt mit ",
+      "after": " Kind.",
+      "options": [
+        "das",
+        "dem",
+        "der"
+      ],
+      "accepted": [
+        "dem"
+      ],
+      "translation": {
+        "ru": "Он играет с ребёнком.",
+        "en": "He is playing with the child."
+      },
+      "reason": {
+        "ru": "Das Kind, mit dem Kind.",
+        "en": "Das Kind, mit dem Kind."
+      },
+      "mistakes": {
+        "das": {
+          "ru": "После mit артикль das меняется.",
+          "en": "After mit the article das changes."
+        },
+        "der": {
+          "ru": "Der в Dativ это женский род.",
+          "en": "In Dativ, der is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-009",
+      "kind": "word",
+      "before": "Ich danke ",
+      "after": " Freund.",
+      "options": [
+        "meinem",
+        "meinen",
+        "mein"
+      ],
+      "accepted": [
+        "meinem"
+      ],
+      "translation": {
+        "ru": "Я благодарю своего друга.",
+        "en": "I thank my friend."
+      },
+      "reason": {
+        "ru": "По-русски «благодарю кого», а в немецком «кому»: meinem Freund.",
+        "en": "Think “give thanks to”: meinem Freund."
+      },
+      "mistakes": {
+        "meinen": {
+          "ru": "Meinen это Akkusativ, а благодарят «кому».",
+          "en": "Meinen is Akkusativ. Danken takes Dativ."
+        },
+        "mein": {
+          "ru": "Mein это форма из словаря.",
+          "en": "Mein is the basic form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-010",
+      "kind": "word",
+      "before": "Ich wohne bei ",
+      "after": " Eltern.",
+      "options": [
+        "meine",
+        "meiner",
+        "meinen"
+      ],
+      "accepted": [
+        "meinen"
+      ],
+      "translation": {
+        "ru": "Я живу у родителей.",
+        "en": "I live with my parents."
+      },
+      "reason": {
+        "ru": "Для «много» Dativ на -en: bei meinen Eltern.",
+        "en": "More than one takes -en: bei meinen Eltern."
+      },
+      "mistakes": {
+        "meine": {
+          "ru": "После bei всегда Dativ.",
+          "en": "After bei it is always Dativ."
+        },
+        "meiner": {
+          "ru": "Meiner это «моей», для одной женщины.",
+          "en": "Meiner is for one feminine word."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-011",
+      "kind": "order",
+      "accepted": [
+        "Das Kind ist in der Schule.",
+        "In der Schule ist das Kind."
+      ],
+      "extra": [
+        "die"
+      ],
+      "translation": {
+        "ru": "Ребёнок в школе.",
+        "en": "The child is at school."
+      },
+      "reason": {
+        "ru": "Где? In der Schule.",
+        "en": "Where? In der Schule."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-012",
+      "kind": "order",
+      "accepted": [
+        "Ich fahre mit dem Zug nach Berlin.",
+        "Mit dem Zug fahre ich nach Berlin.",
+        "Nach Berlin fahre ich mit dem Zug.",
+        "Ich fahre nach Berlin mit dem Zug."
+      ],
+      "extra": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Я еду в Берлин на поезде.",
+        "en": "I am going to Berlin by train."
+      },
+      "reason": {
+        "ru": "После mit только Dativ: der Zug, mit dem Zug.",
+        "en": "After mit only Dativ: der Zug, mit dem Zug."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-013",
+      "kind": "correct",
+      "accepted": [
+        "Wir wohnen in einer Wohnung."
+      ],
+      "wrong": "Wir wohnen in eine Wohnung.",
+      "translation": {
+        "ru": "Мы живём в квартире.",
+        "en": "We live in a flat."
+      },
+      "reason": {
+        "ru": "Живём где? Die Wohnung, поэтому in einer Wohnung.",
+        "en": "Where? Die Wohnung, so in einer Wohnung."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dat-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich fahre mit dem Bus."
+      ],
+      "hint": "fahren, mit, Bus",
+      "translation": {
+        "ru": "Я еду на автобусе.",
+        "en": "I go by bus."
+      },
+      "reason": {
+        "ru": "Der Bus, mit dem Bus.",
+        "en": "Der Bus, mit dem Bus."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

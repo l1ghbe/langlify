@@ -8,7 +8,33 @@ export interface LearnedLanguage {
   title: Record<Language, string>;
   hello: string;
   about: Record<Language, string>;
+  flag: Flag;
+  /** One line that makes the language interesting. */
+  fact: Record<Language, string>;
 }
+
+export interface Flag {
+  direction: "rows" | "columns";
+  bands: { color: string; size: number }[];
+}
+
+/** Short facts about a language. */
+export interface LanguagePage {
+  code: string;
+  name: string;
+  title: string;
+  hello: string;
+  flag: Flag;
+  lead: string;
+  numbers: { value: string; label: string }[];
+  places: { name: string; note: string }[];
+  words: { word: string; meaning: string; note: string }[];
+  history: { when: string; text: string }[];
+  famous: { title: string; text: string }[];
+  links: { title: string; url: string }[];
+  checked_on: string;
+}
+
 export interface Me {
   product_name: string;
   base_language: Language;
@@ -39,19 +65,21 @@ export interface Exercise {
   skill: string;
   topic: string;
   /** What is chosen, the ending of a word or the word itself, or what is done with a sentence. */
-  kind: "ending" | "word" | "sound" | "order" | "correct" | "translate";
+  kind: "ending" | "word" | "sound" | "reply" | "order" | "correct" | "translate" | "listen";
   before: string;
   after: string;
   options: string[];
-  /** sound: what is read aloud before the answer. */
+  /** sound, reply: what is read aloud before the answer. */
   say: string | null;
-  /** order: the words, mixed. */
+  /** order, listen: the words, mixed. */
   tiles: string[];
   /** correct: the sentence with one wrong word. */
   wrong: string | null;
   /** translate: the words to use. */
   hint: string | null;
   translation: string;
+  /** The translation would answer the question, so it opens only on request. */
+  is_translation_hidden: boolean;
   state: "new" | "due" | "again" | "waiting" | "done";
   /** What its topic has to read. */
   page: "rule" | "words" | "letters";
@@ -530,6 +558,7 @@ export const api = {
   /** The name of the app: the only thing to know before signing in. */
   app: () => request<{ product_name: string }>("/app"),
   languages: () => request<LearnedLanguage[]>("/languages"),
+  language: (code: string) => request<LanguagePage>(`/languages/${encodeURIComponent(code)}`),
   /** Everything else follows the language, so it goes alone. */
   learn: (code: string) => request<Me>("/me", "PATCH", { target_language: code }),
   /** null: nobody has signed in. */

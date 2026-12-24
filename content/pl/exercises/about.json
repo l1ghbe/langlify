@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Jestem z Ukrainy.",
+        "Jestem w Polsce.",
+        "Mieszkam na trzecim piętrze."
+      ],
+      "accepted": [
+        "Jestem z Ukrainy."
+      ],
+      "say": "Skąd pani jest?",
+      "translation": {
+        "ru": "Откуда вы?",
+        "en": "Where are you from?"
+      },
+      "reason": {
+        "ru": "«Я из Украины.» Skąd это «откуда», ответ начинается с z.",
+        "en": "“I am from Ukraine.” Skąd is “where from”, and the answer has z."
+      },
+      "mistakes": {
+        "Jestem w Polsce.": {
+          "ru": "Это «Я в Польше.» Skąd это «откуда», ответ начинается с z.",
+          "en": "This says “I am in Poland.” Skąd is “where from”, and the answer has z."
+        },
+        "Mieszkam na trzecim piętrze.": {
+          "ru": "Это «Я живу на третьем этаже.» Skąd это «откуда», ответ начинается с z.",
+          "en": "This says “I live on the third floor.” Skąd is “where from”, and the answer has z."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Jestem zmęczony.",
+        "Jestem kierowcą.",
+        "Jestem z Krakowa."
+      ],
+      "accepted": [
+        "Jestem kierowcą."
+      ],
+      "say": "Czym się pan zajmuje?",
+      "translation": {
+        "ru": "Чем вы занимаетесь?",
+        "en": "What do you do for a living?"
+      },
+      "reason": {
+        "ru": "«Я водитель.» Так вежливо спрашивают о работе.",
+        "en": "“I am a driver.” This is a polite way to ask about a job."
+      },
+      "mistakes": {
+        "Jestem zmęczony.": {
+          "ru": "Это «Я устал.» Так вежливо спрашивают о работе.",
+          "en": "This says “I am tired.” This is a polite way to ask about a job."
+        },
+        "Jestem z Krakowa.": {
+          "ru": "Это «Я из Кракова.» Так вежливо спрашивают о работе.",
+          "en": "This says “I am from Kraków.” This is a polite way to ask about a job."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-013",
+      "kind": "listen",
+      "accepted": [
+        "Kraków to piękne miasto."
+      ],
+      "extra": [
+        "studentem",
+        "języki"
+      ],
+      "translation": {
+        "ru": "Краков красивый город.",
+        "en": "Kraków is a beautiful city."
+      },
+      "reason": {
+        "ru": "miasto: город.",
+        "en": "miasto: town, city."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-abt-014",
+      "kind": "listen",
+      "accepted": [
+        "Mój tata jest kierowcą."
+      ],
+      "extra": [
+        "piękne",
+        "kraj"
+      ],
+      "translation": {
+        "ru": "Мой папа водитель.",
+        "en": "My dad is a driver."
+      },
+      "reason": {
+        "ru": "kierowca: водитель.",
+        "en": "kierowca: driver."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

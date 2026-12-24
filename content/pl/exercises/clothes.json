@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Niebieski.",
+        "Z bawełny.",
+        "Trzydzieści osiem."
+      ],
+      "accepted": [
+        "Trzydzieści osiem."
+      ],
+      "say": "Jaki rozmiar pani nosi?",
+      "translation": {
+        "ru": "Какой размер вы носите?",
+        "en": "What size do you wear?"
+      },
+      "reason": {
+        "ru": "«Тридцать восьмой.» Rozmiar это размер, ответ число.",
+        "en": "“Thirty-eight.” Rozmiar is a size, and the answer is a number."
+      },
+      "mistakes": {
+        "Niebieski.": {
+          "ru": "Это «Синий.» Rozmiar это размер, ответ число.",
+          "en": "This says “Blue.” Rozmiar is a size, and the answer is a number."
+        },
+        "Z bawełny.": {
+          "ru": "Это «Из хлопка.» Rozmiar это размер, ответ число.",
+          "en": "This says “Cotton.” Rozmiar is a size, and the answer is a number."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Te spodnie są za krótkie.",
+        "Przymierzalnia jest za panem.",
+        "Spodnie kosztują sto złotych."
+      ],
+      "accepted": [
+        "Przymierzalnia jest za panem."
+      ],
+      "say": "Gdzie mogę przymierzyć te spodnie?",
+      "translation": {
+        "ru": "Где можно примерить эти брюки?",
+        "en": "Where can I try on these trousers?"
+      },
+      "reason": {
+        "ru": "«Примерочная за вами.» Примеряют в примерочной: przymierzalnia.",
+        "en": "“The fitting room is behind you.” You try things on in a przymierzalnia."
+      },
+      "mistakes": {
+        "Te spodnie są za krótkie.": {
+          "ru": "Это «Эти брюки коротковаты.» Примеряют в примерочной: przymierzalnia.",
+          "en": "This says “These trousers are too short.” You try things on in a przymierzalnia."
+        },
+        "Spodnie kosztują sto złotych.": {
+          "ru": "Это «Брюки стоят сто злотых.» Примеряют в примерочной: przymierzalnia.",
+          "en": "This says “The trousers cost a hundred zlotys.” You try things on in a przymierzalnia."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-013",
+      "kind": "listen",
+      "accepted": [
+        "Ten sweter jest za duży."
+      ],
+      "extra": [
+        "czarny",
+        "ciepłą"
+      ],
+      "translation": {
+        "ru": "Этот свитер слишком большой.",
+        "en": "This sweater is too big."
+      },
+      "reason": {
+        "ru": "sweter: свитер.",
+        "en": "sweter: sweater."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-clo-014",
+      "kind": "listen",
+      "accepted": [
+        "Te spodnie są za długie."
+      ],
+      "extra": [
+        "koszulę",
+        "spódnicy"
+      ],
+      "translation": {
+        "ru": "Эти брюки слишком длинные.",
+        "en": "These trousers are too long."
+      },
+      "reason": {
+        "ru": "spodnie: брюки.",
+        "en": "spodnie: trousers."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

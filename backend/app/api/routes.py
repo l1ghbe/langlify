@@ -3,7 +3,8 @@
 from datetime import datetime, timedelta
 from typing import Annotated, Any
 
-from fastapi import APIRouter, HTTPException, Query
+from fastapi import APIRouter, HTTPException, Path, Query
+from fastapi.responses import FileResponse
 from sqlalchemy import text
 from sqlalchemy.orm import Session
 
@@ -29,6 +30,7 @@ from app.api.schemas import (
     KeyOut,
     KeysProgressOut,
     LanguageOut,
+    LanguagePageOut,
     LetterPageOut,
     LevelAnswersIn,
     LevelOut,
@@ -58,8 +60,9 @@ from app.content import (
     SentenceExercise,
     WordPage,
     letters_of,
+    read_exercise,
 )
-from app.db.models import Topic, User
+from app.db.models import Exercise, Topic, User
 from app.domain.schedule import days_until
 from app.services.exams import (
     WrongGoalError,
@@ -72,7 +75,12 @@ from app.services.exams import (
 )
 from app.services.home import PartProgress, is_level, read_comparison, read_days, read_home
 from app.services.keys import find_key, list_keys
-from app.services.languages import UnknownLanguageError, learn_language, list_languages
+from app.services.languages import (
+    UnknownLanguageError,
+    learn_language,
+    list_languages,
+    read_language,
+)
 from app.services.levels import finish_level_test, read_level
 from app.services.mock_exam import (
     WrongMomentError,
@@ -85,6 +93,7 @@ from app.services.practice import PracticeItem, answer_exercise, list_due, list_
 from app.services.reports import report_mistake
 from app.services.rules import read_page
 from app.services.stories import answer_step, list_stories, read_story, save_step
+from app.speech import recording
 
 router = APIRouter(prefix="/api")
 
@@ -137,10 +146,27 @@ def read_languages(session: SessionDep) -> list[LanguageOut]:
     """What can be learned here. Open to everybody."""
     return [
         LanguageOut(
-            code=item.code, name=item.name, title=item.title, hello=item.hello, about=item.about
+            code=item.code,
+            name=item.name,
+            title=item.title,
+            hello=item.hello,
+            about=item.about,
+            flag=item.page["flag"],
+            fact=item.page["fact"],
         )
         for item in list_languages(session)
     ]
+
+
+@router.get("/languages/{code}")
+def read_language_page(
+    code: str, session: SessionDep, language: BaseLanguageDep
+) -> LanguagePageOut:
+    try:
+        item = read_language(session, code)
+    except UnknownLanguageError as error:
+        raise HTTPException(status_code=404, detail="Unknown language") from error
+    return LanguagePageOut.of(item, language)
 
 
 @router.get("/activity")
@@ -335,9 +361,42 @@ def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
         topic=item.topic.name,
         kind=exercise.kind,
         translation=exercise.translation.in_language(language),
+        is_translation_hidden=exercise.kind in ("listen", "reply")
+        # "Mówię, ___ jestem zmęczony": the translation names the missing word, and here the phrase
+        # itself says enough. At A0 and A1 the phrase is not clear without it.
+        or (
+            exercise.kind == "word" and item.page == "rule" and item.skill.level not in ("A0", "A1")
+        ),
         state=item.state,
         page=item.page,
     )
+
+
+@router.get("/speech/{language}")
+def read_speech(
+    language: Annotated[str, Path(pattern="^[a-z]{2}$")],
+    text: Annotated[str, Query(max_length=2000)],
+    settings: SettingsDep,
+) -> FileResponse:
+    """A recording of a text from the content. 404: nobody has read this text aloud."""
+    path = recording(settings.content_dir, language, text)
+    if not path.is_file():
+        raise HTTPException(status_code=404, detail="No recording")
+    return FileResponse(
+        path, media_type="audio/mp4", headers={"Cache-Control": "public, max-age=604800"}
+    )
+
+
+@router.get("/exercises/{exercise_id}/speech")
+def read_exercise_speech(
+    exercise_id: str, session: SessionDep, settings: SettingsDep
+) -> FileResponse:
+    """What is heard in a "listen" exercise. The page never gets its text before the answer."""
+    row = session.get(Exercise, exercise_id)
+    if row is None or not row.is_active or row.payload["kind"] != "listen":
+        raise HTTPException(status_code=404, detail="Nothing to hear")
+    text = read_exercise(row.payload).solution
+    return read_speech(row.skill_code.split(".")[0], text, settings)
 
 
 @router.get("/reviews/due")

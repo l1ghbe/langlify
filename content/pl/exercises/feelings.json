@@ -386,6 +386,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-fee-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Bardzo, jest jasne.",
+        "Jest przy ulicy Długiej.",
+        "Tak, chyba jutro."
+      ],
+      "accepted": [
+        "Bardzo, jest jasne."
+      ],
+      "say": "Jak ci się podoba nowe mieszkanie?",
+      "translation": {
+        "ru": "Как тебе новая квартира?",
+        "en": "How do you like the new flat?"
+      },
+      "reason": {
+        "ru": "«Очень нравится, она светлая.» Спрашивают о впечатлении, а не об адресе.",
+        "en": "“Very much, it is light.” They ask what you think, not where it is."
+      },
+      "mistakes": {
+        "Jest przy ulicy Długiej.": {
+          "ru": "Это «Она на улице Длугой.» Спрашивают о впечатлении, а не об адресе.",
+          "en": "This says “It is on Długa Street.” They ask what you think, not where it is."
+        },
+        "Tak, chyba jutro.": {
+          "ru": "Это «Да, наверное завтра.» Спрашивают о впечатлении, а не об адресе.",
+          "en": "This says “Yes, probably tomorrow.” They ask what you think, not where it is."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-fee-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Cieszę się bardzo.",
+        "Tak, jest nudny.",
+        "Nie martw się, dasz radę."
+      ],
+      "accepted": [
+        "Nie martw się, dasz radę."
+      ],
+      "say": "Boję się tego egzaminu.",
+      "translation": {
+        "ru": "Я боюсь этого экзамена.",
+        "en": "I am afraid of this exam."
+      },
+      "reason": {
+        "ru": "«Не волнуйся, ты справишься.» Человеку страшно, и его поддерживают.",
+        "en": "“Do not worry, you will manage.” Somebody is afraid, and you cheer them up."
+      },
+      "mistakes": {
+        "Cieszę się bardzo.": {
+          "ru": "Это «Я очень рад это слышать.» Человеку страшно, и его поддерживают.",
+          "en": "This says “I am very glad.” Somebody is afraid, and you cheer them up."
+        },
+        "Tak, jest nudny.": {
+          "ru": "Это «Да, он скучный.» Человеку страшно, и его поддерживают.",
+          "en": "This says “Yes, it is boring.” Somebody is afraid, and you cheer them up."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-fee-013",
+      "kind": "listen",
+      "accepted": [
+        "Moim zdaniem to dobry film."
+      ],
+      "extra": [
+        "padać",
+        "mamę"
+      ],
+      "translation": {
+        "ru": "По-моему, это хороший фильм.",
+        "en": "In my opinion it is a good film."
+      },
+      "reason": {
+        "ru": "moim zdaniem: по-моему.",
+        "en": "moim zdaniem: in my opinion."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-fee-014",
+      "kind": "listen",
+      "accepted": [
+        "Ten pokój mi się podoba."
+      ],
+      "extra": [
+        "zadowolony",
+        "nadzieję"
+      ],
+      "translation": {
+        "ru": "Мне нравится эта комната.",
+        "en": "I like this room."
+      },
+      "reason": {
+        "ru": "podoba mi się: мне нравится.",
+        "en": "podoba mi się: I like (the look of) it."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

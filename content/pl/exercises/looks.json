@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Jest w biurze.",
+        "Nazywa się Kowalski.",
+        "Spokojny i miły."
+      ],
+      "accepted": [
+        "Spokojny i miły."
+      ],
+      "say": "Jaki jest twój szef?",
+      "translation": {
+        "ru": "Какой у тебя начальник?",
+        "en": "What is your boss like?"
+      },
+      "reason": {
+        "ru": "«Спокойный и приятный.» Jaki jest спрашивает, какой это человек.",
+        "en": "“Calm and nice.” Jaki jest asks what somebody is like."
+      },
+      "mistakes": {
+        "Jest w biurze.": {
+          "ru": "Это «Он в офисе.» Jaki jest спрашивает, какой это человек.",
+          "en": "This says “He is at the office.” Jaki jest asks what somebody is like."
+        },
+        "Nazywa się Kowalski.": {
+          "ru": "Это «Его фамилия Ковальский.» Jaki jest спрашивает, какой это человек.",
+          "en": "This says “His name is Kowalski.” Jaki jest asks what somebody is like."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nie wysoki, tylko niski.",
+        "Bo jest bardzo wesoło.",
+        "Nie smutny, tylko zmęczony."
+      ],
+      "accepted": [
+        "Nie smutny, tylko zmęczony."
+      ],
+      "say": "Dlaczego jesteś dziś taki smutny?",
+      "translation": {
+        "ru": "Почему ты сегодня такой грустный?",
+        "en": "Why are you so sad today?"
+      },
+      "reason": {
+        "ru": "«Не грустный, а просто усталый.» Smutny это грустный. Ответ объясняет настроение.",
+        "en": "“Not sad, only tired.” Smutny is sad. The answer explains the mood."
+      },
+      "mistakes": {
+        "Nie wysoki, tylko niski.": {
+          "ru": "Это «Не высокий, а низкий.» Smutny это грустный. Ответ объясняет настроение.",
+          "en": "This says “Not tall but short.” Smutny is sad. The answer explains the mood."
+        },
+        "Bo jest bardzo wesoło.": {
+          "ru": "Это «Потому что очень весело.» Smutny это грустный. Ответ объясняет настроение.",
+          "en": "This says “Because it is great fun.” Smutny is sad. The answer explains the mood."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-013",
+      "kind": "listen",
+      "accepted": [
+        "Mój pies jest już stary."
+      ],
+      "extra": [
+        "wesoła",
+        "lekarz"
+      ],
+      "translation": {
+        "ru": "Моя собака уже старая.",
+        "en": "My dog is already old."
+      },
+      "reason": {
+        "ru": "stary: старый.",
+        "en": "stary: old."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-lok-014",
+      "kind": "listen",
+      "accepted": [
+        "Mój brat jest wysoki."
+      ],
+      "extra": [
+        "stary",
+        "bardzo"
+      ],
+      "translation": {
+        "ru": "Мой брат высокий.",
+        "en": "My brother is tall."
+      },
+      "reason": {
+        "ru": "wysoki: высокий.",
+        "en": "wysoki: tall."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

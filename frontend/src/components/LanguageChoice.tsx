@@ -4,6 +4,7 @@ import { useI18n } from "../i18n";
 import { openWithCurtain } from "../motion";
 import { HOME } from "../router";
 import { BackLink } from "./BackLink";
+import { Flag } from "./Flag";
 import { Notice } from "./Notice";
 import { HomeSkeleton } from "./Skeleton";
 import { Title } from "./Title";
@@ -52,10 +53,14 @@ export function LanguageChoice({ current, onChosen }: Props) {
               aria-pressed={item.code === current}
               onClick={(event) => void choose(item, event.currentTarget)}
             >
-              <span className="learn-title">{item.title[language]}</span>
+              <span className="learn-title">
+                <Flag flag={item.flag} />
+                {item.title[language]}
+              </span>
               <span className="learn-hello" lang={item.code}>
                 {item.hello}
               </span>
+              <span className="learn-fact">{item.fact[language]}</span>
               <span className="learn-about">{item.about[language]}</span>
               {item.code === current && <span className="learn-now">{t("learnNow")}</span>}
             </button>

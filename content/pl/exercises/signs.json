@@ -392,6 +392,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Proszę pchać.",
+        "Tak, jest otwarte.",
+        "Tam, na prawo."
+      ],
+      "accepted": [
+        "Tam, na prawo."
+      ],
+      "say": "Gdzie jest toaleta?",
+      "translation": {
+        "ru": "Где туалет?",
+        "en": "Where is the toilet?"
+      },
+      "reason": {
+        "ru": "«Там, справа.» Gdzie спрашивает о месте.",
+        "en": "“Over there, on the right.” Gdzie asks about a place."
+      },
+      "mistakes": {
+        "Proszę pchać.": {
+          "ru": "Это «От себя, пожалуйста.» Gdzie спрашивает о месте.",
+          "en": "This says “Please push.” Gdzie asks about a place."
+        },
+        "Tak, jest otwarte.": {
+          "ru": "Это «Да, открыто.» Gdzie спрашивает о месте.",
+          "en": "This says “Yes, it is open.” Gdzie asks about a place."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nie, jest zamknięta.",
+        "Tam jest wyjście.",
+        "To jest peron drugi."
+      ],
+      "accepted": [
+        "Nie, jest zamknięta."
+      ],
+      "say": "Czy apteka jest otwarta?",
+      "translation": {
+        "ru": "Аптека открыта?",
+        "en": "Is the pharmacy open?"
+      },
+      "reason": {
+        "ru": "«Нет, закрыта.» Вопрос с czy ждёт «да» или «нет».",
+        "en": "“No, it is closed.” A question with czy wants a yes or a no."
+      },
+      "mistakes": {
+        "Tam jest wyjście.": {
+          "ru": "Это «Там выход.» Вопрос с czy ждёт «да» или «нет».",
+          "en": "This says “The exit is over there.” A question with czy wants a yes or a no."
+        },
+        "To jest peron drugi.": {
+          "ru": "Это «Это вторая платформа.» Вопрос с czy ждёт «да» или «нет».",
+          "en": "This says “This is platform two.” A question with czy wants a yes or a no."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-013",
+      "kind": "listen",
+      "accepted": [
+        "Gdzie jest peron drugi?"
+      ],
+      "extra": [
+        "otwarte",
+        "zamknięte"
+      ],
+      "translation": {
+        "ru": "Где вторая платформа?",
+        "en": "Where is platform two?"
+      },
+      "reason": {
+        "ru": "peron: платформа.",
+        "en": "peron: platform."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sgn-014",
+      "kind": "listen",
+      "accepted": [
+        "Kasa jest zamknięta."
+      ],
+      "extra": [
+        "mój",
+        "apteka"
+      ],
+      "translation": {
+        "ru": "Касса закрыта.",
+        "en": "The checkout is closed."
+      },
+      "reason": {
+        "ru": "kasa: касса.",
+        "en": "kasa: checkout, ticket office."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

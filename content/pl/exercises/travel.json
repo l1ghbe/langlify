@@ -394,6 +394,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nie, ma pan przesiadkę w Łodzi.",
+        "Nie, bagaż jest ciężki.",
+        "Tak, peron jest pusty."
+      ],
+      "accepted": [
+        "Nie, ma pan przesiadkę w Łodzi."
+      ],
+      "say": "Czy ten pociąg jest bezpośredni?",
+      "translation": {
+        "ru": "Этот поезд прямой?",
+        "en": "Is this a direct train?"
+      },
+      "reason": {
+        "ru": "«Нет, у вас пересадка в Лодзи.» Не прямой значит с пересадкой: przesiadka.",
+        "en": "“No, you change in Łódź.” If it is not direct, there is a change: przesiadka."
+      },
+      "mistakes": {
+        "Nie, bagaż jest ciężki.": {
+          "ru": "Это «Нет, багаж тяжёлый.» Не прямой значит с пересадкой: przesiadka.",
+          "en": "This says “No, the luggage is heavy.” If it is not direct, there is a change: przesiadka."
+        },
+        "Tak, peron jest pusty.": {
+          "ru": "Это «Да, платформа пустая.» Не прямой значит с пересадкой: przesiadka.",
+          "en": "This says “Yes, the platform is empty.” If it is not direct, there is a change: przesiadka."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Proszę o walizkę.",
+        "Proszę o paszport.",
+        "Granica jest daleko."
+      ],
+      "accepted": [
+        "Proszę o paszport."
+      ],
+      "say": "Mam rezerwację na nazwisko Nowak.",
+      "translation": {
+        "ru": "У меня бронь на фамилию Новак.",
+        "en": "I have a booking in the name of Nowak."
+      },
+      "reason": {
+        "ru": "«Ваш паспорт, пожалуйста.» В гостинице бронь сверяют по документу.",
+        "en": "“Your passport, please.” A hotel checks a booking against your document."
+      },
+      "mistakes": {
+        "Proszę o walizkę.": {
+          "ru": "Это «Ваш чемодан, пожалуйста.» В гостинице бронь сверяют по документу.",
+          "en": "This says “Your suitcase, please.” A hotel checks a booking against your document."
+        },
+        "Granica jest daleko.": {
+          "ru": "Это «Граница далеко.» В гостинице бронь сверяют по документу.",
+          "en": "This says “The border is far away.” A hotel checks a booking against your document."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-013",
+      "kind": "listen",
+      "accepted": [
+        "W sobotę jedziemy na wycieczkę."
+      ],
+      "extra": [
+        "bilet",
+        "lotnisko"
+      ],
+      "translation": {
+        "ru": "В субботу мы едем на экскурсию.",
+        "en": "We are going on a trip on Saturday."
+      },
+      "reason": {
+        "ru": "wycieczka: экскурсия, поездка.",
+        "en": "wycieczka: trip, tour."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-trv-014",
+      "kind": "listen",
+      "accepted": [
+        "Stoimy na granicy od godziny."
+      ],
+      "extra": [
+        "jedziemy",
+        "mały"
+      ],
+      "translation": {
+        "ru": "Мы стоим на границе уже час.",
+        "en": "We have been at the border for an hour."
+      },
+      "reason": {
+        "ru": "granica: граница.",
+        "en": "granica: border."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

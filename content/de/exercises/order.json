@@ -1,0 +1,485 @@
+{
+  "skill": "de.sentence.order",
+  "sources": [
+    "https://elon.io/grammar/german/syntax/v2-word-order",
+    "https://elon.io/grammar/german/errors/word-order-verb-position"
+  ],
+  "exercises": [
+    {
+      "id": "de-ord-001",
+      "kind": "word",
+      "before": "Heute ",
+      "after": " Deutsch.",
+      "options": [
+        "ich lerne",
+        "lernen ich",
+        "lerne ich"
+      ],
+      "accepted": [
+        "lerne ich"
+      ],
+      "translation": {
+        "ru": "Сегодня я учу немецкий.",
+        "en": "Today I am learning German."
+      },
+      "reason": {
+        "ru": "Heute первое, глагол второй, «я» за ним.",
+        "en": "Heute is first, the verb is second, “I” follows."
+      },
+      "mistakes": {
+        "ich lerne": {
+          "ru": "Первое место уже заняло heute, поэтому дальше глагол.",
+          "en": "Heute has taken the first place, so the verb is next."
+        },
+        "lernen ich": {
+          "ru": "Порядок верный, но с ich глагол на -e: lerne.",
+          "en": "The order is right, but with ich the verb ends in -e: lerne."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-002",
+      "kind": "word",
+      "before": "Morgen ",
+      "after": " nach Berlin.",
+      "options": [
+        "wir fahren",
+        "fahren wir",
+        "fahre wir"
+      ],
+      "accepted": [
+        "fahren wir"
+      ],
+      "translation": {
+        "ru": "Завтра мы едем в Берлин.",
+        "en": "Tomorrow we are going to Berlin."
+      },
+      "reason": {
+        "ru": "После morgen сразу глагол.",
+        "en": "After morgen the verb comes at once."
+      },
+      "mistakes": {
+        "wir fahren": {
+          "ru": "Так глагол стал бы третьим.",
+          "en": "The verb would be third."
+        },
+        "fahre wir": {
+          "ru": "С wir глагол на -en: fahren.",
+          "en": "With wir the verb ends in -en: fahren."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-003",
+      "kind": "word",
+      "before": "Wo ",
+      "after": "?",
+      "options": [
+        "wohnst du",
+        "du wohnst",
+        "wohnt du"
+      ],
+      "accepted": [
+        "wohnst du"
+      ],
+      "translation": {
+        "ru": "Где ты живёшь?",
+        "en": "Where do you live?"
+      },
+      "reason": {
+        "ru": "Wo на первом месте, глагол на втором.",
+        "en": "Wo is first, the verb is second."
+      },
+      "mistakes": {
+        "du wohnst": {
+          "ru": "Вопросительное слово первое, дальше глагол.",
+          "en": "The question word is first, then the verb."
+        },
+        "wohnt du": {
+          "ru": "С du глагол на -st: wohnst.",
+          "en": "With du the verb ends in -st: wohnst."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-004",
+      "kind": "word",
+      "before": "",
+      "after": " du aus Polen?",
+      "options": [
+        "Woher",
+        "Was",
+        "Kommst"
+      ],
+      "accepted": [
+        "Kommst"
+      ],
+      "translation": {
+        "ru": "Ты из Польши?",
+        "en": "Are you from Poland?"
+      },
+      "reason": {
+        "ru": "Ждёшь «да» или «нет»: начни с глагола.",
+        "en": "You expect yes or no, so start with the verb."
+      },
+      "mistakes": {
+        "Woher": {
+          "ru": "Woher это «откуда», а здесь уже сказано: из Польши.",
+          "en": "Woher means “where from”, but Poland is already named."
+        },
+        "Was": {
+          "ru": "Was это «что», и в вопросе не хватает глагола.",
+          "en": "Was means “what”, and the question still needs a verb."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-005",
+      "kind": "word",
+      "before": "Am Montag ",
+      "after": " Fußball.",
+      "options": [
+        "er spielt",
+        "spielt er",
+        "spielst er"
+      ],
+      "accepted": [
+        "spielt er"
+      ],
+      "translation": {
+        "ru": "В понедельник он играет в футбол.",
+        "en": "On Monday he plays football."
+      },
+      "reason": {
+        "ru": "Сначала когда, потом глагол, потом кто.",
+        "en": "First when, then the verb, then who."
+      },
+      "mistakes": {
+        "er spielt": {
+          "ru": "«Am Montag» занимает первое место целиком.",
+          "en": "“Am Montag” takes the whole first place."
+        },
+        "spielst er": {
+          "ru": "-st это окончание для du. С er нужно -t.",
+          "en": "-st is for du. Er needs -t."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-006",
+      "kind": "word",
+      "before": "Ich bin müde und ",
+      "after": " nach Hause.",
+      "options": [
+        "ich gehe",
+        "gehe ich",
+        "ich gehst"
+      ],
+      "accepted": [
+        "ich gehe"
+      ],
+      "translation": {
+        "ru": "Я устал и иду домой.",
+        "en": "I am tired and I am going home."
+      },
+      "reason": {
+        "ru": "После und всё начинается заново: ich, потом глагол.",
+        "en": "After und you start again: ich, then the verb."
+      },
+      "mistakes": {
+        "gehe ich": {
+          "ru": "Und места не занимает, поэтому порядок обычный.",
+          "en": "Und takes no place, so the order is the usual one."
+        },
+        "ich gehst": {
+          "ru": "-st это окончание для du.",
+          "en": "-st is for du."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-007",
+      "kind": "word",
+      "before": "Um acht Uhr ",
+      "after": ".",
+      "options": [
+        "wir frühstücken",
+        "frühstückt wir",
+        "frühstücken wir"
+      ],
+      "accepted": [
+        "frühstücken wir"
+      ],
+      "translation": {
+        "ru": "В восемь мы завтракаем.",
+        "en": "At eight we have breakfast."
+      },
+      "reason": {
+        "ru": "«Um acht Uhr» это одно место, глагол идёт следом.",
+        "en": "“Um acht Uhr” is one place, and the verb follows."
+      },
+      "mistakes": {
+        "wir frühstücken": {
+          "ru": "Первое место заняло время.",
+          "en": "The time has taken the first place."
+        },
+        "frühstückt wir": {
+          "ru": "С wir глагол на -en.",
+          "en": "With wir the verb ends in -en."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-008",
+      "kind": "word",
+      "before": "Woher ",
+      "after": "?",
+      "options": [
+        "Sie kommen",
+        "kommen Sie",
+        "kommt Sie"
+      ],
+      "accepted": [
+        "kommen Sie"
+      ],
+      "translation": {
+        "ru": "Откуда вы?",
+        "en": "Where are you from?"
+      },
+      "reason": {
+        "ru": "Woher первое, глагол второй.",
+        "en": "Woher is first, the verb is second."
+      },
+      "mistakes": {
+        "Sie kommen": {
+          "ru": "После вопросительного слова сразу глагол.",
+          "en": "After a question word the verb comes at once."
+        },
+        "kommt Sie": {
+          "ru": "С вежливым Sie глагол на -en.",
+          "en": "With the polite Sie the verb ends in -en."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-009",
+      "kind": "word",
+      "before": "Abends ",
+      "after": " gern.",
+      "options": [
+        "liest sie",
+        "sie liest",
+        "lesen sie"
+      ],
+      "accepted": [
+        "liest sie"
+      ],
+      "translation": {
+        "ru": "Вечером она любит читать.",
+        "en": "In the evening she likes to read."
+      },
+      "reason": {
+        "ru": "Abends, потом глагол, потом «она».",
+        "en": "Abends, then the verb, then “she”."
+      },
+      "mistakes": {
+        "sie liest": {
+          "ru": "Abends уже первое, поэтому глагол раньше sie.",
+          "en": "Abends is first, so the verb goes before sie."
+        },
+        "lesen sie": {
+          "ru": "Так сказали бы про нескольких людей.",
+          "en": "This would be about several people."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-010",
+      "kind": "word",
+      "before": "Mein Bruder ",
+      "after": " Köln.",
+      "options": [
+        "in wohnt",
+        "wohnen in",
+        "wohnt in"
+      ],
+      "accepted": [
+        "wohnt in"
+      ],
+      "translation": {
+        "ru": "Мой брат живёт в Кёльне.",
+        "en": "My brother lives in Cologne."
+      },
+      "reason": {
+        "ru": "«Mein Bruder» это одно место, глагол второй.",
+        "en": "“Mein Bruder” is one place, so the verb is second."
+      },
+      "mistakes": {
+        "in wohnt": {
+          "ru": "Глагол должен стоять раньше места.",
+          "en": "The verb has to stand before the place."
+        },
+        "wohnen in": {
+          "ru": "Брат один, поэтому wohnt.",
+          "en": "There is one brother, so wohnt."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-011",
+      "kind": "order",
+      "accepted": [
+        "Am Samstag gehen wir ins Kino.",
+        "Wir gehen am Samstag ins Kino.",
+        "Ins Kino gehen wir am Samstag."
+      ],
+      "extra": [
+        "geht"
+      ],
+      "translation": {
+        "ru": "В субботу мы идём в кино.",
+        "en": "On Saturday we are going to the cinema."
+      },
+      "reason": {
+        "ru": "Начать можно с разного, но глагол всегда второй: gehen.",
+        "en": "You can start with different things, but the verb is always second: gehen."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-012",
+      "kind": "order",
+      "accepted": [
+        "Wann beginnt der Kurs?"
+      ],
+      "extra": [
+        "beginnen",
+        "ein"
+      ],
+      "translation": {
+        "ru": "Когда начинается курс?",
+        "en": "When does the course start?"
+      },
+      "reason": {
+        "ru": "Вопросительное слово, глагол, а потом «кто». Как «When does...», только без does.",
+        "en": "The question word, the verb, and then who. German needs no “does”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-013",
+      "kind": "correct",
+      "accepted": [
+        "Heute habe ich keine Zeit."
+      ],
+      "wrong": "Heute hat ich keine Zeit.",
+      "translation": {
+        "ru": "Сегодня у меня нет времени.",
+        "en": "I have no time today."
+      },
+      "reason": {
+        "ru": "Даже когда ich стоит после глагола, глагол слушается его: habe ich.",
+        "en": "Even behind the verb, ich decides its form: habe ich."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ord-014",
+      "kind": "translate",
+      "accepted": [
+        "Morgen arbeite ich nicht.",
+        "Ich arbeite morgen nicht."
+      ],
+      "hint": "morgen, arbeiten, nicht",
+      "translation": {
+        "ru": "Завтра я не работаю.",
+        "en": "I am not working tomorrow."
+      },
+      "reason": {
+        "ru": "Начал с morgen: arbeite ich. Начал с ich: ich arbeite.",
+        "en": "If you start with morgen: arbeite ich. If you start with ich: ich arbeite."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

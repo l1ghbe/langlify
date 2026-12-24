@@ -388,6 +388,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-sto-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nagle zgasło światło.",
+        "Lubię takie historie.",
+        "Dawno temu, w zimie."
+      ],
+      "accepted": [
+        "Nagle zgasło światło."
+      ],
+      "say": "I co się stało potem?",
+      "translation": {
+        "ru": "И что случилось потом?",
+        "en": "And what happened then?"
+      },
+      "reason": {
+        "ru": "«Вдруг погас свет.» Potem ждёт следующее событие.",
+        "en": "“Suddenly the light went out.” Potem wants the next event."
+      },
+      "mistakes": {
+        "Lubię takie historie.": {
+          "ru": "Это «Мне нравятся такие истории.» Potem ждёт следующее событие.",
+          "en": "This says “I like stories like that.” Potem wants the next event."
+        },
+        "Dawno temu, w zimie.": {
+          "ru": "Это «Давно, зимой.» Potem ждёт следующее событие.",
+          "en": "This says “Long ago, in winter.” Potem wants the next event."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sto-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "W końcu się rozstaliśmy.",
+        "Przypadkiem, w pociągu.",
+        "Znamy ten pociąg."
+      ],
+      "accepted": [
+        "Przypadkiem, w pociągu."
+      ],
+      "say": "Jak się poznaliście?",
+      "translation": {
+        "ru": "Как вы познакомились?",
+        "en": "How did you two meet?"
+      },
+      "reason": {
+        "ru": "«Случайно, в поезде.» Jak спрашивает, каким образом.",
+        "en": "“By chance, on a train.” Jak asks in what way."
+      },
+      "mistakes": {
+        "W końcu się rozstaliśmy.": {
+          "ru": "Это «В конце концов мы расстались.» Jak спрашивает, каким образом.",
+          "en": "This says “In the end we split up.” Jak asks in what way."
+        },
+        "Znamy ten pociąg.": {
+          "ru": "Это «Мы знаем этот поезд.» Jak спрашивает, каким образом.",
+          "en": "This says “We know this train.” Jak asks in what way."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sto-013",
+      "kind": "listen",
+      "accepted": [
+        "Od razu zadzwoniłem na policję."
+      ],
+      "extra": [
+        "klucze",
+        "temu"
+      ],
+      "translation": {
+        "ru": "Я сразу позвонил в полицию.",
+        "en": "I called the police at once. (A man says this.)"
+      },
+      "reason": {
+        "ru": "od razu: сразу.",
+        "en": "od razu: at once."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-sto-014",
+      "kind": "listen",
+      "accepted": [
+        "Dawno temu był tu las."
+      ],
+      "extra": [
+        "zadzwoniłem",
+        "zgasło"
+      ],
+      "translation": {
+        "ru": "Давным-давно здесь был лес.",
+        "en": "Long ago there was a forest here."
+      },
+      "reason": {
+        "ru": "dawno temu: давно, давным-давно.",
+        "en": "dawno temu: long ago."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

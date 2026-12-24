@@ -385,6 +385,134 @@
         "second_reading"
       ],
       "human_reviewed": false
+    },
+    {
+      "id": "pl-fst-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "To jest kawa.",
+        "To jest pani Nowak.",
+        "Tu jestem."
+      ],
+      "accepted": [
+        "To jest kawa."
+      ],
+      "say": "Co to jest?",
+      "translation": {
+        "ru": "Что это?",
+        "en": "What is this?"
+      },
+      "reason": {
+        "ru": "«Это кофе.» Co спрашивает о вещи, а не о человеке.",
+        "en": "“This is coffee.” Co asks about a thing, not about a person."
+      },
+      "mistakes": {
+        "To jest pani Nowak.": {
+          "ru": "Это «Это пани Новак.» Co спрашивает о вещи, а не о человеке.",
+          "en": "This says “This is Mrs Nowak.” Co asks about a thing, not about a person."
+        },
+        "Tu jestem.": {
+          "ru": "Это «Я здесь.» Co спрашивает о вещи, а не о человеке.",
+          "en": "This says “Here I am.” Co asks about a thing, not about a person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-fst-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "To jest mapa.",
+        "Jest tam.",
+        "Nie rozumiem pani Nowak."
+      ],
+      "accepted": [
+        "Jest tam."
+      ],
+      "say": "Gdzie jest pan Nowak?",
+      "translation": {
+        "ru": "Где пан Новак?",
+        "en": "Where is Mr Nowak?"
+      },
+      "reason": {
+        "ru": "«Он там.» Gdzie это «где», в ответе место.",
+        "en": "“He is there.” Gdzie is “where”, so the answer is a place."
+      },
+      "mistakes": {
+        "To jest mapa.": {
+          "ru": "Это «Это карта.» Gdzie это «где», в ответе место.",
+          "en": "This says “This is a map.” Gdzie is “where”, so the answer is a place."
+        },
+        "Nie rozumiem pani Nowak.": {
+          "ru": "Это «Я не понимаю пани Новак.» Gdzie это «где», в ответе место.",
+          "en": "This says “I do not understand Mrs Nowak.” Gdzie is “where”, so the answer is a place."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-fst-013",
+      "kind": "listen",
+      "accepted": [
+        "Ja jestem Anna, a ty?"
+      ],
+      "extra": [
+        "miejsce",
+        "toaleta"
+      ],
+      "translation": {
+        "ru": "Я Анна, а ты?",
+        "en": "I am Anna, and you?"
+      },
+      "reason": {
+        "ru": "ja: я.",
+        "en": "ja: I."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-fst-014",
+      "kind": "listen",
+      "accepted": [
+        "Tu jest wolne miejsce."
+      ],
+      "extra": [
+        "angielsku",
+        "pani"
+      ],
+      "translation": {
+        "ru": "Здесь есть свободное место.",
+        "en": "There is a free seat here."
+      },
+      "reason": {
+        "ru": "tu: здесь.",
+        "en": "tu: here."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
     }
   ]
 }

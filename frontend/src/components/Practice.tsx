@@ -9,6 +9,7 @@ import { BackLink } from "./BackLink";
 import { EndingExercise } from "./EndingExercise";
 import { Finish, type Learned } from "./Finish";
 import { Notice } from "./Notice";
+import { ReplyExercise } from "./ReplyExercise";
 import { RuleDialog } from "./RuleDialog";
 import { SentenceExercise } from "./SentenceExercise";
 import { Skeleton } from "./Skeleton";
@@ -19,6 +20,20 @@ export function buildQueue(exercises: Exercise[]): string[] {
   const idsIn = (state: Exercise["state"]) =>
     exercises.filter((exercise) => exercise.state === state).map((exercise) => exercise.id);
   return [...idsIn("due"), ...idsIn("new"), ...idsIn("again")];
+}
+
+/** The last words of a topic are written from memory at once. */
+const TYPED_WORDS = 3;
+
+/** A word is chosen the first time. It is written when it comes back, or stands near the end of a
+ * list of words: by then the other words are familiar. */
+export function isFromMemory(exercise: Exercise, exercises: Exercise[], isRepeated: boolean) {
+  if (exercise.kind !== "word") return false;
+  if (exercise.state !== "new" || isRepeated) return true;
+  const words = exercises.filter(({ kind, skill }) => kind === "word" && skill === exercise.skill);
+  const isLate = words.slice(-TYPED_WORDS).some(({ id }) => id === exercise.id);
+  // Somebody at the very start has not seen enough words yet.
+  return exercise.page === "words" && words.length > 2 * TYPED_WORDS && isLate;
 }
 
 /** "Piję kaw", "ę", "." and the solution "Piję kawę." make "Piję kaw[ę]." */
@@ -196,12 +211,10 @@ export function Practice({ skillCode, back, following }: Props) {
         <EndingExercise
           {...shared}
           key={key}
-          // A word is chosen the first time. When it comes back, it has to be remembered.
-          isTyped={
-            current.kind === "word" &&
-            (current.state !== "new" || queue.indexOf(current.id) < index)
-          }
+          isTyped={isFromMemory(current, atStart, queue.indexOf(current.id) < index)}
         />
+      ) : current.kind === "reply" ? (
+        <ReplyExercise {...shared} key={key} />
       ) : (
         <SentenceExercise {...shared} key={key} />
       )}

@@ -5,6 +5,7 @@ import { useI18n } from "../i18n";
 import { useTargetLanguage } from "../targetLanguage";
 import { Feedback, NextActions } from "./Answered";
 import { ListenButton } from "./ListenButton";
+import { Translation } from "./Translation";
 import { TypedInput } from "./TypedInput";
 
 interface Props {
@@ -67,9 +68,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
   return (
     <section className="exercise">
       <div className="phrase-side">
-        <p key={exercise.translation} className="translation swap">
-          {exercise.translation}
-        </p>
+        <Translation exercise={exercise} isAnswered={Boolean(result)} />
         <h1 className="phrase" lang={language} style={{ "--letters": letters } as CSSProperties}>
           <span className="line line-start">{exercise.before.slice(0, split)}</span>
           <span className="line">

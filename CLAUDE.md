@@ -57,7 +57,8 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
   this file). Folders, tables and containers keep neutral names, because the name may change.
 - Schema changes go through Alembic migrations.
 - Keep it light: two containers, 256 MB each. Do not add Redis, queues or local models.
-- No paid or external service in the MVP. AI, voice and cloud come later.
+- No paid or external service in the MVP. AI and cloud come later. Speech is recorded once into files with a
+  free program; the running app contains no voice model.
 
 ## Rules of the content
 
@@ -71,9 +72,15 @@ From `frontend/`: `npm ci`, then `npm run lint && npm test && npm run build`.
   exercise needs `form`, for example `past:sg:f:1`; the names are described in `verb_forms`.
 - Topics of `pl.numbers` and `pl.sentences` have `tables` on the rule page: any rows, for example the hours. Their
   exercises set `form` when the case matters: `sg:loc:f`. The rest is only checked for existing words.
+- A word topic has 10 words to choose, 2 of the kind `reply` (only one option may answer what was said) and
+  2 of the kind `listen` (one sentence, without digits).
 - Topics of `<language>.sounds` (A0) have a page in `letters/` and exercises of the kind `sound`. The question
   must make sense without the voice.
+- Every language needs `about.json`: the flag and short facts, each with a source.
 - In rule pages the ending is in brackets: `Piję kaw[ę].` An example of another case sets `case`.
+- Every new or changed text that is read aloud needs a recording: run `tools/record_speech.py`, then
+  `tools/audio.py pack`, and upload the archive before the pull request (how: at the top of both files).
+  Recordings never go to git. `test_speech.py` fails without them.
 - `human_reviewed` stays `false` until a fluent speaker has read the item.
 - Never copy texts from official exams.
 
