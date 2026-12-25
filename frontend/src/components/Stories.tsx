@@ -3,6 +3,7 @@ import { type FormEvent, useEffect, useRef, useState } from "react";
 import { api, type HomeData, type Story, type StoryCard, type StoryStep } from "../api/client";
 import { useI18n } from "../i18n";
 import { storiesPath } from "../map";
+import { useOptionKeys } from "../optionKeys";
 import { codePath, Link } from "../router";
 import { playSound } from "../sound";
 import { useTargetLanguage } from "../targetLanguage";
@@ -82,6 +83,10 @@ function Answer({ code, number, step, onDone }: AnswerProps) {
   const field = useRef<HTMLInputElement>(null);
   const attempt = useMutation({ mutationFn: (text: string) => api.answerStory(code, number, text) });
   const result = attempt.data;
+  useOptionKeys(step.options.length, !result && !attempt.isPending, (index) => {
+    const option = step.options[index];
+    if (option !== undefined) attempt.mutate(option);
+  });
   const send = (event: FormEvent) => {
     event.preventDefault();
     if (typed.trim() && !result) attempt.mutate(typed);
@@ -113,11 +118,13 @@ function Answer({ code, number, step, onDone }: AnswerProps) {
           // Longer than an ending: a whole word needs a wider button.
           data-words={step.options.some((option) => option.length > 5)}
         >
-          {step.options.map((option) => (
+          {step.options.map((option, index) => (
             <button
               key={option}
               type="button"
               lang={language}
+              data-key={index + 1}
+              aria-keyshortcuts={String(index + 1)}
               aria-label={option || t("storyNoEnding")}
               aria-pressed={attempt.variables === option && !attempt.isError}
               data-result={result && (option === right ? "right" : attempt.variables === option ? "wrong" : "other")}
@@ -179,11 +186,14 @@ function Reading({ story, home }: { story: Story; home: HomeData }) {
   // What has been said in this visit. The server sends the text only of the steps behind.
   const [said, setSaid] = useState<Record<number, string>>({});
   const end = useRef<HTMLDivElement>(null);
+  const go = useRef<HTMLButtonElement>(null);
   const isFirst = useRef(true);
   const save = useMutation({
     scope: { id: story.code },
     mutationFn: (count: number) => api.saveStory(story.code, count),
   });
+  // Enter goes on through the whole story.
+  useEffect(() => go.current?.focus({ preventScroll: true }), [step]);
   const goTo = (count: number) => {
     setStep(count);
     save.mutate(count);
@@ -250,7 +260,7 @@ function Reading({ story, home }: { story: Story; home: HomeData }) {
           </div>
         </div>
       ) : (
-        <button type="button" className="primary story-go" onClick={() => goTo(step + 1)}>
+        <button ref={go} type="button" className="primary story-go" onClick={() => goTo(step + 1)}>
           {t(step + 1 === story.steps.length ? "finish" : "next")}
         </button>
       )}

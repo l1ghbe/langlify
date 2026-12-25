@@ -13,6 +13,8 @@ export interface Learned {
 interface Props {
   /** What the practice was about. null: a repetition of all topics. */
   topic: string | null;
+  /** Only a few phrases: another title. */
+  isShort?: boolean;
   learned: Learned | null;
   total: number;
   /** Phrases with a mistake: each of them comes back tomorrow. */
@@ -27,7 +29,7 @@ const lettersInLine = (text: string) => {
 };
 
 /** The end of a practice shows what has been learned, and not only that it is over. */
-export function Finish({ topic, learned, total, mistakes, children }: Props) {
+export function Finish({ topic, isShort = false, learned, total, mistakes, children }: Props) {
   const { t, plural } = useI18n();
   // One topic is not the whole day.
   const done = topic ? "topicDone" : "doneTitle";
@@ -37,7 +39,7 @@ export function Finish({ topic, learned, total, mistakes, children }: Props) {
   return (
     <section className="finish">
       <p className="finish-topic">
-        {topic ? `${t("finished")} ${topic}` : t("finishedMistakes")}
+        {topic ? `${t("finished")} ${topic}` : t(isShort ? "minuteDone" : "finishedMistakes")}
       </p>
       <h1
         ref={title}

@@ -587,6 +587,8 @@ class PlanDayOut(BaseModel):
 
 class PlanOut(BaseModel):
     goal: int
+    # One repetition never has more phrases than this.
+    portion: int
     days: list[PlanDayOut]
 
 
@@ -651,6 +653,16 @@ class CheckpointOut(BaseModel):
     level: str
 
 
+class HookOut(BaseModel):
+    """A word that is easy to remember, because Russian or English has a relative of it."""
+
+    word: str
+    meaning: str
+    note: str
+    # The part of a topic that has this word.
+    code: str
+
+
 class HomeOut(BaseModel):
     language: str
     letters: str
@@ -665,6 +677,7 @@ class HomeOut(BaseModel):
     sections: list[SectionOut]
     stories: list[StoryCardOut]
     keys: KeysProgressOut
+    hook: HookOut | None
 
 
 class SkillOut(BaseModel):

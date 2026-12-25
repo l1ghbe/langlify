@@ -26,6 +26,7 @@ from app.api.schemas import (
     ExerciseOut,
     FoundKeyOut,
     HomeOut,
+    HookOut,
     KeyGuessIn,
     KeyGuessOut,
     KeyOut,
@@ -198,7 +199,9 @@ def read_day_plan(
 ) -> PlanOut:
     """Yesterday, today and five days ahead. `offset`: minutes from the user's time to UTC."""
     days = read_plan(session, user, now, timedelta(minutes=offset))
-    return PlanOut(goal=DAY_GOAL, days=[PlanDayOut(**asdict(day)) for day in days])
+    return PlanOut(
+        goal=DAY_GOAL, portion=REVIEW_SIZE, days=[PlanDayOut(**asdict(day)) for day in days]
+    )
 
 
 @router.get("/home")
@@ -234,6 +237,7 @@ def read_home_screen(
         )
 
     following = home.next_part
+    hook = home.hook
     return HomeOut(
         language=user.target_language,
         letters=letters_of(user.target_language),
@@ -288,6 +292,14 @@ def read_home_screen(
         ],
         stories=[StoryCardOut.of(item, language) for item in list_stories(session, user)],
         keys=KeysProgressOut(found=sum(is_found for _, is_found in keys), total=len(keys)),
+        hook=HookOut(
+            word=hook[1].word,
+            meaning=hook[1].meaning.in_language(language),
+            note=hook[1].note.in_language(language),
+            code=hook[0].skill.code,
+        )
+        if hook and hook[1].note
+        else None,
     )
 
 

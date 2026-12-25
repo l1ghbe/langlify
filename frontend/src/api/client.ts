@@ -55,6 +55,8 @@ export interface Me {
 export interface Plan {
   /** Phrases for a day. */
   goal: number;
+  /** One repetition never has more phrases than this. */
+  portion: number;
   /** Yesterday, today and five days ahead. */
   days: {
     date: string;
@@ -433,6 +435,8 @@ export interface HomeData {
   stories: StoryCard[];
   /** total 0: this pair of languages has no keys yet. */
   keys: { found: number; total: number };
+  /** A word that has been met, tied to a word of another language. Another one every day. */
+  hook: { word: string; meaning: string; note: string; code: string } | null;
 }
 
 export interface Skill {

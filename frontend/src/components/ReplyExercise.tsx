@@ -1,6 +1,7 @@
 import { useMutation } from "@tanstack/react-query";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
+import { useOptionKeys } from "../optionKeys";
 import { useTargetLanguage } from "../targetLanguage";
 import { Feedback, NextActions } from "./Answered";
 import { ListenButton } from "./ListenButton";
@@ -19,6 +20,10 @@ export function ReplyExercise({ exercise, isLast, onNext, onOpenRule }: Props) {
   const language = useTargetLanguage();
   const attempt = useMutation({ mutationFn: (reply: string) => api.answer(exercise.id, reply) });
   const result = attempt.data;
+  useOptionKeys(exercise.options.length, !result && !attempt.isPending, (index) => {
+    const option = exercise.options[index];
+    if (option !== undefined) attempt.mutate(option);
+  });
   return (
     <section className="exercise reply">
       <div className="phrase-side">
@@ -36,12 +41,14 @@ export function ReplyExercise({ exercise, isLast, onNext, onOpenRule }: Props) {
           wrong={t("wrongReply")}
         />
         <div className="replies">
-          {exercise.options.map((option) => (
+          {exercise.options.map((option, index) => (
             <button
               key={option}
               type="button"
               lang={language}
               className="ending"
+              data-key={index + 1}
+              aria-keyshortcuts={String(index + 1)}
               aria-pressed={attempt.variables === option && !attempt.isError}
               data-result={
                 result &&
