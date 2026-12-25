@@ -321,25 +321,38 @@ def test_a_whole_sentence_is_the_answer(client: TestClient) -> None:
     assert answer(translate, "To samochod mojej siostry")["verdict"] == "missing_marks"
 
 
-def test_the_week_follows_the_calendar_of_the_user(client: TestClient, clock: Clock) -> None:
-    exercise = client.get(SKILL).json()["exercises"][0]
-    url = f"/api/exercises/{exercise['id']}/attempts"
+def test_the_plan_follows_the_calendar_of_the_user(client: TestClient, clock: Clock) -> None:
+    exercises = client.get(SKILL).json()["exercises"]
+    url = f"/api/exercises/{exercises[0]['id']}/attempts"
     client.post(url, json={"answer": "a"})
     # 23:30 in UTC is already tomorrow in Warsaw.
     clock.now = clock.now.replace(hour=23, minute=30)
     client.post(url, json={"answer": "a"})
 
-    def days(offset: int) -> list[tuple[str, int]]:
-        week = client.get(f"/api/activity?offset={offset}").json()
-        assert len(week) == 7
-        return [(day["date"], day["answers"]) for day in week if day["answers"]]
+    def plan(offset: int = 0) -> dict[str, Any]:
+        result: dict[str, Any] = client.get(f"/api/plan?offset={offset}").json()
+        return result
 
-    assert days(0) == [("2027-01-01", 2)]
-    assert days(-60) == [("2027-01-01", 1), ("2027-01-02", 1)]
-    # Two wrong answers to one phrase are one phrase tomorrow.
-    ahead = client.get("/api/activity").json()
-    assert [day["due"] for day in ahead] == [0, 0, 1, 0, 0, 0, 0]
-    assert client.get("/api/activity?offset=9999").status_code == 422
+    # Two answers to one phrase are one phrase, today and tomorrow.
+    assert plan()["done"] == 1
+    tomorrow = {"date": "2027-01-02", "phrases": 1, "mistakes": 1, "topics": ["biernik"]}
+    assert plan()["days"] == [tomorrow]
+    assert [day["date"] for day in plan(-60)["days"]] == ["2027-01-03"]
+    # What was right comes back in a week.
+    verdicts = [
+        client.post(
+            f"/api/exercises/{item['id']}/attempts", json={"answer": item["options"][0]}
+        ).json()["verdict"]
+        for item in exercises[1:10]
+    ]
+    right = verdicts.count("correct")
+    assert 0 < right < 9
+    assert [(day["date"], day["phrases"], day["mistakes"]) for day in plan()["days"]] == [
+        ("2027-01-02", 10 - right, 10 - right),
+        ("2027-01-08", right, 0),
+    ]
+    assert plan()["done"] == 10
+    assert client.get("/api/plan?offset=9999").status_code == 422
     assert client.get("/api/home").json()["letters"] == "ąćęłńóśźż"
 
 

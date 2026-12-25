@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { cleanup, render, screen, waitFor } from "@testing-library/react";
+import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { App } from "./App";
@@ -92,11 +92,14 @@ beforeEach(() => {
     { code: "de", name: "Deutsch", title: { ru: "Немецкий", en: "German" }, hello: "Hallo!", about: { ru: "Начало", en: "The start" }, flag: { direction: "rows", bands: [{ color: "#000000", size: 1 }, { color: "#DD0000", size: 1 }] }, fact: { ru: "Самый частый в ЕС", en: "Most common in the EU" } },
   ]);
   vi.spyOn(api, "home").mockResolvedValue(home);
-  vi.spyOn(api, "activity").mockResolvedValue([
-    { date: "2026-12-21", answers: 0, due: 0 },
-    { date: "2026-12-22", answers: 3, due: 0 },
-    { date: "2026-12-23", answers: 0, due: 2 },
-  ]);
+  vi.spyOn(api, "plan").mockResolvedValue({
+    done: 3,
+    goal: 15,
+    days: [
+      { date: "2026-12-23", phrases: 2, mistakes: 2, topics: ["biernik"] },
+      { date: "2026-12-29", phrases: 25, mistakes: 0, topics: ["biernik", "narzędnik", "dom"] },
+    ],
+  });
   vi.spyOn(api, "due").mockResolvedValue([]);
   vi.spyOn(api, "rule").mockImplementation(async (code) => ({
     kind: "words",
@@ -435,9 +438,14 @@ test("a long section opens on the level of the user", async () => {
   expect(screen.queryByRole("link", { name: /słowo4/ })).toBeNull();
 });
 
-test("the week tells what comes back, and practice leads on to the next topic", async () => {
+test("the plan tells what comes back and why, and practice leads on to the next topic", async () => {
   renderApp();
-  expect(await screen.findByText("Завтра: 2 фразы")).toBeTruthy();
+  expect(await screen.findByText(/3 из 15 фраз/)).toBeTruthy();
+  const days = within(screen.getByRole("region", { name: "План" })).getAllByRole("listitem");
+  expect(days[0]?.textContent).toContain("Повторить 2 фразы" + "Здесь были ошибки");
+  expect(days[1]?.textContent).toContain("вторник29 декабря");
+  expect(days[1]?.textContent).toContain("Повторить 25 фразБыли верными");
+  expect(days[1]?.textContent).toContain("biernik; narzędnik и ещё 1");
   await userEvent.click(screen.getByRole("link", { name: /biernik.*4 из 10/ }));
   expect((await screen.findByRole("link", { name: "← Падежи" })).getAttribute("href")).toBe(
     "/pl/cases",

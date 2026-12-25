@@ -603,6 +603,7 @@ An attempt and its review card are saved in one transaction.
 | --- | --- |
 | `GET /api/languages` | What can be learned. Open before signing in |
 | `GET /api/home` | What is due today, the roadmap, all sections and topics with their progress |
+| `GET /api/plan` | Phrases done today, the goal, and the days ahead when phrases come back |
 | `GET /api/exams/{code}` | The parts of the exam, its dates and the topics it requires. The progress of topics comes from `GET /api/home` |
 | `GET /api/exams/{code}/parts/{part}` | How to approach a part of the exam, and its texts with questions, without the answers |
 | `POST /api/exams/{code}/parts/{part}/tasks/{task}/check` | Checks all answers to one text and explains them. Nothing is saved |
@@ -664,8 +665,10 @@ from the content, so a new language needs no code. The sign-in screen names the 
 **Today**, at the top of the home screen: how many phrases are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
 roadmap. **The next step is the title** ("Who is it? What is it?"), with one example: the largest words on
-the screen say what to do. After the first answers there is a week: yesterday, today and five days ahead,
-with the number of phrases that come back. It is a reason to return and never a streak.
+the screen say what to do. After the first answers there is a **plan**: how many of the 15
+phrases of the day are done, and a row for each of the next seven days when something comes back. A row says it
+in words: the day, how many phrases, why (mistakes, or right answers to check again) and from which topics.
+Only the language being learned counts. It is a reason to return and never a streak: a missed day is not shown.
 
 **The way through a level** has no dead end. When the topics of the user's level are done and nothing is
 due, Today leads to the test of the level (or to the mock exam, if the level has one). After a weak
