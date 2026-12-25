@@ -1212,15 +1212,20 @@ html:has(.day-panel[open]) {
   background: var(--pink);
   color: var(--green);
 }
+/* The words are as large as the longest line allows. */
+.key-side,
+.key-guess {
+  container-type: inline-size;
+}
 .key-pairs {
   display: grid;
-  gap: 6px;
+  gap: 16px;
   margin: 32px 0 0;
   padding: 0;
   list-style: none;
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(44px, 12vw, 76px);
+  font-size: clamp(38px, 100cqi / (var(--letters) * 0.45), 72px);
   line-height: 1.12;
   color: var(--pink);
 }
@@ -1255,7 +1260,7 @@ html:has(.day-panel[open]) {
 .key-word {
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(76px, 21vw, 150px);
+  font-size: min(150px, 100cqi / (var(--letters) * 0.5));
   line-height: 1.1;
   color: var(--pink);
 }
@@ -1361,13 +1366,8 @@ html:has(.day-panel[open]) {
 @media (min-width: 900px) {
   .key-game {
     display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
     column-gap: clamp(40px, 5vw, 72px);
-  }
-  /* Both sides get smaller together, so that the longest pair leaves room for the question. */
-  .key-pairs {
-    align-content: start;
-    font-size: clamp(44px, 5.4vw, 72px);
   }
   .key-guess {
     margin-top: 32px;
@@ -1376,7 +1376,7 @@ html:has(.day-panel[open]) {
     border-left: 3px solid var(--pink);
   }
   .key-word {
-    font-size: clamp(76px, 8.6vw, 116px);
+    font-size: min(116px, 100cqi / (var(--letters) * 0.5));
   }
   .key-rule {
     grid-column: 1 / -1;
@@ -1913,8 +1913,8 @@ html[data-motion="off"] .finish::before {
 }
 
 .burst {
-  position: fixed;
-  inset: 0;
+  position: absolute;
+  inset: 0 0 auto;
   z-index: 40;
   overflow: hidden;
   pointer-events: none;
