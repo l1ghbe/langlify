@@ -50,6 +50,16 @@
             "pl.words.first",
             "pl.words.signs"
           ]
+        },
+        {
+          "title": {
+            "ru": "Я, ты и предметы вокруг",
+            "en": "You, me and the things around"
+          },
+          "parts": [
+            "pl.sentence.who",
+            "pl.sentence.gender"
+          ]
         }
       ]
     },
@@ -1891,6 +1901,48 @@
         "en": "Describe, compare and join two thoughts into one."
       },
       "topics": [
+        {
+          "code": "pl.sentence.who",
+          "name": "ja, ty, on, ona",
+          "title": {
+            "ru": "Я, ты, он, она",
+            "en": "I, you, he, she"
+          },
+          "example": {
+            "text": "Ja [jestem] Anna.",
+            "translation": {
+              "ru": "Я Анна.",
+              "en": "I am Anna."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sentence.who",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "pl.sentence.gender",
+          "name": "ten, ta, to",
+          "title": {
+            "ru": "Он, она, оно у предметов",
+            "en": "Things are he, she or it"
+          },
+          "example": {
+            "text": "[Ta] kawa jest dobra.",
+            "translation": {
+              "ru": "Этот кофе хороший.",
+              "en": "This coffee is good."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sentence.gender",
+              "level": "A0"
+            }
+          ]
+        },
         {
           "code": "pl.sentence.adjectives",
           "name": "przymiotnik",

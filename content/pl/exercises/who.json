@@ -1,0 +1,496 @@
+{
+  "skill": "pl.sentence.who",
+  "sources": [
+    "https://elon.io/grammar/polish/verbs/present/byc-present",
+    "https://elon.io/grammar/polish/pronouns/personal/overview",
+    "https://elon.io/grammar/polish/pronouns/personal/oni-vs-one"
+  ],
+  "exercises": [
+    {
+      "id": "pl-who-001",
+      "kind": "word",
+      "before": "",
+      "after": " jestem Ewa, a to jest Marek.",
+      "options": [
+        "Ty",
+        "On",
+        "Ja"
+      ],
+      "accepted": [
+        "Ja"
+      ],
+      "translation": {
+        "ru": "Я Ева, а это Марек.",
+        "en": "I am Ewa and this is Marek."
+      },
+      "reason": {
+        "ru": "О себе: ja jestem.",
+        "en": "About yourself: ja jestem."
+      },
+      "mistakes": {
+        "Ty": {
+          "ru": "Ty это «ты»: ty jesteś.",
+          "en": "Ty is “you”: ty jesteś."
+        },
+        "On": {
+          "ru": "On это «он»: on jest.",
+          "en": "On is “he”: on jest."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-002",
+      "kind": "word",
+      "before": "Ja ",
+      "after": " Olga.",
+      "options": [
+        "jesteś",
+        "jestem",
+        "jest"
+      ],
+      "accepted": [
+        "jestem"
+      ],
+      "translation": {
+        "ru": "Я Ольга.",
+        "en": "I am Olga."
+      },
+      "reason": {
+        "ru": "Ja и jestem всегда вместе.",
+        "en": "Ja and jestem always go together."
+      },
+      "mistakes": {
+        "jesteś": {
+          "ru": "Jesteś говорят с ty, «ты».",
+          "en": "Jesteś goes with ty, “you”."
+        },
+        "jest": {
+          "ru": "Jest говорят с on и ona, «он» и «она».",
+          "en": "Jest goes with on and ona, “he” and “she”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-003",
+      "kind": "word",
+      "before": "",
+      "after": " jesteś z Polski?",
+      "options": [
+        "Ty",
+        "Ja",
+        "Ona"
+      ],
+      "accepted": [
+        "Ty"
+      ],
+      "translation": {
+        "ru": "Ты из Польши?",
+        "en": "Are you from Poland?"
+      },
+      "reason": {
+        "ru": "Jesteś бывает только с ty.",
+        "en": "Jesteś only goes with ty."
+      },
+      "mistakes": {
+        "Ja": {
+          "ru": "Ja это «я»: ja jestem.",
+          "en": "Ja is “I”: ja jestem."
+        },
+        "Ona": {
+          "ru": "Ona это «она»: ona jest.",
+          "en": "Ona is “she”: ona jest."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-004",
+      "kind": "word",
+      "before": "To jest Marek. ",
+      "after": " jest z Warszawy.",
+      "options": [
+        "Ona",
+        "Ja",
+        "On"
+      ],
+      "accepted": [
+        "On"
+      ],
+      "translation": {
+        "ru": "Это Марек. Он из Варшавы.",
+        "en": "This is Marek. He is from Warsaw."
+      },
+      "reason": {
+        "ru": "Марек мужчина, поэтому on.",
+        "en": "Marek is a man, so on."
+      },
+      "mistakes": {
+        "Ona": {
+          "ru": "Ona это «она», а Марек мужчина.",
+          "en": "Ona is “she”, and Marek is a man."
+        },
+        "Ja": {
+          "ru": "Ja это «я»: ja jestem.",
+          "en": "Ja is “I”: ja jestem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-005",
+      "kind": "word",
+      "before": "To jest Anna. ",
+      "after": " jest z Krakowa.",
+      "options": [
+        "On",
+        "Ona",
+        "Ty"
+      ],
+      "accepted": [
+        "Ona"
+      ],
+      "translation": {
+        "ru": "Это Анна. Она из Кракова.",
+        "en": "This is Anna. She is from Kraków."
+      },
+      "reason": {
+        "ru": "Анна женщина, поэтому ona.",
+        "en": "Anna is a woman, so ona."
+      },
+      "mistakes": {
+        "On": {
+          "ru": "On это «он», а Анна женщина.",
+          "en": "On is “he”, and Anna is a woman."
+        },
+        "Ty": {
+          "ru": "Ty это «ты»: ty jesteś.",
+          "en": "Ty is “you”: ty jesteś."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-006",
+      "kind": "word",
+      "before": "To jest dziecko. ",
+      "after": " jest małe.",
+      "options": [
+        "Ono",
+        "On",
+        "Ona"
+      ],
+      "accepted": [
+        "Ono"
+      ],
+      "translation": {
+        "ru": "Это ребёнок. Он маленький.",
+        "en": "This is a child. It is small."
+      },
+      "reason": {
+        "ru": "Dziecko, «ребёнок», кончается на -o: это «оно».",
+        "en": "Dziecko, “child”, ends in -o, so it is an “it”."
+      },
+      "mistakes": {
+        "On": {
+          "ru": "On это «он», а dziecko по-польски «оно».",
+          "en": "On is “he”, but dziecko is an “it”."
+        },
+        "Ona": {
+          "ru": "Ona это «она», а dziecko по-польски «оно».",
+          "en": "Ona is “she”, but dziecko is an “it”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-007",
+      "kind": "word",
+      "before": "",
+      "after": " jesteśmy tutaj, Anna i ja.",
+      "options": [
+        "Wy",
+        "Oni",
+        "My"
+      ],
+      "accepted": [
+        "My"
+      ],
+      "translation": {
+        "ru": "Мы здесь, Анна и я.",
+        "en": "We are here, Anna and I."
+      },
+      "reason": {
+        "ru": "Анна и я это «мы»: my jesteśmy.",
+        "en": "Anna and I are “we”: my jesteśmy."
+      },
+      "mistakes": {
+        "Wy": {
+          "ru": "Wy это «вы, друзья»: wy jesteście.",
+          "en": "Wy is “you, friends”: wy jesteście."
+        },
+        "Oni": {
+          "ru": "Oni это «они»: oni są.",
+          "en": "Oni is “they”: oni są."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-008",
+      "kind": "word",
+      "before": "Marek i Anna, czy ",
+      "after": " jesteście z Polski?",
+      "options": [
+        "my",
+        "wy",
+        "oni"
+      ],
+      "accepted": [
+        "wy"
+      ],
+      "translation": {
+        "ru": "Марек и Анна, вы из Польши?",
+        "en": "Marek and Anna, are you from Poland?"
+      },
+      "reason": {
+        "ru": "Двое друзей: wy jesteście.",
+        "en": "Two friends: wy jesteście."
+      },
+      "mistakes": {
+        "my": {
+          "ru": "My это «мы»: my jesteśmy.",
+          "en": "My is “we”: my jesteśmy."
+        },
+        "oni": {
+          "ru": "Oni это «они»: oni są.",
+          "en": "Oni is “they”: oni są."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-009",
+      "kind": "word",
+      "before": "To są Marek i Adam. ",
+      "after": " są z Polski.",
+      "options": [
+        "Oni",
+        "One",
+        "Wy"
+      ],
+      "accepted": [
+        "Oni"
+      ],
+      "translation": {
+        "ru": "Это Марек и Адам. Они из Польши.",
+        "en": "These are Marek and Adam. They are from Poland."
+      },
+      "reason": {
+        "ru": "Есть мужчины: oni.",
+        "en": "There are men: oni."
+      },
+      "mistakes": {
+        "One": {
+          "ru": "One говорят, когда мужчин среди них нет.",
+          "en": "One is for a group without men."
+        },
+        "Wy": {
+          "ru": "Wy это «вы, друзья»: wy jesteście.",
+          "en": "Wy is “you, friends”: wy jesteście."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-010",
+      "kind": "word",
+      "before": "Dzień dobry! Czy ",
+      "after": " jest z Polski?",
+      "options": [
+        "ty",
+        "wy",
+        "pani"
+      ],
+      "accepted": [
+        "pani"
+      ],
+      "translation": {
+        "ru": "Добрый день! Вы из Польши? (К женщине.)",
+        "en": "Good afternoon! Are you from Poland? (To a woman.)"
+      },
+      "reason": {
+        "ru": "Незнакомой женщине говорят pani.",
+        "en": "To a woman you do not know, say pani."
+      },
+      "mistakes": {
+        "ty": {
+          "ru": "Ty говорят друзьям и детям: ty jesteś.",
+          "en": "Ty is for friends and children: ty jesteś."
+        },
+        "wy": {
+          "ru": "Wy говорят нескольким друзьям: wy jesteście.",
+          "en": "Wy is for several friends: wy jesteście."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-011",
+      "kind": "order",
+      "accepted": [
+        "On jest z Warszawy.",
+        "On z Warszawy jest.",
+        "Z Warszawy jest on.",
+        "Z Warszawy on jest."
+      ],
+      "extra": [
+        "ona",
+        "jesteś"
+      ],
+      "translation": {
+        "ru": "Он из Варшавы.",
+        "en": "He is from Warsaw."
+      },
+      "reason": {
+        "ru": "Он: on jest.",
+        "en": "He is: on jest."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-012",
+      "kind": "order",
+      "accepted": [
+        "Ty jesteś z Polski.",
+        "Ty z Polski jesteś.",
+        "Z Polski jesteś ty.",
+        "Z Polski ty jesteś."
+      ],
+      "extra": [
+        "ja",
+        "jestem"
+      ],
+      "translation": {
+        "ru": "Ты из Польши.",
+        "en": "You are from Poland."
+      },
+      "reason": {
+        "ru": "Ты: ty jesteś.",
+        "en": "You are: ty jesteś."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-013",
+      "kind": "correct",
+      "accepted": [
+        "My jesteśmy tutaj."
+      ],
+      "wrong": "My jesteście tutaj.",
+      "translation": {
+        "ru": "Мы здесь.",
+        "en": "We are here."
+      },
+      "reason": {
+        "ru": "Конец -śmy это «мы», а -ście это «вы».",
+        "en": "The end -śmy is “we”, -ście is “you”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-who-014",
+      "kind": "translate",
+      "accepted": [
+        "Ona jest z Polski.",
+        "Jest z Polski.",
+        "Ona z Polski jest.",
+        "Z Polski jest ona.",
+        "Z Polski jest.",
+        "Ona pochodzi z Polski.",
+        "Pochodzi z Polski."
+      ],
+      "hint": "ona, być, z, Polska",
+      "translation": {
+        "ru": "Она из Польши.",
+        "en": "She is from Poland."
+      },
+      "reason": {
+        "ru": "Она: ona jest.",
+        "en": "She is: ona jest."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

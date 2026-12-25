@@ -20,8 +20,8 @@
         "en": "First steps"
       },
       "about": {
-        "ru": "Узнаешь буквы и звуки, прочитаешь слово вслух и поздороваешься.",
-        "en": "Learn the letters and sounds, read a word aloud and say hello."
+        "ru": "Узнаешь звуки, поздороваешься, скажешь «я, ты, он» и поймёшь, где он, а где она.",
+        "en": "Learn the sounds, say hello, say “I, you, he” and tell “he” words from “she” words."
       },
       "start": {
         "ru": "Начинаю с нуля",
@@ -45,6 +45,16 @@
           },
           "parts": [
             "es.words.start"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Я, ты и предметы вокруг",
+            "en": "You, me and the things around"
+          },
+          "parts": [
+            "es.sentence.who",
+            "es.article.gender.a0"
           ]
         }
       ]
@@ -389,8 +399,20 @@
           },
           "parts": [
             {
+              "code": "es.article.gender.a0",
+              "level": "A0",
+              "title": {
+                "ru": "Первое знакомство",
+                "en": "First look"
+              }
+            },
+            {
               "code": "es.article.gender",
-              "level": "A1"
+              "level": "A1",
+              "title": {
+                "ru": "Un, una и обманщики",
+                "en": "Un, una and the tricky ones"
+              }
             }
           ]
         },
@@ -966,6 +988,27 @@
         "en": "How to ask, say no and join words."
       },
       "topics": [
+        {
+          "code": "es.sentence.who",
+          "name": "yo, tú, él, ella",
+          "title": {
+            "ru": "Я, ты, он, она",
+            "en": "I, you, he, she"
+          },
+          "example": {
+            "text": "Yo [soy] Ana.",
+            "translation": {
+              "ru": "Я Ана.",
+              "en": "I am Ana."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sentence.who",
+              "level": "A0"
+            }
+          ]
+        },
         {
           "code": "es.sentence.questions",
           "name": "¿Qué? ¿Dónde? No.",

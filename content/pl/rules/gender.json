@@ -1,0 +1,190 @@
+{
+  "skill": "pl.sentence.gender",
+  "name": "ten, ta, to",
+  "title": {
+    "ru": "Он, она, оно у предметов",
+    "en": "Things are he, she or it"
+  },
+  "idea": {
+    "text": {
+      "ru": "Три рода, как в русском, и смотреть нужно туда же: на конец слова. Dom это «он», kawa «она», mleko «оно».",
+      "en": "In Polish every thing is a “he”, a “she” or an “it”. The end of the word tells which."
+    },
+    "example": {
+      "text": "ten dom, ta kaw[a], to mlek[o]",
+      "translation": {
+        "ru": "этот дом, этот кофе, это молоко",
+        "en": "this house, this coffee, this milk"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Согласная на конце: это «он», перед словом ten.",
+        "en": "It ends in a consonant: a “he”, with ten."
+      },
+      "example": {
+        "text": "[Ten] telefon jest nowy.",
+        "translation": {
+          "ru": "Этот телефон новый.",
+          "en": "This phone is new."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "На конце -a: это «она», перед словом ta.",
+        "en": "It ends in -a: a “she”, with ta."
+      },
+      "example": {
+        "text": "[Ta] książka jest nowa.",
+        "translation": {
+          "ru": "Эта книга новая.",
+          "en": "This book is new."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "На конце -o или -e: это «оно», перед словом to.",
+        "en": "It ends in -o or -e: an “it”, with to."
+      },
+      "example": {
+        "text": "[To] okno jest duże.",
+        "translation": {
+          "ru": "Это окно большое.",
+          "en": "This window is big."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Конец слова подсказывает",
+        "en": "The end of the word helps"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он: on",
+            "en": "he: on"
+          },
+          "base": null,
+          "form": "[ten] dom",
+          "note": {
+            "ru": "Согласная: chleb, telefon, sok.",
+            "en": "A consonant: chleb (bread), telefon, sok (juice)."
+          }
+        },
+        {
+          "who": {
+            "ru": "она: ona",
+            "en": "she: ona"
+          },
+          "base": null,
+          "form": "[ta] kaw[a]",
+          "note": {
+            "ru": "На -a: woda, herbata, mama.",
+            "en": "-a: woda (water), herbata (tea), mama."
+          }
+        },
+        {
+          "who": {
+            "ru": "оно: ono",
+            "en": "it: ono"
+          },
+          "base": null,
+          "form": "[to] mlek[o]",
+          "note": {
+            "ru": "На -o и -e: okno, morze.",
+            "en": "-o and -e: okno (window), morze (sea)."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Немного исключений",
+        "en": "A few exceptions"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "на -a, но мужчина",
+            "en": "-a, but a man"
+          },
+          "base": null,
+          "form": "[ten] kolega",
+          "note": {
+            "ru": "Коллега или приятель. Так же tata, «папа».",
+            "en": "A friend or colleague. So is tata, “dad”."
+          }
+        },
+        {
+          "who": {
+            "ru": "согласная, но «она»",
+            "en": "a consonant, but a “she”"
+          },
+          "base": null,
+          "form": "[ta] noc",
+          "note": {
+            "ru": "Ночь. Как и в русском.",
+            "en": "Night."
+          }
+        },
+        {
+          "who": {
+            "ru": "на -ę, «оно»",
+            "en": "-ę, an “it”"
+          },
+          "base": null,
+          "form": "[to] imię",
+          "note": {
+            "ru": "Имя. Как и в русском.",
+            "en": "A first name."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Род иногда не такой, как в русском: кофе по-польски всегда «она».",
+        "en": "It says nothing about the thing itself: coffee is a “she”, milk is an “it”."
+      },
+      "example": {
+        "text": "[Ta] kawa jest dobra.",
+        "translation": {
+          "ru": "Этот кофе хороший.",
+          "en": "This coffee is good."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "To в начале фразы бывает и просто «это», для любого рода: To jest dom.",
+        "en": "To at the start can also be a plain “this is”, for any gender: To jest dom."
+      },
+      "example": {
+        "text": "[To] jest dom.",
+        "translation": {
+          "ru": "Это дом.",
+          "en": "This is a house."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/nouns/gender/overview",
+    "https://elon.io/grammar/polish/pronouns/demonstrative/ten-ta-to"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
