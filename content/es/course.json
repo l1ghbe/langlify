@@ -40,11 +40,13 @@
         },
         {
           "title": {
-            "ru": "Первые слова",
-            "en": "First words"
+            "ru": "Первые слова и вывески",
+            "en": "First words and signs"
           },
           "parts": [
-            "es.words.start"
+            "es.words.start",
+            "es.words.first",
+            "es.words.signs"
           ]
         },
         {
@@ -99,6 +101,7 @@
             "es.words.looks",
             "es.article.adjectives",
             "es.words.home",
+            "es.words.colours",
             "es.verb.hay"
           ]
         },
@@ -1232,6 +1235,48 @@
           ]
         },
         {
+          "code": "es.words.first",
+          "name": "primeras frases",
+          "title": {
+            "ru": "Первые фразы",
+            "en": "First sentences"
+          },
+          "example": {
+            "text": "¿[Qué] es esto?",
+            "translation": {
+              "ru": "Что это?",
+              "en": "What is this?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.first",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "es.words.signs",
+          "name": "carteles",
+          "title": {
+            "ru": "Вывески и таблички",
+            "en": "Signs"
+          },
+          "example": {
+            "text": "¿Dónde está la [salida]?",
+            "translation": {
+              "ru": "Где выход?",
+              "en": "Where is the exit?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.signs",
+              "level": "A0"
+            }
+          ]
+        },
+        {
           "code": "es.words.about",
           "name": "sobre mí",
           "title": {
@@ -1332,6 +1377,27 @@
           "parts": [
             {
               "code": "es.words.home",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.colours",
+          "name": "los colores",
+          "title": {
+            "ru": "Цвета",
+            "en": "Colours"
+          },
+          "example": {
+            "text": "El tomate es [rojo].",
+            "translation": {
+              "ru": "Помидор красный.",
+              "en": "The tomato is red."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.colours",
               "level": "A1"
             }
           ]

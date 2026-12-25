@@ -1,0 +1,527 @@
+{
+  "skill": "es.words.colours",
+  "sources": [
+    "https://en.wiktionary.org/wiki/color",
+    "https://en.wiktionary.org/wiki/rojo",
+    "https://en.wiktionary.org/wiki/amarillo",
+    "https://en.wiktionary.org/wiki/azul",
+    "https://en.wiktionary.org/wiki/verde",
+    "https://en.wiktionary.org/wiki/negro",
+    "https://en.wiktionary.org/wiki/blanco",
+    "https://en.wiktionary.org/wiki/gris",
+    "https://en.wiktionary.org/wiki/marrón",
+    "https://en.wiktionary.org/wiki/rosa",
+    "https://en.wiktionary.org/wiki/claro",
+    "https://en.wiktionary.org/wiki/oscuro"
+  ],
+  "exercises": [
+    {
+      "id": "es-clr-001",
+      "kind": "word",
+      "before": "El tomate es ",
+      "after": ".",
+      "options": [
+        "azul",
+        "gris",
+        "rojo"
+      ],
+      "accepted": [
+        "rojo"
+      ],
+      "translation": {
+        "ru": "Помидор красный.",
+        "en": "The tomato is red."
+      },
+      "reason": {
+        "ru": "Rojo это красный. J звучит как «х».",
+        "en": "Rojo is red. The j is a throaty “h”."
+      },
+      "mistakes": {
+        "azul": {
+          "ru": "Azul это синий.",
+          "en": "Azul is blue."
+        },
+        "gris": {
+          "ru": "Gris это серый.",
+          "en": "Gris is grey."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-002",
+      "kind": "word",
+      "before": "El plátano es ",
+      "after": ".",
+      "options": [
+        "negro",
+        "amarillo",
+        "rojo"
+      ],
+      "accepted": [
+        "amarillo"
+      ],
+      "translation": {
+        "ru": "Банан жёлтый.",
+        "en": "The banana is yellow."
+      },
+      "reason": {
+        "ru": "Amarillo это жёлтый.",
+        "en": "Amarillo is yellow."
+      },
+      "mistakes": {
+        "negro": {
+          "ru": "Negro это чёрный.",
+          "en": "Negro is black."
+        },
+        "rojo": {
+          "ru": "Rojo это красный.",
+          "en": "Rojo is red."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-003",
+      "kind": "word",
+      "before": "Hace sol y el cielo está ",
+      "after": ".",
+      "options": [
+        "azul",
+        "verde",
+        "negro"
+      ],
+      "accepted": [
+        "azul"
+      ],
+      "translation": {
+        "ru": "Светит солнце, небо голубое.",
+        "en": "It is sunny and the sky is blue."
+      },
+      "reason": {
+        "ru": "Azul это и синий, и голубой.",
+        "en": "Azul is any blue."
+      },
+      "mistakes": {
+        "verde": {
+          "ru": "Verde это зелёный.",
+          "en": "Verde is green."
+        },
+        "negro": {
+          "ru": "Negro это чёрный.",
+          "en": "Negro is black."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-004",
+      "kind": "word",
+      "before": "La ensalada es ",
+      "after": ".",
+      "options": [
+        "rosa",
+        "azul",
+        "verde"
+      ],
+      "accepted": [
+        "verde"
+      ],
+      "translation": {
+        "ru": "Салат зелёный.",
+        "en": "The salad is green."
+      },
+      "reason": {
+        "ru": "Verde на -e не меняется по роду.",
+        "en": "Verde ends in -e and never changes with the gender."
+      },
+      "mistakes": {
+        "rosa": {
+          "ru": "Rosa это розовый.",
+          "en": "Rosa is pink."
+        },
+        "azul": {
+          "ru": "Azul это синий.",
+          "en": "Azul is blue."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-005",
+      "kind": "word",
+      "before": "La casa es ",
+      "after": ".",
+      "options": [
+        "blanco",
+        "blanca",
+        "negro"
+      ],
+      "accepted": [
+        "blanca"
+      ],
+      "translation": {
+        "ru": "Дом белый.",
+        "en": "The house is white."
+      },
+      "reason": {
+        "ru": "La casa, поэтому blanca.",
+        "en": "La casa, so blanca."
+      },
+      "mistakes": {
+        "blanco": {
+          "ru": "La casa это «она», нужно -a.",
+          "en": "La casa is a “she” word: -a."
+        },
+        "negro": {
+          "ru": "Negro это чёрный, и для casa было бы negra.",
+          "en": "Negro is black, and with casa it would be negra."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-006",
+      "kind": "word",
+      "before": "El café sin leche es ",
+      "after": ".",
+      "options": [
+        "negro",
+        "blanco",
+        "verde"
+      ],
+      "accepted": [
+        "negro"
+      ],
+      "translation": {
+        "ru": "Кофе без молока чёрный.",
+        "en": "Coffee without milk is black."
+      },
+      "reason": {
+        "ru": "Negro это чёрный.",
+        "en": "Negro is black."
+      },
+      "mistakes": {
+        "blanco": {
+          "ru": "Blanco это белый.",
+          "en": "Blanco is white."
+        },
+        "verde": {
+          "ru": "Verde это зелёный.",
+          "en": "Verde is green."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-007",
+      "kind": "word",
+      "before": "El chocolate es ",
+      "after": ".",
+      "options": [
+        "azul",
+        "verde",
+        "marrón"
+      ],
+      "accepted": [
+        "marrón"
+      ],
+      "translation": {
+        "ru": "Шоколад коричневый.",
+        "en": "Chocolate is brown."
+      },
+      "reason": {
+        "ru": "Marrón это коричневый.",
+        "en": "Marrón is brown."
+      },
+      "mistakes": {
+        "azul": {
+          "ru": "Azul это синий.",
+          "en": "Azul is blue."
+        },
+        "verde": {
+          "ru": "Verde это зелёный.",
+          "en": "Verde is green."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-008",
+      "kind": "word",
+      "before": "Llueve y el cielo está ",
+      "after": ".",
+      "options": [
+        "rosa",
+        "gris",
+        "verde"
+      ],
+      "accepted": [
+        "gris"
+      ],
+      "translation": {
+        "ru": "Идёт дождь, небо серое.",
+        "en": "It is raining and the sky is grey."
+      },
+      "reason": {
+        "ru": "Gris это серый.",
+        "en": "Gris is grey."
+      },
+      "mistakes": {
+        "rosa": {
+          "ru": "Rosa это розовый.",
+          "en": "Rosa is pink."
+        },
+        "verde": {
+          "ru": "Verde это зелёный.",
+          "en": "Verde is green."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-009",
+      "kind": "word",
+      "before": "No es azul claro, es azul ",
+      "after": ".",
+      "options": [
+        "oscuro",
+        "rojo",
+        "claro"
+      ],
+      "accepted": [
+        "oscuro"
+      ],
+      "translation": {
+        "ru": "Он не голубой, а тёмно-синий.",
+        "en": "It is not light blue, it is dark blue."
+      },
+      "reason": {
+        "ru": "Claro светлый, oscuro тёмный.",
+        "en": "Claro is light, oscuro is dark."
+      },
+      "mistakes": {
+        "rojo": {
+          "ru": "Говорят о том же синем: светлый или тёмный.",
+          "en": "It is still blue: light or dark."
+        },
+        "claro": {
+          "ru": "Claro значит «светлый», а он не такой.",
+          "en": "Claro is “light”, and it is not that."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-010",
+      "kind": "word",
+      "before": "¿De qué ",
+      "after": " es tu coche?",
+      "options": [
+        "rojo",
+        "claro",
+        "color"
+      ],
+      "accepted": [
+        "color"
+      ],
+      "translation": {
+        "ru": "Какого цвета твоя машина?",
+        "en": "What colour is your car?"
+      },
+      "reason": {
+        "ru": "Дословно «из какого цвета».",
+        "en": "Word for word “of what colour”."
+      },
+      "mistakes": {
+        "rojo": {
+          "ru": "Rojo это один из цветов.",
+          "en": "Rojo is one of the colours."
+        },
+        "claro": {
+          "ru": "Claro значит «светлый».",
+          "en": "Claro is “light”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Es de Ana.",
+        "Es marrón.",
+        "Está aquí."
+      ],
+      "accepted": [
+        "Es marrón."
+      ],
+      "say": "¿De qué color es el perro?",
+      "translation": {
+        "ru": "Какого цвета собака?",
+        "en": "What colour is the dog?"
+      },
+      "reason": {
+        "ru": "«Коричневая».",
+        "en": "“It is brown.”"
+      },
+      "mistakes": {
+        "Es de Ana.": {
+          "ru": "Это «Аны». Спросили о цвете.",
+          "en": "This says “It is Ana's.” The question is about the colour."
+        },
+        "Está aquí.": {
+          "ru": "Это «Он здесь». Спросили о цвете.",
+          "en": "This says “It is here.” The question is about the colour."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Blanco, por favor.",
+        "Es verde.",
+        "Sí, claro."
+      ],
+      "accepted": [
+        "Blanco, por favor."
+      ],
+      "say": "¿Vino blanco o tinto?",
+      "translation": {
+        "ru": "Вино белое или красное?",
+        "en": "White or red wine?"
+      },
+      "reason": {
+        "ru": "Красное вино по-испански tinto, а не rojo.",
+        "en": "Red wine is tinto in Spanish, not rojo."
+      },
+      "mistakes": {
+        "Es verde.": {
+          "ru": "Это «Он зелёный». Предложили выбрать.",
+          "en": "This says “It is green.” You were asked to choose."
+        },
+        "Sí, claro.": {
+          "ru": "Это «Да, конечно». Но какое из двух?",
+          "en": "This says “Yes, of course.” But which of the two?"
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-013",
+      "kind": "listen",
+      "accepted": [
+        "El cielo está gris."
+      ],
+      "extra": [
+        "azul",
+        "es"
+      ],
+      "translation": {
+        "ru": "Небо серое.",
+        "en": "The sky is grey."
+      },
+      "reason": {
+        "ru": "gris: серый.",
+        "en": "gris: grey."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-clr-014",
+      "kind": "listen",
+      "accepted": [
+        "La flor es blanca y rosa."
+      ],
+      "extra": [
+        "blanco",
+        "roja"
+      ],
+      "translation": {
+        "ru": "Цветок бело-розовый.",
+        "en": "The flower is white and pink."
+      },
+      "reason": {
+        "ru": "La flor это «она»: blanca.",
+        "en": "La flor is a “she” word: blanca."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

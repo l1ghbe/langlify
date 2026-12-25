@@ -1,0 +1,527 @@
+{
+  "skill": "de.words.signs",
+  "sources": [
+    "https://en.wiktionary.org/wiki/Eingang",
+    "https://en.wiktionary.org/wiki/Ausgang",
+    "https://en.wiktionary.org/wiki/offen",
+    "https://en.wiktionary.org/wiki/geschlossen",
+    "https://en.wiktionary.org/wiki/drücken",
+    "https://en.wiktionary.org/wiki/ziehen",
+    "https://en.wiktionary.org/wiki/Toilette",
+    "https://en.wiktionary.org/wiki/Kasse",
+    "https://en.wiktionary.org/wiki/Apotheke",
+    "https://en.wiktionary.org/wiki/Haltestelle",
+    "https://en.wiktionary.org/wiki/Gleis",
+    "https://en.wiktionary.org/wiki/Achtung"
+  ],
+  "exercises": [
+    {
+      "id": "de-sgn-001",
+      "kind": "word",
+      "before": "Wo ist der ",
+      "after": "?",
+      "options": [
+        "Eingang",
+        "Hund",
+        "Ausgang"
+      ],
+      "accepted": [
+        "Ausgang"
+      ],
+      "translation": {
+        "ru": "Где выход?",
+        "en": "Where is the exit?"
+      },
+      "reason": {
+        "ru": "Aus- это наружу.",
+        "en": "aus- means out."
+      },
+      "mistakes": {
+        "Eingang": {
+          "ru": "Eingang это вход: ein- внутрь.",
+          "en": "Eingang is the way in."
+        },
+        "Hund": {
+          "ru": "Hund это собака.",
+          "en": "Hund is a dog."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-002",
+      "kind": "word",
+      "before": "Der ",
+      "after": " ist hier.",
+      "options": [
+        "Ausgang",
+        "Eingang",
+        "Tisch"
+      ],
+      "accepted": [
+        "Eingang"
+      ],
+      "translation": {
+        "ru": "Вход здесь.",
+        "en": "The entrance is here."
+      },
+      "reason": {
+        "ru": "Ein- это внутрь.",
+        "en": "ein- means in."
+      },
+      "mistakes": {
+        "Ausgang": {
+          "ru": "Ausgang это выход: aus- наружу.",
+          "en": "Ausgang is the way out."
+        },
+        "Tisch": {
+          "ru": "Tisch это стол.",
+          "en": "Tisch is a table."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-003",
+      "kind": "word",
+      "before": "Heute ",
+      "after": ".",
+      "options": [
+        "geschlossen",
+        "offen",
+        "links"
+      ],
+      "accepted": [
+        "geschlossen"
+      ],
+      "translation": {
+        "ru": "Сегодня закрыто.",
+        "en": "Closed today."
+      },
+      "reason": {
+        "ru": "Geschlossen на двери: приходи завтра.",
+        "en": "If you see geschlossen on a door, come back tomorrow."
+      },
+      "mistakes": {
+        "offen": {
+          "ru": "Offen значит «открыто».",
+          "en": "Offen is “open”."
+        },
+        "links": {
+          "ru": "Links значит «слева».",
+          "en": "Links is “on the left”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-004",
+      "kind": "word",
+      "before": "Das Museum ist ",
+      "after": ".",
+      "options": [
+        "geschlossen",
+        "kalt",
+        "offen"
+      ],
+      "accepted": [
+        "offen"
+      ],
+      "translation": {
+        "ru": "Музей открыт.",
+        "en": "The museum is open."
+      },
+      "reason": {
+        "ru": "Offen похоже на английское open.",
+        "en": "Offen is a relative of open."
+      },
+      "mistakes": {
+        "geschlossen": {
+          "ru": "Geschlossen значит «закрыто».",
+          "en": "Geschlossen is “closed”."
+        },
+        "kalt": {
+          "ru": "Kalt значит «холодный».",
+          "en": "Kalt is “cold”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-005",
+      "kind": "word",
+      "before": "Bitte ",
+      "after": "!",
+      "options": [
+        "ziehen",
+        "drücken",
+        "kommen"
+      ],
+      "accepted": [
+        "drücken"
+      ],
+      "translation": {
+        "ru": "Толкайте, пожалуйста!",
+        "en": "Please push!"
+      },
+      "reason": {
+        "ru": "Drücken: дверь идёт от себя.",
+        "en": "Drücken means “push”."
+      },
+      "mistakes": {
+        "ziehen": {
+          "ru": "Ziehen значит «тянуть».",
+          "en": "Ziehen is “pull”."
+        },
+        "kommen": {
+          "ru": "Kommen значит «приходить».",
+          "en": "Kommen is “come”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-006",
+      "kind": "word",
+      "before": "Bitte ",
+      "after": "!",
+      "options": [
+        "ziehen",
+        "drücken",
+        "kommen"
+      ],
+      "accepted": [
+        "ziehen"
+      ],
+      "translation": {
+        "ru": "Тяните, пожалуйста!",
+        "en": "Please pull!"
+      },
+      "reason": {
+        "ru": "Ziehen: дверь идёт на себя.",
+        "en": "Ziehen means “pull”."
+      },
+      "mistakes": {
+        "drücken": {
+          "ru": "Drücken значит «толкать».",
+          "en": "Drücken is “push”."
+        },
+        "kommen": {
+          "ru": "Kommen значит «приходить».",
+          "en": "Kommen is “come”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-007",
+      "kind": "word",
+      "before": "Wo ist die ",
+      "after": "?",
+      "options": [
+        "Toilette",
+        "Apotheke",
+        "Kasse"
+      ],
+      "accepted": [
+        "Kasse"
+      ],
+      "translation": {
+        "ru": "Где касса?",
+        "en": "Where is the checkout?"
+      },
+      "reason": {
+        "ru": "Kasse это и касса в магазине, и билетная касса.",
+        "en": "Kasse is both a checkout and a ticket office."
+      },
+      "mistakes": {
+        "Toilette": {
+          "ru": "Toilette это туалет.",
+          "en": "Toilette is a toilet."
+        },
+        "Apotheke": {
+          "ru": "Apotheke это аптека.",
+          "en": "Apotheke is a pharmacy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-008",
+      "kind": "word",
+      "before": "Der Zug ist auf ",
+      "after": " drei.",
+      "options": [
+        "Haltestelle",
+        "Gleis",
+        "Eingang"
+      ],
+      "accepted": [
+        "Gleis"
+      ],
+      "translation": {
+        "ru": "Поезд на третьем пути.",
+        "en": "The train is at platform three."
+      },
+      "reason": {
+        "ru": "На вокзале ищи номер пути: Gleis.",
+        "en": "At a station look for the number of the Gleis."
+      },
+      "mistakes": {
+        "Haltestelle": {
+          "ru": "Haltestelle это остановка автобуса или трамвая.",
+          "en": "Haltestelle is a bus or tram stop."
+        },
+        "Eingang": {
+          "ru": "Eingang это вход.",
+          "en": "Eingang is an entrance."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-009",
+      "kind": "word",
+      "before": "Das ist meine ",
+      "after": ". Der Bus kommt.",
+      "options": [
+        "Haltestelle",
+        "Apotheke",
+        "Kasse"
+      ],
+      "accepted": [
+        "Haltestelle"
+      ],
+      "translation": {
+        "ru": "Это моя остановка. Автобус идёт.",
+        "en": "This is my stop. The bus is coming."
+      },
+      "reason": {
+        "ru": "Halten это «останавливаться».",
+        "en": "halten is to stop."
+      },
+      "mistakes": {
+        "Apotheke": {
+          "ru": "Apotheke это аптека.",
+          "en": "Apotheke is a pharmacy."
+        },
+        "Kasse": {
+          "ru": "Kasse это касса.",
+          "en": "Kasse is a checkout."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-010",
+      "kind": "word",
+      "before": "",
+      "after": ", Hund!",
+      "options": [
+        "Danke",
+        "Hallo",
+        "Achtung"
+      ],
+      "accepted": [
+        "Achtung"
+      ],
+      "translation": {
+        "ru": "Осторожно, собака!",
+        "en": "Beware of the dog!"
+      },
+      "reason": {
+        "ru": "Achtung предупреждает. Его же говорят на вокзале.",
+        "en": "Achtung is a warning. You also hear it at stations."
+      },
+      "mistakes": {
+        "Danke": {
+          "ru": "Danke значит «спасибо».",
+          "en": "Danke is “thank you”."
+        },
+        "Hallo": {
+          "ru": "Hallo значит «привет».",
+          "en": "Hallo is “hello”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ja, offen.",
+        "Dort, links.",
+        "Bitte drücken!"
+      ],
+      "accepted": [
+        "Dort, links."
+      ],
+      "say": "Wo ist die Toilette?",
+      "translation": {
+        "ru": "Где туалет?",
+        "en": "Where is the toilet?"
+      },
+      "reason": {
+        "ru": "«Там, слева». Wo спрашивает о месте.",
+        "en": "“Over there, on the left.” Wo asks about a place."
+      },
+      "mistakes": {
+        "Ja, offen.": {
+          "ru": "Это «Да, открыто». Wo спрашивает о месте.",
+          "en": "This says “Yes, open.” Wo asks about a place."
+        },
+        "Bitte drücken!": {
+          "ru": "Это «Толкайте!». Wo спрашивает о месте.",
+          "en": "This says “Please push!” Wo asks about a place."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nein, geschlossen.",
+        "Auf Gleis zwei.",
+        "Der Ausgang ist dort."
+      ],
+      "accepted": [
+        "Nein, geschlossen."
+      ],
+      "say": "Ist die Apotheke offen?",
+      "translation": {
+        "ru": "Аптека открыта?",
+        "en": "Is the pharmacy open?"
+      },
+      "reason": {
+        "ru": "«Нет, закрыта». Вопрос начинается с ist, ответ с ja или nein.",
+        "en": "“No, closed.” A question with ist first wants ja or nein."
+      },
+      "mistakes": {
+        "Auf Gleis zwei.": {
+          "ru": "Это «На втором пути». Здесь ждут «да» или «нет».",
+          "en": "This says “At platform two.” The question wants a yes or a no."
+        },
+        "Der Ausgang ist dort.": {
+          "ru": "Это «Выход там». Здесь ждут «да» или «нет».",
+          "en": "This says “The exit is over there.” The question wants a yes or a no."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-013",
+      "kind": "listen",
+      "accepted": [
+        "Der Ausgang ist dort."
+      ],
+      "extra": [
+        "Eingang",
+        "hier"
+      ],
+      "translation": {
+        "ru": "Выход там.",
+        "en": "The exit is over there."
+      },
+      "reason": {
+        "ru": "der Ausgang: выход.",
+        "en": "der Ausgang: exit."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-sgn-014",
+      "kind": "listen",
+      "accepted": [
+        "Heute ist die Kasse geschlossen."
+      ],
+      "extra": [
+        "offen",
+        "Apotheke"
+      ],
+      "translation": {
+        "ru": "Сегодня касса закрыта.",
+        "en": "The checkout is closed today."
+      },
+      "reason": {
+        "ru": "die Kasse: касса.",
+        "en": "die Kasse: checkout, ticket office."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
