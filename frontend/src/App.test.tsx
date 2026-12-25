@@ -50,6 +50,7 @@ const home: HomeData = {
   ],
   stories: [],
   keys: { found: 0, total: 2 },
+  hook: null,
   sections: [
     {
       code: "pl.cases",
@@ -95,6 +96,7 @@ beforeEach(() => {
   const free = { done: 0, done_topics: [], due: 0, mistakes: 0, due_topics: [] };
   vi.spyOn(api, "plan").mockResolvedValue({
     goal: 15,
+    portion: 20,
     days: [
       { ...free, date: "2026-12-27" },
       { ...free, date: "2026-12-28", done: 3, done_topics: ["biernik"] },

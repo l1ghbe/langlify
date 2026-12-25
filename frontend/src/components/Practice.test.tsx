@@ -427,3 +427,53 @@ test("a sentence is heard and put together", async () => {
   expect(screen.getByRole("button", { name: "kawa" })).toBeTruthy();
   vi.unstubAllGlobals();
 });
+
+test("1, 2 and 3 choose an option, but not while the rule is open", async () => {
+  vi.spyOn(api, "skill").mockResolvedValue(skill(exercise("1", "new"), exercise("2", "new")));
+  const answer = mockAnswers();
+  renderPractice();
+  await screen.findByRole("button", { name: "ę" });
+  await userEvent.keyboard("7");
+  expect(answer).not.toHaveBeenCalled();
+  await userEvent.keyboard("2");
+  expect(await screen.findByText("Верно")).toBeTruthy();
+  // The answer is given, so the keys are free, and Enter goes on.
+  await userEvent.keyboard("1{Enter}");
+  await userEvent.keyboard("1");
+  expect(await screen.findByText("Не то окончание")).toBeTruthy();
+  await press("Правило");
+  await userEvent.keyboard("2");
+  expect(answer.mock.calls).toEqual([
+    ["1", "ę"],
+    ["2", "a"],
+  ]);
+});
+
+test("one minute takes what is due, then new phrases, and offers five more", async () => {
+  const due = ["1", "2"].map((id) => exercise(id, "due"));
+  const fresh = ["4", "5", "6", "7"].map((id) => exercise(id, "new"));
+  vi.spyOn(api, "due").mockResolvedValueOnce(due).mockResolvedValue([]);
+  vi.spyOn(api, "home").mockResolvedValue({ next_topic: { code: "x" } } as Awaited<
+    ReturnType<typeof api.home>
+  >);
+  vi.spyOn(api, "skill")
+    .mockResolvedValueOnce(skill(exercise("3", "waiting"), ...fresh))
+    .mockResolvedValue(skill(exercise("7", "new")));
+  const answer = mockAnswers();
+  render(
+    <QueryClientProvider client={new QueryClient()}>
+      <TargetLanguageContext value="pl">
+        <Practice skillCode={null} isShort story={{ href: "/s", title: "Лифт" }} />
+      </TargetLanguageContext>
+    </QueryClientProvider>,
+  );
+  for (const button of ["Дальше", "Дальше", "Дальше", "Дальше", "Закончить"]) {
+    await press("ę");
+    await press(button);
+  }
+  expect(answer.mock.calls.map(([id]) => id)).toEqual(["1", "2", "4", "5", "6"]);
+  expect(await screen.findByText(/На сегодня этого хватит/)).toBeTruthy();
+  expect(screen.getByRole("link", { name: "Прочитать историю: Лифт" })).toBeTruthy();
+  await press("Ещё пять");
+  expect(await screen.findByText("Осталась 1 фраза")).toBeTruthy();
+});

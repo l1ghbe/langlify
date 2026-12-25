@@ -224,6 +224,23 @@ def test_what_was_right_comes_back_mixed_and_after_the_mistakes(
     assert set(due[1:3]) == {"pl.case.accusative", "pl.case.genitive"}
 
 
+def test_a_hook_ties_a_word_that_was_met_to_a_known_one(client: TestClient, clock: Clock) -> None:
+    assert client.get("/api/home").json()["hook"] is None
+    exercise = client.get("/api/skills/pl.words.drinks").json()["exercises"][0]
+    client.post(f"/api/exercises/{exercise['id']}/attempts", json={"answer": "?"})
+    hook = client.get("/api/home").json()["hook"]
+    assert (hook["word"], hook["code"]) == ("woda", "pl.words.drinks")
+    assert hook["note"]
+    # Another topic brings another word, one a day.
+    exercise = client.get("/api/skills/pl.words.food").json()["exercises"][0]
+    client.post(f"/api/exercises/{exercise['id']}/attempts", json={"answer": "?"})
+    words = set()
+    for _ in range(3):
+        words.add(client.get("/api/home").json()["hook"]["word"])
+        clock.now += timedelta(days=1)
+    assert len(words) > 1
+
+
 def test_a_word_topic_has_a_list_instead_of_a_rule(client: TestClient) -> None:
     page = client.get("/api/skills/pl.words.drinks/rule").json()
     assert page["kind"] == "words"

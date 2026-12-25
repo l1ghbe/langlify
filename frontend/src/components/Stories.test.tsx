@@ -18,6 +18,7 @@ const home: HomeData = {
   language: "pl",
   letters: "",
   keys: { found: 0, total: 0 },
+  hook: null,
   due: 0, due_now: 0, checkpoint: null,
   next_topic: null,
   levels: [],

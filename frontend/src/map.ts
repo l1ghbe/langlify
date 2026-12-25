@@ -1,5 +1,5 @@
 import type { Exam, HomeData, Level, Part, Section, StoryCard, Topic } from "./api/client";
-import { HOME, LEARN, PROFILE, SETTINGS, TODAY, codePath } from "./router";
+import { HOME, LEARN, MINUTE, PROFILE, SETTINGS, TODAY, codePath } from "./router";
 
 /** A topic with one part opens it at once, so both have the same address. */
 export const partPath = (topic: Topic, part: Part) =>
@@ -24,6 +24,7 @@ export const placesByCode = (home: HomeData) =>
 export type Screen =
   | { kind: "home" }
   | { kind: "today" }
+  | { kind: "minute" }
   | { kind: "profile" }
   | { kind: "settings" }
   | { kind: "learn" }
@@ -65,6 +66,19 @@ export const sheetPath = (section: { code: string }) => `${codePath(section.code
 
 export const tensesPath = (section: { code: string }) => `${codePath(section.code)}/tenses`;
 
+/** The story to offer: the one left in the middle, or the next one that is not too hard. */
+export function nextStory(home: HomeData, level: string | null): StoryCard | undefined {
+  const codes = home.levels.map((item) => item.code);
+  const place = (story: StoryCard) => codes.indexOf(story.level);
+  const mine = level === null ? -1 : codes.indexOf(level);
+  const ahead = home.stories.filter((story) => !story.is_completed && place(story) <= mine);
+  return (
+    home.stories.find((story) => story.step > 0 && story.step < story.total) ??
+    ahead.find((story) => place(story) === mine) ??
+    ahead[0]
+  );
+}
+
 export const storiesPath = (home: HomeData) => codePath(`${home.language}.stories`);
 
 /** All sections on one screen: a phone has no place for a tab for each. */
@@ -79,6 +93,7 @@ export const keysPath = (home: HomeData) => codePath(`${home.language}.keys`);
 export function findScreen(home: HomeData, path: string): Screen {
   if (path === HOME) return { kind: "home" };
   if (path === TODAY) return { kind: "today" };
+  if (path === MINUTE) return { kind: "minute" };
   if (path === PROFILE) return { kind: "profile" };
   if (path === SETTINGS) return { kind: "settings" };
   if (path === LEARN) return { kind: "learn" };

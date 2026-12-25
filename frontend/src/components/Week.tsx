@@ -41,11 +41,12 @@ interface PanelProps {
   day: Day;
   index: number;
   goal: number;
+  portion: number;
   onClose: () => void;
 }
 
 /** One day in words: on the right of a wide screen, at the bottom of a phone. */
-function DayPanel({ day, index, goal, onClose }: PanelProps) {
+function DayPanel({ day, index, goal, portion, onClose }: PanelProps) {
   const { t, plural } = useI18n();
   const { name, format } = useDayName();
   const dialog = useRef<HTMLDialogElement>(null);
@@ -95,6 +96,7 @@ function DayPanel({ day, index, goal, onClose }: PanelProps) {
                   ? t("planMistakes")
                   : t("planBoth", { mistakes: day.mistakes, kept })}
             </p>
+            {day.due > portion && <p>{t("planPortion", { count: portion })}</p>}
             <Topics names={day.due_topics} />
             {index === NOW && (
               <Link className="primary" href={TODAY}>
@@ -121,7 +123,7 @@ export function Week() {
   const [open, setOpen] = useState<number | null>(null);
   // An extra: without it the screen works as well.
   if (!plan.data) return <div className="week" aria-hidden="true" />;
-  const { days, goal } = plan.data;
+  const { days, goal, portion } = plan.data;
   const ahead = days.findIndex((day, index) => index > NOW && day.due > 0);
   const next = days[ahead];
   const shown = open === null ? undefined : days[open];
@@ -151,7 +153,7 @@ export function Week() {
         {next ? `${name(next, ahead)}: ${plural("weekRepeat", next.due)}` : t("weekEmpty")}
       </p>
       {open !== null && shown && (
-        <DayPanel day={shown} index={open} goal={goal} onClose={() => setOpen(null)} />
+        <DayPanel day={shown} index={open} goal={goal} portion={portion} onClose={() => setOpen(null)} />
       )}
     </div>
   );

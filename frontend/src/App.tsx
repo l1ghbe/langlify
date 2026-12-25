@@ -36,7 +36,7 @@ import { TensesScreen } from "./components/TensesScreen";
 import { TopicStart } from "./components/TopicStart";
 import { createTranslator, I18nContext, type Language, useI18n } from "./i18n";
 import { guessLanguage, LANGUAGES } from "./languages";
-import { findScreen, partPath, placesByCode, type Screen, storiesPath, topicsOf, topicsPath } from "./map";
+import { findScreen, nextStory, partPath, placesByCode, type Screen, storiesPath, topicsOf, topicsPath } from "./map";
 import { useIsPhone } from "./phone";
 import { codePath, HOME, Link, navigate, usePath } from "./router";
 import { LettersContext, TargetLanguageContext } from "./targetLanguage";
@@ -53,6 +53,11 @@ function following(home: HomeData, code: string) {
   const next = home.next_topic?.code === code ? null : home.next_topic;
   const place = next && placesByCode(home).get(next.code);
   return place ? { href: partPath(place.topic, place.part), title: place.part.title ?? place.topic.title, name: place.topic.name } : undefined;
+}
+
+function storyLink(home: HomeData, me: Me) {
+  const story = nextStory(home, me.level);
+  return story && { href: codePath(story.code), title: story.title };
 }
 
 interface ContentProps {
@@ -114,7 +119,24 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted, onLea
     case "topic":
       return <TopicScreen topic={screen.topic} />;
     case "today":
-      return <Practice key="today" skillCode={null} back={{ href: HOME, title: t("myWay") }} />;
+      return (
+        <Practice
+          key="today"
+          skillCode={null}
+          back={{ href: HOME, title: t("myWay") }}
+          story={storyLink(home, me)}
+        />
+      );
+    case "minute":
+      return (
+        <Practice
+          key="minute"
+          skillCode={null}
+          isShort
+          back={{ href: HOME, title: t("myWay") }}
+          story={storyLink(home, me)}
+        />
+      );
     case "part":
       return (
         <TopicStart
@@ -230,7 +252,7 @@ function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
   const productName = me.product_name;
   const screen: Screen = home.data ? findScreen(home.data, path) : { kind: "unknown" };
   const screenName =
-    screen.kind === "today" || screen.kind === "topics" || screen.kind === "profile" || screen.kind === "settings" || screen.kind === "learn" || screen.kind === "keys"
+    screen.kind === "today" || screen.kind === "minute" || screen.kind === "topics" || screen.kind === "profile" || screen.kind === "settings" || screen.kind === "learn" || screen.kind === "keys"
       ? t(screen.kind)
       : "section" in screen
         ? screen.section.title

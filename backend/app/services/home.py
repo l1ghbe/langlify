@@ -8,8 +8,19 @@ from typing import Literal
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.content import Comparison, TensesPage
-from app.db.models import Attempt, Exam, Exercise, Level, ReviewCard, Section, Skill, Topic, User
+from app.content import Comparison, TensesPage, Word, WordPage
+from app.db.models import (
+    Attempt,
+    Exam,
+    Exercise,
+    Level,
+    ReviewCard,
+    Rule,
+    Section,
+    Skill,
+    Topic,
+    User,
+)
 from app.services.levels import is_passed, read_level
 from app.services.practice import NotFoundError
 
@@ -51,6 +62,24 @@ class Home:
     next_part: PartProgress | None
     next_is_started: bool
     checkpoint: Checkpoint | None
+    # A word from a topic that has been started, tied to a word of another language.
+    hook: tuple[PartProgress, Word] | None
+
+
+def _hook_of_the_day(
+    session: Session, roadmap: list[PartProgress], day: date
+) -> tuple[PartProgress, Word] | None:
+    """Another word every day. It has been met already, so it helps to remember."""
+    met = {part.skill.code: part for part in roadmap if part.answered}
+    rows = session.scalars(select(Rule).where(Rule.skill_code.in_(met)).order_by(Rule.skill_code))
+    hooks = [
+        (met[row.skill_code], word)
+        for row in rows
+        if row.payload["kind"] == "words"
+        for word in WordPage.model_validate(row.payload).words
+        if word.hook
+    ]
+    return hooks[day.toordinal() % len(hooks)] if hooks else None
 
 
 def _checkpoint(
@@ -147,6 +176,7 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
         next_part=left_last or next(iter(ahead), None),
         next_is_started=left_last is not None,
         checkpoint=_checkpoint(session, user, list(levels), list(exams), roadmap),
+        hook=_hook_of_the_day(session, roadmap, now.date()),
     )
 
 

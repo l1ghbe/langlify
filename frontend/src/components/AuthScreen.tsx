@@ -76,6 +76,7 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
           {t(isNew ? "signUpTitle" : "signInTitle")}
         </h1>
         <p className="screen-about">{t(isNew ? "signUpAbout" : "signInAbout")}</p>
+        <p className="auth-hook">{t("authHook")}</p>
       </div>
       <form ref={form} className="form" noValidate onSubmit={submit}>
         {isNew && (

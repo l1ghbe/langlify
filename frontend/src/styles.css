@@ -1034,9 +1034,51 @@ html:has(.day-panel[open]) {
   margin-top: 0;
 }
 
+.hook-link .keys-link-about {
+  grid-column: 1 / -1;
+}
+
+.keys-link:has(.story-link-name) .keys-link-count {
+  font-size: 30px;
+}
+
+.auth-hook {
+  max-width: 34em;
+  margin: 0 0 28px;
+  color: var(--mint);
+  font-size: 19px;
+  line-height: 27px;
+}
+
+/* The digit that chooses the option. Only where there is a keyboard under the hands. */
+@media (hover: hover) and (pointer: fine) {
+  button[data-key] {
+    position: relative;
+  }
+
+  button[data-key]::after {
+    content: attr(data-key);
+    /* The empty text after the slash keeps the digit out of the name of the button. */
+    content: attr(data-key) / "";
+    position: absolute;
+    top: 6px;
+    right: 9px;
+    font-family: "Onest", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: normal;
+    opacity: 0.75;
+  }
+
+  button[data-key][data-result]::after {
+    content: none;
+  }
+}
+
 @media (min-width: 900px) {
   .home-links {
-    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
@@ -3825,6 +3867,17 @@ li:not(:last-child) > .step::before {
   display: block;
   width: fit-content;
   margin-top: 20px;
+}
+
+.today-more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  margin-top: 16px;
+}
+
+.today-more:empty {
+  display: none;
 }
 
 .today-side {

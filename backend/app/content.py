@@ -362,6 +362,14 @@ class Word(StrictModel):
     example: Example
     # Only if there is something to remember: the word never changes, or its gender surprises.
     note: LocalizedText | None = None
+    # The note ties the word to a word of another language. The home screen shows such notes.
+    hook: bool = False
+
+    @model_validator(mode="after")
+    def _hook_is_a_note(self) -> Self:
+        if self.hook and self.note is None:
+            raise ValueError(f"{self.word}: a hook needs a note")
+        return self
 
 
 class WordPage(StrictModel):

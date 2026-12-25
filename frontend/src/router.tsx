@@ -4,6 +4,8 @@ import { openWithCurtain } from "./motion";
 /** Screens have addresses, so "back", reload and bookmarks work. A few addresses need no library. */
 export const HOME = "/";
 export const TODAY = "/today";
+/** Five phrases, for a day without time. */
+export const MINUTE = "/minute";
 export const PROFILE = "/profile";
 export const SETTINGS = "/settings";
 /** What to learn. */

@@ -40,11 +40,12 @@
         },
         {
           "title": {
-            "ru": "Первые слова",
-            "en": "First words"
+            "ru": "Первые слова и вывески",
+            "en": "First words and signs"
           },
           "parts": [
-            "de.words.start"
+            "de.words.start",
+            "de.words.signs"
           ]
         },
         {
@@ -97,7 +98,8 @@
             "de.article.definite",
             "de.article.possessive",
             "de.sentence.negation",
-            "de.words.home"
+            "de.words.home",
+            "de.words.colours"
           ]
         },
         {
@@ -1110,6 +1112,27 @@
           ]
         },
         {
+          "code": "de.words.signs",
+          "name": "Schilder",
+          "title": {
+            "ru": "Вывески и таблички",
+            "en": "Signs"
+          },
+          "example": {
+            "text": "Wo ist der [Ausgang]?",
+            "translation": {
+              "ru": "Где выход?",
+              "en": "Where is the exit?"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.signs",
+              "level": "A0"
+            }
+          ]
+        },
+        {
           "code": "de.words.family",
           "name": "Familie",
           "title": {
@@ -1273,6 +1296,27 @@
           "parts": [
             {
               "code": "de.words.home",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.colours",
+          "name": "Farben",
+          "title": {
+            "ru": "Цвета",
+            "en": "Colours"
+          },
+          "example": {
+            "text": "Die Tomate ist [rot].",
+            "translation": {
+              "ru": "Помидор красный.",
+              "en": "The tomato is red."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.colours",
               "level": "A1"
             }
           ]

@@ -420,7 +420,7 @@ article. The A1 themes and words follow the word list of the Goethe-Institut; th
 
 | Level | Grammar | Themes |
 | --- | --- | --- |
-| A1 | articles, present tense, word order, `nicht` and `kein`, Akkusativ, Dativ, `mein`, verbs that split, requests (`Komm!`), the past with `haben` | about me, questions, family, home, food, numbers, shopping, time, town, my day and work, health, months and dates, messages and forms, free time, weather |
+| A1 | articles, present tense, word order, `nicht` and `kein`, Akkusativ, Dativ, `mein`, verbs that split, requests (`Komm!`), the past with `haben` | about me, questions, family, home, colours, food, numbers, shopping, time, town, my day and work, health, months and dates, messages and forms, free time, weather |
 | A2 | the past with `sein`, `war` and `hatte`, `weil`, `dass`, `wenn`, comparison, `sich`, place and direction, endings of adjectives | travel, invitations, clothes, restaurant, forms and offices, school and exams, looks and character, music, films and sport |
 | B1 | relative clauses, `würde`, passive, Genitiv, `zu` and `um ... zu`, `obwohl` and `trotzdem`, the past in stories (`ging`, `kam`), `nachdem`, `bevor` and `als` | feelings, looking for a job, opinions, media, environment, renting and neighbours, education, insurance and money, traditions and society |
 
@@ -460,7 +460,7 @@ B1 end with a topic that mixes everything before it. There is no mock exam: only
 
 | Level | Grammar | Themes |
 | --- | --- | --- |
-| A1 | gender, plural, adjectives, `mi` and `su`, `este` and `ese`, present tense, `ser` and `estar`, `hay`, verbs with odd forms and with a new vowel, `gustar`, `me levanto`, `voy a` and `tengo que`, questions, small words | about me, questions, family, looks, home, food, numbers, shopping, time, dates, town, my day and work, health, free time, weather, messages |
+| A1 | gender, plural, adjectives, `mi` and `su`, `este` and `ese`, present tense, `ser` and `estar`, `hay`, verbs with odd forms and with a new vowel, `gustar`, `me levanto`, `voy a` and `tengo que`, questions, small words | about me, questions, family, looks, home, colours, food, numbers, shopping, time, dates, town, my day and work, health, free time, weather, messages |
 | A2 | `he comido`, `comí`, `comía`, `estoy comiendo`, requests (`ven`, `venga`), `lo`, `la`, `le`, comparison, `hay que`, `por` and `para` | clothes, restaurant, travel, post office and bank, invitations, studying, nature, films and sport |
 | B1 | two pasts in one story, `había comido`, future, `me gustaría`, the subjunctive after a wish, a doubt and `cuando`, `no hagas`, `el que` and `lo que`, `si tuviera`, reported speech, `acabo de` and its family | looking for a job, renting, opinions, feelings, news, the environment, the doctor, money and rights |
 
@@ -671,6 +671,18 @@ panel, on the right of a wide screen and at the bottom of a phone, which says in
 many phrases, why (mistakes, or right answers to check again) and from which topics. Today it also shows how many of
 the 15 phrases of the day are done. Only the language being learned counts. It is a reason to return and never a
 streak.
+
+**For a day without time** there is "One minute: 5 phrases" under the main button: what is due, then new
+phrases, with an end of its own that says it is enough for today. When something is due, a second link leads on to
+the next topic, so a repetition never stands in the way. Under Today there are four doors: a **story** (the one left
+in the middle, or the next one of the level), the **hook of the day**, the keys and the facts about the language.
+
+**A hook** is a note that ties a word to a word of Russian or English: `kommen` and come, `azul` and «лазурь». In the
+content it has `"hook": true`. At most a third of the words of a topic have one. The home screen shows one hook a
+day, only from topics that have been started. A hook must be true: the origin is checked in a dictionary, and a
+word that only looks alike is called a false friend.
+
+**The keyboard** is enough for a whole topic or story: 1, 2 and 3 choose an option, Enter goes on.
 
 **The way through a level** has no dead end. When the topics of the user's level are done and nothing is
 due, Today leads to the test of the level (or to the mock exam, if the level has one). After a weak
