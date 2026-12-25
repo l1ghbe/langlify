@@ -1,0 +1,240 @@
+{
+  "skill": "es.verb.perfect",
+  "name": "he hecho",
+  "title": {
+    "ru": "Что я сегодня сделал",
+    "en": "What I have done today"
+  },
+  "idea": {
+    "text": {
+      "ru": "Два слова: he плюс hablado. Первое меняется по лицам, второе всегда одинаковое. Как английское I have spoken.",
+      "en": "Two words, just like English: he hablado is “I have spoken”. Only the first word changes with the person."
+    },
+    "example": {
+      "text": "Hoy [he] [trabajado] mucho.",
+      "translation": {
+        "ru": "Сегодня я много работал.",
+        "en": "I have worked a lot today."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Время ещё не кончилось: hoy, esta semana, este año.",
+        "en": "The time is not over yet: hoy, esta semana, este año."
+      },
+      "example": {
+        "text": "Esta semana [he] [dormido] mal.",
+        "translation": {
+          "ru": "На этой неделе я плохо спал.",
+          "en": "I have slept badly this week."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Был ли такой опыт в жизни: alguna vez, nunca.",
+        "en": "Experience in your life: alguna vez, nunca."
+      },
+      "example": {
+        "text": "¿[Has] [estado] alguna vez en Sevilla?",
+        "translation": {
+          "ru": "Ты когда-нибудь был в Севилье?",
+          "en": "Have you ever been to Seville?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ya это «уже», todavía no это «ещё не».",
+        "en": "Ya is “already”, todavía no is “not yet”."
+      },
+      "example": {
+        "text": "Todavía no [hemos] [comido].",
+        "translation": {
+          "ru": "Мы ещё не ели.",
+          "en": "We have not eaten yet."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Первое слово",
+        "en": "The first word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "yo",
+          "form": "[he] hablado"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "base": "tú",
+          "form": "[has] hablado"
+        },
+        {
+          "who": {
+            "ru": "он, она, вы",
+            "en": "he, she, polite you"
+          },
+          "base": "él, ella, usted",
+          "form": "[ha] hablado"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "nosotros",
+          "form": "[hemos] hablado"
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, friends"
+          },
+          "base": "vosotros",
+          "form": "[habéis] hablado"
+        },
+        {
+          "who": {
+            "ru": "они, вы",
+            "en": "they, polite you"
+          },
+          "base": "ellos, ustedes",
+          "form": "[han] hablado"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Второе слово",
+        "en": "The second word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "говорить",
+            "en": "to speak"
+          },
+          "base": "hablar",
+          "form": "habl[ado]",
+          "note": {
+            "ru": "-ar даёт -ado.",
+            "en": "-ar gives -ado."
+          }
+        },
+        {
+          "who": {
+            "ru": "есть",
+            "en": "to eat"
+          },
+          "base": "comer",
+          "form": "com[ido]",
+          "note": {
+            "ru": "-er и -ir дают -ido.",
+            "en": "-er and -ir give -ido."
+          }
+        },
+        {
+          "who": {
+            "ru": "делать",
+            "en": "to do"
+          },
+          "base": "hacer",
+          "form": "[hecho]"
+        },
+        {
+          "who": {
+            "ru": "видеть",
+            "en": "to see"
+          },
+          "base": "ver",
+          "form": "[visto]"
+        },
+        {
+          "who": {
+            "ru": "писать",
+            "en": "to write"
+          },
+          "base": "escribir",
+          "form": "[escrito]"
+        },
+        {
+          "who": {
+            "ru": "сказать",
+            "en": "to say"
+          },
+          "base": "decir",
+          "form": "[dicho]"
+        },
+        {
+          "who": {
+            "ru": "ставить, класть",
+            "en": "to put"
+          },
+          "base": "poner",
+          "form": "[puesto]"
+        },
+        {
+          "who": {
+            "ru": "вернуться",
+            "en": "to come back"
+          },
+          "base": "volver",
+          "form": "[vuelto]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Между he и вторым словом ничего не ставят: no he visto, а не he no visto.",
+        "en": "Nothing goes between the two words: no he visto, never he no visto."
+      },
+      "example": {
+        "text": "No [he] [visto] a Marta.",
+        "translation": {
+          "ru": "Я не видел Марту.",
+          "en": "I have not seen Marta."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Второе слово не меняется по роду: она тоже ha llegado.",
+        "en": "The second word never changes: she also ha llegado."
+      },
+      "example": {
+        "text": "Ana [ha] [llegado] tarde.",
+        "translation": {
+          "ru": "Ана опоздала.",
+          "en": "Ana has arrived late."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/present-perfect/formation",
+    "https://elon.io/grammar/spanish-spain/verbs/present-perfect/irregular-participles",
+    "https://elon.io/grammar/spanish-spain/verbs/present-perfect/peninsular-hodiernal-use",
+    "https://elon.io/grammar/spanish-spain/verbs/present-perfect/ya-todavia"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

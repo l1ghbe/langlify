@@ -1,0 +1,516 @@
+{
+  "skill": "es.words.family",
+  "sources": [
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_a1-a2.htm"
+  ],
+  "exercises": [
+    {
+      "id": "es-fam-001",
+      "kind": "word",
+      "before": "La madre de mi madre es mi ",
+      "after": ".",
+      "options": [
+        "tía",
+        "prima",
+        "abuela"
+      ],
+      "accepted": [
+        "abuela"
+      ],
+      "translation": {
+        "ru": "Мама моей мамы это моя бабушка.",
+        "en": "My mother's mother is my grandmother."
+      },
+      "reason": {
+        "ru": "El abuelo, la abuela.",
+        "en": "El abuelo, la abuela."
+      },
+      "mistakes": {
+        "tía": {
+          "ru": "Тётя это сестра мамы.",
+          "en": "An aunt is your mother's sister."
+        },
+        "prima": {
+          "ru": "Prima это двоюродная сестра.",
+          "en": "Prima is a cousin."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-002",
+      "kind": "word",
+      "before": "Mis ",
+      "after": " se llaman Pedro y Rosa. Tienen dos hijos: mi hermana y yo.",
+      "options": [
+        "padre",
+        "padres",
+        "hijos"
+      ],
+      "accepted": [
+        "padres"
+      ],
+      "translation": {
+        "ru": "Моих родителей зовут Педро и Роса. У них двое детей: сестра и я.",
+        "en": "My parents are called Pedro and Rosa. They have two children: my sister and me."
+      },
+      "reason": {
+        "ru": "Los padres это мама и папа вместе.",
+        "en": "Los padres are mother and father together."
+      },
+      "mistakes": {
+        "padre": {
+          "ru": "Их двое: Педро и Роса.",
+          "en": "There are two of them: Pedro and Rosa."
+        },
+        "hijos": {
+          "ru": "Hijos это дети, а речь о родителях.",
+          "en": "Hijos are children, but these are the parents."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-003",
+      "kind": "word",
+      "before": "El hijo de mi tío es mi ",
+      "after": ".",
+      "options": [
+        "primo",
+        "hermano",
+        "abuelo"
+      ],
+      "accepted": [
+        "primo"
+      ],
+      "translation": {
+        "ru": "Сын моего дяди это мой двоюродный брат.",
+        "en": "My uncle's son is my cousin."
+      },
+      "reason": {
+        "ru": "El primo, la prima.",
+        "en": "El primo, la prima."
+      },
+      "mistakes": {
+        "hermano": {
+          "ru": "Брат это сын моих родителей.",
+          "en": "A brother is the son of my own parents."
+        },
+        "abuelo": {
+          "ru": "Дедушка это папа папы или мамы.",
+          "en": "A grandfather is a parent's father."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-004",
+      "kind": "word",
+      "before": "Tengo tres ",
+      "after": ": dos niños y una niña.",
+      "options": [
+        "hijas",
+        "padres",
+        "hijos"
+      ],
+      "accepted": [
+        "hijos"
+      ],
+      "translation": {
+        "ru": "У меня трое детей: два мальчика и девочка.",
+        "en": "I have three children: two boys and a girl."
+      },
+      "reason": {
+        "ru": "Los hijos это все дети вместе.",
+        "en": "Los hijos are all the children together."
+      },
+      "mistakes": {
+        "hijas": {
+          "ru": "Среди них есть мальчики: hijos.",
+          "en": "There are boys among them: hijos."
+        },
+        "padres": {
+          "ru": "Padres это родители.",
+          "en": "Padres are parents."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-005",
+      "kind": "word",
+      "before": "Sofía está casada. Su ",
+      "after": " se llama Diego.",
+      "options": [
+        "mujer",
+        "marido",
+        "hermana"
+      ],
+      "accepted": [
+        "marido"
+      ],
+      "translation": {
+        "ru": "София замужем. Её мужа зовут Диего.",
+        "en": "Sofía is married. Her husband is called Diego."
+      },
+      "reason": {
+        "ru": "El marido это «муж», la mujer «жена».",
+        "en": "El marido is a husband, la mujer is a wife."
+      },
+      "mistakes": {
+        "mujer": {
+          "ru": "Диего мужчина.",
+          "en": "Diego is a man."
+        },
+        "hermana": {
+          "ru": "Диего мужчина.",
+          "en": "Diego is a man."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-006",
+      "kind": "word",
+      "before": "¿Tienes ",
+      "after": "? – Sí, una hermana.",
+      "options": [
+        "hermanos",
+        "hijos",
+        "marido"
+      ],
+      "accepted": [
+        "hermanos"
+      ],
+      "translation": {
+        "ru": "У тебя есть братья или сёстры? – Да, сестра.",
+        "en": "Do you have any brothers or sisters? – Yes, a sister."
+      },
+      "reason": {
+        "ru": "¿Tienes hermanos? спрашивает и о братьях, и о сёстрах.",
+        "en": "¿Tienes hermanos? asks about brothers and sisters."
+      },
+      "mistakes": {
+        "hijos": {
+          "ru": "Hijos это дети, а в ответе сестра.",
+          "en": "Hijos are children, but the answer is about a sister."
+        },
+        "marido": {
+          "ru": "В ответе сестра.",
+          "en": "The answer is about a sister."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-007",
+      "kind": "word",
+      "before": "El hermano de mi padre es mi ",
+      "after": ".",
+      "options": [
+        "primo",
+        "hijo",
+        "tío"
+      ],
+      "accepted": [
+        "tío"
+      ],
+      "translation": {
+        "ru": "Брат моего папы это мой дядя.",
+        "en": "My father's brother is my uncle."
+      },
+      "reason": {
+        "ru": "El tío, la tía. Так зовут и просто знакомых: ¡tío!",
+        "en": "El tío, la tía. Friends also call each other tío, like “mate”."
+      },
+      "mistakes": {
+        "primo": {
+          "ru": "Primo это сын дяди.",
+          "en": "Primo is an uncle's son."
+        },
+        "hijo": {
+          "ru": "Hijo это «сын».",
+          "en": "Hijo is “son”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-008",
+      "kind": "word",
+      "before": "Mi novia y yo no estamos ",
+      "after": ", pero vivimos juntos.",
+      "options": [
+        "casado",
+        "casados",
+        "cansados"
+      ],
+      "accepted": [
+        "casados"
+      ],
+      "translation": {
+        "ru": "Мы с девушкой не женаты, но живём вместе.",
+        "en": "My girlfriend and I are not married, but we live together."
+      },
+      "reason": {
+        "ru": "Estar casado: быть женатым.",
+        "en": "Estar casado is “to be married”."
+      },
+      "mistakes": {
+        "casado": {
+          "ru": "Их двое: casados.",
+          "en": "There are two people: casados."
+        },
+        "cansados": {
+          "ru": "Cansado это «уставший». Похоже, но другое слово.",
+          "en": "Cansado is “tired”. It looks similar, but it is another word."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-009",
+      "kind": "word",
+      "before": "La hija de mis abuelos es mi madre o mi ",
+      "after": ".",
+      "options": [
+        "tía",
+        "abuela",
+        "prima"
+      ],
+      "accepted": [
+        "tía"
+      ],
+      "translation": {
+        "ru": "Дочь моих бабушки и дедушки это моя мама или тётя.",
+        "en": "My grandparents' daughter is my mother or my aunt."
+      },
+      "reason": {
+        "ru": "La tía это «тётя».",
+        "en": "La tía is an aunt."
+      },
+      "mistakes": {
+        "abuela": {
+          "ru": "Бабушка это их жена или мать.",
+          "en": "A grandmother is one of the grandparents."
+        },
+        "prima": {
+          "ru": "Prima это внучка бабушки и дедушки.",
+          "en": "A cousin is their granddaughter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-010",
+      "kind": "word",
+      "before": "Mi ",
+      "after": " mayor tiene cuarenta años y yo tengo treinta.",
+      "options": [
+        "hija",
+        "padres",
+        "hermana"
+      ],
+      "accepted": [
+        "hermana"
+      ],
+      "translation": {
+        "ru": "Моей старшей сестре сорок лет, а мне тридцать.",
+        "en": "My older sister is forty and I am thirty."
+      },
+      "reason": {
+        "ru": "Hermana mayor это «старшая сестра».",
+        "en": "Hermana mayor is “older sister”."
+      },
+      "mistakes": {
+        "hija": {
+          "ru": "Дочь не бывает старше.",
+          "en": "A daughter cannot be older than you."
+        },
+        "padres": {
+          "ru": "Mayor и tiene говорят об одном человеке.",
+          "en": "Mayor and tiene are about one person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Sí, dos niñas.",
+        "Sí, dos abuelos.",
+        "No, soy médico."
+      ],
+      "accepted": [
+        "Sí, dos niñas."
+      ],
+      "say": "¿Tienes hijos?",
+      "translation": {
+        "ru": "У тебя есть дети?",
+        "en": "Do you have children?"
+      },
+      "reason": {
+        "ru": "«Да, две девочки.» Hijos это дети.",
+        "en": "“Yes, two girls.” Hijos are children."
+      },
+      "mistakes": {
+        "Sí, dos abuelos.": {
+          "ru": "Это «Да, два дедушки.» Hijos это дети.",
+          "en": "This says “Yes, two grandfathers.” Hijos are children."
+        },
+        "No, soy médico.": {
+          "ru": "Это «Нет, я врач.» Hijos это дети.",
+          "en": "This says “No, I am a doctor.” Hijos are children."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Está en la mesa.",
+        "Es mi prima Eva.",
+        "Son las cinco."
+      ],
+      "accepted": [
+        "Es mi prima Eva."
+      ],
+      "say": "¿Quién es esta chica de la foto?",
+      "translation": {
+        "ru": "Кто эта девушка на фото?",
+        "en": "Who is this girl in the photo?"
+      },
+      "reason": {
+        "ru": "«Это моя двоюродная сестра Ева.» ¿Quién? спрашивает о человеке.",
+        "en": "“It is my cousin Eva.” ¿Quién? asks about a person."
+      },
+      "mistakes": {
+        "Está en la mesa.": {
+          "ru": "Это «Она на столе.» ¿Quién? спрашивает о человеке.",
+          "en": "This says “It is on the table.” ¿Quién? asks about a person."
+        },
+        "Son las cinco.": {
+          "ru": "Это «Пять часов.» ¿Quién? спрашивает о человеке.",
+          "en": "This says “It is five o'clock.” ¿Quién? asks about a person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-013",
+      "kind": "listen",
+      "accepted": [
+        "Mi abuela cocina muy bien."
+      ],
+      "extra": [
+        "abuelo",
+        "mucho"
+      ],
+      "translation": {
+        "ru": "Моя бабушка очень хорошо готовит.",
+        "en": "My grandmother cooks very well."
+      },
+      "reason": {
+        "ru": "la abuela: бабушка.",
+        "en": "la abuela: grandmother."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-fam-014",
+      "kind": "listen",
+      "accepted": [
+        "Mi hermana vive en Málaga."
+      ],
+      "extra": [
+        "hermano",
+        "trabaja"
+      ],
+      "translation": {
+        "ru": "Моя сестра живёт в Малаге.",
+        "en": "My sister lives in Málaga."
+      },
+      "reason": {
+        "ru": "la hermana: сестра.",
+        "en": "la hermana: sister."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

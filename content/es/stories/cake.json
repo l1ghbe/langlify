@@ -1,0 +1,264 @@
+{
+  "story": "es.story.cake",
+  "level": "A2",
+  "position": 4,
+  "title": {
+    "ru": "Чей это торт?",
+    "en": "Whose cake is this?"
+  },
+  "about": {
+    "ru": "Ты заказал торт для бабушки, а надпись на нём для кого-то другого.",
+    "en": "You ordered a cake for your grandmother, but the words on it are for somebody else."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Son las seis. La fiesta de tu abuela empieza a las siete.",
+      "translation": {
+        "ru": "Шесть часов. Праздник твоей бабушки начинается в семь.",
+        "en": "It is six. Your grandmother's party starts at seven."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pastelero",
+      "text": "Buenas tardes. ¿Qué desea?",
+      "translation": {
+        "ru": "Добрый день. Что желаете?",
+        "en": "Good afternoon. What would you like?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ты заказал торт",
+        "en": "Say you ordered a cake"
+      },
+      "before": "He ",
+      "after": " una tarta.",
+      "options": [
+        "encargar",
+        "encargo",
+        "encargado"
+      ],
+      "accepted": [
+        "encargado"
+      ],
+      "translation": {
+        "ru": "Я заказал торт.",
+        "en": "I have ordered a cake."
+      },
+      "why": {
+        "ru": "После he нужно слово на -ado.",
+        "en": "After he you need the -ado form."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pastelero",
+      "text": "Aquí la tiene. Muy bonita, ¿verdad?",
+      "translation": {
+        "ru": "Вот он. Красивый, правда?",
+        "en": "Here it is. Lovely, isn't it?"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "En la tarta pone: «¡Por fin libre, Ernesto!»",
+      "translation": {
+        "ru": "На торте написано: «Наконец-то свободен, Эрнесто!»",
+        "en": "The cake says: “Free at last, Ernesto!”"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что торт не твой",
+        "en": "Say it is not your cake"
+      },
+      "before": "Esta tarta no es ",
+      "after": ".",
+      "options": [
+        "mía",
+        "mi",
+        "mío"
+      ],
+      "accepted": [
+        "mía"
+      ],
+      "translation": {
+        "ru": "Этот торт не мой.",
+        "en": "This cake is not mine."
+      },
+      "why": {
+        "ru": "La tarta женского рода: mía.",
+        "en": "La tarta is feminine: mía."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pastelero",
+      "text": "¡Ay! La suya la he vendido hace diez minutos.",
+      "translation": {
+        "ru": "Ой! Ваш я продал десять минут назад.",
+        "en": "Oh no! I sold yours ten minutes ago."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, кому он его продал",
+        "en": "Ask who he sold it to"
+      },
+      "before": "¿A quién se la ",
+      "after": "?",
+      "options": [
+        "he vendido",
+        "ha vendido",
+        "vender"
+      ],
+      "accepted": [
+        "ha vendido"
+      ],
+      "translation": {
+        "ru": "Кому вы его продали?",
+        "en": "Who did you sell it to?"
+      },
+      "why": {
+        "ru": "Usted берёт форму «он»: ha vendido.",
+        "en": "Usted takes the “he” form: ha vendido."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pastelero",
+      "text": "A un hombre muy contento. Se ha divorciado hoy.",
+      "translation": {
+        "ru": "Очень довольному мужчине. Он сегодня развёлся.",
+        "en": "To a very happy man. He got divorced today."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Llamas a Ernesto por teléfono.",
+      "translation": {
+        "ru": "Ты звонишь Эрнесто.",
+        "en": "You call Ernesto."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ernesto",
+      "text": "¿Sí? Oiga, en mi tarta pone: «Ochenta años y muchos novios».",
+      "translation": {
+        "ru": "Да? Послушайте, на моём торте написано: «Восемьдесят лет и много женихов».",
+        "en": "Hello? Listen, my cake says: “Eighty years old and many boyfriends”."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что это торт твоей бабушки",
+        "en": "Say it is your grandmother's cake"
+      },
+      "before": "Es la tarta ",
+      "after": " mi abuela.",
+      "options": [],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "Это торт моей бабушки.",
+        "en": "It is my grandmother's cake."
+      },
+      "why": {
+        "ru": "Чей? С de.",
+        "en": "Whose? With de."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ernesto",
+      "text": "Pues yo quiero conocer a su abuela.",
+      "translation": {
+        "ru": "Тогда я хочу познакомиться с вашей бабушкой.",
+        "en": "Then I want to meet your grandmother."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Пригласи его: «приходите в семь»",
+        "en": "Invite him: “come at seven”"
+      },
+      "before": "",
+      "after": " a las siete.",
+      "options": [
+        "Ven",
+        "Viene",
+        "Venga"
+      ],
+      "accepted": [
+        "Venga"
+      ],
+      "translation": {
+        "ru": "Приходите в семь.",
+        "en": "Come at seven."
+      },
+      "why": {
+        "ru": "На «вы»: venga. Другу сказали бы ven.",
+        "en": "For usted: venga. To a friend you would say ven."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "A las siete, tu abuela abre la puerta. Ernesto trae la tarta.",
+      "translation": {
+        "ru": "В семь бабушка открывает дверь. Эрнесто принёс торт.",
+        "en": "At seven your grandmother opens the door. Ernesto has brought the cake."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Abuela",
+      "text": "¿Libre? ¡Qué interesante!",
+      "translation": {
+        "ru": "Свободен? Как интересно!",
+        "en": "Free? How interesting!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что вечеринка была лучшей в году",
+        "en": "Say it was the best party of the year"
+      },
+      "before": "Fue la ",
+      "after": " fiesta del año.",
+      "options": [
+        "mejor",
+        "más buena",
+        "bien"
+      ],
+      "accepted": [
+        "mejor"
+      ],
+      "translation": {
+        "ru": "Это была лучшая вечеринка года.",
+        "en": "It was the best party of the year."
+      },
+      "why": {
+        "ru": "Bueno: la mejor.",
+        "en": "Bueno: la mejor."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

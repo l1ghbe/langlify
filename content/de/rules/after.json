@@ -1,0 +1,159 @@
+{
+  "skill": "de.sentence.after",
+  "name": "nachdem, bevor, als",
+  "title": {
+    "ru": "После того как, прежде чем, когда",
+    "en": "After, before, when"
+  },
+  "idea": {
+    "text": {
+      "ru": "Два действия по очереди. Более раннее стоит с hatte или war, точно как английское had eaten: nachdem ich gegessen hatte.",
+      "en": "Two actions, one after the other. The earlier one takes hatte or war, just like had eaten: nachdem ich gegessen hatte."
+    },
+    "example": {
+      "text": "[Nachdem] ich gegessen [hatte], ging ich spazieren.",
+      "translation": {
+        "ru": "После того как я поел, я пошёл гулять.",
+        "en": "After I had eaten, I went for a walk."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Nachdem: сначала это, потом другое.",
+        "en": "Nachdem: this first, then the other."
+      },
+      "example": {
+        "text": "[Nachdem] er angekommen [war], rief er an.",
+        "translation": {
+          "ru": "После того как он приехал, он позвонил.",
+          "en": "After he had arrived, he called."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Bevor: прежде чем.",
+        "en": "Bevor: before."
+      },
+      "example": {
+        "text": "Iss etwas, [bevor] du [gehst]!",
+        "translation": {
+          "ru": "Поешь, прежде чем уйдёшь!",
+          "en": "Eat something before you go!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Als: один раз в прошлом.",
+        "en": "Als: once in the past."
+      },
+      "example": {
+        "text": "[Als] ich klein [war], hatten wir einen Hund.",
+        "translation": {
+          "ru": "Когда я был маленьким, у нас была собака.",
+          "en": "When I was little, we had a dog."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что было раньше",
+        "en": "What happened earlier"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я поел",
+            "en": "I had eaten"
+          },
+          "base": "ich habe gegessen",
+          "form": "ich [hatte] gegessen"
+        },
+        {
+          "who": {
+            "ru": "он приехал",
+            "en": "he had arrived"
+          },
+          "base": "er ist angekommen",
+          "form": "er [war] angekommen"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Когда",
+        "en": "When"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "однажды в прошлом",
+            "en": "once in the past"
+          },
+          "base": "[als]",
+          "form": "Als ich zehn war …"
+        },
+        {
+          "who": {
+            "ru": "каждый раз; в будущем",
+            "en": "every time; in the future"
+          },
+          "base": "[wenn]",
+          "form": "Wenn ich Zeit habe …"
+        },
+        {
+          "who": {
+            "ru": "в то же время",
+            "en": "at the same time"
+          },
+          "base": "[während]",
+          "form": "Während sie kocht …"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Wenn говорят о том, что бывает каждый раз, и о будущем. О прошлом «однажды» говорят als.",
+        "en": "Wenn is for every time and for the future. For once in the past use als."
+      },
+      "example": {
+        "text": "[Wenn] es regnet, bleiben wir hier.",
+        "translation": {
+          "ru": "Когда идёт дождь, мы остаёмся здесь.",
+          "en": "When it rains, we stay here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Nach стоит перед словом, а nachdem перед целой фразой.",
+        "en": "Nach comes before a word, nachdem before a whole sentence."
+      },
+      "example": {
+        "text": "[Nach dem] Essen ging ich spazieren.",
+        "translation": {
+          "ru": "После еды я пошёл гулять.",
+          "en": "After the meal I went for a walk."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/conjunctions/temporal-conjunctions",
+    "https://elon.io/grammar/german/verbs/plusquamperfekt/formation-and-use",
+    "https://elon.io/grammar/german/conjunctions/subordinating-overview"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

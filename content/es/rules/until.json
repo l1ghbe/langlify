@@ -1,0 +1,173 @@
+{
+  "skill": "es.sentence.until",
+  "name": "cuando llegues, para que",
+  "title": {
+    "ru": "Когда придёшь, чтобы, вряд ли",
+    "en": "When you come, so that, I doubt"
+  },
+  "idea": {
+    "text": {
+      "ru": "Ещё не случилось или не точно? Тогда та же форма, что после quiero que: cuando llegues, «когда придёшь».",
+      "en": "Has it not happened yet, or is it not certain? Use the same form as after quiero que: cuando llegues, “when you arrive”."
+    },
+    "example": {
+      "text": "Llámame cuando [llegues].",
+      "translation": {
+        "ru": "Позвони мне, когда приедешь.",
+        "en": "Call me when you arrive."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Cuando о будущем: cuando termine. О привычке: cuando termino.",
+        "en": "Cuando about the future: cuando termine. About a habit: cuando termino."
+      },
+      "example": {
+        "text": "Cuando [termine], salgo.",
+        "translation": {
+          "ru": "Когда закончу, выйду.",
+          "en": "I will go out when I finish."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Para que: чтобы другой смог.",
+        "en": "Para que: so that somebody else can."
+      },
+      "example": {
+        "text": "Te lo digo para que lo [sepas].",
+        "translation": {
+          "ru": "Говорю тебе, чтобы ты знал.",
+          "en": "I am telling you so that you know."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сомнение: no creo que, dudo que.",
+        "en": "Doubt: no creo que, dudo que."
+      },
+      "example": {
+        "text": "No creo que [venga].",
+        "translation": {
+          "ru": "Не думаю, что он придёт.",
+          "en": "I do not think he will come."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Оценка: es importante que, es mejor que.",
+        "en": "An opinion: es importante que, es mejor que."
+      },
+      "example": {
+        "text": "Es mejor que lo [hagas] hoy.",
+        "translation": {
+          "ru": "Лучше сделай это сегодня.",
+          "en": "You had better do it today."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Меняется или нет",
+        "en": "Flips or not"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "думаю, что придёт",
+            "en": "I think he is coming"
+          },
+          "base": "creo que",
+          "form": "[viene]"
+        },
+        {
+          "who": {
+            "ru": "не думаю, что придёт",
+            "en": "I do not think he is coming"
+          },
+          "base": "no creo que",
+          "form": "[venga]"
+        },
+        {
+          "who": {
+            "ru": "когда прихожу, всегда",
+            "en": "when I arrive, always"
+          },
+          "base": "cuando",
+          "form": "[llego]"
+        },
+        {
+          "who": {
+            "ru": "когда приду, в будущем",
+            "en": "when I arrive, future"
+          },
+          "base": "cuando",
+          "form": "[llegue]"
+        },
+        {
+          "who": {
+            "ru": "чтобы я прочитал",
+            "en": "in order to read, I"
+          },
+          "base": "para",
+          "form": "[leer]"
+        },
+        {
+          "who": {
+            "ru": "чтобы ты прочитал",
+            "en": "so that you read"
+          },
+          "base": "para que",
+          "form": "[leas]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Creo que это уверенность, и гласная не меняется: creo que viene.",
+        "en": "Creo que is certain, so nothing flips: creo que viene."
+      },
+      "example": {
+        "text": "Creo que [viene] hoy.",
+        "translation": {
+          "ru": "Думаю, он придёт сегодня.",
+          "en": "I think he is coming today."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Один и тот же человек: para + глагол из словаря. Estudio para aprobar.",
+        "en": "The same person: para plus the dictionary form. Estudio para aprobar."
+      },
+      "example": {
+        "text": "Estudio para [aprobar].",
+        "translation": {
+          "ru": "Я учусь, чтобы сдать.",
+          "en": "I study to pass."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/present/adverbial-time",
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/present/triggers-doubt",
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/present/adverbial-purpose",
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/present/triggers-impersonal"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

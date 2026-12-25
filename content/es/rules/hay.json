@@ -1,0 +1,137 @@
+{
+  "skill": "es.verb.hay",
+  "name": "hay, está",
+  "title": {
+    "ru": "«Там есть» или «он там»?",
+    "en": "“There is” or “it is there”?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Hay это «есть, имеется»: предмет новый. Está это «находится»: предмет уже знаком. Hay никогда не меняется.",
+      "en": "Hay is “there is” and “there are”: something new. Está is “it is” in a place: something we know. Hay never changes."
+    },
+    "example": {
+      "text": "[Hay] un banco aquí.",
+      "translation": {
+        "ru": "Здесь есть банк.",
+        "en": "There is a bank here."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Hay с un, una, числом или без артикля.",
+        "en": "Hay goes with un, una, a number or no article."
+      },
+      "example": {
+        "text": "[Hay] dos farmacias en esta calle.",
+        "translation": {
+          "ru": "На этой улице две аптеки.",
+          "en": "There are two pharmacies in this street."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Está с el, la, mi, este и именами.",
+        "en": "Está goes with el, la, mi, este and names."
+      },
+      "example": {
+        "text": "El banco [está] en la plaza.",
+        "translation": {
+          "ru": "Банк на площади.",
+          "en": "The bank is in the square."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что выбрать",
+        "en": "Which one"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "новый предмет",
+            "en": "something new"
+          },
+          "base": "un, una",
+          "form": "[Hay] una tienda."
+        },
+        {
+          "who": {
+            "ru": "сколько их",
+            "en": "how many"
+          },
+          "base": "dos, tres",
+          "form": "[Hay] tres sillas."
+        },
+        {
+          "who": {
+            "ru": "есть ли вообще",
+            "en": "is there any"
+          },
+          "base": null,
+          "form": "¿[Hay] leche?"
+        },
+        {
+          "who": {
+            "ru": "знакомый предмет",
+            "en": "something known"
+          },
+          "base": "el, la",
+          "form": "La tienda [está] allí."
+        },
+        {
+          "who": {
+            "ru": "знакомые, много",
+            "en": "known things, many"
+          },
+          "base": "los, las",
+          "form": "Las sillas [están] allí."
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Hay не говорят с el и la.",
+        "en": "Hay never goes with el or la."
+      },
+      "example": {
+        "text": "[Hay] un parque. El parque [está] cerca.",
+        "translation": {
+          "ru": "Есть парк. Парк рядом.",
+          "en": "There is a park. The park is near."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Одно слово для одного и для многих: hay un gato, hay diez gatos.",
+        "en": "One word for one and for many: hay un gato, hay diez gatos."
+      },
+      "example": {
+        "text": "No [hay] problemas.",
+        "translation": {
+          "ru": "Проблем нет.",
+          "en": "There are no problems."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/ser-estar-haber/hay",
+    "https://elon.io/grammar/spanish-spain/verbs/ser-estar-haber/estar-usage"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

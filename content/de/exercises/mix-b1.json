@@ -1,0 +1,485 @@
+{
+  "skill": "de.sentence.mix.b1",
+  "sources": [
+    "https://elon.io/grammar/german/syntax/relative-clauses",
+    "https://elon.io/grammar/german/verbs/konjunktiv-2/overview",
+    "https://elon.io/grammar/german/verbs/passive/werden-passive",
+    "https://elon.io/grammar/german/conjunctions/subordinating-overview"
+  ],
+  "exercises": [
+    {
+      "id": "de-mxc-001",
+      "kind": "word",
+      "before": "Das ist die Kollegin, ",
+      "after": " ich oft helfe.",
+      "options": [
+        "die",
+        "den",
+        "der"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Это коллега, которой я часто помогаю.",
+        "en": "This is the colleague I often help."
+      },
+      "reason": {
+        "ru": "Helfen берёт Dativ, а Kollegin женского рода: der.",
+        "en": "Helfen takes the dative and Kollegin is feminine: der."
+      },
+      "mistakes": {
+        "die": {
+          "ru": "Die подошло бы, если бы она сама что-то делала. А помогают «кому».",
+          "en": "Die would work if she did something herself. Here somebody helps her."
+        },
+        "den": {
+          "ru": "Den для мужского рода или множественного.",
+          "en": "Den is masculine, or “to them”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-002",
+      "kind": "word",
+      "before": "Wenn ich mehr Geld ",
+      "after": ", würde ich weniger arbeiten.",
+      "options": [
+        "habe",
+        "hätte",
+        "hatte"
+      ],
+      "accepted": [
+        "hätte"
+      ],
+      "translation": {
+        "ru": "Если бы у меня было больше денег, я бы меньше работал.",
+        "en": "If I had more money, I would work less."
+      },
+      "reason": {
+        "ru": "Нереальное условие: hätte с точками, как «бы».",
+        "en": "An unreal condition: hätte with dots."
+      },
+      "mistakes": {
+        "habe": {
+          "ru": "Habe говорит о том, что есть. А здесь мечта.",
+          "en": "Habe is about what is real. This is a dream."
+        },
+        "hatte": {
+          "ru": "Hatte без точек это прошлое: «у меня было».",
+          "en": "Hatte without dots is the past: “I had”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-003",
+      "kind": "word",
+      "before": "Die Straße ",
+      "after": " gerade repariert.",
+      "options": [
+        "wird",
+        "ist",
+        "hat"
+      ],
+      "accepted": [
+        "wird"
+      ],
+      "translation": {
+        "ru": "Улицу сейчас ремонтируют.",
+        "en": "The street is being repaired at the moment."
+      },
+      "reason": {
+        "ru": "Gerade, «прямо сейчас»: идёт процесс, wird repariert.",
+        "en": "Gerade is “right now”: a process, wird repariert."
+      },
+      "mistakes": {
+        "ist": {
+          "ru": "Ist repariert значит, что ремонт уже закончен.",
+          "en": "Ist repariert means that the repair is finished."
+        },
+        "hat": {
+          "ru": "Hat repariert говорят о том, кто чинит.",
+          "en": "Hat repariert is about the one who repairs."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-004",
+      "kind": "word",
+      "before": "Trotz ",
+      "after": " Regens waren viele Leute da.",
+      "options": [
+        "den",
+        "der",
+        "des"
+      ],
+      "accepted": [
+        "des"
+      ],
+      "translation": {
+        "ru": "Несмотря на дождь, пришло много людей.",
+        "en": "Many people came in spite of the rain."
+      },
+      "reason": {
+        "ru": "Trotz + Genitiv: der Regen → des Regens.",
+        "en": "Trotz + genitive: der Regen → des Regens."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "Den это Akkusativ: für den Regen. А у Regens есть -s, это знак Genitiv.",
+          "en": "Den is the accusative: für den Regen. The -s in Regens is the sign of the genitive."
+        },
+        "der": {
+          "ru": "Der для женского рода: trotz der Kälte.",
+          "en": "Der is feminine: trotz der Kälte."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-005",
+      "kind": "word",
+      "before": "Nachdem wir gegessen ",
+      "after": ", gingen wir spazieren.",
+      "options": [
+        "haben",
+        "hatten",
+        "waren"
+      ],
+      "accepted": [
+        "hatten"
+      ],
+      "translation": {
+        "ru": "После того как мы поели, мы пошли гулять.",
+        "en": "After we had eaten, we went for a walk."
+      },
+      "reason": {
+        "ru": "Сначала одно, потом другое: hatten gegessen, потом gingen.",
+        "en": "First one thing, then the other: hatten gegessen, then gingen."
+      },
+      "mistakes": {
+        "haben": {
+          "ru": "Прогулка уже в прошлом, а ужин был ещё раньше: hatten.",
+          "en": "The walk is in the past and the meal was even earlier: hatten."
+        },
+        "waren": {
+          "ru": "Essen берёт haben, а не sein.",
+          "en": "Essen takes haben, not sein."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-006",
+      "kind": "word",
+      "before": "Er hat vergessen, die Tür ",
+      "after": ".",
+      "options": [
+        "abzuschließen",
+        "abschließen",
+        "zu abschließen"
+      ],
+      "accepted": [
+        "abzuschließen"
+      ],
+      "translation": {
+        "ru": "Он забыл запереть дверь.",
+        "en": "He forgot to lock the door."
+      },
+      "reason": {
+        "ru": "Глагол разрывается, и zu встаёт в середину: abzuschließen.",
+        "en": "The verb splits, and zu goes into the middle: abzuschließen."
+      },
+      "mistakes": {
+        "abschließen": {
+          "ru": "После vergessen нужно zu.",
+          "en": "Vergessen needs zu."
+        },
+        "zu abschließen": {
+          "ru": "Zu встаёт внутрь: ab-zu-schließen.",
+          "en": "Zu goes inside: ab-zu-schließen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-007",
+      "kind": "word",
+      "before": "Ich weiß nicht, ",
+      "after": " der Laden heute offen ist.",
+      "options": [
+        "wenn",
+        "dass",
+        "ob"
+      ],
+      "accepted": [
+        "ob"
+      ],
+      "translation": {
+        "ru": "Я не знаю, открыт ли сегодня магазин.",
+        "en": "I do not know if the shop is open today."
+      },
+      "reason": {
+        "ru": "«Ли» это ob. Если можно сказать whether, бери ob.",
+        "en": "If you can say “whether”, take ob."
+      },
+      "mistakes": {
+        "wenn": {
+          "ru": "Wenn это условие: «если открыт». А тут вопрос «открыт ли».",
+          "en": "Wenn is a condition. Here it is a question: is it open or not?"
+        },
+        "dass": {
+          "ru": "После «не знаю», когда есть сомнение, нужно ob.",
+          "en": "With a doubt, “I do not know” takes ob."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-008",
+      "kind": "word",
+      "before": "Früher ",
+      "after": " sie jeden Tag zu Fuß zur Schule.",
+      "options": [
+        "geht",
+        "ging",
+        "gang"
+      ],
+      "accepted": [
+        "ging"
+      ],
+      "translation": {
+        "ru": "Раньше она каждый день ходила в школу пешком.",
+        "en": "She used to walk to school every day."
+      },
+      "reason": {
+        "ru": "Gehen в рассказе о прошлом: ging.",
+        "en": "Gehen in a story about the past: ging."
+      },
+      "mistakes": {
+        "geht": {
+          "ru": "Früher значит «раньше», это прошлое.",
+          "en": "Früher is “in the past”."
+        },
+        "gang": {
+          "ru": "Такой формы нет: gehen, ging. Der Gang это «коридор».",
+          "en": "There is no such form: gehen, ging. Der Gang is a corridor."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-009",
+      "kind": "word",
+      "before": "Wir haben mit ",
+      "after": " Nachbarn gesprochen.",
+      "options": [
+        "unseren neuen",
+        "unsere neuen",
+        "unserem neuen"
+      ],
+      "accepted": [
+        "unseren neuen"
+      ],
+      "translation": {
+        "ru": "Мы поговорили с нашими новыми соседями.",
+        "en": "We talked to our new neighbours."
+      },
+      "reason": {
+        "ru": "Mit + Dativ множественного: unseren neuen Nachbarn.",
+        "en": "Mit + dative plural: unseren neuen Nachbarn."
+      },
+      "mistakes": {
+        "unsere neuen": {
+          "ru": "После mit нужен Dativ, во множественном -en: unseren.",
+          "en": "Mit takes the dative, in the plural -en: unseren."
+        },
+        "unserem neuen": {
+          "ru": "Unserem это об одном соседе. Тогда был бы один человек.",
+          "en": "Unserem would be one neighbour."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-010",
+      "kind": "word",
+      "before": "Interessierst du dich ",
+      "after": " Politik?",
+      "options": [
+        "an",
+        "mit",
+        "für"
+      ],
+      "accepted": [
+        "für"
+      ],
+      "translation": {
+        "ru": "Ты интересуешься политикой?",
+        "en": "Are you interested in politics?"
+      },
+      "reason": {
+        "ru": "Запомни вместе: sich interessieren für.",
+        "en": "Learn it as one piece: sich interessieren für."
+      },
+      "mistakes": {
+        "an": {
+          "ru": "An подходит к другому: Interesse an Politik haben. А sich interessieren берёт für.",
+          "en": "An belongs to Interesse an Politik haben. Sich interessieren takes für."
+        },
+        "mit": {
+          "ru": "По-русски «чем», но mit здесь не ставят.",
+          "en": "You are interested “in” something, but mit does not fit here."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-011",
+      "kind": "order",
+      "accepted": [
+        "Obwohl er krank war, ging er zur Arbeit",
+        "Er ging zur Arbeit, obwohl er krank war"
+      ],
+      "extra": [
+        "trotzdem"
+      ],
+      "translation": {
+        "ru": "Хотя он был болен, он пошёл на работу.",
+        "en": "Although he was ill, he went to work."
+      },
+      "reason": {
+        "ru": "В части с obwohl глагол в конце. Trotzdem здесь лишнее.",
+        "en": "In the part with obwohl the verb is last. Trotzdem is not needed."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-012",
+      "kind": "order",
+      "accepted": [
+        "Das Paket wurde gestern geliefert",
+        "Gestern wurde das Paket geliefert"
+      ],
+      "extra": [
+        "hat"
+      ],
+      "translation": {
+        "ru": "Посылку доставили вчера.",
+        "en": "The parcel was delivered yesterday."
+      },
+      "reason": {
+        "ru": "Пассив в прошлом: wurde … geliefert.",
+        "en": "The passive in the past: wurde … geliefert."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-013",
+      "kind": "correct",
+      "accepted": [
+        "Das ist der Arzt, der mir geholfen hat."
+      ],
+      "wrong": "Das ist der Arzt, den mir geholfen hat.",
+      "translation": {
+        "ru": "Это врач, который мне помог.",
+        "en": "This is the doctor who helped me."
+      },
+      "reason": {
+        "ru": "Помог он сам: der. Den было бы о том, кого видят или зовут.",
+        "en": "He did the helping: der. Den would be for someone you saw or called."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxc-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich lerne Deutsch, um in Berlin zu arbeiten."
+      ],
+      "hint": "ich, Deutsch lernen, um zu, in Berlin arbeiten",
+      "translation": {
+        "ru": "Я учу немецкий, чтобы работать в Берлине.",
+        "en": "I am learning German in order to work in Berlin."
+      },
+      "reason": {
+        "ru": "Um … zu: всё внутри, а zu arbeiten в самом конце.",
+        "en": "Um … zu wraps the rest, and zu arbeiten is at the very end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

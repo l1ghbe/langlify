@@ -20,6 +20,7 @@ def test_the_list_of_languages_has_flags(client: TestClient) -> None:
     flags = {item["code"]: item["flag"] for item in client.get("/api/languages").json()}
     assert [band["color"] for band in flags["pl"]["bands"]] == ["#FFFFFF", "#D4213D"]
     assert len(flags["de"]["bands"]) == 3
+    assert [band["size"] for band in flags["es"]["bands"]] == [1, 2, 1]
 
 
 def test_a_language_cannot_go_without_its_page(tmp_path: Path) -> None:

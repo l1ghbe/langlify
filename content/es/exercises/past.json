@@ -1,0 +1,487 @@
+{
+  "skill": "es.verb.past",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/preterite-vs-imperfect/overview",
+    "https://elon.io/grammar/spanish-spain/verbs/preterite-vs-imperfect/narration",
+    "https://elon.io/grammar/spanish-spain/verbs/preterite-vs-imperfect/interrupted",
+    "https://elon.io/grammar/spanish-spain/verbs/preterite-vs-imperfect/time-markers"
+  ],
+  "exercises": [
+    {
+      "id": "es-pst-001",
+      "kind": "word",
+      "before": "Cuando llegué a casa, mi hijo ",
+      "after": ".",
+      "options": [
+        "durmió",
+        "duerme",
+        "dormía"
+      ],
+      "accepted": [
+        "dormía"
+      ],
+      "translation": {
+        "ru": "Когда я пришёл домой, сын спал.",
+        "en": "When I got home, my son was asleep."
+      },
+      "reason": {
+        "ru": "Я пришёл (событие), а он спал (фон).",
+        "en": "I got home (event) and he was asleep (scenery)."
+      },
+      "mistakes": {
+        "durmió": {
+          "ru": "Он уже спал, это фон.",
+          "en": "He was already asleep: that is scenery."
+        },
+        "duerme": {
+          "ru": "Duerme это «спит сейчас».",
+          "en": "Duerme is “is sleeping now”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-002",
+      "kind": "word",
+      "before": "Estábamos cenando y de repente ",
+      "after": " la luz.",
+      "options": [
+        "se iba",
+        "se fue",
+        "se va"
+      ],
+      "accepted": [
+        "se fue"
+      ],
+      "translation": {
+        "ru": "Мы ужинали, и вдруг погас свет.",
+        "en": "We were having dinner and suddenly the lights went out."
+      },
+      "reason": {
+        "ru": "De repente: событие, se fue.",
+        "en": "De repente: an event, se fue."
+      },
+      "mistakes": {
+        "se iba": {
+          "ru": "«Вдруг» это событие.",
+          "en": "“Suddenly” shows an event."
+        },
+        "se va": {
+          "ru": "Se va это «уходит сейчас».",
+          "en": "Se va is “goes now”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-003",
+      "kind": "word",
+      "before": "",
+      "after": " una mañana fría y no había nadie en la calle.",
+      "options": [
+        "Era",
+        "Fue",
+        "Estaba"
+      ],
+      "accepted": [
+        "Era"
+      ],
+      "translation": {
+        "ru": "Было холодное утро, и на улице никого не было.",
+        "en": "It was a cold morning and there was nobody in the street."
+      },
+      "reason": {
+        "ru": "Декорации: era, había.",
+        "en": "Scenery: era, había."
+      },
+      "mistakes": {
+        "Fue": {
+          "ru": "Описываем картину: era.",
+          "en": "You are describing the scene: era."
+        },
+        "Estaba": {
+          "ru": "Про утро говорят era.",
+          "en": "For a morning you say era."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-004",
+      "kind": "word",
+      "before": "",
+      "after": " cinco años en Berlín y luego volví.",
+      "options": [
+        "Vivía",
+        "Vivo",
+        "Viví"
+      ],
+      "accepted": [
+        "Viví"
+      ],
+      "translation": {
+        "ru": "Я пять лет жил в Берлине, а потом вернулся.",
+        "en": "I lived in Berlin for five years and then came back."
+      },
+      "reason": {
+        "ru": "Известен срок: viví.",
+        "en": "The length is given: viví."
+      },
+      "mistakes": {
+        "Vivía": {
+          "ru": "Срок известен, всё закончено: viví.",
+          "en": "The length is known, it is over: viví."
+        },
+        "Vivo": {
+          "ru": "Vivo это «живу сейчас».",
+          "en": "Vivo is “I live now”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-005",
+      "kind": "word",
+      "before": "",
+      "after": " a mi mujer en un tren.",
+      "options": [
+        "Conocía",
+        "Conocí",
+        "Conoció"
+      ],
+      "accepted": [
+        "Conocí"
+      ],
+      "translation": {
+        "ru": "Я познакомился с женой в поезде.",
+        "en": "I met my wife on a train."
+      },
+      "reason": {
+        "ru": "Познакомился это событие: conocí.",
+        "en": "Meeting is an event: conocí."
+      },
+      "mistakes": {
+        "Conocía": {
+          "ru": "Conocía это «был знаком».",
+          "en": "Conocía is “I already knew”."
+        },
+        "Conoció": {
+          "ru": "Conoció это «он».",
+          "en": "Conoció is “he”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-006",
+      "kind": "word",
+      "before": "No fui a trabajar porque ",
+      "after": " fiebre.",
+      "options": [
+        "tenía",
+        "tuve",
+        "tengo"
+      ],
+      "accepted": [
+        "tenía"
+      ],
+      "translation": {
+        "ru": "Я не пошёл на работу, потому что у меня была температура.",
+        "en": "I did not go to work because I had a fever."
+      },
+      "reason": {
+        "ru": "Причина обычно фон: tenía.",
+        "en": "The reason is usually background: tenía."
+      },
+      "mistakes": {
+        "tuve": {
+          "ru": "Температура это причина, фон.",
+          "en": "The fever is the reason, the background."
+        },
+        "tengo": {
+          "ru": "Tengo это «у меня сейчас».",
+          "en": "Tengo is “I have now”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-007",
+      "kind": "word",
+      "before": "Mientras yo ",
+      "after": ", alguien me robó la bici.",
+      "options": [
+        "compré",
+        "compro",
+        "compraba"
+      ],
+      "accepted": [
+        "compraba"
+      ],
+      "translation": {
+        "ru": "Пока я делал покупки, у меня украли велосипед.",
+        "en": "While I was shopping, somebody stole my bike."
+      },
+      "reason": {
+        "ru": "Mientras и действие в процессе: compraba.",
+        "en": "Mientras and an action in progress: compraba."
+      },
+      "mistakes": {
+        "compré": {
+          "ru": "Mientras, «пока», требует фона.",
+          "en": "Mientras, “while”, needs the background."
+        },
+        "compro": {
+          "ru": "Compro это «сейчас».",
+          "en": "Compro is “now”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-008",
+      "kind": "word",
+      "before": "Entonces la mujer ",
+      "after": " y cerró la puerta.",
+      "options": [
+        "se levantaba",
+        "se levantó",
+        "se levanta"
+      ],
+      "accepted": [
+        "se levantó"
+      ],
+      "translation": {
+        "ru": "Тогда женщина встала и закрыла дверь.",
+        "en": "Then the woman stood up and closed the door."
+      },
+      "reason": {
+        "ru": "Цепочка событий: se levantó, cerró.",
+        "en": "A chain of events: se levantó, cerró."
+      },
+      "mistakes": {
+        "se levantaba": {
+          "ru": "Это следующее событие в рассказе.",
+          "en": "This is the next event of the story."
+        },
+        "se levanta": {
+          "ru": "Рассказ о прошлом.",
+          "en": "The story is in the past."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-009",
+      "kind": "word",
+      "before": "¿Qué hora ",
+      "after": " cuando llamaron?",
+      "options": [
+        "era",
+        "fue",
+        "estaba"
+      ],
+      "accepted": [
+        "era"
+      ],
+      "translation": {
+        "ru": "Который был час, когда позвонили?",
+        "en": "What time was it when they called?"
+      },
+      "reason": {
+        "ru": "Время в прошлом: era, eran.",
+        "en": "Clock time in the past: era, eran."
+      },
+      "mistakes": {
+        "fue": {
+          "ru": "О времени на часах всегда era.",
+          "en": "For the time on the clock it is always era."
+        },
+        "estaba": {
+          "ru": "Час это ser.",
+          "en": "Clock time takes ser."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-010",
+      "kind": "word",
+      "before": "No lo ",
+      "after": " hasta ayer: me lo dijo Marta.",
+      "options": [
+        "sabía",
+        "sé",
+        "supe"
+      ],
+      "accepted": [
+        "supe"
+      ],
+      "translation": {
+        "ru": "Я узнал об этом только вчера: мне сказала Марта.",
+        "en": "I did not find out until yesterday: Marta told me."
+      },
+      "reason": {
+        "ru": "Узнал: supe.",
+        "en": "Found out: supe."
+      },
+      "mistakes": {
+        "sabía": {
+          "ru": "Sabía это «знал», а тут «узнал».",
+          "en": "Sabía is “I knew”; here it is “I found out”."
+        },
+        "sé": {
+          "ru": "Sé это «знаю».",
+          "en": "Sé is “I know”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-011",
+      "kind": "order",
+      "accepted": [
+        "Estaba en la ducha cuando sonó el timbre.",
+        "Cuando sonó el timbre, estaba en la ducha."
+      ],
+      "extra": [
+        "sonaba"
+      ],
+      "translation": {
+        "ru": "Я был в душе, когда зазвонил звонок.",
+        "en": "I was in the shower when the bell rang."
+      },
+      "reason": {
+        "ru": "Фон: estaba. Событие: sonó.",
+        "en": "Scenery: estaba. Event: sonó."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-012",
+      "kind": "order",
+      "accepted": [
+        "La casa era vieja, pero la compramos."
+      ],
+      "extra": [
+        "fue"
+      ],
+      "translation": {
+        "ru": "Дом был старый, но мы его купили.",
+        "en": "The house was old, but we bought it."
+      },
+      "reason": {
+        "ru": "Описание era, решение compramos.",
+        "en": "The description is era, the decision is compramos."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-013",
+      "kind": "correct",
+      "accepted": [
+        "Ayer fui al médico y me dio una receta."
+      ],
+      "wrong": "Ayer iba al médico y me dio una receta.",
+      "translation": {
+        "ru": "Вчера я сходил к врачу, и он дал мне рецепт.",
+        "en": "I went to the doctor yesterday and she gave me a prescription."
+      },
+      "reason": {
+        "ru": "Два события подряд: fui, dio.",
+        "en": "Two events in a row: fui, dio."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-pst-014",
+      "kind": "translate",
+      "accepted": [
+        "Llovía cuando salimos.",
+        "Cuando salimos, llovía.",
+        "Estaba lloviendo cuando salimos.",
+        "Cuando salimos, estaba lloviendo."
+      ],
+      "hint": "llover, cuando, nosotros, salir",
+      "translation": {
+        "ru": "Когда мы вышли, шёл дождь.",
+        "en": "It was raining when we went out."
+      },
+      "reason": {
+        "ru": "Дождь это фон, вышли это событие.",
+        "en": "The rain is the scenery, going out is the event."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

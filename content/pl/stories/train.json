@@ -1,0 +1,317 @@
+{
+  "story": "pl.story.train",
+  "level": "B1",
+  "position": 8,
+  "title": {
+    "ru": "Последний поезд",
+    "en": "The last train"
+  },
+  "about": {
+    "ru": "Поезд ушёл, телефон сел, а до утра шесть часов.",
+    "en": "The train is gone, the phone is dead, and the morning is six hours away."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Ostatni pociąg do Krakowa odjechał dwie minuty temu. Jest jedenasta wieczorem, pada deszcz, a telefon się rozładował.",
+      "translation": {
+        "ru": "Последний поезд в Краков ушёл две минуты назад. Одиннадцать вечера, идёт дождь, а телефон разрядился.",
+        "en": "The last train to Krakow left two minutes ago. It is eleven in the evening, it is raining, and your phone is dead."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Na małej stacji pali się tylko jedno światło.",
+      "translation": {
+        "ru": "На маленькой станции горит только один огонёк.",
+        "en": "Only one light is on at the small station."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Zawiadowca",
+      "text": "Następny pociąg będzie dopiero o piątej rano. Nie mówili o tym przez głośniki?",
+      "translation": {
+        "ru": "Следующий поезд будет только в пять утра. Разве об этом не объявляли?",
+        "en": "The next train is only at five in the morning. Did they not announce it?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ты ничего не слышишь из-за дождя",
+        "en": "Say that you can hear nothing because of the rain"
+      },
+      "before": "Nic nie słychać przez ten ",
+      "after": ".",
+      "options": [
+        "deszczu",
+        "deszczem",
+        "deszcz"
+      ],
+      "accepted": [
+        "deszcz"
+      ],
+      "translation": {
+        "ru": "Из-за этого дождя ничего не слышно.",
+        "en": "You cannot hear anything because of this rain."
+      },
+      "why": {
+        "ru": "Przez в значении «из-за» требует biernik: przez deszcz.",
+        "en": "Przez meaning “because of” needs the accusative: przez deszcz."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Zawiadowca",
+      "text": "Kto przyszedł o dziesiątej, ten siedzi teraz w ciepłym wagonie. Trudno. Proszę wejść, zrobię herbaty.",
+      "translation": {
+        "ru": "Кто пришёл в десять, тот сидит сейчас в тёплом вагоне. Что ж. Заходите, сделаю чаю.",
+        "en": "Whoever came at ten is sitting in a warm carriage now. Never mind. Come in, I will make some tea."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поблагодари и скажи, что с удовольствием выпьешь чаю. Слово: chętnie",
+        "en": "Accept with pleasure. The word: chętnie"
+      },
+      "before": "Dziękuję, ",
+      "after": " się napiję.",
+      "options": [],
+      "accepted": [
+        "chętnie"
+      ],
+      "translation": {
+        "ru": "Спасибо, с удовольствием выпью.",
+        "en": "Thank you, I would love some."
+      },
+      "why": {
+        "ru": "Chętnie значит «охотно». Это наречие, оно не меняется.",
+        "en": "Chętnie means “gladly”. It is an adverb and never changes."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "W pokoju zawiadowcy wszędzie leżą książki. Na biurku stoi stara maszyna do pisania.",
+      "translation": {
+        "ru": "В комнате начальника станции повсюду лежат книги. На столе стоит старая пишущая машинка.",
+        "en": "There are books everywhere in the room. An old typewriter stands on the desk."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, кто всё это читает. Вежливо, к мужчине",
+        "en": "Ask politely if he has read all of them"
+      },
+      "before": "Czy pan to wszystko ",
+      "after": "?",
+      "options": [
+        "przeczytał",
+        "przeczytała",
+        "przeczytać"
+      ],
+      "accepted": [
+        "przeczytał"
+      ],
+      "translation": {
+        "ru": "Вы всё это прочитали?",
+        "en": "Have you read all of this?"
+      },
+      "why": {
+        "ru": "К мужчине на «вы»: pan + форма для «он», pan przeczytał.",
+        "en": "To a man: pan + the form for “he”, pan przeczytał."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Zawiadowca",
+      "text": "Większość. W nocy jeździ tylko jeden pociąg, więc mam mnóstwo czasu. Ale najbardziej lubię pisać.",
+      "translation": {
+        "ru": "Большинство. Ночью ходит только один поезд, так что времени у меня полно. Но больше всего я люблю писать.",
+        "en": "Most of them. Only one train runs at night, so I have plenty of time. But what I like most is writing."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, о чём он пишет",
+        "en": "Ask what he writes about"
+      },
+      "before": "O ",
+      "after": " pan pisze?",
+      "options": [
+        "co",
+        "czym",
+        "czego"
+      ],
+      "accepted": [
+        "czym"
+      ],
+      "translation": {
+        "ru": "О чём вы пишете?",
+        "en": "What do you write about?"
+      },
+      "why": {
+        "ru": "O требует miejscownik: co → o czym. Как русское «о чём».",
+        "en": "O needs the locative: co → o czym."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Zawiadowca",
+      "text": "O ludziach, którzy spóźnili się na pociąg.",
+      "translation": {
+        "ru": "О людях, которые опоздали на поезд.",
+        "en": "About people who missed their train."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Podaje ci gruby zeszyt. Pierwsze opowiadanie jest o kobiecie, która dzięki spóźnieniu poznała swojego męża.",
+      "translation": {
+        "ru": "Он протягивает тебе толстую тетрадь. Первый рассказ о женщине, которая благодаря опозданию познакомилась со своим мужем.",
+        "en": "He hands you a thick notebook. The first story is about a woman who met her husband because she was late."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что это интереснее, чем любой фильм",
+        "en": "Say that it is more interesting than any film"
+      },
+      "before": "To jest ",
+      "after": " niż film!",
+      "options": [
+        "ciekawie",
+        "najciekawsze",
+        "ciekawsze"
+      ],
+      "accepted": [
+        "ciekawsze"
+      ],
+      "translation": {
+        "ru": "Это интереснее, чем фильм!",
+        "en": "This is more interesting than a film!"
+      },
+      "why": {
+        "ru": "To это «оно», поэтому ciekawsze. Перед niż всегда вторая форма сравнения.",
+        "en": "To is neuter, so ciekawsze, and niż needs the comparative."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Zawiadowca",
+      "text": "Napisałem czterdzieści opowiadań, ale nikomu ich nie pokazuję.",
+      "translation": {
+        "ru": "Я написал сорок рассказов, но никому их не показываю.",
+        "en": "I have written forty stories, but I never show them to anybody."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Посоветуй отправить их в издательство",
+        "en": "Advise him to send them to a publisher"
+      },
+      "before": "Powinien pan je ",
+      "after": " do wydawnictwa.",
+      "options": [
+        "wysłać",
+        "wyśle",
+        "wysłał"
+      ],
+      "accepted": [
+        "wysłać"
+      ],
+      "translation": {
+        "ru": "Вам стоит отправить их в издательство.",
+        "en": "You should send them to a publisher."
+      },
+      "why": {
+        "ru": "После powinien («должен, стоит») глагол стоит в начальной форме: wysłać.",
+        "en": "After powinien, “should”, the verb stays in its basic form: wysłać."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Zawiadowca",
+      "text": "Naprawdę? Nigdy nie miałem odwagi.",
+      "translation": {
+        "ru": "Правда? Мне всегда не хватало смелости.",
+        "en": "Really? I have never had the courage."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "O czwartej budzi cię zapach kawy.",
+      "translation": {
+        "ru": "В четыре тебя будит запах кофе.",
+        "en": "At four the smell of coffee wakes you up."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Zawiadowca",
+      "text": "Pociąg za godzinę. Mam jedno pytanie: czy mogę opisać dzisiejszą noc?",
+      "translation": {
+        "ru": "Поезд через час. У меня один вопрос: можно я опишу сегодняшнюю ночь?",
+        "en": "The train comes in an hour. One question: may I describe tonight?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Согласись при условии: «если вы пришлёте мне книгу»",
+        "en": "Agree on one condition: “if you send me the book”"
+      },
+      "before": "Tak, ",
+      "after": " pan mi przyśle książkę.",
+      "options": [
+        "żeby",
+        "jeśli",
+        "chociaż"
+      ],
+      "accepted": [
+        "jeśli"
+      ],
+      "translation": {
+        "ru": "Да, если вы пришлёте мне книгу.",
+        "en": "Yes, if you send me the book."
+      },
+      "why": {
+        "ru": "Условие вводит jeśli. Żeby это «чтобы», chociaż это «хотя».",
+        "en": "Jeśli introduces a condition. Żeby is “so that”, chociaż is “although”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Rok później listonosz przynosi ci paczkę. W środku jest książka pod tytułem „Ostatni pociąg”.",
+      "translation": {
+        "ru": "Через год почтальон приносит тебе посылку. Внутри книга под названием «Последний поезд».",
+        "en": "A year later the postman brings you a parcel. Inside is a book called “The Last Train”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Na pierwszej stronie czytasz: „Dla osoby, która się spóźniła”.",
+      "translation": {
+        "ru": "На первой странице ты читаешь: «Человеку, который опоздал».",
+        "en": "On the first page you read: “For the person who was late”."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,516 @@
+{
+  "skill": "es.words.numbers",
+  "sources": [
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_a1-a2.htm"
+  ],
+  "exercises": [
+    {
+      "id": "es-num-001",
+      "kind": "word",
+      "before": "Diez y cinco son ",
+      "after": ".",
+      "options": [
+        "cincuenta",
+        "veinte",
+        "quince"
+      ],
+      "accepted": [
+        "quince"
+      ],
+      "translation": {
+        "ru": "Десять и пять будет пятнадцать.",
+        "en": "Ten and five is fifteen."
+      },
+      "reason": {
+        "ru": "Cinco, quince: похожи, но выучить нужно.",
+        "en": "Cinco and quince look alike, but learn quince as a word."
+      },
+      "mistakes": {
+        "cincuenta": {
+          "ru": "Cincuenta это 50.",
+          "en": "Cincuenta is 50."
+        },
+        "veinte": {
+          "ru": "Veinte это 20.",
+          "en": "Veinte is 20."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-002",
+      "kind": "word",
+      "before": "Tengo ",
+      "after": " hermana y dos hermanos.",
+      "options": [
+        "uno",
+        "una",
+        "un"
+      ],
+      "accepted": [
+        "una"
+      ],
+      "translation": {
+        "ru": "У меня одна сестра и два брата.",
+        "en": "I have one sister and two brothers."
+      },
+      "reason": {
+        "ru": "Un hermano, una hermana.",
+        "en": "Un hermano, una hermana."
+      },
+      "mistakes": {
+        "uno": {
+          "ru": "Перед женским словом una.",
+          "en": "Before a feminine noun you say una."
+        },
+        "un": {
+          "ru": "Hermana женского рода.",
+          "en": "Hermana is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-003",
+      "kind": "word",
+      "before": "31 se escribe «",
+      "after": "».",
+      "options": [
+        "treinta y uno",
+        "treintiuno",
+        "uno y treinta"
+      ],
+      "accepted": [
+        "treinta y uno"
+      ],
+      "translation": {
+        "ru": "31 пишется «treinta y uno».",
+        "en": "31 is written “treinta y uno”."
+      },
+      "reason": {
+        "ru": "Veintiuno вместе, а treinta y uno отдельно.",
+        "en": "Veintiuno is one word, treinta y uno is three."
+      },
+      "mistakes": {
+        "treintiuno": {
+          "ru": "Такой формы нет. Здесь три слова.",
+          "en": "There is no such form. You need three words."
+        },
+        "uno y treinta": {
+          "ru": "Сначала десятки, потом единицы.",
+          "en": "First the tens, then the ones."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-004",
+      "kind": "word",
+      "before": "Son ",
+      "after": " euros. (100)",
+      "options": [
+        "ciento",
+        "mil",
+        "cien"
+      ],
+      "accepted": [
+        "cien"
+      ],
+      "translation": {
+        "ru": "С вас сто евро.",
+        "en": "That is a hundred euros."
+      },
+      "reason": {
+        "ru": "Cien euros, но ciento dos euros.",
+        "en": "Cien euros, but ciento dos euros."
+      },
+      "mistakes": {
+        "ciento": {
+          "ru": "Ровно сто это cien.",
+          "en": "Exactly a hundred is cien."
+        },
+        "mil": {
+          "ru": "Mil это 1000.",
+          "en": "Mil is 1,000."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-005",
+      "kind": "word",
+      "before": "El curso cuesta ",
+      "after": " euros. (500)",
+      "options": [
+        "cincuenta",
+        "quinientos",
+        "cincocientos"
+      ],
+      "accepted": [
+        "quinientos"
+      ],
+      "translation": {
+        "ru": "Курс стоит пятьсот евро.",
+        "en": "The course costs five hundred euros."
+      },
+      "reason": {
+        "ru": "Quinientos нужно запомнить отдельно, как и quince.",
+        "en": "Learn quinientos separately. It starts like quince."
+      },
+      "mistakes": {
+        "cincuenta": {
+          "ru": "Cincuenta это 50.",
+          "en": "Cincuenta is 50."
+        },
+        "cincocientos": {
+          "ru": "500 особенное: quinientos.",
+          "en": "500 is special: quinientos."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-006",
+      "kind": "word",
+      "before": "Mi abuelo tiene ",
+      "after": " años. (72)",
+      "options": [
+        "setenta y dos",
+        "sesenta y dos",
+        "dos y setenta"
+      ],
+      "accepted": [
+        "setenta y dos"
+      ],
+      "translation": {
+        "ru": "Моему дедушке семьдесят два года.",
+        "en": "My grandfather is seventy-two."
+      },
+      "reason": {
+        "ru": "Seis, sesenta. Siete, setenta.",
+        "en": "Seis, sesenta. Siete, setenta."
+      },
+      "mistakes": {
+        "sesenta y dos": {
+          "ru": "Sesenta это 60: от seis.",
+          "en": "Sesenta is 60, from seis."
+        },
+        "dos y setenta": {
+          "ru": "Сначала десятки, потом единицы.",
+          "en": "First the tens, then the ones."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-007",
+      "kind": "word",
+      "before": "El tren sale en ",
+      "after": " minutos. (12)",
+      "options": [
+        "dos",
+        "veinte",
+        "doce"
+      ],
+      "accepted": [
+        "doce"
+      ],
+      "translation": {
+        "ru": "Поезд отходит через двенадцать минут.",
+        "en": "The train leaves in twelve minutes."
+      },
+      "reason": {
+        "ru": "Doce это 12, как в слове «дюжина», docena.",
+        "en": "Doce is 12, like a dozen, docena."
+      },
+      "mistakes": {
+        "dos": {
+          "ru": "Dos это 2.",
+          "en": "Dos is 2."
+        },
+        "veinte": {
+          "ru": "Veinte это 20.",
+          "en": "Veinte is 20."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-008",
+      "kind": "word",
+      "before": "En el pueblo viven ",
+      "after": " personas. (200)",
+      "options": [
+        "doscientos",
+        "doscientas",
+        "dos cien"
+      ],
+      "accepted": [
+        "doscientas"
+      ],
+      "translation": {
+        "ru": "В деревне живут двести человек.",
+        "en": "Two hundred people live in the village."
+      },
+      "reason": {
+        "ru": "Doscientos euros, doscientas personas.",
+        "en": "Doscientos euros, doscientas personas."
+      },
+      "mistakes": {
+        "doscientos": {
+          "ru": "Persona женского рода.",
+          "en": "Persona is feminine."
+        },
+        "dos cien": {
+          "ru": "Пишут вместе: doscientas.",
+          "en": "It is one word: doscientas."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-009",
+      "kind": "word",
+      "before": "El coche cuesta dos ",
+      "after": " euros. Es muy viejo.",
+      "options": [
+        "mil",
+        "miles",
+        "cien"
+      ],
+      "accepted": [
+        "mil"
+      ],
+      "translation": {
+        "ru": "Машина стоит две тысячи евро. Она очень старая.",
+        "en": "The car costs two thousand euros. It is very old."
+      },
+      "reason": {
+        "ru": "Dos mil, tres mil: без -s.",
+        "en": "Dos mil, tres mil: no -s."
+      },
+      "mistakes": {
+        "miles": {
+          "ru": "После числа mil не меняется.",
+          "en": "After a number mil does not change."
+        },
+        "cien": {
+          "ru": "200 это doscientos.",
+          "en": "200 is doscientos."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-010",
+      "kind": "word",
+      "before": "Seis, siete, ",
+      "after": ", nueve.",
+      "options": [
+        "once",
+        "diez",
+        "ocho"
+      ],
+      "accepted": [
+        "ocho"
+      ],
+      "translation": {
+        "ru": "Шесть, семь, восемь, девять.",
+        "en": "Six, seven, eight, nine."
+      },
+      "reason": {
+        "ru": "Ocho это 8, а noche это «ночь».",
+        "en": "Ocho is 8, and noche is “night”."
+      },
+      "mistakes": {
+        "once": {
+          "ru": "Once это 11.",
+          "en": "Once is 11, not the English “once”."
+        },
+        "diez": {
+          "ru": "Diez идёт после девяти.",
+          "en": "Diez comes after nine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Es el seis, cero, dos...",
+        "Son las seis.",
+        "Tengo dos teléfonos."
+      ],
+      "accepted": [
+        "Es el seis, cero, dos..."
+      ],
+      "say": "¿Cuál es tu número de teléfono?",
+      "translation": {
+        "ru": "Какой у тебя номер телефона?",
+        "en": "What is your phone number?"
+      },
+      "reason": {
+        "ru": "«Шесть, ноль, два...» Номер диктуют по одной цифре или парами.",
+        "en": "“It is six, zero, two...” You say a number digit by digit or in pairs."
+      },
+      "mistakes": {
+        "Son las seis.": {
+          "ru": "Это «Шесть часов.» Номер диктуют по одной цифре или парами.",
+          "en": "This says “It is six o'clock.” You say a number digit by digit or in pairs."
+        },
+        "Tengo dos teléfonos.": {
+          "ru": "Это «У меня два телефона.» Номер диктуют по одной цифре или парами.",
+          "en": "This says “I have two phones.” You say a number digit by digit or in pairs."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Son cuatro euros.",
+        "Somos cuatro.",
+        "A las cuatro."
+      ],
+      "accepted": [
+        "Somos cuatro."
+      ],
+      "say": "¿Cuántos sois?",
+      "translation": {
+        "ru": "Сколько вас?",
+        "en": "How many of you are there?"
+      },
+      "reason": {
+        "ru": "«Нас четверо.» О людях с собой вместе: somos.",
+        "en": "“There are four of us.” For a group with you in it say somos."
+      },
+      "mistakes": {
+        "Son cuatro euros.": {
+          "ru": "Это «С вас четыре евро.» О людях с собой вместе: somos.",
+          "en": "This says “That is four euros.” For a group with you in it say somos."
+        },
+        "A las cuatro.": {
+          "ru": "Это «В четыре.» О людях с собой вместе: somos.",
+          "en": "This says “At four.” For a group with you in it say somos."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-013",
+      "kind": "listen",
+      "accepted": [
+        "Mi hija tiene quince años."
+      ],
+      "extra": [
+        "clase",
+        "semana"
+      ],
+      "translation": {
+        "ru": "Моей дочери пятнадцать лет.",
+        "en": "My daughter is fifteen."
+      },
+      "reason": {
+        "ru": "quince: пятнадцать.",
+        "en": "quince: fifteen."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-num-014",
+      "kind": "listen",
+      "accepted": [
+        "El billete cuesta cincuenta euros."
+      ],
+      "extra": [
+        "hotel",
+        "móvil"
+      ],
+      "translation": {
+        "ru": "Билет стоит пятьдесят евро.",
+        "en": "The ticket costs fifty euros."
+      },
+      "reason": {
+        "ru": "cincuenta: пятьдесят.",
+        "en": "cincuenta: fifty."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

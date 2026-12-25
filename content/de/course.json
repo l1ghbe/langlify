@@ -124,6 +124,36 @@
             "de.verb.perfect",
             "de.words.health"
           ]
+        },
+        {
+          "title": {
+            "ru": "Написать и попросить",
+            "en": "Write and ask"
+          },
+          "parts": [
+            "de.words.dates",
+            "de.words.messages",
+            "de.verb.imperative"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Поговорить о свободном времени",
+            "en": "Talk about free time"
+          },
+          "parts": [
+            "de.words.leisure",
+            "de.words.weather"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Собрать всё вместе",
+            "en": "Put it all together"
+          },
+          "parts": [
+            "de.sentence.mix"
+          ]
         }
       ]
     },
@@ -178,12 +208,32 @@
         },
         {
           "title": {
+            "ru": "Рассказать о людях и увлечениях",
+            "en": "Talk about people and hobbies"
+          },
+          "parts": [
+            "de.words.looks",
+            "de.words.culture"
+          ]
+        },
+        {
+          "title": {
             "ru": "Устроиться на новом месте",
             "en": "Settle in a new place"
           },
           "parts": [
             "de.case.place",
-            "de.words.services"
+            "de.words.services",
+            "de.words.school"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Собрать всё вместе",
+            "en": "Put it all together"
+          },
+          "parts": [
+            "de.sentence.mix.a2"
           ]
         }
       ]
@@ -215,13 +265,34 @@
         },
         {
           "title": {
+            "ru": "Рассказать историю",
+            "en": "Tell a story"
+          },
+          "parts": [
+            "de.verb.preterite",
+            "de.sentence.after"
+          ]
+        },
+        {
+          "title": {
             "ru": "Найти работу",
             "en": "Find a job"
           },
           "parts": [
             "de.words.career",
             "de.verb.conditional",
-            "de.sentence.infinitive"
+            "de.sentence.infinitive",
+            "de.words.education"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Разобраться с жильём и деньгами",
+            "en": "Deal with housing and money"
+          },
+          "parts": [
+            "de.words.renting",
+            "de.words.insurance"
           ]
         },
         {
@@ -232,7 +303,8 @@
           "parts": [
             "de.words.opinion",
             "de.sentence.although",
-            "de.words.media"
+            "de.words.media",
+            "de.words.traditions"
           ]
         },
         {
@@ -244,6 +316,15 @@
             "de.words.environment",
             "de.verb.passive",
             "de.case.genitive"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Собрать всё вместе",
+            "en": "Put it all together"
+          },
+          "parts": [
+            "de.sentence.mix.b1"
           ]
         }
       ]
@@ -561,6 +642,27 @@
           ]
         },
         {
+          "code": "de.verb.imperative",
+          "name": "Imperativ: Komm!",
+          "title": {
+            "ru": "Сделай, сделайте",
+            "en": "Do this, please"
+          },
+          "example": {
+            "text": "[Komm] bitte!",
+            "translation": {
+              "ru": "Подойди, пожалуйста!",
+              "en": "Come here, please!"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.imperative",
+              "level": "A1"
+            }
+          ]
+        },
+        {
           "code": "de.verb.movement",
           "name": "Perfekt mit sein",
           "title": {
@@ -661,6 +763,27 @@
           "parts": [
             {
               "code": "de.verb.passive",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.verb.preterite",
+          "name": "Präteritum: ging, kam",
+          "title": {
+            "ru": "Рассказ и новости: пошёл, пришёл",
+            "en": "Stories and news: went, came"
+          },
+          "example": {
+            "text": "Er [kam] spät nach Hause.",
+            "translation": {
+              "ru": "Он поздно пришёл домой.",
+              "en": "He came home late."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.preterite",
               "level": "B1"
             }
           ]
@@ -822,6 +945,68 @@
             {
               "code": "de.sentence.although",
               "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.sentence.after",
+          "name": "nachdem, bevor, als",
+          "title": {
+            "ru": "После того как, прежде чем, когда",
+            "en": "After, before, when"
+          },
+          "example": {
+            "text": "[Nachdem] ich gegessen [hatte], ging ich spazieren.",
+            "translation": {
+              "ru": "После того как я поел, я пошёл гулять.",
+              "en": "After I had eaten, I went for a walk."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.after",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.sentence.mix",
+          "name": "alles zusammen",
+          "title": {
+            "ru": "Всё вместе: что куда поставить?",
+            "en": "All together: what goes where?"
+          },
+          "example": {
+            "text": "Heute [kaufe] ich [einen] Kuchen.",
+            "translation": {
+              "ru": "Сегодня я куплю пирог.",
+              "en": "Today I am buying a cake."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.mix",
+              "level": "A1",
+              "title": {
+                "ru": "Глагол, артикль, порядок слов",
+                "en": "The verb, the article, the word order"
+              }
+            },
+            {
+              "code": "de.sentence.mix.a2",
+              "level": "A2",
+              "title": {
+                "ru": "Куда ушёл глагол?",
+                "en": "Where has the verb gone?"
+              }
+            },
+            {
+              "code": "de.sentence.mix.b1",
+              "level": "B1",
+              "title": {
+                "ru": "Длинная фраза по частям",
+                "en": "A long sentence in pieces"
+              }
             }
           ]
         }
@@ -1091,6 +1276,90 @@
           ]
         },
         {
+          "code": "de.words.dates",
+          "name": "Monate und Datum",
+          "title": {
+            "ru": "Месяцы и даты",
+            "en": "Months and dates"
+          },
+          "example": {
+            "text": "Welches [Datum] ist heute?",
+            "translation": {
+              "ru": "Какое сегодня число?",
+              "en": "What is the date today?"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.dates",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.messages",
+          "name": "Nachricht und Formular",
+          "title": {
+            "ru": "Сообщения и анкеты",
+            "en": "Messages and forms"
+          },
+          "example": {
+            "text": "Mein [Vorname] ist Olga.",
+            "translation": {
+              "ru": "Моё имя Ольга.",
+              "en": "My first name is Olga."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.messages",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.leisure",
+          "name": "Freizeit",
+          "title": {
+            "ru": "Свободное время и спорт",
+            "en": "Free time and sport"
+          },
+          "example": {
+            "text": "In meiner [Freizeit] lese ich.",
+            "translation": {
+              "ru": "В свободное время я читаю.",
+              "en": "I read in my free time."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.leisure",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.weather",
+          "name": "Wetter und Jahreszeiten",
+          "title": {
+            "ru": "Погода и времена года",
+            "en": "Weather and seasons"
+          },
+          "example": {
+            "text": "Das [Wetter] ist heute schön.",
+            "translation": {
+              "ru": "Погода сегодня хорошая.",
+              "en": "The weather is nice today."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.weather",
+              "level": "A1"
+            }
+          ]
+        },
+        {
           "code": "de.words.clothes",
           "name": "Kleidung",
           "title": {
@@ -1196,6 +1465,69 @@
           ]
         },
         {
+          "code": "de.words.school",
+          "name": "Schule und Prüfung",
+          "title": {
+            "ru": "Учёба и экзамены",
+            "en": "School and exams"
+          },
+          "example": {
+            "text": "Meine Kinder gehen gern in die [Schule].",
+            "translation": {
+              "ru": "Мои дети с удовольствием ходят в школу.",
+              "en": "My children like going to school."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.school",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.words.looks",
+          "name": "Aussehen und Charakter",
+          "title": {
+            "ru": "Внешность и характер",
+            "en": "Looks and character"
+          },
+          "example": {
+            "text": "Du [siehst] heute gut [aus]!",
+            "translation": {
+              "ru": "Ты сегодня хорошо выглядишь!",
+              "en": "You look good today!"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.looks",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.words.culture",
+          "name": "Musik, Film und Sport",
+          "title": {
+            "ru": "Музыка, кино и спорт",
+            "en": "Music, films and sport"
+          },
+          "example": {
+            "text": "Dieses [Lied] kennt jeder.",
+            "translation": {
+              "ru": "Эту песню знает каждый.",
+              "en": "Everybody knows this song."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.culture",
+              "level": "A2"
+            }
+          ]
+        },
+        {
           "code": "de.words.career",
           "name": "Bewerbung und Beruf",
           "title": {
@@ -1296,6 +1628,90 @@
           "parts": [
             {
               "code": "de.words.feelings",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.renting",
+          "name": "Miete und Nachbarn",
+          "title": {
+            "ru": "Аренда жилья и соседи",
+            "en": "Renting and neighbours"
+          },
+          "example": {
+            "text": "Wir möchten eine Wohnung [mieten].",
+            "translation": {
+              "ru": "Мы хотим снять квартиру.",
+              "en": "We would like to rent a flat."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.renting",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.education",
+          "name": "Bildung und Studium",
+          "title": {
+            "ru": "Образование",
+            "en": "Education"
+          },
+          "example": {
+            "text": "Er [studiert] in Leipzig Medizin.",
+            "translation": {
+              "ru": "Он изучает медицину в Лейпциге.",
+              "en": "He is studying medicine in Leipzig."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.education",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.insurance",
+          "name": "Versicherung und Geld",
+          "title": {
+            "ru": "Страховка и деньги",
+            "en": "Insurance and money"
+          },
+          "example": {
+            "text": "Die [Versicherung] bezahlt den Schaden.",
+            "translation": {
+              "ru": "Страховка оплатит ущерб.",
+              "en": "The insurance pays for the damage."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.insurance",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.traditions",
+          "name": "Feste und Gesellschaft",
+          "title": {
+            "ru": "Традиции и общество",
+            "en": "Traditions and society"
+          },
+          "example": {
+            "text": "An [Weihnachten] kommt die ganze Familie.",
+            "translation": {
+              "ru": "На Рождество собирается вся семья.",
+              "en": "The whole family comes at Christmas."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.traditions",
               "level": "B1"
             }
           ]

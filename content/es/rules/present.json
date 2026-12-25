@@ -1,0 +1,172 @@
+{
+  "skill": "es.verb.present",
+  "name": "presente",
+  "title": {
+    "ru": "Что я делаю?",
+    "en": "What do I do?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Конец глагола говорит, кто делает: hablo это «я говорю». Поэтому yo обычно не нужно. В русском похоже: «говорю» понятно и без «я».",
+      "en": "The end of the verb says who does it: hablo is “I speak”. So yo is usually left out. English cannot do that."
+    },
+    "example": {
+      "text": "Habl[o] español.",
+      "translation": {
+        "ru": "Я говорю по-испански.",
+        "en": "I speak Spanish."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Глаголы на -ar: hablar, trabajar, comprar. Их больше всего.",
+        "en": "Verbs in -ar: hablar, trabajar, comprar. Most verbs are like this."
+      },
+      "example": {
+        "text": "¿Trabaj[as] hoy?",
+        "translation": {
+          "ru": "Ты сегодня работаешь?",
+          "en": "Are you working today?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Глаголы на -er: comer, beber, leer.",
+        "en": "Verbs in -er: comer, beber, leer."
+      },
+      "example": {
+        "text": "Ana com[e] en casa.",
+        "translation": {
+          "ru": "Ана ест дома.",
+          "en": "Ana eats at home."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Глаголы на -ir: vivir, escribir, abrir.",
+        "en": "Verbs in -ir: vivir, escribir, abrir."
+      },
+      "example": {
+        "text": "Viv[imos] en Madrid.",
+        "translation": {
+          "ru": "Мы живём в Мадриде.",
+          "en": "We live in Madrid."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Три глагола",
+        "en": "Three verbs"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "yo",
+          "form": "habl[o], com[o], viv[o]",
+          "note": {
+            "ru": "У всех трёх -o.",
+            "en": "All three end in -o."
+          }
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "base": "tú",
+          "form": "habl[as], com[es], viv[es]",
+          "note": {
+            "ru": "«Ты» всегда на -s.",
+            "en": "“You” always ends in -s."
+          }
+        },
+        {
+          "who": {
+            "ru": "он, она, вы",
+            "en": "he, she, polite you"
+          },
+          "base": "él, ella, usted",
+          "form": "habl[a], com[e], viv[e]"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "nosotros",
+          "form": "habl[amos], com[emos], viv[imos]"
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, friends"
+          },
+          "base": "vosotros",
+          "form": "habl[áis], com[éis], viv[ís]",
+          "note": {
+            "ru": "Так в Испании. В Латинской Америке говорят ustedes.",
+            "en": "Used in Spain. Latin America says ustedes."
+          }
+        },
+        {
+          "who": {
+            "ru": "они, вы",
+            "en": "they, polite you"
+          },
+          "base": "ellos, ustedes",
+          "form": "habl[an], com[en], viv[en]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Вы» к незнакомому это usted, и глагол как у «он»: ¿Usted habla inglés?",
+        "en": "The polite “you” is usted, and its verb looks like “he”: ¿Usted habla inglés?"
+      },
+      "example": {
+        "text": "¿Usted habl[a] ruso?",
+        "translation": {
+          "ru": "Вы говорите по-русски?",
+          "en": "Do you speak Russian?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Yo говорят, когда важно, кто именно: yo trabajo, y él duerme.",
+        "en": "Say yo only for contrast: yo trabajo, y él duerme."
+      },
+      "example": {
+        "text": "[Yo] cocino y tú com[es].",
+        "translation": {
+          "ru": "Я готовлю, а ты ешь.",
+          "en": "I cook and you eat."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/present-indicative/regular-ar",
+    "https://elon.io/grammar/spanish-spain/verbs/present-indicative/regular-er",
+    "https://elon.io/grammar/spanish-spain/verbs/present-indicative/regular-ir",
+    "https://elon.io/grammar/spanish-spain/pronouns/pronoun-omission"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

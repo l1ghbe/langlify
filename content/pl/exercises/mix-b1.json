@@ -1,0 +1,483 @@
+{
+  "skill": "pl.sentence.mix.b1",
+  "sources": [
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-pmc-001",
+      "kind": "word",
+      "before": "To jest kobieta, ",
+      "after": " pracuje w naszym banku.",
+      "options": [
+        "który",
+        "którą",
+        "która"
+      ],
+      "accepted": [
+        "która"
+      ],
+      "translation": {
+        "ru": "Это женщина, которая работает в нашем банке.",
+        "en": "This is the woman who works at our bank."
+      },
+      "reason": {
+        "ru": "Род от kobieta, а в своей части она главная: która.",
+        "en": "The gender comes from kobieta, and in its clause it is the subject: która."
+      },
+      "mistakes": {
+        "który": {
+          "ru": "Kobieta это «она»: która.",
+          "en": "Kobieta is “she”: która."
+        },
+        "którą": {
+          "ru": "Którą это «которую». А здесь она сама работает.",
+          "en": "Którą is an object. Here she does the work herself."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-002",
+      "kind": "word",
+      "before": "Mieszkanie, w ",
+      "after": " mieszkamy, jest małe.",
+      "options": [
+        "które",
+        "którym",
+        "której"
+      ],
+      "accepted": [
+        "którym"
+      ],
+      "translation": {
+        "ru": "Квартира, в которой мы живём, маленькая.",
+        "en": "The flat we live in is small."
+      },
+      "reason": {
+        "ru": "W + miejscownik: w którym.",
+        "en": "W + locative: w którym."
+      },
+      "mistakes": {
+        "które": {
+          "ru": "После w «где» нужен miejscownik: którym.",
+          "en": "After w meaning “where” comes the locative: którym."
+        },
+        "której": {
+          "ru": "Której для женского рода, а mieszkanie это «оно».",
+          "en": "Której is feminine, and mieszkanie is neuter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-003",
+      "kind": "word",
+      "before": "Gdybym wiedziała, ",
+      "after": " wcześniej.",
+      "options": [
+        "przyszłabym",
+        "przyjdę",
+        "przyszłam"
+      ],
+      "accepted": [
+        "przyszłabym"
+      ],
+      "translation": {
+        "ru": "Если бы я знала, я бы пришла раньше.",
+        "en": "If I had known, I would have come earlier."
+      },
+      "reason": {
+        "ru": "Gdyby + -by в другой части: przyszłabym.",
+        "en": "Gdyby + -by in the other part: przyszłabym."
+      },
+      "mistakes": {
+        "przyjdę": {
+          "ru": "Przyjdę это настоящее обещание. А здесь «если бы».",
+          "en": "Przyjdę is a real promise. Here it is “if I had known”."
+        },
+        "przyszłam": {
+          "ru": "Не хватает «бы»: przyszłabym.",
+          "en": "The “would” is missing: przyszłabym."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-004",
+      "kind": "word",
+      "before": "Szef chce, żebyśmy ",
+      "after": " to dzisiaj.",
+      "options": [
+        "skończymy",
+        "skończyć",
+        "skończyli"
+      ],
+      "accepted": [
+        "skończyli"
+      ],
+      "translation": {
+        "ru": "Начальник хочет, чтобы мы закончили это сегодня.",
+        "en": "The boss wants us to finish it today."
+      },
+      "reason": {
+        "ru": "Разные люди в двух частях: żeby + форма на -li.",
+        "en": "Different people in the two parts: żeby + the form in -li."
+      },
+      "mistakes": {
+        "skończymy": {
+          "ru": "После żeby нет будущего, только форма на -ł: skończyli.",
+          "en": "After żeby there is no future, only the past form: skończyli."
+        },
+        "skończyć": {
+          "ru": "Skończyć подошло бы, если бы хотели мы сами: chcemy skończyć.",
+          "en": "Skończyć would be right if we wanted it ourselves: chcemy skończyć."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-005",
+      "kind": "word",
+      "before": "",
+      "after": " padał deszcz, poszliśmy na spacer.",
+      "options": [
+        "Dlatego",
+        "Chociaż",
+        "Żeby"
+      ],
+      "accepted": [
+        "Chociaż"
+      ],
+      "translation": {
+        "ru": "Хотя шёл дождь, мы пошли гулять.",
+        "en": "Although it was raining, we went for a walk."
+      },
+      "reason": {
+        "ru": "Дождь мешал, но не остановил: chociaż.",
+        "en": "The rain did not stop us: chociaż."
+      },
+      "mistakes": {
+        "Dlatego": {
+          "ru": "Dlatego значит «поэтому» и ставит всё наоборот.",
+          "en": "Dlatego means “that is why” and turns it upside down."
+        },
+        "Żeby": {
+          "ru": "Żeby значит «чтобы».",
+          "en": "Żeby means “so that”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-006",
+      "kind": "word",
+      "before": "Czytałem tę książkę dwa tygodnie i wreszcie ją ",
+      "after": ".",
+      "options": [
+        "przeczytałem",
+        "czytałem",
+        "przeczytam"
+      ],
+      "accepted": [
+        "przeczytałem"
+      ],
+      "translation": {
+        "ru": "Я читал эту книгу две недели и наконец прочитал.",
+        "en": "I was reading this book for two weeks and finally finished it."
+      },
+      "reason": {
+        "ru": "Процесс czytałem, результат przeczytałem.",
+        "en": "The process is czytałem, the result is przeczytałem."
+      },
+      "mistakes": {
+        "czytałem": {
+          "ru": "Czytałem говорит о процессе. А wreszcie значит «наконец»: дело сделано.",
+          "en": "Czytałem is about the process. Wreszcie means “at last”: it is finished."
+        },
+        "przeczytam": {
+          "ru": "Przeczytam это будущее.",
+          "en": "Przeczytam is the future."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-007",
+      "kind": "word",
+      "before": "Zależy mi na dobrej ",
+      "after": ".",
+      "options": [
+        "pracę",
+        "pracą",
+        "pracy"
+      ],
+      "accepted": [
+        "pracy"
+      ],
+      "translation": {
+        "ru": "Для меня важна хорошая работа.",
+        "en": "A good job matters to me."
+      },
+      "reason": {
+        "ru": "Zależy mi na + miejscownik: praca → pracy.",
+        "en": "Zależy mi na + locative: praca → pracy."
+      },
+      "mistakes": {
+        "pracę": {
+          "ru": "Zależeć na требует miejscownik: na pracy.",
+          "en": "Zależeć na takes the locative: na pracy."
+        },
+        "pracą": {
+          "ru": "Pracą это narzędnik: interesuję się pracą.",
+          "en": "Pracą is the instrumental: interesuję się pracą."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-008",
+      "kind": "word",
+      "before": "Nie wiem, ",
+      "after": " on przyjdzie.",
+      "options": [
+        "jeśli",
+        "czy",
+        "żeby"
+      ],
+      "accepted": [
+        "czy"
+      ],
+      "translation": {
+        "ru": "Я не знаю, придёт ли он.",
+        "en": "I do not know if he will come."
+      },
+      "reason": {
+        "ru": "«Ли» это czy, и стоит оно в начале части.",
+        "en": "“Whether” is czy, at the start of the clause."
+      },
+      "mistakes": {
+        "jeśli": {
+          "ru": "Jeśli это условие. Вопрос внутри фразы вводит czy, «ли».",
+          "en": "Jeśli is a condition. A question inside a sentence needs czy, “whether”."
+        },
+        "żeby": {
+          "ru": "Żeby это «чтобы».",
+          "en": "Żeby means “so that”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-009",
+      "kind": "word",
+      "before": "Widzieliśmy ",
+      "after": " aktorów.",
+      "options": [
+        "znanych",
+        "znani",
+        "znane"
+      ],
+      "accepted": [
+        "znanych"
+      ],
+      "translation": {
+        "ru": "Мы видели известных актёров.",
+        "en": "We saw some famous actors."
+      },
+      "reason": {
+        "ru": "Мужчины во множественном в biernik как в dopełniacz: znanych aktorów.",
+        "en": "For a group of men the accusative looks like the genitive: znanych aktorów."
+      },
+      "mistakes": {
+        "znani": {
+          "ru": "Znani это «кто»: znani aktorzy. Видели «кого»: znanych.",
+          "en": "Znani is the subject: znani aktorzy. We saw them: znanych."
+        },
+        "znane": {
+          "ru": "Znane для женщин и вещей: znane filmy.",
+          "en": "Znane is for women and things: znane filmy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-010",
+      "kind": "word",
+      "before": "Przyszło dwudziestu ",
+      "after": ".",
+      "options": [
+        "goście",
+        "gościom",
+        "gości"
+      ],
+      "accepted": [
+        "gości"
+      ],
+      "translation": {
+        "ru": "Пришло двадцать гостей.",
+        "en": "Twenty guests came."
+      },
+      "reason": {
+        "ru": "Мужчин считают особой формой: dwudziestu gości, и глагол в «оно»: przyszło.",
+        "en": "Men are counted with a special form: dwudziestu gości, and the verb is neuter: przyszło."
+      },
+      "mistakes": {
+        "goście": {
+          "ru": "Goście это «гости». После dwudziestu нужно «много кого»: gości.",
+          "en": "Goście is “guests”. After dwudziestu comes the genitive: gości."
+        },
+        "gościom": {
+          "ru": "Gościom это «гостям».",
+          "en": "Gościom is “to the guests”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-011",
+      "kind": "order",
+      "accepted": [
+        "Jest coraz trudniej znaleźć tanie mieszkanie",
+        "Coraz trudniej jest znaleźć tanie mieszkanie"
+      ],
+      "extra": [
+        "trudny"
+      ],
+      "translation": {
+        "ru": "Всё труднее найти дешёвую квартиру.",
+        "en": "It is getting harder and harder to find a cheap flat."
+      },
+      "reason": {
+        "ru": "Coraz + сравнение значит «всё более»: coraz trudniej.",
+        "en": "Coraz + a comparative means “more and more”: coraz trudniej."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-012",
+      "kind": "order",
+      "accepted": [
+        "Powiedziała mi, że wróci późno",
+        "Powiedziała mi, że późno wróci"
+      ],
+      "extra": [
+        "wróciła"
+      ],
+      "translation": {
+        "ru": "Она сказала мне, что вернётся поздно.",
+        "en": "She told me that she would be back late."
+      },
+      "reason": {
+        "ru": "По-польски время не сдвигается, как и в русском: wróci.",
+        "en": "Polish keeps the future, unlike English: że wróci."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-013",
+      "kind": "correct",
+      "accepted": [
+        "To jest chłopak, z którym pracuję."
+      ],
+      "wrong": "To jest chłopak, z który pracuję.",
+      "translation": {
+        "ru": "Это парень, с которым я работаю.",
+        "en": "This is the guy I work with."
+      },
+      "reason": {
+        "ru": "Z «с кем» требует narzędnik: z którym.",
+        "en": "Z meaning “with” takes the instrumental: z którym."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmc-014",
+      "kind": "translate",
+      "accepted": [
+        "Gdybym miał czas, poszedłbym do kina.",
+        "Gdybym miała czas, poszłabym do kina."
+      ],
+      "hint": "gdyby, czas, pójść, kino",
+      "translation": {
+        "ru": "Если бы у меня было время, я бы пошёл в кино.",
+        "en": "If I had time, I would go to the cinema."
+      },
+      "reason": {
+        "ru": "Gdybym miał + poszedłbym. Женщина скажет gdybym miała, poszłabym.",
+        "en": "Gdybym miał + poszedłbym. A woman says gdybym miała, poszłabym."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

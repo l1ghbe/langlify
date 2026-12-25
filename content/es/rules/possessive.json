@@ -1,0 +1,155 @@
+{
+  "skill": "es.article.possessive",
+  "name": "mi, tu, su",
+  "title": {
+    "ru": "Мой, твой, его",
+    "en": "My, your, his"
+  },
+  "idea": {
+    "text": {
+      "ru": "Mi и tu не меняются по роду: mi hermano, mi hermana. Проще, чем «мой» и «моя». Прибавляется только -s, если предметов много.",
+      "en": "Mi and tu are the same for “he” and “she” words: mi hermano, mi hermana. Only an -s is added for many things."
+    },
+    "example": {
+      "text": "[Mi] madre y [mis] hermanos.",
+      "translation": {
+        "ru": "Моя мама и мои братья.",
+        "en": "My mother and my brothers."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Su это и «его», и «её», и «ваш», и «их».",
+        "en": "Su is his, her, their and the polite your."
+      },
+      "example": {
+        "text": "Pablo vive con [su] abuela.",
+        "translation": {
+          "ru": "Пабло живёт со своей бабушкой.",
+          "en": "Pablo lives with his grandmother."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Наш» меняется: nuestro, nuestra, nuestros, nuestras.",
+        "en": "“Our” does change: nuestro, nuestra, nuestros, nuestras."
+      },
+      "example": {
+        "text": "[Nuestra] casa es pequeña.",
+        "translation": {
+          "ru": "Наш дом маленький.",
+          "en": "Our house is small."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Ваш», когда вы друзья: vuestro, vuestra.",
+        "en": "“Your” for several friends: vuestro, vuestra."
+      },
+      "example": {
+        "text": "¿Dónde está [vuestro] hotel?",
+        "translation": {
+          "ru": "Где ваш отель?",
+          "en": "Where is your hotel?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Чей предмет",
+        "en": "Whose is it"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мой",
+            "en": "my"
+          },
+          "base": "yo",
+          "form": "[mi] amigo, [mis] amigos"
+        },
+        {
+          "who": {
+            "ru": "твой",
+            "en": "your (a friend)"
+          },
+          "base": "tú",
+          "form": "[tu] amigo, [tus] amigos"
+        },
+        {
+          "who": {
+            "ru": "его, её, их, ваш",
+            "en": "his, her, their, your (polite)"
+          },
+          "base": "él, ella, usted",
+          "form": "[su] amigo, [sus] amigos"
+        },
+        {
+          "who": {
+            "ru": "наш",
+            "en": "our"
+          },
+          "base": "nosotros",
+          "form": "[nuestro] amigo, [nuestra] amiga"
+        },
+        {
+          "who": {
+            "ru": "ваш, друзья",
+            "en": "your (friends)"
+          },
+          "base": "vosotros",
+          "form": "[vuestro] amigo, [vuestra] amiga",
+          "note": {
+            "ru": "Так говорят в Испании.",
+            "en": "Used in Spain."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "-s зависит от предметов, а не от людей: su libro это одна книга, даже если она их общая.",
+        "en": "The -s counts the things, not the people: su libro is one book, even if it belongs to three people."
+      },
+      "example": {
+        "text": "Ana y Luis buscan [su] coche.",
+        "translation": {
+          "ru": "Ана и Луис ищут свою машину.",
+          "en": "Ana and Luis are looking for their car."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Tu без знака это «твой», а tú со знаком это «ты».",
+        "en": "Tu without the mark is “your”, tú with the mark is “you”."
+      },
+      "example": {
+        "text": "¿[Tú] tienes [tu] llave?",
+        "translation": {
+          "ru": "У тебя есть твой ключ?",
+          "en": "Do you have your key?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/determiners/short-form-possessives",
+    "https://elon.io/grammar/spanish-spain/determiners/disambiguating-su",
+    "https://elon.io/grammar/spanish-spain/determiners/possessives-vs-articles"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

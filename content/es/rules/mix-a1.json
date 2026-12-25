@@ -1,0 +1,121 @@
+{
+  "skill": "es.sentence.mix",
+  "name": "todo junto",
+  "title": {
+    "ru": "Всё вместе: кто, что и как",
+    "en": "All together: who, what and how"
+  },
+  "idea": {
+    "text": {
+      "ru": "В одной фразе решай три вещи по очереди: кто действует, какого рода слово и сколько предметов. Конец слов подскажет.",
+      "en": "In one sentence settle three things in turn: who does it, whether the word is masculine or feminine, and how many there are. The endings tell you."
+    },
+    "example": {
+      "text": "Mi hermana [tiene] [una] casa blanc[a].",
+      "translation": {
+        "ru": "У моей сестры белый дом.",
+        "en": "My sister has a white house."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Шаг 1: кто? Глагол берёт его окончание.",
+        "en": "Step 1: who? The verb takes that ending."
+      },
+      "example": {
+        "text": "Mis padres viv[en] aquí.",
+        "translation": {
+          "ru": "Мои родители живут здесь.",
+          "en": "My parents live here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Шаг 2: он или она, один или много? Артикль и «какой» повторяют это.",
+        "en": "Step 2: he or she, one or many? The article and the describing word repeat it."
+      },
+      "example": {
+        "text": "L[as] calles son bonit[as].",
+        "translation": {
+          "ru": "Улицы красивые.",
+          "en": "The streets are pretty."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Шаг 3: ser, estar или hay? Кто и какой: ser. Где и как дела: estar. Есть ли вообще: hay.",
+        "en": "Step 3: ser, estar or hay? Who and what like: ser. Where and how: estar. Is there any: hay."
+      },
+      "example": {
+        "text": "El bar [está] cerca.",
+        "translation": {
+          "ru": "Бар рядом.",
+          "en": "The bar is nearby."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Три глагола «быть»",
+        "en": "Three verbs for “to be”"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "кто, какой",
+            "en": "who, what like"
+          },
+          "base": "ser",
+          "form": "[es] alto, [es] médico"
+        },
+        {
+          "who": {
+            "ru": "где, как дела",
+            "en": "where, how"
+          },
+          "base": "estar",
+          "form": "[está] aquí, [está] bien"
+        },
+        {
+          "who": {
+            "ru": "есть, имеется",
+            "en": "there is, there are"
+          },
+          "base": "haber",
+          "form": "[hay] un bar"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Нравится предмет, а не ты: me gusta el té, me gustan los libros.",
+        "en": "The thing does the pleasing: me gusta el té, me gustan los libros."
+      },
+      "example": {
+        "text": "Me gust[an] los gatos.",
+        "translation": {
+          "ru": "Мне нравятся кошки.",
+          "en": "I like cats."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/present-indicative/regular-ar",
+    "https://elon.io/grammar/spanish-spain/adjectives/comparatives"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

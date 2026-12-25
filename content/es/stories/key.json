@@ -1,0 +1,264 @@
+{
+  "story": "es.story.key",
+  "level": "A1",
+  "position": 2,
+  "title": {
+    "ru": "Не та дверь",
+    "en": "The wrong door"
+  },
+  "about": {
+    "ru": "Ты в Севилье, и ключ не открывает квартиру.",
+    "en": "You are in Seville, and the key does not open the flat."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Estás en Sevilla. Son las tres de la tarde y hace mucho calor.",
+      "translation": {
+        "ru": "Ты в Севилье. Три часа дня, очень жарко.",
+        "en": "You are in Seville. It is three in the afternoon and very hot."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tienes una llave y una dirección: calle Sol, 8, segundo piso.",
+      "translation": {
+        "ru": "У тебя есть ключ и адрес: улица Соль, 8, второй этаж.",
+        "en": "You have a key and an address: Calle Sol 8, second floor."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "La llave no abre la puerta. De repente la puerta se abre sola.",
+      "translation": {
+        "ru": "Ключ не открывает дверь. Вдруг дверь открывается сама.",
+        "en": "The key does not open the door. Suddenly the door opens by itself."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Señora",
+      "text": "¡Hola! ¿Quién eres?",
+      "translation": {
+        "ru": "Привет! Ты кто?",
+        "en": "Hello! Who are you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздоровайся. Три часа дня",
+        "en": "Say hello. It is three in the afternoon"
+      },
+      "before": "¡Buenas ",
+      "after": "!",
+      "options": [
+        "días",
+        "noches",
+        "tardes"
+      ],
+      "accepted": [
+        "tardes"
+      ],
+      "translation": {
+        "ru": "Добрый день!",
+        "en": "Good afternoon!"
+      },
+      "why": {
+        "ru": "После обеда говорят buenas tardes.",
+        "en": "After lunch people say buenas tardes."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ищешь свою квартиру",
+        "en": "Say that you are looking for your flat"
+      },
+      "before": "Busco ",
+      "after": " piso.",
+      "options": [
+        "mi",
+        "mis",
+        "me"
+      ],
+      "accepted": [
+        "mi"
+      ],
+      "translation": {
+        "ru": "Я ищу свою квартиру.",
+        "en": "I am looking for my flat."
+      },
+      "why": {
+        "ru": "Квартира одна: mi.",
+        "en": "There is one flat: mi."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Señora",
+      "text": "Este es el primer piso. El segundo está arriba.",
+      "translation": {
+        "ru": "Это первый этаж. Второй выше.",
+        "en": "This is the first floor. The second is upstairs."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "En España la planta baja no es el primer piso.",
+      "translation": {
+        "ru": "В Испании нижний этаж не считают первым.",
+        "en": "In Spain the ground floor is not the first floor."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Извинись",
+        "en": "Say sorry"
+      },
+      "before": "¡Ay, ",
+      "after": "!",
+      "options": [
+        "gracias",
+        "perdón",
+        "hola"
+      ],
+      "accepted": [
+        "perdón"
+      ],
+      "translation": {
+        "ru": "Ой, извините!",
+        "en": "Oh, sorry!"
+      },
+      "why": {
+        "ru": "Perdón это «извините».",
+        "en": "Perdón is “sorry”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Señora",
+      "text": "No pasa nada, cariño. ¿Tienes hambre? Hay paella.",
+      "translation": {
+        "ru": "Ничего страшного, солнышко. Хочешь есть? Есть паэлья.",
+        "en": "Never mind, dear. Are you hungry? There is paella."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что очень хочешь есть. Слово: tener",
+        "en": "Say that you are very hungry. The word: tener"
+      },
+      "before": "Sí, ",
+      "after": " mucha hambre.",
+      "options": [],
+      "accepted": [
+        "tengo"
+      ],
+      "translation": {
+        "ru": "Да, я очень хочу есть.",
+        "en": "Yes, I am very hungry."
+      },
+      "why": {
+        "ru": "Голод по-испански «имеют»: tengo hambre.",
+        "en": "In Spanish you “have” hunger: tengo hambre."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "La señora se llama Carmen. La cocina huele muy bien.",
+      "translation": {
+        "ru": "Сеньору зовут Кармен. На кухне очень вкусно пахнет.",
+        "en": "The lady is called Carmen. The kitchen smells very good."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Carmen",
+      "text": "Come, come. ¿Te gusta?",
+      "translation": {
+        "ru": "Ешь, ешь. Нравится?",
+        "en": "Eat, eat. Do you like it?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что очень вкусно. Паэлья женского рода",
+        "en": "Say that it is very good. Paella is feminine"
+      },
+      "before": "Está muy ",
+      "after": ".",
+      "options": [
+        "rico",
+        "ricas",
+        "rica"
+      ],
+      "accepted": [
+        "rica"
+      ],
+      "translation": {
+        "ru": "Очень вкусно.",
+        "en": "It is very good."
+      },
+      "why": {
+        "ru": "La paella, поэтому rica.",
+        "en": "La paella, so rica."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Carmen",
+      "text": "Pues mañana, a las dos, otra vez. Hago tortilla.",
+      "translation": {
+        "ru": "Тогда завтра в два снова. Я делаю тортилью.",
+        "en": "Then tomorrow at two, again. I am making tortilla."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: до завтра",
+        "en": "Say: see you tomorrow"
+      },
+      "before": "¡Hasta ",
+      "after": "!",
+      "options": [
+        "mañana",
+        "hoy",
+        "noche"
+      ],
+      "accepted": [
+        "mañana"
+      ],
+      "translation": {
+        "ru": "До завтра!",
+        "en": "See you tomorrow!"
+      },
+      "why": {
+        "ru": "Mañana это «завтра».",
+        "en": "Mañana is “tomorrow”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Subes al segundo piso. La llave abre la puerta. Pero ya no tienes hambre.",
+      "translation": {
+        "ru": "Ты поднимаешься на второй этаж. Ключ открывает дверь. Но есть уже не хочется.",
+        "en": "You go up to the second floor. The key opens the door. But you are not hungry any more."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

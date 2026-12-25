@@ -1,0 +1,129 @@
+{
+  "skill": "es.sentence.mix.a2",
+  "name": "todo junto",
+  "title": {
+    "ru": "Всё вместе: сегодня, вчера, раньше",
+    "en": "All together: today, yesterday, before"
+  },
+  "idea": {
+    "text": {
+      "ru": "Сначала найди слово о времени. Hoy: he comido. Ayer: comí. Antes, siempre: comía. Ahora mismo: estoy comiendo.",
+      "en": "First look for the time word. Hoy: he comido. Ayer: comí. Antes, siempre: comía. Ahora mismo: estoy comiendo."
+    },
+    "example": {
+      "text": "Ayer com[í] sopa; hoy [he] com[ido] arroz.",
+      "translation": {
+        "ru": "Вчера я ел суп, а сегодня рис.",
+        "en": "Yesterday I had soup, today I have had rice."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "День ещё идёт: hoy, esta semana.",
+        "en": "The day is not over: hoy, esta semana."
+      },
+      "example": {
+        "text": "Hoy [he] habl[ado] con Leo.",
+        "translation": {
+          "ru": "Сегодня я говорил с Лео.",
+          "en": "I have talked to Leo today."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Закончилось: ayer, el lunes, en 2020.",
+        "en": "Finished: ayer, el lunes, en 2020."
+      },
+      "example": {
+        "text": "El lunes habl[é] con Leo.",
+        "translation": {
+          "ru": "В понедельник я говорил с Лео.",
+          "en": "I talked to Leo on Monday."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Так было всегда: antes, de niño.",
+        "en": "It was always so: antes, de niño."
+      },
+      "example": {
+        "text": "Antes habl[aba] mucho con Leo.",
+        "translation": {
+          "ru": "Раньше я много говорил с Лео.",
+          "en": "I used to talk to Leo a lot."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Одно действие, четыре времени",
+        "en": "One action, four times"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сегодня",
+            "en": "today"
+          },
+          "base": "hoy",
+          "form": "[he comido]"
+        },
+        {
+          "who": {
+            "ru": "вчера",
+            "en": "yesterday"
+          },
+          "base": "ayer",
+          "form": "[comí]"
+        },
+        {
+          "who": {
+            "ru": "раньше, всегда",
+            "en": "before, always"
+          },
+          "base": "antes",
+          "form": "[comía]"
+        },
+        {
+          "who": {
+            "ru": "прямо сейчас",
+            "en": "right now"
+          },
+          "base": "ahora",
+          "form": "[estoy comiendo]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Lo, la, le стоят перед глаголом: lo he visto, le escribí.",
+        "en": "Lo, la, le go before the verb: lo he visto, le escribí."
+      },
+      "example": {
+        "text": "No [lo] he visto.",
+        "translation": {
+          "ru": "Я его не видел.",
+          "en": "I have not seen him."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/present-perfect/vs-preterite",
+    "https://elon.io/grammar/spanish-spain/verbs/preterite-vs-imperfect/overview"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

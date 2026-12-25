@@ -1,0 +1,274 @@
+{
+  "story": "es.story.boss",
+  "level": "B1",
+  "position": 7,
+  "title": {
+    "ru": "Лишний на совещании",
+    "en": "The wrong meeting"
+  },
+  "about": {
+    "ru": "Ты пришёл на собеседование, а тебя приняли за нового директора.",
+    "en": "You came for an interview, and they take you for the new director."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tenías una entrevista a las diez. Llegaste a las diez menos cinco y una secretaria te llevó a una sala llena de gente.",
+      "translation": {
+        "ru": "У тебя было собеседование в десять. Ты пришёл без пяти десять, и секретарь отвела тебя в зал, полный людей.",
+        "en": "You had an interview at ten. You arrived at five to ten, and a secretary took you to a room full of people."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Secretaria",
+      "text": "¡Por fin! Le estábamos esperando.",
+      "translation": {
+        "ru": "Наконец-то! Мы вас ждали.",
+        "en": "At last! We were waiting for you."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ты только что приехал",
+        "en": "Say you have just arrived"
+      },
+      "before": "",
+      "after": " de llegar.",
+      "options": [
+        "Dejo",
+        "Vuelvo",
+        "Acabo"
+      ],
+      "accepted": [
+        "Acabo"
+      ],
+      "translation": {
+        "ru": "Я только что приехал.",
+        "en": "I have just arrived."
+      },
+      "why": {
+        "ru": "Acabo de: только что.",
+        "en": "Acabo de: I have just."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Marcos",
+      "text": "Señor director, las ventas han bajado. ¿Qué haría usted?",
+      "translation": {
+        "ru": "Господин директор, продажи упали. Что бы вы сделали?",
+        "en": "Sir, sales have gone down. What would you do?"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Te das cuenta de que se han equivocado. Pero todos te miran.",
+      "translation": {
+        "ru": "Ты понимаешь, что они ошиблись. Но все смотрят на тебя.",
+        "en": "You realise they have made a mistake. But everybody is looking at you."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ты бы послушал клиентов",
+        "en": "Say you would listen to the customers"
+      },
+      "before": "Yo ",
+      "after": " a los clientes.",
+      "options": [
+        "escucharía",
+        "escucharé",
+        "escuchaba"
+      ],
+      "accepted": [
+        "escucharía"
+      ],
+      "translation": {
+        "ru": "Я бы послушал клиентов.",
+        "en": "I would listen to the customers."
+      },
+      "why": {
+        "ru": "«Бы»: escucharía.",
+        "en": "“Would”: escucharía."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Marcos",
+      "text": "¡Nadie nos lo había dicho nunca!",
+      "translation": {
+        "ru": "Никто нам этого никогда не говорил!",
+        "en": "Nobody had ever told us that!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Secretaria",
+      "text": "¿Y qué hacemos con las reuniones?",
+      "translation": {
+        "ru": "А что делать с совещаниями?",
+        "en": "And what do we do about the meetings?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Посоветуй: важно, чтобы они были короткими",
+        "en": "Say it is important that they are short"
+      },
+      "before": "Es importante que ",
+      "after": " cortas.",
+      "options": [],
+      "accepted": [
+        "sean"
+      ],
+      "translation": {
+        "ru": "Важно, чтобы они были короткими.",
+        "en": "It is important that they are short."
+      },
+      "why": {
+        "ru": "Es importante que плюс sean.",
+        "en": "Es importante que plus sean."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Todos aplaudieron. En ese momento se abrió la puerta y entró una mujer muy seria.",
+      "translation": {
+        "ru": "Все захлопали. В этот момент дверь открылась, и вошла очень серьёзная женщина.",
+        "en": "Everybody clapped. At that moment the door opened and a very serious woman came in."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Directora",
+      "text": "Buenos días. Soy la nueva directora. ¿Quién es usted?",
+      "translation": {
+        "ru": "Добрый день. Я новый директор. Кто вы?",
+        "en": "Good morning. I am the new director. Who are you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Объясни, что пришёл на собеседование",
+        "en": "Explain that you came for an interview"
+      },
+      "before": "He venido ",
+      "after": " una entrevista.",
+      "options": [
+        "por eso",
+        "para",
+        "de"
+      ],
+      "accepted": [
+        "para"
+      ],
+      "translation": {
+        "ru": "Я пришёл на собеседование.",
+        "en": "I have come for an interview."
+      },
+      "why": {
+        "ru": "Цель: para.",
+        "en": "A goal: para."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Directora",
+      "text": "¿Y por qué no lo dijo?",
+      "translation": {
+        "ru": "А почему вы не сказали?",
+        "en": "And why did you not say so?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: «Никто меня не спросил»",
+        "en": "Answer: “Nobody asked me”"
+      },
+      "before": "Nadie me lo ",
+      "after": ".",
+      "options": [
+        "preguntaba",
+        "pregunte",
+        "preguntó"
+      ],
+      "accepted": [
+        "preguntó"
+      ],
+      "translation": {
+        "ru": "Никто меня об этом не спросил.",
+        "en": "Nobody asked me."
+      },
+      "why": {
+        "ru": "Событие, которого не случилось ни разу: preguntó.",
+        "en": "It did not happen even once: preguntó."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Marcos",
+      "text": "Señora, dijo que escucháramos a los clientes. ¡Es un genio!",
+      "translation": {
+        "ru": "Сеньора, он сказал, чтобы мы слушали клиентов. Он гений!",
+        "en": "Madam, he told us to listen to the customers. He is a genius!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Directora",
+      "text": "Mmm. ¿Cuándo podría empezar?",
+      "translation": {
+        "ru": "Хм. Когда вы могли бы начать?",
+        "en": "Hmm. When could you start?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «Когда вы захотите»",
+        "en": "Say: “Whenever you want”"
+      },
+      "before": "Cuando usted ",
+      "after": ".",
+      "options": [
+        "quiera",
+        "quiere",
+        "querrá"
+      ],
+      "accepted": [
+        "quiera"
+      ],
+      "translation": {
+        "ru": "Когда вы захотите.",
+        "en": "Whenever you want."
+      },
+      "why": {
+        "ru": "Cuando о будущем: quiera.",
+        "en": "Cuando about the future: quiera."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Te dieron el trabajo. Y las reuniones, desde entonces, duran diez minutos.",
+      "translation": {
+        "ru": "Тебя взяли на работу. А совещания с тех пор длятся десять минут.",
+        "en": "You got the job. And meetings have lasted ten minutes ever since."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

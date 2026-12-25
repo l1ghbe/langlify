@@ -5,7 +5,7 @@ from datetime import date, datetime
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.content import ExamPage, ExamPart, ExamPractice, ExamTask
+from app.content import ExamPage, ExamPart, ExamPractice, ExamPrompt, ExamTask
 from app.db.models import Exam, User, WritingDraft
 from app.services.practice import NotFoundError
 
@@ -54,13 +54,16 @@ def find_task(practice: ExamPractice, task_id: str) -> ExamTask:
     return task
 
 
-def _draft_key(practice: ExamPractice, prompt_id: str) -> str:
-    return f"{practice.exam}/{practice.part}/{prompt_id}"
+def practice_scope(practice: ExamPractice) -> str:
+    """Where the drafts of this part are kept."""
+    return f"{practice.exam}/{practice.part}"
 
 
-def read_drafts(session: Session, user: User, practice: ExamPractice) -> dict[str, WritingDraft]:
+def read_drafts(
+    session: Session, user: User, scope: str, prompts: list[ExamPrompt]
+) -> dict[str, WritingDraft]:
     """Drafts by the id of the prompt."""
-    keys = {_draft_key(practice, prompt.id): prompt.id for prompt in practice.prompts}
+    keys = {f"{scope}/{prompt.id}": prompt.id for prompt in prompts}
     drafts = session.scalars(
         select(WritingDraft).where(WritingDraft.user_id == user.id, WritingDraft.prompt.in_(keys))
     )
@@ -70,20 +73,21 @@ def read_drafts(session: Session, user: User, practice: ExamPractice) -> dict[st
 def save_draft(
     session: Session,
     user: User,
-    practice: ExamPractice,
+    scope: str,
+    prompts: list[ExamPrompt],
     prompt_id: str,
     text: str,
     checked: list[int],
     now: datetime,
 ) -> WritingDraft:
-    prompt = next((item for item in practice.prompts if item.id == prompt_id), None)
+    prompt = next((item for item in prompts if item.id == prompt_id), None)
     if prompt is None or prompt.words is None:
         raise NotFoundError(prompt_id)
     known = range(len(prompt.checklist))
     return session.merge(
         WritingDraft(
             user_id=user.id,
-            prompt=_draft_key(practice, prompt_id),
+            prompt=f"{scope}/{prompt_id}",
             text=text,
             checked=sorted({number for number in checked if number in known}),
             updated_at=now,

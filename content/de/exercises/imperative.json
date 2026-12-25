@@ -1,0 +1,490 @@
+{
+  "skill": "de.verb.imperative",
+  "sources": [
+    "https://elon.io/grammar/german/verbs/imperative/overview",
+    "https://elon.io/grammar/german/verbs/imperative/du-form-irregularities",
+    "https://elon.io/grammar/german/verbs/imperative/with-separable-and-reflexive"
+  ],
+  "exercises": [
+    {
+      "id": "de-imp-001",
+      "kind": "word",
+      "before": "Tom, ",
+      "after": " bitte das Fenster auf!",
+      "options": [
+        "machst",
+        "machen",
+        "mach"
+      ],
+      "accepted": [
+        "mach"
+      ],
+      "translation": {
+        "ru": "Том, открой, пожалуйста, окно!",
+        "en": "Tom, please open the window!"
+      },
+      "reason": {
+        "ru": "Du machst, mach: убираем -st.",
+        "en": "Du machst, mach: drop the -st."
+      },
+      "mistakes": {
+        "machst": {
+          "ru": "У просьбы нет -st.",
+          "en": "A request has no -st."
+        },
+        "machen": {
+          "ru": "Machen подошло бы с Sie.",
+          "en": "Machen would need Sie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-002",
+      "kind": "word",
+      "before": "",
+      "after": " Sie bitte langsam!",
+      "options": [
+        "Sprich",
+        "Sprechen",
+        "Sprecht"
+      ],
+      "accepted": [
+        "Sprechen"
+      ],
+      "translation": {
+        "ru": "Говорите, пожалуйста, медленно!",
+        "en": "Please speak slowly!"
+      },
+      "reason": {
+        "ru": "С Sie глагол стоит как в словаре.",
+        "en": "With Sie the verb looks as in the dictionary."
+      },
+      "mistakes": {
+        "Sprich": {
+          "ru": "Sprich говорят другу и без Sie.",
+          "en": "Sprich is for a friend and has no Sie."
+        },
+        "Sprecht": {
+          "ru": "Sprecht говорят нескольким друзьям.",
+          "en": "Sprecht is for several friends."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-003",
+      "kind": "word",
+      "before": "Anna, ",
+      "after": " einen Apfel!",
+      "options": [
+        "nimm",
+        "nehm",
+        "nimmst"
+      ],
+      "accepted": [
+        "nimm"
+      ],
+      "translation": {
+        "ru": "Анна, возьми яблоко!",
+        "en": "Anna, take an apple!"
+      },
+      "reason": {
+        "ru": "Du nimmst, nimm.",
+        "en": "Du nimmst, nimm."
+      },
+      "mistakes": {
+        "nehm": {
+          "ru": "Здесь e меняется на i: du nimmst, nimm.",
+          "en": "Here e turns into i: du nimmst, nimm."
+        },
+        "nimmst": {
+          "ru": "У просьбы нет -st.",
+          "en": "A request has no -st."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-004",
+      "kind": "word",
+      "before": "Kinder, ",
+      "after": " bitte leise!",
+      "options": [
+        "sei",
+        "sind",
+        "seid"
+      ],
+      "accepted": [
+        "seid"
+      ],
+      "translation": {
+        "ru": "Дети, тише, пожалуйста!",
+        "en": "Children, please be quiet!"
+      },
+      "reason": {
+        "ru": "Sein особый: sei, seid, seien Sie.",
+        "en": "Sein is special: sei, seid, seien Sie."
+      },
+      "mistakes": {
+        "sei": {
+          "ru": "Sei говорят одному ребёнку.",
+          "en": "Sei is for one child."
+        },
+        "sind": {
+          "ru": "Sind говорят wir и sie.",
+          "en": "Sind goes with wir and sie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-005",
+      "kind": "word",
+      "before": "Rufen Sie mich bitte morgen ",
+      "after": "!",
+      "options": [
+        "auf",
+        "an",
+        "aus"
+      ],
+      "accepted": [
+        "an"
+      ],
+      "translation": {
+        "ru": "Позвоните мне, пожалуйста, завтра!",
+        "en": "Please call me tomorrow!"
+      },
+      "reason": {
+        "ru": "Anrufen разрывается: rufen Sie ... an.",
+        "en": "Anrufen splits: rufen Sie ... an."
+      },
+      "mistakes": {
+        "auf": {
+          "ru": "Aufrufen это «вызвать», а звонят anrufen.",
+          "en": "Aufrufen is “to call up”. To phone is anrufen."
+        },
+        "aus": {
+          "ru": "Ausrufen это «воскликнуть».",
+          "en": "Ausrufen is “to exclaim”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-006",
+      "kind": "word",
+      "before": "Paul, ",
+      "after": " nicht so schnell!",
+      "options": [
+        "fahr",
+        "fähr",
+        "fährst"
+      ],
+      "accepted": [
+        "fahr"
+      ],
+      "translation": {
+        "ru": "Пауль, не гони так!",
+        "en": "Paul, do not drive so fast!"
+      },
+      "reason": {
+        "ru": "Du fährst, но fahr!",
+        "en": "Du fährst, but fahr!"
+      },
+      "mistakes": {
+        "fähr": {
+          "ru": "В просьбе a остаётся a, без точек.",
+          "en": "In a request a stays a, with no dots."
+        },
+        "fährst": {
+          "ru": "У просьбы нет -st.",
+          "en": "A request has no -st."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-007",
+      "kind": "word",
+      "before": "Lisa und Ben, ",
+      "after": " bitte in die Küche!",
+      "options": [
+        "komm",
+        "kommst",
+        "kommt"
+      ],
+      "accepted": [
+        "kommt"
+      ],
+      "translation": {
+        "ru": "Лиза и Бен, идите, пожалуйста, на кухню!",
+        "en": "Lisa and Ben, please come to the kitchen!"
+      },
+      "reason": {
+        "ru": "Друзьям, как с ihr: ihr kommt, kommt!",
+        "en": "For friends, as with ihr: ihr kommt, kommt!"
+      },
+      "mistakes": {
+        "komm": {
+          "ru": "Komm говорят одному.",
+          "en": "Komm is for one person."
+        },
+        "kommst": {
+          "ru": "Kommst говорят с du и не в просьбе.",
+          "en": "Kommst goes with du and is not a request."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-008",
+      "kind": "word",
+      "before": "Nehmen ",
+      "after": " die Tablette am Abend.",
+      "options": [
+        "du",
+        "Sie",
+        "ihr"
+      ],
+      "accepted": [
+        "Sie"
+      ],
+      "translation": {
+        "ru": "Принимайте таблетку вечером.",
+        "en": "Take the tablet in the evening."
+      },
+      "reason": {
+        "ru": "На «вы» слово Sie остаётся: nehmen Sie.",
+        "en": "In a polite request Sie stays: nehmen Sie."
+      },
+      "mistakes": {
+        "du": {
+          "ru": "С du было бы nimm.",
+          "en": "With du it would be nimm."
+        },
+        "ihr": {
+          "ru": "С ihr было бы nehmt, без ihr.",
+          "en": "With ihr it would be nehmt, without ihr."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-009",
+      "kind": "word",
+      "before": "Mia, steh bitte ",
+      "after": "!",
+      "options": [
+        "auf",
+        "aufstehen",
+        "an"
+      ],
+      "accepted": [
+        "auf"
+      ],
+      "translation": {
+        "ru": "Мия, вставай, пожалуйста!",
+        "en": "Mia, please get up!"
+      },
+      "reason": {
+        "ru": "Aufstehen: steh ... auf.",
+        "en": "Aufstehen: steh ... auf."
+      },
+      "mistakes": {
+        "aufstehen": {
+          "ru": "Глагол уже стоит впереди: steh.",
+          "en": "The verb is already in front: steh."
+        },
+        "an": {
+          "ru": "Aufstehen это встать, приставка auf.",
+          "en": "To get up is aufstehen, with auf."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-010",
+      "kind": "word",
+      "before": "",
+      "after": " keine Angst, Leo!",
+      "options": [
+        "Hast",
+        "Haben",
+        "Hab"
+      ],
+      "accepted": [
+        "Hab"
+      ],
+      "translation": {
+        "ru": "Не бойся, Лео!",
+        "en": "Do not be afraid, Leo!"
+      },
+      "reason": {
+        "ru": "Du hast, но просьба hab.",
+        "en": "Du hast, but the request is hab."
+      },
+      "mistakes": {
+        "Hast": {
+          "ru": "У просьбы нет -st.",
+          "en": "A request has no -st."
+        },
+        "Haben": {
+          "ru": "Haben подошло бы с Sie.",
+          "en": "Haben would need Sie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-011",
+      "kind": "order",
+      "accepted": [
+        "Machen Sie bitte die Tür zu!",
+        "Bitte machen Sie die Tür zu!",
+        "Machen Sie die Tür bitte zu!"
+      ],
+      "extra": [
+        "mach"
+      ],
+      "translation": {
+        "ru": "Закройте, пожалуйста, дверь!",
+        "en": "Please close the door!"
+      },
+      "reason": {
+        "ru": "Zumachen разрывается, zu в конце.",
+        "en": "Zumachen splits, and zu goes to the end."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-012",
+      "kind": "order",
+      "accepted": [
+        "Bring bitte Brot mit!",
+        "Bitte bring Brot mit!",
+        "Bring Brot bitte mit!"
+      ],
+      "extra": [
+        "bringst"
+      ],
+      "translation": {
+        "ru": "Принеси, пожалуйста, хлеба!",
+        "en": "Please bring some bread!"
+      },
+      "reason": {
+        "ru": "Mitbringen: bring ... mit.",
+        "en": "Mitbringen: bring ... mit."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-013",
+      "kind": "correct",
+      "accepted": [
+        "Iss bitte die Suppe!"
+      ],
+      "wrong": "Esse bitte die Suppe!",
+      "translation": {
+        "ru": "Съешь, пожалуйста, суп!",
+        "en": "Please eat the soup!"
+      },
+      "reason": {
+        "ru": "Du isst, iss: e меняется на i.",
+        "en": "Du isst, iss: e turns into i."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-imp-014",
+      "kind": "translate",
+      "accepted": [
+        "Warten Sie bitte hier!",
+        "Warten Sie hier, bitte!",
+        "Warten Sie hier!",
+        "Bitte warten Sie hier!",
+        "Warten Sie hier bitte!"
+      ],
+      "hint": "warten, hier (Sie)",
+      "translation": {
+        "ru": "Подождите, пожалуйста, здесь!",
+        "en": "Please wait here!"
+      },
+      "reason": {
+        "ru": "Глагол первый, Sie сразу за ним.",
+        "en": "The verb is first, and Sie follows it."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

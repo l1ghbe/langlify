@@ -145,11 +145,13 @@ export interface LevelPage {
   about: string;
   beyond: string;
   pass_percent: number;
-  groups: { title: string; items: { text: string; example: string; topics: string[] }[] }[];
+  groups: { title: string; items: { text: string; example: string; topics: string[]; stories: string[] }[] }[];
   links: { title: string; url: string }[];
   /** Empty: a mock exam checks this level. */
   areas: LevelArea[];
   latest: LevelTry | null;
+  /** Something to write and to say. */
+  prompts: ExamPrompt[];
 }
 
 /** A goal, not a level. */
@@ -161,7 +163,8 @@ export interface Exam {
   start: string;
   /** Codes of the parts that can be practised. */
   practice: string[];
-  has_test: boolean;
+  /** Ids of the mock tests. */
+  tests: string[];
 }
 
 /** Where the user starts, and the exam if there is one. */
@@ -328,6 +331,8 @@ export interface TestPart {
 export interface ExamTest {
   title: string;
   pass_percent: number;
+  /** As long as the real exam. */
+  is_full: boolean;
   is_started: boolean;
   is_finished: boolean;
   parts: TestPart[];
@@ -379,6 +384,10 @@ export interface HomeData {
   language: string;
   letters: string;
   due: number;
+  /** How many of them one repetition has. */
+  due_now: number;
+  /** Every topic of the level is done: check it, or go to the level named here. */
+  checkpoint: { kind: "test" | "again" | "exam" | "next"; level: string } | null;
   /** The code of a part. */
   next_topic: { code: string; name: string; is_started: boolean } | null;
   levels: Level[];
@@ -579,6 +588,8 @@ export const api = {
   setStart: (start: Start) => request<Me>("/me", "PATCH", start),
   setGoal: (goal: ExamGoal) => request<Me>("/me", "PATCH", goal),
   level: (code: string) => request<LevelPage>(`/levels/${code}`),
+  saveLevelDraft: (code: string, prompt: string, draft: ExamDraft) =>
+    request<ExamDraft>(`/levels/${code}/prompts/${prompt}/draft`, "PUT", draft),
   takeLevelTest: (code: string, answers: LevelAnswers) =>
     request<LevelPage>(`/levels/${code}/test`, "POST", { answers }),
   exam: (code: string) => request<ExamPage>(`/exams/${code}`),
@@ -597,17 +608,18 @@ export const api = {
   saveStory: (code: string, step: number) =>
     request<void>(`/stories/${code}/progress`, "PUT", { step }),
   comparison: (section: string) => request<Comparison>(`/sections/${section}/comparison`),
-  examTest: (code: string) => request<ExamTest>(`/exams/${code}/test`),
-  startTestPart: (code: string, part: string) =>
-    request<ExamTest>(`/exams/${code}/test/parts/${part}/start`, "POST"),
+  examTest: (code: string, test: string) => request<ExamTest>(`/exams/${code}/tests/${test}`),
+  startTestPart: (code: string, test: string, part: string) =>
+    request<ExamTest>(`/exams/${code}/tests/${test}/parts/${part}/start`, "POST"),
   saveTestAnswers: (
     code: string,
+    test: string,
     part: string,
     sent: { answers: Record<string, string>; is_finished: boolean },
     /** The page is closing, and the answers still have to arrive. */
     isLeaving = false,
-  ) => request<ExamTest>(`/exams/${code}/test/parts/${part}/answers`, "PUT", sent, isLeaving),
-  dropTest: (code: string) => request<ExamTest>(`/exams/${code}/test`, "DELETE"),
+  ) => request<ExamTest>(`/exams/${code}/tests/${test}/parts/${part}/answers`, "PUT", sent, isLeaving),
+  dropTest: (code: string, test: string) => request<ExamTest>(`/exams/${code}/tests/${test}`, "DELETE"),
   home: () => request<HomeData>("/home"),
   activity: () =>
     request<{ date: string; answers: number; due: number }[]>(

@@ -1,0 +1,489 @@
+{
+  "skill": "es.sentence.until",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/present/adverbial-time",
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/present/triggers-doubt",
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/present/adverbial-purpose",
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/present/triggers-impersonal"
+  ],
+  "exercises": [
+    {
+      "id": "es-utl-001",
+      "kind": "word",
+      "before": "Cuando ",
+      "after": " a Madrid, te llamaré.",
+      "options": [
+        "llegaré",
+        "llego",
+        "llegue"
+      ],
+      "accepted": [
+        "llegue"
+      ],
+      "translation": {
+        "ru": "Когда приеду в Мадрид, я тебе позвоню.",
+        "en": "When I get to Madrid, I will call you."
+      },
+      "reason": {
+        "ru": "Cuando и будущее: llegue.",
+        "en": "Cuando about the future: llegue."
+      },
+      "mistakes": {
+        "llegaré": {
+          "ru": "После cuando будущее не ставят.",
+          "en": "No future after cuando."
+        },
+        "llego": {
+          "ru": "Это ещё не случилось: llegue.",
+          "en": "It has not happened yet: llegue."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-002",
+      "kind": "word",
+      "before": "Cuando ",
+      "after": " a casa, siempre me quito los zapatos.",
+      "options": [
+        "llegue",
+        "llego",
+        "llegaré"
+      ],
+      "accepted": [
+        "llego"
+      ],
+      "translation": {
+        "ru": "Когда я прихожу домой, я всегда снимаю обувь.",
+        "en": "When I get home, I always take my shoes off."
+      },
+      "reason": {
+        "ru": "Привычка: cuando llego.",
+        "en": "A habit: cuando llego."
+      },
+      "mistakes": {
+        "llegue": {
+          "ru": "Это привычка, она реальна: llego.",
+          "en": "It is a real habit: llego."
+        },
+        "llegaré": {
+          "ru": "Siempre говорит о привычке.",
+          "en": "Siempre shows a habit."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-003",
+      "kind": "word",
+      "before": "No creo que ",
+      "after": " hoy. (llover)",
+      "options": [
+        "llueva",
+        "llueve",
+        "lloverá"
+      ],
+      "accepted": [
+        "llueva"
+      ],
+      "translation": {
+        "ru": "Не думаю, что сегодня будет дождь.",
+        "en": "I do not think it will rain today."
+      },
+      "reason": {
+        "ru": "Сомнение: que llueva.",
+        "en": "Doubt: que llueva."
+      },
+      "mistakes": {
+        "llueve": {
+          "ru": "После no creo que гласная меняется.",
+          "en": "After no creo que the vowel flips."
+        },
+        "lloverá": {
+          "ru": "После no creo que нужно llueva.",
+          "en": "After no creo que you need llueva."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-004",
+      "kind": "word",
+      "before": "Creo que tu hermano ",
+      "after": " razón.",
+      "options": [
+        "tenga",
+        "tener",
+        "tiene"
+      ],
+      "accepted": [
+        "tiene"
+      ],
+      "translation": {
+        "ru": "Думаю, твой брат прав.",
+        "en": "I think your brother is right."
+      },
+      "reason": {
+        "ru": "Creo que tiene, но no creo que tenga.",
+        "en": "Creo que tiene, but no creo que tenga."
+      },
+      "mistakes": {
+        "tenga": {
+          "ru": "Creo que это уверенность: tiene.",
+          "en": "Creo que is certain: tiene."
+        },
+        "tener": {
+          "ru": "После que нужна форма с лицом.",
+          "en": "After que you need a form with a person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-005",
+      "kind": "word",
+      "before": "Hablo despacio para que me ",
+      "after": ". (entender, vosotros)",
+      "options": [
+        "entendéis",
+        "entendáis",
+        "entender"
+      ],
+      "accepted": [
+        "entendáis"
+      ],
+      "translation": {
+        "ru": "Я говорю медленно, чтобы вы меня поняли.",
+        "en": "I speak slowly so that you understand me."
+      },
+      "reason": {
+        "ru": "Para que entendáis.",
+        "en": "Para que entendáis."
+      },
+      "mistakes": {
+        "entendéis": {
+          "ru": "После para que гласная меняется.",
+          "en": "After para que the vowel flips."
+        },
+        "entender": {
+          "ru": "Говорю я, а понимаете вы: para que.",
+          "en": "I speak and you understand: a new person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-006",
+      "kind": "word",
+      "before": "Es importante que ",
+      "after": " mucha agua. (beber, tú)",
+      "options": [
+        "bebas",
+        "bebes",
+        "beba"
+      ],
+      "accepted": [
+        "bebas"
+      ],
+      "translation": {
+        "ru": "Важно, чтобы ты пил много воды.",
+        "en": "It is important that you drink a lot of water."
+      },
+      "reason": {
+        "ru": "Es importante que bebas.",
+        "en": "Es importante que bebas."
+      },
+      "mistakes": {
+        "bebes": {
+          "ru": "После es importante que гласная меняется.",
+          "en": "After es importante que the vowel flips."
+        },
+        "beba": {
+          "ru": "С tú нужно -s: bebas.",
+          "en": "With tú you need -s: bebas."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-007",
+      "kind": "word",
+      "before": "Quédate aquí hasta que yo ",
+      "after": ".",
+      "options": [
+        "vuelvo",
+        "volveré",
+        "vuelva"
+      ],
+      "accepted": [
+        "vuelva"
+      ],
+      "translation": {
+        "ru": "Оставайся здесь, пока я не вернусь.",
+        "en": "Stay here until I come back."
+      },
+      "reason": {
+        "ru": "Hasta que vuelva: русское «не» тут не нужно.",
+        "en": "Hasta que vuelva: until I come back."
+      },
+      "mistakes": {
+        "vuelvo": {
+          "ru": "Я ещё не вернулся: vuelva.",
+          "en": "I am not back yet: vuelva."
+        },
+        "volveré": {
+          "ru": "После hasta que будущее не ставят.",
+          "en": "No future after hasta que."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-008",
+      "kind": "word",
+      "before": "He venido para ",
+      "after": " contigo.",
+      "options": [
+        "que hable",
+        "hablar",
+        "hablo"
+      ],
+      "accepted": [
+        "hablar"
+      ],
+      "translation": {
+        "ru": "Я пришёл, чтобы поговорить с тобой.",
+        "en": "I have come to talk to you."
+      },
+      "reason": {
+        "ru": "Один человек: para hablar.",
+        "en": "One person: para hablar."
+      },
+      "mistakes": {
+        "que hable": {
+          "ru": "Приду и поговорю я сам: para hablar.",
+          "en": "The same person comes and talks: para hablar."
+        },
+        "hablo": {
+          "ru": "После para глагол из словаря.",
+          "en": "After para use the dictionary form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-009",
+      "kind": "word",
+      "before": "Quizás ",
+      "after": " mañana, no estoy segura. (venir, ellos)",
+      "options": [
+        "vengan",
+        "venir",
+        "vinieron"
+      ],
+      "accepted": [
+        "vengan"
+      ],
+      "translation": {
+        "ru": "Может быть, они придут завтра, я не уверена.",
+        "en": "Maybe they will come tomorrow, I am not sure."
+      },
+      "reason": {
+        "ru": "Не уверена: quizás vengan.",
+        "en": "Not sure: quizás vengan."
+      },
+      "mistakes": {
+        "venir": {
+          "ru": "Нужна форма с лицом.",
+          "en": "You need a form with a person."
+        },
+        "vinieron": {
+          "ru": "Mañana это будущее.",
+          "en": "Mañana is the future."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-010",
+      "kind": "word",
+      "before": "Es verdad que el piso ",
+      "after": " caro.",
+      "options": [
+        "sea",
+        "ser",
+        "es"
+      ],
+      "accepted": [
+        "es"
+      ],
+      "translation": {
+        "ru": "Правда, что квартира дорогая.",
+        "en": "It is true that the flat is expensive."
+      },
+      "reason": {
+        "ru": "Факт: es. Сомнение: sea.",
+        "en": "A fact: es. Doubt: sea."
+      },
+      "mistakes": {
+        "sea": {
+          "ru": "Es verdad que это факт: es.",
+          "en": "Es verdad que is a fact: es."
+        },
+        "ser": {
+          "ru": "После que нужна форма с лицом.",
+          "en": "After que you need a form with a person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-011",
+      "kind": "order",
+      "accepted": [
+        "Cuando sea mayor, quiero ser piloto.",
+        "Quiero ser piloto cuando sea mayor."
+      ],
+      "extra": [
+        "es"
+      ],
+      "translation": {
+        "ru": "Когда я вырасту, хочу быть лётчиком.",
+        "en": "When I grow up, I want to be a pilot."
+      },
+      "reason": {
+        "ru": "Ещё не вырос: cuando sea mayor.",
+        "en": "Not grown up yet: cuando sea mayor."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-012",
+      "kind": "order",
+      "accepted": [
+        "Es normal que estés nervioso antes del examen.",
+        "Antes del examen es normal que estés nervioso.",
+        "Es normal que antes del examen estés nervioso."
+      ],
+      "extra": [
+        "estás"
+      ],
+      "translation": {
+        "ru": "Нормально, что ты волнуешься перед экзаменом.",
+        "en": "It is normal that you are nervous before the exam."
+      },
+      "reason": {
+        "ru": "Es normal que estés.",
+        "en": "Es normal que estés."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-013",
+      "kind": "correct",
+      "accepted": [
+        "Cuando tengas tiempo, llámame."
+      ],
+      "wrong": "Cuando tendrás tiempo, llámame.",
+      "translation": {
+        "ru": "Когда у тебя будет время, позвони мне.",
+        "en": "When you have time, call me."
+      },
+      "reason": {
+        "ru": "Cuando tengas: ещё не случилось.",
+        "en": "Cuando tengas: it has not happened yet."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-utl-014",
+      "kind": "translate",
+      "accepted": [
+        "No creo que sepa la verdad.",
+        "No creo que él sepa la verdad.",
+        "Yo no creo que sepa la verdad.",
+        "Yo no creo que él sepa la verdad."
+      ],
+      "hint": "yo, no creer que, él, saber, la verdad",
+      "translation": {
+        "ru": "Я не думаю, что он знает правду.",
+        "en": "I do not think he knows the truth."
+      },
+      "reason": {
+        "ru": "Saber: que sepa.",
+        "en": "Saber: que sepa."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

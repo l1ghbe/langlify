@@ -1,0 +1,231 @@
+{
+  "story": "pl.story.hello",
+  "level": "A0",
+  "position": 0,
+  "title": {
+    "ru": "Первый день",
+    "en": "The first day"
+  },
+  "about": {
+    "ru": "Новый дом, новая соседка и один очень вежливый попугай.",
+    "en": "A new house, a new neighbour and one very polite parrot."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "To jest twój nowy dom.",
+      "translation": {
+        "ru": "Это твой новый дом.",
+        "en": "This is your new home."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiadka",
+      "text": "Dzień dobry!",
+      "translation": {
+        "ru": "Добрый день!",
+        "en": "Good morning!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздоровайся",
+        "en": "Say hello"
+      },
+      "before": "Dzień ",
+      "after": "!",
+      "options": [
+        "dobra",
+        "dobre",
+        "dobry"
+      ],
+      "accepted": [
+        "dobry"
+      ],
+      "translation": {
+        "ru": "Добрый день!",
+        "en": "Good morning!"
+      },
+      "why": {
+        "ru": "Dzień это «он», поэтому dobry. По-русски так же: добрый день.",
+        "en": "Dzień is a “he” word, so it is dobry."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiadka",
+      "text": "Jestem Anna. A ty?",
+      "translation": {
+        "ru": "Я Анна. А ты?",
+        "en": "I am Anna. And you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «меня зовут Саша»",
+        "en": "Say: “my name is Sasza”"
+      },
+      "before": "Mam na ",
+      "after": " Sasza.",
+      "options": [
+        "imię",
+        "dom",
+        "kot"
+      ],
+      "accepted": [
+        "imię"
+      ],
+      "translation": {
+        "ru": "Меня зовут Саша.",
+        "en": "My name is Sasza."
+      },
+      "why": {
+        "ru": "Mam na imię значит «меня зовут». Дословно: «имею на имя».",
+        "en": "Mam na imię means “my name is”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiadka",
+      "text": "Bardzo mi miło! To jest Kuba.",
+      "translation": {
+        "ru": "Очень приятно! Это Куба.",
+        "en": "Nice to meet you! This is Kuba."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Kuba jest zielony. Kuba to papuga.",
+      "translation": {
+        "ru": "Куба зелёный. Куба это попугай.",
+        "en": "Kuba is green. Kuba is a parrot."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kuba",
+      "text": "Dzień dobry! Dzień dobry!",
+      "translation": {
+        "ru": "Добрый день! Добрый день!",
+        "en": "Good morning! Good morning!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси: «что это?»",
+        "en": "Ask: “what is this?”"
+      },
+      "before": "Co to ",
+      "after": "?",
+      "options": [
+        "jestem",
+        "jest",
+        "jesteś"
+      ],
+      "accepted": [
+        "jest"
+      ],
+      "translation": {
+        "ru": "Что это?",
+        "en": "What is this?"
+      },
+      "why": {
+        "ru": "Jest это «есть»: о вещах и о других. Jestem говорят о себе.",
+        "en": "Jest is “is”. Jestem is “I am”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiadka",
+      "text": "To jest kawa. Dla ciebie!",
+      "translation": {
+        "ru": "Это кофе. Для тебя!",
+        "en": "This is coffee. For you!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поблагодари",
+        "en": "Say thank you"
+      },
+      "before": "",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "Dziękuję"
+      ],
+      "translation": {
+        "ru": "Спасибо!",
+        "en": "Thank you!"
+      },
+      "why": {
+        "ru": "Dziękuję похоже на украинское «дякую». На конце ę звучит почти как «е».",
+        "en": "Dziękuję is “thank you”. The last ę sounds almost like a plain e."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kuba",
+      "text": "Nie ma za co!",
+      "translation": {
+        "ru": "Не за что!",
+        "en": "You are welcome!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попрощайся: «до свидания»",
+        "en": "Say goodbye"
+      },
+      "before": "Do ",
+      "after": "!",
+      "options": [
+        "dobry",
+        "miło",
+        "widzenia"
+      ],
+      "accepted": [
+        "widzenia"
+      ],
+      "translation": {
+        "ru": "До свидания!",
+        "en": "Goodbye!"
+      },
+      "why": {
+        "ru": "Do widzenia почти «до видения», то есть до встречи.",
+        "en": "Do widzenia is literally “until seeing”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kuba",
+      "text": "Dobranoc!",
+      "translation": {
+        "ru": "Спокойной ночи!",
+        "en": "Good night!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Jest rano.",
+      "translation": {
+        "ru": "Сейчас утро.",
+        "en": "It is morning."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

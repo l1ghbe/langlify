@@ -1,0 +1,136 @@
+{
+  "skill": "pl.sentence.mix.a2",
+  "name": "powtórka",
+  "title": {
+    "ru": "Всё вместе: прошлое, будущее и все падежи",
+    "en": "All together: the past, the future and every case"
+  },
+  "idea": {
+    "text": {
+      "ru": "Теперь в одной фразе может быть сразу два решения: какой глагол и какой падеж. Решай по очереди: сначала когда, потом кто, потом что рядом с глаголом.",
+      "en": "Now one phrase may need two decisions: which verb and which case. Take them in turn: first when, then who, then what stands next to the verb."
+    },
+    "example": {
+      "text": "Jutro [kupię] bratu [książkę].",
+      "translation": {
+        "ru": "Завтра я куплю брату книгу.",
+        "en": "Tomorrow I will buy my brother a book."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Прошлое показывает, кто говорит: он -ł, она -ła, мужчины вместе -li, остальные -ły.",
+        "en": "The past shows who it is: he -ł, she -ła, a group with a man -li, others -ły."
+      },
+      "example": {
+        "text": "Ania [była], a chłopcy [byli].",
+        "translation": {
+          "ru": "Аня была, а мальчики были.",
+          "en": "Ania was, and the boys were."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кому? Celownik. Он часто стоит при dać, pomóc, dziękować.",
+        "en": "To whom? The dative. It often goes with dać, pomóc, dziękować."
+      },
+      "example": {
+        "text": "Pomagam [mamie].",
+        "translation": {
+          "ru": "Я помогаю маме.",
+          "en": "I am helping my mum."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Будущее бывает двух видов: будет длиться, będę czytać, или закончится, przeczytam.",
+        "en": "There are two futures: it will go on, będę czytać, or it will be finished, przeczytam."
+      },
+      "example": {
+        "text": "[Przeczytam] to jutro.",
+        "translation": {
+          "ru": "Я прочитаю это завтра.",
+          "en": "I will have read it tomorrow."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Подсказка рядом со словом",
+        "en": "The clue next to the word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "кому помочь, кого благодарить",
+            "en": "help or thank somebody"
+          },
+          "base": "pomóc, dziękować",
+          "form": "pomagam brat[u], dziękuję pan[i]"
+        },
+        {
+          "who": {
+            "ru": "о чём",
+            "en": "about what"
+          },
+          "base": "o",
+          "form": "o pogodz[ie], o film[ie]"
+        },
+        {
+          "who": {
+            "ru": "от пяти и больше",
+            "en": "five and more"
+          },
+          "base": "pięć, dużo",
+          "form": "pięć jajek, dużo dom[ów]"
+        },
+        {
+          "who": {
+            "ru": "каждый день, обычно",
+            "en": "every day, usually"
+          },
+          "base": "codziennie",
+          "form": "codziennie [wstaję]"
+        },
+        {
+          "who": {
+            "ru": "один раз, до результата",
+            "en": "once, to the end"
+          },
+          "base": "jutro, wreszcie",
+          "form": "jutro [wstanę]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Dziękuję «кому», а не «кого»: Dziękuję panu. А przepraszam наоборот «кого»: Przepraszam pana.",
+        "en": "Dziękuję takes the dative: Dziękuję panu. Przepraszam takes the accusative: Przepraszam pana."
+      },
+      "example": {
+        "text": "Dziękuję [pani] za pomoc.",
+        "translation": {
+          "ru": "Спасибо вам за помощь.",
+          "en": "Thank you for your help, madam."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

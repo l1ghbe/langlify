@@ -65,8 +65,8 @@ def test_correct_answer(client: TestClient) -> None:
     result = answer(client, "ę")
     assert result["verdict"] == "correct"
     assert result["solution"] == "Poproszę kawę."
-    assert result["returns_in_days"] is None
-    assert state(client) == "done"
+    assert result["returns_in_days"] == 7
+    assert state(client) == "waiting"
 
 
 def test_a_typed_word_may_be_another_right_one(client: TestClient) -> None:
@@ -118,7 +118,7 @@ def test_language_changes_texts_but_not_progress(client: TestClient) -> None:
     me = client.patch("/api/me", json={"base_language": "en"}).json()
     assert me["ui_language"] == "en"
     assert client.get(SKILL).json()["exercises"][0]["translation"] == "A coffee, please."
-    assert state(client) == "done"
+    assert state(client) == "waiting"
 
 
 def test_unknown_items_and_foreign_hosts_are_rejected(client: TestClient) -> None:
@@ -192,6 +192,36 @@ def test_mistakes_of_all_topics_are_repeated_together(client: TestClient, clock:
         ("pl-acc-001", "biernik"),
         ("pl-gen-001", "dopełniacz"),
     ]
+
+
+def test_what_was_right_comes_back_mixed_and_after_the_mistakes(
+    client: TestClient, clock: Clock
+) -> None:
+    def right(skill: str) -> list[str]:
+        """Answer everything in a topic. The word comes from the solution of a wrong try."""
+        ids = [item["id"] for item in client.get(f"/api/skills/{skill}").json()["exercises"]]
+        for exercise_id in ids:
+            url = f"/api/exercises/{exercise_id}/attempts"
+            payload = accepted[exercise_id]
+            assert client.post(url, json={"answer": payload}).json()["verdict"] == "correct"
+        return ids
+
+    content = read_content(get_settings().content_dir, "pl")
+    accepted = {item.id: item.accepted[0] for file in content.skills for item in file.exercises}
+    right("pl.case.accusative")
+    right("pl.case.genitive")
+    clock.now += timedelta(days=6)
+    client.post("/api/exercises/pl-loc-001/attempts", json={"answer": "?"})
+    assert client.get("/api/reviews/due").json() == []
+
+    clock.now += timedelta(days=1)
+    home = client.get("/api/home").json()
+    assert (home["due"], home["due_now"]) == (29, 20)
+    due = [item["skill"] for item in client.get("/api/reviews/due").json()]
+    assert len(due) == 20
+    assert due[0] == "pl.case.locative"
+    # Never one topic from beginning to end.
+    assert set(due[1:3]) == {"pl.case.accusative", "pl.case.genitive"}
 
 
 def test_a_word_topic_has_a_list_instead_of_a_rule(client: TestClient) -> None:

@@ -1,0 +1,152 @@
+{
+  "skill": "es.sentence.which",
+  "name": "que, donde, lo que",
+  "title": {
+    "ru": "Который, где, то, что",
+    "en": "Who, which, where, what"
+  },
+  "idea": {
+    "text": {
+      "ru": "«Который» в испанском одно слово: que. Не меняется ни по роду, ни по числу, и для людей тоже.",
+      "en": "One word does the work of who, which and that: que. It never changes, and you cannot drop it as in English."
+    },
+    "example": {
+      "text": "El chico [que] canta es mi hermano.",
+      "translation": {
+        "ru": "Парень, который поёт, мой брат.",
+        "en": "The boy who is singing is my brother."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Человек или предмет: la casa que compramos.",
+        "en": "A person or a thing: la casa que compramos."
+      },
+      "example": {
+        "text": "El libro [que] leo es viejo.",
+        "translation": {
+          "ru": "Книга, которую я читаю, старая.",
+          "en": "The book I am reading is old."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Место: donde.",
+        "en": "A place: donde."
+      },
+      "example": {
+        "text": "El pueblo [donde] nací es pequeño.",
+        "translation": {
+          "ru": "Деревня, где я родился, маленькая.",
+          "en": "The village where I was born is small."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«То, что»: lo que.",
+        "en": "“What”, “the thing that”: lo que."
+      },
+      "example": {
+        "text": "No entiendo [lo] [que] dices.",
+        "translation": {
+          "ru": "Я не понимаю, что ты говоришь.",
+          "en": "I do not understand what you are saying."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что выбрать",
+        "en": "Which one"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "который, которая, которые",
+            "en": "who, which"
+          },
+          "base": null,
+          "form": "el hombre [que] vino"
+        },
+        {
+          "who": {
+            "ru": "где, в котором",
+            "en": "where"
+          },
+          "base": null,
+          "form": "el bar [donde] comemos"
+        },
+        {
+          "who": {
+            "ru": "то, что",
+            "en": "what"
+          },
+          "base": null,
+          "form": "[lo que] quiero"
+        },
+        {
+          "who": {
+            "ru": "с которым",
+            "en": "with whom"
+          },
+          "base": "con, el amigo",
+          "form": "con [el que] vivo"
+        },
+        {
+          "who": {
+            "ru": "о которой",
+            "en": "about which"
+          },
+          "base": "de, la película",
+          "form": "de [la que] hablo"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "С предлогом нужен артикль: la chica con la que trabajo.",
+        "en": "After a preposition you need the article: la chica con la que trabajo."
+      },
+      "example": {
+        "text": "La chica con [la] [que] trabajo es polaca.",
+        "translation": {
+          "ru": "Девушка, с которой я работаю, полька.",
+          "en": "The girl I work with is Polish."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Предлог стоит впереди, в конец он не уходит, как в английском.",
+        "en": "The preposition goes first. It can never go to the end, as in “the friend I live with”."
+      },
+      "example": {
+        "text": "El amigo [con] el que vivo.",
+        "translation": {
+          "ru": "Друг, с которым я живу.",
+          "en": "The friend I live with."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/pronouns/relative-que",
+    "https://elon.io/grammar/spanish-spain/pronouns/relative-donde",
+    "https://elon.io/grammar/spanish-spain/pronouns/relative-lo-que",
+    "https://elon.io/grammar/spanish-spain/sentences/relatives-with-prepositions"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

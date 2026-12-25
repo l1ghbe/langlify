@@ -1,14 +1,10 @@
-import { useMutation, useQueryClient } from "@tanstack/react-query";
+import { useMutation } from "@tanstack/react-query";
 import { useEffect, useRef, useState } from "react";
-import {
-  api,
-  type Exam,
-  type ExamDraft,
-  type ExamPracticeData,
-  type ExamPrompt,
-} from "../api/client";
+import type { ExamDraft, ExamPrompt } from "../api/client";
 import { useI18n } from "../i18n";
+import { Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
+import { ListenButton } from "./ListenButton";
 
 const SAVE_AFTER = 800;
 
@@ -52,27 +48,25 @@ function Timer({ minutes }: { minutes: number }) {
   );
 }
 
+interface Props {
+  prompt: ExamPrompt;
+  /** Unique for every prompt. */
+  id: string;
+  save: (draft: ExamDraft) => Promise<unknown>;
+  /** The draft has arrived, so lists can show it. */
+  onSaved: (draft: ExamDraft) => void;
+}
+
 /** Saves a little after the last change, and at once when the screen is closed. */
-function useDraft(exam: Exam, part: string, prompt: ExamPrompt) {
-  const queryClient = useQueryClient();
+function useDraft({ prompt, id, save: send, onSaved }: Props) {
   const [draft, setDraft] = useState(prompt.draft);
   const unsaved = useRef<ExamDraft | null>(null);
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const save = useMutation({
     // One after another: an older text must not arrive last.
-    scope: { id: `draft-${exam.code}-${part}-${prompt.id}` },
-    mutationFn: (value: ExamDraft) => api.saveDraft(exam.code, part, prompt.id, value),
-    onSuccess: (_, value) =>
-      queryClient.setQueriesData<ExamPracticeData>(
-        { queryKey: ["exam-part", exam.code, part] },
-        (data) =>
-          data && {
-            ...data,
-            prompts: data.prompts.map((item) =>
-              item.id === prompt.id ? { ...item, draft: value } : item,
-            ),
-          },
-      ),
+    scope: { id: `draft-${id}` },
+    mutationFn: send,
+    onSuccess: (_, value) => onSaved(value),
   });
   const flush = () => {
     clearTimeout(timer.current);
@@ -102,17 +96,12 @@ function useDraft(exam: Exam, part: string, prompt: ExamPrompt) {
   return { draft, change, flush, save };
 }
 
-interface Props {
-  exam: Exam;
-  part: string;
-  prompt: ExamPrompt;
-}
-
 /** One thing to write or to say. The user compares it with the checklist and the sample. */
-export function Prompt({ exam, part, prompt }: Props) {
+export function Prompt(props: Props) {
+  const { prompt } = props;
   const { t } = useI18n();
   const targetLanguage = useTargetLanguage();
-  const { draft, change, flush, save } = useDraft(exam, part, prompt);
+  const { draft, change, flush, save } = useDraft(props);
   // Nothing is stored for speaking: its ticks belong to this one try.
   const [spoken, setSpoken] = useState<number[]>([]);
   const isWritten = prompt.words !== null;
@@ -197,7 +186,10 @@ export function Prompt({ exam, part, prompt }: Props) {
             <p>{t("promptSampleAbout")}</p>
             <div className="exam-text" lang={targetLanguage}>
               {prompt.sample.map((text) => (
-                <p key={text}>{text}</p>
+                <div key={text} className={isWritten ? undefined : "prompt-said"}>
+                  <p>{text}</p>
+                  {!isWritten && <ListenButton text={text} />}
+                </div>
               ))}
             </div>
           </details>
@@ -205,4 +197,22 @@ export function Prompt({ exam, part, prompt }: Props) {
       </div>
     </div>
   );
+}
+
+export const withDraft = (prompts: ExamPrompt[], id: string, draft: ExamDraft) =>
+  prompts.map((item) => (item.id === id ? { ...item, draft } : item));
+
+/** A list of things to write or to say. */
+export function PromptLinks({ prompts, path }: { prompts: ExamPrompt[]; path: (id: string) => string }) {
+  const { t } = useI18n();
+  return prompts.map((item) => (
+    <li key={item.id}>
+      <Link className="exam-task" href={path(item.id)}>
+        {item.title}
+        <span>
+          {t(item.draft.text ? "draftStarted" : "examMinutes", { count: item.minutes })}
+        </span>
+      </Link>
+    </li>
+  ));
 }

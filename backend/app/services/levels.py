@@ -43,6 +43,11 @@ class LevelTry:
         return sorted(dict.fromkeys(wrong), key=lambda topic: -wrong.count(topic))
 
 
+def level_scope(level: Level) -> str:
+    """Where the drafts of this level are kept."""
+    return f"{level.language}.level.{level.code.lower()}/practice"
+
+
 def _code(user: User, level: str) -> str:
     return f"{user.target_language}.level.{level.lower()}"
 
@@ -67,6 +72,13 @@ def read_level(session: Session, user: User, code: str) -> tuple[Level, LevelPag
         .limit(1)
     )
     return level, page, _try(page, saved) if saved else None
+
+
+def is_passed(page: LevelPage, latest: LevelTry) -> bool:
+    """Every part has to be enough: one strong part must not hide a weak one."""
+    return all(
+        item.right * 100 >= page.pass_percent * len(item.area.questions) for item in latest.areas
+    )
 
 
 def finish_level_test(

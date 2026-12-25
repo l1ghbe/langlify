@@ -20,7 +20,7 @@ const topic = {
 const home: HomeData = {
   language: "pl",
   letters: "",
-  due: 0,
+  due: 0, due_now: 0, checkpoint: null,
   next_topic: null,
   levels: [level],
   exams: [],
@@ -46,12 +46,13 @@ const page: LevelPage = {
     {
       title: "Грамматика",
       items: [
-        { text: "падежи", example: "Nie mam czasu.", topics: ["pl.case.genitive"] },
-        { text: "погода", example: "Pada.", topics: [] },
+        { text: "падежи", example: "Nie mam czasu.", topics: ["pl.case.genitive"], stories: [] },
+        { text: "погода", example: "Pada.", topics: [], stories: [] },
       ],
     },
   ],
   links: [],
+  prompts: [],
   areas: [
     {
       code: "grammar",

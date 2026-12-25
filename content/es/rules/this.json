@@ -1,0 +1,155 @@
+{
+  "skill": "es.article.this",
+  "name": "este, ese",
+  "title": {
+    "ru": "Этот или тот?",
+    "en": "This or that?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Este рядом со мной, ese подальше. Как «этот» и «тот». А если не знаешь, что это, говори esto.",
+      "en": "Este is near me, ese is further away, like this and that. If you do not know what a thing is, say esto."
+    },
+    "example": {
+      "text": "¿Cuánto cuesta [este] bolso?",
+      "translation": {
+        "ru": "Сколько стоит эта сумка?",
+        "en": "How much is this bag?"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Este, esta, estos, estas: то, что рядом.",
+        "en": "Este, esta, estos, estas: things close to me."
+      },
+      "example": {
+        "text": "[Estas] manzanas son buenas.",
+        "translation": {
+          "ru": "Эти яблоки хорошие.",
+          "en": "These apples are good."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ese, esa, esos, esas: то, что дальше или рядом с тобой.",
+        "en": "Ese, esa, esos, esas: things further away or near you."
+      },
+      "example": {
+        "text": "¿Me das [esa] llave?",
+        "translation": {
+          "ru": "Дашь мне тот ключ?",
+          "en": "Can you give me that key?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Esto и eso: предмет без названия.",
+        "en": "Esto and eso: a thing without a name."
+      },
+      "example": {
+        "text": "¿Qué es [esto]?",
+        "translation": {
+          "ru": "Что это?",
+          "en": "What is this?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Рядом и подальше",
+        "en": "Near and further away"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он",
+            "en": "masculine"
+          },
+          "base": "el vino",
+          "form": "[este] vino, [ese] vino"
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "feminine"
+          },
+          "base": "la mesa",
+          "form": "[esta] mesa, [esa] mesa"
+        },
+        {
+          "who": {
+            "ru": "они",
+            "en": "masculine, many"
+          },
+          "base": "los pisos",
+          "form": "[estos] pisos, [esos] pisos"
+        },
+        {
+          "who": {
+            "ru": "они, женский род",
+            "en": "feminine, many"
+          },
+          "base": "las flores",
+          "form": "[estas] flores, [esas] flores"
+        },
+        {
+          "who": {
+            "ru": "что это?",
+            "en": "what is it?"
+          },
+          "base": null,
+          "form": "[esto], [eso]",
+          "note": {
+            "ru": "Только без предмета рядом.",
+            "en": "Never with a noun."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Мужской род это este, а не «esto».",
+        "en": "The masculine form is este, not “esto”."
+      },
+      "example": {
+        "text": "[Este] libro es interesante.",
+        "translation": {
+          "ru": "Эта книга интересная.",
+          "en": "This book is interesting."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С частями дня: esta mañana это «сегодня утром».",
+        "en": "With parts of the day it means today: esta mañana is “this morning”."
+      },
+      "example": {
+        "text": "[Esta] tarde voy al cine.",
+        "translation": {
+          "ru": "Сегодня днём я иду в кино.",
+          "en": "This afternoon I am going to the cinema."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/determiners/demonstrative-adjectives",
+    "https://elon.io/grammar/spanish-spain/determiners/neuter-demonstratives",
+    "https://elon.io/grammar/spanish-spain/determiners/demonstrative-pronouns"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

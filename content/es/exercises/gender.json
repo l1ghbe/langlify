@@ -1,0 +1,487 @@
+{
+  "skill": "es.article.gender",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/nouns/gender-overview",
+    "https://elon.io/grammar/spanish-spain/articles/definite-articles",
+    "https://elon.io/grammar/spanish-spain/articles/indefinite-articles",
+    "https://elon.io/grammar/spanish-spain/nouns/gender-exceptions"
+  ],
+  "exercises": [
+    {
+      "id": "es-gnd-001",
+      "kind": "word",
+      "before": "Tengo ",
+      "after": " hermano.",
+      "options": [
+        "una",
+        "la",
+        "un"
+      ],
+      "accepted": [
+        "un"
+      ],
+      "translation": {
+        "ru": "У меня есть брат.",
+        "en": "I have a brother."
+      },
+      "reason": {
+        "ru": "Hermano кончается на -o, значит un.",
+        "en": "Hermano ends in -o, so it is un."
+      },
+      "mistakes": {
+        "una": {
+          "ru": "Una говорят перед женским родом: una hermana.",
+          "en": "Una goes with a feminine word: una hermana."
+        },
+        "la": {
+          "ru": "La женского рода, а hermano это брат.",
+          "en": "La is feminine, and hermano is a brother."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-002",
+      "kind": "word",
+      "before": "",
+      "after": " casa es bonita.",
+      "options": [
+        "El",
+        "La",
+        "Un"
+      ],
+      "accepted": [
+        "La"
+      ],
+      "translation": {
+        "ru": "Дом красивый.",
+        "en": "The house is pretty."
+      },
+      "reason": {
+        "ru": "Casa кончается на -a: la casa.",
+        "en": "Casa ends in -a: la casa."
+      },
+      "mistakes": {
+        "El": {
+          "ru": "El говорят перед мужским родом.",
+          "en": "El goes with a masculine word."
+        },
+        "Un": {
+          "ru": "Un мужского рода, а casa женского.",
+          "en": "Un is masculine, but casa is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-003",
+      "kind": "word",
+      "before": "Es ",
+      "after": " problema.",
+      "options": [
+        "un",
+        "una",
+        "la"
+      ],
+      "accepted": [
+        "un"
+      ],
+      "translation": {
+        "ru": "Это проблема.",
+        "en": "It is a problem."
+      },
+      "reason": {
+        "ru": "Слова на -ma часто мужского рода: el problema, el programa.",
+        "en": "Words in -ma are often masculine: el problema, el programa."
+      },
+      "mistakes": {
+        "una": {
+          "ru": "Problema на -a, но это мужской род.",
+          "en": "Problema ends in -a, but it is masculine."
+        },
+        "la": {
+          "ru": "Problema мужского рода, хотя кончается на -a.",
+          "en": "Problema is masculine, although it ends in -a."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-004",
+      "kind": "word",
+      "before": "¿Dónde está ",
+      "after": " estación?",
+      "options": [
+        "el",
+        "un",
+        "la"
+      ],
+      "accepted": [
+        "la"
+      ],
+      "translation": {
+        "ru": "Где вокзал?",
+        "en": "Where is the station?"
+      },
+      "reason": {
+        "ru": "La estación, la nación: -ción всегда женского рода, как «-ция».",
+        "en": "La estación, la nación: -ción is always feminine."
+      },
+      "mistakes": {
+        "el": {
+          "ru": "Слова на -ción всегда женские.",
+          "en": "Words in -ción are always feminine."
+        },
+        "un": {
+          "ru": "Un мужского рода, а estación женского.",
+          "en": "Un is masculine, but estación is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-005",
+      "kind": "word",
+      "before": "Me duele ",
+      "after": " mano.",
+      "options": [
+        "el",
+        "la",
+        "un"
+      ],
+      "accepted": [
+        "la"
+      ],
+      "translation": {
+        "ru": "У меня болит рука.",
+        "en": "My hand hurts."
+      },
+      "reason": {
+        "ru": "La mano: одно из немногих женских слов на -o.",
+        "en": "La mano is one of the few feminine words in -o."
+      },
+      "mistakes": {
+        "el": {
+          "ru": "Mano на -o, но это женский род.",
+          "en": "Mano ends in -o, but it is feminine."
+        },
+        "un": {
+          "ru": "Un мужского рода, а mano женского.",
+          "en": "Un is masculine, but mano is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-006",
+      "kind": "word",
+      "before": "Hoy es ",
+      "after": " buen día.",
+      "options": [
+        "un",
+        "una",
+        "la"
+      ],
+      "accepted": [
+        "un"
+      ],
+      "translation": {
+        "ru": "Сегодня хороший день.",
+        "en": "Today is a good day."
+      },
+      "reason": {
+        "ru": "El día, поэтому и buenos días.",
+        "en": "El día, and that is why we say buenos días."
+      },
+      "mistakes": {
+        "una": {
+          "ru": "Día на -a, но это мужской род.",
+          "en": "Día ends in -a, but it is masculine."
+        },
+        "la": {
+          "ru": "Día мужского рода: el día.",
+          "en": "Día is masculine: el día."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-007",
+      "kind": "word",
+      "before": "Luis es ",
+      "after": ".",
+      "options": [
+        "un profesor",
+        "una profesora",
+        "profesor"
+      ],
+      "accepted": [
+        "profesor"
+      ],
+      "translation": {
+        "ru": "Луис учитель.",
+        "en": "Luis is a teacher."
+      },
+      "reason": {
+        "ru": "Как в русском: «Луис учитель», без лишних слов.",
+        "en": "English says “a teacher”, Spanish says just profesor."
+      },
+      "mistakes": {
+        "un profesor": {
+          "ru": "Профессию говорят без артикля.",
+          "en": "A job has no article."
+        },
+        "una profesora": {
+          "ru": "Луис мужчина, а артикль с профессией не нужен.",
+          "en": "Luis is a man, and a job takes no article."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-008",
+      "kind": "word",
+      "before": "Quiero ",
+      "after": " café, por favor.",
+      "options": [
+        "una",
+        "un",
+        "la"
+      ],
+      "accepted": [
+        "un"
+      ],
+      "translation": {
+        "ru": "Мне кофе, пожалуйста.",
+        "en": "I want a coffee, please."
+      },
+      "reason": {
+        "ru": "El café, un café.",
+        "en": "El café, un café."
+      },
+      "mistakes": {
+        "una": {
+          "ru": "Café мужского рода.",
+          "en": "Café is masculine."
+        },
+        "la": {
+          "ru": "La женского рода, а café мужского.",
+          "en": "La is feminine, but café is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-009",
+      "kind": "word",
+      "before": "",
+      "after": " ciudad es muy grande.",
+      "options": [
+        "La",
+        "El",
+        "Un"
+      ],
+      "accepted": [
+        "La"
+      ],
+      "translation": {
+        "ru": "Город очень большой.",
+        "en": "The city is very big."
+      },
+      "reason": {
+        "ru": "La ciudad, la universidad: -dad женского рода.",
+        "en": "La ciudad, la universidad: -dad is feminine, like city and university."
+      },
+      "mistakes": {
+        "El": {
+          "ru": "Слова на -dad всегда женские.",
+          "en": "Words in -dad are always feminine."
+        },
+        "Un": {
+          "ru": "Un мужского рода, а ciudad женского.",
+          "en": "Un is masculine, but ciudad is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-010",
+      "kind": "word",
+      "before": "¿Tienes ",
+      "after": " foto de tu perro?",
+      "options": [
+        "un",
+        "el",
+        "una"
+      ],
+      "accepted": [
+        "una"
+      ],
+      "translation": {
+        "ru": "У тебя есть фото твоей собаки?",
+        "en": "Do you have a photo of your dog?"
+      },
+      "reason": {
+        "ru": "La foto: это сокращение от la fotografía.",
+        "en": "La foto is short for la fotografía."
+      },
+      "mistakes": {
+        "un": {
+          "ru": "Foto на -o, но это короткое fotografía.",
+          "en": "Foto ends in -o, but it is short for fotografía."
+        },
+        "el": {
+          "ru": "Foto женского рода.",
+          "en": "Foto is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-011",
+      "kind": "order",
+      "accepted": [
+        "El libro está en la mesa.",
+        "En la mesa está el libro."
+      ],
+      "extra": [
+        "los",
+        "una"
+      ],
+      "translation": {
+        "ru": "Книга на столе.",
+        "en": "The book is on the table."
+      },
+      "reason": {
+        "ru": "El libro, la mesa: артикль идёт перед словом.",
+        "en": "El libro, la mesa: the article goes in front."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-012",
+      "kind": "order",
+      "accepted": [
+        "Tengo una hermana en Madrid.",
+        "En Madrid tengo una hermana."
+      ],
+      "extra": [
+        "un"
+      ],
+      "translation": {
+        "ru": "У меня есть сестра в Мадриде.",
+        "en": "I have a sister in Madrid."
+      },
+      "reason": {
+        "ru": "Una hermana: сестра женского рода.",
+        "en": "Una hermana: a sister is feminine."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-013",
+      "kind": "correct",
+      "accepted": [
+        "El problema es grande."
+      ],
+      "wrong": "La problema es grande.",
+      "translation": {
+        "ru": "Проблема большая.",
+        "en": "The problem is big."
+      },
+      "reason": {
+        "ru": "Problema мужского рода, хотя кончается на -a.",
+        "en": "Problema is masculine, although it ends in -a."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-gnd-014",
+      "kind": "translate",
+      "accepted": [
+        "Tengo un perro.",
+        "Yo tengo un perro."
+      ],
+      "hint": "tener, perro",
+      "translation": {
+        "ru": "У меня есть собака.",
+        "en": "I have a dog."
+      },
+      "reason": {
+        "ru": "Un perro: одна собака, говорим о ней впервые.",
+        "en": "Un perro: one dog, mentioned for the first time."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
