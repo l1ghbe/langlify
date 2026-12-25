@@ -3119,6 +3119,344 @@ li:not(:last-child) > .step::before {
   }
 }
 
+/* All tenses: a line from yesterday to tomorrow. On a phone it goes down. */
+.tense-choice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.tense-choice button,
+.tense,
+.tense-persons button {
+  border: 3px solid rgb(255 176 208 / 0.65);
+  background: transparent;
+  color: white;
+  text-align: left;
+  transition:
+    background-color var(--time-control),
+    border-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.tense-choice button {
+  min-height: 44px;
+  padding: 4px 14px 7px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.tenses button[aria-pressed="true"] {
+  border-color: var(--pink);
+  background: var(--pink);
+  color: var(--green);
+}
+
+.tense-note {
+  max-width: 44em;
+  margin-top: 12px;
+  color: var(--mint);
+}
+
+.tense-note strong {
+  color: white;
+}
+
+.tense-line {
+  position: relative;
+  display: grid;
+  gap: 28px;
+  margin: 36px 0 32px;
+  padding: 0 0 0 28px;
+  list-style: none;
+}
+
+/* The line itself. It grows from the past when the page opens. */
+.tense-line::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  bottom: 0;
+  left: 6px;
+  width: 4px;
+  background: linear-gradient(var(--pink) 78%, transparent);
+  transform-origin: top;
+  animation: tense-line-down calc(var(--time-ending) * 1.6) var(--ease) backwards;
+}
+
+@keyframes tense-line-down {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@keyframes tense-line-right {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.tense-stop {
+  position: relative;
+  display: grid;
+  gap: 8px;
+  align-content: start;
+  min-width: 0;
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.tense-stop:nth-child(2) {
+  animation-delay: 120ms;
+}
+
+.tense-stop:nth-child(3) {
+  animation-delay: 240ms;
+}
+
+.tense-stop:nth-child(4) {
+  animation-delay: 360ms;
+}
+
+.tense-stop::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: -28px;
+  width: 16px;
+  height: 16px;
+  background: var(--pink);
+}
+
+.tense-stop[data-place="now"]::before {
+  background: white;
+  transform: scale(1.25);
+}
+
+/* It never happened: the stop is empty. */
+.tense-stop[data-place="would"]::before {
+  border: 3px solid var(--pink);
+  background: var(--green);
+}
+
+.tense-stop h2 {
+  font-size: 20px;
+  line-height: 26px;
+}
+
+.tense {
+  display: block;
+  width: 100%;
+  padding: 8px 12px 11px;
+}
+
+.tense > * {
+  display: block;
+}
+
+.tense-title {
+  font-size: 17px;
+  line-height: 22px;
+}
+
+.tense-name {
+  color: var(--mint);
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.tense[aria-pressed="true"] .tense-name {
+  color: inherit;
+}
+
+.tense-forms {
+  color: var(--pink);
+  font-family: var(--display);
+  font-weight: 900;
+  letter-spacing: var(--tracking);
+}
+
+.tense .tense-forms {
+  margin: 4px 0 6px;
+  font-size: 34px;
+  line-height: 40px;
+}
+
+.tenses button[aria-pressed="true"] .tense-forms {
+  color: var(--green);
+}
+
+.tenses button[aria-pressed="true"] .mark {
+  background: var(--green);
+  color: white;
+}
+
+.tense-form {
+  display: block;
+}
+
+.tense .mark,
+.tense-persons .mark {
+  animation: compare-ending var(--time-content) var(--ease) backwards;
+}
+
+.tense-details {
+  display: grid;
+  gap: 24px clamp(32px, 6vw, 80px);
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.tense-stop .tense-details {
+  margin: 16px 0 12px;
+}
+
+.tense-details h2 {
+  margin-bottom: 8px;
+  font-size: 26px;
+  line-height: 32px;
+}
+
+.tense-details h2 span {
+  color: var(--mint);
+  font-weight: 400;
+}
+
+.tense-signals {
+  margin-top: 10px;
+  color: var(--mint);
+}
+
+.tense-signals strong {
+  color: white;
+}
+
+.tense-example {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 16px;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.tense-example > :first-child {
+  color: var(--pink);
+  font-family: var(--display);
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 42px;
+  letter-spacing: var(--tracking);
+}
+
+.tense-translation {
+  grid-column: 1 / -1;
+  color: var(--mint);
+}
+
+.tenses .compare-practice {
+  flex-wrap: wrap;
+  max-width: 100%;
+  height: auto;
+  padding-block: 10px;
+  white-space: normal;
+}
+
+.tense-persons {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tense-persons button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 16px;
+  width: 100%;
+  min-height: 52px;
+  padding: 4px 12px 7px;
+}
+
+.tense-person > * {
+  display: block;
+  line-height: 20px;
+}
+
+.tense-person > :first-child {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.tense-person > :last-child {
+  color: var(--mint);
+  font-size: 16px;
+}
+
+.tenses button[aria-pressed="true"] .tense-person > :last-child {
+  color: inherit;
+}
+
+.tense-persons .tense-forms {
+  font-size: 28px;
+  line-height: 34px;
+  text-align: right;
+}
+
+@media (min-width: 600px) {
+  .tense-line {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0;
+  }
+
+  /* Two rows cannot be one line. Every place keeps its stop. */
+  .tense-line::before {
+    display: none;
+  }
+
+  .tense-stop h2 {
+    padding-left: 28px;
+  }
+
+  .tense-stop::before {
+    left: 0;
+  }
+
+  .tense-details {
+    grid-template-columns: 1fr 1fr;
+    margin-bottom: 32px;
+  }
+}
+
+@media (min-width: 900px) {
+  .tense-line {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 34px 0 0;
+  }
+
+  .tense-stop h2 {
+    padding: 0;
+  }
+
+  .tense-line::before {
+    display: block;
+    inset: 6px 0 auto;
+    width: auto;
+    height: 4px;
+    background: linear-gradient(90deg, var(--pink) 72%, transparent);
+    transform-origin: left;
+    animation-name: tense-line-right;
+  }
+
+  .tense-stop::before {
+    top: -34px;
+    left: 0;
+  }
+}
+
 /* Stories: a conversation that grows downwards. */
 .story-title {
   font-size: 26px;
@@ -4176,6 +4514,7 @@ main[data-from="left"] > :is(.map, .home) {
 .start-answer:active,
 .exam-session:active,
 .compare button:active,
+.tenses button:active,
 .story-options button:active:not(:disabled),
 .primary:active,
 .tile:active:not(:disabled),
@@ -4498,6 +4837,7 @@ main[data-from="left"] > :is(.map, .home) {
   }
 
   .story-options button:hover:not(:disabled),
+  .tenses button:not([aria-pressed="true"]):hover,
   .compare :is(.compare-words, .compare-topics) button:not([aria-pressed="true"]):hover {
     border-color: var(--pink);
     background: rgb(255 176 208 / 0.14);

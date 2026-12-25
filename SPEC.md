@@ -320,6 +320,20 @@ screen, its ending stands on a block, and pressing a case changes only the endin
 sentence, its translation and, where there is something to notice, a short note. The code does not
 know about cases, so German can compare its own four in the same way.
 
+### All tenses on one line
+
+`/pl/verbs/tenses` shows how one verb changes over time. It opens from the top of the verbs section, in
+every language that has a file `tenses/<section>.json`.
+
+- The line goes from yesterday through now to tomorrow. "If only" stands at its end with an empty stop:
+  it never happened. On a phone the line goes down.
+- The user chooses a verb and a person. Only the marked parts change, in all tenses at once. Where a man
+  and a woman say it differently, both forms are shown.
+- A press on a tense opens when it is used, the words that often come with it, all persons, a recorded
+  phrase, and a link to the topic that practises it.
+- Polish pairs of verbs share one line: `czytałem` and `przeczytałem`, `będę czytać` and `przeczytam`.
+- The code does not know which tenses exist. The Polish forms are checked with the dictionary.
+
 ### Stories
 
 A story is a list of steps: a line of the story or of a person, or an answer of the user. An answer

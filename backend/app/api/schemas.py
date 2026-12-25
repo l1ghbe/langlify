@@ -29,6 +29,7 @@ from app.content import (
     Sheet,
     StoryAnswer,
     StoryLine,
+    TensesPage,
     WordPage,
 )
 from app.db.models import LearnedLanguage, Level, User
@@ -308,6 +309,7 @@ class SectionOut(BaseModel):
     about: str
     has_comparison: bool
     has_sheet: bool
+    has_tenses: bool
     topics: list[TopicOut]
 
 
@@ -393,6 +395,82 @@ class ComparisonOut(BaseModel):
                     ],
                 )
                 for word in item.words
+            ],
+        )
+
+
+class PersonOut(BaseModel):
+    word: str
+    meaning: str
+
+
+class TenseOut(BaseModel):
+    # A topic of the course, if the tense has one.
+    topic: str | None
+    place: Literal["past", "now", "future", "would"]
+    name: str
+    title: str
+    when: str
+    signals: str
+
+
+class TenseFormsOut(BaseModel):
+    # In the order of the persons. Two forms: one for a man and one for a woman.
+    forms: list[list[str]]
+    text: str
+    translation: str
+
+
+class TenseVerbOut(BaseModel):
+    verb: str
+    meaning: str
+    note: str
+    # In the order of the tenses.
+    tenses: list[TenseFormsOut]
+
+
+class TensesOut(BaseModel):
+    title: str
+    about: str
+    persons: list[PersonOut]
+    tenses: list[TenseOut]
+    verbs: list[TenseVerbOut]
+
+    @classmethod
+    def of(cls, page: TensesPage, language: BaseLanguage) -> Self:
+        return cls(
+            title=page.title.in_language(language),
+            about=page.about.in_language(language),
+            persons=[
+                PersonOut(word=item.word, meaning=item.meaning.in_language(language))
+                for item in page.persons
+            ],
+            tenses=[
+                TenseOut(
+                    topic=item.topic,
+                    place=item.place,
+                    name=item.name,
+                    title=item.title.in_language(language),
+                    when=item.when.in_language(language),
+                    signals=item.signals,
+                )
+                for item in page.tenses
+            ],
+            verbs=[
+                TenseVerbOut(
+                    verb=verb.verb,
+                    meaning=verb.meaning.in_language(language),
+                    note=verb.note.in_language(language),
+                    tenses=[
+                        TenseFormsOut(
+                            forms=item.forms,
+                            text=item.example.text,
+                            translation=item.example.translation.in_language(language),
+                        )
+                        for item in verb.tenses
+                    ],
+                )
+                for verb in page.verbs
             ],
         )
 

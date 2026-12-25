@@ -311,6 +311,28 @@ export interface Comparison {
   sheet: EndingsSheet | null;
 }
 
+/** A few verbs in all tenses, on one line. */
+export interface Tenses {
+  title: string;
+  about: string;
+  persons: { word: string; meaning: string }[];
+  tenses: {
+    topic: string | null;
+    place: "past" | "now" | "future" | "would";
+    name: string;
+    title: string;
+    when: string;
+    signals: string;
+  }[];
+  verbs: {
+    verb: string;
+    meaning: string;
+    note: string;
+    /** In the order of the tenses. The forms are in the order of the persons. */
+    tenses: { forms: string[][]; text: string; translation: string }[];
+  }[];
+}
+
 export interface TestPart {
   code: string;
   title: string;
@@ -350,6 +372,7 @@ export interface Section {
   about: string;
   has_comparison: boolean;
   has_sheet: boolean;
+  has_tenses: boolean;
   topics: Topic[];
 }
 
@@ -607,6 +630,7 @@ export const api = {
     request<StoryResult>(`/stories/${code}/steps/${step}/answer`, "POST", { answer }),
   saveStory: (code: string, step: number) =>
     request<void>(`/stories/${code}/progress`, "PUT", { step }),
+  tenses: (section: string) => request<Tenses>(`/sections/${section}/tenses`),
   comparison: (section: string) => request<Comparison>(`/sections/${section}/comparison`),
   examTest: (code: string, test: string) => request<ExamTest>(`/exams/${code}/tests/${test}`),
   startTestPart: (code: string, test: string, part: string) =>

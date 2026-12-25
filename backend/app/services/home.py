@@ -8,7 +8,7 @@ from typing import Literal
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.content import Comparison
+from app.content import Comparison, TensesPage
 from app.db.models import Attempt, Exam, Exercise, Level, ReviewCard, Section, Skill, Topic, User
 from app.services.levels import is_passed, read_level
 from app.services.practice import NotFoundError
@@ -155,6 +155,13 @@ def read_comparison(session: Session, user: User, code: str) -> Comparison:
     if section is None or section.language != user.target_language or section.comparison is None:
         raise NotFoundError(code)
     return Comparison.model_validate(section.comparison)
+
+
+def read_tenses(session: Session, user: User, code: str) -> TensesPage:
+    section = session.get(Section, code)
+    if section is None or section.language != user.target_language or section.tenses is None:
+        raise NotFoundError(code)
+    return TensesPage.model_validate(section.tenses)
 
 
 def is_level(session: Session, user: User, code: str) -> bool:

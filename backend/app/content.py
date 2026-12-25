@@ -941,6 +941,67 @@ class Comparison(StrictModel):
         return self
 
 
+class TensePerson(StrictModel):
+    word: str
+    meaning: LocalizedText
+
+
+class Tense(StrictModel):
+    # Where it is practised. None: the course has no topic for it yet.
+    topic: str | None
+    # Where it stands on the line. "would" is next to the line: it never happened.
+    place: Literal["past", "now", "future", "would"]
+    name: str
+    title: LocalizedText
+    when: LocalizedText
+    # Words of the language that often come with it.
+    signals: str
+
+
+class TenseForms(StrictModel):
+    # For every person. Polish has two for some: "czyta[łem]" and "czyta[łam]".
+    forms: list[Annotated[list[MarkedText], Field(min_length=1, max_length=2)]]
+    example: Example
+
+
+class TenseVerb(StrictModel):
+    verb: str
+    meaning: LocalizedText
+    note: LocalizedText
+    # In the order of the tenses.
+    tenses: list[TenseForms]
+
+
+class TensesPage(StrictModel):
+    """A few verbs in all tenses, on one line from the past to the future."""
+
+    section: str
+    title: LocalizedText
+    about: LocalizedText
+    persons: list[TensePerson] = Field(min_length=2)
+    tenses: list[Tense] = Field(min_length=3)
+    verbs: list[TenseVerb] = Field(min_length=1)
+    checks: list[Check] = []
+    human_reviewed: bool = False
+
+    @model_validator(mode="after")
+    def tables_are_full(self) -> Self:
+        order = ["past", "now", "future", "would"]
+        places = [order.index(tense.place) for tense in self.tenses]
+        if places != sorted(places):
+            raise ValueError(f"{self.section}: tenses go from the past to the future")
+        if _has_repeats([tense.name for tense in self.tenses]):
+            raise ValueError(f"{self.section}: tenses repeat")
+        if _has_repeats([verb.verb for verb in self.verbs]):
+            raise ValueError(f"{self.section}: verbs repeat")
+        for verb in self.verbs:
+            if len(verb.tenses) != len(self.tenses):
+                raise ValueError(f"{verb.verb}: every tense is needed")
+            if any(len(item.forms) != len(self.persons) for item in verb.tenses):
+                raise ValueError(f"{verb.verb}: a form for each person")
+        return self
+
+
 class CourseSection(StrictModel):
     code: str
     title: LocalizedText
@@ -1060,6 +1121,7 @@ class Content(NamedTuple):
     exams: list[ExamPage]
     levels: list[LevelPage]
     comparisons: list[Comparison]
+    tenses: list[TensesPage]
     stories: list[StoryFile]
     keys: list[KeyFile]
     languages: list[LanguagePage]
@@ -1102,6 +1164,7 @@ def read_content(content_dir: Path, language: str = "*") -> Content:
         raise ValueError(f"practice without a level page: {sorted(prompts)}")
     stories = _read(content_dir, f"{language}/stories/*.json", StoryFile)
     comparisons = _read(content_dir, f"{language}/comparisons/*.json", Comparison)
+    tenses = _read(content_dir, f"{language}/tenses/*.json", TensesPage)
     keys = _read(content_dir, f"{language}/keys/*.json", KeyFile)
     languages = _read(content_dir, f"{language}/about.json", LanguagePage)
     content = Content(
@@ -1113,6 +1176,7 @@ def read_content(content_dir: Path, language: str = "*") -> Content:
         exams,
         levels,
         comparisons,
+        tenses,
         stories,
         keys,
         languages,
@@ -1146,6 +1210,12 @@ def read_content(content_dir: Path, language: str = "*") -> Content:
     for item in comparisons:
         if [cue.topic for cue in item.cues] != topics_of.get(item.section):
             raise ValueError(f"{item.section}: a comparison needs every topic, in the same order")
+    if _has_repeats([page.section for page in tenses]):
+        raise ValueError("a section has only one page of tenses")
+    for page_of_tenses in tenses:
+        used = {tense.topic for tense in page_of_tenses.tenses if tense.topic}
+        if page_of_tenses.section not in topics_of or used - set(topics):
+            raise ValueError(f"{page_of_tenses.section}: tenses need topics from course.json")
     if _has_repeats([story.story for story in stories]):
         raise ValueError("codes of stories must be unique")
     if _has_repeats([key.code for file in keys for key in file.keys]):
@@ -1189,12 +1259,13 @@ def load_content(session: Session, content: Content) -> None:
     session.execute(delete(LanguageKey))
     exam_pages = {page.exam: page for page in content.exams}
     comparisons = {item.section: item for item in content.comparisons}
+    tenses = {item.section: item for item in content.tenses}
     for course in content.courses:
         level_pages = {
             page.level: page for page in content.levels if page.language == course.language
         }
         page = next(item for item in content.languages if item.language == course.language)
-        _load_course(session, course, page, exam_pages, level_pages, comparisons)
+        _load_course(session, course, page, exam_pages, level_pages, comparisons, tenses)
     for file in content.skills:
         for position, exercise in enumerate(file.exercises):
             row = {
@@ -1240,6 +1311,7 @@ def _load_course(
     exam_pages: dict[str, ExamPage],
     level_pages: dict[str, LevelPage],
     comparisons: dict[str, Comparison],
+    tenses: dict[str, TensesPage],
 ) -> None:
     session.add(
         LearnedLanguage(
@@ -1287,6 +1359,7 @@ def _load_course(
             comparison=comparisons[section.code].model_dump()
             if section.code in comparisons
             else None,
+            tenses=tenses[section.code].model_dump() if section.code in tenses else None,
         )
         for position, section in enumerate(course.sections)
     )

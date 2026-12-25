@@ -1,0 +1,965 @@
+{
+  "section": "pl.verbs",
+  "title": {
+    "ru": "Все времена",
+    "en": "All tenses"
+  },
+  "about": {
+    "ru": "Выбери глагол и лицо: на линии меняются только окончания. Дальше всё как в русском: «читал» и «прочитал», «буду читать» и «прочитаю».",
+    "en": "Choose a verb and a person: only the endings on the line change. Most Polish verbs come in pairs: one for doing, one for getting it done."
+  },
+  "persons": [
+    {
+      "word": "ja",
+      "meaning": {
+        "ru": "я",
+        "en": "I"
+      }
+    },
+    {
+      "word": "ty",
+      "meaning": {
+        "ru": "ты",
+        "en": "you, one person"
+      }
+    },
+    {
+      "word": "on, ona",
+      "meaning": {
+        "ru": "он, она",
+        "en": "he, she"
+      }
+    },
+    {
+      "word": "my",
+      "meaning": {
+        "ru": "мы",
+        "en": "we"
+      }
+    },
+    {
+      "word": "wy",
+      "meaning": {
+        "ru": "вы, несколько человек",
+        "en": "you, several people"
+      }
+    },
+    {
+      "word": "oni, one",
+      "meaning": {
+        "ru": "они",
+        "en": "they"
+      }
+    }
+  ],
+  "tenses": [
+    {
+      "topic": "pl.verb.past",
+      "place": "past",
+      "name": "przeszły niedokonany",
+      "title": {
+        "ru": "Делал",
+        "en": "Was doing"
+      },
+      "when": {
+        "ru": "Процесс или привычка в прошлом. Важно, чем человек был занят, а не чем кончилось. Мужчина говорит -łem, женщина -łam.",
+        "en": "An action that was going on, or a habit: “was reading”, “used to read”. A man says -łem, a woman says -łam."
+      },
+      "signals": "wczoraj, często, długo, zawsze"
+    },
+    {
+      "topic": "pl.verb.aspect",
+      "place": "past",
+      "name": "przeszły dokonany",
+      "title": {
+        "ru": "Сделал",
+        "en": "Got it done"
+      },
+      "when": {
+        "ru": "Дело доведено до конца, есть результат. Окончания те же, меняется сам глагол, как «читал» и «прочитал».",
+        "en": "The action is finished and there is a result. The endings are the same, but the verb is the other one of the pair."
+      },
+      "signals": "już, wreszcie, w końcu, nagle"
+    },
+    {
+      "topic": "pl.verb.present",
+      "place": "now",
+      "name": "teraźniejszy",
+      "title": {
+        "ru": "Делаю",
+        "en": "Doing now"
+      },
+      "when": {
+        "ru": "Что происходит сейчас или бывает обычно. Окончание само показывает лицо, поэтому ja и ty чаще пропускают.",
+        "en": "What happens now or usually: “I read” and “I am reading” are the same form. The ending shows the person, so ja and ty are usually left out."
+      },
+      "signals": "teraz, dzisiaj, codziennie"
+    },
+    {
+      "topic": "pl.verb.future",
+      "place": "future",
+      "name": "przyszły niedokonany",
+      "title": {
+        "ru": "Буду делать",
+        "en": "Will be doing"
+      },
+      "when": {
+        "ru": "Чем человек будет занят. Меняется только będę, как «буду» в русском.",
+        "en": "What someone will be busy with. Only będę changes, like a “will” with endings."
+      },
+      "signals": "jutro, cały dzień, często"
+    },
+    {
+      "topic": "pl.verb.aspect",
+      "place": "future",
+      "name": "przyszły dokonany",
+      "title": {
+        "ru": "Сделаю",
+        "en": "Will get it done"
+      },
+      "when": {
+        "ru": "Обещание или результат в будущем. Одно слово, без będę. Окончания как в настоящем, а смысл будущий: «прочитаю».",
+        "en": "A promise or a result in the future. One word, no będę. It looks like the present, but it means the future."
+      },
+      "signals": "jutro, zaraz, za godzinę, do piątku"
+    },
+    {
+      "topic": "pl.verb.conditional",
+      "place": "would",
+      "name": "tryb przypuszczający",
+      "title": {
+        "ru": "Делал бы",
+        "en": "Would do"
+      },
+      "when": {
+        "ru": "Мечта, вежливая просьба, «если бы». Форма прошедшего плюс -by- с окончанием: czytał + bym.",
+        "en": "A dream, a polite request, an “if”. The past form plus -by- with an ending: czytał + bym."
+      },
+      "signals": "gdyby, chętnie, na twoim miejscu"
+    }
+  ],
+  "verbs": [
+    {
+      "verb": "czytać, przeczytać",
+      "meaning": {
+        "ru": "читать, прочитать",
+        "en": "to read"
+      },
+      "note": {
+        "ru": "Самый правильный глагол: основа не меняется.",
+        "en": "The most regular one: the stem never changes."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "czyta[łem]",
+              "czyta[łam]"
+            ],
+            [
+              "czyta[łeś]",
+              "czyta[łaś]"
+            ],
+            [
+              "czyta[ł]",
+              "czyta[ła]"
+            ],
+            [
+              "czyta[liśmy]",
+              "czyta[łyśmy]"
+            ],
+            [
+              "czyta[liście]",
+              "czyta[łyście]"
+            ],
+            [
+              "czyta[li]",
+              "czyta[ły]"
+            ]
+          ],
+          "example": {
+            "text": "Długo czyta[łem] tę książkę.",
+            "translation": {
+              "ru": "Я долго читал эту книгу.",
+              "en": "I was reading this book for a long time."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "przeczyta[łem]",
+              "przeczyta[łam]"
+            ],
+            [
+              "przeczyta[łeś]",
+              "przeczyta[łaś]"
+            ],
+            [
+              "przeczyta[ł]",
+              "przeczyta[ła]"
+            ],
+            [
+              "przeczyta[liśmy]",
+              "przeczyta[łyśmy]"
+            ],
+            [
+              "przeczyta[liście]",
+              "przeczyta[łyście]"
+            ],
+            [
+              "przeczyta[li]",
+              "przeczyta[ły]"
+            ]
+          ],
+          "example": {
+            "text": "Wreszcie przeczyta[łam] tę książkę.",
+            "translation": {
+              "ru": "Я наконец прочитала эту книгу.",
+              "en": "I have finally finished this book."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "czyta[m]"
+            ],
+            [
+              "czyta[sz]"
+            ],
+            [
+              "czyta[]"
+            ],
+            [
+              "czyta[my]"
+            ],
+            [
+              "czyta[cie]"
+            ],
+            [
+              "czyta[ją]"
+            ]
+          ],
+          "example": {
+            "text": "Codziennie czyta[m] gazetę.",
+            "translation": {
+              "ru": "Я каждый день читаю газету.",
+              "en": "I read a newspaper every day."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[będę] czytać"
+            ],
+            [
+              "[będziesz] czytać"
+            ],
+            [
+              "[będzie] czytać"
+            ],
+            [
+              "[będziemy] czytać"
+            ],
+            [
+              "[będziecie] czytać"
+            ],
+            [
+              "[będą] czytać"
+            ]
+          ],
+          "example": {
+            "text": "Wieczorem [będę] czytać.",
+            "translation": {
+              "ru": "Вечером я буду читать.",
+              "en": "I will be reading in the evening."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "przeczyta[m]"
+            ],
+            [
+              "przeczyta[sz]"
+            ],
+            [
+              "przeczyta[]"
+            ],
+            [
+              "przeczyta[my]"
+            ],
+            [
+              "przeczyta[cie]"
+            ],
+            [
+              "przeczyta[ją]"
+            ]
+          ],
+          "example": {
+            "text": "Jutro przeczyta[m] twój list.",
+            "translation": {
+              "ru": "Завтра я прочитаю твоё письмо.",
+              "en": "I will read your letter tomorrow."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "czytał[bym]",
+              "czytała[bym]"
+            ],
+            [
+              "czytał[byś]",
+              "czytała[byś]"
+            ],
+            [
+              "czytał[by]",
+              "czytała[by]"
+            ],
+            [
+              "czytali[byśmy]",
+              "czytały[byśmy]"
+            ],
+            [
+              "czytali[byście]",
+              "czytały[byście]"
+            ],
+            [
+              "czytali[by]",
+              "czytały[by]"
+            ]
+          ],
+          "example": {
+            "text": "Czytała[bym] więcej, ale nie mam czasu.",
+            "translation": {
+              "ru": "Я бы читала больше, но у меня нет времени.",
+              "en": "I would read more, but I have no time."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "robić, zrobić",
+      "meaning": {
+        "ru": "делать, сделать",
+        "en": "to do, to make"
+      },
+      "note": {
+        "ru": "В настоящем меняется гласная: robię, robisz.",
+        "en": "The vowel changes in the present: robię, robisz."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "robi[łem]",
+              "robi[łam]"
+            ],
+            [
+              "robi[łeś]",
+              "robi[łaś]"
+            ],
+            [
+              "robi[ł]",
+              "robi[ła]"
+            ],
+            [
+              "robi[liśmy]",
+              "robi[łyśmy]"
+            ],
+            [
+              "robi[liście]",
+              "robi[łyście]"
+            ],
+            [
+              "robi[li]",
+              "robi[ły]"
+            ]
+          ],
+          "example": {
+            "text": "Co robi[łeś] wczoraj wieczorem?",
+            "translation": {
+              "ru": "Что ты делал вчера вечером?",
+              "en": "What were you doing last night?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "zrobi[łem]",
+              "zrobi[łam]"
+            ],
+            [
+              "zrobi[łeś]",
+              "zrobi[łaś]"
+            ],
+            [
+              "zrobi[ł]",
+              "zrobi[ła]"
+            ],
+            [
+              "zrobi[liśmy]",
+              "zrobi[łyśmy]"
+            ],
+            [
+              "zrobi[liście]",
+              "zrobi[łyście]"
+            ],
+            [
+              "zrobi[li]",
+              "zrobi[ły]"
+            ]
+          ],
+          "example": {
+            "text": "Anna już zrobi[ła] zakupy.",
+            "translation": {
+              "ru": "Анна уже сделала покупки.",
+              "en": "Anna has already done the shopping."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "rob[ię]"
+            ],
+            [
+              "rob[isz]"
+            ],
+            [
+              "rob[i]"
+            ],
+            [
+              "rob[imy]"
+            ],
+            [
+              "rob[icie]"
+            ],
+            [
+              "rob[ią]"
+            ]
+          ],
+          "example": {
+            "text": "Teraz rob[ię] kolację.",
+            "translation": {
+              "ru": "Сейчас я готовлю ужин.",
+              "en": "I am making dinner now."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[będę] robić"
+            ],
+            [
+              "[będziesz] robić"
+            ],
+            [
+              "[będzie] robić"
+            ],
+            [
+              "[będziemy] robić"
+            ],
+            [
+              "[będziecie] robić"
+            ],
+            [
+              "[będą] robić"
+            ]
+          ],
+          "example": {
+            "text": "Co [będziesz] robić w sobotę?",
+            "translation": {
+              "ru": "Что ты будешь делать в субботу?",
+              "en": "What will you be doing on Saturday?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "zrob[ię]"
+            ],
+            [
+              "zrob[isz]"
+            ],
+            [
+              "zrob[i]"
+            ],
+            [
+              "zrob[imy]"
+            ],
+            [
+              "zrob[icie]"
+            ],
+            [
+              "zrob[ią]"
+            ]
+          ],
+          "example": {
+            "text": "Zaraz zrob[ię] herbatę.",
+            "translation": {
+              "ru": "Сейчас сделаю чай.",
+              "en": "I will make some tea in a moment."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "robił[bym]",
+              "robiła[bym]"
+            ],
+            [
+              "robił[byś]",
+              "robiła[byś]"
+            ],
+            [
+              "robił[by]",
+              "robiła[by]"
+            ],
+            [
+              "robili[byśmy]",
+              "robiły[byśmy]"
+            ],
+            [
+              "robili[byście]",
+              "robiły[byście]"
+            ],
+            [
+              "robili[by]",
+              "robiły[by]"
+            ]
+          ],
+          "example": {
+            "text": "Na twoim miejscu nie robił[bym] tego.",
+            "translation": {
+              "ru": "На твоём месте я бы этого не делал.",
+              "en": "In your place I would not do that."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "kupować, kupić",
+      "meaning": {
+        "ru": "покупать, купить",
+        "en": "to buy"
+      },
+      "note": {
+        "ru": "Здесь пара разная: kupować про привычку, kupić про одну покупку. В настоящем -ować превращается в -uję, как «рисовать, рисую».",
+        "en": "Kupować is for a habit, kupić for one purchase. In the present -ować turns into -uję."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "kupowa[łem]",
+              "kupowa[łam]"
+            ],
+            [
+              "kupowa[łeś]",
+              "kupowa[łaś]"
+            ],
+            [
+              "kupowa[ł]",
+              "kupowa[ła]"
+            ],
+            [
+              "kupowa[liśmy]",
+              "kupowa[łyśmy]"
+            ],
+            [
+              "kupowa[liście]",
+              "kupowa[łyście]"
+            ],
+            [
+              "kupowa[li]",
+              "kupowa[ły]"
+            ]
+          ],
+          "example": {
+            "text": "Zawsze kupowa[liśmy] tu chleb.",
+            "translation": {
+              "ru": "Мы всегда покупали здесь хлеб.",
+              "en": "We always used to buy bread here."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "kupi[łem]",
+              "kupi[łam]"
+            ],
+            [
+              "kupi[łeś]",
+              "kupi[łaś]"
+            ],
+            [
+              "kupi[ł]",
+              "kupi[ła]"
+            ],
+            [
+              "kupi[liśmy]",
+              "kupi[łyśmy]"
+            ],
+            [
+              "kupi[liście]",
+              "kupi[łyście]"
+            ],
+            [
+              "kupi[li]",
+              "kupi[ły]"
+            ]
+          ],
+          "example": {
+            "text": "Marek kupi[ł] nowy rower.",
+            "translation": {
+              "ru": "Марек купил новый велосипед.",
+              "en": "Marek has bought a new bike."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "kupuj[ę]"
+            ],
+            [
+              "kupuj[esz]"
+            ],
+            [
+              "kupuj[e]"
+            ],
+            [
+              "kupuj[emy]"
+            ],
+            [
+              "kupuj[ecie]"
+            ],
+            [
+              "kupuj[ą]"
+            ]
+          ],
+          "example": {
+            "text": "Owoce kupuj[emy] na targu.",
+            "translation": {
+              "ru": "Фрукты мы покупаем на рынке.",
+              "en": "We buy fruit at the market."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[będę] kupować"
+            ],
+            [
+              "[będziesz] kupować"
+            ],
+            [
+              "[będzie] kupować"
+            ],
+            [
+              "[będziemy] kupować"
+            ],
+            [
+              "[będziecie] kupować"
+            ],
+            [
+              "[będą] kupować"
+            ]
+          ],
+          "example": {
+            "text": "Teraz [będziemy] kupować mniej.",
+            "translation": {
+              "ru": "Теперь мы будем покупать меньше.",
+              "en": "We will buy less from now on."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "kup[ię]"
+            ],
+            [
+              "kup[isz]"
+            ],
+            [
+              "kup[i]"
+            ],
+            [
+              "kup[imy]"
+            ],
+            [
+              "kup[icie]"
+            ],
+            [
+              "kup[ią]"
+            ]
+          ],
+          "example": {
+            "text": "Jutro kup[ię] bilety.",
+            "translation": {
+              "ru": "Завтра я куплю билеты.",
+              "en": "I will buy the tickets tomorrow."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "kupował[bym]",
+              "kupowała[bym]"
+            ],
+            [
+              "kupował[byś]",
+              "kupowała[byś]"
+            ],
+            [
+              "kupował[by]",
+              "kupowała[by]"
+            ],
+            [
+              "kupowali[byśmy]",
+              "kupowały[byśmy]"
+            ],
+            [
+              "kupowali[byście]",
+              "kupowały[byście]"
+            ],
+            [
+              "kupowali[by]",
+              "kupowały[by]"
+            ]
+          ],
+          "example": {
+            "text": "Kupowali[byśmy] tu częściej, ale jest drogo.",
+            "translation": {
+              "ru": "Мы бы покупали здесь чаще, но тут дорого.",
+              "en": "We would shop here more often, but it is expensive."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "jeść, zjeść",
+      "meaning": {
+        "ru": "есть, съесть",
+        "en": "to eat"
+      },
+      "note": {
+        "ru": "Упрямый глагол: jem, но jedzą, jadłem, но jedli.",
+        "en": "A stubborn verb: jem but jedzą, jadłem but jedli."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "jad[łem]",
+              "jad[łam]"
+            ],
+            [
+              "jad[łeś]",
+              "jad[łaś]"
+            ],
+            [
+              "jad[ł]",
+              "jad[ła]"
+            ],
+            [
+              "jed[liśmy]",
+              "jad[łyśmy]"
+            ],
+            [
+              "jed[liście]",
+              "jad[łyście]"
+            ],
+            [
+              "jed[li]",
+              "jad[ły]"
+            ]
+          ],
+          "example": {
+            "text": "Jed[liśmy] obiad, kiedy zadzwonił telefon.",
+            "translation": {
+              "ru": "Мы обедали, когда зазвонил телефон.",
+              "en": "We were having lunch when the phone rang."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "zjad[łem]",
+              "zjad[łam]"
+            ],
+            [
+              "zjad[łeś]",
+              "zjad[łaś]"
+            ],
+            [
+              "zjad[ł]",
+              "zjad[ła]"
+            ],
+            [
+              "zjed[liśmy]",
+              "zjad[łyśmy]"
+            ],
+            [
+              "zjed[liście]",
+              "zjad[łyście]"
+            ],
+            [
+              "zjed[li]",
+              "zjad[ły]"
+            ]
+          ],
+          "example": {
+            "text": "Kto zjad[ł] moją kanapkę?",
+            "translation": {
+              "ru": "Кто съел мой бутерброд?",
+              "en": "Who has eaten my sandwich?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "j[em]"
+            ],
+            [
+              "j[esz]"
+            ],
+            [
+              "j[e]"
+            ],
+            [
+              "j[emy]"
+            ],
+            [
+              "j[ecie]"
+            ],
+            [
+              "jedz[ą]"
+            ]
+          ],
+          "example": {
+            "text": "Nie j[em] mięsa.",
+            "translation": {
+              "ru": "Я не ем мясо.",
+              "en": "I do not eat meat."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[będę] jeść"
+            ],
+            [
+              "[będziesz] jeść"
+            ],
+            [
+              "[będzie] jeść"
+            ],
+            [
+              "[będziemy] jeść"
+            ],
+            [
+              "[będziecie] jeść"
+            ],
+            [
+              "[będą] jeść"
+            ]
+          ],
+          "example": {
+            "text": "O której [będziemy] jeść kolację?",
+            "translation": {
+              "ru": "Во сколько мы будем ужинать?",
+              "en": "What time will we be having dinner?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "zj[em]"
+            ],
+            [
+              "zj[esz]"
+            ],
+            [
+              "zj[e]"
+            ],
+            [
+              "zj[emy]"
+            ],
+            [
+              "zj[ecie]"
+            ],
+            [
+              "zjedz[ą]"
+            ]
+          ],
+          "example": {
+            "text": "Najpierw zj[em] śniadanie.",
+            "translation": {
+              "ru": "Сначала я съем завтрак.",
+              "en": "I will eat breakfast first."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "jadł[bym]",
+              "jadła[bym]"
+            ],
+            [
+              "jadł[byś]",
+              "jadła[byś]"
+            ],
+            [
+              "jadł[by]",
+              "jadła[by]"
+            ],
+            [
+              "jedli[byśmy]",
+              "jadły[byśmy]"
+            ],
+            [
+              "jedli[byście]",
+              "jadły[byście]"
+            ],
+            [
+              "jedli[by]",
+              "jadły[by]"
+            ]
+          ],
+          "example": {
+            "text": "Jadł[bym] tę zupę codziennie.",
+            "translation": {
+              "ru": "Я бы ел этот суп каждый день.",
+              "en": "I would eat this soup every day."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "checks": [],
+  "human_reviewed": false
+}
