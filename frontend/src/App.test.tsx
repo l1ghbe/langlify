@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { cleanup, render, screen, waitFor } from "@testing-library/react";
+import { cleanup, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { App } from "./App";
@@ -92,11 +92,16 @@ beforeEach(() => {
     { code: "de", name: "Deutsch", title: { ru: "Немецкий", en: "German" }, hello: "Hallo!", about: { ru: "Начало", en: "The start" }, flag: { direction: "rows", bands: [{ color: "#000000", size: 1 }, { color: "#DD0000", size: 1 }] }, fact: { ru: "Самый частый в ЕС", en: "Most common in the EU" } },
   ]);
   vi.spyOn(api, "home").mockResolvedValue(home);
-  vi.spyOn(api, "activity").mockResolvedValue([
-    { date: "2026-12-21", answers: 0, due: 0 },
-    { date: "2026-12-22", answers: 3, due: 0 },
-    { date: "2026-12-23", answers: 0, due: 2 },
-  ]);
+  const free = { done: 0, done_topics: [], due: 0, mistakes: 0, due_topics: [] };
+  vi.spyOn(api, "plan").mockResolvedValue({
+    goal: 15,
+    days: [
+      { ...free, date: "2026-12-27" },
+      { ...free, date: "2026-12-28", done: 3, done_topics: ["biernik"] },
+      { ...free, date: "2026-12-29", due: 25, mistakes: 0, due_topics: ["biernik", "dom"] },
+      { ...free, date: "2026-12-30" },
+    ],
+  });
   vi.spyOn(api, "due").mockResolvedValue([]);
   vi.spyOn(api, "rule").mockImplementation(async (code) => ({
     kind: "words",
@@ -435,9 +440,33 @@ test("a long section opens on the level of the user", async () => {
   expect(screen.queryByRole("link", { name: /słowo4/ })).toBeNull();
 });
 
-test("the week tells what comes back, and practice leads on to the next topic", async () => {
+test("a day of the week tells what comes back and why", async () => {
+  HTMLDialogElement.prototype.showModal = function showModal() {
+    this.open = true;
+  };
+  HTMLDialogElement.prototype.close = function close() {
+    this.open = false;
+    this.dispatchEvent(new Event("close"));
+  };
   renderApp();
-  expect(await screen.findByText("Завтра: 2 фразы")).toBeTruthy();
+  expect(await screen.findByText("Завтра: повторить 25 фраз")).toBeTruthy();
+  await userEvent.click(screen.getByRole("button", { name: "Завтра: Повторить 25 фраз" }));
+  const tomorrow = screen.getByRole("dialog", { name: "Завтра" });
+  expect(tomorrow.textContent).toContain("29 декабря");
+  expect(tomorrow.textContent).toContain("Они были верными");
+  expect(within(tomorrow).getAllByRole("listitem").map((item) => item.textContent)).toEqual([
+    "biernik",
+    "dom",
+  ]);
+  await userEvent.click(within(tomorrow).getByRole("button", { name: "Закрыть" }));
+  expect(screen.queryByRole("dialog")).toBeNull();
+  await userEvent.click(screen.getByRole("button", { name: "Сегодня: Пройдено 3 фразы" }));
+  expect(screen.getByRole("dialog").textContent).toContain("Цель на день: 15");
+});
+
+test("practice leads on to the next topic", async () => {
+  renderApp();
+  await screen.findByText("Завтра: повторить 25 фраз");
   await userEvent.click(screen.getByRole("link", { name: /biernik.*4 из 10/ }));
   expect((await screen.findByRole("link", { name: "← Падежи" })).getAttribute("href")).toBe(
     "/pl/cases",

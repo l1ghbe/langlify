@@ -822,8 +822,13 @@ main {
   list-style: none;
 }
 
-.week li {
+.week button {
   display: grid;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  color: white;
+  transition: background-color var(--time-control);
   place-content: center;
   justify-items: center;
   height: 60px;
@@ -833,24 +838,24 @@ main {
 }
 
 /* What is done is filled. What comes back has a number. */
-.week li[data-kind="done"] {
+.week button[data-kind="done"] {
   border-color: var(--pink);
   background: var(--pink);
   color: var(--green);
 }
 
-.week li[data-kind="due"] {
+.week button[data-kind="due"] {
   border-color: var(--pink);
 }
 
-.week li b {
+.week button b {
   font-family: var(--display);
   font-size: 26px;
   line-height: 24px;
   color: var(--pink);
 }
 
-.week li[aria-current] {
+.week button[aria-current] {
   box-shadow: 0 7px 0 -3px white;
 }
 
@@ -858,6 +863,128 @@ main {
   margin: 14px 0 0;
   font-size: 17px;
   line-height: 24px;
+}
+
+.day-panel {
+  width: 100%;
+  max-width: none;
+  max-height: 85dvh;
+  margin: auto 0 0;
+  padding: 0;
+  border: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--pink);
+  color: var(--green);
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.day-panel::backdrop {
+  background: rgb(4 28 21 / 0.75);
+}
+
+html:has(.day-panel[open]) {
+  overflow: hidden;
+}
+
+.day-panel > div {
+  display: grid;
+  gap: 28px;
+  padding: 28px 24px 32px;
+}
+
+.home .day-panel h2 {
+  font-family: var(--display);
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: var(--tracking);
+  color: var(--green);
+}
+
+.day-panel h2::first-letter {
+  text-transform: uppercase;
+}
+
+.today .day-panel p {
+  margin: 0;
+  font-size: 19px;
+  line-height: 27px;
+}
+
+.today .day-panel .day-date {
+  margin-top: -20px;
+}
+
+.day-panel section {
+  display: grid;
+  gap: 8px;
+}
+
+.day-panel h3 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 30px;
+}
+
+.day-panel .story-progress {
+  margin: 0;
+  background: rgb(12 70 52 / 0.25);
+}
+
+.day-panel .story-progress::-webkit-progress-value {
+  background: var(--green);
+}
+
+.day-panel .story-progress::-moz-progress-bar {
+  background: var(--green);
+}
+
+.day-topics {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 27px;
+}
+
+.day-panel .primary,
+.day-panel .secondary {
+  justify-self: start;
+}
+
+.day-panel .secondary {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+@media (min-width: 900px) {
+  .day-panel {
+    width: 420px;
+    height: 100dvh;
+    max-height: none;
+    margin: 0 0 0 auto;
+  }
+
+  .day-panel > div {
+    padding: 48px 40px;
+  }
+}
+
+@media (hover: hover) {
+  .week button:hover {
+    background: rgb(255 176 208 / 0.18);
+  }
+
+  .week button[data-kind="done"]:hover {
+    background: white;
+  }
+
+  .day-panel .secondary:hover {
+    background: var(--green);
+    color: var(--pink);
+  }
 }
 
 /* Keys to a language: three pairs, a guess, the rule. */

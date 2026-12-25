@@ -574,11 +574,20 @@ class StoryStepIn(BaseModel):
     step: int = Field(ge=0)
 
 
-class DayOut(BaseModel):
+class PlanDayOut(BaseModel):
     date: dt.date
-    answers: int
-    # Phrases to repeat on this day. What is late belongs to today.
+    done: int
+    done_topics: list[str]
+    # Phrases that come back on this day. What is late belongs to today.
     due: int
+    # How many of them had a mistake the last time. The rest were right.
+    mistakes: int
+    due_topics: list[str]
+
+
+class PlanOut(BaseModel):
+    goal: int
+    days: list[PlanDayOut]
 
 
 class FoundKeyOut(BaseModel):

@@ -48,7 +48,7 @@ beforeEach(() => {
     const call = `${init?.method ?? "GET"} ${String(url).replace("/api", "")}`;
     sent.push({ call, body: init?.body ? JSON.parse(String(init.body)) : undefined });
     // The week is an extra of the home screen. These tests are not about it.
-    if (call.startsWith("GET /activity")) return new Response("[]");
+    if (call.startsWith("GET /plan")) return new Response(JSON.stringify({ goal: 15, days: [] }));
     const answer = server[call] ?? [401, { detail: "signed_out" }];
     const [status, body] = typeof answer === "function" ? answer() : answer;
     return new Response(body === undefined ? null : JSON.stringify(body), { status });
