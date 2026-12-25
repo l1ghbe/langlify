@@ -1058,6 +1058,8 @@ html:has(.day-panel[open]) {
 
   button[data-key]::after {
     content: attr(data-key);
+    /* The empty text after the slash keeps the digit out of the name of the button. */
+    content: attr(data-key) / "";
     position: absolute;
     top: 6px;
     right: 9px;
