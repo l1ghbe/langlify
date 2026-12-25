@@ -1,0 +1,893 @@
+{
+  "section": "de.verbs",
+  "title": {
+    "ru": "Все времена",
+    "en": "All tenses"
+  },
+  "about": {
+    "ru": "Выбери глагол и лицо. В большинстве времён меняется только маленький помощник, а сам глагол ждёт в конце фразы.",
+    "en": "Choose a verb and a person. In most tenses only a small helper changes, and the verb itself waits at the end."
+  },
+  "persons": [
+    {
+      "word": "ich",
+      "meaning": {
+        "ru": "я",
+        "en": "I"
+      }
+    },
+    {
+      "word": "du",
+      "meaning": {
+        "ru": "ты",
+        "en": "you, one person"
+      }
+    },
+    {
+      "word": "er, sie, es",
+      "meaning": {
+        "ru": "он, она, оно",
+        "en": "he, she, it"
+      }
+    },
+    {
+      "word": "wir",
+      "meaning": {
+        "ru": "мы",
+        "en": "we"
+      }
+    },
+    {
+      "word": "ihr",
+      "meaning": {
+        "ru": "вы, несколько друзей",
+        "en": "you, several friends"
+      }
+    },
+    {
+      "word": "sie, Sie",
+      "meaning": {
+        "ru": "они; вежливое «вы»",
+        "en": "they; the polite “you”"
+      }
+    }
+  ],
+  "tenses": [
+    {
+      "topic": "de.sentence.after",
+      "place": "past",
+      "name": "Plusquamperfekt",
+      "title": {
+        "ru": "Уже сделал до того",
+        "en": "Had done before that"
+      },
+      "when": {
+        "ru": "Одно событие было раньше другого, тоже прошедшего. Как английское had done. Обычно стоит с nachdem.",
+        "en": "One past event came before another one, exactly like “had done”. It often comes with nachdem."
+      },
+      "signals": "nachdem, vorher, schon"
+    },
+    {
+      "topic": "de.verb.preterite",
+      "place": "past",
+      "name": "Präteritum",
+      "title": {
+        "ru": "Сделал: в рассказе",
+        "en": "Did: in a story"
+      },
+      "when": {
+        "ru": "Книги, новости, истории. В разговоре его почти не слышно, кроме war, hatte и глаголов вроде konnte.",
+        "en": "Books, news and stories. In conversation it is rare, except for war, hatte and verbs like konnte."
+      },
+      "signals": "damals, früher, eines Tages"
+    },
+    {
+      "topic": "de.verb.perfect",
+      "place": "past",
+      "name": "Perfekt",
+      "title": {
+        "ru": "Сделал: в разговоре",
+        "en": "Did: in conversation"
+      },
+      "when": {
+        "ru": "Обычное прошедшее в речи. Похоже на английское have done, но годится и для «вчера»: gestern habe ich gemacht.",
+        "en": "The usual past in speech. It looks like “have done”, but it also works with “yesterday”: gestern habe ich gemacht."
+      },
+      "signals": "gestern, schon, letzte Woche"
+    },
+    {
+      "topic": "de.verb.present",
+      "place": "now",
+      "name": "Präsens",
+      "title": {
+        "ru": "Делаю",
+        "en": "Do, am doing"
+      },
+      "when": {
+        "ru": "Сейчас, обычно и даже завтра: со словом morgen настоящее время говорит о планах.",
+        "en": "Now, usually, and even tomorrow: with morgen the present talks about plans."
+      },
+      "signals": "jetzt, heute, jeden Tag, morgen"
+    },
+    {
+      "topic": null,
+      "place": "future",
+      "name": "Futur I",
+      "title": {
+        "ru": "Сделаю, буду делать",
+        "en": "Will do"
+      },
+      "when": {
+        "ru": "Обещание, прогноз или предположение: werden плюс глагол в конце. О простых планах чаще говорят в настоящем: Morgen gehe ich.",
+        "en": "A promise, a forecast or a guess: werden plus the verb at the end. For simple plans people prefer the present: Morgen gehe ich."
+      },
+      "signals": "bald, später, nächstes Jahr"
+    },
+    {
+      "topic": "de.verb.conditional",
+      "place": "would",
+      "name": "Konjunktiv II",
+      "title": {
+        "ru": "Сделал бы",
+        "en": "Would do"
+      },
+      "when": {
+        "ru": "Мечта, совет, вежливая просьба. Würde работает как would.",
+        "en": "A dream, advice, a polite request. Würde works like “would”, and even sounds like it."
+      },
+      "signals": "wenn, gern, an deiner Stelle"
+    }
+  ],
+  "verbs": [
+    {
+      "verb": "machen",
+      "meaning": {
+        "ru": "делать",
+        "en": "to do, to make"
+      },
+      "note": {
+        "ru": "Правильный глагол: -te в прошедшем, ge-…-t в Perfekt.",
+        "en": "A regular verb: -te in the past, ge-…-t in the Perfekt."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[hatte] gemacht"
+            ],
+            [
+              "[hattest] gemacht"
+            ],
+            [
+              "[hatte] gemacht"
+            ],
+            [
+              "[hatten] gemacht"
+            ],
+            [
+              "[hattet] gemacht"
+            ],
+            [
+              "[hatten] gemacht"
+            ]
+          ],
+          "example": {
+            "text": "Nachdem ich Kaffee gemacht [hatte], rief ich sie an.",
+            "translation": {
+              "ru": "Сделав кофе, я позвонил ей.",
+              "en": "After I had made coffee, I called her."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "mach[te]"
+            ],
+            [
+              "mach[test]"
+            ],
+            [
+              "mach[te]"
+            ],
+            [
+              "mach[ten]"
+            ],
+            [
+              "mach[tet]"
+            ],
+            [
+              "mach[ten]"
+            ]
+          ],
+          "example": {
+            "text": "Er mach[te] das Fenster zu und ging.",
+            "translation": {
+              "ru": "Он закрыл окно и ушёл.",
+              "en": "He closed the window and left."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[habe] gemacht"
+            ],
+            [
+              "[hast] gemacht"
+            ],
+            [
+              "[hat] gemacht"
+            ],
+            [
+              "[haben] gemacht"
+            ],
+            [
+              "[habt] gemacht"
+            ],
+            [
+              "[haben] gemacht"
+            ]
+          ],
+          "example": {
+            "text": "Was [hast] du gestern gemacht?",
+            "translation": {
+              "ru": "Что ты делал вчера?",
+              "en": "What did you do yesterday?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "mach[e]"
+            ],
+            [
+              "mach[st]"
+            ],
+            [
+              "mach[t]"
+            ],
+            [
+              "mach[en]"
+            ],
+            [
+              "mach[t]"
+            ],
+            [
+              "mach[en]"
+            ]
+          ],
+          "example": {
+            "text": "Ich mach[e] gerade das Abendessen.",
+            "translation": {
+              "ru": "Я как раз готовлю ужин.",
+              "en": "I am making dinner right now."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[werde] machen"
+            ],
+            [
+              "[wirst] machen"
+            ],
+            [
+              "[wird] machen"
+            ],
+            [
+              "[werden] machen"
+            ],
+            [
+              "[werdet] machen"
+            ],
+            [
+              "[werden] machen"
+            ]
+          ],
+          "example": {
+            "text": "Ich [werde] es morgen machen.",
+            "translation": {
+              "ru": "Я сделаю это завтра.",
+              "en": "I will do it tomorrow."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[würde] machen"
+            ],
+            [
+              "[würdest] machen"
+            ],
+            [
+              "[würde] machen"
+            ],
+            [
+              "[würden] machen"
+            ],
+            [
+              "[würdet] machen"
+            ],
+            [
+              "[würden] machen"
+            ]
+          ],
+          "example": {
+            "text": "Was [würdest] du an meiner Stelle machen?",
+            "translation": {
+              "ru": "Что бы ты сделал на моём месте?",
+              "en": "What would you do in my place?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "gehen",
+      "meaning": {
+        "ru": "идти, ходить",
+        "en": "to go"
+      },
+      "note": {
+        "ru": "Движение, поэтому помощник sein: ich bin gegangen. В рассказе совсем другое слово: ging.",
+        "en": "Movement, so the helper is sein: ich bin gegangen. In a story the word is very different: ging."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[war] gegangen"
+            ],
+            [
+              "[warst] gegangen"
+            ],
+            [
+              "[war] gegangen"
+            ],
+            [
+              "[waren] gegangen"
+            ],
+            [
+              "[wart] gegangen"
+            ],
+            [
+              "[waren] gegangen"
+            ]
+          ],
+          "example": {
+            "text": "Als wir kamen, [war] sie schon gegangen.",
+            "translation": {
+              "ru": "Когда мы пришли, она уже ушла.",
+              "en": "When we arrived, she had already left."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "ging[]"
+            ],
+            [
+              "ging[st]"
+            ],
+            [
+              "ging[]"
+            ],
+            [
+              "ging[en]"
+            ],
+            [
+              "ging[t]"
+            ],
+            [
+              "ging[en]"
+            ]
+          ],
+          "example": {
+            "text": "Sie ging[] langsam nach Hause.",
+            "translation": {
+              "ru": "Она медленно шла домой.",
+              "en": "She walked home slowly."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[bin] gegangen"
+            ],
+            [
+              "[bist] gegangen"
+            ],
+            [
+              "[ist] gegangen"
+            ],
+            [
+              "[sind] gegangen"
+            ],
+            [
+              "[seid] gegangen"
+            ],
+            [
+              "[sind] gegangen"
+            ]
+          ],
+          "example": {
+            "text": "Gestern [sind] wir ins Kino gegangen.",
+            "translation": {
+              "ru": "Вчера мы ходили в кино.",
+              "en": "We went to the cinema yesterday."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "geh[e]"
+            ],
+            [
+              "geh[st]"
+            ],
+            [
+              "geh[t]"
+            ],
+            [
+              "geh[en]"
+            ],
+            [
+              "geh[t]"
+            ],
+            [
+              "geh[en]"
+            ]
+          ],
+          "example": {
+            "text": "Morgen geh[e] ich zum Arzt.",
+            "translation": {
+              "ru": "Завтра я иду к врачу.",
+              "en": "I am going to the doctor tomorrow."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[werde] gehen"
+            ],
+            [
+              "[wirst] gehen"
+            ],
+            [
+              "[wird] gehen"
+            ],
+            [
+              "[werden] gehen"
+            ],
+            [
+              "[werdet] gehen"
+            ],
+            [
+              "[werden] gehen"
+            ]
+          ],
+          "example": {
+            "text": "Alles [wird] gut gehen.",
+            "translation": {
+              "ru": "Всё будет хорошо.",
+              "en": "Everything will go well."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[würde] gehen"
+            ],
+            [
+              "[würdest] gehen"
+            ],
+            [
+              "[würde] gehen"
+            ],
+            [
+              "[würden] gehen"
+            ],
+            [
+              "[würdet] gehen"
+            ],
+            [
+              "[würden] gehen"
+            ]
+          ],
+          "example": {
+            "text": "Ich [würde] gern mit dir gehen.",
+            "translation": {
+              "ru": "Я бы с удовольствием пошёл с тобой.",
+              "en": "I would like to go with you."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "sehen",
+      "meaning": {
+        "ru": "видеть, смотреть",
+        "en": "to see"
+      },
+      "note": {
+        "ru": "С du и er внутри появляется ie: du siehst, er sieht. В рассказе: sah.",
+        "en": "With du and er the vowel turns into ie: du siehst, er sieht. In a story: sah."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[hatte] gesehen"
+            ],
+            [
+              "[hattest] gesehen"
+            ],
+            [
+              "[hatte] gesehen"
+            ],
+            [
+              "[hatten] gesehen"
+            ],
+            [
+              "[hattet] gesehen"
+            ],
+            [
+              "[hatten] gesehen"
+            ]
+          ],
+          "example": {
+            "text": "Ich [hatte] ihn vorher nie gesehen.",
+            "translation": {
+              "ru": "До этого я его никогда не видел.",
+              "en": "I had never seen him before."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "sah[]"
+            ],
+            [
+              "sah[st]"
+            ],
+            [
+              "sah[]"
+            ],
+            [
+              "sah[en]"
+            ],
+            [
+              "sah[t]"
+            ],
+            [
+              "sah[en]"
+            ]
+          ],
+          "example": {
+            "text": "Plötzlich sah[en] sie ein Licht.",
+            "translation": {
+              "ru": "Вдруг они увидели свет.",
+              "en": "Suddenly they saw a light."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[habe] gesehen"
+            ],
+            [
+              "[hast] gesehen"
+            ],
+            [
+              "[hat] gesehen"
+            ],
+            [
+              "[haben] gesehen"
+            ],
+            [
+              "[habt] gesehen"
+            ],
+            [
+              "[haben] gesehen"
+            ]
+          ],
+          "example": {
+            "text": "[Habt] ihr meinen Schlüssel gesehen?",
+            "translation": {
+              "ru": "Вы не видели мой ключ?",
+              "en": "Have you seen my key?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "seh[e]"
+            ],
+            [
+              "s[iehst]"
+            ],
+            [
+              "s[ieht]"
+            ],
+            [
+              "seh[en]"
+            ],
+            [
+              "seh[t]"
+            ],
+            [
+              "seh[en]"
+            ]
+          ],
+          "example": {
+            "text": "S[iehst] du den Hund dort?",
+            "translation": {
+              "ru": "Видишь там собаку?",
+              "en": "Do you see the dog over there?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[werde] sehen"
+            ],
+            [
+              "[wirst] sehen"
+            ],
+            [
+              "[wird] sehen"
+            ],
+            [
+              "[werden] sehen"
+            ],
+            [
+              "[werdet] sehen"
+            ],
+            [
+              "[werden] sehen"
+            ]
+          ],
+          "example": {
+            "text": "Wir [werden] uns bald sehen.",
+            "translation": {
+              "ru": "Мы скоро увидимся.",
+              "en": "We will see each other soon."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[würde] sehen"
+            ],
+            [
+              "[würdest] sehen"
+            ],
+            [
+              "[würde] sehen"
+            ],
+            [
+              "[würden] sehen"
+            ],
+            [
+              "[würdet] sehen"
+            ],
+            [
+              "[würden] sehen"
+            ]
+          ],
+          "example": {
+            "text": "Ich [würde] dich gern öfter sehen.",
+            "translation": {
+              "ru": "Я бы хотел видеть тебя чаще.",
+              "en": "I would like to see you more often."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "sein",
+      "meaning": {
+        "ru": "быть",
+        "en": "to be"
+      },
+      "note": {
+        "ru": "Самый нужный и самый неправильный. О прошлом даже в разговоре говорят war, а вместо würde sein чаще wäre.",
+        "en": "The most useful and the least regular one. Even in conversation the past is war, and wäre is more common than würde sein."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[war] gewesen"
+            ],
+            [
+              "[warst] gewesen"
+            ],
+            [
+              "[war] gewesen"
+            ],
+            [
+              "[waren] gewesen"
+            ],
+            [
+              "[wart] gewesen"
+            ],
+            [
+              "[waren] gewesen"
+            ]
+          ],
+          "example": {
+            "text": "Er [war] noch nie in Berlin gewesen.",
+            "translation": {
+              "ru": "До этого он ещё никогда не был в Берлине.",
+              "en": "He had never been to Berlin before."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[war]"
+            ],
+            [
+              "[warst]"
+            ],
+            [
+              "[war]"
+            ],
+            [
+              "[waren]"
+            ],
+            [
+              "[wart]"
+            ],
+            [
+              "[waren]"
+            ]
+          ],
+          "example": {
+            "text": "Gestern [war] ich krank.",
+            "translation": {
+              "ru": "Вчера я болел.",
+              "en": "I was ill yesterday."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[bin] gewesen"
+            ],
+            [
+              "[bist] gewesen"
+            ],
+            [
+              "[ist] gewesen"
+            ],
+            [
+              "[sind] gewesen"
+            ],
+            [
+              "[seid] gewesen"
+            ],
+            [
+              "[sind] gewesen"
+            ]
+          ],
+          "example": {
+            "text": "[Bist] du schon einmal in Wien gewesen?",
+            "translation": {
+              "ru": "Ты уже бывал в Вене?",
+              "en": "Have you ever been to Vienna?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[bin]"
+            ],
+            [
+              "[bist]"
+            ],
+            [
+              "[ist]"
+            ],
+            [
+              "[sind]"
+            ],
+            [
+              "[seid]"
+            ],
+            [
+              "[sind]"
+            ]
+          ],
+          "example": {
+            "text": "Ich [bin] zu Hause.",
+            "translation": {
+              "ru": "Я дома.",
+              "en": "I am at home."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[werde] sein"
+            ],
+            [
+              "[wirst] sein"
+            ],
+            [
+              "[wird] sein"
+            ],
+            [
+              "[werden] sein"
+            ],
+            [
+              "[werdet] sein"
+            ],
+            [
+              "[werden] sein"
+            ]
+          ],
+          "example": {
+            "text": "Um acht [werde] ich zu Hause sein.",
+            "translation": {
+              "ru": "В восемь я буду дома.",
+              "en": "I will be at home at eight."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[wäre]"
+            ],
+            [
+              "[wärst]"
+            ],
+            [
+              "[wäre]"
+            ],
+            [
+              "[wären]"
+            ],
+            [
+              "[wärt]"
+            ],
+            [
+              "[wären]"
+            ]
+          ],
+          "example": {
+            "text": "Das [wäre] schön!",
+            "translation": {
+              "ru": "Это было бы здорово!",
+              "en": "That would be nice!"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "checks": [],
+  "human_reviewed": false
+}

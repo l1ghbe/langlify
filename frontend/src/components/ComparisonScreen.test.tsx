@@ -43,6 +43,7 @@ test("another case changes the ending, and another word keeps the case", async (
     about: "",
     has_comparison: true,
     has_sheet: false,
+    has_tenses: false,
     topics: [topic("pl.case.nominative", "mianownik"), topic("pl.case.genitive", "dopełniacz")],
   };
   render(
@@ -92,6 +93,7 @@ test("the cheat sheet shows all endings, and hides them for a test", async () =>
     about: "",
     has_comparison: true,
     has_sheet: true,
+    has_tenses: false,
     topics: [topic("pl.case.genitive", "dopełniacz")],
   };
   render(

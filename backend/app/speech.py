@@ -56,6 +56,10 @@ def spoken_lines(content: Content) -> Iterator[Line]:
         for group in page.groups:
             for letter in group.letters:
                 yield Line(page.skill.split(".")[0], without_marks(letter.example.text))
+    for tenses in content.tenses:
+        for verb in tenses.verbs:
+            for tense in verb.tenses:
+                yield Line(tenses.section.split(".")[0], without_marks(tense.example.text))
     for story in content.stories:
         for step in story.steps:
             speaker = None if isinstance(step, StoryAnswer) else step.speaker
