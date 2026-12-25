@@ -1,0 +1,174 @@
+{
+  "skill": "es.verb.before",
+  "name": "había salido",
+  "title": {
+    "ru": "Что случилось ещё раньше",
+    "en": "What had happened before"
+  },
+  "idea": {
+    "text": {
+      "ru": "Прошлое до прошлого. Я пришёл, а поезд уже ушёл: уйти он успел раньше. Как английское had left.",
+      "en": "The past before the past, exactly like English “had left”: había salido."
+    },
+    "example": {
+      "text": "Cuando llegué, el tren ya [había] sal[ido].",
+      "translation": {
+        "ru": "Когда я пришёл, поезд уже ушёл.",
+        "en": "When I arrived, the train had already left."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Уже случилось к тому времени: ya había, todavía no había.",
+        "en": "Already done by then: ya había, todavía no había."
+      },
+      "example": {
+        "text": "Todavía no [habían] abi[erto].",
+        "translation": {
+          "ru": "Они ещё не открылись.",
+          "en": "They had not opened yet."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Почему так вышло: причина была раньше.",
+        "en": "Why it happened: the reason came first."
+      },
+      "example": {
+        "text": "Estaba cansada porque no [había] dorm[ido].",
+        "translation": {
+          "ru": "Я была уставшая, потому что не спала.",
+          "en": "I was tired because I had not slept."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Впервые в жизни: nunca había…",
+        "en": "The first time ever: nunca había…"
+      },
+      "example": {
+        "text": "Nunca [había] v[isto] el mar.",
+        "translation": {
+          "ru": "Я никогда раньше не видел моря.",
+          "en": "I had never seen the sea before."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Первое слово",
+        "en": "The first word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я, он, она",
+            "en": "I, he, she"
+          },
+          "base": "yo, él, ella",
+          "form": "[había] comido"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "base": "tú",
+          "form": "[habías] comido"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "nosotros",
+          "form": "[habíamos] comido"
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, friends"
+          },
+          "base": "vosotros",
+          "form": "[habíais] comido"
+        },
+        {
+          "who": {
+            "ru": "они, вы",
+            "en": "they, polite you"
+          },
+          "base": "ellos, ustedes",
+          "form": "[habían] comido"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Что раньше",
+        "en": "Which came first"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "ушёл раньше, чем я пришёл",
+            "en": "left before I arrived"
+          },
+          "base": "llegué",
+          "form": "ya [se había ido]"
+        },
+        {
+          "who": {
+            "ru": "ушёл в ту минуту, когда я пришёл",
+            "en": "left when I arrived"
+          },
+          "base": "llegué",
+          "form": "[se fue]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Второе слово то же, что после he: hecho, visto, vuelto.",
+        "en": "The second word is the same as after he: hecho, visto, vuelto."
+      },
+      "example": {
+        "text": "Ya lo [había] [hecho].",
+        "translation": {
+          "ru": "Я это уже сделал.",
+          "en": "I had already done it."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если события идут по порядку, хватит обычного прошлого.",
+        "en": "If the events go in order, the simple past is enough."
+      },
+      "example": {
+        "text": "Cen[é] y me acost[é].",
+        "translation": {
+          "ru": "Я поужинал и лёг.",
+          "en": "I had dinner and went to bed."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/pluperfect/formation",
+    "https://elon.io/grammar/spanish-spain/verbs/pluperfect/usage"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,169 @@
+{
+  "skill": "es.sentence.questions",
+  "name": "¿Qué? ¿Dónde? No.",
+  "title": {
+    "ru": "Спросить и сказать «нет»",
+    "en": "Ask and say no"
+  },
+  "idea": {
+    "text": {
+      "ru": "Вопрос начинается с перевёрнутого знака: ¿Vives aquí? Порядок слов менять не нужно, как и в русском. Поднимай голос в конце.",
+      "en": "A question starts with an upside-down mark: ¿Vives aquí? There is no “do” and no new word order. Just raise your voice."
+    },
+    "example": {
+      "text": "[¿]Vives aquí[?]",
+      "translation": {
+        "ru": "Ты здесь живёшь?",
+        "en": "Do you live here?"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "«Нет» и «не» это одно слово no, и оно стоит перед глаголом.",
+        "en": "“No” and “not” are one word, no, and it stands before the verb."
+      },
+      "example": {
+        "text": "[No] trabajo hoy.",
+        "translation": {
+          "ru": "Я сегодня не работаю.",
+          "en": "I am not working today."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вопросительные слова пишут со знаком: qué, dónde, cuándo, quién, cómo.",
+        "en": "Question words carry a mark: qué, dónde, cuándo, quién, cómo."
+      },
+      "example": {
+        "text": "¿[Dónde] vives?",
+        "translation": {
+          "ru": "Где ты живёшь?",
+          "en": "Where do you live?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Двойное «нет» нормально, как в русском: no quiero nada.",
+        "en": "Two “no” words together are normal: no quiero nada."
+      },
+      "example": {
+        "text": "[No] quiero [nada].",
+        "translation": {
+          "ru": "Я ничего не хочу.",
+          "en": "I do not want anything."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Вопросительные слова",
+        "en": "Question words"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "что",
+            "en": "what"
+          },
+          "base": null,
+          "form": "¿[Qué] haces?"
+        },
+        {
+          "who": {
+            "ru": "где",
+            "en": "where"
+          },
+          "base": null,
+          "form": "¿[Dónde] está el metro?",
+          "note": {
+            "ru": "Куда: ¿adónde?",
+            "en": "Where to: ¿adónde?"
+          }
+        },
+        {
+          "who": {
+            "ru": "когда",
+            "en": "when"
+          },
+          "base": null,
+          "form": "¿[Cuándo] vienes?"
+        },
+        {
+          "who": {
+            "ru": "кто",
+            "en": "who"
+          },
+          "base": null,
+          "form": "¿[Quién] es?",
+          "note": {
+            "ru": "О нескольких: ¿quiénes?",
+            "en": "For several people: ¿quiénes?"
+          }
+        },
+        {
+          "who": {
+            "ru": "как",
+            "en": "how"
+          },
+          "base": null,
+          "form": "¿[Cómo] estás?"
+        },
+        {
+          "who": {
+            "ru": "почему",
+            "en": "why"
+          },
+          "base": null,
+          "form": "¿[Por qué] estudias español?"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "¿Por qué? отдельно это «почему», а porque вместе «потому что».",
+        "en": "¿Por qué? in two words is “why”, porque in one word is “because”."
+      },
+      "example": {
+        "text": "No como [porque] no tengo hambre.",
+        "translation": {
+          "ru": "Я не ем, потому что не хочу.",
+          "en": "I am not eating because I am not hungry."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сколько: cuánto меняется, ¿cuántos años?, ¿cuántas mesas?",
+        "en": "“How much, how many” changes: ¿cuántos años?, ¿cuántas mesas?"
+      },
+      "example": {
+        "text": "¿[Cuántos] hermanos tienes?",
+        "translation": {
+          "ru": "Сколько у тебя братьев и сестёр?",
+          "en": "How many brothers and sisters do you have?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/questions/complete-guide",
+    "https://elon.io/grammar/spanish-spain/negation/basic",
+    "https://elon.io/grammar/spanish-spain/negation/double-negation",
+    "https://elon.io/grammar/spanish-spain/questions/por-que",
+    "https://elon.io/grammar/spanish-spain/spelling/punctuation"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

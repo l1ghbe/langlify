@@ -1,0 +1,218 @@
+{
+  "story": "de.story.cat",
+  "level": "A0",
+  "position": 0,
+  "title": {
+    "ru": "Свободно?",
+    "en": "Is this seat free?"
+  },
+  "about": {
+    "ru": "Кафе, кофе и гость, который не хочет вставать.",
+    "en": "A café, a coffee and a guest who will not get up."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Das ist ein Café.",
+      "translation": {
+        "ru": "Это кафе.",
+        "en": "This is a café."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kellnerin",
+      "text": "Hallo!",
+      "translation": {
+        "ru": "Здравствуйте!",
+        "en": "Hello!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздоровайся: «добрый день»",
+        "en": "Say: “good day”"
+      },
+      "before": "Guten ",
+      "after": "!",
+      "options": [
+        "Nacht",
+        "Danke",
+        "Tag"
+      ],
+      "accepted": [
+        "Tag"
+      ],
+      "translation": {
+        "ru": "Добрый день!",
+        "en": "Good day!"
+      },
+      "why": {
+        "ru": "Tag это «день», как английское day. Gute Nacht говорят перед сном.",
+        "en": "Tag is “day”. Gute Nacht is for bedtime."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kellnerin",
+      "text": "Tee oder Kaffee?",
+      "translation": {
+        "ru": "Чай или кофе?",
+        "en": "Tea or coffee?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси кофе",
+        "en": "Ask for a coffee"
+      },
+      "before": "Kaffee, ",
+      "after": "!",
+      "options": [
+        "bitte",
+        "danke",
+        "hallo"
+      ],
+      "accepted": [
+        "bitte"
+      ],
+      "translation": {
+        "ru": "Кофе, пожалуйста!",
+        "en": "Coffee, please!"
+      },
+      "why": {
+        "ru": "Bitte это «пожалуйста», danke это «спасибо».",
+        "en": "Bitte is “please” and danke is “thank you”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Hier ist ein Stuhl. Aber da ist eine Katze!",
+      "translation": {
+        "ru": "Вот стул. Но на нём кошка!",
+        "en": "Here is a chair. But there is a cat!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Извинись",
+        "en": "Say sorry"
+      },
+      "before": "",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "Entschuldigung"
+      ],
+      "translation": {
+        "ru": "Извините!",
+        "en": "Excuse me!"
+      },
+      "why": {
+        "ru": "Entschuldigung длинное, но это три куска: Ent-schuldi-gung. Schuld значит «вина».",
+        "en": "Entschuldigung is long, but it has three pieces: Ent-schuldi-gung. Schuld means “guilt”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Katze",
+      "text": "Miau.",
+      "translation": {
+        "ru": "Мяу.",
+        "en": "Meow."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kellnerin",
+      "text": "Das ist Frau Müller.",
+      "translation": {
+        "ru": "Это госпожа Мюллер.",
+        "en": "This is Mrs Müller."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Познакомься с кошкой: «меня зовут Саша»",
+        "en": "Meet the cat: “my name is Sascha”"
+      },
+      "before": "Ich ",
+      "after": " Sascha.",
+      "options": [
+        "heißt",
+        "heiße",
+        "bitte"
+      ],
+      "accepted": [
+        "heiße"
+      ],
+      "translation": {
+        "ru": "Меня зовут Саша.",
+        "en": "My name is Sascha."
+      },
+      "why": {
+        "ru": "Ich heiße значит «меня зовут». ß читается как «с».",
+        "en": "Ich heiße means “my name is”. ß sounds like ss."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Katze",
+      "text": "Miau!",
+      "translation": {
+        "ru": "Мяу!",
+        "en": "Meow!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kellnerin",
+      "text": "Frau Müller sagt: Ja, bitte!",
+      "translation": {
+        "ru": "Госпожа Мюллер говорит: да, пожалуйста!",
+        "en": "Mrs Müller says: yes, please!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поблагодари",
+        "en": "Say thank you"
+      },
+      "before": "Vielen ",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "Dank"
+      ],
+      "translation": {
+        "ru": "Большое спасибо!",
+        "en": "Thank you very much!"
+      },
+      "why": {
+        "ru": "Danke короткое, а Vielen Dank это «большое спасибо».",
+        "en": "Danke is short, and Vielen Dank is “many thanks”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Der Kaffee ist gut. Die Katze ist warm.",
+      "translation": {
+        "ru": "Кофе хороший. Кошка тёплая.",
+        "en": "The coffee is good. The cat is warm."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

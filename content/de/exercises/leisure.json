@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.leisure",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-lei-001",
+      "kind": "word",
+      "before": "Ich ",
+      "after": " gern Tennis.",
+      "options": [
+        "mache",
+        "gehe",
+        "spiele"
+      ],
+      "accepted": [
+        "spiele"
+      ],
+      "translation": {
+        "ru": "Я люблю играть в теннис.",
+        "en": "I like playing tennis."
+      },
+      "reason": {
+        "ru": "Tennis spielen, Fußball spielen.",
+        "en": "Tennis spielen, Fußball spielen."
+      },
+      "mistakes": {
+        "mache": {
+          "ru": "В теннис играют: spielen.",
+          "en": "You play tennis: spielen."
+        },
+        "gehe": {
+          "ru": "Gehen это идти.",
+          "en": "Gehen is to go."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-002",
+      "kind": "word",
+      "before": "Ich tanze ",
+      "after": ".",
+      "options": [
+        "Hobby",
+        "gern",
+        "Freizeit"
+      ],
+      "accepted": [
+        "gern"
+      ],
+      "translation": {
+        "ru": "Я люблю танцевать.",
+        "en": "I like dancing."
+      },
+      "reason": {
+        "ru": "Глагол + gern: люблю это делать.",
+        "en": "A verb + gern: I like doing it."
+      },
+      "mistakes": {
+        "Hobby": {
+          "ru": "Hobby это существительное: mein Hobby.",
+          "en": "Hobby is a noun: mein Hobby."
+        },
+        "Freizeit": {
+          "ru": "Freizeit это «свободное время».",
+          "en": "Freizeit is “free time”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-003",
+      "kind": "word",
+      "before": "Wir gehen ins ",
+      "after": " und sehen einen Film.",
+      "options": [
+        "Kino",
+        "Fahrrad",
+        "Verein"
+      ],
+      "accepted": [
+        "Kino"
+      ],
+      "translation": {
+        "ru": "Мы идём в кино и смотрим фильм.",
+        "en": "We are going to the cinema to see a film."
+      },
+      "reason": {
+        "ru": "Das Kino, ins Kino.",
+        "en": "Das Kino, ins Kino."
+      },
+      "mistakes": {
+        "Fahrrad": {
+          "ru": "На велосипеде фильм не смотрят.",
+          "en": "You do not see a film on a bicycle."
+        },
+        "Verein": {
+          "ru": "В клуб идут, чтобы заниматься спортом.",
+          "en": "You go to a club to do sport."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-004",
+      "kind": "word",
+      "before": "Im Meer kann man gut ",
+      "after": ".",
+      "options": [
+        "wandern",
+        "lesen",
+        "schwimmen"
+      ],
+      "accepted": [
+        "schwimmen"
+      ],
+      "translation": {
+        "ru": "В море хорошо плавать.",
+        "en": "The sea is good for swimming."
+      },
+      "reason": {
+        "ru": "Schwimmen почти как swim.",
+        "en": "Schwimmen is nearly the same as swim."
+      },
+      "mistakes": {
+        "wandern": {
+          "ru": "Wandern ходят по земле.",
+          "en": "Wandern is done on land."
+        },
+        "lesen": {
+          "ru": "В воде не читают.",
+          "en": "You do not read in the water."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-005",
+      "kind": "word",
+      "before": "Er fährt mit dem ",
+      "after": " zur Arbeit.",
+      "options": [
+        "Fußball",
+        "Fahrrad",
+        "Kino"
+      ],
+      "accepted": [
+        "Fahrrad"
+      ],
+      "translation": {
+        "ru": "Он ездит на работу на велосипеде.",
+        "en": "He goes to work by bicycle."
+      },
+      "reason": {
+        "ru": "Das Fahrrad, mit dem Fahrrad.",
+        "en": "Das Fahrrad, mit dem Fahrrad."
+      },
+      "mistakes": {
+        "Fußball": {
+          "ru": "На мяче не ездят.",
+          "en": "You cannot ride a football."
+        },
+        "Kino": {
+          "ru": "Kino это кинотеатр.",
+          "en": "Kino is a cinema."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-006",
+      "kind": "word",
+      "before": "Sie ",
+      "after": " gern Bücher.",
+      "options": [
+        "liest",
+        "lest",
+        "lese"
+      ],
+      "accepted": [
+        "liest"
+      ],
+      "translation": {
+        "ru": "Она любит читать книги.",
+        "en": "She likes reading books."
+      },
+      "reason": {
+        "ru": "Lesen: ich lese, sie liest.",
+        "en": "Lesen: ich lese, sie liest."
+      },
+      "mistakes": {
+        "lest": {
+          "ru": "Lest говорят ihr.",
+          "en": "Lest goes with ihr."
+        },
+        "lese": {
+          "ru": "Lese говорит ich.",
+          "en": "Lese goes with ich."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-007",
+      "kind": "word",
+      "before": "Am Abend sehe ich oft ",
+      "after": ".",
+      "options": [
+        "weit",
+        "Fernseher",
+        "fern"
+      ],
+      "accepted": [
+        "fern"
+      ],
+      "translation": {
+        "ru": "Вечером я часто смотрю телевизор.",
+        "en": "I often watch television in the evening."
+      },
+      "reason": {
+        "ru": "Fernsehen разрывается: ich sehe ... fern.",
+        "en": "Fernsehen splits: ich sehe ... fern."
+      },
+      "mistakes": {
+        "weit": {
+          "ru": "Weit это тоже «далеко», но глагол fernsehen.",
+          "en": "Weit is also “far”, but the verb is fernsehen."
+        },
+        "Fernseher": {
+          "ru": "Der Fernseher это сам телевизор.",
+          "en": "Der Fernseher is the television set."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-008",
+      "kind": "word",
+      "before": "In der ",
+      "after": " muss ich nicht arbeiten.",
+      "options": [
+        "Arbeit",
+        "Freizeit",
+        "Schule"
+      ],
+      "accepted": [
+        "Freizeit"
+      ],
+      "translation": {
+        "ru": "В свободное время мне не нужно работать.",
+        "en": "In my free time I do not have to work."
+      },
+      "reason": {
+        "ru": "Frei свободный, Zeit время.",
+        "en": "Frei is free, Zeit is time."
+      },
+      "mistakes": {
+        "Arbeit": {
+          "ru": "На работе как раз работают.",
+          "en": "At work you do have to work."
+        },
+        "Schule": {
+          "ru": "В школе учатся.",
+          "en": "At school you have to study."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-009",
+      "kind": "word",
+      "before": "Am Wochenende ",
+      "after": " wir mit Rucksack in den Bergen.",
+      "options": [
+        "wandern",
+        "schwimmen",
+        "fernsehen"
+      ],
+      "accepted": [
+        "wandern"
+      ],
+      "translation": {
+        "ru": "В выходные мы ходим в горы с рюкзаком.",
+        "en": "At the weekend we go hiking in the mountains with a rucksack."
+      },
+      "reason": {
+        "ru": "Wandern это ходить в поход.",
+        "en": "Wandern is to go hiking."
+      },
+      "mistakes": {
+        "schwimmen": {
+          "ru": "С рюкзаком не плавают.",
+          "en": "You do not swim with a rucksack."
+        },
+        "fernsehen": {
+          "ru": "Fernsehen разорвалось бы: sehen ... fern.",
+          "en": "Fernsehen would split: sehen ... fern."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-010",
+      "kind": "word",
+      "before": "Mein Sohn spielt Fußball im ",
+      "after": ".",
+      "options": [
+        "Hobby",
+        "Buch",
+        "Verein"
+      ],
+      "accepted": [
+        "Verein"
+      ],
+      "translation": {
+        "ru": "Мой сын играет в футбол в клубе.",
+        "en": "My son plays football in a club."
+      },
+      "reason": {
+        "ru": "Der Verein это клуб. В Германии их очень много.",
+        "en": "Der Verein is a club. There are very many in Germany."
+      },
+      "mistakes": {
+        "Hobby": {
+          "ru": "Футбол и есть хобби, а играют в клубе.",
+          "en": "Football is the hobby, and the club is where you play."
+        },
+        "Buch": {
+          "ru": "Buch это книга.",
+          "en": "Buch is a book."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Am Samstag.",
+        "Ich bin müde.",
+        "Ich fahre gern Fahrrad."
+      ],
+      "accepted": [
+        "Ich fahre gern Fahrrad."
+      ],
+      "say": "Was machst du gern am Wochenende?",
+      "translation": {
+        "ru": "Что ты любишь делать в выходные?",
+        "en": "What do you like doing at the weekend?"
+      },
+      "reason": {
+        "ru": "«Я люблю кататься на велосипеде.» Was machst du спрашивает о занятии.",
+        "en": "“I like riding my bicycle.” Was machst du asks about an activity."
+      },
+      "mistakes": {
+        "Am Samstag.": {
+          "ru": "Это «В субботу.» Was machst du спрашивает о занятии.",
+          "en": "This says “On Saturday.” Was machst du asks about an activity."
+        },
+        "Ich bin müde.": {
+          "ru": "Это «У меня нет сил.» Was machst du спрашивает о занятии.",
+          "en": "This says “I am tired.” Was machst du asks about an activity."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ja, ich spiele Gitarre.",
+        "Ja, ich spiele Fußball.",
+        "Nein, ich lese nicht."
+      ],
+      "accepted": [
+        "Ja, ich spiele Gitarre."
+      ],
+      "say": "Spielst du ein Instrument?",
+      "translation": {
+        "ru": "Ты играешь на каком-нибудь инструменте?",
+        "en": "Do you play an instrument?"
+      },
+      "reason": {
+        "ru": "«Да, я играю на гитаре.» Инструмент называют без «на»: Gitarre spielen.",
+        "en": "“Yes, I play the guitar.” An instrument has no article: Gitarre spielen."
+      },
+      "mistakes": {
+        "Ja, ich spiele Fußball.": {
+          "ru": "Это «Да, я играю в футбол.» Инструмент называют без «на»: Gitarre spielen.",
+          "en": "This says “Yes, I play football.” An instrument has no article: Gitarre spielen."
+        },
+        "Nein, ich lese nicht.": {
+          "ru": "Это «Нет, я не читаю.» Инструмент называют без «на»: Gitarre spielen.",
+          "en": "This says “No, I do not read.” An instrument has no article: Gitarre spielen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-013",
+      "kind": "listen",
+      "accepted": [
+        "In meiner Freizeit lese ich."
+      ],
+      "extra": [
+        "den",
+        "fern"
+      ],
+      "translation": {
+        "ru": "В свободное время я читаю.",
+        "en": "I read in my free time."
+      },
+      "reason": {
+        "ru": "die Freizeit: свободное время.",
+        "en": "die Freizeit: free time."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-lei-014",
+      "kind": "listen",
+      "accepted": [
+        "Wir spielen am Sonntag Tennis."
+      ],
+      "extra": [
+        "fahre",
+        "den"
+      ],
+      "translation": {
+        "ru": "В воскресенье мы играем в теннис.",
+        "en": "We play tennis on Sunday."
+      },
+      "reason": {
+        "ru": "spielen: играть.",
+        "en": "spielen: play."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

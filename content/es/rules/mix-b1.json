@@ -1,0 +1,145 @@
+{
+  "skill": "es.sentence.mix.b1",
+  "name": "todo junto",
+  "title": {
+    "ru": "Всё вместе: факт, желание, мечта",
+    "en": "All together: fact, wish, dream"
+  },
+  "idea": {
+    "text": {
+      "ru": "Спроси себя: это факт, желание или мечта? Факт: viene. Желание, сомнение, «когда придёт»: venga. Мечта: vendría, viniera.",
+      "en": "Ask yourself: is it a fact, a wish or a dream? A fact: viene. A wish, a doubt, “when he comes”: venga. A dream: vendría, viniera."
+    },
+    "example": {
+      "text": "Sé que [viene], pero no quiero que [venga].",
+      "translation": {
+        "ru": "Я знаю, что он придёт, но не хочу этого.",
+        "en": "I know he is coming, but I do not want him to."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Факт: sé que, creo que, es verdad que.",
+        "en": "A fact: sé que, creo que, es verdad que."
+      },
+      "example": {
+        "text": "Creo que [tiene] razón.",
+        "translation": {
+          "ru": "Думаю, он прав.",
+          "en": "I think he is right."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Желание, сомнение, оценка: quiero que, no creo que, es mejor que.",
+        "en": "A wish, a doubt, an opinion: quiero que, no creo que, es mejor que."
+      },
+      "example": {
+        "text": "No creo que [tenga] razón.",
+        "translation": {
+          "ru": "Не думаю, что он прав.",
+          "en": "I do not think he is right."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Мечта: si + -ra, потом -ía.",
+        "en": "A dream: si plus -ra, then -ía."
+      },
+      "example": {
+        "text": "Si [tuviera] razón, lo dir[ía].",
+        "translation": {
+          "ru": "Если бы он был прав, я бы сказал.",
+          "en": "If he were right, I would say so."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что после чего",
+        "en": "What goes after what"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "знаю, что",
+            "en": "I know that"
+          },
+          "base": "sé que",
+          "form": "[viene]"
+        },
+        {
+          "who": {
+            "ru": "хочу, чтобы",
+            "en": "I want"
+          },
+          "base": "quiero que",
+          "form": "[venga]"
+        },
+        {
+          "who": {
+            "ru": "когда, о будущем",
+            "en": "when, about the future"
+          },
+          "base": "cuando",
+          "form": "[venga]"
+        },
+        {
+          "who": {
+            "ru": "если, возможно",
+            "en": "if, possible"
+          },
+          "base": "si",
+          "form": "[viene]"
+        },
+        {
+          "who": {
+            "ru": "если бы",
+            "en": "if, a dream"
+          },
+          "base": "si",
+          "form": "[viniera]"
+        },
+        {
+          "who": {
+            "ru": "он сказал, что",
+            "en": "he said that"
+          },
+          "base": "dijo que",
+          "form": "[venía], [vendría]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Si и cuando ведут себя по-разному: si llega, но cuando llegue.",
+        "en": "Si and cuando behave differently: si llega, but cuando llegue."
+      },
+      "example": {
+        "text": "Si [llega], avísame. Cuando [llegue], avísame.",
+        "translation": {
+          "ru": "Если придёт, скажи. Когда придёт, скажи.",
+          "en": "If he comes, tell me. When he comes, tell me."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/choosing/subjunctive-vs-indicative",
+    "https://elon.io/grammar/spanish-spain/sentences/conditionals/complete-guide"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

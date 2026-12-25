@@ -1,0 +1,157 @@
+{
+  "skill": "es.sentence.said",
+  "name": "dijo que",
+  "title": {
+    "ru": "Он сказал, что…",
+    "en": "He said that…"
+  },
+  "idea": {
+    "text": {
+      "ru": "Рассказываем чужие слова. После dijo время сдвигается на шаг назад: «estoy enfermo», dijo que estaba enfermo. В русском сдвига нет, а в английском есть.",
+      "en": "Passing on somebody's words. After dijo the tense moves one step back, just like English: “I am ill”, he said he was ill."
+    },
+    "example": {
+      "text": "Dijo que [estaba] enfermo.",
+      "translation": {
+        "ru": "Он сказал, что болен.",
+        "en": "He said he was ill."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Только что или прямо сейчас: dice que, время не меняется.",
+        "en": "Right now: dice que, and nothing moves."
+      },
+      "example": {
+        "text": "Dice que [está] cansado.",
+        "translation": {
+          "ru": "Он говорит, что устал.",
+          "en": "He says he is tired."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вопрос да или нет: me preguntó si.",
+        "en": "A yes-or-no question: me preguntó si."
+      },
+      "example": {
+        "text": "Me preguntó [si] tenía hijos.",
+        "translation": {
+          "ru": "Он спросил, есть ли у меня дети.",
+          "en": "He asked me if I had children."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Просьба: me pidió que + форма на -ra.",
+        "en": "A request: me pidió que plus the -ra form."
+      },
+      "example": {
+        "text": "Me pidió que [esperara].",
+        "translation": {
+          "ru": "Он попросил меня подождать.",
+          "en": "He asked me to wait."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Шаг назад после dijo",
+        "en": "One step back after dijo"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "делаю",
+            "en": "I do"
+          },
+          "base": "trabajo",
+          "form": "dijo que [trabajaba]"
+        },
+        {
+          "who": {
+            "ru": "сделал",
+            "en": "I did"
+          },
+          "base": "he comido, comí",
+          "form": "dijo que [había comido]"
+        },
+        {
+          "who": {
+            "ru": "сделаю",
+            "en": "I will do"
+          },
+          "base": "vendré",
+          "form": "dijo que [vendría]"
+        },
+        {
+          "who": {
+            "ru": "сделай",
+            "en": "do it"
+          },
+          "base": "espera",
+          "form": "me pidió que [esperara]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Que выбросить нельзя, хотя в английском that пропускают.",
+        "en": "You cannot drop que, even though English drops “that”."
+      },
+      "example": {
+        "text": "Dijo [que] venía.",
+        "translation": {
+          "ru": "Он сказал, что придёт.",
+          "en": "He said he was coming."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Меняются и люди: «mi casa» становится su casa.",
+        "en": "The people change too: “mi casa” becomes su casa."
+      },
+      "example": {
+        "text": "Ana dijo que [su] casa era pequeña.",
+        "translation": {
+          "ru": "Ана сказала, что её дом маленький.",
+          "en": "Ana said her house was small."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если это правда и сегодня, испанцы говорят и dijo que está. Шаг назад верен всегда, его и учим.",
+        "en": "If it is still true today, you will also hear dijo que está. One step back is always right, so learn that."
+      },
+      "example": {
+        "text": "Dijo que [vivía] en Cádiz.",
+        "translation": {
+          "ru": "Он сказал, что живёт в Кадисе.",
+          "en": "He said he lived in Cádiz."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/sentences/reported-speech/overview",
+    "https://elon.io/grammar/spanish-spain/sentences/reported-speech/tense-shifts",
+    "https://elon.io/grammar/spanish-spain/sentences/reported-speech/reporting-questions",
+    "https://elon.io/grammar/spanish-spain/sentences/reported-speech/reporting-commands"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

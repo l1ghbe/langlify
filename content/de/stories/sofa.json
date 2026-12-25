@@ -1,0 +1,220 @@
+{
+  "story": "de.story.sofa",
+  "level": "A2",
+  "position": 8,
+  "title": {
+    "ru": "Диван на лестнице",
+    "en": "The sofa on the stairs"
+  },
+  "about": {
+    "ru": "Диван не проходит в дверь. Что ж, пусть живёт на лестнице.",
+    "en": "The sofa does not fit through the door. Well, then it will live on the stairs."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Du ziehst um. Dein Freund Murat hilft dir mit dem Sofa.",
+      "translation": {
+        "ru": "Ты переезжаешь. Твой друг Мурат помогает тебе с диваном.",
+        "en": "You are moving. Your friend Murat is helping you with the sofa."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Vor der Wohnungstür im dritten Stock geht es nicht weiter.",
+      "translation": {
+        "ru": "У двери на третьем этаже дальше не идёт.",
+        "en": "At the door on the third floor it will not go any further."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Murat",
+      "text": "Das Sofa ist zu breit. Oder die Tür ist zu klein.",
+      "translation": {
+        "ru": "Диван слишком широкий. Или дверь слишком маленькая.",
+        "en": "The sofa is too wide. Or the door is too small."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, меряли ли вы дверь. Слово: messen",
+        "en": "Ask if you two measured the door. Word: messen"
+      },
+      "before": "Haben wir die Tür ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "gemessen"
+      ],
+      "translation": {
+        "ru": "Мы дверь меряли?",
+        "en": "Did we measure the door?"
+      },
+      "why": {
+        "ru": "Messen особый глагол: gemessen, как essen и gegessen.",
+        "en": "Messen is irregular: gemessen, like essen and gegessen."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Murat",
+      "text": "Wir? Du wolltest das machen.",
+      "translation": {
+        "ru": "Мы? Это же было твоё дело.",
+        "en": "We? You wanted to do that."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Eine Nachbarin kommt die Treppe hoch. Sie hat zwei schwere Taschen.",
+      "translation": {
+        "ru": "По лестнице поднимается соседка. У неё две тяжёлые сумки.",
+        "en": "A neighbour comes up the stairs. She has two heavy bags."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau Sommer",
+      "text": "Oh, ein Sofa im Treppenhaus! Darf ich?",
+      "translation": {
+        "ru": "О, диван на лестнице! Можно?",
+        "en": "Oh, a sofa on the stairs! May I?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Предложи: «садитесь, пожалуйста»",
+        "en": "Say: “please sit down”"
+      },
+      "before": "Natürlich! Setzen Sie ",
+      "after": " bitte!",
+      "options": [
+        "sich",
+        "Sie",
+        "Ihnen"
+      ],
+      "accepted": [
+        "sich"
+      ],
+      "translation": {
+        "ru": "Конечно! Садитесь, пожалуйста!",
+        "en": "Of course! Please sit down!"
+      },
+      "why": {
+        "ru": "Sich setzen это «садиться», и sich здесь работает как русское -ся.",
+        "en": "Sich setzen is “to seat oneself”, so you need sich."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau Sommer",
+      "text": "Ach, ist das schön. Ich wohne seit zwanzig Jahren hier und habe noch nie auf der Treppe gesessen.",
+      "translation": {
+        "ru": "Ах, как хорошо. Я живу здесь двадцать лет и ещё ни разу не сидела на лестнице.",
+        "en": "Ah, this is nice. I have lived here for twenty years and have never sat on the stairs."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Sie holt Kuchen. Der Nachbar aus dem zweiten Stock bringt Kaffee mit.",
+      "translation": {
+        "ru": "Она приносит пирог. Сосед со второго этажа приходит с кофе.",
+        "en": "She gets some cake. The neighbour from the second floor brings coffee."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Yilmaz",
+      "text": "Wohin stellen wir die Tassen?",
+      "translation": {
+        "ru": "Куда поставим чашки?",
+        "en": "Where do we put the cups?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: на коробку",
+        "en": "Say: on the box"
+      },
+      "before": "Auf ",
+      "after": " Karton, bitte!",
+      "options": [
+        "dem",
+        "den",
+        "die"
+      ],
+      "accepted": [
+        "den"
+      ],
+      "translation": {
+        "ru": "На коробку, пожалуйста!",
+        "en": "On the box, please!"
+      },
+      "why": {
+        "ru": "Поставить куда? Akkusativ: auf den Karton.",
+        "en": "Put where to? The accusative: auf den Karton."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Am Abend sitzen sieben Leute auf dem Sofa und auf der Treppe.",
+      "translation": {
+        "ru": "Вечером на диване и на лестнице сидят семь человек.",
+        "en": "In the evening seven people are sitting on the sofa and on the stairs."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что дом тебе очень нравится",
+        "en": "Say that you like the building a lot"
+      },
+      "before": "Das Haus ",
+      "after": " mir sehr gut.",
+      "options": [],
+      "accepted": [
+        "gefällt"
+      ],
+      "translation": {
+        "ru": "Дом мне очень нравится.",
+        "en": "I like the building a lot."
+      },
+      "why": {
+        "ru": "Das Haus нравится: gefällt, и a меняется на ä.",
+        "en": "The house is the subject: gefällt, and a becomes ä."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau Sommer",
+      "text": "Und du gefällst dem Haus!",
+      "translation": {
+        "ru": "А ты нравишься дому!",
+        "en": "And the building likes you!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Das Sofa ist nie in die Wohnung gekommen. Aber jeden Freitag gibt es im dritten Stock Kuchen.",
+      "translation": {
+        "ru": "Диван так и не попал в квартиру. Зато каждую пятницу на третьем этаже пирог.",
+        "en": "The sofa never made it into the flat. But every Friday there is cake on the third floor."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

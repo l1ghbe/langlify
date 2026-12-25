@@ -1,0 +1,136 @@
+{
+  "skill": "pl.sentence.mix.b1",
+  "name": "powtórka",
+  "title": {
+    "ru": "Всё вместе: длинные фразы без паники",
+    "en": "All together: long sentences without panic"
+  },
+  "idea": {
+    "text": {
+      "ru": "Длинная фраза это две или три коротких. Найди союз, раздели её и решай каждую часть отдельно, как раньше.",
+      "en": "A long sentence is two or three short ones. Find the linking word, split the sentence and solve each part as before."
+    },
+    "example": {
+      "text": "To jest film, [o którym] ci [mówiłam].",
+      "translation": {
+        "ru": "Это фильм, о котором я тебе говорила.",
+        "en": "This is the film I told you about."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Który берёт род от слова перед запятой, а падеж от своей части фразы.",
+        "en": "Który takes its gender from the word before the comma and its case from its own clause."
+      },
+      "example": {
+        "text": "Znam ludzi, [którzy] tu mieszkają.",
+        "translation": {
+          "ru": "Я знаю людей, которые тут живут.",
+          "en": "I know the people who live here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Нереальное условие: gdyby и -by в обеих частях.",
+        "en": "An unreal condition: gdyby and -by in both parts."
+      },
+      "example": {
+        "text": "[Gdybym] miał czas, [pojechałbym].",
+        "translation": {
+          "ru": "Если бы у меня было время, я бы поехал.",
+          "en": "If I had time, I would go."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Делает не герой, а кто-то другой: został + -ny.",
+        "en": "Somebody else does it: został + -ny."
+      },
+      "example": {
+        "text": "Dom [został zbudowany] w zeszłym roku.",
+        "translation": {
+          "ru": "Дом был построен в прошлом году.",
+          "en": "The house was built last year."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Подсказка в союзе",
+        "en": "The clue in the linking word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "который",
+            "en": "who, which"
+          },
+          "base": "który",
+          "form": "człowiek, z [którym] pracuję"
+        },
+        {
+          "who": {
+            "ru": "если бы",
+            "en": "if (unreal)"
+          },
+          "base": "gdyby",
+          "form": "gdyby[m] miał czas, poszedł[bym]"
+        },
+        {
+          "who": {
+            "ru": "чтобы кто-то другой",
+            "en": "so that somebody else"
+          },
+          "base": "żeby",
+          "form": "chcę, żeby[ś] przyszł[a]"
+        },
+        {
+          "who": {
+            "ru": "хотя",
+            "en": "although"
+          },
+          "base": "chociaż",
+          "form": "chociaż padało, wyszliśmy"
+        },
+        {
+          "who": {
+            "ru": "был сделан",
+            "en": "was made"
+          },
+          "base": "został",
+          "form": "dom [został] zbudowany"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "После żeby настоящего времени нет, только форма на -ł, даже если речь о завтра.",
+        "en": "After żeby there is no present tense, only the form in -ł, even about tomorrow."
+      },
+      "example": {
+        "text": "Chcę, żebyś [przyszła] jutro.",
+        "translation": {
+          "ru": "Я хочу, чтобы ты пришла завтра.",
+          "en": "I want you to come tomorrow."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

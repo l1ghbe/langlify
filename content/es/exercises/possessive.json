@@ -1,0 +1,484 @@
+{
+  "skill": "es.article.possessive",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/determiners/short-form-possessives",
+    "https://elon.io/grammar/spanish-spain/determiners/disambiguating-su",
+    "https://elon.io/grammar/spanish-spain/determiners/possessives-vs-articles"
+  ],
+  "exercises": [
+    {
+      "id": "es-psv-001",
+      "kind": "word",
+      "before": "",
+      "after": " madre es profesora. Y yo también.",
+      "options": [
+        "Mis",
+        "Mía",
+        "Mi"
+      ],
+      "accepted": [
+        "Mi"
+      ],
+      "translation": {
+        "ru": "Моя мама учительница. И я тоже.",
+        "en": "My mother is a teacher. So am I."
+      },
+      "reason": {
+        "ru": "Mi подходит и для madre, и для padre.",
+        "en": "Mi works for both madre and padre."
+      },
+      "mistakes": {
+        "Mis": {
+          "ru": "Мама одна.",
+          "en": "There is one mother."
+        },
+        "Mía": {
+          "ru": "Перед словом говорят mi.",
+          "en": "Before a noun you say mi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-002",
+      "kind": "word",
+      "before": "¿Dónde viven ",
+      "after": " padres, Juan?",
+      "options": [
+        "tu",
+        "tus",
+        "tú"
+      ],
+      "accepted": [
+        "tus"
+      ],
+      "translation": {
+        "ru": "Где живут твои родители, Хуан?",
+        "en": "Where do your parents live, Juan?"
+      },
+      "reason": {
+        "ru": "Tu padre, tus padres.",
+        "en": "Tu padre, tus padres."
+      },
+      "mistakes": {
+        "tu": {
+          "ru": "Родителей двое, нужно -s.",
+          "en": "There are two parents, so you need -s."
+        },
+        "tú": {
+          "ru": "Tú со знаком это «ты».",
+          "en": "Tú with the mark is “you”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-003",
+      "kind": "word",
+      "before": "Laura vive con ",
+      "after": " hermanas.",
+      "options": [
+        "sus",
+        "su",
+        "suya"
+      ],
+      "accepted": [
+        "sus"
+      ],
+      "translation": {
+        "ru": "Лаура живёт со своими сёстрами.",
+        "en": "Laura lives with her sisters."
+      },
+      "reason": {
+        "ru": "-s из-за сестёр: их несколько.",
+        "en": "The -s is there because of the sisters: there are several."
+      },
+      "mistakes": {
+        "su": {
+          "ru": "Сестёр много, нужно -s.",
+          "en": "There are several sisters, so you need -s."
+        },
+        "suya": {
+          "ru": "Перед словом говорят su или sus.",
+          "en": "Before a noun you say su or sus."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-004",
+      "kind": "word",
+      "before": "Vivimos aquí. Es ",
+      "after": " casa.",
+      "options": [
+        "nuestro",
+        "nuestras",
+        "nuestra"
+      ],
+      "accepted": [
+        "nuestra"
+      ],
+      "translation": {
+        "ru": "Мы живём здесь. Это наш дом.",
+        "en": "We live here. It is our house."
+      },
+      "reason": {
+        "ru": "Nuestra casa: «наш» смотрит на род.",
+        "en": "Nuestra casa: “our” follows the gender."
+      },
+      "mistakes": {
+        "nuestro": {
+          "ru": "Casa женского рода.",
+          "en": "Casa is feminine."
+        },
+        "nuestras": {
+          "ru": "Дом один.",
+          "en": "There is one house."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-005",
+      "kind": "word",
+      "before": "Señor López, ¿es ",
+      "after": " maleta?",
+      "options": [
+        "tu",
+        "su",
+        "sus"
+      ],
+      "accepted": [
+        "su"
+      ],
+      "translation": {
+        "ru": "Сеньор Лопес, это ваш чемодан?",
+        "en": "Mr López, is this your suitcase?"
+      },
+      "reason": {
+        "ru": "На «вы» говорят su, как о нём или о ней.",
+        "en": "The polite “your” is su, the same as his and her."
+      },
+      "mistakes": {
+        "tu": {
+          "ru": "К сеньору Лопесу обращаются на «вы».",
+          "en": "Señor López is addressed politely."
+        },
+        "sus": {
+          "ru": "Чемодан один.",
+          "en": "There is one suitcase."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-006",
+      "kind": "word",
+      "before": "Pedro y Ana buscan ",
+      "after": " perro.",
+      "options": [
+        "su",
+        "sus",
+        "vuestro"
+      ],
+      "accepted": [
+        "su"
+      ],
+      "translation": {
+        "ru": "Педро и Ана ищут свою собаку.",
+        "en": "Pedro and Ana are looking for their dog."
+      },
+      "reason": {
+        "ru": "Считай предметы, а не людей.",
+        "en": "Count the things, not the people."
+      },
+      "mistakes": {
+        "sus": {
+          "ru": "Собака одна, хотя хозяев двое.",
+          "en": "There is one dog, although it has two owners."
+        },
+        "vuestro": {
+          "ru": "Vuestro это «ваш», когда говорят с друзьями.",
+          "en": "Vuestro is “your”, said to friends."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-007",
+      "kind": "word",
+      "before": "Chicos, ¿es ",
+      "after": " coche?",
+      "options": [
+        "vuestra",
+        "nuestros",
+        "vuestro"
+      ],
+      "accepted": [
+        "vuestro"
+      ],
+      "translation": {
+        "ru": "Ребята, это ваша машина?",
+        "en": "Guys, is this your car?"
+      },
+      "reason": {
+        "ru": "Друзьям в Испании говорят vuestro.",
+        "en": "In Spain friends hear vuestro."
+      },
+      "mistakes": {
+        "vuestra": {
+          "ru": "Coche мужского рода.",
+          "en": "Coche is masculine."
+        },
+        "nuestros": {
+          "ru": "Nuestros это «наши».",
+          "en": "Nuestros is “our”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-008",
+      "kind": "word",
+      "before": "Tengo que llamar a ",
+      "after": " hermano. Él me espera.",
+      "options": [
+        "mis",
+        "mi",
+        "me"
+      ],
+      "accepted": [
+        "mi"
+      ],
+      "translation": {
+        "ru": "Мне надо позвонить брату. Он меня ждёт.",
+        "en": "I have to call my brother. He is waiting for me."
+      },
+      "reason": {
+        "ru": "Mi hermano, mi hermana.",
+        "en": "Mi hermano, mi hermana."
+      },
+      "mistakes": {
+        "mis": {
+          "ru": "Брат один.",
+          "en": "There is one brother."
+        },
+        "me": {
+          "ru": "Me это «меня» или «мне».",
+          "en": "Me is “me”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-009",
+      "kind": "word",
+      "before": "Me duele ",
+      "after": " cabeza.",
+      "options": [
+        "la",
+        "mi",
+        "su"
+      ],
+      "accepted": [
+        "la"
+      ],
+      "translation": {
+        "ru": "У меня болит голова.",
+        "en": "My head hurts."
+      },
+      "reason": {
+        "ru": "Чья голова, понятно и так: me duele.",
+        "en": "It is clear whose head it is: me duele."
+      },
+      "mistakes": {
+        "mi": {
+          "ru": "О своём теле говорят с el и la.",
+          "en": "For your own body Spanish uses el and la."
+        },
+        "su": {
+          "ru": "О своём теле говорят с el и la.",
+          "en": "For your own body Spanish uses el and la."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-010",
+      "kind": "word",
+      "before": "",
+      "after": " vecinos son simpáticos. Hablamos mucho con ellos.",
+      "options": [
+        "Nuestro",
+        "Nuestras",
+        "Nuestros"
+      ],
+      "accepted": [
+        "Nuestros"
+      ],
+      "translation": {
+        "ru": "Наши соседи приятные. Мы много с ними говорим.",
+        "en": "Our neighbours are nice. We talk with them a lot."
+      },
+      "reason": {
+        "ru": "Nuestros vecinos: -os у обоих слов.",
+        "en": "Nuestros vecinos: both words end in -os."
+      },
+      "mistakes": {
+        "Nuestro": {
+          "ru": "Соседей много.",
+          "en": "There are several neighbours."
+        },
+        "Nuestras": {
+          "ru": "Vecinos мужского рода.",
+          "en": "Vecinos is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-011",
+      "kind": "order",
+      "accepted": [
+        "Mi hermana vive en Sevilla.",
+        "En Sevilla vive mi hermana."
+      ],
+      "extra": [
+        "mis"
+      ],
+      "translation": {
+        "ru": "Моя сестра живёт в Севилье.",
+        "en": "My sister lives in Seville."
+      },
+      "reason": {
+        "ru": "Сестра одна: mi.",
+        "en": "There is one sister: mi."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-012",
+      "kind": "order",
+      "accepted": [
+        "¿Cómo se llama tu perro?"
+      ],
+      "extra": [
+        "tú",
+        "tus"
+      ],
+      "translation": {
+        "ru": "Как зовут твою собаку?",
+        "en": "What is your dog called?"
+      },
+      "reason": {
+        "ru": "Tu без знака: «твой».",
+        "en": "Tu without the mark: “your”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-013",
+      "kind": "correct",
+      "accepted": [
+        "Mis padres son de Polonia."
+      ],
+      "wrong": "Mi padres son de Polonia.",
+      "translation": {
+        "ru": "Мои родители из Польши.",
+        "en": "My parents are from Poland."
+      },
+      "reason": {
+        "ru": "Родителей двое: mis padres.",
+        "en": "There are two parents: mis padres."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-psv-014",
+      "kind": "translate",
+      "accepted": [
+        "Nuestra casa es pequeña."
+      ],
+      "hint": "nosotros, casa, pequeño",
+      "translation": {
+        "ru": "Наш дом маленький.",
+        "en": "Our house is small."
+      },
+      "reason": {
+        "ru": "Casa женского рода: nuestra и pequeña.",
+        "en": "Casa is feminine: nuestra and pequeña."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

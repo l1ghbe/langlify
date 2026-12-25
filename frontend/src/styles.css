@@ -1988,6 +1988,13 @@ html[data-motion="off"] .finish::before {
   margin-top: 8px;
 }
 
+.prompt-said {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: 0 16px;
+}
+
 .exam-tasks {
   margin: 16px 0 0;
   padding: 0;
@@ -3264,6 +3271,10 @@ li:not(:last-child) > .step::before {
   gap: 14px;
 }
 
+.story-options[data-words="true"] {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+
 .story-options button {
   min-height: 64px;
   padding: 0 10px 6px;
@@ -3343,6 +3354,12 @@ li:not(:last-child) > .step::before {
   margin-bottom: 0;
   font-weight: 700;
   color: var(--mint);
+}
+
+.today .primary + .quiet {
+  display: block;
+  width: fit-content;
+  margin-top: 20px;
 }
 
 .today-side {

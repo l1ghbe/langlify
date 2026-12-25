@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.insurance",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-ins-001",
+      "kind": "word",
+      "before": "Nach dem ",
+      "after": " kam sofort die Polizei.",
+      "options": [
+        "Schulden",
+        "Gebühr",
+        "Unfall"
+      ],
+      "accepted": [
+        "Unfall"
+      ],
+      "translation": {
+        "ru": "После аварии сразу приехала полиция.",
+        "en": "The police came at once after the accident."
+      },
+      "reason": {
+        "ru": "Der Unfall: авария, несчастный случай.",
+        "en": "Der Unfall: an accident."
+      },
+      "mistakes": {
+        "Schulden": {
+          "ru": "Из-за долгов полиция сразу не едет.",
+          "en": "The police do not come at once because of debts."
+        },
+        "Gebühr": {
+          "ru": "Die Gebühr женского рода, это комиссия.",
+          "en": "Die Gebühr is feminine and means a fee."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-002",
+      "kind": "word",
+      "before": "Mein Handy ist weg! Jemand hat es ",
+      "after": ".",
+      "options": [
+        "geliehen",
+        "gestohlen",
+        "ausgegeben"
+      ],
+      "accepted": [
+        "gestohlen"
+      ],
+      "translation": {
+        "ru": "Мой телефон пропал! Его кто-то украл.",
+        "en": "My phone is gone! Somebody has stolen it."
+      },
+      "reason": {
+        "ru": "Stehlen, gestohlen, как steal, stolen.",
+        "en": "Stehlen, gestohlen, like steal, stolen."
+      },
+      "mistakes": {
+        "geliehen": {
+          "ru": "Одолжить можно только с твоего согласия.",
+          "en": "Somebody who borrows it asks you first."
+        },
+        "ausgegeben": {
+          "ru": "Тратят деньги, а не телефон.",
+          "en": "You spend money, not a phone."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-003",
+      "kind": "word",
+      "before": "Ich habe kein Geld dabei. Kannst du mir zehn Euro ",
+      "after": "?",
+      "options": [
+        "leihen",
+        "stehlen",
+        "sparen"
+      ],
+      "accepted": [
+        "leihen"
+      ],
+      "translation": {
+        "ru": "У меня нет с собой денег. Одолжишь десять евро?",
+        "en": "I have no money with me. Can you lend me ten euros?"
+      },
+      "reason": {
+        "ru": "Leihen + кому: mir.",
+        "en": "Leihen + Dativ: mir."
+      },
+      "mistakes": {
+        "stehlen": {
+          "ru": "Об этом не просят.",
+          "en": "You do not ask for that."
+        },
+        "sparen": {
+          "ru": "Sparen это откладывать для себя.",
+          "en": "Sparen is to save for yourself."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-004",
+      "kind": "word",
+      "before": "Die ",
+      "after": " zahlt, wenn du im Krankenhaus bist.",
+      "options": [
+        "Steuer",
+        "Schulden",
+        "Krankenkasse"
+      ],
+      "accepted": [
+        "Krankenkasse"
+      ],
+      "translation": {
+        "ru": "Больничная касса платит, если ты в больнице.",
+        "en": "The health insurance pays when you are in hospital."
+      },
+      "reason": {
+        "ru": "Krank больной, Kasse касса.",
+        "en": "Krank is ill, Kasse is the place with the money."
+      },
+      "mistakes": {
+        "Steuer": {
+          "ru": "Налог платишь ты.",
+          "en": "A tax is what you pay."
+        },
+        "Schulden": {
+          "ru": "Долги ничего не оплачивают.",
+          "en": "Debts do not pay for anything."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-005",
+      "kind": "word",
+      "before": "Das alte Auto zu reparieren ",
+      "after": " sich nicht mehr.",
+      "options": [
+        "kostet",
+        "lohnt",
+        "bezahlt"
+      ],
+      "accepted": [
+        "lohnt"
+      ],
+      "translation": {
+        "ru": "Чинить старую машину уже нет смысла.",
+        "en": "It is no longer worth repairing the old car."
+      },
+      "reason": {
+        "ru": "Es lohnt sich: стоит того.",
+        "en": "Es lohnt sich: it is worth it."
+      },
+      "mistakes": {
+        "kostet": {
+          "ru": "Kosten стоит без sich.",
+          "en": "Kosten does not take sich."
+        },
+        "bezahlt": {
+          "ru": "Bezahlen это платить кому-то. А «стоит ли оно того» это sich lohnen.",
+          "en": "Bezahlen is to pay someone. “To be worth it” is sich lohnen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-006",
+      "kind": "word",
+      "before": "Der Eintritt ist ",
+      "after": ", Sie müssen nichts bezahlen.",
+      "options": [
+        "kostenlos",
+        "teuer",
+        "arbeitslos"
+      ],
+      "accepted": [
+        "kostenlos"
+      ],
+      "translation": {
+        "ru": "Вход бесплатный, платить ничего не нужно.",
+        "en": "Admission is free, you do not have to pay anything."
+      },
+      "reason": {
+        "ru": "Kosten + los: без расходов.",
+        "en": "Kosten + los: without cost."
+      },
+      "mistakes": {
+        "teuer": {
+          "ru": "Платить не нужно.",
+          "en": "You do not have to pay."
+        },
+        "arbeitslos": {
+          "ru": "Arbeitslos это «безработный».",
+          "en": "Arbeitslos is “unemployed”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-007",
+      "kind": "word",
+      "before": "Er hat sich viel Geld geliehen und jetzt hat er ",
+      "after": ".",
+      "options": [
+        "Steuern",
+        "Versicherung",
+        "Schulden"
+      ],
+      "accepted": [
+        "Schulden"
+      ],
+      "translation": {
+        "ru": "Он занял много денег, и теперь у него долги.",
+        "en": "He borrowed a lot of money, and now he has debts."
+      },
+      "reason": {
+        "ru": "Schuld вина, а Schulden долги.",
+        "en": "Schuld is guilt, and Schulden are debts."
+      },
+      "mistakes": {
+        "Steuern": {
+          "ru": "Налоги бывают и без займов.",
+          "en": "You have taxes without borrowing too."
+        },
+        "Versicherung": {
+          "ru": "Страховка не появляется от займа.",
+          "en": "Borrowing does not give you insurance."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-008",
+      "kind": "word",
+      "before": "Am Wochenende habe ich zu viel Geld ",
+      "after": ".",
+      "options": [
+        "ausgefüllt",
+        "ausgegeben",
+        "gelohnt"
+      ],
+      "accepted": [
+        "ausgegeben"
+      ],
+      "translation": {
+        "ru": "В выходные я потратил слишком много денег.",
+        "en": "I spent too much money at the weekend."
+      },
+      "reason": {
+        "ru": "Ausgeben: aus-ge-geben.",
+        "en": "Ausgeben: aus-ge-geben."
+      },
+      "mistakes": {
+        "ausgefüllt": {
+          "ru": "Ausfüllen это заполнить бланк.",
+          "en": "Ausfüllen is to fill in a form."
+        },
+        "gelohnt": {
+          "ru": "Lohnen говорят о самом деле, а не о деньгах.",
+          "en": "Lohnen is about the thing, not the money."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-009",
+      "kind": "word",
+      "before": "Wer in Deutschland arbeitet, zahlt ",
+      "after": ".",
+      "options": [
+        "Steuern",
+        "Schäden",
+        "Unfälle"
+      ],
+      "accepted": [
+        "Steuern"
+      ],
+      "translation": {
+        "ru": "Кто работает в Германии, платит налоги.",
+        "en": "People who work in Germany pay taxes."
+      },
+      "reason": {
+        "ru": "Die Steuer, die Steuern: налоги.",
+        "en": "Die Steuer, die Steuern: taxes."
+      },
+      "mistakes": {
+        "Schäden": {
+          "ru": "Ущерб возмещают, когда что-то сломали.",
+          "en": "You pay for damage only if you broke something."
+        },
+        "Unfälle": {
+          "ru": "Аварии не платят.",
+          "en": "You do not pay accidents."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-010",
+      "kind": "word",
+      "before": "Die Bank nimmt für jede Überweisung eine ",
+      "after": " von einem Euro.",
+      "options": [
+        "Versicherung",
+        "Steuer",
+        "Gebühr"
+      ],
+      "accepted": [
+        "Gebühr"
+      ],
+      "translation": {
+        "ru": "Банк берёт за каждый перевод комиссию один евро.",
+        "en": "The bank charges a fee of one euro for each transfer."
+      },
+      "reason": {
+        "ru": "Die Gebühr: плата за услугу.",
+        "en": "Die Gebühr: a payment for a service."
+      },
+      "mistakes": {
+        "Versicherung": {
+          "ru": "Страховку банк за перевод не берёт.",
+          "en": "A bank takes no insurance for a transfer."
+        },
+        "Steuer": {
+          "ru": "Налоги берёт государство.",
+          "en": "Taxes go to the state."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Jemand ist gegen mein Auto gefahren.",
+        "Ich fahre gern Auto.",
+        "Das Auto ist blau."
+      ],
+      "accepted": [
+        "Jemand ist gegen mein Auto gefahren."
+      ],
+      "say": "Was ist denn passiert?",
+      "translation": {
+        "ru": "Что же случилось?",
+        "en": "What has happened?"
+      },
+      "reason": {
+        "ru": "«Кто-то въехал в мою машину.» Так начинается разговор со страховой.",
+        "en": "“Somebody has driven into my car.” A call to the insurance starts like this."
+      },
+      "mistakes": {
+        "Ich fahre gern Auto.": {
+          "ru": "Это «Я люблю водить машину.» Так начинается разговор со страховой.",
+          "en": "This says “I like driving.” A call to the insurance starts like this."
+        },
+        "Das Auto ist blau.": {
+          "ru": "Это «Машина синяя.» Так начинается разговор со страховой.",
+          "en": "This says “The car is blue.” A call to the insurance starts like this."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ja, ich bin versichert.",
+        "Ja, sie kostet wenig und hilft viel.",
+        "Nein, das war gestern."
+      ],
+      "accepted": [
+        "Ja, sie kostet wenig und hilft viel."
+      ],
+      "say": "Lohnt sich diese Versicherung?",
+      "translation": {
+        "ru": "Эта страховка того стоит?",
+        "en": "Is this insurance worth it?"
+      },
+      "reason": {
+        "ru": "«Да, она стоит мало, а помогает сильно.» Sich lohnen спрашивает, есть ли смысл.",
+        "en": "“Yes, it costs little and helps a lot.” Sich lohnen asks if it makes sense."
+      },
+      "mistakes": {
+        "Ja, ich bin versichert.": {
+          "ru": "Это «Да, я застрахован.» Sich lohnen спрашивает, есть ли смысл.",
+          "en": "This says “Yes, I am insured.” Sich lohnen asks if it makes sense."
+        },
+        "Nein, das war gestern.": {
+          "ru": "Это «Нет, это было вчера.» Sich lohnen спрашивает, есть ли смысл.",
+          "en": "This says “No, that was yesterday.” Sich lohnen asks if it makes sense."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-013",
+      "kind": "listen",
+      "accepted": [
+        "Die Versicherung bezahlt den Schaden."
+      ],
+      "extra": [
+        "aus",
+        "nicht"
+      ],
+      "translation": {
+        "ru": "Страховка оплатит ущерб.",
+        "en": "The insurance pays for the damage."
+      },
+      "reason": {
+        "ru": "die Versicherung: страховка.",
+        "en": "die Versicherung: insurance."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-ins-014",
+      "kind": "listen",
+      "accepted": [
+        "Bei welcher Krankenkasse sind Sie?"
+      ],
+      "extra": [
+        "leihen",
+        "aus"
+      ],
+      "translation": {
+        "ru": "В какой вы больничной кассе?",
+        "en": "Which health insurance are you with?"
+      },
+      "reason": {
+        "ru": "die Krankenkasse: больничная касса.",
+        "en": "die Krankenkasse: health insurance company."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

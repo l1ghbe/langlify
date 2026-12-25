@@ -1,0 +1,160 @@
+{
+  "skill": "es.verb.reflexive",
+  "name": "me levanto",
+  "title": {
+    "ru": "Встаю, моюсь, ложусь",
+    "en": "I get up, I wash"
+  },
+  "idea": {
+    "text": {
+      "ru": "Se в levantarse это наше «-ся» в «умываться». Но оно меняется вместе с человеком и стоит впереди: me levanto, te levantas.",
+      "en": "Se in levantarse is like “myself”. It changes with the person and stands in front: me levanto, te levantas."
+    },
+    "example": {
+      "text": "[Me] levanto a las siete.",
+      "translation": {
+        "ru": "Я встаю в семь.",
+        "en": "I get up at seven."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Обычное утро: levantarse, ducharse, vestirse.",
+        "en": "The morning routine: levantarse, ducharse, vestirse."
+      },
+      "example": {
+        "text": "Ana [se] ducha por la mañana.",
+        "translation": {
+          "ru": "Ана принимает душ утром.",
+          "en": "Ana has a shower in the morning."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Имя: llamarse, буквально «зваться».",
+        "en": "Your name: llamarse, “to call oneself”."
+      },
+      "example": {
+        "text": "¿Cómo [te] llamas?",
+        "translation": {
+          "ru": "Как тебя зовут?",
+          "en": "What is your name?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После quiero и tengo que короткое слово можно прицепить к концу: levantarme.",
+        "en": "After quiero and tengo que the small word can join the end: levantarme."
+      },
+      "example": {
+        "text": "Tengo que levantar[me] pronto.",
+        "translation": {
+          "ru": "Мне надо рано встать.",
+          "en": "I have to get up early."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Меняется вместе с человеком",
+        "en": "It changes with the person"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "yo",
+          "form": "[me] levanto"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "base": "tú",
+          "form": "[te] levantas"
+        },
+        {
+          "who": {
+            "ru": "он, она, вы",
+            "en": "he, she, polite you"
+          },
+          "base": "él, ella, usted",
+          "form": "[se] levanta"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "nosotros",
+          "form": "[nos] levantamos"
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, friends"
+          },
+          "base": "vosotros",
+          "form": "[os] levantáis"
+        },
+        {
+          "who": {
+            "ru": "они, вы",
+            "en": "they, polite you"
+          },
+          "base": "ellos, ustedes",
+          "form": "[se] levantan"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Без se смысл другой: lavo el coche, но me lavo las manos.",
+        "en": "Without it the meaning changes: lavo el coche, but me lavo las manos."
+      },
+      "example": {
+        "text": "[Me] lavo las manos.",
+        "translation": {
+          "ru": "Я мою руки.",
+          "en": "I wash my hands."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "No стоит перед ним: no me levanto.",
+        "en": "No goes in front of it: no me levanto."
+      },
+      "example": {
+        "text": "No [me] acuesto tarde.",
+        "translation": {
+          "ru": "Я не ложусь поздно.",
+          "en": "I do not go to bed late."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/pronouns/reflexive-verbs",
+    "https://elon.io/grammar/spanish-spain/pronouns/reflexive-overview",
+    "https://elon.io/grammar/spanish-spain/verb-reference/levantarse",
+    "https://elon.io/grammar/spanish-spain/verb-reference/llamarse"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

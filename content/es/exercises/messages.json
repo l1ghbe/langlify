@@ -1,0 +1,516 @@
+{
+  "skill": "es.words.messages",
+  "sources": [
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/09_nociones_especificas_inventario_a1-a2.htm"
+  ],
+  "exercises": [
+    {
+      "id": "es-msg-001",
+      "kind": "word",
+      "before": "Hola, Luis: ¿",
+      "after": " tal?",
+      "options": [
+        "cómo",
+        "quién",
+        "qué"
+      ],
+      "accepted": [
+        "qué"
+      ],
+      "translation": {
+        "ru": "Привет, Луис! Как дела?",
+        "en": "Hi Luis, how are you?"
+      },
+      "reason": {
+        "ru": "¿Qué tal? короче, чем ¿cómo estás?",
+        "en": "¿Qué tal? is shorter than ¿cómo estás?"
+      },
+      "mistakes": {
+        "cómo": {
+          "ru": "Готовая фраза: ¿qué tal?",
+          "en": "A fixed phrase: ¿qué tal?"
+        },
+        "quién": {
+          "ru": "Готовая фраза: ¿qué tal?",
+          "en": "A fixed phrase: ¿qué tal?"
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-002",
+      "kind": "word",
+      "before": "Apellidos: ",
+      "after": ".",
+      "options": [
+        "28 años",
+        "Romero Gil",
+        "española"
+      ],
+      "accepted": [
+        "Romero Gil"
+      ],
+      "translation": {
+        "ru": "Фамилии: Ромеро Хиль.",
+        "en": "Surnames: Romero Gil."
+      },
+      "reason": {
+        "ru": "В испанском бланке apellidos во множественном: их две.",
+        "en": "Spanish forms say apellidos: people have two."
+      },
+      "mistakes": {
+        "28 años": {
+          "ru": "Это возраст.",
+          "en": "That is an age."
+        },
+        "española": {
+          "ru": "Это гражданство.",
+          "en": "That is a nationality."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-003",
+      "kind": "word",
+      "before": "¿Cuál es su ",
+      "after": "? – Calle Luna, 12.",
+      "options": [
+        "dirección",
+        "correo",
+        "firma"
+      ],
+      "accepted": [
+        "dirección"
+      ],
+      "translation": {
+        "ru": "Какой у вас адрес? – Улица Луна, 12.",
+        "en": "What is your address? – Calle Luna 12."
+      },
+      "reason": {
+        "ru": "La dirección: и «адрес», и «направление».",
+        "en": "La dirección is an address and a direction."
+      },
+      "mistakes": {
+        "correo": {
+          "ru": "В ответе улица и дом.",
+          "en": "The answer is a street and a number."
+        },
+        "firma": {
+          "ru": "Firma это «подпись».",
+          "en": "Firma is a signature."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-004",
+      "kind": "word",
+      "before": "Fecha de ",
+      "after": ": 4/7/1998.",
+      "options": [
+        "nacionalidad",
+        "mensaje",
+        "nacimiento"
+      ],
+      "accepted": [
+        "nacimiento"
+      ],
+      "translation": {
+        "ru": "Дата рождения: 4.07.1998.",
+        "en": "Date of birth: 4/7/1998."
+      },
+      "reason": {
+        "ru": "Сначала день, потом месяц, как в русском.",
+        "en": "The day comes first: 4/7 is the fourth of July."
+      },
+      "mistakes": {
+        "nacionalidad": {
+          "ru": "Nacionalidad это гражданство.",
+          "en": "Nacionalidad is nationality."
+        },
+        "mensaje": {
+          "ru": "Mensaje это сообщение.",
+          "en": "Mensaje is a message."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-005",
+      "kind": "word",
+      "before": "Por favor, ",
+      "after": " aquí con su nombre completo.",
+      "options": [
+        "fecha",
+        "firme",
+        "pasaporte"
+      ],
+      "accepted": [
+        "firme"
+      ],
+      "translation": {
+        "ru": "Пожалуйста, подпишите здесь полным именем.",
+        "en": "Please sign here with your full name."
+      },
+      "reason": {
+        "ru": "Firmar: la firma это «подпись».",
+        "en": "Firmar: la firma is a signature."
+      },
+      "mistakes": {
+        "fecha": {
+          "ru": "Fecha это «дата».",
+          "en": "Fecha is “date”."
+        },
+        "pasaporte": {
+          "ru": "Нужен глагол: что сделать?",
+          "en": "You need a verb: what to do?"
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-006",
+      "kind": "word",
+      "before": "En el hotel me piden el ",
+      "after": ".",
+      "options": [
+        "pasaporte",
+        "abrazo",
+        "mensaje"
+      ],
+      "accepted": [
+        "pasaporte"
+      ],
+      "translation": {
+        "ru": "В отеле у меня просят паспорт.",
+        "en": "At the hotel they ask for my passport."
+      },
+      "reason": {
+        "ru": "El pasaporte или el DNI, испанское удостоверение.",
+        "en": "El pasaporte or el DNI, the Spanish identity card."
+      },
+      "mistakes": {
+        "abrazo": {
+          "ru": "Abrazo это «объятие».",
+          "en": "Abrazo is a hug."
+        },
+        "mensaje": {
+          "ru": "В отеле просят документ.",
+          "en": "A hotel asks for a document."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-007",
+      "kind": "word",
+      "before": "Nos vemos mañana. Un ",
+      "after": ", Ana",
+      "options": [
+        "hola",
+        "correo",
+        "abrazo"
+      ],
+      "accepted": [
+        "abrazo"
+      ],
+      "translation": {
+        "ru": "Увидимся завтра. Обнимаю, Ана",
+        "en": "See you tomorrow. Love, Ana"
+      },
+      "reason": {
+        "ru": "Un abrazo другу, un beso близким.",
+        "en": "Un abrazo is for friends, un beso for those closer to you."
+      },
+      "mistakes": {
+        "hola": {
+          "ru": "Hola говорят в начале.",
+          "en": "Hola comes at the start."
+        },
+        "correo": {
+          "ru": "Correo это «почта».",
+          "en": "Correo is “email”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-008",
+      "kind": "word",
+      "before": "Mi correo es ana, ",
+      "after": ", gmail, punto, com.",
+      "options": [
+        "punto",
+        "arroba",
+        "abrazo"
+      ],
+      "accepted": [
+        "arroba"
+      ],
+      "translation": {
+        "ru": "Моя почта: ana, собака, gmail, точка, com.",
+        "en": "My email is ana at gmail dot com."
+      },
+      "reason": {
+        "ru": "Arroba это @, punto это точка.",
+        "en": "Arroba is @, punto is a dot."
+      },
+      "mistakes": {
+        "punto": {
+          "ru": "Punto это точка, а здесь @.",
+          "en": "Punto is a dot, and here you need @."
+        },
+        "abrazo": {
+          "ru": "Abrazo это «объятие».",
+          "en": "Abrazo is a hug."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-009",
+      "kind": "word",
+      "before": "Para el curso hay que ",
+      "after": " un formulario.",
+      "options": [
+        "rellenar",
+        "firme",
+        "llover"
+      ],
+      "accepted": [
+        "rellenar"
+      ],
+      "translation": {
+        "ru": "Для курса надо заполнить бланк.",
+        "en": "You have to fill in a form for the course."
+      },
+      "reason": {
+        "ru": "Rellenar: внутри lleno, «полный».",
+        "en": "Rellenar hides lleno, “full”."
+      },
+      "mistakes": {
+        "firme": {
+          "ru": "После que глагол как в словаре.",
+          "en": "After que the verb is in its dictionary form."
+        },
+        "llover": {
+          "ru": "Llover это «идти» о дожде.",
+          "en": "Llover is “to rain”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-010",
+      "kind": "word",
+      "before": "Llego tarde. Te mando un ",
+      "after": " desde el tren.",
+      "options": [
+        "pasaporte",
+        "formulario",
+        "mensaje"
+      ],
+      "accepted": [
+        "mensaje"
+      ],
+      "translation": {
+        "ru": "Я опаздываю. Напишу тебе сообщение из поезда.",
+        "en": "I am running late. I will send you a message from the train."
+      },
+      "reason": {
+        "ru": "Mandar un mensaje: отправить сообщение.",
+        "en": "Mandar un mensaje: to send a message."
+      },
+      "mistakes": {
+        "pasaporte": {
+          "ru": "Паспорт из поезда не пришлёшь.",
+          "en": "You cannot send a passport from a train."
+        },
+        "formulario": {
+          "ru": "Другу пишут сообщение.",
+          "en": "You send a friend a message."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Mi nombre es Clara.",
+        "El sábado pasado.",
+        "¡Claro! ¿Qué llevo?"
+      ],
+      "accepted": [
+        "¡Claro! ¿Qué llevo?"
+      ],
+      "say": "¿Vienes a mi fiesta el sábado?",
+      "translation": {
+        "ru": "Придёшь ко мне на вечеринку в субботу?",
+        "en": "Are you coming to my party on Saturday?"
+      },
+      "reason": {
+        "ru": "«Конечно! Что принести?» Claro: «конечно».",
+        "en": "“Of course! What shall I bring?” Claro is “of course”."
+      },
+      "mistakes": {
+        "Mi nombre es Clara.": {
+          "ru": "Это «Меня зовут Клара.» Claro: «конечно».",
+          "en": "This says “My name is Clara.” Claro is “of course”."
+        },
+        "El sábado pasado.": {
+          "ru": "Это «В прошлую субботу.» Claro: «конечно».",
+          "en": "This says “Last Saturday.” Claro is “of course”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ucraniana.",
+        "Casada.",
+        "Profesora."
+      ],
+      "accepted": [
+        "Ucraniana."
+      ],
+      "say": "¿Nacionalidad?",
+      "translation": {
+        "ru": "Гражданство?",
+        "en": "Nationality?"
+      },
+      "reason": {
+        "ru": "«Украинское.» Nacionalidad женского рода, поэтому ucraniana.",
+        "en": "“Ukrainian.” Nacionalidad is feminine, so ucraniana."
+      },
+      "mistakes": {
+        "Casada.": {
+          "ru": "Это «Замужем.» Nacionalidad женского рода, поэтому ucraniana.",
+          "en": "This says “Married.” Nacionalidad is feminine, so ucraniana."
+        },
+        "Profesora.": {
+          "ru": "Это «Учительница.» Nacionalidad женского рода, поэтому ucraniana.",
+          "en": "This says “A teacher.” Nacionalidad is feminine, so ucraniana."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-013",
+      "kind": "listen",
+      "accepted": [
+        "Tiene que rellenar este formulario."
+      ],
+      "extra": [
+        "fecha",
+        "pasaporte"
+      ],
+      "translation": {
+        "ru": "Вам нужно заполнить этот бланк.",
+        "en": "You have to fill in this form."
+      },
+      "reason": {
+        "ru": "rellenar: заполнять.",
+        "en": "rellenar: fill in."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-msg-014",
+      "kind": "listen",
+      "accepted": [
+        "Falta la fecha de nacimiento."
+      ],
+      "extra": [
+        "calle",
+        "pasaporte"
+      ],
+      "translation": {
+        "ru": "Не хватает даты рождения.",
+        "en": "The date of birth is missing."
+      },
+      "reason": {
+        "ru": "la fecha de nacimiento: дата рождения.",
+        "en": "la fecha de nacimiento: date of birth."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

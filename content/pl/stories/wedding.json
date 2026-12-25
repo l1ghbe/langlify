@@ -1,0 +1,288 @@
+{
+  "story": "pl.story.wedding",
+  "level": "A2",
+  "position": 6,
+  "title": {
+    "ru": "Чужая свадьба",
+    "en": "The wrong wedding"
+  },
+  "about": {
+    "ru": "Подарок есть, костюм есть. Но где жених?",
+    "en": "You have a present and nice clothes. But where is the groom?"
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Twoja koleżanka Ewa bierze dziś ślub. Wesele jest w hotelu za miastem.",
+      "translation": {
+        "ru": "Твоя подруга Эва сегодня выходит замуж. Свадьба в отеле за городом.",
+        "en": "Your friend Ewa is getting married today. The party is at a hotel outside the town."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Spóźniasz się. Na sali jest już sto osób.",
+      "translation": {
+        "ru": "Ты опаздываешь. В зале уже сто человек.",
+        "en": "You are late. There are already a hundred people in the hall."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ciocia",
+      "text": "No nareszcie! Siadaj, zupa jest jeszcze gorąca!",
+      "translation": {
+        "ru": "Ну наконец-то! Садись, суп ещё горячий!",
+        "en": "At last! Sit down, the soup is still hot!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Извинись за опоздание",
+        "en": "Say sorry for being late"
+      },
+      "before": "Przepraszam za ",
+      "after": ".",
+      "options": [
+        "spóźnieniem",
+        "spóźnienia",
+        "spóźnienie"
+      ],
+      "accepted": [
+        "spóźnienie"
+      ],
+      "translation": {
+        "ru": "Извините за опоздание.",
+        "en": "Sorry for being late."
+      },
+      "why": {
+        "ru": "Przepraszać za требует biernik: za spóźnienie.",
+        "en": "Przepraszać za needs the accusative: za spóźnienie."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ciocia",
+      "text": "Nic się nie stało. A od czyjej strony jesteś, panny młodej czy pana młodego?",
+      "translation": {
+        "ru": "Ничего страшного. А ты с чьей стороны, невесты или жениха?",
+        "en": "Never mind. And whose side are you on, the bride's or the groom's?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что вы с невестой вместе работаете. Слово: praca",
+        "en": "Say that you know the bride from work. The word: praca"
+      },
+      "before": "Znam pannę młodą z ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "pracy"
+      ],
+      "translation": {
+        "ru": "Я знаю невесту по работе.",
+        "en": "I know the bride from work."
+      },
+      "why": {
+        "ru": "Z pracy, «с работы»: dopełniacz, praca → pracy.",
+        "en": "Z pracy, “from work”: the genitive, praca → pracy."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Wujek",
+      "text": "Świetnie! To musisz spróbować pierogów mojej żony!",
+      "translation": {
+        "ru": "Отлично! Тогда ты должен попробовать вареники моей жены!",
+        "en": "Great! Then you must try my wife's pierogi!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что вареники вкуснее, чем в ресторане",
+        "en": "Say that they are better than in a restaurant"
+      },
+      "before": "Są ",
+      "after": " niż w restauracji!",
+      "options": [
+        "lepsze",
+        "dobre",
+        "najlepsze"
+      ],
+      "accepted": [
+        "lepsze"
+      ],
+      "translation": {
+        "ru": "Они лучше, чем в ресторане!",
+        "en": "They are better than in a restaurant!"
+      },
+      "why": {
+        "ru": "Dobry → lepszy → najlepszy, как good, better, best. Перед niż нужна вторая форма.",
+        "en": "Dobry → lepszy → najlepszy, like good, better, best. Niż needs the second one."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Goście tańczą. Ciocia opowiada ci o całej rodzinie.",
+      "translation": {
+        "ru": "Гости танцуют. Тётя рассказывает тебе обо всей семье.",
+        "en": "The guests are dancing. The aunt tells you about the whole family."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ciocia",
+      "text": "Popatrz, idzie nasza Kasia! Jaka piękna!",
+      "translation": {
+        "ru": "Смотри, идёт наша Кася! Какая красивая!",
+        "en": "Look, here comes our Kasia! How beautiful!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Panna młoda ma na imię Kasia. Nie znasz jej.",
+      "translation": {
+        "ru": "Невесту зовут Кася. Ты её не знаешь.",
+        "en": "The bride is called Kasia. You do not know her."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Тихо спроси, где Эва",
+        "en": "Ask quietly where Ewa is"
+      },
+      "before": "Przepraszam, a gdzie jest ",
+      "after": "?",
+      "options": [
+        "Ewę",
+        "Ewa",
+        "Ewy"
+      ],
+      "accepted": [
+        "Ewa"
+      ],
+      "translation": {
+        "ru": "Извините, а где Эва?",
+        "en": "Excuse me, and where is Ewa?"
+      },
+      "why": {
+        "ru": "Где кто? Mianownik: Ewa.",
+        "en": "Where is who? The nominative: Ewa."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Wujek",
+      "text": "Jaka Ewa? Ach, drugie wesele! Jest na pierwszym piętrze.",
+      "translation": {
+        "ru": "Какая Эва? А-а, вторая свадьба! Она на втором этаже.",
+        "en": "What Ewa? Oh, the other wedding! It is on the first floor."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что тебе очень стыдно",
+        "en": "Say that you are very embarrassed"
+      },
+      "before": "Bardzo mi ",
+      "after": "!",
+      "options": [
+        "głupi",
+        "głupia",
+        "głupio"
+      ],
+      "accepted": [
+        "głupio"
+      ],
+      "translation": {
+        "ru": "Мне очень неловко!",
+        "en": "I feel so silly!"
+      },
+      "why": {
+        "ru": "О том, как себя чувствуют: mi jest + слово на -o. Mi głupio, mi zimno, mi smutno.",
+        "en": "How somebody feels: mi jest + a word in -o. Mi głupio, mi zimno, mi smutno."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ciocia",
+      "text": "Dlaczego? Najpierw zjedz tort, potem pójdziesz!",
+      "translation": {
+        "ru": "Почему? Сначала съешь торт, потом пойдёшь!",
+        "en": "Why? First have some cake, then you will go!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Po godzinie wchodzisz po schodach na górę.",
+      "translation": {
+        "ru": "Через час ты поднимаешься по лестнице.",
+        "en": "An hour later you go up the stairs."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ewa",
+      "text": "No, jesteś wreszcie! Czekamy na ciebie z obiadem!",
+      "translation": {
+        "ru": "Ну вот и ты! Мы ждём тебя с обедом!",
+        "en": "Here you are at last! We are waiting for you with dinner!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ты уже не можешь есть. Слово: nic",
+        "en": "Say that you cannot eat anything more. The word: nic"
+      },
+      "before": "Już ",
+      "after": " nie zjem!",
+      "options": [],
+      "accepted": [
+        "nic"
+      ],
+      "translation": {
+        "ru": "Я уже ничего не съем!",
+        "en": "I cannot eat anything more!"
+      },
+      "why": {
+        "ru": "В польском двойное отрицание, как в русском: nic nie zjem.",
+        "en": "Polish uses two negatives: nic nie zjem."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Za tobą stoi ciocia z talerzem pierogów.",
+      "translation": {
+        "ru": "За тобой стоит тётя с тарелкой вареников.",
+        "en": "Behind you stands the aunt with a plate of pierogi."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ciocia",
+      "text": "A kto zje pierogi? Smacznego!",
+      "translation": {
+        "ru": "А кто съест вареники? Приятного аппетита!",
+        "en": "And who will eat the pierogi? Enjoy your meal!"
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

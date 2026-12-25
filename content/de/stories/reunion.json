@@ -1,0 +1,236 @@
+{
+  "story": "de.story.reunion",
+  "level": "B1",
+  "position": 12,
+  "title": {
+    "ru": "Встреча выпускников",
+    "en": "The class reunion"
+  },
+  "about": {
+    "ru": "Все тебя узнают и обнимают. Только ты не узнаёшь никого.",
+    "en": "Everybody recognises you and hugs you. But you do not recognise anybody."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Fünfzehn Jahre nach dem Abitur bekamst du eine Einladung zum Klassentreffen. Es sollte im Gasthaus „Zur Linde“ stattfinden.",
+      "translation": {
+        "ru": "Через пятнадцать лет после школы ты получаешь приглашение на встречу класса. Она должна пройти в трактире «У липы».",
+        "en": "Fifteen years after school you got an invitation to a class reunion. It was to take place at the inn “Zur Linde”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Als du die Tür öffnetest, drehten sich alle um und jubelten.",
+      "translation": {
+        "ru": "Когда ты открываешь дверь, все оборачиваются и радостно кричат.",
+        "en": "When you opened the door, everybody turned round and cheered."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sabine",
+      "text": "Na endlich! Du hast dich ja überhaupt nicht verändert!",
+      "translation": {
+        "ru": "Ну наконец-то! Ты совсем не меняешься!",
+        "en": "At last! You have not changed at all!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Соври вежливо: «ты тоже выглядишь как раньше»",
+        "en": "Tell a polite lie: “you look the same as before, too”"
+      },
+      "before": "Danke! Du siehst auch ",
+      "after": " wie früher aus.",
+      "options": [
+        "größer",
+        "anders",
+        "genauso"
+      ],
+      "accepted": [
+        "genauso"
+      ],
+      "translation": {
+        "ru": "Спасибо! Ты тоже выглядишь как раньше.",
+        "en": "Thank you! You look just the same, too."
+      },
+      "why": {
+        "ru": "Genauso … wie это «точно так же, как».",
+        "en": "Genauso … wie means “just the same as”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dieter",
+      "text": "Weißt du noch, wie du die Kuh ins Lehrerzimmer gebracht hast?",
+      "translation": {
+        "ru": "Помнишь, как у тебя корова в учительскую зашла?",
+        "en": "Do you remember how you took the cow into the staff room?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси: «какую корову?»",
+        "en": "Ask: “which cow?”"
+      },
+      "before": "",
+      "after": " Kuh?",
+      "options": [
+        "Welche",
+        "Welcher",
+        "Welches"
+      ],
+      "accepted": [
+        "Welche"
+      ],
+      "translation": {
+        "ru": "Какую корову?",
+        "en": "Which cow?"
+      },
+      "why": {
+        "ru": "Die Kuh женского рода: welche, окончание как у die.",
+        "en": "Die Kuh is feminine: welche, with the ending of die."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Alle lachten. Offenbar war das genau die richtige Antwort.",
+      "translation": {
+        "ru": "Все засмеялись. Видимо, это был самый верный ответ.",
+        "en": "Everybody laughed. Obviously this was exactly the right answer."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Nachdem du drei Stück Torte gegessen hattest, sahst du das Plakat an der Wand.",
+      "translation": {
+        "ru": "После трёх кусков торта ты замечаешь плакат на стене.",
+        "en": "After you had eaten three pieces of cake, you saw the poster on the wall."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Darauf stand: „Landwirtschaftsschule Neudorf, 30 Jahre“. Deine Schule war das nicht.",
+      "translation": {
+        "ru": "На нём написано: «Сельскохозяйственная школа Нойдорф, 30 лет». Это не твоя школа.",
+        "en": "It said: “Neudorf Agricultural School, 30 years”. That was not your school."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси официантку, где проходит другая встреча",
+        "en": "Ask the waitress where the other reunion is"
+      },
+      "before": "Können Sie mir sagen, wo das andere Klassentreffen ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "stattfindet"
+      ],
+      "translation": {
+        "ru": "Не подскажете, где проходит другая встреча?",
+        "en": "Can you tell me where the other reunion is taking place?"
+      },
+      "why": {
+        "ru": "Вопрос внутри фразы: глагол уходит в конец и не разрывается, stattfindet.",
+        "en": "It is a question inside a sentence: the verb goes to the end and stays in one piece, stattfindet."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kellnerin",
+      "text": "Im ersten Stock. Da sitzen vier Leute und warten auf jemanden.",
+      "translation": {
+        "ru": "На втором этаже. Там сидят четыре человека и кого-то ждут.",
+        "en": "Upstairs. There are four people there, waiting for somebody."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи Сабине: «мне надо идти, меня ждут». Слово: warten",
+        "en": "Tell Sabine: “I have to go, somebody is waiting for me”. The word: warten"
+      },
+      "before": "Ich muss leider gehen. Oben wird auf mich ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "gewartet"
+      ],
+      "translation": {
+        "ru": "К сожалению, мне пора. Наверху меня ждут.",
+        "en": "I am afraid I have to go. They are waiting for me upstairs."
+      },
+      "why": {
+        "ru": "Пассив без героя: es wird gewartet, «ждут». Кто именно, не важно.",
+        "en": "A passive without a person: wird gewartet, “there is waiting”. It does not matter who."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sabine",
+      "text": "Dann bring die vier doch mit herunter! Wir haben noch zwei Torten.",
+      "translation": {
+        "ru": "Так веди этих четверых сюда! У нас ещё два торта.",
+        "en": "Then bring the four of them down here! We have two more cakes."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Es wurde das schönste Klassentreffen, das du je erlebt hast.",
+      "translation": {
+        "ru": "Это была лучшая встреча класса в твоей жизни.",
+        "en": "It became the best class reunion you have ever been to."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dieter",
+      "text": "Bis nächstes Jahr! Und vergiss die Kuh nicht!",
+      "translation": {
+        "ru": "До следующего года! И корову не забудь!",
+        "en": "See you next year! And do not forget the cow!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Пообещай прийти, если придёт корова",
+        "en": "Promise to come if the cow comes"
+      },
+      "before": "Ich komme, ",
+      "after": " die Kuh auch kommt.",
+      "options": [
+        "als",
+        "wenn",
+        "ob"
+      ],
+      "accepted": [
+        "wenn"
+      ],
+      "translation": {
+        "ru": "Я приду, если придёт корова.",
+        "en": "I will come if the cow comes too."
+      },
+      "why": {
+        "ru": "Wenn это «если» и «когда» о будущем. Als говорят об одном разе в прошлом, ob это «ли».",
+        "en": "Wenn is “if” or “when”. Als is for one time in the past, and ob is “whether”."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

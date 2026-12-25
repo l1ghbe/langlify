@@ -37,20 +37,26 @@ export type Screen =
   | { kind: "story"; story: StoryCard }
   | { kind: "level"; level: Level }
   | { kind: "levelTest"; level: Level }
+  | { kind: "levelPrompt"; level: Level; prompt: string }
   | { kind: "exam"; exam: Exam }
-  | { kind: "examTest"; exam: Exam }
+  | { kind: "examTest"; exam: Exam; test: string }
   | { kind: "examPart"; exam: Exam; part: string; task: string | null }
   | { kind: "topic"; topic: Topic }
   | { kind: "part"; topic: Topic; part: Part }
   | { kind: "practice"; topic: Topic; part: Part }
   | { kind: "unknown" };
 
-export const testPath = (exam: { code: string }) => `${codePath(exam.code)}/test`;
+/** The first test has the short address, which is in bookmarks already. */
+export const testPath = (exam: Exam, test = exam.tests[0]) =>
+  test === exam.tests[0] ? `${codePath(exam.code)}/test` : `${codePath(exam.code)}/test/${test}`;
 
 export const levelPath = (home: HomeData, level: Level) =>
   codePath(`${home.language}.level.${level.code.toLowerCase()}`);
 
 export const levelTestPath = (home: HomeData, level: Level) => `${levelPath(home, level)}/test`;
+
+export const levelPromptPath = (home: HomeData, level: Level, prompt: string) =>
+  `${levelPath(home, level)}/practice/${prompt}`;
 
 export const comparisonPath = (section: { code: string }) => `${codePath(section.code)}/compare`;
 
@@ -88,11 +94,14 @@ export function findScreen(home: HomeData, path: string): Screen {
   for (const level of home.levels.filter((item) => item.has_page)) {
     if (path === levelPath(home, level)) return { kind: "level", level };
     if (path === levelTestPath(home, level)) return { kind: "levelTest", level };
+    const start = levelPromptPath(home, level, "");
+    if (path.startsWith(start)) return { kind: "levelPrompt", level, prompt: path.slice(start.length) };
   }
   const exam = home.exams.find((item) => codePath(item.code) === path);
   if (exam) return { kind: "exam", exam };
-  const tested = home.exams.find((item) => item.has_test && testPath(item) === path);
-  if (tested) return { kind: "examTest", exam: tested };
+  for (const item of home.exams)
+    for (const test of item.tests)
+      if (path === testPath(item, test)) return { kind: "examTest", exam: item, test };
   for (const item of home.exams)
     for (const part of item.practice) {
       const partAddress = `${codePath(item.code)}/${part}`;

@@ -1,0 +1,209 @@
+{
+  "skill": "es.verb.imperative",
+  "name": "habla, ven, pase",
+  "title": {
+    "ru": "Скажи, иди, проходите",
+    "en": "Tell me, come, go ahead"
+  },
+  "idea": {
+    "text": {
+      "ru": "Просьба другу звучит как «он делает»: habla это и «он говорит», и «говори!».",
+      "en": "A request to a friend sounds like “he does”: habla is “he speaks” and “speak!”."
+    },
+    "example": {
+      "text": "¡Esper[a] un momento!",
+      "translation": {
+        "ru": "Подожди минутку!",
+        "en": "Wait a moment!"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Другу: форма «он». Mira, come, abre.",
+        "en": "To a friend: the “he” form. Mira, come, abre."
+      },
+      "example": {
+        "text": "Abr[e] la ventana, por favor.",
+        "translation": {
+          "ru": "Открой окно, пожалуйста.",
+          "en": "Open the window, please."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Незнакомому (usted) гласная меняется: habla и hable, come и coma.",
+        "en": "To a stranger (usted) the vowel flips: habla and hable, come and coma."
+      },
+      "example": {
+        "text": "Pas[e], pas[e].",
+        "translation": {
+          "ru": "Проходите, проходите.",
+          "en": "Come in, come in."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Друзьям в Испании: r меняется на d. Hablar, hablad.",
+        "en": "To friends in Spain the r becomes d: hablar, hablad."
+      },
+      "example": {
+        "text": "Chicos, mira[d] esto.",
+        "translation": {
+          "ru": "Ребята, посмотрите на это.",
+          "en": "Guys, look at this."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Восемь коротких для друга",
+        "en": "Eight short ones for a friend"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "скажи",
+            "en": "say"
+          },
+          "base": "decir",
+          "form": "[di]"
+        },
+        {
+          "who": {
+            "ru": "сделай",
+            "en": "do"
+          },
+          "base": "hacer",
+          "form": "[haz]"
+        },
+        {
+          "who": {
+            "ru": "иди",
+            "en": "go"
+          },
+          "base": "ir",
+          "form": "[ve]"
+        },
+        {
+          "who": {
+            "ru": "поставь",
+            "en": "put"
+          },
+          "base": "poner",
+          "form": "[pon]"
+        },
+        {
+          "who": {
+            "ru": "выйди",
+            "en": "go out"
+          },
+          "base": "salir",
+          "form": "[sal]"
+        },
+        {
+          "who": {
+            "ru": "будь",
+            "en": "be"
+          },
+          "base": "ser",
+          "form": "[sé]"
+        },
+        {
+          "who": {
+            "ru": "возьми, держи",
+            "en": "have, take"
+          },
+          "base": "tener",
+          "form": "[ten]"
+        },
+        {
+          "who": {
+            "ru": "приди",
+            "en": "come"
+          },
+          "base": "venir",
+          "form": "[ven]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Незнакомому",
+        "en": "To a stranger"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "подождите",
+            "en": "wait"
+          },
+          "base": "esperar",
+          "form": "esper[e]"
+        },
+        {
+          "who": {
+            "ru": "напишите",
+            "en": "write"
+          },
+          "base": "escribir",
+          "form": "escrib[a]"
+        },
+        {
+          "who": {
+            "ru": "скажите",
+            "en": "tell"
+          },
+          "base": "decir",
+          "form": "dig[a]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Me, lo, la приклеиваются к концу: dime, cómpralo.",
+        "en": "Me, lo, la stick to the end: dime, cómpralo."
+      },
+      "example": {
+        "text": "Di[me] la verdad.",
+        "translation": {
+          "ru": "Скажи мне правду.",
+          "en": "Tell me the truth."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Не делай» устроено иначе, это тема B1.",
+        "en": "“Do not” works in another way, you will meet it at B1."
+      },
+      "example": {
+        "text": "[Ven] aquí.",
+        "translation": {
+          "ru": "Иди сюда.",
+          "en": "Come here."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/imperative/tu-affirmative-regular",
+    "https://elon.io/grammar/spanish-spain/verbs/imperative/tu-affirmative-irregular",
+    "https://elon.io/grammar/spanish-spain/verbs/imperative/usted",
+    "https://elon.io/grammar/spanish-spain/verbs/imperative/affirmative-vosotros",
+    "https://elon.io/grammar/spanish-spain/verbs/imperative/pronouns-affirmative"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

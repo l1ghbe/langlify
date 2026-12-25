@@ -1,0 +1,193 @@
+{
+  "skill": "es.verb.must",
+  "name": "tengo que, hay que",
+  "title": {
+    "ru": "Надо, нужно, можно",
+    "en": "Have to, must, may"
+  },
+  "idea": {
+    "text": {
+      "ru": "Tengo que это «мне надо», дословно «имею что». Меняется только первое слово, дальше глагол из словаря.",
+      "en": "Tengo que is “I have to”, word for word. Only the first word changes, the next verb stays as in the dictionary."
+    },
+    "example": {
+      "text": "[Tengo] [que] irme.",
+      "translation": {
+        "ru": "Мне надо идти.",
+        "en": "I have to go."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Надо кому-то: tengo que, tienes que.",
+        "en": "Somebody has to: tengo que, tienes que."
+      },
+      "example": {
+        "text": "[Tienes] [que] descansar.",
+        "translation": {
+          "ru": "Тебе надо отдохнуть.",
+          "en": "You have to rest."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Надо вообще, всем: hay que. Не меняется.",
+        "en": "People have to, in general: hay que. It never changes."
+      },
+      "example": {
+        "text": "[Hay] [que] pagar en la caja.",
+        "translation": {
+          "ru": "Платить надо на кассе.",
+          "en": "You have to pay at the till."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Можно: se puede. Спросить разрешения: ¿puedo?",
+        "en": "It is allowed: se puede. To ask: ¿puedo?"
+      },
+      "example": {
+        "text": "Aquí no [se] [puede] fumar.",
+        "translation": {
+          "ru": "Здесь нельзя курить.",
+          "en": "You cannot smoke here."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Надо и можно",
+        "en": "Must and may"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мне надо",
+            "en": "I have to"
+          },
+          "base": "yo",
+          "form": "[tengo que] salir"
+        },
+        {
+          "who": {
+            "ru": "ей надо",
+            "en": "she has to"
+          },
+          "base": "ella",
+          "form": "[tiene que] salir"
+        },
+        {
+          "who": {
+            "ru": "надо вообще",
+            "en": "one has to"
+          },
+          "base": null,
+          "form": "[hay que] salir"
+        },
+        {
+          "who": {
+            "ru": "мне нужно",
+            "en": "I need"
+          },
+          "base": "yo",
+          "form": "[necesito] dormir"
+        },
+        {
+          "who": {
+            "ru": "можно",
+            "en": "it is allowed"
+          },
+          "base": null,
+          "form": "[se puede] entrar"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Por и para",
+        "en": "Por and para"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "чтобы",
+            "en": "in order to"
+          },
+          "base": null,
+          "form": "[para] descansar"
+        },
+        {
+          "who": {
+            "ru": "для кого",
+            "en": "for whom"
+          },
+          "base": null,
+          "form": "un regalo [para] ti"
+        },
+        {
+          "who": {
+            "ru": "из-за",
+            "en": "because of"
+          },
+          "base": null,
+          "form": "[por] el ruido"
+        },
+        {
+          "who": {
+            "ru": "за сколько",
+            "en": "in exchange for"
+          },
+          "base": null,
+          "form": "[por] diez euros"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Про совет говорят deberías или puedes: мягче, чем tienes que.",
+        "en": "For advice say deberías or puedes, softer than tienes que."
+      },
+      "example": {
+        "text": "[Deberías] ver esa película.",
+        "translation": {
+          "ru": "Тебе стоит посмотреть этот фильм.",
+          "en": "You should see that film."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Para это цель, por это причина: para aprender, por la lluvia.",
+        "en": "Para is a goal, por is a reason: para aprender, por la lluvia."
+      },
+      "example": {
+        "text": "Estudio [para] trabajar aquí.",
+        "translation": {
+          "ru": "Я учусь, чтобы работать здесь.",
+          "en": "I study to work here."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/periphrastic/tener-que",
+    "https://elon.io/grammar/spanish-spain/verbs/periphrastic/hay-que",
+    "https://elon.io/grammar/spanish-spain/verbs/periphrastic/poder",
+    "https://elon.io/grammar/spanish-spain/verbs/periphrastic/deber",
+    "https://elon.io/grammar/spanish-spain/prepositions/por-vs-para"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,175 @@
+{
+  "skill": "de.verb.imperative",
+  "name": "Imperativ: Komm!",
+  "title": {
+    "ru": "Сделай, сделайте",
+    "en": "Do this, please"
+  },
+  "idea": {
+    "text": {
+      "ru": "Просьба другу короче всего: возьми du kommst, убери du и -st. С незнакомыми просто поменяй слова местами: Kommen Sie!",
+      "en": "The shortest request is for a friend: take du kommst and drop du and -st. With strangers just swap the words: Kommen Sie!"
+    },
+    "example": {
+      "text": "[Komm] bitte!",
+      "translation": {
+        "ru": "Подойди, пожалуйста!",
+        "en": "Come here, please!"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Другу, на «ты»: без du и без -st.",
+        "en": "To a friend: no du and no -st."
+      },
+      "example": {
+        "text": "[Mach] bitte das Fenster zu!",
+        "translation": {
+          "ru": "Закрой, пожалуйста, окно!",
+          "en": "Please close the window!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Нескольким друзьям: как с ihr, но без ihr.",
+        "en": "To several friends: the ihr form without ihr."
+      },
+      "example": {
+        "text": "[Kommt] schnell!",
+        "translation": {
+          "ru": "Идите скорее!",
+          "en": "Come quickly!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "На «вы»: глагол и Sie.",
+        "en": "Politely: the verb and Sie."
+      },
+      "example": {
+        "text": "[Nehmen Sie] bitte Platz!",
+        "translation": {
+          "ru": "Садитесь, пожалуйста!",
+          "en": "Please take a seat!"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Одна просьба, три формы",
+        "en": "One request, three forms"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "другу",
+            "en": "to a friend"
+          },
+          "base": "du kommst",
+          "form": "[Komm]!"
+        },
+        {
+          "who": {
+            "ru": "друзьям",
+            "en": "to friends"
+          },
+          "base": "ihr kommt",
+          "form": "[Kommt]!"
+        },
+        {
+          "who": {
+            "ru": "на «вы»",
+            "en": "politely"
+          },
+          "base": "Sie kommen",
+          "form": "[Kommen Sie]!"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Особые",
+        "en": "Special ones"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "быть",
+            "en": "be"
+          },
+          "base": "sein",
+          "form": "[Sei] ruhig! [Seien Sie] ruhig!"
+        },
+        {
+          "who": {
+            "ru": "брать",
+            "en": "take"
+          },
+          "base": "nehmen",
+          "form": "[Nimm] das!"
+        },
+        {
+          "who": {
+            "ru": "говорить",
+            "en": "speak"
+          },
+          "base": "sprechen",
+          "form": "[Sprich] langsam!"
+        },
+        {
+          "who": {
+            "ru": "есть",
+            "en": "eat"
+          },
+          "base": "essen",
+          "form": "[Iss] das!"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Гласная e меняется на i и здесь: du nimmst, nimm. А вот a остаётся a: du fährst, fahr.",
+        "en": "The change from e to i stays: du nimmst, nimm. But a stays a: du fährst, fahr."
+      },
+      "example": {
+        "text": "[Fahr] langsam!",
+        "translation": {
+          "ru": "Поезжай медленно!",
+          "en": "Drive slowly!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Без bitte просьба звучит как приказ, как и в русском.",
+        "en": "Without bitte a request sounds like an order, as in English."
+      },
+      "example": {
+        "text": "[Warten Sie] bitte!",
+        "translation": {
+          "ru": "Подождите, пожалуйста!",
+          "en": "Please wait!"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/verbs/imperative/overview",
+    "https://elon.io/grammar/german/verbs/imperative/du-form-irregularities",
+    "https://elon.io/grammar/german/verbs/imperative/with-separable-and-reflexive"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

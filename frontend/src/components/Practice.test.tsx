@@ -217,7 +217,7 @@ test("mistakes of all topics are repeated without an intro, each with its own ru
   expect(api.rule).toHaveBeenCalledWith("y");
   await press("Закрыть");
   await press("Закончить");
-  expect(await screen.findByText("Ошибки повторены")).toBeTruthy();
+  expect(await screen.findByText("Повторение закончено")).toBeTruthy();
 });
 
 test("a phrase stays on the screen when it leaves the list of mistakes", async () => {

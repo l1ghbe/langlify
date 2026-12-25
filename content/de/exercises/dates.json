@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.dates",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-dte-001",
+      "kind": "word",
+      "before": "Heute ist der ",
+      "after": " Mai.",
+      "options": [
+        "eins",
+        "ersten",
+        "erste"
+      ],
+      "accepted": [
+        "erste"
+      ],
+      "translation": {
+        "ru": "Сегодня первое мая.",
+        "en": "Today is the first of May."
+      },
+      "reason": {
+        "ru": "Eins, но der erste, как one и first.",
+        "en": "Eins, but der erste, like one and first."
+      },
+      "mistakes": {
+        "eins": {
+          "ru": "Для даты нужно «первый», а не «один».",
+          "en": "A date needs “first”, not “one”."
+        },
+        "ersten": {
+          "ru": "Ersten стоит после am.",
+          "en": "Ersten follows am."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-002",
+      "kind": "word",
+      "before": "Die Party ist am ",
+      "after": " Juli.",
+      "options": [
+        "zehnte",
+        "zehnten",
+        "zehn"
+      ],
+      "accepted": [
+        "zehnten"
+      ],
+      "translation": {
+        "ru": "Вечеринка десятого июля.",
+        "en": "The party is on the tenth of July."
+      },
+      "reason": {
+        "ru": "Когда? Am zehnten.",
+        "en": "When? Am zehnten."
+      },
+      "mistakes": {
+        "zehnte": {
+          "ru": "После am нужно -n: am zehnten.",
+          "en": "After am you need -n: am zehnten."
+        },
+        "zehn": {
+          "ru": "Для даты нужно «десятый».",
+          "en": "A date needs “tenth”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-003",
+      "kind": "word",
+      "before": "",
+      "after": " Januar ist es oft kalt.",
+      "options": [
+        "Im",
+        "Am",
+        "Um"
+      ],
+      "accepted": [
+        "Im"
+      ],
+      "translation": {
+        "ru": "В январе часто холодно.",
+        "en": "It is often cold in January."
+      },
+      "reason": {
+        "ru": "Месяц im, день am, час um.",
+        "en": "A month takes im, a day am, an hour um."
+      },
+      "mistakes": {
+        "Am": {
+          "ru": "Am говорят о дне: am ersten Januar.",
+          "en": "Am is for a day: am ersten Januar."
+        },
+        "Um": {
+          "ru": "Um говорят о часах: um acht.",
+          "en": "Um is for a time: um acht."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-004",
+      "kind": "word",
+      "before": "Nach dem Juni kommt der ",
+      "after": ".",
+      "options": [
+        "Mai",
+        "Januar",
+        "Juli"
+      ],
+      "accepted": [
+        "Juli"
+      ],
+      "translation": {
+        "ru": "После июня идёт июль.",
+        "en": "July comes after June."
+      },
+      "reason": {
+        "ru": "Juni, Juli: только одна буква.",
+        "en": "Juni, Juli: only one letter is different."
+      },
+      "mistakes": {
+        "Mai": {
+          "ru": "Май стоит перед июнем.",
+          "en": "May comes before June."
+        },
+        "Januar": {
+          "ru": "Январь первый месяц года.",
+          "en": "January is the first month of the year."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-005",
+      "kind": "word",
+      "before": "Der letzte Monat im Jahr ist der ",
+      "after": ".",
+      "options": [
+        "März",
+        "Dezember",
+        "Januar"
+      ],
+      "accepted": [
+        "Dezember"
+      ],
+      "translation": {
+        "ru": "Последний месяц в году декабрь.",
+        "en": "The last month of the year is December."
+      },
+      "reason": {
+        "ru": "Der Dezember это декабрь.",
+        "en": "Der Dezember is December."
+      },
+      "mistakes": {
+        "März": {
+          "ru": "Март третий.",
+          "en": "March is the third."
+        },
+        "Januar": {
+          "ru": "Январь первый.",
+          "en": "January is the first."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-006",
+      "kind": "word",
+      "before": "Wann bist du ",
+      "after": "? – Am dritten März.",
+      "options": [
+        "geboren",
+        "gefahren",
+        "gekommen"
+      ],
+      "accepted": [
+        "geboren"
+      ],
+      "translation": {
+        "ru": "Когда ты родился? – Третьего марта.",
+        "en": "When were you born? – On the third of March."
+      },
+      "reason": {
+        "ru": "Ich bin am ... geboren.",
+        "en": "Ich bin am ... geboren."
+      },
+      "mistakes": {
+        "gefahren": {
+          "ru": "Gefahren значит «поехал».",
+          "en": "Gefahren means “went by car or train”."
+        },
+        "gekommen": {
+          "ru": "Спрашивают о дне рождения.",
+          "en": "The question is about a birthday."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-007",
+      "kind": "word",
+      "before": "Heute ist der ",
+      "after": " April.",
+      "options": [
+        "zwanzigte",
+        "zwanzig",
+        "zwanzigste"
+      ],
+      "accepted": [
+        "zwanzigste"
+      ],
+      "translation": {
+        "ru": "Сегодня двадцатое апреля.",
+        "en": "Today is the twentieth of April."
+      },
+      "reason": {
+        "ru": "Zwanzig, der zwanzigste.",
+        "en": "Zwanzig, der zwanzigste."
+      },
+      "mistakes": {
+        "zwanzigte": {
+          "ru": "С двадцати нужно -ste.",
+          "en": "From twenty on you need -ste."
+        },
+        "zwanzig": {
+          "ru": "Для даты нужно «двадцатый».",
+          "en": "A date needs “twentieth”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-008",
+      "kind": "word",
+      "before": "Welches ",
+      "after": " ist heute? – Der fünfte Mai.",
+      "options": [
+        "Monat",
+        "Datum",
+        "Jahr"
+      ],
+      "accepted": [
+        "Datum"
+      ],
+      "translation": {
+        "ru": "Какое сегодня число? – Пятое мая.",
+        "en": "What is the date today? – The fifth of May."
+      },
+      "reason": {
+        "ru": "Das Datum это дата.",
+        "en": "Das Datum is the date."
+      },
+      "mistakes": {
+        "Monat": {
+          "ru": "В ответе целая дата.",
+          "en": "The answer is a whole date."
+        },
+        "Jahr": {
+          "ru": "В ответе день и месяц.",
+          "en": "The answer is a day and a month."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-009",
+      "kind": "word",
+      "before": "Ein Jahr hat zwölf ",
+      "after": ".",
+      "options": [
+        "Monate",
+        "Tage",
+        "Wochen"
+      ],
+      "accepted": [
+        "Monate"
+      ],
+      "translation": {
+        "ru": "В году двенадцать месяцев.",
+        "en": "A year has twelve months."
+      },
+      "reason": {
+        "ru": "Der Monat, die Monate.",
+        "en": "Der Monat, die Monate."
+      },
+      "mistakes": {
+        "Tage": {
+          "ru": "Дней в году 365.",
+          "en": "A year has 365 days."
+        },
+        "Wochen": {
+          "ru": "Недель в году 52.",
+          "en": "A year has 52 weeks."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-010",
+      "kind": "word",
+      "before": "Das ist mein ",
+      "after": " Kaffee heute, nach dem zweiten.",
+      "options": [
+        "drei",
+        "erster",
+        "dritter"
+      ],
+      "accepted": [
+        "dritter"
+      ],
+      "translation": {
+        "ru": "Это мой третий кофе за сегодня, после второго.",
+        "en": "This is my third coffee today, after the second one."
+      },
+      "reason": {
+        "ru": "Drei, но dritte: особая форма, как third.",
+        "en": "Drei, but dritte: a special form, like third."
+      },
+      "mistakes": {
+        "drei": {
+          "ru": "После mein нужно «третий».",
+          "en": "After mein you need “third”."
+        },
+        "erster": {
+          "ru": "После второго идёт третий.",
+          "en": "After the second comes the third."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Um zwölf Uhr.",
+        "Zwölf Monate.",
+        "Am zwölften Oktober."
+      ],
+      "accepted": [
+        "Am zwölften Oktober."
+      ],
+      "say": "Wann hast du Geburtstag?",
+      "translation": {
+        "ru": "Когда у тебя день рождения?",
+        "en": "When is your birthday?"
+      },
+      "reason": {
+        "ru": "«Двенадцатого октября.» О дне рождения отвечают с am.",
+        "en": "“On the twelfth of October.” A birthday is answered with am."
+      },
+      "mistakes": {
+        "Um zwölf Uhr.": {
+          "ru": "Это «В двенадцать часов.» О дне рождения отвечают с am.",
+          "en": "This says “At twelve o'clock.” A birthday is answered with am."
+        },
+        "Zwölf Monate.": {
+          "ru": "Это «Двенадцать месяцев.» О дне рождения отвечают с am.",
+          "en": "This says “Twelve months.” A birthday is answered with am."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Bis August.",
+        "Im Juni.",
+        "Am Abend."
+      ],
+      "accepted": [
+        "Im Juni."
+      ],
+      "say": "Wann beginnt der Sommer?",
+      "translation": {
+        "ru": "Когда начинается лето?",
+        "en": "When does summer start?"
+      },
+      "reason": {
+        "ru": "«В июне.» Месяц говорят с im.",
+        "en": "“In June.” A month goes with im."
+      },
+      "mistakes": {
+        "Bis August.": {
+          "ru": "Это «До августа.» Месяц говорят с im.",
+          "en": "This says “Until August.” A month goes with im."
+        },
+        "Am Abend.": {
+          "ru": "Это «Вечером.» Месяц говорят с im.",
+          "en": "This says “In the evening.” A month goes with im."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-013",
+      "kind": "listen",
+      "accepted": [
+        "Er wohnt im siebten Stock."
+      ],
+      "extra": [
+        "bin",
+        "beginnt"
+      ],
+      "translation": {
+        "ru": "Он живёт на седьмом этаже.",
+        "en": "He lives on the seventh floor."
+      },
+      "reason": {
+        "ru": "siebte: седьмой.",
+        "en": "siebte: seventh."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dte-014",
+      "kind": "listen",
+      "accepted": [
+        "Ich bin im August geboren."
+      ],
+      "extra": [
+        "habe",
+        "zwanzigste"
+      ],
+      "translation": {
+        "ru": "Мой день рождения в августе.",
+        "en": "I was born in August."
+      },
+      "reason": {
+        "ru": "geboren: рождённый.",
+        "en": "geboren: born."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -5,7 +5,7 @@ Status: draft 4.
 ## 1. Goal
 
 A language learning web app that a person can really study with. Polish is the first language,
-German is planned as the second. The app is built for many languages: a language is a folder of
+German is the second and Spanish the third. The app is built for many languages: a language is a folder of
 content, not a copy of the code.
 
 There are two ways through the same content, and one progress history:
@@ -40,7 +40,7 @@ Section 10 says how each of them can be added later.
    Read the rule of the topic before practice, or open it after a mistake.
 5. Compare the cases on one screen: one word, seven jobs, the ending changes in place.
 6. Learn words by theme and level, together with the forms they take in a phrase.
-7. Come back to their own mistakes from all topics when they are due.
+7. Come back to what they have learned, from all topics, before it is forgotten. Mistakes come first.
 8. Play three A1 stories. Answers are given by tapping or typing.
 9. Prepare for B1 (section 3): set the exam date, see which required topics are still open, and
    practise every part of the exam.
@@ -125,10 +125,18 @@ letters and sounds instead of grammar. A level with a mock exam, like the Polish
 - No clock. A question may be skipped. Answers and reasons come at the end, and the reason compares
   with Russian or English where that helps to remember.
 - The result is counted by parts, because one strong part must not hide a weak one: the pass
-  mark is the one of the official exam (50% in Polish, 60% in German), 80% ("confident") is our own measure. Topics with mistakes follow, the
+  mark is the one of the official exam (50% in Polish, 60% in German and Spanish), 80% ("confident") is our own measure. Topics with mistakes follow, the
   ones with more mistakes first.
 - The result is a guide, not a certificate: the test does not check speaking and writing.
 - All tasks are our own. Tasks of official exams and textbooks are never copied.
+- Only Polish has a copy of a state exam. The other languages have level tests, and that is enough.
+
+**Writing and speaking.** The page of A0, A1 and A2 also has short tasks to write and to say, like the ones for
+B1 on the exam tab: the points to cover, useful phrases, a checklist and a sample. A text is saved as a draft. A
+spoken sample can be heard. The user assesses both, and nothing is recorded.
+
+**Everything together.** Each level from A1 ends with a mixed topic: cases and verbs in new sentences, not told
+which rule is needed. It is what a real sentence asks.
 
 **For a new language** it is one file for each level, `content/<language>/levels/<level>.json`, written from
 the official programme of that language, for example the Goethe-Institut for German, the Instituto
@@ -179,15 +187,19 @@ The exam tab has, in this order:
 4. **Mock test:** listening, reading and grammar, one after another, each with its own time. The
    server keeps the time, so a reload does not stop it. A recording can be played twice. Nothing tells
    how it goes until the last part is finished. Then: right answers in each part, whether that is the
-   needed 50%, and every answer with its reason. Our tasks are fewer than at the exam, so the time is
-   shorter too, and the screen says so.
+   needed 50%, and every answer with its reason. There are two versions. The first is short, with less
+   time, and the screen says so. The second is as long as the exam: 25, 45 and 45 minutes, 30 questions in
+   each part, 5 + 5 + 8 tasks. Its kinds of tasks follow the sheets that the State Commission publishes from
+   past sessions (short texts with a, b, c; TAK or NIE; missing pieces; titles; comparing; changing a
+   sentence; prepositions from a box with one extra). The texts are our own.
 
 The app never shows a predicted exam result. It reports only what it measured: listening, reading
 and grammar.
 
 **Recorded speech.** Every text with a button to listen has a file in `content/<language>/audio/`. The files are
 made once, on a laptop, with the free program Piper (`tools/record_speech.py`), so listening sends nothing
-to other services, costs nothing and sounds the same on every device. Each language has a woman's and a
+to other services, costs nothing and sounds the same on every device. Recordings are a
+little slower than real speech, except the B1 stories, which have its speed. Each language has a woman's and a
 man's voice, and people in a dialogue get the one that fits. If a file is missing, the voice of the device
 reads the text; if there is none either, the text is open for reading.
 
@@ -198,7 +210,8 @@ reads the text; if there is none either, the text is open for reading.
   downloads it, so the running app needs no network. When the app moves to a cloud, the same files can go to
   its file storage, and only the place where they are read from changes.
 - Only voices with a free origin are used, and that includes the voice each was trained from. `gosia` and
-  `kerstin` start from Hi-Fi TTS (CC BY 4.0), `darkman` and `thorsten` (medium) from `rdh` (CC0). The voice
+  `kerstin` start from Hi-Fi TTS (CC BY 4.0), `darkman`, `thorsten` (medium) and `davefx` from `rdh` (CC0). The
+  Spanish woman is from the Sharvard Corpus (CC BY 3.0), and the page about Spanish names it. The voice
   `thorsten` (high) and the low ones start from data for research or non-commercial use, so they are not.
 - A synthetic voice is slower and cleaner than a real exam, and the page says so next to the link to
   official recordings. Recordings by real people come later.
@@ -221,7 +234,7 @@ are not shown.
 
 | Content | Amount |
 | --- | --- |
-| A1 stories | 3 |
+| Stories | 11: one for A0, four for A1, three for A2, three for B1 |
 | Case topics | 7: nominative, genitive, dative, accusative, instrumental, locative, vocative |
 | Verb topics | 7: present, past and future tense, verb aspect, the imperative, the conditional, verbs of motion. Aspect has a second part, how to form a pair |
 | Sentence topics | 8: adjectives (A1, A2), pronouns and linking words (A1, A2, B1), groups with a man and comparing (A2), `który`, conditions and reported speech (B1) |
@@ -384,36 +397,63 @@ and not with a full table of cases:
 the family, order and buy, make plans and get there. Each stage mixes words with the one rule that they need.
 Every word and phrase can be heard, and every word topic ends with short talks.
 
-`content/de` has 47 topic parts: 3 at A0, 21 at A1, 12 at A2 and 11 at B1. Nouns are always shown with their
+`content/de` has 64 topic parts: 3 at A0, 27 at A1, 16 at A2 and 18 at B1. Nouns are always shown with their
 article. The A1 themes and words follow the word list of the Goethe-Institut; the sentences are our own.
 
 | Level | Grammar | Themes |
 | --- | --- | --- |
-| A1 | articles, present tense, word order, `nicht` and `kein`, Akkusativ, Dativ, `mein`, verbs that split, the past with `haben` | about me, questions, family, home, food, numbers, shopping, time, town, my day and work, health |
-| A2 | the past with `sein`, `war` and `hatte`, `weil`, `dass`, `wenn`, comparison, `sich`, place and direction, endings of adjectives | travel, invitations, clothes, restaurant, forms and offices |
-| B1 | relative clauses, `würde`, passive, Genitiv, `zu` and `um ... zu`, `obwohl` and `trotzdem` | feelings, looking for a job, opinions, media, environment |
+| A1 | articles, present tense, word order, `nicht` and `kein`, Akkusativ, Dativ, `mein`, verbs that split, requests (`Komm!`), the past with `haben` | about me, questions, family, home, food, numbers, shopping, time, town, my day and work, health, months and dates, messages and forms, free time, weather |
+| A2 | the past with `sein`, `war` and `hatte`, `weil`, `dass`, `wenn`, comparison, `sich`, place and direction, endings of adjectives | travel, invitations, clothes, restaurant, forms and offices, school and exams, looks and character, music, films and sport |
+| B1 | relative clauses, `würde`, passive, Genitiv, `zu` and `um ... zu`, `obwohl` and `trotzdem`, the past in stories (`ging`, `kam`), `nachdem`, `bevor` and `als` | feelings, looking for a job, opinions, media, environment, renting and neighbours, education, insurance and money, traditions and society |
 
 Every level has a page and a test: 17 questions at A0 and 37 at each of A1, A2 and B1. B1 has its own test because
-German has no mock exam yet. The pass mark is 60%, as in the Goethe-Zertifikat. The abilities and themes follow the
+German has no mock exam: only Polish prepares for a state exam. The pass mark is 60%, as in the Goethe-Zertifikat. The abilities and themes follow the
 [programme of the BAMF](https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Integrationskurse/Kurstraeger/KonzepteLeitfaeden/rahmencurriculum-integrationskurs.html)
 and the word lists of the Goethe-Institut. That programme has no grammar by level: for A1 we use the list of the Austrian
 ÖIF, for A2 and B1 the grammar is our own choice.
 
-There are six stories: three at A1, two at A2, one at B1.
+There are 13 stories: one at A0, three at A1, five at A2 and four at B1. Every level has writing and speaking tasks
+(24 in all), and A1, A2 and B1 end with a topic that mixes everything before it.
 
-**What the level pages say is missing:**
+Every ability on the four level pages now leads to a topic.
 
-| Level | No topic yet |
-| --- | --- |
-| A1 | short messages and forms, telling somebody to do something, ordinal numbers and dates, free time, weather |
-| A2 | school and exams, looks and character, sport and music |
-| B1 | the past in stories (`ging`, `kam`), `nachdem`, renting and neighbours, school, insurance and money, traditions |
-
-This is not a full B1 course yet. **Next, in this order:** the missing topics above, one word in every case, second
-parts of the topics that exist, the exam.
+**Next, in this order:** a native speaker reads the texts, one word in every case, second parts of the topics that exist.
 
 Before publishing, LanguageTool checks the spelling and the grammar of all German texts, and the gender of every
 noun is compared with Wiktionary. LanguageTool misses some wrong endings, so it is not enough. No native speaker has read the texts yet.
+
+### Spanish, the first steps
+
+**Which Spanish.** The one of Spain, as in the programme of the Instituto Cervantes: with `vosotros`, `coche` and
+`ordenador`. Where Latin America differs in something important, a note says so.
+
+**What a beginner needs first.**
+
+1. **The end of the verb says who.** `Hablo` is a whole sentence, so `yo` is left out.
+2. **Two verbs for "to be":** `soy` for who and what, `estoy` for how and where. `Hay` is for what exists.
+3. **The article and the adjective follow the noun:** `la casa blanca`, `los coches blancos`.
+4. **Liking works the other way round:** `me gusta`, "it is pleasing to me". Pain works the same: `me duele`.
+5. **A question needs no extra word,** only `¿` and the voice.
+
+`content/es` has 72 topic parts: 3 at A0, 32 at A1, 17 at A2 and 20 at B1. There is a page about the language, four
+keys for Russian and four for English speakers, a page and a test for each of the four levels (17 questions at A0, 37
+at the others, the pass mark is 60%, as in the DELE exam), 17 writing and speaking tasks and eight stories. A1, A2 and
+B1 end with a topic that mixes everything before it. There is no mock exam: only Polish prepares for a state exam.
+
+| Level | Grammar | Themes |
+| --- | --- | --- |
+| A1 | gender, plural, adjectives, `mi` and `su`, `este` and `ese`, present tense, `ser` and `estar`, `hay`, verbs with odd forms and with a new vowel, `gustar`, `me levanto`, `voy a` and `tengo que`, questions, small words | about me, questions, family, looks, home, food, numbers, shopping, time, dates, town, my day and work, health, free time, weather, messages |
+| A2 | `he comido`, `comí`, `comía`, `estoy comiendo`, requests (`ven`, `venga`), `lo`, `la`, `le`, comparison, `hay que`, `por` and `para` | clothes, restaurant, travel, post office and bank, invitations, studying, nature, films and sport |
+| B1 | two pasts in one story, `había comido`, future, `me gustaría`, the subjunctive after a wish, a doubt and `cuando`, `no hagas`, `el que` and `lo que`, `si tuviera`, reported speech, `acabo de` and its family | looking for a job, renting, opinions, feelings, news, the environment, the doctor, money and rights |
+
+The goals and the grammar follow the [curriculum of the Instituto Cervantes](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm).
+Verbs with a new vowel, `me levanto` and `voy a` are at A2 there. We teach them at A1, because nobody can talk about
+their day or their plans without them. The B1 list is on [its own page](https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_b1-b2.htm).
+
+**Next:** a native speaker reads the texts, then more practice in the topics that exist.
+
+LanguageTool has checked the spelling and the grammar, and the gender of every noun is compared with Wiktionary. No
+native speaker has read the texts yet.
 
 ### Checking the Polish without a native speaker
 
@@ -526,12 +566,16 @@ An attempt and its review card are saved in one transaction.
    message: the ending is the point of the exercise.
 4. Return the correct form and one short reason.
 
-### Bringing mistakes back
+### Bringing phrases back
 
 - A wrong answer creates a card, or resets it: it is due in 1 day.
 - The phrase is also repeated at the end of the same practice, until it is answered correctly.
   This does not move the card: it still comes back in 1 day. An answer cannot be undone.
+- A phrase that was right the first time also comes back: it starts from 7 days. One right answer does
+  not mean that a word stays.
 - A correct answer to a due card moves it on: 1 day, then 7 days, then 30 days, then learned.
+- One repetition has at most 20 phrases, so that a week away does not turn into a wall. Mistakes come
+  first, then the rest from the oldest, and topics take turns: a topic must not give away the answer.
 - A correct answer before the due date is saved, but does not move the card.
 - There are no streaks, lives or penalties.
 
@@ -552,11 +596,12 @@ An attempt and its review card are saved in one transaction.
 | `POST /api/exercises/{id}/attempts` | Check an answer and save it |
 | `GET /api/reviews/due` | Cards that are due now |
 | `GET /api/sections/{code}/comparison` | One word in every topic of a section |
-| `GET /api/exams/{code}/test` | The latest try. Tasks only of the part that is running, results only at the end |
-| `POST /api/exams/{code}/test/parts/{part}/start` | Start a part. The first one starts a new try |
-| `PUT /api/exams/{code}/test/parts/{part}/answers` | Save or finish; the server decides whether time is up |
-| `DELETE /api/exams/{code}/test` | Forget an unfinished try |
+| `GET /api/exams/{code}/tests/{test}` | The latest try. Tasks only of the part that is running, results only at the end |
+| `POST /api/exams/{code}/tests/{test}/parts/{part}/start` | Start a part. The first one starts a new try |
+| `PUT /api/exams/{code}/tests/{test}/parts/{part}/answers` | Save or finish; the server decides whether time is up |
+| `DELETE /api/exams/{code}/tests/{test}` | Forget an unfinished try |
 | `PUT /api/exams/{code}/parts/{part}/prompts/{prompt}/draft` | Save the draft of a text and its checklist |
+| `PUT /api/levels/{code}/prompts/{prompt}/draft` | Save the draft of a text for a level |
 | `GET /api/progress` | Results by skill |
 | `PATCH /api/me` | Change the interface or explanation language, the level, the exam or its date |
 | `POST /api/reports` | Report a mistake in the content |
@@ -598,15 +643,20 @@ settings, at `/learn`. The level, the goal, the roadmap, the mistakes and the st
 one starts from its own first question, and everything is in its place after coming back. The list comes
 from the content, so a new language needs no code. The sign-in screen names the languages too.
 
-**Today**, at the top of the home screen: how many mistakes are due, from all topics together, and
+**Today**, at the top of the home screen: how many phrases are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
 roadmap. **The next step is the title** ("Who is it? What is it?"), with one example: the largest words on
 the screen say what to do. After the first answers there is a week: yesterday, today and five days ahead,
 with the number of phrases that come back. It is a reason to return and never a streak.
 
+**The way through a level** has no dead end. When the topics of the user's level are done and nothing is
+due, Today leads to the test of the level (or to the mock exam, if the level has one). After a weak
+result it leads to the topics to repeat and to another try, after a good one to the next level. The test
+is an offer: a link beside it goes on without it.
+
 **A section** shows its topics as large rows on a phone and as a grid on a desktop. Each topic has its
 name, the plain question it answers, one example with the changing part on a block, its levels, and
-its state in words: "4 of 10" or the number of mistakes to repeat. Colour is never the only sign.
+its state in words: "4 of 10" or the number of phrases to repeat. Colour is never the only sign.
 
 A section with more than twelve topics has a filter by level and opens on the level of the user. Its rows
 are compact: only a topic in progress shows its example.
@@ -815,5 +865,10 @@ Two steps, each with its own pull requests:
 12. B1 grammar beyond cases and verbs, in its own section "Sentences", and the first four B1 themes.
     Done. Then the other themes, one pull request for two or three of them.
 13. The missing A1, A2 and B1 topics. Done.
+14. **One language to the end.** No new language starts until Polish goes from zero to B1 without gaps:
+    every level listens, reads, writes and speaks, old phrases come back, and a native speaker has read the
+    texts. Done: repetition and the way through a level, stories at every level, writing and speaking at
+    every level, mixed topics, a full-length mock exam. Left for people: a native speaker. German follows by
+    the same list. Done, except the native speaker; it has level tests and no mock exam.
 
 Each step ends with a version that runs, and a short Python explanation in `docs/python/`.

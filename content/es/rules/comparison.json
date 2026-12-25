@@ -1,0 +1,151 @@
+{
+  "skill": "es.article.comparison",
+  "name": "más que, mejor",
+  "title": {
+    "ru": "Больше, лучше, такой же",
+    "en": "Bigger, better, the same"
+  },
+  "idea": {
+    "text": {
+      "ru": "Одно слово на все случаи: más, «более». Más alto que, «выше, чем». Окончаний, как в русском «выше», учить не надо.",
+      "en": "One word does it all: más. Más alto que is “taller than”, with no special ending."
+    },
+    "example": {
+      "text": "Ana es [más] alta [que] yo.",
+      "translation": {
+        "ru": "Ана выше меня.",
+        "en": "Ana is taller than me."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Больше: más… que. Меньше: menos… que.",
+        "en": "More: más… que. Less: menos… que."
+      },
+      "example": {
+        "text": "El metro es [más] rápido [que] el autobús.",
+        "translation": {
+          "ru": "Метро быстрее автобуса.",
+          "en": "The metro is faster than the bus."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Одинаково: tan alto como. С предметами tanto, tanta.",
+        "en": "The same: tan alto como. With things: tanto, tanta."
+      },
+      "example": {
+        "text": "Es [tan] caro [como] el otro.",
+        "translation": {
+          "ru": "Он такой же дорогой, как другой.",
+          "en": "It is as expensive as the other one."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Самый: el más, la más.",
+        "en": "The most: el más, la más."
+      },
+      "example": {
+        "text": "Es [la] ciudad [más] bonita de España.",
+        "translation": {
+          "ru": "Это самый красивый город Испании.",
+          "en": "It is the prettiest city in Spain."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Особенные",
+        "en": "Special ones"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "хороший, лучше",
+            "en": "good, better"
+          },
+          "base": "bueno",
+          "form": "[mejor]"
+        },
+        {
+          "who": {
+            "ru": "плохой, хуже",
+            "en": "bad, worse"
+          },
+          "base": "malo",
+          "form": "[peor]"
+        },
+        {
+          "who": {
+            "ru": "большой, старше",
+            "en": "big, older"
+          },
+          "base": "grande",
+          "form": "[mayor]",
+          "note": {
+            "ru": "О людях: старше.",
+            "en": "About people: older."
+          }
+        },
+        {
+          "who": {
+            "ru": "маленький, младше",
+            "en": "small, younger"
+          },
+          "base": "pequeño",
+          "form": "[menor]",
+          "note": {
+            "ru": "О людях: младше.",
+            "en": "About people: younger."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Хороший, лучше: bueno, mejor. Más bueno не говорят.",
+        "en": "Good, better: bueno, mejor. Not más bueno."
+      },
+      "example": {
+        "text": "Este vino es [mejor].",
+        "translation": {
+          "ru": "Это вино лучше.",
+          "en": "This wine is better."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Самый в мире» это del mundo, а не en.",
+        "en": "“In the world” is del mundo, not en."
+      },
+      "example": {
+        "text": "Es el mejor bar [del] barrio.",
+        "translation": {
+          "ru": "Это лучший бар в районе.",
+          "en": "It is the best bar in the area."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/adjectives/comparatives",
+    "https://elon.io/grammar/spanish-spain/adjectives/irregular-comparatives",
+    "https://elon.io/grammar/spanish-spain/sentences/irregular-comparatives"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

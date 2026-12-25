@@ -1,0 +1,485 @@
+{
+  "skill": "es.sentence.questions",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/questions/complete-guide",
+    "https://elon.io/grammar/spanish-spain/negation/basic",
+    "https://elon.io/grammar/spanish-spain/negation/double-negation",
+    "https://elon.io/grammar/spanish-spain/questions/por-que",
+    "https://elon.io/grammar/spanish-spain/spelling/punctuation"
+  ],
+  "exercises": [
+    {
+      "id": "es-qst-001",
+      "kind": "word",
+      "before": "¿",
+      "after": " te llamas?",
+      "options": [
+        "Qué",
+        "Quién",
+        "Cómo"
+      ],
+      "accepted": [
+        "Cómo"
+      ],
+      "translation": {
+        "ru": "Как тебя зовут?",
+        "en": "What is your name?"
+      },
+      "reason": {
+        "ru": "По-испански и по-русски одинаково: «как».",
+        "en": "Spanish asks “how”, not “what”."
+      },
+      "mistakes": {
+        "Qué": {
+          "ru": "Имя спрашивают со словом «как».",
+          "en": "The name is asked with “how”."
+        },
+        "Quién": {
+          "ru": "Quién это «кто».",
+          "en": "Quién is “who”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-002",
+      "kind": "word",
+      "before": "¿",
+      "after": " vives? – En Granada.",
+      "options": [
+        "Cuándo",
+        "Dónde",
+        "Adónde"
+      ],
+      "accepted": [
+        "Dónde"
+      ],
+      "translation": {
+        "ru": "Где ты живёшь? – В Гранаде.",
+        "en": "Where do you live? – In Granada."
+      },
+      "reason": {
+        "ru": "Dónde это «где».",
+        "en": "Dónde is “where”."
+      },
+      "mistakes": {
+        "Cuándo": {
+          "ru": "В ответе место, а не время.",
+          "en": "The answer is a place, not a time."
+        },
+        "Adónde": {
+          "ru": "Adónde это «куда».",
+          "en": "Adónde is “where to”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-003",
+      "kind": "word",
+      "before": "Yo ",
+      "after": " carne.",
+      "options": [
+        "no como",
+        "como no",
+        "no comer"
+      ],
+      "accepted": [
+        "no como"
+      ],
+      "translation": {
+        "ru": "Я не ем мясо.",
+        "en": "I do not eat meat."
+      },
+      "reason": {
+        "ru": "No + глагол, как «не ем».",
+        "en": "No + verb: no “do” needed."
+      },
+      "mistakes": {
+        "como no": {
+          "ru": "No стоит перед глаголом.",
+          "en": "No stands before the verb."
+        },
+        "no comer": {
+          "ru": "Нужна форма с лицом: como.",
+          "en": "You need a form with a person: como."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-004",
+      "kind": "word",
+      "before": "¿",
+      "after": " es tu cumpleaños? – El dos de mayo.",
+      "options": [
+        "Dónde",
+        "Quién",
+        "Cuándo"
+      ],
+      "accepted": [
+        "Cuándo"
+      ],
+      "translation": {
+        "ru": "Когда у тебя день рождения? – Второго мая.",
+        "en": "When is your birthday? – On the second of May."
+      },
+      "reason": {
+        "ru": "Cuándo это «когда».",
+        "en": "Cuándo is “when”."
+      },
+      "mistakes": {
+        "Dónde": {
+          "ru": "В ответе дата, а не место.",
+          "en": "The answer is a date, not a place."
+        },
+        "Quién": {
+          "ru": "В ответе дата, а не человек.",
+          "en": "The answer is a date, not a person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-005",
+      "kind": "word",
+      "before": "¿",
+      "after": " estudias español? – Porque voy a vivir en España.",
+      "options": [
+        "Porque",
+        "Por qué",
+        "Cómo"
+      ],
+      "accepted": [
+        "Por qué"
+      ],
+      "translation": {
+        "ru": "Почему ты учишь испанский? – Потому что буду жить в Испании.",
+        "en": "Why are you learning Spanish? – Because I am going to live in Spain."
+      },
+      "reason": {
+        "ru": "¿Por qué? Porque ...",
+        "en": "¿Por qué? Porque ..."
+      },
+      "mistakes": {
+        "Porque": {
+          "ru": "Вопрос пишут отдельно и со знаком.",
+          "en": "The question has two words and a mark."
+        },
+        "Cómo": {
+          "ru": "В ответе причина.",
+          "en": "The answer gives a reason."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-006",
+      "kind": "word",
+      "before": "¿",
+      "after": " personas hay en tu familia?",
+      "options": [
+        "Cuántas",
+        "Cuántos",
+        "Cuánto"
+      ],
+      "accepted": [
+        "Cuántas"
+      ],
+      "translation": {
+        "ru": "Сколько человек в твоей семье?",
+        "en": "How many people are there in your family?"
+      },
+      "reason": {
+        "ru": "La persona, ¿cuántas personas?",
+        "en": "La persona, ¿cuántas personas?"
+      },
+      "mistakes": {
+        "Cuántos": {
+          "ru": "Persona женского рода.",
+          "en": "Persona is feminine."
+        },
+        "Cuánto": {
+          "ru": "Людей считают: нужно -as.",
+          "en": "People are counted, so you need -as."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-007",
+      "kind": "word",
+      "before": "No veo ",
+      "after": ". ¿Hay luz?",
+      "options": [
+        "algo",
+        "nadie",
+        "nada"
+      ],
+      "accepted": [
+        "nada"
+      ],
+      "translation": {
+        "ru": "Я ничего не вижу. Есть свет?",
+        "en": "I cannot see anything. Is there a light?"
+      },
+      "reason": {
+        "ru": "No ... nada: два «нет», как в русском.",
+        "en": "No ... nada: two negatives are fine in Spanish."
+      },
+      "mistakes": {
+        "algo": {
+          "ru": "После no говорят nada.",
+          "en": "After no you say nada."
+        },
+        "nadie": {
+          "ru": "Nadie это «никого», а здесь «ничего».",
+          "en": "Nadie is “nobody”, here you need “nothing”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-008",
+      "kind": "word",
+      "before": "¿",
+      "after": " es esa mujer? – Es mi jefa.",
+      "options": [
+        "Qué",
+        "Quién",
+        "Cuál"
+      ],
+      "accepted": [
+        "Quién"
+      ],
+      "translation": {
+        "ru": "Кто эта женщина? – Это моя начальница.",
+        "en": "Who is that woman? – She is my boss."
+      },
+      "reason": {
+        "ru": "Quién это «кто».",
+        "en": "Quién is “who”."
+      },
+      "mistakes": {
+        "Qué": {
+          "ru": "Спрашивают о человеке.",
+          "en": "The question is about a person."
+        },
+        "Cuál": {
+          "ru": "О человеке спрашивают quién.",
+          "en": "For a person you ask quién."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-009",
+      "kind": "word",
+      "before": "¿Hablas ruso? – ",
+      "after": ", no hablo ruso.",
+      "options": [
+        "No",
+        "Sí",
+        "Nada"
+      ],
+      "accepted": [
+        "No"
+      ],
+      "translation": {
+        "ru": "Ты говоришь по-русски? – Нет, не говорю.",
+        "en": "Do you speak Russian? – No, I do not."
+      },
+      "reason": {
+        "ru": "Первое no отвечает, второе отрицает глагол.",
+        "en": "The first no answers, the second one negates the verb."
+      },
+      "mistakes": {
+        "Sí": {
+          "ru": "Дальше стоит no hablo.",
+          "en": "The answer goes on with no hablo."
+        },
+        "Nada": {
+          "ru": "Nada это «ничего».",
+          "en": "Nada is “nothing”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-010",
+      "kind": "word",
+      "before": "¿",
+      "after": " quieres tomar? – Una limonada.",
+      "options": [
+        "Que",
+        "Quién",
+        "Qué"
+      ],
+      "accepted": [
+        "Qué"
+      ],
+      "translation": {
+        "ru": "Что ты будешь пить? – Лимонад.",
+        "en": "What would you like to drink? – A lemonade."
+      },
+      "reason": {
+        "ru": "Qué со знаком это «что?».",
+        "en": "Qué with the mark is “what?”."
+      },
+      "mistakes": {
+        "Que": {
+          "ru": "В вопросе нужен знак: qué.",
+          "en": "A question needs the mark: qué."
+        },
+        "Quién": {
+          "ru": "В ответе напиток, а не человек.",
+          "en": "The answer is a drink, not a person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-011",
+      "kind": "order",
+      "accepted": [
+        "¿Por qué no vienes a la fiesta?",
+        "¿Por qué a la fiesta no vienes?"
+      ],
+      "extra": [
+        "porque"
+      ],
+      "translation": {
+        "ru": "Почему ты не идёшь на вечеринку?",
+        "en": "Why are you not coming to the party?"
+      },
+      "reason": {
+        "ru": "Por qué отдельно, no перед глаголом.",
+        "en": "Por qué in two words, no before the verb."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-012",
+      "kind": "order",
+      "accepted": [
+        "Mi hermano no tiene coche."
+      ],
+      "extra": [
+        "nada"
+      ],
+      "translation": {
+        "ru": "У моего брата нет машины.",
+        "en": "My brother does not have a car."
+      },
+      "reason": {
+        "ru": "No tiene coche: без артикля.",
+        "en": "No tiene coche: no article."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-013",
+      "kind": "correct",
+      "accepted": [
+        "¿Cuántas personas hay aquí?"
+      ],
+      "wrong": "¿Cuánto personas hay aquí?",
+      "translation": {
+        "ru": "Сколько здесь человек?",
+        "en": "How many people are there here?"
+      },
+      "reason": {
+        "ru": "La persona, значит cuántas.",
+        "en": "La persona, so cuántas."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-qst-014",
+      "kind": "translate",
+      "accepted": [
+        "¿Dónde está la estación?"
+      ],
+      "hint": "dónde, estar, estación",
+      "translation": {
+        "ru": "Где вокзал?",
+        "en": "Where is the station?"
+      },
+      "reason": {
+        "ru": "О месте: estar, и артикль la.",
+        "en": "Location takes estar, and do not forget la."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

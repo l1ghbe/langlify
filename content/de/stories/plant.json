@@ -1,0 +1,270 @@
+{
+  "story": "de.story.plant",
+  "level": "B1",
+  "position": 10,
+  "title": {
+    "ru": "Поливай её, пожалуйста",
+    "en": "Please water it"
+  },
+  "about": {
+    "ru": "Соседка уехала на три недели и оставила тебе самое дорогое: цветок.",
+    "en": "Your flatmate has left for three weeks and trusted you with her dearest thing: a plant."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Bevor deine Mitbewohnerin Clara in den Urlaub fuhr, stellte sie dir eine Pflanze auf den Tisch.",
+      "translation": {
+        "ru": "Перед тем как твоя соседка Клара уехала в отпуск, она поставила тебе на стол цветок.",
+        "en": "Before your flatmate Clara went on holiday, she put a plant on your table."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Clara",
+      "text": "Das ist Günther. Er ist mir sehr wichtig. Kümmerst du dich um ihn?",
+      "translation": {
+        "ru": "Это Гюнтер. Он мне очень дорог. Позаботишься о нём?",
+        "en": "This is Günther. He means a lot to me. Will you look after him?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Пообещай: «я позабочусь о нём»",
+        "en": "Promise: “I will take care of him”"
+      },
+      "before": "Klar, ich kümmere mich ",
+      "after": " ihn.",
+      "options": [
+        "für",
+        "auf",
+        "um"
+      ],
+      "accepted": [
+        "um"
+      ],
+      "translation": {
+        "ru": "Конечно, я о нём позабочусь.",
+        "en": "Sure, I will take care of him."
+      },
+      "why": {
+        "ru": "Sich kümmern всегда с um: um ihn. Запоминай их вместе.",
+        "en": "Sich kümmern always goes with um: um ihn. Learn them together."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "In der ersten Woche hast du Günther jeden Tag gegossen. Er sah immer gleich aus.",
+      "translation": {
+        "ru": "В первую неделю ты каждый день поливаешь Гюнтера. Он выглядит всегда одинаково.",
+        "en": "In the first week you watered Günther every day. He always looked the same."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "In der zweiten Woche machtest du dir Sorgen. Er wuchs nicht.",
+      "translation": {
+        "ru": "На второй неделе ты начинаешь волноваться. Он не растёт.",
+        "en": "In the second week you got worried. He was not growing."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ты звонишь в цветочный магазин. Скажи: «цветок, который стоит у меня на столе, не растёт»",
+        "en": "You call a flower shop. Say: “the plant that is on my table is not growing”"
+      },
+      "before": "Die Pflanze, ",
+      "after": " auf meinem Tisch steht, wächst nicht.",
+      "options": [
+        "die",
+        "der",
+        "das"
+      ],
+      "accepted": [
+        "die"
+      ],
+      "translation": {
+        "ru": "Цветок, который стоит у меня на столе, не растёт.",
+        "en": "The plant that is on my table is not growing."
+      },
+      "why": {
+        "ru": "Die Pflanze женского рода и сама стоит на столе: die.",
+        "en": "Die Pflanze is feminine and it is the one standing there: die."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Verkäufer",
+      "text": "Hat sie genug Licht? Sonst sollten Sie sie ans Fenster stellen.",
+      "translation": {
+        "ru": "Ей хватает света? Иначе её стоит поставить к окну.",
+        "en": "Does it get enough light? If not, you should put it by the window."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что цветок стоит у окна, хотя там холодно",
+        "en": "Say that it is by the window although it is cold there"
+      },
+      "before": "Sie steht schon am Fenster, ",
+      "after": " es dort kalt ist.",
+      "options": [
+        "weil",
+        "obwohl",
+        "damit"
+      ],
+      "accepted": [
+        "obwohl"
+      ],
+      "translation": {
+        "ru": "Она уже стоит у окна, хотя там холодно.",
+        "en": "It is already by the window, although it is cold there."
+      },
+      "why": {
+        "ru": "Холод мешает, но не остановил: obwohl. Глагол ist уходит в конец.",
+        "en": "The cold speaks against it: obwohl. The verb ist goes to the end."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Verkäufer",
+      "text": "Dann sprechen Sie mit ihr. Das klingt komisch, aber manchen Leuten hilft es.",
+      "translation": {
+        "ru": "Тогда поговорите с ней. Звучит странно, но некоторым людям помогает.",
+        "en": "Then talk to it. It sounds funny, but it helps some people."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Also hast du Günther jeden Abend aus der Zeitung vorgelesen. Am Sonntag kam Clara zurück.",
+      "translation": {
+        "ru": "И ты каждый вечер читаешь Гюнтеру газету вслух. В воскресенье вернулась Клара.",
+        "en": "So every evening you read the newspaper to Günther. On Sunday Clara came back."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Clara",
+      "text": "Wie geht es Günther?",
+      "translation": {
+        "ru": "Как там Гюнтер?",
+        "en": "How is Günther?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи честно: если бы он рос, тебе было бы спокойнее",
+        "en": "Be honest: if he grew, you would be calmer"
+      },
+      "before": "Wenn er wachsen würde, ",
+      "after": " ich ruhiger.",
+      "options": [
+        "bin",
+        "war",
+        "wäre"
+      ],
+      "accepted": [
+        "wäre"
+      ],
+      "translation": {
+        "ru": "Если бы он рос, мне было бы спокойнее.",
+        "en": "If he grew, I would be calmer."
+      },
+      "why": {
+        "ru": "Нереальное условие: wenn … würde, а во второй части wäre, «было бы».",
+        "en": "An unreal condition: wenn … würde, and wäre, “would be”, in the other part."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Clara sah dich lange an. Dann fing sie an zu lachen.",
+      "translation": {
+        "ru": "Клара долго на тебя смотрела. А потом начала смеяться.",
+        "en": "Clara looked at you for a long time. Then she began to laugh."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Clara",
+      "text": "Er wächst nicht, weil er aus Plastik ist! Du solltest ihn doch nur abstauben!",
+      "translation": {
+        "ru": "Он не растёт, потому что он из пластика! С него надо было просто вытирать пыль!",
+        "en": "He is not growing because he is made of plastic! You only had to dust him!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси: «почему ты мне этого не сказала?»",
+        "en": "Ask: “why did you not tell me?”"
+      },
+      "before": "Warum hast du mir das nicht ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "gesagt"
+      ],
+      "translation": {
+        "ru": "Почему ты мне этого не сказала?",
+        "en": "Why did you not tell me?"
+      },
+      "why": {
+        "ru": "Прошедшее с haben: sagen, gesagt, и стоит оно в конце.",
+        "en": "The past with haben: sagen, gesagt, and it goes to the end."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Clara",
+      "text": "Du hast so nett mit ihm geredet! Ich habe euch gestern am Telefon gehört.",
+      "translation": {
+        "ru": "Как мило ты с ним разговариваешь! Я вчера слышала вас по телефону.",
+        "en": "You talked to him so nicely! I heard you two on the phone yesterday."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что будешь читать ему и дальше",
+        "en": "Say that you will go on reading to him"
+      },
+      "before": "Ich lese ihm trotzdem weiter ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "vor"
+      ],
+      "translation": {
+        "ru": "Я всё равно буду ему читать.",
+        "en": "I will go on reading to him anyway."
+      },
+      "why": {
+        "ru": "Vorlesen разрывается: ich lese … vor, «читаю вслух».",
+        "en": "Vorlesen splits: ich lese … vor, “I read aloud”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Seitdem ist Günther die klügste Pflanze im ganzen Haus.",
+      "translation": {
+        "ru": "С тех пор Гюнтер самый умный цветок во всём доме.",
+        "en": "Since then Günther has been the cleverest plant in the whole building."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

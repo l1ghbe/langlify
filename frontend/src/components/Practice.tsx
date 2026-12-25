@@ -15,7 +15,7 @@ import { SentenceExercise } from "./SentenceExercise";
 import { Skeleton } from "./Skeleton";
 import { TopicButton } from "./TopicButton";
 
-/** Mistakes that are due come first, then the phrases not seen yet, and today's mistakes at the end. */
+/** Phrases that are due come first, then the phrases not seen yet, and today's mistakes at the end. */
 export function buildQueue(exercises: Exercise[]): string[] {
   const idsIn = (state: Exercise["state"]) =>
     exercises.filter((exercise) => exercise.state === state).map((exercise) => exercise.id);
@@ -46,7 +46,7 @@ export function learnedFrom(exercise: Exercise, solution: string): Learned | nul
 }
 
 interface Props {
-  /** null: mistakes that are due, from all topics. */
+  /** null: what is due, from all topics. */
   skillCode: string | null;
   back?: { href: string; title: string } | undefined;
   following?: { href: string; title: string; name: string } | undefined;

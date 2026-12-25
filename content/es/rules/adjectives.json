@@ -1,0 +1,152 @@
+{
+  "skill": "es.article.adjectives",
+  "name": "bueno, buena",
+  "title": {
+    "ru": "Какой он? Какая она?",
+    "en": "What is it like?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Прилагательное повторяет конец слова: libro nuevo, casa nueva. В русском так же: новый, новая. Но место другое: оно стоит после предмета.",
+      "en": "The describing word copies the ending of the noun: libro nuevo, casa nueva. And it comes after the noun: “a car red”."
+    },
+    "example": {
+      "text": "Una casa blanc[a].",
+      "translation": {
+        "ru": "Белый дом.",
+        "en": "A white house."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "На -o: четыре формы.",
+        "en": "With -o there are four forms."
+      },
+      "example": {
+        "text": "El café está fr[ío] y la sopa está fr[ía].",
+        "translation": {
+          "ru": "Кофе холодный, и суп холодный.",
+          "en": "The coffee is cold and the soup is cold."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "На -e и на согласную: одна форма для мужского и женского.",
+        "en": "With -e or a consonant one form serves both."
+      },
+      "example": {
+        "text": "Un hotel [grande] y una ciudad [grande].",
+        "translation": {
+          "ru": "Большой отель и большой город.",
+          "en": "A big hotel and a big city."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Много предметов: добавь -s или -es.",
+        "en": "For many things add -s or -es."
+      },
+      "example": {
+        "text": "Los zapatos son negro[s].",
+        "translation": {
+          "ru": "Ботинки чёрные.",
+          "en": "The shoes are black."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Как меняется конец",
+        "en": "How the ending changes"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он",
+            "en": "masculine"
+          },
+          "base": "alto",
+          "form": "un chico alt[o]"
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "feminine"
+          },
+          "base": "alto",
+          "form": "una chica alt[a]"
+        },
+        {
+          "who": {
+            "ru": "они",
+            "en": "masculine, many"
+          },
+          "base": "alto",
+          "form": "unos chicos alt[os]"
+        },
+        {
+          "who": {
+            "ru": "они, только женщины",
+            "en": "feminine, many"
+          },
+          "base": "alto",
+          "form": "unas chicas alt[as]"
+        },
+        {
+          "who": {
+            "ru": "на -e не меняется",
+            "en": "-e does not change"
+          },
+          "base": "grande",
+          "form": "una casa grand[e]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Национальность на согласную всё же получает -a: español, española. Пишут с маленькой буквы.",
+        "en": "Nationalities in a consonant still get -a: español, española. They have a small letter."
+      },
+      "example": {
+        "text": "Marta es español[a].",
+        "translation": {
+          "ru": "Марта испанка.",
+          "en": "Marta is Spanish."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Перед мужским словом bueno и malo теряют -o: un buen día.",
+        "en": "Before a masculine noun bueno and malo lose their -o: un buen día."
+      },
+      "example": {
+        "text": "Es un [buen] restaurante.",
+        "translation": {
+          "ru": "Это хороший ресторан.",
+          "en": "It is a good restaurant."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/adjectives/four-form",
+    "https://elon.io/grammar/spanish-spain/adjectives/two-form",
+    "https://elon.io/grammar/spanish-spain/adjectives/position",
+    "https://elon.io/grammar/spanish-spain/adjectives/nationality"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

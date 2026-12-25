@@ -5,7 +5,7 @@ from hashlib import sha256
 from pathlib import Path
 from typing import NamedTuple
 
-from app.content import ChoiceExercise, Content, StoryAnswer
+from app.content import ChoiceExercise, Content, ExamPrompt, StoryAnswer
 
 
 class Line(NamedTuple):
@@ -13,6 +13,8 @@ class Line(NamedTuple):
     text: str
     # Who says it. The recorder chooses a voice that fits the name.
     speaker: str | None = None
+    # At the speed of life, for people who are ready for it.
+    is_natural: bool = False
 
 
 def file_name(text: str) -> str:
@@ -27,6 +29,14 @@ def recording(content_dir: Path, language: str, text: str) -> Path:
 def without_marks(text: str) -> str:
     """ "Piję kaw[ę]." is read as "Piję kawę." """
     return text.replace("[", "").replace("]", "")
+
+
+def _samples(language: str, prompts: list[ExamPrompt]) -> Iterator[Line]:
+    """A sample of speaking has to be heard, and one of writing does not."""
+    for prompt in prompts:
+        if prompt.words is None:
+            for paragraph in prompt.sample:
+                yield Line(language, paragraph)
 
 
 def spoken_lines(content: Content) -> Iterator[Line]:
@@ -49,18 +59,24 @@ def spoken_lines(content: Content) -> Iterator[Line]:
     for story in content.stories:
         for step in story.steps:
             speaker = None if isinstance(step, StoryAnswer) else step.speaker
-            yield Line(story.story.split(".")[0], step.text, speaker)
+            yield Line(story.story.split(".")[0], step.text, speaker, story.is_natural)
     for exam in content.exams:
         language = exam.exam.split(".")[0]
         heard = [task for item in exam.practice if item.part == "listening" for task in item.tasks]
-        if exam.test:
-            heard += [
-                task for part in exam.test.parts if part.part == "listening" for task in part.tasks
-            ]
+        heard += [
+            task
+            for test in exam.tests
+            for part in test.parts
+            if part.part == "listening"
+            for task in part.tasks
+        ]
+        for item in exam.practice:
+            yield from _samples(language, item.prompts)
         for task in heard:
             for line in task.lines:
                 yield Line(language, line.text, line.speaker)
     for level in content.levels:
+        yield from _samples(level.language, level.prompts)
         for area in level.areas:
             if area.is_heard:
                 for heard_task in area.tasks:

@@ -1,0 +1,159 @@
+{
+  "skill": "es.verb.gustar",
+  "name": "me gusta",
+  "title": {
+    "ru": "Мне нравится",
+    "en": "What I like"
+  },
+  "idea": {
+    "text": {
+      "ru": "Устроено как в русском: «мне нравится кофе», me gusta el café. Кофе «нравится», а не я его люблю. Если предметов много: me gustan.",
+      "en": "Turn the English around: not “I like coffee” but “coffee pleases me”. One thing: me gusta. Many things: me gustan."
+    },
+    "example": {
+      "text": "[Me gusta] el café.",
+      "translation": {
+        "ru": "Мне нравится кофе.",
+        "en": "I like coffee."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Один предмет или действие: gusta.",
+        "en": "One thing or an action: gusta."
+      },
+      "example": {
+        "text": "Me [gusta] cocinar.",
+        "translation": {
+          "ru": "Мне нравится готовить.",
+          "en": "I like cooking."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Много предметов: gustan.",
+        "en": "Many things: gustan."
+      },
+      "example": {
+        "text": "Me [gustan] los perros.",
+        "translation": {
+          "ru": "Мне нравятся собаки.",
+          "en": "I like dogs."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кому: me, te, le, nos, os, les.",
+        "en": "Who likes it: me, te, le, nos, os, les."
+      },
+      "example": {
+        "text": "¿[Te] gusta el té?",
+        "translation": {
+          "ru": "Тебе нравится чай?",
+          "en": "Do you like tea?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Кому нравится",
+        "en": "Who likes it"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мне",
+            "en": "I like"
+          },
+          "base": "a mí",
+          "form": "[me] gusta"
+        },
+        {
+          "who": {
+            "ru": "тебе",
+            "en": "you like, a friend"
+          },
+          "base": "a ti",
+          "form": "[te] gusta"
+        },
+        {
+          "who": {
+            "ru": "ему, ей, вам",
+            "en": "he, she, polite you"
+          },
+          "base": "a él, a ella, a usted",
+          "form": "[le] gusta"
+        },
+        {
+          "who": {
+            "ru": "нам",
+            "en": "we like"
+          },
+          "base": "a nosotros",
+          "form": "[nos] gusta"
+        },
+        {
+          "who": {
+            "ru": "вам, друзья",
+            "en": "you like, friends"
+          },
+          "base": "a vosotros",
+          "form": "[os] gusta"
+        },
+        {
+          "who": {
+            "ru": "им, вам",
+            "en": "they, polite you"
+          },
+          "base": "a ellos, a ustedes",
+          "form": "[les] gusta"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "El и la нужны, даже если речь обо всём кофе на свете.",
+        "en": "Keep el or la, even for coffee in general."
+      },
+      "example": {
+        "text": "Me gusta [la] música.",
+        "translation": {
+          "ru": "Мне нравится музыка.",
+          "en": "I like music."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Le это и «ему», и «ей», поэтому имя добавляют с a: A Marta le gusta.",
+        "en": "Le is “him” and “her”, so a name is added with a: A Marta le gusta."
+      },
+      "example": {
+        "text": "[A] Marta [le] gusta bailar.",
+        "translation": {
+          "ru": "Марте нравится танцевать.",
+          "en": "Marta likes dancing."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/pronouns/gustar-type-verbs",
+    "https://elon.io/grammar/spanish-spain/errors/gustar-inversion",
+    "https://elon.io/grammar/spanish-spain/pronouns/indirect-object"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

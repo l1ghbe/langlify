@@ -1,0 +1,192 @@
+{
+  "skill": "es.verb.conditional",
+  "name": "me gustaría",
+  "title": {
+    "ru": "Я бы хотел",
+    "en": "I would like"
+  },
+  "idea": {
+    "text": {
+      "ru": "Это «бы». Глагол целиком плюс -ía: hablaría, «я бы поговорил». Вежливая просьба звучит мягче.",
+      "en": "This is “would”. The whole verb plus -ía: hablaría, “I would speak”. It makes a request softer."
+    },
+    "example": {
+      "text": "Me gustar[ía] viajar más.",
+      "translation": {
+        "ru": "Я бы хотел больше путешествовать.",
+        "en": "I would like to travel more."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Мечта: me gustaría, me encantaría.",
+        "en": "A dream: me gustaría, me encantaría."
+      },
+      "example": {
+        "text": "Me encantar[ía] vivir aquí.",
+        "translation": {
+          "ru": "Я бы с радостью жил здесь.",
+          "en": "I would love to live here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вежливая просьба: ¿podría…?, ¿le importaría…?",
+        "en": "A polite request: ¿podría…?, ¿le importaría…?"
+      },
+      "example": {
+        "text": "¿Podr[ía] ayudarme?",
+        "translation": {
+          "ru": "Вы не могли бы мне помочь?",
+          "en": "Could you help me?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Совет: yo que tú, на твоём месте.",
+        "en": "Advice: yo que tú, if I were you."
+      },
+      "example": {
+        "text": "Yo que tú, hablar[ía] con ella.",
+        "translation": {
+          "ru": "На твоём месте я бы с ней поговорил.",
+          "en": "If I were you, I would talk to her."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Хвосты для всех",
+        "en": "Tails for all verbs"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я, он, она",
+            "en": "I, he, she"
+          },
+          "base": "yo, él, ella",
+          "form": "hablar[ía]"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "base": "tú",
+          "form": "hablar[ías]"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "nosotros",
+          "form": "hablar[íamos]"
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, friends"
+          },
+          "base": "vosotros",
+          "form": "hablar[íais]"
+        },
+        {
+          "who": {
+            "ru": "они, вы",
+            "en": "they, polite you"
+          },
+          "base": "ellos, ustedes",
+          "form": "hablar[ían]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Готовые фразы",
+        "en": "Ready phrases"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я бы хотел",
+            "en": "I would like"
+          },
+          "base": null,
+          "form": "[me gustaría] hablar"
+        },
+        {
+          "who": {
+            "ru": "вы не могли бы",
+            "en": "could you"
+          },
+          "base": null,
+          "form": "¿[podría] repetir?"
+        },
+        {
+          "who": {
+            "ru": "вы не против",
+            "en": "would you mind"
+          },
+          "base": null,
+          "form": "¿[le importaría] esperar?"
+        },
+        {
+          "who": {
+            "ru": "тебе стоило бы",
+            "en": "you should"
+          },
+          "base": null,
+          "form": "[deberías] dormir"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Я и он совпадают: yo iría, él iría.",
+        "en": "“I” and “he” look the same: yo iría, él iría."
+      },
+      "example": {
+        "text": "Ana no lo har[ía].",
+        "translation": {
+          "ru": "Ана бы так не сделала.",
+          "en": "Ana would not do it."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Начало то же, что в будущем: tendré, tendría.",
+        "en": "The beginning is the same as in the future: tendré, tendría."
+      },
+      "example": {
+        "text": "Yo no lo [dir]ía.",
+        "translation": {
+          "ru": "Я бы так не сказал.",
+          "en": "I would not say that."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/conditional/regular",
+    "https://elon.io/grammar/spanish-spain/verbs/conditional/irregular-stems",
+    "https://elon.io/grammar/spanish-spain/verbs/conditional/usage-polite",
+    "https://elon.io/grammar/spanish-spain/verbs/conditional/usage-hypothetical"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

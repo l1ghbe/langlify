@@ -1,0 +1,230 @@
+{
+  "story": "es.story.dog",
+  "level": "A2",
+  "position": 5,
+  "title": {
+    "ru": "Капризный пёс",
+    "en": "The fussy dog"
+  },
+  "about": {
+    "ru": "Ты привёл к ветеринару соседского пса, а он ведёт себя странно.",
+    "en": "You take your neighbour's dog to the vet, and it behaves strangely."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tu vecina está de viaje y tú cuidas a su perro, Trueno.",
+      "translation": {
+        "ru": "Соседка уехала, и ты присматриваешь за её псом по кличке Гром.",
+        "en": "Your neighbour is away and you are looking after her dog, Trueno."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Veterinaria",
+      "text": "¿Qué le pasa a Trueno?",
+      "translation": {
+        "ru": "Что случилось с Громом?",
+        "en": "What is wrong with Trueno?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что он не ел три дня",
+        "en": "Say he has not eaten for three days"
+      },
+      "before": "No ",
+      "after": " comido en tres días.",
+      "options": [
+        "he",
+        "hay",
+        "ha"
+      ],
+      "accepted": [
+        "ha"
+      ],
+      "translation": {
+        "ru": "Он три дня не ел.",
+        "en": "He has not eaten for three days."
+      },
+      "why": {
+        "ru": "Он: ha comido.",
+        "en": "He: ha comido."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Veterinaria",
+      "text": "¿Y qué come normalmente?",
+      "translation": {
+        "ru": "А что он обычно ест?",
+        "en": "And what does he usually eat?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что даёшь ему корм, но он не хочет",
+        "en": "Say you give him his food but he does not want it"
+      },
+      "before": "",
+      "after": " doy su comida, pero no la quiere.",
+      "options": [
+        "Le",
+        "La",
+        "Se"
+      ],
+      "accepted": [
+        "Le"
+      ],
+      "translation": {
+        "ru": "Я даю ему его корм, но он его не хочет.",
+        "en": "I give him his food, but he does not want it."
+      },
+      "why": {
+        "ru": "Кому? Le.",
+        "en": "To whom? Le."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Trueno mira la mesa de la doctora. Encima hay un bocadillo.",
+      "translation": {
+        "ru": "Гром смотрит на стол врача. На нём бутерброд.",
+        "en": "Trueno looks at the vet's desk. There is a sandwich on it."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Veterinaria",
+      "text": "Vamos a llamar a la dueña.",
+      "translation": {
+        "ru": "Давайте позвоним хозяйке.",
+        "en": "Let us call the owner."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Vecina",
+      "text": "¿Trueno? Antes comía pienso, pero ahora solo come jamón.",
+      "translation": {
+        "ru": "Гром? Раньше он ел корм, но теперь ест только хамон.",
+        "en": "Trueno? He used to eat dog food, but now he only eats ham."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, почему она не сказала тебе раньше",
+        "en": "Ask why she did not tell you before"
+      },
+      "before": "¿Por qué no me lo ",
+      "after": " antes?",
+      "options": [
+        "ha decido",
+        "ha dicho",
+        "dicho"
+      ],
+      "accepted": [
+        "ha dicho"
+      ],
+      "translation": {
+        "ru": "Почему вы не сказали мне этого раньше?",
+        "en": "Why have you not told me before?"
+      },
+      "why": {
+        "ru": "Decir: dicho.",
+        "en": "Decir: dicho."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Vecina",
+      "text": "Me daba vergüenza.",
+      "translation": {
+        "ru": "Мне было стыдно.",
+        "en": "I was embarrassed."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Trueno está comiendo el bocadillo de la doctora.",
+      "translation": {
+        "ru": "Гром ест бутерброд врача.",
+        "en": "Trueno is eating the vet's sandwich."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Крикни ему: «Гром, иди сюда!»",
+        "en": "Shout: “Trueno, come here!”"
+      },
+      "before": "¡Trueno, ",
+      "after": " aquí!",
+      "options": [],
+      "accepted": [
+        "ven"
+      ],
+      "translation": {
+        "ru": "Гром, иди сюда!",
+        "en": "Trueno, come here!"
+      },
+      "why": {
+        "ru": "Venir: ven.",
+        "en": "Venir: ven."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Veterinaria",
+      "text": "No está enfermo. Tiene mejor gusto que yo.",
+      "translation": {
+        "ru": "Он не болен. У него вкус лучше, чем у меня.",
+        "en": "He is not ill. He has better taste than me."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, сколько надо заплатить",
+        "en": "Ask how much you have to pay"
+      },
+      "before": "¿Cuánto ",
+      "after": " que pagar?",
+      "options": [
+        "tener",
+        "debo",
+        "tengo"
+      ],
+      "accepted": [
+        "tengo"
+      ],
+      "translation": {
+        "ru": "Сколько я должен заплатить?",
+        "en": "How much do I have to pay?"
+      },
+      "why": {
+        "ru": "Tengo que: мне надо.",
+        "en": "Tengo que: I have to."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Veterinaria",
+      "text": "Nada. Pero me debe un bocadillo de jamón.",
+      "translation": {
+        "ru": "Ничего. Но вы должны мне бутерброд с хамоном.",
+        "en": "Nothing. But you owe me a ham sandwich."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,216 @@
+{
+  "skill": "es.verb.future",
+  "name": "hablaré",
+  "title": {
+    "ru": "Обещания и прогнозы",
+    "en": "Promises and forecasts"
+  },
+  "idea": {
+    "text": {
+      "ru": "Бери глагол целиком и добавляй хвост: hablar + é. Хвост одинаковый для всех глаголов.",
+      "en": "Take the whole verb and add a tail: hablar + é. The tails are the same for every verb."
+    },
+    "example": {
+      "text": "Te llamar[é] mañana.",
+      "translation": {
+        "ru": "Я позвоню тебе завтра.",
+        "en": "I will call you tomorrow."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Обещание или решение: te ayudaré.",
+        "en": "A promise or decision: te ayudaré."
+      },
+      "example": {
+        "text": "No se lo dir[é] a nadie.",
+        "translation": {
+          "ru": "Я никому не скажу.",
+          "en": "I will not tell anybody."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Прогноз: погода, жизнь через десять лет.",
+        "en": "A forecast: the weather, life in ten years."
+      },
+      "example": {
+        "text": "Mañana llover[á] en el norte.",
+        "translation": {
+          "ru": "Завтра на севере будет дождь.",
+          "en": "It will rain in the north tomorrow."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Догадка о том, что сейчас: «наверное, часов пять».",
+        "en": "A guess about now: “it must be about five”."
+      },
+      "example": {
+        "text": "Ser[án] las cinco.",
+        "translation": {
+          "ru": "Сейчас, наверное, часов пять.",
+          "en": "It must be about five."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Хвосты для всех",
+        "en": "Tails for all verbs"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "yo",
+          "form": "hablar[é]"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "base": "tú",
+          "form": "hablar[ás]"
+        },
+        {
+          "who": {
+            "ru": "он, она, вы",
+            "en": "he, she, polite you"
+          },
+          "base": "él, ella, usted",
+          "form": "hablar[á]"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "nosotros",
+          "form": "hablar[emos]"
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, friends"
+          },
+          "base": "vosotros",
+          "form": "hablar[éis]"
+        },
+        {
+          "who": {
+            "ru": "они, вы",
+            "en": "they, polite you"
+          },
+          "base": "ellos, ustedes",
+          "form": "hablar[án]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "У кого меняется начало",
+        "en": "Those with a new beginning"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "иметь",
+            "en": "to have"
+          },
+          "base": "tener",
+          "form": "[tendr]é"
+        },
+        {
+          "who": {
+            "ru": "делать",
+            "en": "to do"
+          },
+          "base": "hacer",
+          "form": "[har]é"
+        },
+        {
+          "who": {
+            "ru": "сказать",
+            "en": "to say"
+          },
+          "base": "decir",
+          "form": "[dir]é"
+        },
+        {
+          "who": {
+            "ru": "мочь",
+            "en": "can"
+          },
+          "base": "poder",
+          "form": "[podr]é"
+        },
+        {
+          "who": {
+            "ru": "прийти",
+            "en": "to come"
+          },
+          "base": "venir",
+          "form": "[vendr]é"
+        },
+        {
+          "who": {
+            "ru": "хотеть",
+            "en": "to want"
+          },
+          "base": "querer",
+          "form": "[querr]é"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "О планах чаще говорят voy a: voy a cenar con Ana.",
+        "en": "For plans people mostly say voy a: voy a cenar con Ana."
+      },
+      "example": {
+        "text": "[Voy] [a] cenar con Ana.",
+        "translation": {
+          "ru": "Я буду ужинать с Аной.",
+          "en": "I am going to have dinner with Ana."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После si и cuando это время не ставят: si llueve, no iré.",
+        "en": "Never use it after si or cuando: si llueve, no iré."
+      },
+      "example": {
+        "text": "Si llueve, no ir[é].",
+        "translation": {
+          "ru": "Если пойдёт дождь, я не пойду.",
+          "en": "If it rains, I will not go."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/future/regular",
+    "https://elon.io/grammar/spanish-spain/verbs/future/irregular-stems",
+    "https://elon.io/grammar/spanish-spain/verbs/future/usage-predictions",
+    "https://elon.io/grammar/spanish-spain/verbs/future/usage-probability"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

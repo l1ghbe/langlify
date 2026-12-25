@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.weather",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-wea-001",
+      "kind": "word",
+      "before": "",
+      "after": " regnet schon wieder.",
+      "options": [
+        "Das",
+        "Er",
+        "Es"
+      ],
+      "accepted": [
+        "Es"
+      ],
+      "translation": {
+        "ru": "Опять идёт дождь.",
+        "en": "It is raining again."
+      },
+      "reason": {
+        "ru": "Es regnet, как it rains.",
+        "en": "Es regnet, like it rains."
+      },
+      "mistakes": {
+        "Das": {
+          "ru": "О погоде говорят es.",
+          "en": "The weather takes es."
+        },
+        "Er": {
+          "ru": "Er это «он», а здесь никто не «он».",
+          "en": "Er is “he”, and nobody does it here."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-002",
+      "kind": "word",
+      "before": "Heute scheint die ",
+      "after": ".",
+      "options": [
+        "Regen",
+        "Sonne",
+        "Wind"
+      ],
+      "accepted": [
+        "Sonne"
+      ],
+      "translation": {
+        "ru": "Сегодня светит солнце.",
+        "en": "The sun is shining today."
+      },
+      "reason": {
+        "ru": "Die Sonne scheint, как the sun shines.",
+        "en": "Die Sonne scheint, like the sun shines."
+      },
+      "mistakes": {
+        "Regen": {
+          "ru": "Дождь не светит.",
+          "en": "Rain does not shine."
+        },
+        "Wind": {
+          "ru": "Ветер не светит.",
+          "en": "The wind does not shine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-003",
+      "kind": "word",
+      "before": "Im Winter ist es ",
+      "after": ".",
+      "options": [
+        "kalt",
+        "heiß",
+        "warm"
+      ],
+      "accepted": [
+        "kalt"
+      ],
+      "translation": {
+        "ru": "Зимой холодно.",
+        "en": "It is cold in winter."
+      },
+      "reason": {
+        "ru": "Kalt почти как cold.",
+        "en": "Kalt is nearly the same as cold."
+      },
+      "mistakes": {
+        "heiß": {
+          "ru": "Heiß это «жарко».",
+          "en": "Heiß is hot."
+        },
+        "warm": {
+          "ru": "Warm это «тепло».",
+          "en": "Warm is the same as in English."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-004",
+      "kind": "word",
+      "before": "Es sind 35 Grad. Mir ist ",
+      "after": "!",
+      "options": [
+        "kalt",
+        "Sonne",
+        "heiß"
+      ],
+      "accepted": [
+        "heiß"
+      ],
+      "translation": {
+        "ru": "35 градусов. Мне жарко!",
+        "en": "It is 35 degrees. I am hot!"
+      },
+      "reason": {
+        "ru": "Mir ist heiß, как «мне жарко». Ich bin heiß говорят о другом.",
+        "en": "Say mir ist heiß, “to me it is hot”. Ich bin heiß means something else."
+      },
+      "mistakes": {
+        "kalt": {
+          "ru": "35 градусов это жара.",
+          "en": "At 35 degrees it is not cold."
+        },
+        "Sonne": {
+          "ru": "Sonne это «солнце».",
+          "en": "Sonne is the sun."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-005",
+      "kind": "word",
+      "before": "Alles ist weiß. Draußen liegt ",
+      "after": ".",
+      "options": [
+        "Regen",
+        "Schnee",
+        "Wind"
+      ],
+      "accepted": [
+        "Schnee"
+      ],
+      "translation": {
+        "ru": "Всё белое. На улице лежит снег.",
+        "en": "Everything is white. There is snow outside."
+      },
+      "reason": {
+        "ru": "Der Schnee это снег.",
+        "en": "Der Schnee is snow."
+      },
+      "mistakes": {
+        "Regen": {
+          "ru": "Дождь не лежит и не белый.",
+          "en": "Rain is not white and does not lie on the ground."
+        },
+        "Wind": {
+          "ru": "Ветер не видно.",
+          "en": "You cannot see the wind."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-006",
+      "kind": "word",
+      "before": "Nach dem Winter kommt der ",
+      "after": ".",
+      "options": [
+        "Frühling",
+        "Herbst",
+        "Sommer"
+      ],
+      "accepted": [
+        "Frühling"
+      ],
+      "translation": {
+        "ru": "После зимы приходит весна.",
+        "en": "After winter comes spring."
+      },
+      "reason": {
+        "ru": "Der Frühling это весна.",
+        "en": "Der Frühling is spring."
+      },
+      "mistakes": {
+        "Herbst": {
+          "ru": "Осень перед зимой.",
+          "en": "Autumn comes before winter."
+        },
+        "Sommer": {
+          "ru": "Лето после весны.",
+          "en": "Summer comes after spring."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-007",
+      "kind": "word",
+      "before": "",
+      "after": " Sommer fahren wir ans Meer.",
+      "options": [
+        "Am",
+        "Um",
+        "Im"
+      ],
+      "accepted": [
+        "Im"
+      ],
+      "translation": {
+        "ru": "Летом мы едем на море.",
+        "en": "In summer we go to the sea."
+      },
+      "reason": {
+        "ru": "Время года im: im Sommer, im Winter.",
+        "en": "A season takes im: im Sommer, im Winter."
+      },
+      "mistakes": {
+        "Am": {
+          "ru": "Am говорят о дне: am Montag.",
+          "en": "Am is for a day: am Montag."
+        },
+        "Um": {
+          "ru": "Um говорят о часах: um acht.",
+          "en": "Um is for a time: um acht."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-008",
+      "kind": "word",
+      "before": "Nimm deine Jacke mit, der ",
+      "after": " ist kalt.",
+      "options": [
+        "Sonne",
+        "Wind",
+        "Sommer"
+      ],
+      "accepted": [
+        "Wind"
+      ],
+      "translation": {
+        "ru": "Возьми куртку, ветер холодный.",
+        "en": "Take your jacket, the wind is cold."
+      },
+      "reason": {
+        "ru": "Der Wind это ветер.",
+        "en": "Der Wind is the wind."
+      },
+      "mistakes": {
+        "Sonne": {
+          "ru": "Солнце греет, и слово женского рода.",
+          "en": "The sun is warm, and the word is feminine."
+        },
+        "Sommer": {
+          "ru": "Летом куртка обычно не нужна.",
+          "en": "You do not usually need a jacket in summer."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-009",
+      "kind": "word",
+      "before": "Die Blätter sind gelb und rot. Es ist ",
+      "after": ".",
+      "options": [
+        "Herbst",
+        "Frühling",
+        "Winter"
+      ],
+      "accepted": [
+        "Herbst"
+      ],
+      "translation": {
+        "ru": "Листья жёлтые и красные. Осень.",
+        "en": "The leaves are yellow and red. It is autumn."
+      },
+      "reason": {
+        "ru": "Der Herbst это осень.",
+        "en": "Der Herbst is autumn."
+      },
+      "mistakes": {
+        "Frühling": {
+          "ru": "Весной листья зелёные.",
+          "en": "In spring the leaves are green."
+        },
+        "Winter": {
+          "ru": "Зимой листьев уже нет.",
+          "en": "In winter there are no leaves."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-010",
+      "kind": "word",
+      "before": "Wie ist das ",
+      "after": " bei euch? – Schön, die Sonne scheint.",
+      "options": [
+        "Jahr",
+        "Zimmer",
+        "Wetter"
+      ],
+      "accepted": [
+        "Wetter"
+      ],
+      "translation": {
+        "ru": "Какая у вас погода? – Хорошая, светит солнце.",
+        "en": "What is the weather like there? – Nice, the sun is shining."
+      },
+      "reason": {
+        "ru": "Wie ist das Wetter? Так спрашивают о погоде.",
+        "en": "Wie ist das Wetter? This is how you ask about the weather."
+      },
+      "mistakes": {
+        "Jahr": {
+          "ru": "В ответе говорят о солнце.",
+          "en": "The answer is about the sun."
+        },
+        "Zimmer": {
+          "ru": "О комнате ответили бы «большая» или «светлая», а не про солнце.",
+          "en": "For a room the answer would be big or bright, not the sun."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nein, die Sonne scheint.",
+        "Ja, es ist heiß.",
+        "Im März."
+      ],
+      "accepted": [
+        "Nein, die Sonne scheint."
+      ],
+      "say": "Regnet es noch?",
+      "translation": {
+        "ru": "Дождь ещё идёт?",
+        "en": "Is it still raining?"
+      },
+      "reason": {
+        "ru": "«Нет, светит солнце.» Noch значит «ещё».",
+        "en": "“No, the sun is shining.” Noch means “still”."
+      },
+      "mistakes": {
+        "Ja, es ist heiß.": {
+          "ru": "Это «Да, жарко.» Noch значит «ещё».",
+          "en": "This says “Yes, it is hot.” Noch means “still”."
+        },
+        "Im März.": {
+          "ru": "Это «В марте.» Noch значит «ещё».",
+          "en": "This says “In March.” Noch means “still”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Das Wetter.",
+        "Den Herbst.",
+        "Am Montag."
+      ],
+      "accepted": [
+        "Den Herbst."
+      ],
+      "say": "Welche Jahreszeit magst du?",
+      "translation": {
+        "ru": "Какое время года ты любишь?",
+        "en": "Which season do you like?"
+      },
+      "reason": {
+        "ru": "«Осень.» Jahreszeit это «время года».",
+        "en": "“Autumn.” Jahreszeit is a “time of the year”."
+      },
+      "mistakes": {
+        "Das Wetter.": {
+          "ru": "Это «Погоду.» Jahreszeit это «время года».",
+          "en": "This says “The weather.” Jahreszeit is a “time of the year”."
+        },
+        "Am Montag.": {
+          "ru": "Это «В понедельник.» Jahreszeit это «время года».",
+          "en": "This says “On Monday.” Jahreszeit is a “time of the year”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-013",
+      "kind": "listen",
+      "accepted": [
+        "Im Herbst regnet es oft."
+      ],
+      "extra": [
+        "schön",
+        "hier"
+      ],
+      "translation": {
+        "ru": "Осенью часто идёт дождь.",
+        "en": "It often rains in autumn."
+      },
+      "reason": {
+        "ru": "der Herbst: осень.",
+        "en": "der Herbst: autumn."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wea-014",
+      "kind": "listen",
+      "accepted": [
+        "Der Winter ist hier lang."
+      ],
+      "extra": [
+        "viel",
+        "warm"
+      ],
+      "translation": {
+        "ru": "Зима здесь длинная.",
+        "en": "The winter is long here."
+      },
+      "reason": {
+        "ru": "der Winter: зима.",
+        "en": "der Winter: winter."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

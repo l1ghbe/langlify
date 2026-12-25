@@ -1,0 +1,487 @@
+{
+  "skill": "de.sentence.mix.a2",
+  "sources": [
+    "https://elon.io/grammar/german/syntax/subordinate-clause-verb-final",
+    "https://elon.io/grammar/german/cases/two-way/overview",
+    "https://elon.io/grammar/german/verbs/perfekt/haben-vs-sein",
+    "https://elon.io/grammar/german/adjectives/overview"
+  ],
+  "exercises": [
+    {
+      "id": "de-mxb-001",
+      "kind": "word",
+      "before": "Ich komme nicht mit, weil ich keine Zeit ",
+      "after": ".",
+      "options": [
+        "hat",
+        "haben",
+        "habe"
+      ],
+      "accepted": [
+        "habe"
+      ],
+      "translation": {
+        "ru": "Я не пойду с вами, потому что у меня нет времени.",
+        "en": "I am not coming with you because I have no time."
+      },
+      "reason": {
+        "ru": "После weil глагол стоит в конце, но окончание у него обычное: ich habe.",
+        "en": "After weil the verb goes to the end but keeps its usual ending: ich habe."
+      },
+      "mistakes": {
+        "hat": {
+          "ru": "Hat говорят er и sie.",
+          "en": "Hat goes with er and sie."
+        },
+        "haben": {
+          "ru": "Haben говорят wir и sie, «они».",
+          "en": "Haben goes with wir and sie, “they”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-002",
+      "kind": "word",
+      "before": "Wir ",
+      "after": " am Sonntag zu Hause geblieben.",
+      "options": [
+        "haben",
+        "sind",
+        "waren"
+      ],
+      "accepted": [
+        "sind"
+      ],
+      "translation": {
+        "ru": "В воскресенье мы остались дома.",
+        "en": "We stayed at home on Sunday."
+      },
+      "reason": {
+        "ru": "Bleiben, sein и глаголы движения берут sein.",
+        "en": "Bleiben, sein and verbs of movement take sein."
+      },
+      "mistakes": {
+        "haben": {
+          "ru": "Bleiben особый глагол: он берёт sein.",
+          "en": "Bleiben is special: it takes sein."
+        },
+        "waren": {
+          "ru": "Waren это «были». С geblieben нужно sind.",
+          "en": "Waren is “were”. Geblieben needs sind."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-003",
+      "kind": "word",
+      "before": "Stell die Flasche bitte auf ",
+      "after": " Tisch.",
+      "options": [
+        "den",
+        "dem",
+        "der"
+      ],
+      "accepted": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Поставь бутылку, пожалуйста, на стол.",
+        "en": "Please put the bottle on the table."
+      },
+      "reason": {
+        "ru": "Ставлю «куда»: Akkusativ, auf den Tisch.",
+        "en": "You put it “where to”: the accusative, auf den Tisch."
+      },
+      "mistakes": {
+        "dem": {
+          "ru": "Dem отвечает на «где»: auf dem Tisch. А здесь «куда».",
+          "en": "Dem answers “where”: auf dem Tisch. Here it is “where to”."
+        },
+        "der": {
+          "ru": "Der Tisch это из словаря.",
+          "en": "Der Tisch is the dictionary form."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-004",
+      "kind": "word",
+      "before": "Die Schuhe passen ",
+      "after": " leider nicht.",
+      "options": [
+        "mich",
+        "ich",
+        "mir"
+      ],
+      "accepted": [
+        "mir"
+      ],
+      "translation": {
+        "ru": "Туфли мне, к сожалению, не подходят.",
+        "en": "Unfortunately the shoes do not fit me."
+      },
+      "reason": {
+        "ru": "Passen + Dativ: mir.",
+        "en": "Passen + dative: mir."
+      },
+      "mistakes": {
+        "mich": {
+          "ru": "Passen как русское «подходить»: кому? mir.",
+          "en": "With passen the shoes fit “to me”: mir."
+        },
+        "ich": {
+          "ru": "Подходят туфли, а не ты: главные здесь die Schuhe.",
+          "en": "The shoes do the fitting: die Schuhe is the subject."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-005",
+      "kind": "word",
+      "before": "Sie hat ein ",
+      "after": " Kleid gekauft.",
+      "options": [
+        "schöne",
+        "schönes",
+        "schöner"
+      ],
+      "accepted": [
+        "schönes"
+      ],
+      "translation": {
+        "ru": "Она купила красивое платье.",
+        "en": "She bought a beautiful dress."
+      },
+      "reason": {
+        "ru": "Das Kleid. Ein рода не показывает, поэтому -es несёт прилагательное.",
+        "en": "Das Kleid. Ein does not show the gender, so the adjective carries the -es."
+      },
+      "mistakes": {
+        "schöne": {
+          "ru": "Schöne было бы после das: das schöne Kleid.",
+          "en": "Schöne would come after das: das schöne Kleid."
+        },
+        "schöner": {
+          "ru": "Schöner для der: ein schöner Mantel.",
+          "en": "Schöner is for der: ein schöner Mantel."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-006",
+      "kind": "word",
+      "before": "Mein Bruder ist ",
+      "after": " als ich.",
+      "options": [
+        "älter",
+        "alt",
+        "am ältesten"
+      ],
+      "accepted": [
+        "älter"
+      ],
+      "translation": {
+        "ru": "Мой брат старше меня.",
+        "en": "My brother is older than me."
+      },
+      "reason": {
+        "ru": "Alt, älter: гласная получает точки, как old и elder.",
+        "en": "Alt, älter: the vowel gets dots, like old and elder."
+      },
+      "mistakes": {
+        "alt": {
+          "ru": "Перед als нужно сравнение: älter.",
+          "en": "Als needs a comparison: älter."
+        },
+        "am ältesten": {
+          "ru": "Am ältesten самый старший из всех.",
+          "en": "Am ältesten is the oldest of all."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-007",
+      "kind": "word",
+      "before": "Freust du ",
+      "after": " auf das Wochenende?",
+      "options": [
+        "dir",
+        "sich",
+        "dich"
+      ],
+      "accepted": [
+        "dich"
+      ],
+      "translation": {
+        "ru": "Ты ждёшь выходных?",
+        "en": "Are you looking forward to the weekend?"
+      },
+      "reason": {
+        "ru": "Du и dich ходят парой: du freust dich.",
+        "en": "Du and dich go together: du freust dich."
+      },
+      "mistakes": {
+        "dir": {
+          "ru": "Sich freuen берёт Akkusativ: dich.",
+          "en": "Sich freuen takes the accusative: dich."
+        },
+        "sich": {
+          "ru": "Sich говорят er, sie и Sie.",
+          "en": "Sich goes with er, sie and Sie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-008",
+      "kind": "word",
+      "before": "Als Kind ",
+      "after": " ich Angst vor Hunden.",
+      "options": [
+        "habe",
+        "hatte",
+        "war"
+      ],
+      "accepted": [
+        "hatte"
+      ],
+      "translation": {
+        "ru": "В детстве я боялся собак.",
+        "en": "As a child I was afraid of dogs."
+      },
+      "reason": {
+        "ru": "Angst haben, в прошлом hatte, похоже на had.",
+        "en": "Angst haben, in the past hatte, close to had."
+      },
+      "mistakes": {
+        "habe": {
+          "ru": "В детстве это прошлое: hatte.",
+          "en": "Childhood is in the past: hatte."
+        },
+        "war": {
+          "ru": "Страх по-немецки «имеют»: Angst haben.",
+          "en": "In German you “have” fear: Angst haben."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-009",
+      "kind": "word",
+      "before": "Ich glaube, ",
+      "after": " der Zug Verspätung hat.",
+      "options": [
+        "dass",
+        "das",
+        "weil"
+      ],
+      "accepted": [
+        "dass"
+      ],
+      "translation": {
+        "ru": "Я думаю, что поезд опаздывает.",
+        "en": "I think that the train is late."
+      },
+      "reason": {
+        "ru": "Думаю, «что»: dass, и глагол уходит в конец.",
+        "en": "I think “that”: dass, and the verb goes to the end."
+      },
+      "mistakes": {
+        "das": {
+          "ru": "Das с одной s это артикль или «это».",
+          "en": "Das with one s is an article or “that one”."
+        },
+        "weil": {
+          "ru": "Weil это «потому что».",
+          "en": "Weil is “because”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-010",
+      "kind": "word",
+      "before": "Wir treffen uns vor ",
+      "after": " Kino.",
+      "options": [
+        "das",
+        "den",
+        "dem"
+      ],
+      "accepted": [
+        "dem"
+      ],
+      "translation": {
+        "ru": "Встретимся перед кинотеатром.",
+        "en": "We are meeting outside the cinema."
+      },
+      "reason": {
+        "ru": "Встречаемся «где»: Dativ, vor dem Kino.",
+        "en": "We meet “where”: the dative, vor dem Kino."
+      },
+      "mistakes": {
+        "das": {
+          "ru": "Das отвечает на «куда»: Ich gehe vor das Kino.",
+          "en": "Das answers “where to”: Ich gehe vor das Kino."
+        },
+        "den": {
+          "ru": "Den для мужского рода, а Kino это das.",
+          "en": "Den is masculine, and Kino is das."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-011",
+      "kind": "order",
+      "accepted": [
+        "Wenn es morgen regnet, bleiben wir zu Hause",
+        "Wir bleiben zu Hause, wenn es morgen regnet"
+      ],
+      "extra": [
+        "regnen"
+      ],
+      "translation": {
+        "ru": "Если завтра будет дождь, мы останемся дома.",
+        "en": "If it rains tomorrow, we will stay at home."
+      },
+      "reason": {
+        "ru": "В части с wenn глагол последний. А вторая часть начинается сразу с глагола.",
+        "en": "In the part with wenn the verb is last. The other part then starts with its verb."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-012",
+      "kind": "order",
+      "accepted": [
+        "Gestern habe ich meiner Mutter geholfen",
+        "Ich habe gestern meiner Mutter geholfen",
+        "Ich habe meiner Mutter gestern geholfen"
+      ],
+      "extra": [
+        "meine"
+      ],
+      "translation": {
+        "ru": "Вчера я помогал маме.",
+        "en": "I helped my mother yesterday."
+      },
+      "reason": {
+        "ru": "Helfen «кому»: Dativ, meiner Mutter.",
+        "en": "Helfen takes the dative: meiner Mutter."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-013",
+      "kind": "correct",
+      "accepted": [
+        "Das Foto hängt über dem Sofa."
+      ],
+      "wrong": "Das Foto hängt über das Sofa.",
+      "translation": {
+        "ru": "Фотография висит над диваном.",
+        "en": "The photo hangs above the sofa."
+      },
+      "reason": {
+        "ru": "Где висит? Dativ: das Sofa, über dem Sofa.",
+        "en": "Where does it hang? Dative: das Sofa, über dem Sofa."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-mxb-014",
+      "kind": "translate",
+      "accepted": [
+        "Wir sind letzte Woche nach Wien gefahren.",
+        "Letzte Woche sind wir nach Wien gefahren."
+      ],
+      "hint": "wir, letzte Woche, fahren, Wien",
+      "translation": {
+        "ru": "На прошлой неделе мы ездили в Вену.",
+        "en": "We went to Vienna last week."
+      },
+      "reason": {
+        "ru": "Fahren это движение: sind … gefahren. В город едут nach.",
+        "en": "Fahren is movement: sind … gefahren. You go to a city with nach."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "skill": "es.article.plural",
+  "name": "los, las, unos",
+  "title": {
+    "ru": "Когда их много",
+    "en": "More than one"
+  },
+  "idea": {
+    "text": {
+      "ru": "Много это -s в конце, как в английском. Только артикль тоже меняется: el libro, но los libros.",
+      "en": "Many things get an -s, as in English. But the article changes too: el libro, los libros."
+    },
+    "example": {
+      "text": "[Los] libro[s] son nuevos.",
+      "translation": {
+        "ru": "Книги новые.",
+        "en": "The books are new."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "После гласной прибавь -s.",
+        "en": "After a vowel add -s."
+      },
+      "example": {
+        "text": "Dos cafés y tres agua[s].",
+        "translation": {
+          "ru": "Два кофе и три воды.",
+          "en": "Two coffees and three waters."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После согласной прибавь -es.",
+        "en": "After a consonant add -es."
+      },
+      "example": {
+        "text": "Hay dos hotel[es].",
+        "translation": {
+          "ru": "Есть два отеля.",
+          "en": "There are two hotels."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "El становится los, la становится las.",
+        "en": "El turns into los, la into las."
+      },
+      "example": {
+        "text": "[Las] tiendas están cerradas.",
+        "translation": {
+          "ru": "Магазины закрыты.",
+          "en": "The shops are closed."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Один и много",
+        "en": "One and many"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "гласная + s",
+            "en": "vowel + s"
+          },
+          "base": "la casa",
+          "form": "las casa[s]"
+        },
+        {
+          "who": {
+            "ru": "согласная + es",
+            "en": "consonant + es"
+          },
+          "base": "el tren",
+          "form": "los tren[es]"
+        },
+        {
+          "who": {
+            "ru": "z меняется на c",
+            "en": "z turns into c"
+          },
+          "base": "la vez",
+          "form": "las ve[ces]",
+          "note": {
+            "ru": "Раз, разы: una vez, dos veces.",
+            "en": "Once, twice: una vez, dos veces."
+          }
+        },
+        {
+          "who": {
+            "ru": "дни недели не меняются",
+            "en": "weekdays do not change"
+          },
+          "base": "el lunes",
+          "form": "los [lunes]",
+          "note": {
+            "ru": "Los lunes это «по понедельникам».",
+            "en": "Los lunes is “on Mondays”."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Если слово кончается на -z, буква меняется: el lápiz, los lápices.",
+        "en": "A final -z turns into c: el lápiz, los lápices."
+      },
+      "example": {
+        "text": "Tengo dos lápi[ces].",
+        "translation": {
+          "ru": "У меня два карандаша.",
+          "en": "I have two pencils."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Родители это los padres, а братья и сёстры вместе los hermanos.",
+        "en": "Parents are los padres, and brothers and sisters together are los hermanos."
+      },
+      "example": {
+        "text": "Tengo dos [hermanos], Ana y Luis.",
+        "translation": {
+          "ru": "У меня брат и сестра, Ана и Луис.",
+          "en": "I have a brother and a sister, Ana and Luis."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/nouns/plural-formation",
+    "https://elon.io/grammar/spanish-spain/articles/definite-articles",
+    "https://elon.io/grammar/spanish-spain/articles/indefinite-articles"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

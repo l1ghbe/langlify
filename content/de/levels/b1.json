@@ -2,7 +2,7 @@
   "language": "de",
   "level": "B1",
   "about": {
-    "ru": "На B1 ты говоришь сам, без подсказок: рассказываешь историю, объясняешь мнение, споришь, пишешь официальное письмо. Ошибки ещё есть, но тебя понимают. Этот уровень просят на курсах для приезжих в Германии.",
+    "ru": "На B1 ты говоришь своими словами: рассказываешь историю, объясняешь мнение, споришь, пишешь официальное письмо. Ошибки ещё есть, но тебя понимают. Этот уровень просят на курсах для приезжих в Германии.",
     "en": "At B1 you speak without help: you tell a story, explain an opinion, disagree, write a formal letter. You still make mistakes, but people understand you. It is the goal of the courses for newcomers in Germany."
   },
   "beyond": {
@@ -26,6 +26,10 @@
           "topics": [
             "de.words.feelings",
             "de.verb.was"
+          ],
+          "stories": [
+            "de.story.plant",
+            "de.story.reunion"
           ]
         },
         {
@@ -86,6 +90,10 @@
           "example": "Hast du schon gehört, was passiert ist?",
           "topics": [
             "de.verb.perfect"
+          ],
+          "stories": [
+            "de.story.radio",
+            "de.story.lift"
           ]
         },
         {
@@ -184,7 +192,9 @@
             "en": "the past in stories: ging, kam"
           },
           "example": "Er kam spät und ging früh.",
-          "topics": []
+          "topics": [
+            "de.verb.preterite"
+          ]
         },
         {
           "text": {
@@ -192,7 +202,9 @@
             "en": "after something had happened"
           },
           "example": "Nachdem ich gegessen hatte, …",
-          "topics": []
+          "topics": [
+            "de.sentence.after"
+          ]
         }
       ]
     },
@@ -248,7 +260,9 @@
             "en": "renting a home and neighbours"
           },
           "example": "Die Heizung ist kaputt.",
-          "topics": []
+          "topics": [
+            "de.words.renting"
+          ]
         },
         {
           "text": {
@@ -256,7 +270,9 @@
             "en": "education and school"
           },
           "example": "Er macht eine Ausbildung.",
-          "topics": []
+          "topics": [
+            "de.words.education"
+          ]
         },
         {
           "text": {
@@ -264,7 +280,9 @@
             "en": "insurance and money"
           },
           "example": "Die Versicherung zahlt den Schaden.",
-          "topics": []
+          "topics": [
+            "de.words.insurance"
+          ]
         },
         {
           "text": {
@@ -272,7 +290,9 @@
             "en": "traditions and society"
           },
           "example": "An Weihnachten kommt die ganze Familie.",
-          "topics": []
+          "topics": [
+            "de.words.traditions"
+          ]
         }
       ]
     }
@@ -762,7 +782,7 @@
                 "ru": "Сначала поели, потом пошли. Более раннее действие стоит с hatten.",
                 "en": "First they ate, then they went. The earlier action takes hatten, like “had eaten”."
               },
-              "topic": "de.verb.was"
+              "topic": "de.sentence.after"
             }
           ]
         },
@@ -952,7 +972,7 @@
               "id": "1",
               "text": "",
               "prompt": {
-                "ru": "В споре ты согласен только частично.",
+                "ru": "В споре ты соглашаешься только частично.",
                 "en": "In a discussion you agree only in part."
               },
               "options": [

@@ -1,0 +1,156 @@
+{
+  "language": "es",
+  "level": "A0",
+  "prompts": [
+    {
+      "id": "hello",
+      "title": {
+        "ru": "Познакомься",
+        "en": "Introduce yourself"
+      },
+      "minutes": 1,
+      "words": null,
+      "task": "Preséntese.",
+      "points": [
+        "Saludo",
+        "Nombre",
+        "¿Qué tal?"
+      ],
+      "phrases": [
+        {
+          "text": "¡Hola!",
+          "translation": {
+            "ru": "Привет!",
+            "en": "Hello!"
+          }
+        },
+        {
+          "text": "Me llamo…",
+          "translation": {
+            "ru": "Меня зовут…",
+            "en": "My name is…"
+          }
+        }
+      ],
+      "checklist": [
+        {
+          "ru": "Есть каждый пункт задания",
+          "en": "Every point of the task is there"
+        },
+        {
+          "ru": "Говорю целыми фразами, а не отдельными словами",
+          "en": "I use whole sentences, not single words"
+        },
+        {
+          "ru": "Получилось без долгих пауз со второго или третьего раза",
+          "en": "It goes without long pauses at the second or third try"
+        }
+      ],
+      "sample": [
+        "¡Hola! ¿Qué tal? Me llamo Sasha. ¿Y tú?"
+      ]
+    },
+    {
+      "id": "cafe",
+      "title": {
+        "ru": "В кафе",
+        "en": "At a café"
+      },
+      "minutes": 1,
+      "words": null,
+      "task": "Está en un café. Pida algo para beber.",
+      "points": [
+        "Saludo",
+        "Pedido",
+        "Gracias"
+      ],
+      "phrases": [
+        {
+          "text": "Un…, por favor.",
+          "translation": {
+            "ru": "Один…, пожалуйста.",
+            "en": "A…, please."
+          }
+        },
+        {
+          "text": "Muchas gracias.",
+          "translation": {
+            "ru": "Большое спасибо.",
+            "en": "Thank you very much."
+          }
+        }
+      ],
+      "checklist": [
+        {
+          "ru": "Есть каждый пункт задания",
+          "en": "Every point of the task is there"
+        },
+        {
+          "ru": "Говорю целыми фразами, а не отдельными словами",
+          "en": "I use whole sentences, not single words"
+        },
+        {
+          "ru": "Получилось без долгих пауз со второго или третьего раза",
+          "en": "It goes without long pauses at the second or third try"
+        }
+      ],
+      "sample": [
+        "Buenos días. Un café y un agua, por favor. Muchas gracias. ¡Adiós!"
+      ]
+    },
+    {
+      "id": "card",
+      "title": {
+        "ru": "Записка соседу",
+        "en": "A note to a neighbour"
+      },
+      "minutes": 5,
+      "words": 8,
+      "task": "Escriba una nota corta a su vecino.",
+      "points": [
+        "Saludo",
+        "Gracias",
+        "Su nombre"
+      ],
+      "phrases": [
+        {
+          "text": "Muchas gracias.",
+          "translation": {
+            "ru": "Большое спасибо.",
+            "en": "Thank you very much."
+          }
+        },
+        {
+          "text": "¡Hasta luego!",
+          "translation": {
+            "ru": "До скорого!",
+            "en": "See you later!"
+          }
+        }
+      ],
+      "checklist": [
+        {
+          "ru": "Есть каждый пункт задания",
+          "en": "Every point of the task is there"
+        },
+        {
+          "ru": "Есть приветствие и прощание, если это письмо",
+          "en": "There is a greeting and a closing, if it is a message"
+        },
+        {
+          "ru": "Глагол согласован с человеком, артикль со словом",
+          "en": "The verb fits the person, and the article fits the word"
+        }
+      ],
+      "sample": [
+        "¡Hola, Pedro!",
+        "Muchas gracias por la tarta. ¡Hasta luego!",
+        "Sasha"
+      ]
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

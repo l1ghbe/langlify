@@ -1,0 +1,516 @@
+{
+  "skill": "de.words.messages",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-msg-001",
+      "kind": "word",
+      "before": "",
+      "after": " Tom, danke für dein Foto!",
+      "options": [
+        "Liebe",
+        "Liebes",
+        "Lieber"
+      ],
+      "accepted": [
+        "Lieber"
+      ],
+      "translation": {
+        "ru": "Дорогой Том, спасибо за фото!",
+        "en": "Dear Tom, thank you for your photo!"
+      },
+      "reason": {
+        "ru": "Lieber Tom, Liebe Anna.",
+        "en": "Lieber Tom, Liebe Anna."
+      },
+      "mistakes": {
+        "Liebe": {
+          "ru": "Liebe пишут женщине или нескольким людям.",
+          "en": "Liebe is for a woman or for several people."
+        },
+        "Liebes": {
+          "ru": "Liebes пишут, если слово среднего рода: Liebes Kind.",
+          "en": "Liebes is for a neuter word: Liebes Kind."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-002",
+      "kind": "word",
+      "before": "Ich heiße Olga Moroz. Olga ist mein ",
+      "after": ".",
+      "options": [
+        "Nachname",
+        "Vorname",
+        "Wohnort"
+      ],
+      "accepted": [
+        "Vorname"
+      ],
+      "translation": {
+        "ru": "Меня зовут Ольга Мороз. Ольга это имя.",
+        "en": "My name is Olga Moroz. Olga is my first name."
+      },
+      "reason": {
+        "ru": "Vorname стоит впереди, Nachname после.",
+        "en": "Vorname comes before, Nachname after."
+      },
+      "mistakes": {
+        "Nachname": {
+          "ru": "Фамилия здесь Moroz.",
+          "en": "The last name here is Moroz."
+        },
+        "Wohnort": {
+          "ru": "Wohnort это место, где живут.",
+          "en": "Wohnort is the place where you live."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-003",
+      "kind": "word",
+      "before": "Am Ende einer Nachricht: Viele ",
+      "after": "!",
+      "options": [
+        "Grüße",
+        "Namen",
+        "Fotos"
+      ],
+      "accepted": [
+        "Grüße"
+      ],
+      "translation": {
+        "ru": "В конце сообщения: большой привет!",
+        "en": "At the end of a message: best wishes!"
+      },
+      "reason": {
+        "ru": "Viele Grüße, а потом имя.",
+        "en": "Viele Grüße, and then your name."
+      },
+      "mistakes": {
+        "Namen": {
+          "ru": "В конце передают привет, а не имена.",
+          "en": "At the end you send greetings, not names."
+        },
+        "Fotos": {
+          "ru": "Фото можно приложить, но так не прощаются.",
+          "en": "You can add photos, but it is not a goodbye."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-004",
+      "kind": "word",
+      "before": "Unten auf dem Formular steht die ",
+      "after": ".",
+      "options": [
+        "Straße",
+        "Antwort",
+        "Unterschrift"
+      ],
+      "accepted": [
+        "Unterschrift"
+      ],
+      "translation": {
+        "ru": "Внизу анкеты стоит подпись.",
+        "en": "The signature is at the bottom of the form."
+      },
+      "reason": {
+        "ru": "Unter-Schrift: написано внизу.",
+        "en": "Unter-Schrift: written underneath."
+      },
+      "mistakes": {
+        "Straße": {
+          "ru": "Улица стоит в адресе, вверху.",
+          "en": "The street is in the address, higher up."
+        },
+        "Antwort": {
+          "ru": "Внизу анкеты подписываются.",
+          "en": "At the bottom of a form you sign."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-005",
+      "kind": "word",
+      "before": "Ich habe eine Frage. Bitte ",
+      "after": " mir bald!",
+      "options": [
+        "schicke",
+        "antworte",
+        "frage"
+      ],
+      "accepted": [
+        "antworte"
+      ],
+      "translation": {
+        "ru": "У меня вопрос. Пожалуйста, ответь мне скорее!",
+        "en": "I have a question. Please answer me soon!"
+      },
+      "reason": {
+        "ru": "Antworten + кому: mir.",
+        "en": "Antworten + Dativ: mir."
+      },
+      "mistakes": {
+        "schicke": {
+          "ru": "После schicken нужно сказать, что прислать.",
+          "en": "After schicken you have to say what to send."
+        },
+        "frage": {
+          "ru": "Вопрос уже задан, нужен ответ.",
+          "en": "The question is there, now you need an answer."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-006",
+      "kind": "word",
+      "before": "Kannst du mir das Foto ",
+      "after": "?",
+      "options": [
+        "schicken",
+        "antworten",
+        "wohnen"
+      ],
+      "accepted": [
+        "schicken"
+      ],
+      "translation": {
+        "ru": "Можешь прислать мне фото?",
+        "en": "Can you send me the photo?"
+      },
+      "reason": {
+        "ru": "Schicken: послать кому-то что-то.",
+        "en": "Schicken: to send something to somebody."
+      },
+      "mistakes": {
+        "antworten": {
+          "ru": "Ответить можно на вопрос, а фото присылают.",
+          "en": "You answer a question, but you send a photo."
+        },
+        "wohnen": {
+          "ru": "Wohnen это жить где-то.",
+          "en": "Wohnen is to live somewhere."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-007",
+      "kind": "word",
+      "before": "28195 ist die ",
+      "after": " von Bremen.",
+      "options": [
+        "Unterschrift",
+        "Straße",
+        "Postleitzahl"
+      ],
+      "accepted": [
+        "Postleitzahl"
+      ],
+      "translation": {
+        "ru": "28195 это почтовый индекс Бремена.",
+        "en": "28195 is a postcode of Bremen."
+      },
+      "reason": {
+        "ru": "Post почта, Zahl число.",
+        "en": "Post is the mail, Zahl is a number."
+      },
+      "mistakes": {
+        "Unterschrift": {
+          "ru": "Подпись ставит человек.",
+          "en": "A signature is made by a person."
+        },
+        "Straße": {
+          "ru": "Улица это имя, а не пять цифр.",
+          "en": "A street has a name, not five digits."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-008",
+      "kind": "word",
+      "before": "Mein ",
+      "after": " ist der dritte Mai 1990.",
+      "options": [
+        "Wohnort",
+        "Geburtsdatum",
+        "Vorname"
+      ],
+      "accepted": [
+        "Geburtsdatum"
+      ],
+      "translation": {
+        "ru": "Моя дата рождения третье мая 1990 года.",
+        "en": "My date of birth is the third of May 1990."
+      },
+      "reason": {
+        "ru": "В анкете пишут 03.05.1990: сначала день, потом месяц.",
+        "en": "In a form you write 03.05.1990: the day first, then the month."
+      },
+      "mistakes": {
+        "Wohnort": {
+          "ru": "Wohnort это место, а не день.",
+          "en": "Wohnort is a place, not a day."
+        },
+        "Vorname": {
+          "ru": "Vorname это имя.",
+          "en": "Vorname is a first name."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-009",
+      "kind": "word",
+      "before": "Vielen Dank ",
+      "after": " die Einladung!",
+      "options": [
+        "für",
+        "mit",
+        "von"
+      ],
+      "accepted": [
+        "für"
+      ],
+      "translation": {
+        "ru": "Большое спасибо за приглашение!",
+        "en": "Thank you very much for the invitation!"
+      },
+      "reason": {
+        "ru": "Danke für, как thank you for.",
+        "en": "Danke für, like thank you for."
+      },
+      "mistakes": {
+        "mit": {
+          "ru": "После «спасибо» стоит für.",
+          "en": "Thanks are followed by für."
+        },
+        "von": {
+          "ru": "«За что» спасибо? Это für.",
+          "en": "What are you thankful for? Für."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-010",
+      "kind": "word",
+      "before": "Wir sehen uns am Samstag. Bis ",
+      "after": "!",
+      "options": [
+        "spät",
+        "gestern",
+        "bald"
+      ],
+      "accepted": [
+        "bald"
+      ],
+      "translation": {
+        "ru": "Увидимся в субботу. До скорого!",
+        "en": "We will meet on Saturday. See you soon!"
+      },
+      "reason": {
+        "ru": "Bis bald, bis morgen, bis Samstag.",
+        "en": "Bis bald, bis morgen, bis Samstag."
+      },
+      "mistakes": {
+        "spät": {
+          "ru": "Bis spät так не говорят.",
+          "en": "Bis spät is not a goodbye."
+        },
+        "gestern": {
+          "ru": "Gestern это вчера, оно прошло.",
+          "en": "Gestern is yesterday, and that is over."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Am dritten Mai.",
+        "Gartenstraße 7, 28195 Bremen.",
+        "Mein Vorname ist Olga."
+      ],
+      "accepted": [
+        "Gartenstraße 7, 28195 Bremen."
+      ],
+      "say": "Wie ist Ihre Adresse?",
+      "translation": {
+        "ru": "Какой у вас адрес?",
+        "en": "What is your address?"
+      },
+      "reason": {
+        "ru": "«Гартенштрассе 7, 28195 Бремен.» Сначала улица и дом, потом индекс и город.",
+        "en": "“Gartenstraße 7, 28195 Bremen.” The street and house come first, then the postcode and town."
+      },
+      "mistakes": {
+        "Am dritten Mai.": {
+          "ru": "Это «Третьего мая.» Сначала улица и дом, потом индекс и город.",
+          "en": "This says “On the third of May.” The street and house come first, then the postcode and town."
+        },
+        "Mein Vorname ist Olga.": {
+          "ru": "Это «Моё имя Ольга.» Сначала улица и дом, потом индекс и город.",
+          "en": "This says “My first name is Olga.” The street and house come first, then the postcode and town."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nein, ich heiße Tom.",
+        "Ja, ich schicke dir eine Nachricht.",
+        "Das ist die Postleitzahl."
+      ],
+      "accepted": [
+        "Ja, ich schicke dir eine Nachricht."
+      ],
+      "say": "Schreibst du mir morgen?",
+      "translation": {
+        "ru": "Напишешь мне завтра?",
+        "en": "Will you write to me tomorrow?"
+      },
+      "reason": {
+        "ru": "«Да, я пришлю тебе сообщение.» Eine Nachricht schicken это прислать сообщение.",
+        "en": "“Yes, I will send you a message.” Eine Nachricht schicken is to send a message."
+      },
+      "mistakes": {
+        "Nein, ich heiße Tom.": {
+          "ru": "Это «Нет, меня зовут Том.» Eine Nachricht schicken это прислать сообщение.",
+          "en": "This says “No, my name is Tom.” Eine Nachricht schicken is to send a message."
+        },
+        "Das ist die Postleitzahl.": {
+          "ru": "Это «Это почтовый индекс.» Eine Nachricht schicken это прислать сообщение.",
+          "en": "This says “That is the postcode.” Eine Nachricht schicken is to send a message."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-013",
+      "kind": "listen",
+      "accepted": [
+        "Ich schicke dir ein Foto."
+      ],
+      "extra": [
+        "antworte",
+        "ist"
+      ],
+      "translation": {
+        "ru": "Я пришлю тебе фото.",
+        "en": "I will send you a photo."
+      },
+      "reason": {
+        "ru": "schicken: посылать.",
+        "en": "schicken: send."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-msg-014",
+      "kind": "listen",
+      "accepted": [
+        "Bitte antworte mir schnell!"
+      ],
+      "extra": [
+        "morgen",
+        "schicke"
+      ],
+      "translation": {
+        "ru": "Пожалуйста, ответь мне скорее!",
+        "en": "Please answer me quickly!"
+      },
+      "reason": {
+        "ru": "antworten: отвечать.",
+        "en": "antworten: answer."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

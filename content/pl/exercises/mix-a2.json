@@ -1,0 +1,485 @@
+{
+  "skill": "pl.sentence.mix.a2",
+  "sources": [
+    "https://eli.gov.pl/eli/DU/2025/217/ogl"
+  ],
+  "exercises": [
+    {
+      "id": "pl-pmb-001",
+      "kind": "word",
+      "before": "Wczoraj Marta ",
+      "after": " w kinie.",
+      "options": [
+        "był",
+        "jest",
+        "była"
+      ],
+      "accepted": [
+        "była"
+      ],
+      "translation": {
+        "ru": "Вчера Марта была в кино.",
+        "en": "Yesterday Marta was at the cinema."
+      },
+      "reason": {
+        "ru": "Вчера + она: była.",
+        "en": "Yesterday + she: była."
+      },
+      "mistakes": {
+        "był": {
+          "ru": "Był говорят о мужчине.",
+          "en": "Był is for a man."
+        },
+        "jest": {
+          "ru": "Wczoraj значит «вчера», нужно прошедшее.",
+          "en": "Wczoraj is “yesterday”, so it is the past."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-002",
+      "kind": "word",
+      "before": "Chłopcy ",
+      "after": " w piłkę.",
+      "options": [
+        "grały",
+        "grali",
+        "grał"
+      ],
+      "accepted": [
+        "grali"
+      ],
+      "translation": {
+        "ru": "Мальчики играли в мяч.",
+        "en": "The boys were playing football."
+      },
+      "reason": {
+        "ru": "В группе есть мужчины: -li, grali.",
+        "en": "There are men in the group: -li, grali."
+      },
+      "mistakes": {
+        "grały": {
+          "ru": "Grały говорят о женщинах, детях и вещах.",
+          "en": "Grały is for women, children and things."
+        },
+        "grał": {
+          "ru": "Grał это один мальчик.",
+          "en": "Grał is one boy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-003",
+      "kind": "word",
+      "before": "Kupiłam prezent ",
+      "after": ".",
+      "options": [
+        "bratu",
+        "brata",
+        "bratem"
+      ],
+      "accepted": [
+        "bratu"
+      ],
+      "translation": {
+        "ru": "Я купила подарок брату.",
+        "en": "I bought my brother a present."
+      },
+      "reason": {
+        "ru": "Кому? Celownik: brat → bratu.",
+        "en": "To whom? The dative: brat → bratu."
+      },
+      "mistakes": {
+        "brata": {
+          "ru": "Brata это «брата». Подарок «кому»: bratu.",
+          "en": "Brata is “brother” as an object. A present is “to” somebody: bratu."
+        },
+        "bratem": {
+          "ru": "Bratem это «с братом» или «братом».",
+          "en": "Bratem goes with “with” or after być."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-004",
+      "kind": "word",
+      "before": "Jutro ",
+      "after": " cały dzień pracować.",
+      "options": [
+        "jestem",
+        "byłem",
+        "będę"
+      ],
+      "accepted": [
+        "będę"
+      ],
+      "translation": {
+        "ru": "Завтра я буду работать весь день.",
+        "en": "Tomorrow I will work all day."
+      },
+      "reason": {
+        "ru": "Будущее, которое длится: będę + pracować.",
+        "en": "A future that goes on: będę + pracować."
+      },
+      "mistakes": {
+        "jestem": {
+          "ru": "Jestem это сейчас.",
+          "en": "Jestem is now."
+        },
+        "byłem": {
+          "ru": "Byłem это прошлое.",
+          "en": "Byłem is the past."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-005",
+      "kind": "word",
+      "before": "Rozmawialiśmy o ",
+      "after": ".",
+      "options": [
+        "pogodę",
+        "pogodzie",
+        "pogody"
+      ],
+      "accepted": [
+        "pogodzie"
+      ],
+      "translation": {
+        "ru": "Мы говорили о погоде.",
+        "en": "We talked about the weather."
+      },
+      "reason": {
+        "ru": "O «о чём» требует miejscownik: pogoda → o pogodzie. D перед -e стало dzi.",
+        "en": "O meaning “about” takes the locative: pogoda → o pogodzie."
+      },
+      "mistakes": {
+        "pogodę": {
+          "ru": "Pogodę это biernik: lubię tę pogodę.",
+          "en": "Pogodę is the accusative: lubię tę pogodę."
+        },
+        "pogody": {
+          "ru": "Pogody нужно после «нет» или do.",
+          "en": "Pogody comes after a “not” or do."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-006",
+      "kind": "word",
+      "before": "Codziennie ",
+      "after": " o siódmej.",
+      "options": [
+        "wstaję",
+        "wstanę",
+        "wstaje"
+      ],
+      "accepted": [
+        "wstaję"
+      ],
+      "translation": {
+        "ru": "Каждый день я встаю в семь.",
+        "en": "I get up at seven every day."
+      },
+      "reason": {
+        "ru": "Каждый день: несовершенный вид, и «я»: wstaję.",
+        "en": "Every day needs the imperfective, and “I”: wstaję."
+      },
+      "mistakes": {
+        "wstanę": {
+          "ru": "Wstanę это один раз в будущем. А codziennie значит «каждый день».",
+          "en": "Wstanę is once in the future. Codziennie means “every day”."
+        },
+        "wstaje": {
+          "ru": "Wstaje без хвостика это «он встаёт».",
+          "en": "Wstaje without the tail is “he gets up”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-007",
+      "kind": "word",
+      "before": "To jest dom moich ",
+      "after": ".",
+      "options": [
+        "rodzice",
+        "rodzicom",
+        "rodziców"
+      ],
+      "accepted": [
+        "rodziców"
+      ],
+      "translation": {
+        "ru": "Это дом моих родителей.",
+        "en": "This is my parents' house."
+      },
+      "reason": {
+        "ru": "Чей? Dopełniacz множественного: moich rodziców.",
+        "en": "Whose? The genitive plural: moich rodziców."
+      },
+      "mistakes": {
+        "rodzice": {
+          "ru": "Rodzice это «родители». Дом «кого»: rodziców.",
+          "en": "Rodzice is “parents”. The house “of” them: rodziców."
+        },
+        "rodzicom": {
+          "ru": "Rodzicom это «родителям».",
+          "en": "Rodzicom is “to the parents”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-008",
+      "kind": "word",
+      "before": "Zapomniałem ",
+      "after": " z domu.",
+      "options": [
+        "parasolem",
+        "parasola",
+        "parasolowi"
+      ],
+      "accepted": [
+        "parasola"
+      ],
+      "translation": {
+        "ru": "Я забыл дома зонт.",
+        "en": "I left my umbrella at home."
+      },
+      "reason": {
+        "ru": "Zapomnieć «чего»: dopełniacz, parasol → parasola.",
+        "en": "Zapomnieć takes the genitive: parasol → parasola."
+      },
+      "mistakes": {
+        "parasolem": {
+          "ru": "Parasolem это «зонтом».",
+          "en": "Parasolem is “with an umbrella”."
+        },
+        "parasolowi": {
+          "ru": "Parasolowi это «зонту».",
+          "en": "Parasolowi is “to the umbrella”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-009",
+      "kind": "word",
+      "before": "Ta kurtka jest ",
+      "after": " niż tamta.",
+      "options": [
+        "tańsza",
+        "tania",
+        "najtańsza"
+      ],
+      "accepted": [
+        "tańsza"
+      ],
+      "translation": {
+        "ru": "Эта куртка дешевле той.",
+        "en": "This jacket is cheaper than that one."
+      },
+      "reason": {
+        "ru": "Tani → tańszy, a kurtka это «она»: tańsza.",
+        "en": "Tani → tańszy, and kurtka is “she”: tańsza."
+      },
+      "mistakes": {
+        "tania": {
+          "ru": "Перед niż нужно сравнение: tańsza.",
+          "en": "Niż needs a comparison: tańsza."
+        },
+        "najtańsza": {
+          "ru": "Najtańsza самая дешёвая из всех.",
+          "en": "Najtańsza is the cheapest of all."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-010",
+      "kind": "word",
+      "before": "Idę na pocztę, ",
+      "after": " wysłać paczkę.",
+      "options": [
+        "że",
+        "bo",
+        "żeby"
+      ],
+      "accepted": [
+        "żeby"
+      ],
+      "translation": {
+        "ru": "Я иду на почту, чтобы отправить посылку.",
+        "en": "I am going to the post office to send a parcel."
+      },
+      "reason": {
+        "ru": "Зачем? Żeby + начальная форма глагола.",
+        "en": "What for? Żeby + the basic form of the verb."
+      },
+      "mistakes": {
+        "że": {
+          "ru": "Że это «что». Цель вводит żeby, «чтобы».",
+          "en": "Że is “that”. A purpose needs żeby, “to”."
+        },
+        "bo": {
+          "ru": "Bo это «потому что»: после него нужна целая фраза.",
+          "en": "Bo is “because” and needs a whole clause."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-011",
+      "kind": "order",
+      "accepted": [
+        "Musisz pomóc młodszemu bratu",
+        "Młodszemu bratu musisz pomóc"
+      ],
+      "extra": [
+        "brata"
+      ],
+      "translation": {
+        "ru": "Ты должен помочь младшему брату.",
+        "en": "You have to help your younger brother."
+      },
+      "reason": {
+        "ru": "Pomóc «кому»: młodszemu bratu.",
+        "en": "Pomóc takes the dative: młodszemu bratu."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-012",
+      "kind": "order",
+      "accepted": [
+        "Nie było wczoraj nikogo w domu",
+        "Wczoraj nie było nikogo w domu",
+        "Wczoraj w domu nie było nikogo"
+      ],
+      "extra": [
+        "nikt"
+      ],
+      "translation": {
+        "ru": "Вчера никого не было дома.",
+        "en": "There was nobody at home yesterday."
+      },
+      "reason": {
+        "ru": "Прошлое от nie ma это nie było + dopełniacz: nikogo.",
+        "en": "The past of nie ma is nie było + genitive: nikogo."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-013",
+      "kind": "correct",
+      "accepted": [
+        "Dziękuję panu za kawę."
+      ],
+      "wrong": "Dziękuję pana za kawę.",
+      "translation": {
+        "ru": "Спасибо вам за кофе.",
+        "en": "Thank you for the coffee, sir."
+      },
+      "reason": {
+        "ru": "Dziękuję «кому»: panu, как в русском «благодарю вас», только с дательным.",
+        "en": "Dziękuję takes the dative: panu."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pmb-014",
+      "kind": "translate",
+      "accepted": [
+        "Jutro zadzwonię do lekarza.",
+        "Zadzwonię jutro do lekarza.",
+        "Zadzwonię do lekarza jutro."
+      ],
+      "hint": "zadzwonić, jutro, lekarz",
+      "translation": {
+        "ru": "Завтра я позвоню врачу.",
+        "en": "I will call the doctor tomorrow."
+      },
+      "reason": {
+        "ru": "По-польски звонят «до» кого-то: zadzwonić do + dopełniacz.",
+        "en": "In Polish you call “to” somebody: zadzwonić do + genitive."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
