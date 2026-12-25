@@ -1,5 +1,6 @@
 """HTTP routes: translate requests into use cases, and results into JSON."""
 
+from dataclasses import asdict
 from datetime import datetime, timedelta
 from typing import Annotated, Any
 
@@ -39,6 +40,7 @@ from app.api.schemas import (
     MeUpdate,
     NextTopicOut,
     PartOut,
+    PlanDayOut,
     PlanOut,
     ReportIn,
     RuleOut,
@@ -78,6 +80,7 @@ from app.services.exams import (
     set_goal,
 )
 from app.services.home import (
+    DAY_GOAL,
     PartProgress,
     is_level,
     read_comparison,
@@ -193,8 +196,9 @@ def read_day_plan(
     now: NowDep,
     offset: Annotated[int, Query(ge=-14 * 60, le=14 * 60)] = 0,
 ) -> PlanOut:
-    """Today and the days when phrases come back. `offset`: minutes from the user's time to UTC."""
-    return PlanOut.of(read_plan(session, user, now, timedelta(minutes=offset)))
+    """Yesterday, today and five days ahead. `offset`: minutes from the user's time to UTC."""
+    days = read_plan(session, user, now, timedelta(minutes=offset))
+    return PlanOut(goal=DAY_GOAL, days=[PlanDayOut(**asdict(day)) for day in days])
 
 
 @router.get("/home")

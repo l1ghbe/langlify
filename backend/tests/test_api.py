@@ -329,16 +329,22 @@ def test_the_plan_follows_the_calendar_of_the_user(client: TestClient, clock: Cl
     clock.now = clock.now.replace(hour=23, minute=30)
     client.post(url, json={"answer": "a"})
 
-    def plan(offset: int = 0) -> dict[str, Any]:
-        result: dict[str, Any] = client.get(f"/api/plan?offset={offset}").json()
-        return result
+    def plan(offset: int = 0) -> list[dict[str, Any]]:
+        days: list[dict[str, Any]] = client.get(f"/api/plan?offset={offset}").json()["days"]
+        assert len(days) == 7
+        return [day for day in days if day["done"] or day["due"]]
 
     # Two answers to one phrase are one phrase, today and tomorrow.
-    assert plan()["done"] == 1
-    tomorrow = {"date": "2027-01-02", "phrases": 1, "mistakes": 1, "topics": ["biernik"]}
-    assert plan()["days"] == [tomorrow]
-    assert [day["date"] for day in plan(-60)["days"]] == ["2027-01-03"]
-    # What was right comes back in a week.
+    nothing: dict[str, Any] = {"done": 0, "done_topics": [], "due": 0, "mistakes": 0}
+    today = nothing | {"done": 1, "done_topics": ["biernik"], "due_topics": []}
+    tomorrow = nothing | {"due": 1, "mistakes": 1, "due_topics": ["biernik"]}
+    assert plan() == [{"date": "2027-01-01"} | today, {"date": "2027-01-02"} | tomorrow]
+    assert [(day["date"], day["done"], day["due"]) for day in plan(-60)] == [
+        ("2027-01-01", 1, 0),
+        ("2027-01-02", 1, 0),
+        ("2027-01-03", 0, 1),
+    ]
+    # What was right comes back in a week, and not as a mistake.
     verdicts = [
         client.post(
             f"/api/exercises/{item['id']}/attempts", json={"answer": item["options"][0]}
@@ -347,11 +353,13 @@ def test_the_plan_follows_the_calendar_of_the_user(client: TestClient, clock: Cl
     ]
     right = verdicts.count("correct")
     assert 0 < right < 9
-    assert [(day["date"], day["phrases"], day["mistakes"]) for day in plan()["days"]] == [
-        ("2027-01-02", 10 - right, 10 - right),
+    assert plan()[0]["done"] == 10
+    clock.now += timedelta(days=5)
+    # The mistakes are late, so they wait today.
+    assert [(day["date"], day["due"], day["mistakes"]) for day in plan()] == [
+        ("2027-01-06", 10 - right, 10 - right),
         ("2027-01-08", right, 0),
     ]
-    assert plan()["done"] == 10
     assert client.get("/api/plan?offset=9999").status_code == 422
     assert client.get("/api/home").json()["letters"] == "ąćęłńóśźż"
 

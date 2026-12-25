@@ -170,50 +170,50 @@ def is_level(session: Session, user: User, code: str) -> bool:
 
 # About one topic, or one repetition: ten minutes.
 DAY_GOAL = 15
-# A phrase that was right the first time comes back in a week, so today's work is still in sight.
-PLAN_DAYS = 7
 
 
 @dataclass(slots=True)
 class PlanDay:
-    """What comes back on one day."""
+    """A day in the language that is being learned: what was done on it and what comes back."""
 
     date: date
-    phrases: int = 0
+    # Different phrases, however many attempts there were.
+    done: int = 0
+    done_topics: list[str] = field(default_factory=list)
+    due: int = 0
     # How many of them had a mistake the last time.
     mistakes: int = 0
-    topics: list[str] = field(default_factory=list)
+    due_topics: list[str] = field(default_factory=list)
 
 
-@dataclass(frozen=True, slots=True)
-class Plan:
-    # Different phrases answered today, in the language that is being learned.
-    done: int
-    goal: int
-    days: list[PlanDay]
-
-
-def read_plan(session: Session, user: User, now: datetime, offset: timedelta) -> Plan:
-    """Today and the days ahead when something comes back, in the user's own calendar."""
+def read_plan(session: Session, user: User, now: datetime, offset: timedelta) -> list[PlanDay]:
+    """Yesterday, today and five days ahead in the user's own calendar."""
     today = (now - offset).date()
-    done = session.scalar(
-        select(func.count(Attempt.exercise_id.distinct()))
+    days = {
+        day: PlanDay(day) for day in (today + timedelta(days=number) for number in range(-1, 6))
+    }
+    answered = func.date(func.timezone("UTC", Attempt.created_at) - offset)
+    phrases = func.count(Attempt.exercise_id.distinct())
+    for day, topic, count in session.execute(
+        select(answered, Topic.name, phrases)
         .join(Exercise, Exercise.id == Attempt.exercise_id)
         .join(Skill, Skill.code == Exercise.skill_code)
+        .join(Topic, Topic.code == Skill.topic_code)
         .where(
             Attempt.user_id == user.id,
-            func.date(func.timezone("UTC", Attempt.created_at) - offset) == today,
             Skill.language == user.target_language,
+            answered.in_(days),
         )
-    )
-    returns = func.date(func.timezone("UTC", ReviewCard.due_at) - offset)
-    rows = session.execute(
-        select(
-            returns,
-            Topic.name,
-            func.count(),
-            func.count().filter(ReviewCard.stage == 0),
-        )
+        .group_by(answered, Topic.code)
+        # The topic with the most phrases says best what the day was about.
+        .order_by(answered, phrases.desc(), Topic.code)
+    ):
+        days[day].done += count
+        days[day].done_topics.append(topic)
+    # What is late is waiting today.
+    returns = func.greatest(func.date(func.timezone("UTC", ReviewCard.due_at) - offset), today)
+    for day, topic, count, mistakes in session.execute(
+        select(returns, Topic.name, func.count(), func.count().filter(ReviewCard.stage == 0))
         .join(Exercise, Exercise.id == ReviewCard.exercise_id)
         .join(Skill, Skill.code == Exercise.skill_code)
         .join(Topic, Topic.code == Skill.topic_code)
@@ -222,17 +222,12 @@ def read_plan(session: Session, user: User, now: datetime, offset: timedelta) ->
             ReviewCard.learned_at.is_(None),
             Exercise.is_active,
             Skill.language == user.target_language,
-            returns > today,
-            returns <= today + timedelta(days=PLAN_DAYS),
+            returns.in_(days),
         )
         .group_by(returns, Topic.code)
-        # The topic with the most phrases says best what the day is about.
         .order_by(returns, func.count().desc(), Topic.code)
-    )
-    days: dict[date, PlanDay] = {}
-    for day, topic, phrases, mistakes in rows:
-        planned = days.setdefault(day, PlanDay(day))
-        planned.phrases += phrases
-        planned.mistakes += mistakes
-        planned.topics.append(topic)
-    return Plan(done or 0, DAY_GOAL, list(days.values()))
+    ):
+        days[day].due += count
+        days[day].mistakes += mistakes
+        days[day].due_topics.append(topic)
+    return list(days.values())

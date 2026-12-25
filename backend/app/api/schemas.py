@@ -34,7 +34,6 @@ from app.content import (
 )
 from app.db.models import LearnedLanguage, Level, User
 from app.domain.answers import Verdict
-from app.services.home import Plan
 from app.services.levels import LevelTry
 from app.services.mock_exam import PartState, TestProgress
 from app.services.practice import PageKind, State
@@ -577,29 +576,18 @@ class StoryStepIn(BaseModel):
 
 class PlanDayOut(BaseModel):
     date: dt.date
-    phrases: int
+    done: int
+    done_topics: list[str]
+    # Phrases that come back on this day. What is late belongs to today.
+    due: int
     # How many of them had a mistake the last time. The rest were right.
     mistakes: int
-    topics: list[str]
+    due_topics: list[str]
 
 
 class PlanOut(BaseModel):
-    done: int
     goal: int
     days: list[PlanDayOut]
-
-    @classmethod
-    def of(cls, plan: Plan) -> Self:
-        return cls(
-            done=plan.done,
-            goal=plan.goal,
-            days=[
-                PlanDayOut(
-                    date=day.date, phrases=day.phrases, mistakes=day.mistakes, topics=day.topics
-                )
-                for day in plan.days
-            ],
-        )
 
 
 class FoundKeyOut(BaseModel):

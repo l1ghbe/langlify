@@ -9,10 +9,10 @@ import { useTargetLanguage } from "../targetLanguage";
 import { Example } from "./Example";
 import { Flag } from "./Flag";
 import { useLanguages } from "./LanguageChoice";
-import { Plan } from "./Plan";
 import { isDone } from "./Progress";
 import { Step } from "./Step";
 import { Title } from "./Title";
+import { Week } from "./Week";
 
 /** How many letters the longest line needs, when the title takes about three lines. */
 const lettersInLine = (title: string) =>
@@ -68,7 +68,7 @@ function Checkpoint({ checkpoint, home, next, onLevel }: CheckpointProps) {
         )}
       </div>
       <div className="today-side">
-        <Plan />
+        <Week />
       </div>
     </section>
   );
@@ -84,7 +84,7 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
     : next
       ? (next.part.title ?? next.topic.title)
       : t("doneTitle");
-  // An empty plan tells a new user nothing.
+  // An empty week tells a new user nothing.
   const hasAnswers = [...places.values()].some(({ part }) => part.answered > 0);
   const isStarted = Boolean(home.next_topic?.is_started);
   const about = home.due
@@ -132,7 +132,7 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
       </div>
       <div className="today-side">
         {!home.due && next && <Example example={next.topic.example} />}
-        {hasAnswers && <Plan />}
+        {hasAnswers && <Week />}
       </div>
     </section>
   );

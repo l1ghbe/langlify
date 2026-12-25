@@ -808,68 +808,183 @@ main {
   }
 }
 
-.plan {
-  max-width: 480px;
-  min-height: 220px;
+.week {
+  min-height: 78px;
   margin-top: 28px;
 }
 
-.today .plan p {
+.week ol {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 48px));
+  gap: 6px;
   margin: 0;
-  font-size: 17px;
-  line-height: 24px;
-}
-
-.today .plan h2 {
-  margin: 0 0 8px;
-}
-
-.plan .story-progress {
-  margin-top: 8px;
-}
-
-.plan ol {
-  margin: 12px 0 0;
   padding: 0;
   list-style: none;
 }
 
-.plan li {
+.week button {
   display: grid;
-  grid-template-columns: 120px minmax(0, 1fr);
-  gap: 16px;
-  padding: 14px 0;
+  width: 100%;
+  padding: 0;
+  background: transparent;
+  color: white;
+  transition: background-color var(--time-control);
+  place-content: center;
+  justify-items: center;
+  height: 60px;
+  border: 3px solid rgb(255 176 208 / 0.35);
+  font-size: 17px;
+  font-weight: 700;
 }
 
-.plan li + li {
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+/* What is done is filled. What comes back has a number. */
+.week button[data-kind="done"] {
+  border-color: var(--pink);
+  background: var(--pink);
+  color: var(--green);
 }
 
-.plan li span,
-.plan li b {
-  display: block;
+.week button[data-kind="due"] {
+  border-color: var(--pink);
 }
 
-.plan-day b::first-letter {
-  text-transform: uppercase;
-}
-
-.plan-day span,
-.plan .plan-topics,
-.today .plan .plan-why {
-  color: var(--mint);
-}
-
-.plan .plan-topics span {
-  display: inline;
-}
-
-.plan-what b {
+.week button b {
+  font-family: var(--display);
+  font-size: 26px;
+  line-height: 24px;
   color: var(--pink);
 }
 
-.today .plan .plan-why {
-  margin-top: 12px;
+.week button[aria-current] {
+  box-shadow: 0 7px 0 -3px white;
+}
+
+.today .week p {
+  margin: 14px 0 0;
+  font-size: 17px;
+  line-height: 24px;
+}
+
+.day-panel {
+  width: 100%;
+  max-width: none;
+  max-height: 85dvh;
+  margin: auto 0 0;
+  padding: 0;
+  border: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--pink);
+  color: var(--green);
+  animation: rise var(--time-content) var(--ease) backwards;
+}
+
+.day-panel::backdrop {
+  background: rgb(4 28 21 / 0.75);
+}
+
+html:has(.day-panel[open]) {
+  overflow: hidden;
+}
+
+.day-panel > div {
+  display: grid;
+  gap: 28px;
+  padding: 28px 24px 32px;
+}
+
+.home .day-panel h2 {
+  font-family: var(--display);
+  font-size: 72px;
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: var(--tracking);
+  color: var(--green);
+}
+
+.day-panel h2::first-letter {
+  text-transform: uppercase;
+}
+
+.today .day-panel p {
+  margin: 0;
+  font-size: 19px;
+  line-height: 27px;
+}
+
+.today .day-panel .day-date {
+  margin-top: -20px;
+}
+
+.day-panel section {
+  display: grid;
+  gap: 8px;
+}
+
+.day-panel h3 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 30px;
+}
+
+.day-panel .story-progress {
+  margin: 0;
+  background: rgb(12 70 52 / 0.25);
+}
+
+.day-panel .story-progress::-webkit-progress-value {
+  background: var(--green);
+}
+
+.day-panel .story-progress::-moz-progress-bar {
+  background: var(--green);
+}
+
+.day-topics {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 27px;
+}
+
+.day-panel .primary,
+.day-panel .secondary {
+  justify-self: start;
+}
+
+.day-panel .secondary {
+  border-color: var(--green);
+  color: var(--green);
+}
+
+@media (min-width: 900px) {
+  .day-panel {
+    width: 420px;
+    height: 100dvh;
+    max-height: none;
+    margin: 0 0 0 auto;
+  }
+
+  .day-panel > div {
+    padding: 48px 40px;
+  }
+}
+
+@media (hover: hover) {
+  .week button:hover {
+    background: rgb(255 176 208 / 0.18);
+  }
+
+  .week button[data-kind="done"]:hover {
+    background: white;
+  }
+
+  .day-panel .secondary:hover {
+    background: var(--green);
+    color: var(--pink);
+  }
 }
 
 /* Keys to a language: three pairs, a guess, the rule. */
@@ -4247,7 +4362,7 @@ html:has(.rule-dialog[open]) {
   .today {
     display: grid;
     grid-template-columns: minmax(0, 1.7fr) minmax(320px, 1fr);
-    align-items: start;
+    align-items: end;
     gap: clamp(32px, 6vw, 96px);
     padding-bottom: 8px;
   }

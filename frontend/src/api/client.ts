@@ -53,11 +53,17 @@ export interface Me {
 }
 
 export interface Plan {
-  /** Different phrases answered today. */
-  done: number;
+  /** Phrases for a day. */
   goal: number;
-  /** Only the days when something comes back, today not among them. */
-  days: { date: string; phrases: number; mistakes: number; topics: string[] }[];
+  /** Yesterday, today and five days ahead. */
+  days: {
+    date: string;
+    done: number;
+    done_topics: string[];
+    due: number;
+    mistakes: number;
+    due_topics: string[];
+  }[];
 }
 
 export type MeChanges = Partial<
