@@ -4680,195 +4680,6 @@ main[data-from="left"] > :is(.map, .home) {
 }
 
 /* Accounts: sign-in, the menu in the header, profile, settings. */
-.auth {
-  --edge: clamp(20px, 4vw, 48px);
-  flex: 1;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  align-content: start;
-  gap: 40px clamp(32px, 6vw, 88px);
-  padding: 12px 0 24px;
-}
-
-.auth[data-known="true"] .try {
-  order: 1;
-}
-
-.auth-account h2 {
-  font-family: var(--display);
-  font-size: clamp(56px, 6vw, 80px);
-  font-weight: 900;
-  line-height: 1;
-  letter-spacing: var(--tracking);
-  color: var(--pink);
-}
-
-.auth-account > p {
-  margin: 8px 0 22px;
-  max-width: 460px;
-  font-size: 20px;
-  line-height: 28px;
-}
-
-/* The app in one word: the visitor guesses before anybody asks for an address. */
-.try {
-  container-type: inline-size;
-  display: flex;
-  flex-direction: column;
-  margin: 0 calc(-1 * var(--edge));
-  padding: 22px var(--edge) 28px;
-  background: var(--pink);
-  color: var(--green);
-}
-
-.try :focus-visible {
-  outline-color: var(--green);
-}
-
-.try ::selection {
-  background: var(--green);
-  color: var(--pink);
-}
-
-.try h1 {
-  font-family: var(--display);
-  font-size: clamp(42px, 10cqi, 64px);
-  font-weight: 900;
-  line-height: 1;
-  letter-spacing: var(--tracking);
-}
-
-.try-languages {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 20px;
-  /* The names come from the server a moment later. */
-  min-height: 44px;
-  margin: 10px 0 0;
-}
-
-.try-languages button {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 0;
-  border: 0;
-  background: none;
-  font-size: 18px;
-  font-weight: 700;
-  box-shadow: inset 0 0 0 transparent;
-  transition: box-shadow var(--time-control);
-}
-
-.try-languages button[aria-pressed="true"] {
-  box-shadow: inset 0 -4px 0 var(--green);
-}
-
-.try-languages .flag {
-  width: 27px;
-  height: 18px;
-  border-color: var(--green);
-}
-
-/* The same height for a short and a long word, so nothing below it moves. */
-.try-word {
-  display: flex;
-  align-items: center;
-  flex: 1;
-  min-height: clamp(140px, 36cqi, 250px);
-  font-family: var(--display);
-  /* 13 px on each side are left for the heaviest letters. */
-  font-size: min(250px, calc((100cqi - 26px) / (var(--letters) * 0.47)));
-  font-weight: 900;
-  line-height: 1;
-  letter-spacing: var(--tracking);
-  white-space: nowrap;
-}
-
-/* The question and the answer take the same place. */
-.try-answer {
-  display: grid;
-  align-content: end;
-  min-height: 236px;
-}
-
-/* Three names do not fit in a row next to their flags, so the flags go above. */
-@container (max-width: 420px) {
-  .try-languages {
-    gap: 4px 24px;
-    min-height: 56px;
-  }
-
-  .try-languages button {
-    flex-direction: column;
-    align-items: start;
-    justify-content: center;
-    gap: 2px;
-    min-height: 56px;
-    padding-bottom: 6px;
-  }
-}
-
-.try-question,
-.try-verdict {
-  font-size: 22px;
-  line-height: 30px;
-  font-weight: 700;
-}
-
-.try-options {
-  display: grid;
-  gap: 8px;
-  margin-top: 12px;
-}
-
-.try-options button,
-.try-next {
-  min-height: 56px;
-  padding: 2px 22px 5px;
-  border: 0;
-  background: var(--green);
-  color: white;
-  font-size: 22px;
-  font-weight: 700;
-  transition:
-    background-color var(--time-control),
-    color var(--time-control),
-    transform var(--time-control) var(--ease);
-}
-
-.try-options button:active,
-.try-next:active {
-  transform: scale(0.96);
-}
-
-.try-kin {
-  margin: 2px 0 6px;
-  font-family: var(--display);
-  font-size: clamp(56px, 15cqi, 84px);
-  font-weight: 900;
-  line-height: 1;
-  letter-spacing: var(--tracking);
-  transform-origin: left bottom;
-  animation: try-kin 620ms var(--spring) backwards;
-}
-
-@keyframes try-kin {
-  from {
-    opacity: 0;
-    transform: translateY(-0.5em) scaleY(0.2);
-    font-variation-settings: "wght" 60;
-  }
-}
-
-.try-note {
-  max-width: 34em;
-  margin-bottom: 16px;
-  font-size: 19px;
-  line-height: 26px;
-}
-
 .form {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -4975,14 +4786,478 @@ main[data-from="left"] > :is(.map, .home) {
   color: var(--pink);
 }
 
-.auth-other {
+/* The first screen: an evening street. Its colours are used only here. */
+.auth {
+  --edge: clamp(20px, 4vw, 48px);
+  --light: #ffe08a;
+  --far: #14573f;
+  position: relative;
+  /* Under the open list of languages in the header. */
+  z-index: 0;
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  margin: 0 calc(-1 * var(--edge)) -24px;
+  padding: 8px var(--edge) 0;
+  overflow: hidden;
+}
+
+.auth-title {
+  font-family: var(--display);
+  font-size: min(clamp(60px, 17vw, 96px), calc((100vw - 48px) / (var(--letters) * 0.45)));
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+}
+
+.auth-intro > p {
+  max-width: 34em;
+  margin-top: 12px;
   font-size: 19px;
+  line-height: 27px;
+}
+
+/* Somebody who has been here before came for the form. */
+.auth[data-known="true"] .auth-intro > p {
+  display: none;
+}
+
+.far-roofs {
+  position: absolute;
+  inset: auto 0 0;
+  display: none;
+  width: 100%;
+  height: 300px;
+  fill: var(--far);
+}
+
+.street {
+  container-type: inline-size;
+  position: relative;
+  z-index: 1;
+  margin: 84px -12px 0;
+}
+
+.street > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.pane-frame {
+  fill: white;
+}
+
+.pane-light {
+  fill: var(--light);
+}
+
+.pane-bar {
+  fill: none;
+  stroke: white;
+  stroke-width: 4;
+}
+
+/* These windows are dark until the visitor has a name. */
+.pane-late .pane-light {
+  fill: #0a3c2c;
+  transition: fill 500ms;
+}
+
+.street[data-named="true"] .pane-late .pane-light {
+  fill: var(--light);
+}
+
+.shop-sign {
+  font-family: var(--display);
+  font-size: 33px;
+  font-weight: 900;
+  text-anchor: middle;
+  fill: #0c4634;
+}
+
+.shop-sign-light {
+  fill: white;
+}
+
+.wave {
+  transform-origin: 18px -6px;
+  animation: wave 620ms ease-in-out 700ms 4 alternate;
+}
+
+.street[data-named="true"] .wave {
+  animation-name: wave-again;
+  animation-delay: 0ms;
+}
+
+@keyframes wave {
+  to {
+    transform: rotate(34deg);
+  }
+}
+
+/* The same move under another name: only so it starts again. */
+@keyframes wave-again {
+  to {
+    transform: rotate(34deg);
+  }
+}
+
+.house-cat {
+  display: none;
+  fill: white;
+}
+
+.cat-face {
+  fill: none;
+  stroke: var(--green);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.pane-cross {
+  fill: none;
+  stroke: var(--green);
+  stroke-width: 4;
+}
+
+.house-roof .pane-light {
+  fill: #0a3c2c;
+  transition: fill 500ms;
+}
+
+.auth[data-named="true"] .house-roof .pane-light {
+  fill: var(--light);
+}
+
+.cat-tail {
+  fill: none;
+  stroke: white;
+  stroke-width: 6;
+  stroke-linecap: round;
+  transform-origin: 42px 55px;
+  animation: tail 2.4s ease-in-out infinite alternate;
+}
+
+@keyframes tail {
+  from,
+  60% {
+    transform: none;
+  }
+
+  to {
+    transform: rotate(-16deg);
+  }
+}
+
+/* A house is a button. The bubble stands on the head of the one who speaks. */
+.neighbour {
+  position: absolute;
+  bottom: 0;
+  width: 32%;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.neighbour[data-code="pl"] {
+  left: 1%;
+  height: 78%;
+}
+
+.neighbour[data-code="de"] {
+  left: 34.5%;
+  height: 85%;
+}
+
+.neighbour[data-code="es"] {
+  left: 68%;
+  height: 70%;
+}
+
+.bubble {
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  display: block;
+  width: max-content;
+  max-width: 100%;
+  transform: translateX(-50%);
+  transition: transform var(--time-content) var(--spring);
+}
+
+.neighbour[data-code="es"] .bubble {
+  /* The one who speaks stands on the left balcony, and the cat needs its place. */
+  left: 54%;
+}
+
+.bubble-text {
+  position: relative;
+  display: grid;
+  padding: 6px 10px 8px;
+  background: white;
+  color: var(--green);
+  text-align: center;
+  transform-origin: 50% calc(100% + 12px);
+  animation: speak 640ms var(--spring) backwards;
+}
+
+/* First the houses come out of the ground, then somebody speaks. */
+.street[data-fresh="true"] .bubble-text {
+  animation-delay: 760ms;
+}
+
+.street[data-fresh="true"] .neighbour[data-code="de"] .bubble-text {
+  animation-delay: 940ms;
+}
+
+.street[data-fresh="true"] .neighbour[data-code="es"] .bubble-text {
+  animation-delay: 1120ms;
+}
+
+.rise {
+  animation: rise 900ms var(--spring) backwards;
+}
+
+.rise:nth-child(2) {
+  animation-delay: 110ms;
+}
+
+.rise:nth-child(3) {
+  animation-delay: 220ms;
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(440px);
+  }
+}
+
+.bubble-text::after {
+  content: "";
+  position: absolute;
+  top: calc(100% - 1px);
+  left: calc(50% - 9px);
+  width: 18px;
+  height: 12px;
+  background: inherit;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+}
+
+.bubble b {
+  font-family: var(--display);
+  /* A long name has to fit into a third of the street. */
+  font-size: min(clamp(24px, 5.7cqi, 68px), calc((32cqi - 22px) / (var(--letters) * 0.46)));
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: var(--tracking);
+}
+
+.bubble-text > span {
+  font-size: clamp(14px, 2.3cqi, 24px);
+  line-height: 1.25;
+  font-weight: 500;
+}
+
+@keyframes speak {
+  from {
+    transform: scale(0.2) rotate(-6deg);
+    opacity: 0;
+  }
+}
+
+/* The fourth house: the form. */
+.house {
+  position: relative;
+  z-index: 2;
+  margin: 0 calc(-1 * var(--edge));
+  padding: 26px var(--edge) 28px;
+  background: var(--pink);
+  color: var(--green);
+}
+
+.house-roof {
+  display: none;
+}
+
+.house h2 {
+  font-family: var(--display);
+  font-size: clamp(44px, 12vw, 60px);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: var(--tracking);
+}
+
+.house h2 > span {
+  display: block;
+}
+
+.house h2 > span[data-hello="true"] {
+  font-size: min(1em, calc((100vw - 48px) / (var(--letters) * 0.46)));
+  transform-origin: left bottom;
+  animation: speak 560ms var(--spring);
+}
+
+.house .form {
+  gap: 12px;
+  max-width: none;
+  margin-top: 16px;
+}
+
+.house :focus-visible {
+  outline-color: var(--green);
+}
+
+/* A field is a window. The label is written on the glass. */
+.house .field {
+  position: relative;
+}
+
+.house .field label {
+  position: absolute;
+  z-index: 1;
+  top: 11px;
+  left: 18px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 20px;
+  pointer-events: none;
+}
+
+.house .field-row {
+  border: 4px solid var(--green);
+  background: #0a3c2c;
+  color: white;
+  transition:
+    background-color 420ms var(--ease),
+    color 200ms;
+}
+
+.house .field label {
+  color: var(--mint);
+  transition: color 200ms;
+}
+
+.house .field:focus-within .field-row {
+  background: white;
+  color: var(--green);
+}
+
+/* The answer is right: somebody has turned on the light. */
+.house .field:has(input:valid) .field-row {
+  background: var(--light);
+  color: var(--green);
+}
+
+.house .field:is(:focus-within, :has(input:valid)) label {
+  color: var(--green);
+}
+
+.house .field-row:has(input:focus-visible) {
+  outline: 4px solid white;
+  outline-offset: 0;
+}
+
+.house .field-row:has([aria-invalid="true"]) {
+  border-color: #8a1238;
+}
+
+.house .field-row input {
+  min-height: 68px;
+  padding: 28px 14px 6px;
+  font-size: 23px;
+  font-weight: 700;
+  caret-color: currentcolor;
+}
+
+.house .field-row input[name="name"] {
+  min-height: 92px;
+  padding-top: 26px;
+  font-family: var(--display);
+  font-size: 50px;
+  font-weight: 900;
+  letter-spacing: var(--tracking);
+}
+
+/* The browser paints a remembered address in its own colour. */
+.house input:autofill {
+  -webkit-text-fill-color: var(--green);
+  box-shadow: inset 0 0 0 100px var(--light);
+}
+
+.house .field-show {
+  font-size: 16px;
+}
+
+.house .field-show:focus-visible {
+  outline-color: currentcolor;
+}
+
+.house .field-hint,
+.house .field-error,
+.house .form-error {
+  margin-top: 6px;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 500;
+  color: var(--green);
+}
+
+.house :is(.field-error, .form-error) {
+  font-weight: 700;
+  color: #8a1238;
+}
+
+.door {
+  position: relative;
+  min-height: 76px;
+  padding: 4px 52px 8px 20px;
+  border: 0;
+  background: var(--green);
+  color: white;
+  font-family: var(--display);
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: var(--tracking);
+  text-align: left;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.door:active {
+  transform: scale(0.98);
+}
+
+.door[aria-disabled="true"] {
+  opacity: 0.75;
+}
+
+/* The handle. */
+.door > i {
+  position: absolute;
+  top: calc(50% - 8px);
+  right: 22px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--light);
+  transition: transform var(--time-content) var(--spring);
+}
+
+.auth-other {
+  font-size: 18px;
 }
 
 .auth-other .quiet {
   font-size: inherit;
   font-weight: 700;
-  color: var(--pink);
+  color: inherit;
 }
 
 .avatar {
@@ -5140,40 +5415,130 @@ main[data-from="left"] > :is(.map, .home) {
   z-index: 2;
 }
 
-@media (min-width: 1040px) {
+@media (min-width: 1000px) {
   .auth {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+    --form: clamp(390px, 32vw, 540px);
+    grid-template-columns: minmax(0, 1fr) var(--form);
+    grid-template-rows: auto 1fr;
+    column-gap: clamp(16px, 2vw, 32px);
     align-content: stretch;
-    align-items: center;
-    padding: 12px 0 0;
   }
 
-  /* A poster on the left: to the edge of the window and down to its end. */
-  .auth[data-known] .try {
-    order: 0;
-    align-self: stretch;
-    margin: 0 0 -24px calc(-1 * var(--edge));
-    padding-block: 32px 36px;
+  .far-roofs {
+    display: block;
   }
 
-  .try-options {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+  .auth-intro {
+    position: relative;
+    grid-area: 1 / 1;
   }
 
-  .auth-account {
-    padding-block: 12px;
+  .auth-title {
+    font-size: min(clamp(84px, 9vw, 150px), 17vh);
+  }
+
+  .auth-intro > p {
+    font-size: 21px;
+    line-height: 29px;
+  }
+
+  .street {
+    grid-area: 2 / 1;
+    align-self: end;
+    justify-self: end;
+    width: min(100%, calc((100dvh - 440px) * 1.9));
+    min-width: 480px;
+    margin: 70px 0 0;
+  }
+
+  .auth[data-known="true"] .auth-intro > p {
+    display: block;
+  }
+
+  .house {
+    grid-area: 1 / 2 / span 2;
+    align-self: end;
+    margin: 84px 0 0;
+    padding: 0 26px 20px;
+  }
+
+  .house-roof {
+    position: absolute;
+    bottom: calc(100% - 1px);
+    left: 0;
+    display: block;
+    width: 100%;
+    height: 84px;
+    fill: var(--pink);
+  }
+
+  .house-cat {
+    position: absolute;
+    right: 10px;
+    bottom: calc(100% + 15px);
+    display: block;
+    width: 52px;
+    height: 52px;
+  }
+
+  .house h2 {
+    margin-top: 2px;
+    font-size: 56px;
+  }
+}
+
+/* A low laptop screen: the whole form without scrolling. */
+@media (min-width: 1000px) and (max-height: 760px) {
+  .house {
+    margin-top: 62px;
+  }
+
+  .house-roof {
+    height: 64px;
+  }
+
+  .house h2 {
+    font-size: 46px;
+  }
+
+  .house .form {
+    gap: 9px;
+    margin-top: 10px;
+  }
+
+  .house .field-row input {
+    min-height: 58px;
+    padding-top: 25px;
+    padding-bottom: 3px;
+  }
+
+  .house .field label {
+    top: 7px;
+  }
+
+  .house .field-row input[name="name"] {
+    min-height: 74px;
+    font-size: 42px;
+  }
+
+  .door {
+    min-height: 62px;
   }
 }
 
 @media (hover: hover) {
-  .try-options button:hover,
-  .try-next:hover {
+  .neighbour:hover .bubble {
+    transform: translate(-50%, -6px);
+  }
+
+  .door:hover {
     background: white;
     color: var(--green);
   }
 
-  .try-languages button:not([aria-pressed="true"]):hover {
-    box-shadow: inset 0 -4px 0 rgb(12 70 52 / 0.35);
+  .door:hover > i {
+    background: var(--green);
+    transform: scale(1.35);
   }
 
   a.topic-item:hover,

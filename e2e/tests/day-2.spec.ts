@@ -33,7 +33,7 @@ test("the mistake comes back, in any language", async ({ page }) => {
 
   await page.getByRole("button", { name: `Аккаунт: ${ANNA.name}` }).click();
   await page.getByRole("button", { name: "Выйти" }).click();
-  await expect(page.getByRole("heading", { name: "Вход" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "С возвращением" })).toBeVisible();
   await page.goto("/pl/cases");
-  await expect(page.getByRole("heading", { name: "Вход" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "С возвращением" })).toBeVisible();
 });

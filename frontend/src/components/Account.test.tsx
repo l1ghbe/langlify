@@ -74,7 +74,7 @@ const calls = () => sent.map((item) => item.call);
 
 test("before signing in every address asks to sign in, and then opens", async () => {
   open("/settings");
-  await screen.findByRole("heading", { name: "Вход" });
+  await screen.findByRole("heading", { name: "С возвращением" });
   expect(calls()).not.toContain("GET /home");
 
   await userEvent.click(screen.getByRole("button", { name: "Войти" }));
@@ -91,22 +91,15 @@ test("before signing in every address asks to sign in, and then opens", async ()
   expect(await screen.findByRole("heading", { name: "Настройки" })).toBeTruthy();
 });
 
-test("a new visitor guesses a word of every language and then signs up", async () => {
+test("the neighbours greet a new visitor by the first name", async () => {
   localStorage.clear();
   open();
-  await screen.findByRole("heading", { name: "Начнём?" });
-  await userEvent.click(screen.getByRole("button", { name: "школа" }));
-  expect(screen.getByText("Верно, это школа!")).toBeTruthy();
-  expect(document.activeElement).toBe(screen.getByRole("button", { name: "Ещё слово" }));
+  await userEvent.type(await screen.findByLabelText("Имя"), "Анна Мария");
+  for (const hello of ["Cześć, Анна!", "Hallo, Анна!", "¡Hola, Анна!"]) expect(screen.getByText(hello)).toBeTruthy();
 
-  await userEvent.keyboard("{Enter}");
-  expect(document.activeElement).toBe(screen.getByRole("button", { name: "выходные" }));
-  await userEvent.click(screen.getByRole("button", { name: "обед" }));
-  expect(screen.getByText("Почти. Это выходные.")).toBeTruthy();
-  await userEvent.keyboard("{Enter}");
-  await userEvent.click(screen.getByRole("button", { name: "синий" }));
-  await userEvent.keyboard("{Enter}");
-  await waitFor(() => expect(document.activeElement).toBe(screen.getByLabelText("Имя")));
+  await userEvent.click(screen.getByText("Hallo, Анна!"));
+  expect(screen.getByText("Wie geht’s?")).toBeTruthy();
+  expect(screen.getByText("Как дела?")).toBeTruthy();
   expect(sent.filter((item) => item.body)).toEqual([]);
 });
 
@@ -161,7 +154,7 @@ test("the menu leads to the profile and signs out", async () => {
 
   await userEvent.click(menu);
   await userEvent.click(screen.getByRole("button", { name: "Выйти" }));
-  expect(await screen.findByRole("heading", { name: "Вход" })).toBeTruthy();
+  expect(await screen.findByRole("heading", { name: "С возвращением" })).toBeTruthy();
   expect(window.location.pathname).toBe("/");
 });
 
@@ -191,5 +184,5 @@ test("deleting the account needs the password", async () => {
   expect(await screen.findByText("Пароль не подходит.")).toBeTruthy();
   server["POST /auth/delete-account"] = [204];
   await userEvent.click(screen.getByRole("button", { name: "Удалить навсегда" }));
-  await waitFor(() => expect(screen.getByRole("heading", { name: "Вход" })).toBeTruthy());
+  await waitFor(() => expect(screen.getByRole("heading", { name: "С возвращением" })).toBeTruthy());
 });
