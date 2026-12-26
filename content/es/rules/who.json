@@ -1,0 +1,193 @@
+{
+  "skill": "es.sentence.who",
+  "name": "yo, tú, él, ella",
+  "title": {
+    "ru": "Я, ты, он, она",
+    "en": "I, you, he, she"
+  },
+  "idea": {
+    "text": {
+      "ru": "По-русски говорят «я Ана», а по-испански «я есть Ана». Слово «есть» с каждым лицом своё.",
+      "en": "The Spanish “to be” changes with each person, like am, are, is."
+    },
+    "example": {
+      "text": "Yo [soy] Ana.",
+      "translation": {
+        "ru": "Я Ана.",
+        "en": "I am Ana."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Yo о себе, tú другу или ребёнку. Часто их пропускают: глагол и так показывает, кто.",
+        "en": "Yo is “I”, tú is for a friend or a child. People often leave them out: the verb already tells who."
+      },
+      "example": {
+        "text": "[Soy] Ana, ¿y tú?",
+        "translation": {
+          "ru": "Я Ана, а ты?",
+          "en": "I am Ana, and you?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Él это «он», ella это «она». Знак над él важен: el без него это артикль.",
+        "en": "Él is “he”, ella is “she”. The mark on él matters: el without it is “the”."
+      },
+      "example": {
+        "text": "[Él] es de Madrid, [ella] es de Sevilla.",
+        "translation": {
+          "ru": "Он из Мадрида, она из Севильи.",
+          "en": "He is from Madrid, she is from Seville."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Незнакомому взрослому говорят usted, а глагол ставят как для «он» и «она».",
+        "en": "To an adult you do not know, say usted, with the verb for “he” and “she”."
+      },
+      "example": {
+        "text": "¿[Usted] es de aquí?",
+        "translation": {
+          "ru": "Вы отсюда?",
+          "en": "Are you from here?"
+        }
+      }
+    }
+  ],
+  "conjugations": [
+    {
+      "persons": [
+        {
+          "word": "yo",
+          "meaning": {
+            "ru": "я",
+            "en": "I"
+          },
+          "form": "present:sg:1"
+        },
+        {
+          "word": "tú",
+          "meaning": {
+            "ru": "ты",
+            "en": "you, one friend"
+          },
+          "form": "present:sg:2"
+        },
+        {
+          "word": "él, ella, usted",
+          "meaning": {
+            "ru": "он, она; вы вежливо",
+            "en": "he, she; you, polite"
+          },
+          "form": "present:sg:3"
+        },
+        {
+          "word": "nosotros",
+          "meaning": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "form": "present:pl:1"
+        },
+        {
+          "word": "vosotros",
+          "meaning": {
+            "ru": "вы, несколько друзей",
+            "en": "you, several friends"
+          },
+          "form": "present:pl:2"
+        },
+        {
+          "word": "ellos, ellas, ustedes",
+          "meaning": {
+            "ru": "они; вы вежливо, когда вас много",
+            "en": "they; you, polite, several people"
+          },
+          "form": "present:pl:3"
+        }
+      ],
+      "verbs": [
+        {
+          "verb": "ser",
+          "meaning": {
+            "ru": "быть кем-то",
+            "en": "to be"
+          },
+          "note": {
+            "ru": "Самый нужный глагол. Выучи его целиком, вслух.",
+            "en": "The most useful verb. Learn it as a whole, aloud."
+          },
+          "forms": [
+            "[soy]",
+            "[eres]",
+            "[es]",
+            "[somos]",
+            "[sois]",
+            "[son]"
+          ]
+        },
+        {
+          "verb": "hablar",
+          "meaning": {
+            "ru": "говорить",
+            "en": "to speak"
+          },
+          "note": {
+            "ru": "Так меняются почти все глаголы на -ar: конец слова подсказывает, кто.",
+            "en": "Almost all verbs in -ar change like this: the end of the word tells who."
+          },
+          "forms": [
+            "habl[o]",
+            "habl[as]",
+            "habl[a]",
+            "habl[amos]",
+            "habl[áis]",
+            "habl[an]"
+          ]
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Если все женщины, говорят nosotras, vosotras, ellas. Если есть хоть один мужчина: nosotros, vosotros, ellos.",
+        "en": "For women only: nosotras, vosotras, ellas. With at least one man: nosotros, vosotros, ellos."
+      },
+      "example": {
+        "text": "Ana y Marta: [ellas] son de Sevilla.",
+        "translation": {
+          "ru": "Ана и Марта: они из Севильи.",
+          "en": "Ana and Marta: they are from Seville."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Vosotros говорят в Испании. В Латинской Америке всем, кого несколько, говорят ustedes.",
+        "en": "Vosotros is used in Spain. In Latin America any group is ustedes."
+      },
+      "example": {
+        "text": "¿[Vosotros] sois de aquí?",
+        "translation": {
+          "ru": "Вы отсюда, друзья?",
+          "en": "Are you all from here?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

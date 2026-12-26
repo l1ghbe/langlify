@@ -20,8 +20,8 @@
         "en": "First steps"
       },
       "about": {
-        "ru": "Узнаешь буквы и звуки, прочитаешь слово вслух и поздороваешься.",
-        "en": "Learn the letters and sounds, read a word aloud and say hello."
+        "ru": "Узнаешь звуки, поздороваешься, скажешь «я, ты, он» и спросишь «что это?».",
+        "en": "Learn the sounds, say hello, say “I, you, he” and ask “what is this?”."
       },
       "start": {
         "ru": "Начинаю с нуля",
@@ -45,6 +45,17 @@
           },
           "parts": [
             "de.words.start"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Я, ты и предметы вокруг",
+            "en": "You, me and the things around"
+          },
+          "parts": [
+            "de.sentence.who",
+            "de.article.definite.a0",
+            "de.words.first"
           ]
         }
       ]
@@ -413,8 +424,20 @@
           },
           "parts": [
             {
+              "code": "de.article.definite.a0",
+              "level": "A0",
+              "title": {
+                "ru": "Первое знакомство",
+                "en": "First look"
+              }
+            },
+            {
               "code": "de.article.definite",
-              "level": "A1"
+              "level": "A1",
+              "title": {
+                "ru": "Подсказки и ловушки",
+                "en": "Clues and traps"
+              }
             }
           ]
         },
@@ -802,6 +825,27 @@
       },
       "topics": [
         {
+          "code": "de.sentence.who",
+          "name": "ich, du, er, sie",
+          "title": {
+            "ru": "Я, ты, он, она",
+            "en": "I, you, he, she"
+          },
+          "example": {
+            "text": "Ich [bin] Anna.",
+            "translation": {
+              "ru": "Я Анна.",
+              "en": "I am Anna."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.who",
+              "level": "A0"
+            }
+          ]
+        },
+        {
           "code": "de.sentence.order",
           "name": "Wortstellung",
           "title": {
@@ -1040,6 +1084,27 @@
           "parts": [
             {
               "code": "de.words.start",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "de.words.first",
+          "name": "erste Sätze",
+          "title": {
+            "ru": "Первые фразы",
+            "en": "First sentences"
+          },
+          "example": {
+            "text": "[Was] ist das?",
+            "translation": {
+              "ru": "Что это?",
+              "en": "What is this?"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.first",
               "level": "A0"
             }
           ]

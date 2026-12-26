@@ -1,0 +1,492 @@
+{
+  "skill": "es.sentence.who",
+  "sources": [
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm"
+  ],
+  "exercises": [
+    {
+      "id": "es-who-001",
+      "kind": "word",
+      "before": "",
+      "after": " soy Elena, ¿y tú?",
+      "options": [
+        "Tú",
+        "Él",
+        "Yo"
+      ],
+      "accepted": [
+        "Yo"
+      ],
+      "translation": {
+        "ru": "Я Елена, а ты?",
+        "en": "I am Elena, and you?"
+      },
+      "reason": {
+        "ru": "О себе: yo soy.",
+        "en": "About yourself: yo soy."
+      },
+      "mistakes": {
+        "Tú": {
+          "ru": "Tú это «ты»: tú eres.",
+          "en": "Tú is “you”: tú eres."
+        },
+        "Él": {
+          "ru": "Él это «он»: él es.",
+          "en": "Él is “he”: él es."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-002",
+      "kind": "word",
+      "before": "Yo ",
+      "after": " Olga.",
+      "options": [
+        "eres",
+        "soy",
+        "es"
+      ],
+      "accepted": [
+        "soy"
+      ],
+      "translation": {
+        "ru": "Я Ольга.",
+        "en": "I am Olga."
+      },
+      "reason": {
+        "ru": "Yo и soy всегда вместе.",
+        "en": "Yo and soy always go together."
+      },
+      "mistakes": {
+        "eres": {
+          "ru": "Eres говорят с tú, «ты».",
+          "en": "Eres goes with tú, “you”."
+        },
+        "es": {
+          "ru": "Es говорят с él и ella, «он» и «она».",
+          "en": "Es goes with él and ella, “he” and “she”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-003",
+      "kind": "word",
+      "before": "",
+      "after": " eres muy amable.",
+      "options": [
+        "Tú",
+        "Yo",
+        "Ella"
+      ],
+      "accepted": [
+        "Tú"
+      ],
+      "translation": {
+        "ru": "Ты очень любезный человек.",
+        "en": "You are very kind."
+      },
+      "reason": {
+        "ru": "Eres бывает только с tú.",
+        "en": "Eres only goes with tú."
+      },
+      "mistakes": {
+        "Yo": {
+          "ru": "Yo это «я»: yo soy.",
+          "en": "Yo is “I”: yo soy."
+        },
+        "Ella": {
+          "ru": "Ella это «она»: ella es.",
+          "en": "Ella is “she”: ella es."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-004",
+      "kind": "word",
+      "before": "Este es Luis. ",
+      "after": " es de Madrid.",
+      "options": [
+        "Ella",
+        "Tú",
+        "Él"
+      ],
+      "accepted": [
+        "Él"
+      ],
+      "translation": {
+        "ru": "Это Луис. Он из Мадрида.",
+        "en": "This is Luis. He is from Madrid."
+      },
+      "reason": {
+        "ru": "Луис мужчина, поэтому él.",
+        "en": "Luis is a man, so él."
+      },
+      "mistakes": {
+        "Ella": {
+          "ru": "Ella это «она», а Луис мужчина.",
+          "en": "Ella is “she”, and Luis is a man."
+        },
+        "Tú": {
+          "ru": "Tú это «ты»: tú eres.",
+          "en": "Tú is “you”: tú eres."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-005",
+      "kind": "word",
+      "before": "Esta es Ana. ",
+      "after": " es de Sevilla.",
+      "options": [
+        "Él",
+        "Ella",
+        "Yo"
+      ],
+      "accepted": [
+        "Ella"
+      ],
+      "translation": {
+        "ru": "Это Ана. Она из Севильи.",
+        "en": "This is Ana. She is from Seville."
+      },
+      "reason": {
+        "ru": "Ана женщина, поэтому ella.",
+        "en": "Ana is a woman, so ella."
+      },
+      "mistakes": {
+        "Él": {
+          "ru": "Él это «он», а Ана женщина.",
+          "en": "Él is “he”, and Ana is a woman."
+        },
+        "Yo": {
+          "ru": "Yo это «я»: yo soy.",
+          "en": "Yo is “I”: yo soy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-006",
+      "kind": "word",
+      "before": "",
+      "after": " somos de España, Luis y yo.",
+      "options": [
+        "Nosotros",
+        "Vosotros",
+        "Ellos"
+      ],
+      "accepted": [
+        "Nosotros"
+      ],
+      "translation": {
+        "ru": "Мы из Испании, Луис и я.",
+        "en": "We are from Spain, Luis and I."
+      },
+      "reason": {
+        "ru": "Луис и я это «мы»: nosotros somos.",
+        "en": "Luis and I are “we”: nosotros somos."
+      },
+      "mistakes": {
+        "Vosotros": {
+          "ru": "Vosotros это «вы, друзья»: vosotros sois.",
+          "en": "Vosotros is “you, friends”: vosotros sois."
+        },
+        "Ellos": {
+          "ru": "Ellos это «они»: ellos son.",
+          "en": "Ellos is “they”: ellos son."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-007",
+      "kind": "word",
+      "before": "Luis y Ana, ¿",
+      "after": " sois de aquí?",
+      "options": [
+        "nosotros",
+        "ellos",
+        "vosotros"
+      ],
+      "accepted": [
+        "vosotros"
+      ],
+      "translation": {
+        "ru": "Луис и Ана, вы отсюда?",
+        "en": "Luis and Ana, are you from here?"
+      },
+      "reason": {
+        "ru": "Двое друзей: vosotros sois.",
+        "en": "Two friends: vosotros sois."
+      },
+      "mistakes": {
+        "nosotros": {
+          "ru": "Nosotros это «мы»: nosotros somos.",
+          "en": "Nosotros is “we”: nosotros somos."
+        },
+        "ellos": {
+          "ru": "Ellos это «они»: ellos son.",
+          "en": "Ellos is “they”: ellos son."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-008",
+      "kind": "word",
+      "before": "Luis y Pablo son amigos. ",
+      "after": " son de Madrid.",
+      "options": [
+        "Ellas",
+        "Ellos",
+        "Vosotros"
+      ],
+      "accepted": [
+        "Ellos"
+      ],
+      "translation": {
+        "ru": "Луис и Пабло друзья. Они из Мадрида.",
+        "en": "Luis and Pablo are friends. They are from Madrid."
+      },
+      "reason": {
+        "ru": "Двое мужчин: ellos.",
+        "en": "Two men: ellos."
+      },
+      "mistakes": {
+        "Ellas": {
+          "ru": "Ellas говорят, когда все женщины.",
+          "en": "Ellas is for women only."
+        },
+        "Vosotros": {
+          "ru": "Vosotros это «вы, друзья»: vosotros sois.",
+          "en": "Vosotros is “you, friends”: vosotros sois."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-009",
+      "kind": "word",
+      "before": "Ana y Marta son amigas. ",
+      "after": " son de Sevilla.",
+      "options": [
+        "Ellas",
+        "Ellos",
+        "Nosotros"
+      ],
+      "accepted": [
+        "Ellas"
+      ],
+      "translation": {
+        "ru": "Ана и Марта подруги. Они из Севильи.",
+        "en": "Ana and Marta are friends. They are from Seville."
+      },
+      "reason": {
+        "ru": "Обе женщины: ellas.",
+        "en": "Both are women: ellas."
+      },
+      "mistakes": {
+        "Ellos": {
+          "ru": "Ellos говорят, если есть хоть один мужчина.",
+          "en": "Ellos is for a group with at least one man."
+        },
+        "Nosotros": {
+          "ru": "Nosotros это «мы»: nosotros somos.",
+          "en": "Nosotros is “we”: nosotros somos."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-010",
+      "kind": "word",
+      "before": "Buenos días, señora López. ¿",
+      "after": " es de aquí?",
+      "options": [
+        "Tú",
+        "Yo",
+        "Usted"
+      ],
+      "accepted": [
+        "Usted"
+      ],
+      "translation": {
+        "ru": "Доброе утро, сеньора Лопес. Вы отсюда?",
+        "en": "Good morning, Mrs López. Are you from here?"
+      },
+      "reason": {
+        "ru": "С незнакомыми вежливо: usted es.",
+        "en": "With strangers use the polite usted es."
+      },
+      "mistakes": {
+        "Tú": {
+          "ru": "Tú говорят друзьям и детям: tú eres.",
+          "en": "Tú is for friends and children: tú eres."
+        },
+        "Yo": {
+          "ru": "Yo это «я»: yo soy.",
+          "en": "Yo is “I”: yo soy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-011",
+      "kind": "order",
+      "accepted": [
+        "Él es de Madrid.",
+        "Él de Madrid es.",
+        "De Madrid es él.",
+        "Es de Madrid él."
+      ],
+      "extra": [
+        "ella",
+        "soy"
+      ],
+      "translation": {
+        "ru": "Он из Мадрида.",
+        "en": "He is from Madrid."
+      },
+      "reason": {
+        "ru": "Он: él es.",
+        "en": "He is: él es."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-012",
+      "kind": "order",
+      "accepted": [
+        "Nosotros somos de España.",
+        "De España somos nosotros.",
+        "Somos de España nosotros.",
+        "Somos nosotros de España."
+      ],
+      "extra": [
+        "vosotros",
+        "son"
+      ],
+      "translation": {
+        "ru": "Мы из Испании.",
+        "en": "We are from Spain."
+      },
+      "reason": {
+        "ru": "Мы: nosotros somos.",
+        "en": "We are: nosotros somos."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-013",
+      "kind": "correct",
+      "accepted": [
+        "Tú eres muy amable."
+      ],
+      "wrong": "Tú es muy amable.",
+      "translation": {
+        "ru": "Ты очень любезный человек.",
+        "en": "You are very kind."
+      },
+      "reason": {
+        "ru": "С tú только eres.",
+        "en": "Tú only goes with eres."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-who-014",
+      "kind": "translate",
+      "accepted": [
+        "Ella es de Madrid.",
+        "Es de Madrid.",
+        "De Madrid es ella.",
+        "Es de Madrid ella.",
+        "Ella viene de Madrid."
+      ],
+      "hint": "ella, ser, de, Madrid",
+      "translation": {
+        "ru": "Она из Мадрида.",
+        "en": "She is from Madrid."
+      },
+      "reason": {
+        "ru": "Она: ella es.",
+        "en": "She is: ella es."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

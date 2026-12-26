@@ -1,0 +1,489 @@
+{
+  "skill": "pl.sentence.gender",
+  "sources": [
+    "https://elon.io/grammar/polish/nouns/gender/overview",
+    "https://elon.io/grammar/polish/pronouns/demonstrative/ten-ta-to"
+  ],
+  "exercises": [
+    {
+      "id": "pl-tta-001",
+      "kind": "word",
+      "before": "",
+      "after": " dom jest nowy.",
+      "options": [
+        "Ta",
+        "To",
+        "Ten"
+      ],
+      "accepted": [
+        "Ten"
+      ],
+      "translation": {
+        "ru": "Этот дом новый.",
+        "en": "This house is new."
+      },
+      "reason": {
+        "ru": "Dom кончается на согласную: ten.",
+        "en": "Dom ends in a consonant: ten."
+      },
+      "mistakes": {
+        "Ta": {
+          "ru": "Ta для слов на -a: ta kawa.",
+          "en": "Ta is for words in -a: ta kawa."
+        },
+        "To": {
+          "ru": "To для слов на -o и -e: to mleko.",
+          "en": "To is for words in -o and -e: to mleko."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-002",
+      "kind": "word",
+      "before": "",
+      "after": " kawa jest dobra.",
+      "options": [
+        "Ten",
+        "Ta",
+        "To"
+      ],
+      "accepted": [
+        "Ta"
+      ],
+      "translation": {
+        "ru": "Этот кофе хороший.",
+        "en": "This coffee is good."
+      },
+      "reason": {
+        "ru": "Kawa на -a: ta.",
+        "en": "Kawa ends in -a: ta."
+      },
+      "mistakes": {
+        "Ten": {
+          "ru": "По-русски кофе «он», а здесь слово на -a.",
+          "en": "Ten is for words with a consonant at the end: ten dom."
+        },
+        "To": {
+          "ru": "To для слов на -o и -e: to mleko.",
+          "en": "To is for words in -o and -e: to mleko."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-003",
+      "kind": "word",
+      "before": "",
+      "after": " mleko jest zimne.",
+      "options": [
+        "To",
+        "Ten",
+        "Ta"
+      ],
+      "accepted": [
+        "To"
+      ],
+      "translation": {
+        "ru": "Это молоко холодное.",
+        "en": "This milk is cold."
+      },
+      "reason": {
+        "ru": "Mleko на -o: to.",
+        "en": "Mleko ends in -o: to."
+      },
+      "mistakes": {
+        "Ten": {
+          "ru": "Ten для слов на согласную: ten chleb.",
+          "en": "Ten is for words with a consonant at the end: ten chleb."
+        },
+        "Ta": {
+          "ru": "Ta для слов на -a: ta woda.",
+          "en": "Ta is for words in -a: ta woda."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-004",
+      "kind": "word",
+      "before": "",
+      "after": " telefon jest nowy.",
+      "options": [
+        "To",
+        "Ta",
+        "Ten"
+      ],
+      "accepted": [
+        "Ten"
+      ],
+      "translation": {
+        "ru": "Этот телефон новый.",
+        "en": "This phone is new."
+      },
+      "reason": {
+        "ru": "Telefon кончается на согласную: ten.",
+        "en": "Telefon ends in a consonant: ten."
+      },
+      "mistakes": {
+        "To": {
+          "ru": "To для слов на -o и -e: to okno.",
+          "en": "To is for words in -o and -e: to okno."
+        },
+        "Ta": {
+          "ru": "Ta для слов на -a: ta książka.",
+          "en": "Ta is for words in -a: ta książka."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-005",
+      "kind": "word",
+      "before": "",
+      "after": " książka jest nowa.",
+      "options": [
+        "To",
+        "Ta",
+        "Ten"
+      ],
+      "accepted": [
+        "Ta"
+      ],
+      "translation": {
+        "ru": "Эта книга новая.",
+        "en": "This book is new."
+      },
+      "reason": {
+        "ru": "Książka на -a: ta.",
+        "en": "Książka ends in -a: ta."
+      },
+      "mistakes": {
+        "To": {
+          "ru": "To для слов на -o и -e: to okno.",
+          "en": "To is for words in -o and -e: to okno."
+        },
+        "Ten": {
+          "ru": "Ten для слов на согласную: ten telefon.",
+          "en": "Ten is for words with a consonant at the end: ten telefon."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-006",
+      "kind": "word",
+      "before": "",
+      "after": " okno jest duże.",
+      "options": [
+        "To",
+        "Ta",
+        "Ten"
+      ],
+      "accepted": [
+        "To"
+      ],
+      "translation": {
+        "ru": "Это окно большое.",
+        "en": "This window is big."
+      },
+      "reason": {
+        "ru": "Okno на -o: to.",
+        "en": "Okno ends in -o: to."
+      },
+      "mistakes": {
+        "Ta": {
+          "ru": "Ta для слов на -a: ta kawa.",
+          "en": "Ta is for words in -a: ta kawa."
+        },
+        "Ten": {
+          "ru": "Ten для слов на согласную: ten dom.",
+          "en": "Ten is for words with a consonant at the end: ten dom."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-007",
+      "kind": "word",
+      "before": "To jest herbata. ",
+      "after": " jest gorąca.",
+      "options": [
+        "On",
+        "Ono",
+        "Ona"
+      ],
+      "accepted": [
+        "Ona"
+      ],
+      "translation": {
+        "ru": "Это чай. Он горячий.",
+        "en": "This is tea. It is hot."
+      },
+      "reason": {
+        "ru": "Herbata на -a, это «она»: ona.",
+        "en": "Herbata ends in -a, so ona."
+      },
+      "mistakes": {
+        "On": {
+          "ru": "On заменяет ten.",
+          "en": "On stands for ten."
+        },
+        "Ono": {
+          "ru": "Ono заменяет to.",
+          "en": "Ono stands for to."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-008",
+      "kind": "word",
+      "before": "To jest chleb. ",
+      "after": " jest świeży.",
+      "options": [
+        "Ona",
+        "On",
+        "Ono"
+      ],
+      "accepted": [
+        "On"
+      ],
+      "translation": {
+        "ru": "Это хлеб. Он свежий.",
+        "en": "This is bread. It is fresh."
+      },
+      "reason": {
+        "ru": "Chleb кончается на согласную: on.",
+        "en": "Chleb ends in a consonant: on."
+      },
+      "mistakes": {
+        "Ona": {
+          "ru": "Ona заменяет ta.",
+          "en": "Ona stands for ta."
+        },
+        "Ono": {
+          "ru": "Ono заменяет to.",
+          "en": "Ono stands for to."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-009",
+      "kind": "word",
+      "before": "To jest morze. ",
+      "after": " jest zimne.",
+      "options": [
+        "Ono",
+        "On",
+        "Ona"
+      ],
+      "accepted": [
+        "Ono"
+      ],
+      "translation": {
+        "ru": "Это море. Оно холодное.",
+        "en": "This is the sea. It is cold."
+      },
+      "reason": {
+        "ru": "Morze на -e: ono.",
+        "en": "Morze ends in -e: ono."
+      },
+      "mistakes": {
+        "On": {
+          "ru": "On заменяет ten.",
+          "en": "On stands for ten."
+        },
+        "Ona": {
+          "ru": "Ona заменяет ta.",
+          "en": "Ona stands for ta."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-010",
+      "kind": "word",
+      "before": "",
+      "after": " kolega jest z Polski.",
+      "options": [
+        "Ta",
+        "To",
+        "Ten"
+      ],
+      "accepted": [
+        "Ten"
+      ],
+      "translation": {
+        "ru": "Этот коллега из Польши.",
+        "en": "This colleague is from Poland."
+      },
+      "reason": {
+        "ru": "Kolega мужчина, поэтому ten, хотя конец -a.",
+        "en": "Kolega is a man, so ten, although it ends in -a."
+      },
+      "mistakes": {
+        "Ta": {
+          "ru": "Слово на -a, но это мужчина.",
+          "en": "It ends in -a, but it is a man."
+        },
+        "To": {
+          "ru": "To для слов на -o и -e: to mleko.",
+          "en": "To is for words in -o and -e: to mleko."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-011",
+      "kind": "order",
+      "accepted": [
+        "Ta woda jest zimna.",
+        "Ta woda zimna jest.",
+        "Zimna jest ta woda."
+      ],
+      "extra": [
+        "ten",
+        "to"
+      ],
+      "translation": {
+        "ru": "Эта вода холодная.",
+        "en": "This water is cold."
+      },
+      "reason": {
+        "ru": "Woda на -a: ta woda.",
+        "en": "Woda ends in -a: ta woda."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-012",
+      "kind": "order",
+      "accepted": [
+        "Ten chleb jest dobry.",
+        "Ten chleb dobry jest.",
+        "Dobry jest ten chleb."
+      ],
+      "extra": [
+        "ta",
+        "to"
+      ],
+      "translation": {
+        "ru": "Этот хлеб хороший.",
+        "en": "This bread is good."
+      },
+      "reason": {
+        "ru": "Chleb кончается на согласную: ten chleb.",
+        "en": "Chleb ends in a consonant: ten chleb."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-013",
+      "kind": "correct",
+      "accepted": [
+        "Ten dom jest duży."
+      ],
+      "wrong": "Ta dom jest duży.",
+      "translation": {
+        "ru": "Этот дом большой.",
+        "en": "This house is big."
+      },
+      "reason": {
+        "ru": "Dom это «он»: ten dom.",
+        "en": "Dom is a “he”: ten dom."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tta-014",
+      "kind": "translate",
+      "accepted": [
+        "Ta kawa jest dobra.",
+        "Ta kawa dobra jest.",
+        "Dobra jest ta kawa."
+      ],
+      "hint": "ten, kawa, być, dobry",
+      "translation": {
+        "ru": "Этот кофе хороший.",
+        "en": "This coffee is good."
+      },
+      "reason": {
+        "ru": "Kawa это «она», поэтому и ta, и dobra.",
+        "en": "Kawa is a “she”, so both ta and dobra."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

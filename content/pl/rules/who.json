@@ -1,0 +1,195 @@
+{
+  "skill": "pl.sentence.who",
+  "name": "ja, ty, on, ona",
+  "title": {
+    "ru": "Я, ты, он, она",
+    "en": "I, you, he, she"
+  },
+  "idea": {
+    "text": {
+      "ru": "Слова почти как в русском: ja, ty, on, ona. Новое только одно: слово «есть» нельзя пропускать, и с каждым лицом оно своё.",
+      "en": "The Polish “to be” changes with each person, like am, are, is, but every person has its own form."
+    },
+    "example": {
+      "text": "Ja [jestem] Anna.",
+      "translation": {
+        "ru": "Я Анна.",
+        "en": "I am Anna."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Ja о себе, ty другу или ребёнку. Часто их пропускают: глагол и так показывает, кто.",
+        "en": "Ja is “I”, ty is for a friend or a child. Poles often leave them out: the verb already tells who."
+      },
+      "example": {
+        "text": "[Jestem] Anna, a ty [jesteś] Ewa.",
+        "translation": {
+          "ru": "Я Анна, а ты Ева.",
+          "en": "I am Anna and you are Ewa."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "On это «он», ona это «она», ono это «оно».",
+        "en": "On is “he”, ona is “she”, ono is “it”."
+      },
+      "example": {
+        "text": "[On] jest z Polski, [ona] jest z Ukrainy.",
+        "translation": {
+          "ru": "Он из Польши, она из Украины.",
+          "en": "He is from Poland, she is from Ukraine."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Незнакомому взрослому говорят pan или pani, а глагол ставят как для «он» и «она».",
+        "en": "To an adult you do not know, say pan (to a man) or pani (to a woman), with the verb for “he” and “she”."
+      },
+      "example": {
+        "text": "Czy [pani] jest z Polski?",
+        "translation": {
+          "ru": "Вы из Польши? (К женщине.)",
+          "en": "Are you from Poland? (To a woman.)"
+        }
+      }
+    }
+  ],
+  "conjugations": [
+    {
+      "persons": [
+        {
+          "word": "ja",
+          "meaning": {
+            "ru": "я",
+            "en": "I"
+          },
+          "form": "present:sg:1"
+        },
+        {
+          "word": "ty",
+          "meaning": {
+            "ru": "ты",
+            "en": "you, one friend"
+          },
+          "form": "present:sg:2"
+        },
+        {
+          "word": "on, ona, ono",
+          "meaning": {
+            "ru": "он, она, оно",
+            "en": "he, she, it"
+          },
+          "form": "present:sg:3"
+        },
+        {
+          "word": "my",
+          "meaning": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "form": "present:pl:1"
+        },
+        {
+          "word": "wy",
+          "meaning": {
+            "ru": "вы, несколько друзей",
+            "en": "you, several friends"
+          },
+          "form": "present:pl:2"
+        },
+        {
+          "word": "oni, one",
+          "meaning": {
+            "ru": "они",
+            "en": "they"
+          },
+          "form": "present:pl:3"
+        }
+      ],
+      "verbs": [
+        {
+          "verb": "być",
+          "meaning": {
+            "ru": "быть",
+            "en": "to be"
+          },
+          "note": {
+            "ru": "Самый нужный глагол. Выучи его целиком, вслух.",
+            "en": "The most useful verb. Learn it as a whole, aloud."
+          },
+          "forms": [
+            "jest[em]",
+            "jest[eś]",
+            "[jest]",
+            "jest[eśmy]",
+            "jest[eście]",
+            "[są]"
+          ]
+        },
+        {
+          "verb": "mieć",
+          "meaning": {
+            "ru": "иметь",
+            "en": "to have"
+          },
+          "note": {
+            "ru": "Mam kawę это «у меня есть кофе».",
+            "en": "Mam kawę is “I have coffee”."
+          },
+          "forms": [
+            "ma[m]",
+            "ma[sz]",
+            "[ma]",
+            "ma[my]",
+            "ma[cie]",
+            "ma[ją]"
+          ]
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Они» это два слова: oni, если есть хоть один мужчина, и one, если только женщины, дети или вещи.",
+        "en": "“They” is two words: oni if there is at least one man, one for women, children or things only."
+      },
+      "example": {
+        "text": "Anna i Ewa? [One] są tutaj.",
+        "translation": {
+          "ru": "Анна и Ева? Они здесь.",
+          "en": "Anna and Ewa? They are here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Русское вежливое «вы» по-польски не wy. Wy говорят нескольким друзьям.",
+        "en": "Wy is only for several friends, never the polite “you” for one person."
+      },
+      "example": {
+        "text": "Czy [pan] jest tutaj?",
+        "translation": {
+          "ru": "Вы здесь? (К мужчине.)",
+          "en": "Are you here? (To a man.)"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/verbs/present/byc-present",
+    "https://elon.io/grammar/polish/pronouns/personal/overview",
+    "https://elon.io/grammar/polish/pronouns/personal/oni-vs-one"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
