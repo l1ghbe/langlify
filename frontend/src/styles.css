@@ -476,21 +476,6 @@ main {
   }
 }
 
-.auth-languages {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 0 0 12px;
-}
-
-.auth-languages span {
-  padding: 1px 10px 4px;
-  background: var(--pink);
-  color: var(--green);
-  font-size: 19px;
-  font-weight: 700;
-}
-
 .option-learn {
   gap: 6px;
 }
@@ -1040,14 +1025,6 @@ html:has(.day-panel[open]) {
 
 .keys-link:has(.story-link-name) .keys-link-count {
   font-size: 30px;
-}
-
-.auth-hook {
-  max-width: 34em;
-  margin: 0 0 28px;
-  color: var(--mint);
-  font-size: 19px;
-  line-height: 27px;
 }
 
 /* The digit that chooses the option. Only where there is a keyboard under the hands. */
@@ -4704,10 +4681,192 @@ main[data-from="left"] > :is(.map, .home) {
 
 /* Accounts: sign-in, the menu in the header, profile, settings. */
 .auth {
+  --edge: clamp(20px, 4vw, 48px);
+  flex: 1;
   display: grid;
-  gap: 8px clamp(32px, 8vw, 120px);
-  margin: auto 0;
-  padding: 24px 0;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 40px clamp(32px, 6vw, 88px);
+  padding: 12px 0 24px;
+}
+
+.auth[data-known="true"] .try {
+  order: 1;
+}
+
+.auth-account h2 {
+  font-family: var(--display);
+  font-size: clamp(56px, 6vw, 80px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+}
+
+.auth-account > p {
+  margin: 8px 0 22px;
+  max-width: 460px;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+/* The app in one word: the visitor guesses before anybody asks for an address. */
+.try {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  margin: 0 calc(-1 * var(--edge));
+  padding: 22px var(--edge) 28px;
+  background: var(--pink);
+  color: var(--green);
+}
+
+.try :focus-visible {
+  outline-color: var(--green);
+}
+
+.try ::selection {
+  background: var(--green);
+  color: var(--pink);
+}
+
+.try h1 {
+  font-family: var(--display);
+  font-size: clamp(42px, 10cqi, 64px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: var(--tracking);
+}
+
+.try-languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  /* The names come from the server a moment later. */
+  min-height: 44px;
+  margin: 10px 0 0;
+}
+
+.try-languages button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 18px;
+  font-weight: 700;
+  box-shadow: inset 0 0 0 transparent;
+  transition: box-shadow var(--time-control);
+}
+
+.try-languages button[aria-pressed="true"] {
+  box-shadow: inset 0 -4px 0 var(--green);
+}
+
+.try-languages .flag {
+  width: 27px;
+  height: 18px;
+  border-color: var(--green);
+}
+
+/* The same height for a short and a long word, so nothing below it moves. */
+.try-word {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-height: clamp(140px, 36cqi, 250px);
+  font-family: var(--display);
+  /* 13 px on each side are left for the heaviest letters. */
+  font-size: min(250px, calc((100cqi - 26px) / (var(--letters) * 0.47)));
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: var(--tracking);
+  white-space: nowrap;
+}
+
+/* The question and the answer take the same place. */
+.try-answer {
+  display: grid;
+  align-content: end;
+  min-height: 236px;
+}
+
+/* Three names do not fit in a row next to their flags, so the flags go above. */
+@container (max-width: 420px) {
+  .try-languages {
+    gap: 4px 24px;
+    min-height: 56px;
+  }
+
+  .try-languages button {
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 2px;
+    min-height: 56px;
+    padding-bottom: 6px;
+  }
+}
+
+.try-question,
+.try-verdict {
+  font-size: 22px;
+  line-height: 30px;
+  font-weight: 700;
+}
+
+.try-options {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.try-options button,
+.try-next {
+  min-height: 56px;
+  padding: 2px 22px 5px;
+  border: 0;
+  background: var(--green);
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+  transition:
+    background-color var(--time-control),
+    color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.try-options button:active,
+.try-next:active {
+  transform: scale(0.96);
+}
+
+.try-kin {
+  margin: 2px 0 6px;
+  font-family: var(--display);
+  font-size: clamp(56px, 15cqi, 84px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: var(--tracking);
+  transform-origin: left bottom;
+  animation: try-kin 620ms var(--spring) backwards;
+}
+
+@keyframes try-kin {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5em) scaleY(0.2);
+    font-variation-settings: "wght" 60;
+  }
+}
+
+.try-note {
+  max-width: 34em;
+  margin-bottom: 16px;
+  font-size: 19px;
+  line-height: 26px;
 }
 
 .form {
@@ -4981,14 +5140,42 @@ main[data-from="left"] > :is(.map, .home) {
   z-index: 2;
 }
 
-@media (min-width: 900px) {
+@media (min-width: 1040px) {
   .auth {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 460px);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+    align-content: stretch;
     align-items: center;
+    padding: 12px 0 0;
+  }
+
+  /* A poster on the left: to the edge of the window and down to its end. */
+  .auth[data-known] .try {
+    order: 0;
+    align-self: stretch;
+    margin: 0 0 -24px calc(-1 * var(--edge));
+    padding-block: 32px 36px;
+  }
+
+  .try-options {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .auth-account {
+    padding-block: 12px;
   }
 }
 
 @media (hover: hover) {
+  .try-options button:hover,
+  .try-next:hover {
+    background: white;
+    color: var(--green);
+  }
+
+  .try-languages button:not([aria-pressed="true"]):hover {
+    box-shadow: inset 0 -4px 0 rgb(12 70 52 / 0.35);
+  }
+
   a.topic-item:hover,
   .test-result summary:hover,
   a.step:hover,

@@ -6,8 +6,10 @@ test.use({ viewport: { width: 390, height: 844 } });
 
 test("from the first question to a mistake", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Вход" })).toBeVisible();
-  await page.getByRole("button", { name: "Создать аккаунт" }).click();
+  // A new visitor can try a word first. Nothing is asked and nothing is sent.
+  await page.getByRole("button", { name: "школа", exact: true }).click();
+  await expect(page.getByText("Верно, это школа!")).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Начнём?" })).toBeVisible();
   await page.getByLabel("Имя").fill(ANNA.name);
   await page.getByLabel("Почта").fill(ANNA.email);
   await page.getByLabel("Пароль", { exact: true }).fill(ANNA.password);

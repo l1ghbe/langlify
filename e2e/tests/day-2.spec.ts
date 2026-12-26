@@ -6,7 +6,8 @@ test.use({ viewport: { width: 1280, height: 800 } });
 
 test("the mistake comes back, in any language", async ({ page }) => {
   await page.goto("/");
-  // Another device: no cookies here.
+  // Another device: no cookies here, so the form expects somebody new.
+  await page.getByRole("button", { name: "Войти" }).click();
   await page.getByLabel("Почта").fill(ANNA.email);
   await page.getByLabel("Пароль", { exact: true }).fill(ANNA.password);
   await page.getByRole("button", { name: "Войти" }).click();

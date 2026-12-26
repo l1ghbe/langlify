@@ -2,10 +2,12 @@ import { useMutation } from "@tanstack/react-query";
 import { type FormEvent, useRef, useState } from "react";
 import { explain, MIN_PASSWORD } from "../account";
 import { api, ApiError, type Me } from "../api/client";
+import { hadAccount } from "../device";
 import { useI18n } from "../i18n";
 import { HOME, navigate } from "../router";
 import { Field } from "./Field";
 import { useLanguages } from "./LanguageChoice";
+import { TryIt } from "./TryIt";
 
 const EMPTY = { name: "", email: "", password: "" };
 type Values = typeof EMPTY;
@@ -13,9 +15,10 @@ type Values = typeof EMPTY;
 /** The only screen before signing in. The address stays, so the user gets where they wanted. */
 export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
   const { t, language } = useI18n();
+  const [isKnown] = useState(hadAccount);
   const languages = useLanguages().data ?? [];
   const form = useRef<HTMLFormElement>(null);
-  const [isNew, setIsNew] = useState(false);
+  const [isNew, setIsNew] = useState(!isKnown);
   const [values, setValues] = useState<Values>(EMPTY);
   const [isChecked, setIsChecked] = useState(false);
 
@@ -56,28 +59,25 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
     else send.mutate(values);
   };
 
-  const change = () => {
-    setIsNew(!isNew);
+  const change = (toNew: boolean) => {
+    setIsNew(toNew);
     setIsChecked(false);
     send.reset();
   };
 
+  const start = () => {
+    change(true);
+    // The name field may not be on the page yet.
+    requestAnimationFrame(() => form.current?.querySelector("input")?.focus());
+  };
+
   return (
-    <section className="auth" aria-labelledby="auth-title">
-      <div className="auth-intro">
-        {languages.length > 0 && (
-          <p className="auth-languages">
-            {languages.map((item) => (
-              <span key={item.code}>{item.title[language]}</span>
-            ))}
-          </p>
-        )}
-        <h1 id="auth-title" className="screen-title">
-          {t(isNew ? "signUpTitle" : "signInTitle")}
-        </h1>
-        <p className="screen-about">{t(isNew ? "signUpAbout" : "signInAbout")}</p>
-        <p className="auth-hook">{t("authHook")}</p>
-      </div>
+    // On a phone one is above the other: a new visitor tries first, others get the form at once.
+    <div className="auth" data-known={isKnown}>
+      <TryIt languages={languages} onStart={start} />
+      <section className="auth-account" aria-labelledby="auth-title">
+        <h2 id="auth-title">{t(isNew ? "signUpTitle" : "signInTitle")}</h2>
+        <p>{t(isNew ? "signUpAbout" : "signInAbout")}</p>
       <form ref={form} className="form" noValidate onSubmit={submit}>
         {isNew && (
           <Field
@@ -120,11 +120,12 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
         </button>
         <p className="auth-other">
           {t(isNew ? "haveAccount" : "noAccount")}{" "}
-          <button type="button" className="quiet" onClick={change}>
+          <button type="button" className="quiet" onClick={() => change(!isNew)}>
             {t(isNew ? "signIn" : "signUp")}
           </button>
         </p>
       </form>
-    </section>
+      </section>
+    </div>
   );
 }

@@ -38,6 +38,7 @@ let sent: { call: string; body: unknown }[];
 beforeEach(() => {
   window.history.replaceState(null, "", "/");
   window.scrollTo = vi.fn();
+  localStorage.setItem("had-account", "yes");
   vi.spyOn(navigator, "language", "get").mockReturnValue("ru-RU");
   sent = [];
   server = {
@@ -88,6 +89,25 @@ test("before signing in every address asks to sign in, and then opens", async ()
   server["POST /auth/sign-in"] = [200, anna];
   await userEvent.click(screen.getByRole("button", { name: "Войти" }));
   expect(await screen.findByRole("heading", { name: "Настройки" })).toBeTruthy();
+});
+
+test("a new visitor guesses a word of every language and then signs up", async () => {
+  localStorage.clear();
+  open();
+  await screen.findByRole("heading", { name: "Начнём?" });
+  await userEvent.click(screen.getByRole("button", { name: "школа" }));
+  expect(screen.getByText("Верно, это школа!")).toBeTruthy();
+  expect(document.activeElement).toBe(screen.getByRole("button", { name: "Ещё слово" }));
+
+  await userEvent.keyboard("{Enter}");
+  expect(document.activeElement).toBe(screen.getByRole("button", { name: "выходные" }));
+  await userEvent.click(screen.getByRole("button", { name: "обед" }));
+  expect(screen.getByText("Почти. Это выходные.")).toBeTruthy();
+  await userEvent.keyboard("{Enter}");
+  await userEvent.click(screen.getByRole("button", { name: "синий" }));
+  await userEvent.keyboard("{Enter}");
+  await waitFor(() => expect(document.activeElement).toBe(screen.getByLabelText("Имя")));
+  expect(sent.filter((item) => item.body)).toEqual([]);
 });
 
 test("a new account speaks the chosen language and starts at home", async () => {
