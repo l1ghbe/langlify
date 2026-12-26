@@ -5,10 +5,11 @@ import { api, ApiError, type Me } from "../api/client";
 import { hadAccount } from "../device";
 import { useI18n } from "../i18n";
 import { openWithCurtain } from "../motion";
-import { firstName, NEIGHBOURS } from "../neighbours";
+import { FIRST_NEIGHBOURS, firstName, helloTo } from "../neighbours";
 import { useIsPhone } from "../phone";
 import { HOME, navigate } from "../router";
 import { Field } from "./Field";
+import { useLanguages } from "./LanguageChoice";
 import { FarRoofs, Roof, Street } from "./Street";
 import { Title, widestWord } from "./Title";
 
@@ -50,13 +51,15 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
         ? t("passwordShort", { count: MIN_PASSWORD })
         : null,
   };
-  // The keyboard of a phone hides the street, so there the form itself says hello: in Polish for the
-  // name, in German for the address, in Spanish for the password.
+  // The keyboard of a phone hides the street, so there the form itself says hello, and every
+  // right answer brings the next language.
   const isPhone = useIsPhone();
+  const languages = useLanguages().data;
+  const neighbours = languages?.length ? languages : FIRST_NEIGHBOURS;
   const name = isNew ? firstName(values.name) : "";
   const rightAnswers = errors.email ? 0 : errors.password ? 1 : 2;
-  const hello = isPhone && name ? NEIGHBOURS[rightAnswers]! : null;
-  const title = hello ? hello.hello(name) : t(isNew ? "signUpTitle" : "signInTitle");
+  const hello = isPhone && name ? (neighbours[rightAnswers % neighbours.length] ?? null) : null;
+  const title = hello ? helloTo(hello, name) : t(isNew ? "signUpTitle" : "signInTitle");
 
   const isTaken = send.error instanceof ApiError && send.error.code === "email_taken";
 

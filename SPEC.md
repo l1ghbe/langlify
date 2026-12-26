@@ -663,7 +663,7 @@ Under the header there is one row of tabs, the same on every main screen:
 says hello in its own words. Later the choice is in the account menu ("Learning: Polish") and in the
 settings, at `/learn`. The level, the goal, the roadmap, the mistakes and the stories belong to a language: another
 one starts from its own first question, and everything is in its place after coming back. The list comes
-from the content, so a new language needs no code. The sign-in screen names the languages too, and its street has a house for each of them (`frontend/src/neighbours.ts`, `components/Street.tsx`).
+from the content, so a new language needs no code. The sign-in screen names the languages too, and its street gets a house for each of them: a drawn one, or a plain one from the name and the greeting (`components/Street.tsx`).
 
 **Today**, at the top of the home screen: how many phrases are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
@@ -853,7 +853,7 @@ Polish, articles in German, verb endings in Spanish), and a dictionary that can 
 
 **Nothing can be done before signing in.** Without an account every address opens the sign-in screen,
 and after signing in the user gets to the address they wanted. The screen is an evening
-street: three houses speak three languages, and the form is the fourth house. A typed name is greeted in all three. On a device where
+street: every language has a house, and the form is a house too. A typed name is greeted in all languages. With more than three the street can be walked along. On a device where
 nobody has signed in yet the form offers to sign up, later it offers to sign in. The question "where do you start?"
 comes right after sign-up.
 

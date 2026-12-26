@@ -103,6 +103,20 @@ test("the neighbours greet a new visitor by the first name", async () => {
   expect(sent.filter((item) => item.body)).toEqual([]);
 });
 
+test("a language that nobody has drawn gets a house too", async () => {
+  localStorage.clear();
+  const band = { color: "#fff", size: 1 };
+  const item = (code: string, name: string, hello: string) => ({
+    code, name, hello, title: { ru: name, en: name }, about: { ru: "", en: "" }, fact: { ru: "", en: "" },
+    flag: { direction: "rows", bands: [band] },
+  });
+  server["GET /languages"] = [200, [item("pl", "polski", "Cześć!"), item("fr", "français", "Bonjour !"), item("ja", "日本語", "こんにちは！"), item("en", "English", "Hello!")]];
+  open();
+  await userEvent.type(await screen.findByLabelText("Имя"), "Анна");
+  for (const hello of ["Cześć, Анна!", /^Bonjour, Анна\s!$/, "こんにちは、Анна！", "Hello, Анна!"]) expect(screen.getByText(hello)).toBeTruthy();
+  expect(screen.getByRole("button", { name: "Дальше по улице" })).toBeTruthy();
+});
+
 test("a new account speaks the chosen language and starts at home", async () => {
   open("/settings");
   await userEvent.click(await screen.findByRole("combobox"));

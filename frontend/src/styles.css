@@ -4840,11 +4840,54 @@ main[data-from="left"] > :is(.map, .home) {
   margin: 84px -12px 0;
 }
 
-.street > svg {
-  display: block;
-  width: 100%;
-  height: auto;
-  overflow: visible;
+/* The bubbles need a place above the houses: a scrolling box cuts everything outside. */
+.walk {
+  display: flex;
+  margin-top: -130px;
+  padding-top: 130px;
+  /* The empty place above lies over the text of the page. */
+  pointer-events: none;
+}
+
+.street[data-long="true"] {
+  margin-right: calc(-1 * var(--edge));
+  margin-left: calc(-1 * var(--edge));
+}
+
+.street[data-long="true"] .walk {
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+}
+
+.walk-on {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  padding: 0;
+  border: 0;
+  background: white;
+  color: var(--green);
+  transition:
+    background-color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.walk-on:active {
+  transform: scale(0.92);
+}
+
+.walk-on svg {
+  width: 28px;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 3.5;
 }
 
 .pane-frame {
@@ -4955,43 +4998,36 @@ main[data-from="left"] > :is(.map, .home) {
 
 /* A house is a button. The bubble stands on the head of the one who speaks. */
 .neighbour {
-  position: absolute;
-  bottom: 0;
-  width: 32%;
+  position: relative;
+  flex: 0 0 calc(100% / 3);
+  pointer-events: auto;
   padding: 0;
   border: 0;
   background: none;
 }
 
-.neighbour[data-code="pl"] {
-  left: 1%;
-  height: 78%;
+/* A part of the next house is seen, so the street has more. */
+.street[data-long="true"] .neighbour {
+  flex-basis: 30.5%;
+  scroll-snap-align: start;
 }
 
-.neighbour[data-code="de"] {
-  left: 34.5%;
-  height: 85%;
-}
-
-.neighbour[data-code="es"] {
-  left: 68%;
-  height: 70%;
+.neighbour > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
 }
 
 .bubble {
   position: absolute;
-  bottom: 100%;
+  bottom: var(--top);
   left: 50%;
   display: block;
   width: max-content;
-  max-width: 100%;
+  max-width: 96%;
   transform: translateX(-50%);
   transition: transform var(--time-content) var(--spring);
-}
-
-.neighbour[data-code="es"] .bubble {
-  /* The one who speaks stands on the left balcony, and the cat needs its place. */
-  left: 54%;
 }
 
 .bubble-text {
@@ -5007,27 +5043,11 @@ main[data-from="left"] > :is(.map, .home) {
 
 /* First the houses come out of the ground, then somebody speaks. */
 .street[data-fresh="true"] .bubble-text {
-  animation-delay: 760ms;
-}
-
-.street[data-fresh="true"] .neighbour[data-code="de"] .bubble-text {
-  animation-delay: 940ms;
-}
-
-.street[data-fresh="true"] .neighbour[data-code="es"] .bubble-text {
-  animation-delay: 1120ms;
+  animation-delay: calc(760ms + min(var(--place), 3) * 180ms);
 }
 
 .rise {
-  animation: house-rise 1700ms var(--spring) backwards;
-}
-
-.rise:nth-child(2) {
-  animation-delay: 170ms;
-}
-
-.rise:nth-child(3) {
-  animation-delay: 340ms;
+  animation: house-rise 1700ms var(--spring) calc(min(var(--place), 3) * 170ms) backwards;
 }
 
 @keyframes house-rise {
@@ -5050,7 +5070,7 @@ main[data-from="left"] > :is(.map, .home) {
 .bubble b {
   font-family: var(--display);
   /* A long name has to fit into a third of the street. */
-  font-size: min(clamp(24px, 5.7cqi, 68px), calc((32cqi - 22px) / (var(--letters) * 0.46)));
+  font-size: min(clamp(24px, 5.7cqi, 68px), calc((28cqi - 22px) / (var(--letters) * 0.46)));
   font-weight: 900;
   line-height: 0.95;
   letter-spacing: var(--tracking);
@@ -5451,6 +5471,17 @@ main[data-from="left"] > :is(.map, .home) {
     margin: 70px 0 0;
   }
 
+  /* A long street starts at the edge of the window and goes on behind the pink house. */
+  .street[data-long="true"] {
+    width: auto;
+    justify-self: stretch;
+    margin: 70px calc(-1 * clamp(16px, 2vw, 32px)) 0 calc(-1 * var(--edge));
+  }
+
+  .street[data-long="true"] .neighbour {
+    flex-basis: min(30.5%, calc((100dvh - 440px) * 0.62));
+  }
+
   .auth[data-known="true"] .auth-intro > p {
     display: block;
   }
@@ -5527,6 +5558,10 @@ main[data-from="left"] > :is(.map, .home) {
 }
 
 @media (hover: hover) {
+  .walk-on:hover {
+    background: var(--light);
+  }
+
   .neighbour:hover .bubble {
     transform: translate(-50%, -6px);
   }

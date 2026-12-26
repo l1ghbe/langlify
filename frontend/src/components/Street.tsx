@@ -1,7 +1,8 @@
-import { useEffect, useState } from "react";
+import { type CSSProperties, type JSX, useEffect, useRef, useState } from "react";
 import { useI18n } from "../i18n";
 import { isMotionOn } from "../motion";
-import { NEIGHBOURS } from "../neighbours";
+import { FIRST_NEIGHBOURS, helloTo, PHRASES } from "../neighbours";
+import { useLanguages } from "./LanguageChoice";
 import { widestWord } from "./Title";
 
 /** One pane of light with a frame. "late" windows are dark until the visitor has a name. */
@@ -65,7 +66,7 @@ function PolishHouse() {
 
 function GermanHouse() {
   return (
-    <g>
+    <g transform="translate(-285 0)">
       <path fill="#1c7a5b" d="M278 214L425 78l147 136z" />
       <path fill="#1c7a5b" d="M486 100h28v60h-28z" />
       <path fill="#cfe5dc" d="M308 206L425 98l117 108z" />
@@ -94,7 +95,7 @@ function GermanHouse() {
 
 function SpanishHouse() {
   return (
-    <g>
+    <g transform="translate(-566 0)">
       <path fill="#ffb629" d="M582 440V160h248v280z" />
       <path fill="#c8452f" d="M572 146h268v16H572z" />
       {Array.from({ length: 16 }, (_, index) => (
@@ -161,70 +162,196 @@ export function FarRoofs() {
   );
 }
 
+interface Build {
+  wall: string;
+  trim: string;
+  roof: JSX.Element;
+  hair: string;
+  skin: string;
+  shirt: string;
+}
+
+/** Houses for the languages that have no drawing of their own. */
+const BUILDS: Build[] = [
+  {
+    wall: "#7fc4e8",
+    trim: "#fff",
+    roof: (
+      <>
+        <path fill="#24506e" d="M10 196l22-70h216l22 70z" />
+        <path fill="#fff" d="M4 192h272v9H4zM28 120h224v8H28z" />
+        <path fill="#24506e" d="M196 92h26v30h-26z" />
+      </>
+    ),
+    hair: "#2b1a14",
+    skin: "#ffd9c2",
+    shirt: "#e4523b",
+  },
+  {
+    wall: "#b5503c",
+    trim: "#fff",
+    roof: (
+      <>
+        <path fill="#6d2a20" d="M34 96h32v80H34zM214 96h32v80h-32z" />
+        <path fill="#ffb629" d="M38 84h9v14h-9zM53 84h9v14h-9zM218 84h9v14h-9zM233 84h9v14h-9z" />
+        <path fill="#8c3a2b" d="M4 200L140 104l136 96z" />
+        <path fill="#b5503c" d="M44 200l96-70 96 70z" />
+      </>
+    ),
+    hair: "#c8452f",
+    skin: "#ffd9c2",
+    shirt: "#ffb629",
+  },
+  {
+    wall: "#fff",
+    trim: "#e4523b",
+    roof: (
+      <>
+        <path fill="#08382a" d="M-4 184c34-4 60-24 74-62h140c14 38 40 58 74 62v16H-4z" />
+        <path fill="#e4523b" d="M62 110h156v14H62zM10 200h260v9H10z" />
+      </>
+    ),
+    hair: "#17110f",
+    skin: "#f5d0ae",
+    shirt: "#ff7fb2",
+  },
+];
+
+/** Any other house: a roof, a wall, somebody at the window, and the name of the language over the shop. */
+function PlainHouse({ name, build }: { name: string; build: Build }) {
+  const { wall, trim, roof, hair, skin, shirt } = build;
+  return (
+    <g>
+      <path fill={wall} d="M14 196h252v244H14z" />
+      {roof}
+      <path fill={trim} d="M106 134h68v72h-68z" />
+      <path className="pane-light" d="M112 140h56v66h-56z" />
+      <Person x={140} y={206} skin={skin} hair={hair} shirt={shirt} long={hair !== "#c8452f"} />
+      <path fill={trim} d="M98 206h84v9H98z" />
+      <Pane x={34} y={234} late />
+      <Pane x={120} y={234} />
+      <Pane x={206} y={234} late />
+      <path fill="#0c4634" d="M26 322h228v36H26z" />
+      <text
+        className="shop-sign shop-sign-light"
+        x="140"
+        y="350"
+        {...(name.length > 9 && { textLength: 212, lengthAdjust: "spacingAndGlyphs" })}
+      >
+        {name.toUpperCase()}
+      </text>
+      <path className="pane-light" d="M28 374h124v52H28z" />
+      <path fill={wall} d="M40 426a14 14 0 0 1 28 0zM76 426a14 14 0 0 1 28 0zM112 426a14 14 0 0 1 28 0z" />
+      <path fill="#0c4634" d="M182 368h56v72h-56z" />
+      <path className="pane-light" d="M190 376h40v28h-40z" />
+    </g>
+  );
+}
+
+/** The drawn houses, and how high the head of the speaking bubble is, in percent of the picture. */
+const DRAWN: Partial<Record<string, { House: () => JSX.Element; height: number }>> = {
+  pl: { House: PolishHouse, height: 78 },
+  de: { House: GermanHouse, height: 85 },
+  es: { House: SpanishHouse, height: 70 },
+};
+const PLAIN_HEIGHT = 82;
+/** So many houses stand side by side. With more the street can be walked along. */
+const IN_VIEW = 3;
 const PACE = 3600;
 
-/** Three houses that speak. A pressed house says its next phrase, and all of them greet a visitor by name. */
+/** A house for every language of the server. A pressed house says its next phrase, and all greet a visitor by name. */
 export function Street({ name }: { name: string }) {
   const { t, language } = useI18n();
-  const [spoken, setSpoken] = useState<number[]>(() => NEIGHBOURS.map(() => 0));
+  const loaded = useLanguages().data;
+  const houses = loaded?.length ? loaded : FIRST_NEIGHBOURS;
+  const isLong = houses.length > IN_VIEW;
+  const [spoken, setSpoken] = useState<Record<string, number>>({});
   const [isTouched, setIsTouched] = useState(false);
+  const walk = useRef<HTMLDivElement>(null);
 
   // A new name is a reason to say hello again.
   const [greeted, setGreeted] = useState(name);
   if (greeted !== name) {
     setGreeted(name);
-    setSpoken(NEIGHBOURS.map(() => 0));
+    setSpoken({});
   }
 
-  const next = (house: number) =>
-    setSpoken((all) => all.map((phrase, index) => (index === house ? (phrase + 1) % NEIGHBOURS[index]!.phrases.length : phrase)));
+  const next = (code: string) =>
+    setSpoken((all) => ({ ...all, [code]: ((all[code] ?? 0) + 1) % (1 + (PHRASES[code]?.length ?? 0)) }));
 
-  // The neighbours say everything once. After that the street is quiet, until somebody presses a house.
+  const goOn = () => {
+    const street = walk.current;
+    if (!street) return;
+    const step = street.scrollWidth / houses.length;
+    const isEnd = street.scrollLeft + street.clientWidth > street.scrollWidth - step / 2;
+    street.scrollTo({ left: isEnd ? 0 : street.scrollLeft + step, behavior: isMotionOn() ? "smooth" : "auto" });
+  };
+
+  // Nobody has to press anything to see the street: once, the houses speak or pass by. Then it is quiet.
+  const codes = houses.map(({ code }) => code).join(" ");
   useEffect(() => {
     if (name || isTouched || !isMotionOn()) return;
-    const turns = NEIGHBOURS.flatMap(({ phrases }) => phrases.map(() => 0)).map((_, turn) =>
-      setTimeout(() => next(turn % NEIGHBOURS.length), PACE + turn * PACE * 0.7),
+    const all = codes.split(" ");
+    const isWalk = all.length > IN_VIEW;
+    const turns = Array.from({ length: isWalk ? all.length - IN_VIEW + 1 : all.length * 3 }, (_, turn) =>
+      setTimeout(isWalk ? goOn : () => next(all[turn % all.length]!), PACE + turn * PACE * 0.7),
     );
     return () => turns.forEach(clearTimeout);
-  }, [name, isTouched]);
+    // oxlint-disable-next-line react-hooks/exhaustive-deps -- goOn reads the street when it is called
+  }, [name, isTouched, codes]);
 
+  const touch = () => setIsTouched(true);
   return (
-    <div className="street" data-named={Boolean(name)} data-fresh={!name && spoken.every((phrase) => phrase === 0)} role="group" aria-label={t("street")} onFocus={() => setIsTouched(true)}>
-      <svg viewBox="0 0 840 440" aria-hidden="true">
-        <g className="rise">
-          <PolishHouse />
-        </g>
-        <g className="rise">
-          <GermanHouse />
-        </g>
-        <g className="rise">
-          <SpanishHouse />
-        </g>
-      </svg>
-      {NEIGHBOURS.map(({ code, hello, phrases }, index) => {
-        const phrase = phrases[spoken[index]!]!;
-        const text = phrase === phrases[0] ? hello(name) : phrase.text;
-        return (
-          <button
-            key={code}
-            type="button"
-            className="neighbour"
-            data-code={code}
-            onClick={() => {
-              setIsTouched(true);
-              next(index);
-            }}
-          >
-            <span className="bubble">
-              {/* A new key: the bubble jumps when it says something else, but not on every typed letter. */}
-              <span key={spoken[index]} className="bubble-text">
-                <b lang={code} style={widestWord(text)}>{text}</b>
-                <span>{phrase.meaning[language]}</span>
+    <div
+      className="street"
+      data-long={isLong}
+      data-named={Boolean(name)}
+      data-fresh={!name && Object.keys(spoken).length === 0}
+      role="group"
+      aria-label={t("street")}
+      onFocus={touch}
+      onPointerDown={touch}
+      onWheel={touch}
+    >
+      <div ref={walk} className="walk">
+        {houses.map((house, index) => {
+          const { code } = house;
+          const phrase = PHRASES[code]?.[(spoken[code] ?? 0) - 1];
+          const text = phrase?.text ?? helloTo(house, name);
+          const drawn = DRAWN[code];
+          return (
+            <button
+              key={code}
+              type="button"
+              className="neighbour"
+              style={{ "--place": index, "--top": `${drawn?.height ?? PLAIN_HEIGHT}%` } as CSSProperties}
+              onClick={() => next(code)}
+            >
+              <svg viewBox="0 0 280 440" aria-hidden="true">
+                <g className="rise">
+                  {drawn ? <drawn.House /> : <PlainHouse name={house.name} build={BUILDS[index % BUILDS.length]!} />}
+                </g>
+              </svg>
+              <span className="bubble">
+                {/* A new key: the bubble jumps when it says something else, but not on every typed letter. */}
+                <span key={spoken[code] ?? 0} className="bubble-text">
+                  <b lang={code} style={widestWord(text)}>
+                    {text}
+                  </b>
+                  <span>{phrase?.meaning[language] ?? house.title?.[language] ?? "\u00a0"}</span>
+                </span>
               </span>
-            </span>
-          </button>
-        );
-      })}
+            </button>
+          );
+        })}
+      </div>
+      {isLong && (
+        <button type="button" className="walk-on" aria-label={t("streetOn")} onClick={goOn}>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 12h15M13 5l7 7-7 7" />
+          </svg>
+        </button>
+      )}
     </div>
   );
 }
