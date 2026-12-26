@@ -6,6 +6,7 @@ import { createRoot } from "react-dom/client";
 import { ApiError } from "./api/client";
 import { App } from "./App";
 import { startMotion } from "./motion";
+import { startSounds } from "./sound";
 import "./styles.css";
 
 const queryClient = new QueryClient({
@@ -19,6 +20,7 @@ const queryClient = new QueryClient({
 });
 
 startMotion();
+startSounds();
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

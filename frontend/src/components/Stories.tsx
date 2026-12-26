@@ -4,6 +4,7 @@ import { api, type HomeData, type Story, type StoryCard, type StoryStep } from "
 import { useI18n } from "../i18n";
 import { storiesPath } from "../map";
 import { codePath, Link } from "../router";
+import { playSound } from "../sound";
 import { useTargetLanguage } from "../targetLanguage";
 import { BackLink } from "./BackLink";
 import { ListenButton } from "./ListenButton";
@@ -87,6 +88,7 @@ function Answer({ code, number, step, onDone }: AnswerProps) {
   };
   useEffect(() => {
     if (!result) return;
+    playSound(result.verdict === "correct" ? "right" : "wrong");
     next.current?.focus({ preventScroll: true });
     // The reason has pushed the button down. The bottom margin is in styles.css.
     next.current?.scrollIntoView?.({ block: "nearest" });
