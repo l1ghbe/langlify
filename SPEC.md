@@ -341,6 +341,18 @@ is an ending to press or a word to type. After it the right phrase stays in the 
 short reason, and the story goes on: a mistake never stops it and is not repeated later. The place is
 saved after every step. The user is never "he" or "she" in the text.
 
+A story is a rehearsal of a real situation, not a joke with grammar in it:
+
+- **One goal.** The user wants something: a coffee, a ticket, a repair, a job. The story ends when it is
+  reached.
+- **Sentences for next week.** Most answers can be said in real life with only a name, a number or a
+  thing changed. A sentence that nobody needs belongs in the exercises, not here.
+- **One small problem that really happens:** cash only, a late train, a word that is not clear. No
+  talking animals, coincidences or people taken for somebody else.
+- **Every line answers the line before.** Staff say what they really say, and somebody pays and says goodbye.
+- **The key sentence belongs to the user,** and the sentence in the title is said in the story.
+- **Help phrases are practised here:** "What does it mean?", "Again, please", "More slowly, please".
+
 ### Whole sentences
 
 Choosing an ending is easier than speaking. So every grammar topic goes from easy to hard: ten

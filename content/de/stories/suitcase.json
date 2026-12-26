@@ -7,8 +7,8 @@
     "en": "Somebody else's suitcase"
   },
   "about": {
-    "ru": "Ты открываешь чемодан, а внутри сорок резиновых уток.",
-    "en": "You open your suitcase and find forty rubber ducks."
+    "ru": "В отеле ты открываешь чемодан, а внутри чужие вещи.",
+    "en": "At the hotel you open the suitcase, and the things inside are not yours."
   },
   "steps": [
     {
@@ -23,10 +23,10 @@
     {
       "kind": "line",
       "speaker": null,
-      "text": "Aber das ist nicht dein Koffer. Er ist voll mit gelben Enten!",
+      "text": "Aber das ist nicht dein Koffer. Darin sind Kindersachen!",
       "translation": {
-        "ru": "Но это не твой чемодан. Он полон жёлтых уток!",
-        "en": "But it is not your suitcase. It is full of yellow ducks!"
+        "ru": "Но это не твой чемодан. Внутри детские вещи!",
+        "en": "But it is not your suitcase. There are children's things inside!"
       }
     },
     {
@@ -75,53 +75,74 @@
     {
       "kind": "line",
       "speaker": "Frau Berg",
-      "text": "Zum Glück! Sind die Enten noch da?",
+      "text": "Zum Glück! Ist noch alles da?",
       "translation": {
-        "ru": "Какое счастье! Утки ещё там?",
-        "en": "Thank goodness! Are the ducks still there?"
+        "ru": "Какое счастье! Всё на месте?",
+        "en": "Thank goodness! Is everything still there?"
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Спроси, зачем ей столько уток",
-        "en": "Ask why she needs so many ducks"
+        "ru": "Успокой её и спроси про свой чемодан",
+        "en": "Calm her down and ask about your suitcase"
       },
-      "before": "Ja, alle vierzig. ",
-      "after": " brauchen Sie so viele Enten?",
+      "before": "Ja, alles ist da. Haben Sie vielleicht ",
+      "after": " Koffer?",
       "options": [
-        "Warum",
-        "Wann",
-        "Woher"
+        "mein",
+        "meinem",
+        "meinen"
       ],
       "accepted": [
-        "Warum"
+        "meinen"
       ],
       "translation": {
-        "ru": "Да, все сорок. Зачем вам столько уток?",
-        "en": "Yes, all forty. Why do you need so many ducks?"
+        "ru": "Да, всё на месте. А мой чемодан, может быть, у вас?",
+        "en": "Yes, everything is here. Do you perhaps have my suitcase?"
       },
       "why": {
-        "ru": "Warum – почему, зачем. Woher – откуда.",
-        "en": "Warum is why. Woher is where from."
+        "ru": "Кого, что? Akkusativ, а Koffer мужского рода: meinen Koffer.",
+        "en": "Accusative, and Koffer is masculine: meinen Koffer."
       }
     },
     {
       "kind": "line",
       "speaker": "Frau Berg",
-      "text": "Ich bin Künstlerin. Morgen schwimmen sie auf der Elbe.",
+      "text": "Ich habe hier einen schwarzen Koffer. Wie sieht Ihrer aus?",
       "translation": {
-        "ru": "Я художница. Завтра они поплывут по Эльбе.",
-        "en": "I am an artist. Tomorrow they will swim on the Elbe."
+        "ru": "У меня тут чёрный чемодан. Как выглядит ваш?",
+        "en": "I have a black suitcase here. What does yours look like?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что твой меньше. Слово: klein",
+        "en": "Say that yours is smaller. Word: klein"
+      },
+      "before": "Mein Koffer ist ",
+      "after": " als Ihrer und hat ein rotes Band.",
+      "options": [],
+      "accepted": [
+        "kleiner"
+      ],
+      "translation": {
+        "ru": "Мой чемодан меньше вашего, и на нём красная лента.",
+        "en": "My suitcase is smaller than yours and has a red ribbon."
+      },
+      "why": {
+        "ru": "Klein, kleiner als: сравнение почти как в английском.",
+        "en": "Klein, kleiner als: almost like smaller than."
       }
     },
     {
       "kind": "line",
       "speaker": "Frau Berg",
-      "text": "Und ich habe Ihren Koffer. Der Pullover ist übrigens schön!",
+      "text": "Ja, das ist er!",
       "translation": {
-        "ru": "А у меня ваш чемодан. Свитер, кстати, красивый!",
-        "en": "And I have your suitcase. The pullover is lovely, by the way!"
+        "ru": "Да, это он!",
+        "en": "Yes, that is the one!"
       }
     },
     {
@@ -145,65 +166,35 @@
         "en": "Can we meet at the station?"
       },
       "why": {
-        "ru": "sich treffen: wir treffen uns, как «мы встретимся» с -ся.",
-        "en": "sich treffen: wir treffen uns, word for word “we meet ourselves”."
+        "ru": "Sich treffen: wir treffen uns, как «мы встретимся» с -ся.",
+        "en": "Sich treffen: wir treffen uns, “we meet each other”."
       }
     },
     {
       "kind": "line",
       "speaker": "Frau Berg",
-      "text": "Ja, um sechs vor dem Eingang. Ich trage einen roten Hut.",
+      "text": "Ja, um sechs vor dem Eingang. Ich trage eine rote Jacke.",
       "translation": {
-        "ru": "Да, в шесть перед входом. На мне красная шляпа.",
-        "en": "Yes, at six in front of the entrance. I am wearing a red hat."
+        "ru": "Да, в шесть перед входом. На мне будет красная куртка.",
+        "en": "Yes, at six in front of the entrance. I will be wearing a red jacket."
       }
     },
     {
       "kind": "line",
       "speaker": null,
-      "text": "Um sechs stehen fünf Frauen mit roten Hüten vor dem Bahnhof.",
+      "text": "Um sechs wartet Frau Berg schon. Neben ihr steht dein Koffer.",
       "translation": {
-        "ru": "В шесть перед вокзалом стоят пять женщин в красных шляпах.",
-        "en": "At six there are five women in red hats in front of the station."
-      }
-    },
-    {
-      "kind": "answer",
-      "prompt": {
-        "ru": "Один чемодан тебе не подходит: твой меньше. Слово: klein",
-        "en": "One suitcase is not yours: yours is smaller. The word: klein"
-      },
-      "before": "Mein Koffer ist ",
-      "after": " als dieser hier.",
-      "options": [],
-      "accepted": [
-        "kleiner"
-      ],
-      "translation": {
-        "ru": "Мой чемодан меньше, чем этот.",
-        "en": "My suitcase is smaller than this one."
-      },
-      "why": {
-        "ru": "klein, kleiner als: сравнение почти как в английском.",
-        "en": "klein, kleiner als works like small, smaller than."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": null,
-      "text": "Du nimmst eine Ente aus dem Koffer und hältst sie hoch.",
-      "translation": {
-        "ru": "Ты достаёшь из чемодана утку и поднимаешь её.",
-        "en": "You take a duck out of the suitcase and hold it up."
+        "ru": "В шесть госпожа Берг уже ждёт. Рядом с ней стоит твой чемодан.",
+        "en": "At six Mrs Berg is already waiting. Your suitcase is next to her."
       }
     },
     {
       "kind": "line",
       "speaker": "Frau Berg",
-      "text": "Hier! Hier bin ich! Sie haben mich gerettet!",
+      "text": "Vielen Dank! Meine Kinder haben schon nach ihren Sachen gefragt.",
       "translation": {
-        "ru": "Я здесь! Вы меня спасли!",
-        "en": "Here! Here I am! You have saved me!"
+        "ru": "Большое спасибо! Дети уже спрашивали про свои вещи.",
+        "en": "Thank you so much! My children have already asked about their things."
       }
     },
     {
@@ -230,19 +221,35 @@
     {
       "kind": "line",
       "speaker": "Frau Berg",
-      "text": "Dann behalten Sie bitte diese Ente. Sie heißt Hamburg.",
+      "text": "Darf ich Sie auf einen Kaffee einladen?",
       "translation": {
-        "ru": "Тогда оставьте себе эту утку. Её зовут Гамбург.",
-        "en": "Then please keep this duck. Her name is Hamburg."
+        "ru": "Можно пригласить вас на кофе?",
+        "en": "May I invite you for a coffee?"
       }
     },
     {
-      "kind": "line",
-      "speaker": null,
-      "text": "Am nächsten Tag schwimmen neununddreißig Enten auf der Elbe.",
+      "kind": "answer",
+      "prompt": {
+        "ru": "Согласись, но предупреди, что времени мало",
+        "en": "Accept, but say that you have little time"
+      },
+      "before": "Sehr gern, aber ich habe ",
+      "after": " eine halbe Stunde.",
+      "options": [
+        "noch",
+        "schon",
+        "nur"
+      ],
+      "accepted": [
+        "nur"
+      ],
       "translation": {
-        "ru": "На следующий день по Эльбе плывут тридцать девять уток.",
-        "en": "The next day thirty-nine ducks swim on the Elbe."
+        "ru": "С удовольствием, но у меня только полчаса.",
+        "en": "I would love to, but I only have half an hour."
+      },
+      "why": {
+        "ru": "Nur это «только». Schon значит «уже», noch «ещё».",
+        "en": "Nur is “only”. Schon is “already”, noch is “still”."
       }
     }
   ],

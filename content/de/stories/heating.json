@@ -1,0 +1,277 @@
+{
+  "story": "de.story.heating",
+  "level": "B1",
+  "position": 10,
+  "title": {
+    "ru": "Холодные батареи",
+    "en": "The heating is broken"
+  },
+  "about": {
+    "ru": "В квартире пятнадцать градусов. Позвони арендодателю и добейся ремонта.",
+    "en": "It is fifteen degrees in the flat. Call the landlord and get it repaired."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Es ist Januar. Als du aufwachst, ist es in der Wohnung eiskalt. Du rufst deinen Vermieter an.",
+      "translation": {
+        "ru": "Январь. Ты просыпаешься, а в квартире ледяной холод. Ты звонишь арендодателю.",
+        "en": "It is January. When you wake up, the flat is freezing cold. You call your landlord."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Brandt",
+      "text": "Brandt.",
+      "translation": {
+        "ru": "Брандт слушает.",
+        "en": "Brandt speaking."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что звонишь, потому что отопление не работает",
+        "en": "Say that you are calling because the heating does not work"
+      },
+      "before": "Guten Tag! Ich rufe an, ",
+      "after": " die Heizung nicht funktioniert.",
+      "options": [
+        "denn",
+        "weil",
+        "deshalb"
+      ],
+      "accepted": [
+        "weil"
+      ],
+      "translation": {
+        "ru": "Добрый день! Я звоню, потому что не работает отопление.",
+        "en": "Hello! I am calling because the heating is not working."
+      },
+      "why": {
+        "ru": "Глагол funktioniert в конце, значит weil. После denn порядок слов обычный.",
+        "en": "The verb funktioniert is at the end, so it is weil. After denn the word order is normal."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Brandt",
+      "text": "Oh. Seit wann denn?",
+      "translation": {
+        "ru": "Ой. И давно?",
+        "en": "Oh. Since when?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: со вчерашнего вечера, дома только пятнадцать градусов",
+        "en": "Say: since last night, it is only fifteen degrees"
+      },
+      "before": "",
+      "after": " gestern Abend. Es sind nur fünfzehn Grad.",
+      "options": [],
+      "accepted": [
+        "Seit"
+      ],
+      "translation": {
+        "ru": "Со вчерашнего вечера. Тут только пятнадцать градусов.",
+        "en": "Since last night. It is only fifteen degrees."
+      },
+      "why": {
+        "ru": "На seit wann отвечают тоже с seit: «с какого времени – с вечера». Похоже на since.",
+        "en": "A question with seit wann gets an answer with seit. It is close to since."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Brandt",
+      "text": "Haben Sie die Heizung ganz aufgedreht?",
+      "translation": {
+        "ru": "А отопление включено на полную?",
+        "en": "Have you turned the heating all the way up?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: да, и всё равно она холодная",
+        "en": "Say: yes, and it still stays cold"
+      },
+      "before": "Ja, sie bleibt ",
+      "after": " kalt.",
+      "options": [
+        "obwohl",
+        "trotzdem",
+        "deshalb"
+      ],
+      "accepted": [
+        "trotzdem"
+      ],
+      "translation": {
+        "ru": "Да, и всё равно она холодная.",
+        "en": "Yes, it still stays cold."
+      },
+      "why": {
+        "ru": "Trotzdem это «всё равно, несмотря на это» и стоит внутри обычной фразы. Obwohl («хотя») увёл бы глагол в конец.",
+        "en": "Trotzdem is “still, in spite of that”, inside a normal sentence. Obwohl would send the verb to the end."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Brandt",
+      "text": "Nächste Woche kann jemand vorbeikommen.",
+      "translation": {
+        "ru": "На следующей неделе кто-нибудь может зайти.",
+        "en": "Somebody can come by next week."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Возрази вежливо: это слишком поздно",
+        "en": "Disagree politely: that is too late"
+      },
+      "before": "Das ist leider ",
+      "after": " spät. In der Wohnung kann man so nicht wohnen.",
+      "options": [
+        "viel",
+        "sehr",
+        "zu"
+      ],
+      "accepted": [
+        "zu"
+      ],
+      "translation": {
+        "ru": "К сожалению, это слишком поздно. В такой квартире нельзя жить.",
+        "en": "I am afraid that is too late. Nobody can live in the flat like this."
+      },
+      "why": {
+        "ru": "Zu перед прилагательным это «слишком», как английское too. Leider смягчает отказ.",
+        "en": "Zu before an adjective is “too”. Leider makes the answer softer."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Herr Brandt blättert in seinem Kalender.",
+      "translation": {
+        "ru": "Господин Брандт листает календарь.",
+        "en": "Mr Brandt looks through his calendar."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Brandt",
+      "text": "Hm, Sie haben recht. Morgen zwischen acht und zwölf?",
+      "translation": {
+        "ru": "Хм, вы правы. Завтра с восьми до двенадцати?",
+        "en": "Hm, you are right. Tomorrow between eight and twelve?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ты работаешь до часу. Спроси, мог бы мастер прийти после обеда",
+        "en": "You work until one. Ask if the technician could come in the afternoon"
+      },
+      "before": "",
+      "after": " der Techniker auch nachmittags kommen?",
+      "options": [
+        "Kann",
+        "Könnte",
+        "Konnte"
+      ],
+      "accepted": [
+        "Könnte"
+      ],
+      "translation": {
+        "ru": "А мог бы мастер прийти после обеда?",
+        "en": "Could the technician come in the afternoon?"
+      },
+      "why": {
+        "ru": "Вежливое «мог бы» это könnte, с точками. Konnte без точек это «мог» в прошлом.",
+        "en": "The polite form is könnte, with dots. Konnte without dots is the past."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Brandt",
+      "text": "Um drei?",
+      "translation": {
+        "ru": "В три?",
+        "en": "At three?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что тебе это подходит. Слово: passen",
+        "en": "Say that it suits you. Word: passen"
+      },
+      "before": "Ja, das ",
+      "after": " mir gut.",
+      "options": [],
+      "accepted": [
+        "passt"
+      ],
+      "translation": {
+        "ru": "Да, мне это подходит.",
+        "en": "Yes, that suits me."
+      },
+      "why": {
+        "ru": "Das passt mir: «это мне подходит», и о времени, и об одежде.",
+        "en": "Das passt mir is “it suits me”, for a time and for clothes."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси подтвердить письменно",
+        "en": "Ask for a confirmation in writing"
+      },
+      "before": "Könnten Sie mir das bitte ",
+      "after": " bestätigen?",
+      "options": [
+        "schreiben",
+        "schriftlich",
+        "geschrieben"
+      ],
+      "accepted": [
+        "schriftlich"
+      ],
+      "translation": {
+        "ru": "Вы могли бы подтвердить это письменно?",
+        "en": "Could you confirm that in writing, please?"
+      },
+      "why": {
+        "ru": "Schriftlich это «письменно», mündlich «устно». С письмом потом проще доказать, о чём вы договорились.",
+        "en": "Schriftlich is “in writing”, mündlich “orally”. A written answer helps if there is a dispute later."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Herr Brandt",
+      "text": "Ich schicke Ihnen gleich eine Nachricht.",
+      "translation": {
+        "ru": "Сейчас пришлю вам сообщение.",
+        "en": "I will send you a message right away."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Am nächsten Tag kommt der Techniker pünktlich um drei. Um vier ist die Wohnung wieder warm.",
+      "translation": {
+        "ru": "На следующий день мастер приходит ровно в три. В четыре в квартире снова тепло.",
+        "en": "The next day the technician comes at three sharp. By four the flat is warm again."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

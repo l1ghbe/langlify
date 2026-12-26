@@ -1,0 +1,295 @@
+{
+  "story": "de.story.seat",
+  "level": "A0",
+  "position": 0,
+  "title": {
+    "ru": "Свободно?",
+    "en": "Is this seat free?"
+  },
+  "about": {
+    "ru": "Кафе полное, а кофе хочется. Закажи, заплати и найди место.",
+    "en": "The café is full, and you want a coffee. Order, pay and find a seat."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Das ist ein Café.",
+      "translation": {
+        "ru": "Это кафе.",
+        "en": "This is a café."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kellnerin",
+      "text": "Guten Tag!",
+      "translation": {
+        "ru": "Добрый день!",
+        "en": "Good day!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздоровайся в ответ: «добрый день»",
+        "en": "Say “good day” back"
+      },
+      "before": "Guten ",
+      "after": "!",
+      "options": [
+        "Nacht",
+        "Danke",
+        "Tag"
+      ],
+      "accepted": [
+        "Tag"
+      ],
+      "translation": {
+        "ru": "Добрый день!",
+        "en": "Good day!"
+      },
+      "why": {
+        "ru": "Tag это «день», как английское day. Gute Nacht говорят перед сном.",
+        "en": "Tag is “day”. Gute Nacht is for bedtime."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kellnerin",
+      "text": "Tee oder Kaffee?",
+      "translation": {
+        "ru": "Чай или кофе?",
+        "en": "Tea or coffee?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси кофе вежливо",
+        "en": "Ask for a coffee politely"
+      },
+      "before": "Kaffee, ",
+      "after": "!",
+      "options": [
+        "danke",
+        "bitte",
+        "hallo"
+      ],
+      "accepted": [
+        "bitte"
+      ],
+      "translation": {
+        "ru": "Кофе, пожалуйста!",
+        "en": "Coffee, please!"
+      },
+      "why": {
+        "ru": "Bitte это «пожалуйста». Danke говорят, когда кофе уже дали.",
+        "en": "Bitte is “please”. You say danke when you already have the coffee."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kellnerin",
+      "text": "Mit Milch?",
+      "translation": {
+        "ru": "С молоком?",
+        "en": "With milk?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Согласись: «да, пожалуйста»",
+        "en": "Agree: “yes, please”"
+      },
+      "before": "",
+      "after": ", bitte.",
+      "options": [
+        "Ja",
+        "Nein",
+        "Tschüs"
+      ],
+      "accepted": [
+        "Ja"
+      ],
+      "translation": {
+        "ru": "Да, пожалуйста.",
+        "en": "Yes, please."
+      },
+      "why": {
+        "ru": "Ja это «да», nein это «нет». Отказываются так: nein, danke.",
+        "en": "Ja is “yes”, nein is “no”. To refuse, say nein, danke."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kellnerin",
+      "text": "Drei Euro, bitte.",
+      "translation": {
+        "ru": "Три евро, пожалуйста.",
+        "en": "Three euros, please."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Дай деньги и скажи: «вот, пожалуйста»",
+        "en": "Give the money and say: “here you are”"
+      },
+      "before": "",
+      "after": ", bitte.",
+      "options": [
+        "Wo",
+        "Wer",
+        "Hier"
+      ],
+      "accepted": [
+        "Hier"
+      ],
+      "translation": {
+        "ru": "Вот, пожалуйста.",
+        "en": "Here you are."
+      },
+      "why": {
+        "ru": "Hier это «здесь, вот», как английское here.",
+        "en": "Hier is “here”. Together: here you are."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Eine Frau trinkt Tee. Ein Stuhl ist frei.",
+      "translation": {
+        "ru": "Женщина пьёт чай. Один стул свободен.",
+        "en": "A woman is drinking tea. One chair is free."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Обратись к ней: «извините»",
+        "en": "Get her attention: “excuse me”"
+      },
+      "before": "",
+      "after": "!",
+      "options": [
+        "Gute Nacht",
+        "Entschuldigung",
+        "Vielen Dank"
+      ],
+      "accepted": [
+        "Entschuldigung"
+      ],
+      "translation": {
+        "ru": "Извините!",
+        "en": "Excuse me!"
+      },
+      "why": {
+        "ru": "Entschuldigung это и «простите», и «можно вас спросить». С него начинают разговор с незнакомыми.",
+        "en": "Entschuldigung is both “sorry” and “excuse me”. It starts a talk with a stranger."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, свободно ли здесь. Слово почти английское",
+        "en": "Ask if the seat is free. The word is almost English"
+      },
+      "before": "Ist hier ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "frei"
+      ],
+      "translation": {
+        "ru": "Здесь свободно?",
+        "en": "Is this seat free?"
+      },
+      "why": {
+        "ru": "Frei это «свободно», как английское free. С этим вопросом в Германии подсаживаются за чужой стол.",
+        "en": "Frei is “free”. In Germany you ask this before sitting down at somebody's table."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau",
+      "text": "Ja, bitte!",
+      "translation": {
+        "ru": "Да, пожалуйста!",
+        "en": "Yes, please do!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «большое спасибо»",
+        "en": "Say: “thank you very much”"
+      },
+      "before": "Vielen ",
+      "after": "!",
+      "options": [
+        "Dank",
+        "Tag",
+        "Bitte"
+      ],
+      "accepted": [
+        "Dank"
+      ],
+      "translation": {
+        "ru": "Большое спасибо!",
+        "en": "Thank you very much!"
+      },
+      "why": {
+        "ru": "Danke короткое, а Vielen Dank это «большое спасибо».",
+        "en": "Danke is short, Vielen Dank is “many thanks”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Der Kaffee ist gut.",
+      "translation": {
+        "ru": "Кофе хороший.",
+        "en": "The coffee is good."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Уходя, попрощайся: «пока»",
+        "en": "Say bye as you leave"
+      },
+      "before": "",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "Tschüs",
+        "Tschüss",
+        "Auf Wiedersehen"
+      ],
+      "translation": {
+        "ru": "Пока!",
+        "en": "Bye!"
+      },
+      "why": {
+        "ru": "Tschüs говорят и друзьям, и в кафе. Строже звучит Auf Wiedersehen.",
+        "en": "Tschüs is for friends and for cafés too. Auf Wiedersehen is more formal."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau",
+      "text": "Tschüs!",
+      "translation": {
+        "ru": "Пока!",
+        "en": "Bye!"
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

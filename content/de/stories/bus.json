@@ -7,8 +7,8 @@
     "en": "The wrong bus"
   },
   "about": {
-    "ru": "Тебе нужно в музей, а за окном слоны.",
-    "en": "You are going to the museum, but there are elephants outside."
+    "ru": "Тебе нужно в музей, а автобус приехал в зоопарк.",
+    "en": "You need the museum, but the bus has come to the zoo."
   },
   "steps": [
     {
@@ -23,49 +23,10 @@
     {
       "kind": "line",
       "speaker": null,
-      "text": "Du bist an der Haltestelle. Ein Bus kommt.",
+      "text": "Du nimmst den Bus. Nach zwanzig Minuten siehst du viele Bäume, aber keine Häuser.",
       "translation": {
-        "ru": "Ты на остановке. Подъезжает автобус.",
-        "en": "You are at the bus stop. A bus is coming."
-      }
-    },
-    {
-      "kind": "answer",
-      "prompt": {
-        "ru": "Спроси водителя, едет ли он в центр. Слово: fahren",
-        "en": "Ask the driver if he goes to the centre. The word: fahren"
-      },
-      "before": "",
-      "after": " Sie ins Zentrum?",
-      "options": [],
-      "accepted": [
-        "Fahren"
-      ],
-      "translation": {
-        "ru": "Вы едете в центр?",
-        "en": "Are you going to the centre?"
-      },
-      "why": {
-        "ru": "В вопросе без вопросительного слова глагол стоит первым.",
-        "en": "In a question without a question word the verb is first."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": "Busfahrer",
-      "text": "Ja, ja. Steigen Sie ein!",
-      "translation": {
-        "ru": "Да-да. Садитесь!",
-        "en": "Yes, yes. Get in!"
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": null,
-      "text": "Der Bus fährt zwanzig Minuten. Du siehst viele Bäume, aber keine Häuser.",
-      "translation": {
-        "ru": "Автобус едет двадцать минут. Ты видишь много деревьев, но ни одного дома.",
-        "en": "The bus drives for twenty minutes. You see many trees but no houses."
+        "ru": "Ты садишься в автобус. Через двадцать минут вокруг много деревьев, но ни одного дома.",
+        "en": "You take the bus. After twenty minutes you see many trees but no houses."
       }
     },
     {
@@ -89,8 +50,8 @@
         "en": "Excuse me, where are we?"
       },
       "why": {
-        "ru": "wo – где, wer – кто, wann – когда.",
-        "en": "wo is where, wer is who, wann is when."
+        "ru": "Wo – где, wer – кто, wann – когда.",
+        "en": "Wo is where, wer is who, wann is when."
       }
     },
     {
@@ -99,17 +60,17 @@
       "text": "Am Zoo. Das ist die letzte Haltestelle.",
       "translation": {
         "ru": "У зоопарка. Это последняя остановка.",
-        "en": "At the zoo. It is the last stop."
+        "en": "At the zoo. This is the last stop."
       }
     },
     {
       "kind": "answer",
       "prompt": {
         "ru": "Скажи, что тебе нужно в музей",
-        "en": "Say that you have to get to the museum"
+        "en": "Say that you need to get to the museum"
       },
-      "before": "Aber ich ",
-      "after": " zum Museum!",
+      "before": "Oh nein! Ich ",
+      "after": " zum Museum.",
       "options": [
         "muss",
         "müssen",
@@ -119,30 +80,119 @@
         "muss"
       ],
       "translation": {
-        "ru": "Но мне нужно в музей!",
-        "en": "But I have to get to the museum!"
+        "ru": "О нет! Мне нужно в музей.",
+        "en": "Oh no! I have to get to the museum."
       },
       "why": {
-        "ru": "müssen теряет точки с «я»: ich muss.",
-        "en": "müssen loses its dots with “I”: ich muss."
+        "ru": "Müssen теряет точки с «я»: ich muss. Как английское must.",
+        "en": "Müssen loses its dots with ich: ich muss. Like English must."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, какой автобус туда едет. Слово: fahren",
+        "en": "Ask which bus goes there. Word: fahren"
+      },
+      "before": "Welcher Bus ",
+      "after": " zum Museum?",
+      "options": [],
+      "accepted": [
+        "fährt"
+      ],
+      "translation": {
+        "ru": "Какой автобус едет до музея?",
+        "en": "Which bus goes to the museum?"
+      },
+      "why": {
+        "ru": "Автобус это «он»: er fährt, и a меняется на ä.",
+        "en": "The bus is “he”: er fährt, and a turns into ä."
       }
     },
     {
       "kind": "line",
       "speaker": "Frau Vogel",
-      "text": "Der nächste Bus fährt in einer Stunde.",
+      "text": "Die Linie fünf. Die Haltestelle ist da drüben.",
       "translation": {
-        "ru": "Следующий автобус через час.",
-        "en": "The next bus leaves in an hour."
+        "ru": "Пятый маршрут. Остановка вон там.",
+        "en": "Line five. The stop is over there."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Уточни: «справа или слева?»",
+        "en": "Check: “on the right or on the left?”"
+      },
+      "before": "Rechts oder ",
+      "after": "?",
+      "options": [
+        "hier",
+        "links",
+        "geradeaus"
+      ],
+      "accepted": [
+        "links"
+      ],
+      "translation": {
+        "ru": "Справа или слева?",
+        "en": "On the right or on the left?"
+      },
+      "why": {
+        "ru": "Links это «слева», rechts «справа», geradeaus «прямо».",
+        "en": "Links is left, rechts is right, geradeaus is straight on."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau Vogel",
+      "text": "Links, neben dem Kiosk.",
+      "translation": {
+        "ru": "Слева, рядом с киоском.",
+        "en": "On the left, next to the kiosk."
       }
     },
     {
       "kind": "line",
       "speaker": null,
-      "text": "Eine Stunde! Aber die Sonne scheint, und der Zoo ist offen.",
+      "text": "Die Fünf kommt. Diesmal fragst du den Fahrer.",
       "translation": {
-        "ru": "Целый час! Но светит солнце, и зоопарк открыт.",
-        "en": "An hour! But the sun is shining, and the zoo is open."
+        "ru": "Подходит пятый. На этот раз ты спрашиваешь водителя.",
+        "en": "The number five comes. This time you ask the driver."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, едет ли он в центр",
+        "en": "Ask if he goes to the centre"
+      },
+      "before": "",
+      "after": " Sie ins Zentrum?",
+      "options": [
+        "Fährt",
+        "Fahrt",
+        "Fahren"
+      ],
+      "accepted": [
+        "Fahren"
+      ],
+      "translation": {
+        "ru": "Вы едете в центр?",
+        "en": "Do you go to the centre?"
+      },
+      "why": {
+        "ru": "На «вы» глагол как в словаре: Sie fahren. В таком вопросе он стоит первым.",
+        "en": "With the polite Sie the verb is as in the dictionary: Sie fahren. In this question it comes first."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Busfahrer",
+      "text": "Ja. Bis zum Museum sind es sechs Haltestellen.",
+      "translation": {
+        "ru": "Да. До музея шесть остановок.",
+        "en": "Yes. It is six stops to the museum."
       }
     },
     {
@@ -167,16 +217,7 @@
       },
       "why": {
         "ru": "Das Ticket среднего рода: в Akkusativ ничего не меняется.",
-        "en": "Das Ticket is neuter, so nothing changes in Akkusativ."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": null,
-      "text": "Du siehst Elefanten, Affen und einen sehr müden Löwen.",
-      "translation": {
-        "ru": "Ты видишь слонов, обезьян и очень усталого льва.",
-        "en": "You see elephants, monkeys and a very tired lion."
+        "en": "Das Ticket is neuter: nothing changes in the accusative."
       }
     },
     {
@@ -191,65 +232,44 @@
     {
       "kind": "line",
       "speaker": "Mia",
-      "text": "Hallo! Wie ist das Museum?",
+      "text": "Hallo! Ich bin schon da. Wo bist du?",
       "translation": {
-        "ru": "Привет! Как музей?",
-        "en": "Hi! How is the museum?"
+        "ru": "Привет! Я уже на месте. Ты где?",
+        "en": "Hi! I am already here. Where are you?"
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Скажи, что ты не в музее",
-        "en": "Say that you are not at the museum"
+        "ru": "Скажи, что ты в автобусе",
+        "en": "Say that you are on the bus"
       },
-      "before": "Ich bin nicht ",
-      "after": " Museum.",
+      "before": "Ich bin ",
+      "after": " Bus. Ich komme in zwanzig Minuten.",
       "options": [
-        "ins",
-        "in",
-        "im"
+        "in den",
+        "im",
+        "ins"
       ],
       "accepted": [
         "im"
       ],
       "translation": {
-        "ru": "Я не в музее.",
-        "en": "I am not at the museum."
+        "ru": "Я в автобусе. Буду через двадцать минут.",
+        "en": "I am on the bus. I will be there in twenty minutes."
       },
       "why": {
-        "ru": "Где? – im Museum. Куда? – ins Museum.",
-        "en": "Where? Im Museum. Where to? Ins Museum."
-      }
-    },
-    {
-      "kind": "answer",
-      "prompt": {
-        "ru": "Скажи, что видишь льва. Der Löwe",
-        "en": "Say that you see a lion. Der Löwe"
-      },
-      "before": "Ich sehe ",
-      "after": " Löwen!",
-      "options": [],
-      "accepted": [
-        "einen"
-      ],
-      "translation": {
-        "ru": "Я вижу льва!",
-        "en": "I can see a lion!"
-      },
-      "why": {
-        "ru": "Кого вижу? Akkusativ: ein Löwe, ich sehe einen Löwen.",
-        "en": "You see him, so it is Akkusativ: ein Löwe, ich sehe einen Löwen."
+        "ru": "Где? – im Bus. Куда? – in den Bus.",
+        "en": "Where? – im Bus. Where to? – in den Bus."
       }
     },
     {
       "kind": "line",
       "speaker": "Mia",
-      "text": "Einen Löwen? Bleib dort, ich komme!",
+      "text": "Gut, ich warte im Café!",
       "translation": {
-        "ru": "Льва? Оставайся там, я еду!",
-        "en": "A lion? Stay there, I am coming!"
+        "ru": "Хорошо, подожду в кафе!",
+        "en": "Fine, I will wait in the café!"
       }
     }
   ],

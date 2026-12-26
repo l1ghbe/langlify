@@ -1,0 +1,277 @@
+{
+  "story": "de.story.bill",
+  "level": "B1",
+  "position": 11,
+  "title": {
+    "ru": "Ошибка в счёте",
+    "en": "A mistake in the bill"
+  },
+  "about": {
+    "ru": "За интернет пришло на двадцать евро больше. Позвони и разберись.",
+    "en": "The internet bill is twenty euros too high. Call and sort it out."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Deine Internetrechnung ist diesmal zwanzig Euro höher als sonst. Du rufst beim Anbieter an und wartest zehn Minuten in der Leitung.",
+      "translation": {
+        "ru": "Счёт за интернет в этот раз на двадцать евро больше обычного. Ты звонишь провайдеру и ждёшь на линии десять минут.",
+        "en": "Your internet bill is twenty euros higher than usual this time. You call the provider and wait on the line for ten minutes."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beraterin",
+      "text": "Guten Tag, was kann ich für Sie tun?",
+      "translation": {
+        "ru": "Добрый день, чем могу помочь?",
+        "en": "Hello, what can I do for you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что счёт, который тебе пришёл, неправильный",
+        "en": "Say that the bill you got is not correct"
+      },
+      "before": "Ich habe eine Rechnung bekommen, ",
+      "after": " nicht stimmt.",
+      "options": [
+        "der",
+        "die",
+        "das"
+      ],
+      "accepted": [
+        "die"
+      ],
+      "translation": {
+        "ru": "Мне пришёл счёт, в котором ошибка.",
+        "en": "I got a bill that is not correct."
+      },
+      "why": {
+        "ru": "Die Rechnung женского рода, поэтому «который» это die. Das stimmt nicht: «это неверно».",
+        "en": "Die Rechnung is feminine, so “that” is die. Das stimmt nicht: “that is not right”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beraterin",
+      "text": "Wie ist denn Ihre Kundennummer?",
+      "translation": {
+        "ru": "Какой у вас номер клиента?",
+        "en": "What is your customer number?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси минутку: ты его как раз ищешь",
+        "en": "Ask for a moment: you are just looking for it"
+      },
+      "before": "Einen Moment, bitte. Ich suche sie ",
+      "after": ".",
+      "options": [
+        "gerade",
+        "schon",
+        "bald"
+      ],
+      "accepted": [
+        "gerade"
+      ],
+      "translation": {
+        "ru": "Минутку, пожалуйста. Я как раз ищу.",
+        "en": "One moment, please. I am just looking for it."
+      },
+      "why": {
+        "ru": "Gerade это «как раз сейчас». Английское I am looking немцы передают этим словом.",
+        "en": "Gerade is “right now”. It does the work of the English -ing form."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beraterin",
+      "text": "Danke. Ich sehe hier ein zusätzliches Filmpaket.",
+      "translation": {
+        "ru": "Спасибо. Я вижу здесь дополнительный пакет с фильмами.",
+        "en": "Thank you. I can see an extra film package here."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что заказа от тебя никогда не было. Слово: bestellen",
+        "en": "Say that you never ordered it. Word: bestellen"
+      },
+      "before": "Das habe ich nie ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "bestellt"
+      ],
+      "translation": {
+        "ru": "От меня такого заказа не было.",
+        "en": "I never ordered that."
+      },
+      "why": {
+        "ru": "Bestellen начинается с be-, поэтому без ge-: bestellt.",
+        "en": "Bestellen starts with be-, so there is no ge-: bestellt."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beraterin",
+      "text": "Dann ist beim Vertragswechsel wahrscheinlich etwas schiefgelaufen, das kommt leider manchmal vor.",
+      "translation": {
+        "ru": "Тогда, наверное, при смене договора что-то пошло не так, такое, к сожалению, иногда бывает.",
+        "en": "Then something probably went wrong when the contract was changed, that sometimes happens, I am afraid."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Не всё понятно. Попроси повторить помедленнее. Слово: langsam",
+        "en": "You did not get all of it. Ask her to repeat more slowly. Word: langsam"
+      },
+      "before": "Könnten Sie das bitte noch einmal ",
+      "after": " sagen?",
+      "options": [],
+      "accepted": [
+        "langsamer"
+      ],
+      "translation": {
+        "ru": "Вы могли бы повторить это помедленнее?",
+        "en": "Could you say that again more slowly, please?"
+      },
+      "why": {
+        "ru": "Langsam, langsamer. С этой фразой можно выжить в любом разговоре по телефону.",
+        "en": "Langsam, langsamer. This sentence saves any phone call."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beraterin",
+      "text": "Natürlich. Das war unser Fehler. Ich lösche das Paket sofort.",
+      "translation": {
+        "ru": "Конечно. Это наша ошибка. Я сразу удалю этот пакет.",
+        "en": "Of course. It was our mistake. I will remove the package right away."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, вернут ли деньги",
+        "en": "Ask if you get the money back"
+      },
+      "before": "Bekomme ich das Geld ",
+      "after": "?",
+      "options": [
+        "wieder",
+        "zurück",
+        "weg"
+      ],
+      "accepted": [
+        "zurück"
+      ],
+      "translation": {
+        "ru": "Мне вернут деньги?",
+        "en": "Do I get the money back?"
+      },
+      "why": {
+        "ru": "Zurückbekommen это «получить обратно»: приставка уходит в конец.",
+        "en": "Zurückbekommen is “to get back”: the first part goes to the end."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beraterin",
+      "text": "Ja, mit der nächsten Rechnung. Kann ich sonst noch etwas für Sie tun?",
+      "translation": {
+        "ru": "Да, со следующим счётом. Могу ещё чем-то помочь?",
+        "en": "Yes, with the next bill. Is there anything else I can do for you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, когда можно расторгнуть договор",
+        "en": "Ask when you can cancel the contract"
+      },
+      "before": "Ja. Können Sie mir sagen, wann ich den Vertrag ",
+      "after": " kann?",
+      "options": [
+        "kündigen",
+        "gekündigt",
+        "kündige"
+      ],
+      "accepted": [
+        "kündigen"
+      ],
+      "translation": {
+        "ru": "Да. Можете сказать, когда я могу расторгнуть договор?",
+        "en": "Yes. Can you tell me when I can cancel the contract?"
+      },
+      "why": {
+        "ru": "После kann второй глагол в словарной форме, а само kann в конце: это вопрос внутри вопроса.",
+        "en": "With kann the other verb is in its dictionary form, and kann is last: a question inside a question."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beraterin",
+      "text": "Jederzeit, mit einer Frist von einem Monat.",
+      "translation": {
+        "ru": "В любое время, предупредив за месяц.",
+        "en": "At any time, with one month's notice."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси прислать всё по почте",
+        "en": "Ask her to send it all by email"
+      },
+      "before": "Könnten Sie mir das bitte ",
+      "after": " E-Mail schicken?",
+      "options": [
+        "mit",
+        "per",
+        "an"
+      ],
+      "accepted": [
+        "per"
+      ],
+      "translation": {
+        "ru": "Вы могли бы прислать мне это по электронной почте?",
+        "en": "Could you send me that by email, please?"
+      },
+      "why": {
+        "ru": "Per это «посредством»: per E-Mail, per Post.",
+        "en": "Per is “by”: per E-Mail, per Post."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beraterin",
+      "text": "Mache ich. Einen schönen Tag noch!",
+      "translation": {
+        "ru": "Сделаю. Хорошего дня!",
+        "en": "I will. Have a nice day!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Eine Woche später kommt die neue Rechnung. Diesmal stimmt sie.",
+      "translation": {
+        "ru": "Через неделю приходит новый счёт. На этот раз правильный.",
+        "en": "A week later the new bill arrives. This time it is right."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

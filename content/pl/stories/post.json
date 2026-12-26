@@ -1,0 +1,266 @@
+{
+  "story": "pl.story.post",
+  "level": "A2",
+  "position": 5,
+  "title": {
+    "ru": "Посылка для соседа",
+    "en": "A parcel for the neighbour"
+  },
+  "about": {
+    "ru": "Сосед болеет и просит забрать его посылку. На почте нужна ещё одна бумага.",
+    "en": "Your neighbour is ill and asks you to collect his parcel. The post office wants one more paper."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Pan Nowak mieszka piętro wyżej. Dziś jest chory i prosi cię o pomoc.",
+      "translation": {
+        "ru": "Пан Новак живёт этажом выше. Сегодня он болеет и просит тебя о помощи.",
+        "en": "Mr Nowak lives one floor up. Today he is ill and asks you for help."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pan Nowak",
+      "text": "Czeka na mnie paczka na poczcie. Tu jest awizo.",
+      "translation": {
+        "ru": "Меня на почте ждёт посылка. Вот извещение.",
+        "en": "There is a parcel for me at the post office. Here is the slip."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Согласись: «хорошо, я вам её принесу»",
+        "en": "Agree: “fine, I will bring it to you”"
+      },
+      "before": "Dobrze, przyniosę ",
+      "after": " paczkę.",
+      "options": [
+        "pana",
+        "panem",
+        "panu"
+      ],
+      "accepted": [
+        "panu"
+      ],
+      "translation": {
+        "ru": "Хорошо, я принесу вам посылку.",
+        "en": "Fine, I will bring you the parcel."
+      },
+      "why": {
+        "ru": "Принести кому? Celownik: pan → panu.",
+        "en": "Bring to whom? The dative: pan → panu."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Na poczcie czekasz dziesięć minut.",
+      "translation": {
+        "ru": "На почте ты ждёшь десять минут.",
+        "en": "You wait ten minutes at the post office."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "Następna osoba, proszę!",
+      "translation": {
+        "ru": "Следующий, пожалуйста!",
+        "en": "Next, please!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что хочешь получить посылку. Слово: paczka",
+        "en": "Say that you want to collect a parcel. Word: paczka"
+      },
+      "before": "Dzień dobry, chcę odebrać ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "paczkę"
+      ],
+      "translation": {
+        "ru": "Добрый день, я хочу получить посылку.",
+        "en": "Hello, I want to collect a parcel."
+      },
+      "why": {
+        "ru": "Odebrać что? Biernik: paczka → paczkę.",
+        "en": "Collect what? The accusative: paczka → paczkę."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "Poproszę awizo i dokument.",
+      "translation": {
+        "ru": "Извещение и документ, пожалуйста.",
+        "en": "The slip and an ID, please."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Podajesz paszport.",
+      "translation": {
+        "ru": "Ты протягиваешь паспорт.",
+        "en": "You hand over your passport."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "Na awizo jest inne nazwisko.",
+      "translation": {
+        "ru": "В извещении другая фамилия.",
+        "en": "There is a different surname on the slip."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Объясни: это посылка твоего соседа",
+        "en": "Explain: it is your neighbour's parcel"
+      },
+      "before": "To paczka ",
+      "after": " sąsiada. Jest chory.",
+      "options": [
+        "mój",
+        "mojego",
+        "moim"
+      ],
+      "accepted": [
+        "mojego"
+      ],
+      "translation": {
+        "ru": "Это посылка моего соседа. Он болеет.",
+        "en": "It is my neighbour's parcel. He is ill."
+      },
+      "why": {
+        "ru": "Чья? Dopełniacz: mój sąsiad → mojego sąsiada.",
+        "en": "Whose? The genitive: mój sąsiad → mojego sąsiada."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "Rozumiem, ale potrzebne jest upoważnienie.",
+      "translation": {
+        "ru": "Понимаю, но нужно upoważnienie.",
+        "en": "I see, but an upoważnienie is needed."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Слово незнакомое. Спроси, что оно значит. Слово: znaczyć",
+        "en": "You do not know the word. Ask what it means. Word: znaczyć"
+      },
+      "before": "Przepraszam, co to ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "znaczy"
+      ],
+      "translation": {
+        "ru": "Извините, что это значит?",
+        "en": "Sorry, what does it mean?"
+      },
+      "why": {
+        "ru": "Co to znaczy? спасает в любом учреждении. Похоже на русское «что это значит».",
+        "en": "Co to znaczy? saves you in any office."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "Sąsiad musi się na to zgodzić i podpisać taki dokument. Tu jest formularz.",
+      "translation": {
+        "ru": "Это доверенность. Сосед должен дать согласие и подписать такой документ. Вот бланк.",
+        "en": "It is a permission. The neighbour has to agree and sign a paper like this. Here is the form."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, до какого дня посылка будет ждать",
+        "en": "Ask until which day the parcel will wait"
+      },
+      "before": "Dziękuję. Do ",
+      "after": " paczka tu czeka?",
+      "options": [
+        "gdzie",
+        "kiedy",
+        "ile"
+      ],
+      "accepted": [
+        "kiedy"
+      ],
+      "translation": {
+        "ru": "Спасибо. До какого дня посылка здесь ждёт?",
+        "en": "Thank you. Until when will the parcel wait here?"
+      },
+      "why": {
+        "ru": "Do kiedy это «до какого времени», od kiedy «с какого».",
+        "en": "Do kiedy is “until when”, od kiedy “since when”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "Do piątku.",
+      "translation": {
+        "ru": "До пятницы.",
+        "en": "Until Friday."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что придёшь завтра. Слово: przyjść",
+        "en": "Say that you will come tomorrow. Word: przyjść"
+      },
+      "before": "Dobrze, ",
+      "after": " jutro.",
+      "options": [],
+      "accepted": [
+        "przyjdę"
+      ],
+      "translation": {
+        "ru": "Хорошо, я приду завтра.",
+        "en": "Fine, I will come tomorrow."
+      },
+      "why": {
+        "ru": "Przyjść: ja przyjdę, on przyjdzie. Похоже на «приду, придёт».",
+        "en": "Przyjść: ja przyjdę, on przyjdzie."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Następnego dnia oddajesz paczkę sąsiadowi.",
+      "translation": {
+        "ru": "На следующий день ты отдаёшь посылку соседу.",
+        "en": "The next day you give the parcel to your neighbour."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pan Nowak",
+      "text": "Bardzo dziękuję! Proszę, to dla ciebie. Domowy dżem.",
+      "translation": {
+        "ru": "Большое спасибо! Возьми, это тебе. Домашнее варенье.",
+        "en": "Thank you very much! Here, this is for you. Home-made jam."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

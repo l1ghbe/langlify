@@ -1,0 +1,265 @@
+{
+  "story": "de.story.sick",
+  "level": "B1",
+  "position": 12,
+  "title": {
+    "ru": "На больничном",
+    "en": "Off sick"
+  },
+  "about": {
+    "ru": "Температура третий день. Запишись к врачу и предупреди начальницу.",
+    "en": "You have had a fever for three days. See a doctor and tell your boss."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Seit drei Tagen liegst du im Bett. Heute rufst du endlich in der Arztpraxis an.",
+      "translation": {
+        "ru": "Ты уже три дня лежишь в постели. Сегодня ты наконец звонишь врачу.",
+        "en": "You have been in bed for three days. Today you finally call the doctor's practice."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Arzthelfer",
+      "text": "Praxis Doktor Weber, guten Morgen.",
+      "translation": {
+        "ru": "Приёмная доктора Вебер, доброе утро.",
+        "en": "Doctor Weber's practice, good morning."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что тебе хотелось бы записаться на сегодня",
+        "en": "Say that you would like an appointment for today"
+      },
+      "before": "Guten Morgen! Ich ",
+      "after": " gern heute einen Termin.",
+      "options": [
+        "hatte",
+        "habe",
+        "hätte"
+      ],
+      "accepted": [
+        "hätte"
+      ],
+      "translation": {
+        "ru": "Доброе утро! Мне бы хотелось записаться на сегодня.",
+        "en": "Good morning! I would like an appointment for today."
+      },
+      "why": {
+        "ru": "Ich hätte gern вежливое «мне бы хотелось». Подходит и в магазине, и в кафе.",
+        "en": "Ich hätte gern is a polite “I would like”. It works in shops and cafés too."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Arzthelfer",
+      "text": "Was haben Sie denn?",
+      "translation": {
+        "ru": "А что с вами?",
+        "en": "What seems to be the problem?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что три дня держится температура",
+        "en": "Say that you have had a fever for three days"
+      },
+      "before": "Ich habe ",
+      "after": " drei Tagen Fieber und Husten.",
+      "options": [
+        "vor",
+        "für",
+        "seit"
+      ],
+      "accepted": [
+        "seit"
+      ],
+      "translation": {
+        "ru": "У меня уже три дня температура и кашель.",
+        "en": "I have had a fever and a cough for three days."
+      },
+      "why": {
+        "ru": "Температура ещё не прошла, поэтому seit и настоящее время. Vor drei Tagen значит «три дня назад».",
+        "en": "It is not over, so seit with the present. Vor drei Tagen is “three days ago”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Arzthelfer",
+      "text": "Kommen Sie um elf, und bringen Sie bitte Ihre Versichertenkarte mit.",
+      "translation": {
+        "ru": "Приходите в одиннадцать и возьмите, пожалуйста, карточку страховки.",
+        "en": "Come at eleven, and please bring your insurance card."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Um elf untersucht dich die Ärztin.",
+      "translation": {
+        "ru": "В одиннадцать тебя осматривает врач.",
+        "en": "At eleven the doctor examines you."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ärztin",
+      "text": "Nehmen Sie Medikamente, oder haben Sie Allergien?",
+      "translation": {
+        "ru": "Вы принимаете лекарства? Есть аллергия?",
+        "en": "Are you taking any medicine, or do you have any allergies?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что у тебя аллергия на пенициллин",
+        "en": "Say that you are allergic to penicillin"
+      },
+      "before": "Ich bin ",
+      "after": " Penicillin allergisch.",
+      "options": [
+        "gegen",
+        "für",
+        "von"
+      ],
+      "accepted": [
+        "gegen"
+      ],
+      "translation": {
+        "ru": "У меня аллергия на пенициллин.",
+        "en": "I am allergic to penicillin."
+      },
+      "why": {
+        "ru": "Gegen это «против»: организм против. Эту фразу стоит знать наизусть.",
+        "en": "Gegen is “against”: your body is against it. Know this sentence by heart."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ärztin",
+      "text": "Gut, dass Sie das sagen. Sie haben eine Grippe. Bleiben Sie bis Freitag zu Hause, und trinken Sie viel.",
+      "translation": {
+        "ru": "Хорошо, что вы сказали. У вас грипп. Оставайтесь дома до пятницы и много пейте.",
+        "en": "Good that you mention it. You have the flu. Stay at home until Friday and drink a lot."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, как часто принимать таблетки. Слово: sollen",
+        "en": "Ask how often you should take the pills. Word: sollen"
+      },
+      "before": "Wie oft ",
+      "after": " ich die Tabletten nehmen?",
+      "options": [],
+      "accepted": [
+        "soll"
+      ],
+      "translation": {
+        "ru": "Как часто мне принимать таблетки?",
+        "en": "How often should I take the pills?"
+      },
+      "why": {
+        "ru": "Sollen это «что мне велят делать»: ich soll.",
+        "en": "Sollen is for what somebody tells you to do: ich soll."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ärztin",
+      "text": "Dreimal am Tag nach dem Essen.",
+      "translation": {
+        "ru": "Три раза в день после еды.",
+        "en": "Three times a day after meals."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, выпишет ли она больничный",
+        "en": "Ask if she will give you a sick note"
+      },
+      "before": "Können Sie mich bitte ",
+      "after": "?",
+      "options": [
+        "krankgeschrieben",
+        "krankschreiben",
+        "krank schreibt"
+      ],
+      "accepted": [
+        "krankschreiben"
+      ],
+      "translation": {
+        "ru": "Можете выписать мне больничный?",
+        "en": "Can you sign me off sick, please?"
+      },
+      "why": {
+        "ru": "Krankschreiben дословно «записать больным». После können глагол в словарной форме.",
+        "en": "Krankschreiben is literally “to write somebody sick”. After können the verb is in its dictionary form."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Ärztin",
+      "text": "Ja, bis Freitag. Ihr Arbeitgeber kann die Bescheinigung elektronisch abrufen.",
+      "translation": {
+        "ru": "Да, до пятницы. Работодатель может получить справку электронно.",
+        "en": "Yes, until Friday. Your employer can get the certificate electronically."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Zu Hause rufst du deine Chefin an.",
+      "translation": {
+        "ru": "Дома ты звонишь начальнице.",
+        "en": "At home you call your boss."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что болеешь и выйдешь только в понедельник",
+        "en": "Say that you are ill and will only be back on Monday"
+      },
+      "before": "Ich bin leider krank und komme ",
+      "after": " am Montag wieder.",
+      "options": [
+        "nur",
+        "erst",
+        "schon"
+      ],
+      "accepted": [
+        "erst"
+      ],
+      "translation": {
+        "ru": "К сожалению, я болею и выйду только в понедельник.",
+        "en": "I am afraid I am ill and will not be back until Monday."
+      },
+      "why": {
+        "ru": "«Только» о времени это erst: не раньше понедельника. Nur говорят о количестве.",
+        "en": "“Not until” is erst. Nur is “only” for an amount."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Chefin",
+      "text": "Danke, dass Sie Bescheid sagen. Gute Besserung!",
+      "translation": {
+        "ru": "Спасибо, что предупредили. Выздоравливайте!",
+        "en": "Thank you for letting me know. Get well soon!"
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

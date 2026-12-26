@@ -3,12 +3,12 @@
   "level": "B1",
   "position": 9,
   "title": {
-    "ru": "Слишком дешёвая квартира",
+    "ru": "Подозрительно дешёвая квартира",
     "en": "The flat that was too cheap"
   },
   "about": {
-    "ru": "Центр, балкон, вид на парк и половина обычной цены. В чём подвох?",
-    "en": "The centre, a balcony, a view of the park and half the usual price. What is the catch?"
+    "ru": "Центр, балкон, вид на парк и цена ниже обычной. В чём подвох и что спросить до подписания?",
+    "en": "The centre, a balcony, a view of the park and a low price. What is the catch, and what should you ask before you sign?"
   },
   "is_natural": true,
   "steps": [
@@ -58,19 +58,19 @@
     {
       "kind": "line",
       "speaker": "Właścicielka",
-      "text": "Tak, prąd, woda i internet. Wszystko razem tysiąc dwieście złotych.",
+      "text": "Woda i internet tak, prąd osobno. Razem dwa tysiące złotych.",
       "translation": {
-        "ru": "Да, электричество, вода и интернет. Всё вместе тысяча двести злотых.",
-        "en": "Yes, electricity, water and the internet. Twelve hundred zlotys altogether."
+        "ru": "Вода и интернет да, электричество отдельно. Всего две тысячи злотых.",
+        "en": "Water and internet are, electricity is separate. Two thousand zlotys in total."
       }
     },
     {
       "kind": "line",
       "speaker": null,
-      "text": "To połowa normalnej ceny. Coś jest nie tak.",
+      "text": "Podobne mieszkania są dużo droższe. Coś jest nie tak.",
       "translation": {
-        "ru": "Это половина обычной цены. Что-то не так.",
-        "en": "That is half the normal price. Something is wrong."
+        "ru": "Похожие квартиры намного дороже. Что-то не так.",
+        "en": "Similar flats cost a lot more. Something is wrong."
       }
     },
     {
@@ -101,204 +101,216 @@
     {
       "kind": "line",
       "speaker": "Właścicielka",
-      "text": "Bo... najważniejsze jest dla mnie, żeby lokator był miły. I żeby lubił muzykę.",
+      "text": "Powiem szczerze: sąsiad gra na trąbce. Poprzedni lokator się wyprowadził.",
       "translation": {
-        "ru": "Потому что... для меня самое важное, чтобы жилец был приятный. И чтобы любил музыку.",
-        "en": "Because... the most important thing for me is that the tenant is nice. And likes music."
+        "ru": "Скажу честно: сосед играет на трубе. Прошлый жилец съехал.",
+        "en": "I will be honest: the neighbour plays the trumpet. The last tenant moved out."
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Спроси, какую музыку. Слово: jaka",
-        "en": "Ask what kind of music. The word: jaka"
+        "ru": "Спроси, играет ли он каждый день",
+        "en": "Ask if he plays every day"
       },
-      "before": "",
-      "after": " muzykę?",
+      "before": "Gra ",
+      "after": "? O której godzinie?",
+      "options": [
+        "codzienny",
+        "codziennie",
+        "dzień"
+      ],
+      "accepted": [
+        "codziennie"
+      ],
+      "translation": {
+        "ru": "Он играет каждый день? Во сколько?",
+        "en": "Does he play every day? At what time?"
+      },
+      "why": {
+        "ru": "Codziennie это «ежедневно», наречие. Codzienny уже прилагательное: codzienny problem.",
+        "en": "Codziennie is the adverb “every day”. Codzienny is an adjective: codzienny problem."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Właścicielka",
+      "text": "Od siódmej do ósmej wieczorem. Poza tym jest tu bardzo cicho.",
+      "translation": {
+        "ru": "С семи до восьми вечера. В остальное время здесь очень тихо.",
+        "en": "From seven to eight in the evening. Apart from that it is very quiet here."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "O tej porze i tak masz kurs polskiego.",
+      "translation": {
+        "ru": "В это время ты всё равно на курсах польского.",
+        "en": "At that time you are at your Polish course anyway."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, какой нужен залог. Слово: wynosić",
+        "en": "Ask how much the deposit is. Word: wynosić"
+      },
+      "before": "Ile ",
+      "after": " kaucja?",
       "options": [],
       "accepted": [
-        "Jaką"
+        "wynosi"
       ],
       "translation": {
-        "ru": "Какую музыку?",
-        "en": "What kind of music?"
+        "ru": "Какой залог?",
+        "en": "How much is the deposit?"
       },
       "why": {
-        "ru": "Музыка тут объект, поэтому biernik: jaka → jaką muzykę.",
-        "en": "The music is the object, so the accusative: jaka → jaką muzykę."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": null,
-      "text": "Za ścianą ktoś zaczyna grać na trąbce. Bardzo głośno i bardzo źle.",
-      "translation": {
-        "ru": "За стеной кто-то начинает играть на трубе. Очень громко и очень плохо.",
-        "en": "Behind the wall somebody starts to play the trumpet. Very loudly and very badly."
+        "ru": "О суммах говорят wynosić, «составлять»: kaucja wynosi.",
+        "en": "For sums of money you say wynosić, “to amount to”: kaucja wynosi."
       }
     },
     {
       "kind": "line",
       "speaker": "Właścicielka",
-      "text": "O właśnie. To sąsiad. Gra codziennie od siódmej do ósmej, chociaż wszyscy go prosili, żeby przestał.",
+      "text": "Tyle, ile miesięczny czynsz. Oddaję ją, kiedy umowa się kończy.",
       "translation": {
-        "ru": "Вот именно. Это сосед. Он играет каждый день с семи до восьми, хотя все просили его перестать.",
-        "en": "That is it. It is the neighbour. He plays every day from seven to eight, although everybody has asked him to stop."
+        "ru": "Столько же, сколько плата за месяц. Я возвращаю его, когда договор заканчивается.",
+        "en": "The same as one month's rent. I give it back when the contract ends."
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Спроси, можно ли с ним поговорить",
-        "en": "Ask if you can talk to him"
+        "ru": "Спроси, на какой срок договор",
+        "en": "Ask how long the contract is for"
       },
-      "before": "Czy można z ",
-      "after": " porozmawiać?",
+      "before": "Na jak ",
+      "after": " jest umowa?",
       "options": [
-        "niego",
-        "nim",
-        "nią"
+        "długa",
+        "długi",
+        "długo"
       ],
       "accepted": [
-        "nim"
+        "długo"
       ],
       "translation": {
-        "ru": "С ним можно поговорить?",
-        "en": "Is it possible to talk to him?"
+        "ru": "На какой срок договор?",
+        "en": "How long is the contract for?"
       },
       "why": {
-        "ru": "Z «с кем» требует narzędnik: on → z nim.",
-        "en": "Z meaning “with” needs the instrumental: on → z nim."
+        "ru": "Na jak długo, «на как долго»: снова наречие на -o.",
+        "en": "Na jak długo, “for how long”: an adverb in -o again."
       }
     },
     {
       "kind": "line",
       "speaker": "Właścicielka",
-      "text": "Proszę spróbować. Ja już nie mam siły.",
+      "text": "Na rok. Wypowiedzenie trzeba złożyć miesiąc wcześniej.",
       "translation": {
-        "ru": "Попробуйте. У меня уже нет сил.",
-        "en": "Please try. I have no strength left."
+        "ru": "На год. О расторжении нужно предупредить за месяц.",
+        "en": "For a year. You have to give one month's notice."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси время подумать до завтра",
+        "en": "Ask for time to think until tomorrow"
+      },
+      "before": "Czy mogę się ",
+      "after": " do jutra?",
+      "options": [
+        "zastanawiam",
+        "zastanowić",
+        "zastanowię"
+      ],
+      "accepted": [
+        "zastanowić"
+      ],
+      "translation": {
+        "ru": "Можно мне подумать до завтра?",
+        "en": "Can I think about it until tomorrow?"
+      },
+      "why": {
+        "ru": "Zastanowić się это «обдумать». Хозяева часто торопят, но просить день нормально.",
+        "en": "Zastanowić się is “to think it over”. Owners often hurry you, but asking for a day is normal."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Właścicielka",
+      "text": "Oczywiście, ale jutro o piątej przychodzi następna osoba.",
+      "translation": {
+        "ru": "Конечно, но завтра в пять придёт следующий человек.",
+        "en": "Of course, but the next person is coming tomorrow at five."
       }
     },
     {
       "kind": "line",
       "speaker": null,
-      "text": "Pukasz do drzwi obok. Otwiera starszy pan z trąbką w ręce.",
+      "text": "Następnego dnia dzwonisz do właścicielki.",
       "translation": {
-        "ru": "Ты стучишь в соседнюю дверь. Открывает пожилой мужчина с трубой в руке.",
-        "en": "You knock at the next door. An elderly man with a trumpet in his hand opens it."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": "Sąsiad",
-      "text": "Przepraszam, wiem, że to okropne. Uczę się dopiero od roku. Żona zawsze chciała, żebym jej coś zagrał.",
-      "translation": {
-        "ru": "Простите, я знаю, что это ужасно. Я учусь всего год. Жена всегда хотела, чтобы я ей что-нибудь сыграл.",
-        "en": "I am sorry, I know it is terrible. I have been learning for only a year. My wife always wanted me to play something for her."
+        "ru": "На следующий день ты звонишь хозяйке.",
+        "en": "The next day you call the owner."
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Спроси, нравится ли это ей",
-        "en": "Ask if she likes it"
+        "ru": "Скажи, что берёшь эту квартиру. Слово: brać",
+        "en": "Say that you are taking the flat. Word: brać"
       },
-      "before": "I co, podoba ",
-      "after": " się?",
-      "options": [
-        "ją",
-        "ona",
-        "jej"
-      ],
+      "before": "Dzień dobry! ",
+      "after": " to mieszkanie.",
+      "options": [],
       "accepted": [
-        "jej"
+        "Biorę",
+        "Wezmę"
       ],
       "translation": {
-        "ru": "И как, ей нравится?",
-        "en": "And does she like it?"
+        "ru": "Добрый день! Я беру эту квартиру.",
+        "en": "Hello! I am taking the flat."
       },
       "why": {
-        "ru": "Нравится «кому»: celownik, ona → jej.",
-        "en": "Something appeals “to” somebody: the dative, ona → jej."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": "Sąsiad",
-      "text": "Wraca jutro. Pół roku pracowała za granicą. To ma być niespodzianka.",
-      "translation": {
-        "ru": "Она возвращается завтра. Полгода работала за границей. Это должен быть сюрприз.",
-        "en": "She is coming back tomorrow. She worked abroad for half a year. It is meant to be a surprise."
+        "ru": "Brać: ja biorę, on bierze. Можно и wezmę, «возьму».",
+        "en": "Brać: ja biorę, on bierze. Wezmę, “I will take”, is fine too."
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Предложи песню попроще. Слово: łatwy",
-        "en": "Suggest an easier song. The word: łatwy"
+        "ru": "Спроси, когда можно подписать договор",
+        "en": "Ask when you can sign the contract"
       },
-      "before": "Może niech pan zagra coś ",
+      "before": "Kiedy możemy podpisać ",
       "after": "?",
-      "options": [],
+      "options": [
+        "umowę",
+        "umowa",
+        "umowy"
+      ],
       "accepted": [
-        "łatwiejszego"
+        "umowę"
       ],
       "translation": {
-        "ru": "Может, сыграете что-нибудь попроще?",
-        "en": "Maybe you could play something easier?"
+        "ru": "Когда мы можем подписать договор?",
+        "en": "When can we sign the contract?"
       },
       "why": {
-        "ru": "После coś прилагательное стоит в dopełniacz: coś łatwiejszego, как «чего-нибудь лёгкого».",
-        "en": "After coś the adjective takes the genitive: coś łatwiejszego."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": null,
-      "text": "Następnego dnia cały blok słucha. Sąsiad gra „Sto lat”. Powoli, ale prawie bez błędów.",
-      "translation": {
-        "ru": "На следующий день слушает весь дом. Сосед играет «Sto lat», песню ко дню рождения. Медленно, но почти без ошибок.",
-        "en": "The next day the whole building listens. The neighbour plays “Sto lat”, the birthday song. Slowly, but almost without mistakes."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": "Sąsiad",
-      "text": "Udało się! Już nie muszę ćwiczyć!",
-      "translation": {
-        "ru": "Получилось! Мне больше не нужно репетировать!",
-        "en": "It worked! I do not have to practise any more!"
-      }
-    },
-    {
-      "kind": "answer",
-      "prompt": {
-        "ru": "Скажи хозяйке, что берёшь квартиру. Слово: mieszkanie",
-        "en": "Tell the owner that you are taking the flat. The word: mieszkanie"
-      },
-      "before": "Biorę to ",
-      "after": "!",
-      "options": [],
-      "accepted": [
-        "mieszkanie"
-      ],
-      "translation": {
-        "ru": "Беру эту квартиру!",
-        "en": "I am taking this flat!"
-      },
-      "why": {
-        "ru": "Средний род в biernik не меняется: to mieszkanie.",
-        "en": "A neuter word does not change in the accusative: to mieszkanie."
+        "ru": "Podpisać что? Biernik: umowa → umowę.",
+        "en": "Sign what? The accusative: umowa → umowę."
       }
     },
     {
       "kind": "line",
       "speaker": "Właścicielka",
-      "text": "Cudownie! Tylko że teraz, bez trąbki, cena jest trochę wyższa.",
+      "text": "Choćby dzisiaj po szóstej. Może akurat będzie słychać trąbkę!",
       "translation": {
-        "ru": "Чудесно! Только теперь, без трубы, цена немного выше.",
-        "en": "Wonderful! Only now, without the trumpet, the price is a little higher."
+        "ru": "Хоть сегодня после шести. Может, как раз будет слышно трубу!",
+        "en": "Even today after six. Maybe we will hear the trumpet!"
       }
     }
   ],

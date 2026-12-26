@@ -117,23 +117,23 @@
         "ru": "Скажи, что поедешь в театр",
         "en": "Say that you are going to the theatre"
       },
-      "before": "Voy ",
-      "after": " teatro ahora.",
+      "before": "",
+      "after": " al teatro ahora.",
       "options": [
-        "al",
-        "a el",
-        "en"
+        "Vas",
+        "Va",
+        "Voy"
       ],
       "accepted": [
-        "al"
+        "Voy"
       ],
       "translation": {
         "ru": "Я сейчас еду в театр.",
         "en": "I am going to the theatre now."
       },
       "why": {
-        "ru": "A и el дают al.",
-        "en": "A and el make al."
+        "ru": "Ir неправильный: yo voy, tú vas, él va.",
+        "en": "Ir is irregular: yo voy, tú vas, él va."
       }
     },
     {
@@ -143,6 +143,31 @@
       "translation": {
         "ru": "Ты берёшь такси. Много машин.",
         "en": "You take a taxi. There is a lot of traffic."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи таксисту, куда ехать. El teatro",
+        "en": "Tell the driver where to go. El teatro"
+      },
+      "before": "",
+      "after": " teatro, por favor. En la plaza Mayor.",
+      "options": [
+        "Al",
+        "A la",
+        "El"
+      ],
+      "accepted": [
+        "Al"
+      ],
+      "translation": {
+        "ru": "В театр, пожалуйста. На площади Майор.",
+        "en": "To the theatre, please. On Plaza Mayor."
+      },
+      "why": {
+        "ru": "Al это a + el: «в театр». A la говорят с женским родом: a la plaza.",
+        "en": "Al is a + el: “to the theatre”. A la goes with feminine words: a la plaza."
       }
     },
     {

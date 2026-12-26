@@ -1,0 +1,286 @@
+{
+  "story": "es.story.repair",
+  "level": "B1",
+  "position": 6,
+  "title": {
+    "ru": "Без горячей воды",
+    "en": "No hot water"
+  },
+  "about": {
+    "ru": "Котёл сломался. Позвони хозяину и договорись о ремонте.",
+    "en": "The boiler is broken. Call the owner and arrange the repair."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Vives en un piso de alquiler en Valencia. Ayer se estropeó la caldera y hoy te has duchado con agua fría.",
+      "translation": {
+        "ru": "Ты снимаешь квартиру в Валенсии. Вчера сломался котёл, и сегодня душ был холодный.",
+        "en": "You rent a flat in Valencia. The boiler broke yesterday, and today you had a cold shower."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dueño",
+      "text": "¿Dígame?",
+      "translation": {
+        "ru": "Слушаю?",
+        "en": "Hello?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что звонишь, потому что нет горячей воды",
+        "en": "Say that you are calling because there is no hot water"
+      },
+      "before": "Buenos días. Llamo ",
+      "after": " no hay agua caliente.",
+      "options": [
+        "por qué",
+        "porque",
+        "para que"
+      ],
+      "accepted": [
+        "porque"
+      ],
+      "translation": {
+        "ru": "Доброе утро. Я звоню, потому что нет горячей воды.",
+        "en": "Good morning. I am calling because there is no hot water."
+      },
+      "why": {
+        "ru": "Porque в одно слово это «потому что», ¿por qué? в два слова «почему».",
+        "en": "Porque in one word is “because”, ¿por qué? in two words is “why”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dueño",
+      "text": "Vaya. ¿Desde cuándo?",
+      "translation": {
+        "ru": "Вот как. С каких пор?",
+        "en": "Oh dear. Since when?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: со вчерашнего утра",
+        "en": "Answer: since yesterday morning"
+      },
+      "before": "",
+      "after": " ayer por la mañana.",
+      "options": [],
+      "accepted": [
+        "Desde"
+      ],
+      "translation": {
+        "ru": "Со вчерашнего утра.",
+        "en": "Since yesterday morning."
+      },
+      "why": {
+        "ru": "Desde это «с какого времени». Вопрос ¿desde cuándo? уже подсказывает ответ.",
+        "en": "Desde is “since”. The question ¿desde cuándo? already gives you the word."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dueño",
+      "text": "¿Ha mirado la caldera?",
+      "translation": {
+        "ru": "А котёл вы смотрели?",
+        "en": "Have you looked at the boiler?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: да, но он не включается. Слово: encenderse",
+        "en": "Say: yes, but it does not switch on. Word: encenderse"
+      },
+      "before": "Sí, pero no se ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "enciende"
+      ],
+      "translation": {
+        "ru": "Да, но он не включается.",
+        "en": "Yes, but it does not switch on."
+      },
+      "why": {
+        "ru": "Encender меняет e на ie под ударением: se enciende. Как querer, quiere.",
+        "en": "Encender turns e into ie when stressed: se enciende. Like querer, quiere."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dueño",
+      "text": "El técnico puede ir el jueves.",
+      "translation": {
+        "ru": "Мастер может прийти в четверг.",
+        "en": "The technician can come on Thursday."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Hoy es lunes.",
+      "translation": {
+        "ru": "Сегодня понедельник.",
+        "en": "Today is Monday."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что тебе нужно, чтобы он пришёл раньше",
+        "en": "Say that you need him to come earlier"
+      },
+      "before": "Necesito que ",
+      "after": " antes, por favor.",
+      "options": [
+        "viene",
+        "venir",
+        "venga"
+      ],
+      "accepted": [
+        "venga"
+      ],
+      "translation": {
+        "ru": "Мне нужно, чтобы он пришёл раньше, пожалуйста.",
+        "en": "I need him to come earlier, please."
+      },
+      "why": {
+        "ru": "Necesito que просит от другого человека действия: venga.",
+        "en": "Necesito que asks somebody else to act: venga."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dueño",
+      "text": "Es que está muy ocupado esta semana.",
+      "translation": {
+        "ru": "Дело в том, что он очень занят на этой неделе.",
+        "en": "The thing is, he is very busy this week."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Предложи: если он не может, ты поищешь другого мастера",
+        "en": "Suggest: if he cannot, you will look for another technician"
+      },
+      "before": "Si no puede, ",
+      "after": " a otro técnico.",
+      "options": [
+        "buscaré",
+        "buscaría",
+        "busqué"
+      ],
+      "accepted": [
+        "buscaré"
+      ],
+      "translation": {
+        "ru": "Если он не может, я поищу другого мастера.",
+        "en": "If he cannot, I will look for another technician."
+      },
+      "why": {
+        "ru": "Реальное условие: si и настоящее время, потом будущее. Buscaría было бы «искал бы».",
+        "en": "A real condition: si with the present, then the future. Buscaría would be “would look for”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dueño",
+      "text": "No, no hace falta. Mañana a las diez, ¿le va bien?",
+      "translation": {
+        "ru": "Нет, не нужно. Завтра в десять вам удобно?",
+        "en": "No, there is no need. Tomorrow at ten, does that suit you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Согласись и спроси, кто платит за ремонт",
+        "en": "Agree and ask who pays for the repair"
+      },
+      "before": "Sí, perfecto. ¿",
+      "after": " paga la reparación?",
+      "options": [
+        "Quién",
+        "Cuál",
+        "Qué"
+      ],
+      "accepted": [
+        "Quién"
+      ],
+      "translation": {
+        "ru": "Да, отлично. Кто платит за ремонт?",
+        "en": "Yes, perfect. Who pays for the repair?"
+      },
+      "why": {
+        "ru": "Quién это «кто». О деньгах лучше спросить сразу, до ремонта.",
+        "en": "Quién is “who”. It is better to ask about the money before the repair."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dueño",
+      "text": "Yo, claro. La caldera es mía.",
+      "translation": {
+        "ru": "Я, конечно. Котёл ведь мой.",
+        "en": "I do, of course. The boiler is mine."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси подтвердить это письменно",
+        "en": "Ask him to confirm it in writing"
+      },
+      "before": "¿Me lo puede confirmar ",
+      "after": " escrito?",
+      "options": [
+        "para",
+        "por",
+        "en"
+      ],
+      "accepted": [
+        "por"
+      ],
+      "translation": {
+        "ru": "Можете подтвердить мне это письменно?",
+        "en": "Can you confirm it in writing?"
+      },
+      "why": {
+        "ru": "Por escrito это «письменно», учи целиком. Подойдёт и сообщение.",
+        "en": "Learn por escrito as one piece: “in writing”. A message will do."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dueño",
+      "text": "Le mando un mensaje ahora mismo.",
+      "translation": {
+        "ru": "Сейчас отправлю вам сообщение.",
+        "en": "I will send you a message right now."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Al día siguiente el técnico cambia una pieza en veinte minutos. Por fin, una ducha caliente.",
+      "translation": {
+        "ru": "На следующий день мастер за двадцать минут меняет деталь. Наконец-то горячий душ.",
+        "en": "The next day the technician changes a part in twenty minutes. At last, a hot shower."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

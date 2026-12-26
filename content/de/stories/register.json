@@ -1,0 +1,243 @@
+{
+  "story": "de.story.register",
+  "level": "A2",
+  "position": 7,
+  "title": {
+    "ru": "Новый адрес",
+    "en": "A new address"
+  },
+  "about": {
+    "ru": "После переезда в Германии нужно сообщить новый адрес. Одной бумаги не хватает?",
+    "en": "After moving in Germany you have to register your new address. Is one paper missing?"
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Du bist umgezogen. In Deutschland muss man die neue Adresse im Bürgeramt anmelden.",
+      "translation": {
+        "ru": "Ты теперь по новому адресу. В Германии его нужно зарегистрировать в Bürgeramt, районном офисе для жителей.",
+        "en": "You have moved. In Germany you have to register the new address at the Bürgeramt, the office for residents."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mitarbeiterin",
+      "text": "Guten Morgen! Haben Sie einen Termin?",
+      "translation": {
+        "ru": "Доброе утро! У вас назначено?",
+        "en": "Good morning! Do you have an appointment?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что хочешь зарегистрироваться",
+        "en": "Say that you want to register"
+      },
+      "before": "Ja, um zehn Uhr. Ich möchte ",
+      "after": " anmelden.",
+      "options": [
+        "mir",
+        "mich",
+        "sich"
+      ],
+      "accepted": [
+        "mich"
+      ],
+      "translation": {
+        "ru": "Да, на десять. Я хочу зарегистрироваться.",
+        "en": "Yes, at ten. I would like to register."
+      },
+      "why": {
+        "ru": "Sich anmelden: ich melde mich an. Mich работает как -ся.",
+        "en": "Sich anmelden: ich melde mich an, “I register myself”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mitarbeiterin",
+      "text": "Ihren Ausweis und die Wohnungsgeberbestätigung, bitte.",
+      "translation": {
+        "ru": "Ваш документ и Wohnungsgeberbestätigung, пожалуйста.",
+        "en": "Your ID and the Wohnungsgeberbestätigung, please."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Такого слова ты не знаешь. Спроси, что оно значит. Слово: bedeuten",
+        "en": "You do not know this word. Ask what it means. Word: bedeuten"
+      },
+      "before": "Entschuldigung, was ",
+      "after": " das?",
+      "options": [],
+      "accepted": [
+        "bedeutet"
+      ],
+      "translation": {
+        "ru": "Извините, что это значит?",
+        "en": "Sorry, what does that mean?"
+      },
+      "why": {
+        "ru": "Bedeuten это «значить»: das bedeutet. Не стесняйся: такое слово и немцы читают по слогам.",
+        "en": "Bedeuten is “to mean”: das bedeutet. Do not be shy: even Germans read this word slowly."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mitarbeiterin",
+      "text": "Das ist ein Papier von Ihrem Vermieter. Darauf steht, dass Sie dort wohnen.",
+      "translation": {
+        "ru": "Это бумага от вашего арендодателя. Там написано, что вы там живёте.",
+        "en": "It is a paper from your landlord. It says that you live there."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что она у тебя с собой",
+        "en": "Say that you have it with you"
+      },
+      "before": "Ach so! Das habe ich ",
+      "after": ".",
+      "options": [
+        "dabei",
+        "damit",
+        "dafür"
+      ],
+      "accepted": [
+        "dabei"
+      ],
+      "translation": {
+        "ru": "А, понятно! Это у меня с собой.",
+        "en": "Oh, I see! I have it with me."
+      },
+      "why": {
+        "ru": "Dabei haben это «иметь при себе»: и документы, и зонт, и деньги.",
+        "en": "Dabei haben is “to have on you”: documents, an umbrella, money."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mitarbeiterin",
+      "text": "Sehr gut. Im Formular fehlt noch etwas.",
+      "translation": {
+        "ru": "Очень хорошо. В анкете кое-чего не хватает.",
+        "en": "Very good. Something is still missing in the form."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси помочь",
+        "en": "Ask for help"
+      },
+      "before": "Können Sie ",
+      "after": " bitte helfen?",
+      "options": [
+        "mich",
+        "ich",
+        "mir"
+      ],
+      "accepted": [
+        "mir"
+      ],
+      "translation": {
+        "ru": "Можете мне помочь, пожалуйста?",
+        "en": "Can you help me, please?"
+      },
+      "why": {
+        "ru": "Helfen кому? Dativ: mir. Как русское «помочь мне».",
+        "en": "Helfen takes the dative: mir, not mich."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mitarbeiterin",
+      "text": "Natürlich. Wann sind Sie eingezogen?",
+      "translation": {
+        "ru": "Конечно. Когда вы въехали?",
+        "en": "Of course. When did you move in?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: первого марта",
+        "en": "Answer: on the first of March"
+      },
+      "before": "Am ",
+      "after": " März.",
+      "options": [
+        "erste",
+        "ersten",
+        "eins"
+      ],
+      "accepted": [
+        "ersten"
+      ],
+      "translation": {
+        "ru": "Первого марта.",
+        "en": "On the first of March."
+      },
+      "why": {
+        "ru": "В датах после am всегда -en: am ersten, am zweiten März.",
+        "en": "Dates after am always take -en: am ersten, am zweiten März."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mitarbeiterin",
+      "text": "Dann unterschreiben Sie bitte hier.",
+      "translation": {
+        "ru": "Тогда распишитесь здесь, пожалуйста.",
+        "en": "Then please sign here."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, дадут ли тебе подтверждение. Слово: bekommen",
+        "en": "Ask if you will get a confirmation. Word: bekommen"
+      },
+      "before": "",
+      "after": " ich eine Bestätigung?",
+      "options": [],
+      "accepted": [
+        "Bekomme"
+      ],
+      "translation": {
+        "ru": "Я получу подтверждение?",
+        "en": "Do I get a confirmation?"
+      },
+      "why": {
+        "ru": "Bekommen это «получать», а не английское become.",
+        "en": "Bekommen is “to get”, not “to become”. A famous trap."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mitarbeiterin",
+      "text": "Ja, hier ist sie. Sie brauchen sie zum Beispiel für die Bank.",
+      "translation": {
+        "ru": "Да, вот оно. Оно понадобится, например, в банке.",
+        "en": "Yes, here it is. You need it for the bank, for example."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Das hat nur zehn Minuten gedauert.",
+      "translation": {
+        "ru": "Это заняло всего десять минут.",
+        "en": "It only took ten minutes."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

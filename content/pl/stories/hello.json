@@ -7,8 +7,8 @@
     "en": "The first day"
   },
   "about": {
-    "ru": "Новый дом, новая соседка и один очень вежливый попугай.",
-    "en": "A new house, a new neighbour and one very polite parrot."
+    "ru": "Новый дом и новая соседка. Познакомься.",
+    "en": "A new home and a new neighbour. Introduce yourself."
   },
   "is_natural": false,
   "steps": [
@@ -92,28 +92,19 @@
     {
       "kind": "line",
       "speaker": "Sąsiadka",
-      "text": "Bardzo mi miło! To jest Kuba.",
+      "text": "Bardzo mi miło! Proszę, to dla ciebie.",
       "translation": {
-        "ru": "Очень приятно! Это Куба.",
-        "en": "Nice to meet you! This is Kuba."
+        "ru": "Очень приятно! Пожалуйста, это тебе.",
+        "en": "Nice to meet you! Here, this is for you."
       }
     },
     {
       "kind": "line",
       "speaker": null,
-      "text": "Kuba jest zielony. Kuba to papuga.",
+      "text": "Anna ma małe pudełko.",
       "translation": {
-        "ru": "Куба зелёный. Куба это попугай.",
-        "en": "Kuba is green. Kuba is a parrot."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": "Kuba",
-      "text": "Dzień dobry! Dzień dobry!",
-      "translation": {
-        "ru": "Добрый день! Добрый день!",
-        "en": "Good morning! Good morning!"
+        "ru": "У Анны маленькая коробка.",
+        "en": "Anna has a small box."
       }
     },
     {
@@ -144,10 +135,10 @@
     {
       "kind": "line",
       "speaker": "Sąsiadka",
-      "text": "To jest kawa. Dla ciebie!",
+      "text": "To jest ciasto.",
       "translation": {
-        "ru": "Это кофе. Для тебя!",
-        "en": "This is coffee. For you!"
+        "ru": "Это пирог.",
+        "en": "It is a cake."
       }
     },
     {
@@ -173,54 +164,45 @@
     },
     {
       "kind": "line",
-      "speaker": "Kuba",
-      "text": "Nie ma za co!",
+      "speaker": "Sąsiadka",
+      "text": "Nie ma za co! Do zobaczenia!",
       "translation": {
-        "ru": "Не за что!",
-        "en": "You are welcome!"
+        "ru": "Не за что! До встречи!",
+        "en": "You are welcome! See you!"
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Попрощайся: «до свидания»",
-        "en": "Say goodbye"
+        "ru": "Попрощайся так же: «до встречи»",
+        "en": "Say “see you” back"
       },
       "before": "Do ",
       "after": "!",
       "options": [
         "dobry",
         "miło",
-        "widzenia"
+        "zobaczenia"
       ],
       "accepted": [
-        "widzenia"
+        "zobaczenia"
       ],
       "translation": {
-        "ru": "До свидания!",
-        "en": "Goodbye!"
+        "ru": "До встречи!",
+        "en": "See you!"
       },
       "why": {
-        "ru": "Do widzenia почти «до видения», то есть до встречи.",
-        "en": "Do widzenia is literally “until seeing”."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": "Kuba",
-      "text": "Dobranoc!",
-      "translation": {
-        "ru": "Спокойной ночи!",
-        "en": "Good night!"
+        "ru": "Do zobaczenia говорят тем, кого ещё увидят. Строже звучит do widzenia.",
+        "en": "Do zobaczenia is for people you will see again. Do widzenia is more formal."
       }
     },
     {
       "kind": "line",
       "speaker": null,
-      "text": "Jest rano.",
+      "text": "Ciasto jest bardzo dobre.",
       "translation": {
-        "ru": "Сейчас утро.",
-        "en": "It is morning."
+        "ru": "Пирог очень вкусный.",
+        "en": "The cake is very good."
       }
     }
   ],

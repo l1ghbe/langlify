@@ -1,0 +1,264 @@
+{
+  "story": "pl.story.ticket",
+  "level": "A1",
+  "position": 2,
+  "title": {
+    "ru": "Билет в Краков",
+    "en": "A ticket to Kraków"
+  },
+  "about": {
+    "ru": "Касса, два поезда на выбор и правильный перрон.",
+    "en": "The ticket office, two trains to choose from and the right platform."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Jutro jedziesz do Krakowa. Jesteś na dworcu, w kasie.",
+      "translation": {
+        "ru": "Завтра ты едешь в Краков. Ты на вокзале, в кассе.",
+        "en": "Tomorrow you are going to Kraków. You are at the station, at the ticket office."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kasjerka",
+      "text": "Dzień dobry, słucham.",
+      "translation": {
+        "ru": "Добрый день, слушаю.",
+        "en": "Hello, how can I help?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси билет до Кракова",
+        "en": "Ask for a ticket to Kraków"
+      },
+      "before": "Dzień dobry! Poproszę bilet do ",
+      "after": ".",
+      "options": [
+        "Kraków",
+        "Krakowa",
+        "Krakowie"
+      ],
+      "accepted": [
+        "Krakowa"
+      ],
+      "translation": {
+        "ru": "Добрый день! Билет до Кракова, пожалуйста.",
+        "en": "Hello! A ticket to Kraków, please."
+      },
+      "why": {
+        "ru": "После do всегда dopełniacz: Kraków → do Krakowa. Как «до Кракова».",
+        "en": "After do always the genitive: Kraków → do Krakowa."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kasjerka",
+      "text": "Na dzisiaj?",
+      "translation": {
+        "ru": "На сегодня?",
+        "en": "For today?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: нет, на завтра",
+        "en": "Answer: no, for tomorrow"
+      },
+      "before": "Nie, na ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "jutro"
+      ],
+      "translation": {
+        "ru": "Нет, на завтра.",
+        "en": "No, for tomorrow."
+      },
+      "why": {
+        "ru": "Na jutro, «на завтра»: в biernik jutro не меняется.",
+        "en": "Na jutro is “for tomorrow”. Jutro does not change here."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kasjerka",
+      "text": "Jest pociąg o ósmej i o dziesiątej.",
+      "translation": {
+        "ru": "Есть поезд в восемь и в десять.",
+        "en": "There is a train at eight and one at ten."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Выбери тот, что в восемь",
+        "en": "Choose the one at eight"
+      },
+      "before": "O ",
+      "after": ", proszę.",
+      "options": [
+        "ósma",
+        "ósmą",
+        "ósmej"
+      ],
+      "accepted": [
+        "ósmej"
+      ],
+      "translation": {
+        "ru": "В восемь, пожалуйста.",
+        "en": "At eight, please."
+      },
+      "why": {
+        "ru": "«Во сколько» это o и miejscownik: ósma → o ósmej.",
+        "en": "“At what time” is o with the locative: ósma → o ósmej."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kasjerka",
+      "text": "W jedną stronę?",
+      "translation": {
+        "ru": "В одну сторону?",
+        "en": "One way?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Подтверди и спроси, сколько стоит билет. Слово: kosztować",
+        "en": "Confirm and ask how much the ticket is. Word: kosztować"
+      },
+      "before": "Tak. Ile ",
+      "after": " bilet?",
+      "options": [],
+      "accepted": [
+        "kosztuje"
+      ],
+      "translation": {
+        "ru": "Да. Сколько стоит билет?",
+        "en": "Yes. How much is the ticket?"
+      },
+      "why": {
+        "ru": "Глаголы на -ować с «он» дают -uje: kosztuje.",
+        "en": "Verbs in -ować end in -uje with “it”: kosztuje."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kasjerka",
+      "text": "Sześćdziesiąt złotych.",
+      "translation": {
+        "ru": "Шестьдесят злотых.",
+        "en": "Sixty zlotys."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, можно ли картой. Слово: karta",
+        "en": "Ask if you can pay by card. Word: karta"
+      },
+      "before": "Czy mogę zapłacić ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "kartą"
+      ],
+      "translation": {
+        "ru": "Можно заплатить картой?",
+        "en": "Can I pay by card?"
+      },
+      "why": {
+        "ru": "Платим чем? Narzędnik: karta → kartą.",
+        "en": "You pay with something: the instrumental, karta → kartą."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kasjerka",
+      "text": "Oczywiście. Proszę, to jest bilet.",
+      "translation": {
+        "ru": "Конечно. Пожалуйста, вот билет.",
+        "en": "Of course. Here is the ticket."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, где второй перрон: он указан в билете",
+        "en": "Ask where platform two is: it is on the ticket"
+      },
+      "before": "A ",
+      "after": " jest peron drugi?",
+      "options": [
+        "kiedy",
+        "kto",
+        "gdzie"
+      ],
+      "accepted": [
+        "gdzie"
+      ],
+      "translation": {
+        "ru": "А где второй перрон?",
+        "en": "And where is platform two?"
+      },
+      "why": {
+        "ru": "Gdzie это «где», kiedy «когда», kto «кто».",
+        "en": "Gdzie is “where”, kiedy “when”, kto “who”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kasjerka",
+      "text": "Prosto i w lewo.",
+      "translation": {
+        "ru": "Прямо и налево.",
+        "en": "Straight on and to the left."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ты не всё понимаешь. Попроси повторить ещё раз",
+        "en": "You did not catch it. Ask her to say it again"
+      },
+      "before": "Przepraszam, proszę ",
+      "after": ".",
+      "options": [
+        "powtórzyć",
+        "powtarzam",
+        "powtórka"
+      ],
+      "accepted": [
+        "powtórzyć"
+      ],
+      "translation": {
+        "ru": "Извините, повторите, пожалуйста.",
+        "en": "Sorry, could you repeat that?"
+      },
+      "why": {
+        "ru": "Proszę и глагол в словарной форме это вежливая просьба к кому угодно.",
+        "en": "Proszę with a verb in its dictionary form is a polite request to anybody."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kasjerka",
+      "text": "Prosto... i w lewo. Miłej podróży!",
+      "translation": {
+        "ru": "Прямо... и налево. Приятной поездки!",
+        "en": "Straight on... and to the left. Have a good trip!"
+      }
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
