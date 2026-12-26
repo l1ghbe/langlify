@@ -11,6 +11,8 @@ test("from the first question to a mistake", async ({ page }) => {
   await page.getByLabel("Почта").fill(ANNA.email);
   await page.getByLabel("Пароль", { exact: true }).fill(ANNA.password);
   await page.getByRole("button", { name: "Создать аккаунт" }).click();
+  // The street of this screen has a button "Польский" too.
+  await expect(page.getByLabel("Имя")).toBeHidden();
 
   await page.getByRole("button", { name: /Польский/ }).click();
   await expect(page.getByRole("heading", { name: "С чего начнём?" })).toBeVisible();
