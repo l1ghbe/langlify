@@ -1,0 +1,200 @@
+{
+  "skill": "pl.sentence.questions",
+  "name": "kto, co, gdzie, kiedy",
+  "title": {
+    "ru": "Кто? Что? Где? Когда?",
+    "en": "Who? What? Where? When?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Многое знакомо: kto это «кто», jak это «как», gdzie это «где». Поставь слово в начало, и вопрос готов.",
+      "en": "Put the question word first, and the question is ready. There is no “do” in Polish."
+    },
+    "example": {
+      "text": "[Kto] to jest?",
+      "translation": {
+        "ru": "Кто это?",
+        "en": "Who is this?"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "«Ты» обычно пропускают: глагол и так показывает, кто.",
+        "en": "“You” is usually left out: the verb already tells who."
+      },
+      "example": {
+        "text": "[Gdzie] jesteś?",
+        "translation": {
+          "ru": "Где ты?",
+          "en": "Where are you?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Skąd это «откуда», dokąd это «куда». Do значит «до» и «к», z значит «из».",
+        "en": "Skąd is “where from”, dokąd is “where to”. Do is “to”, z is “from”."
+      },
+      "example": {
+        "text": "[Dokąd] idziesz?",
+        "translation": {
+          "ru": "Куда ты идёшь?",
+          "en": "Where are you going?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если ответ «да» или «нет», в начале ставят czy. Это русское «ли», только впереди.",
+        "en": "For a yes-or-no question put czy at the start. It works like “do” or “is” in “is it…?”."
+      },
+      "example": {
+        "text": "[Czy] to jest kawa?",
+        "translation": {
+          "ru": "Это кофе?",
+          "en": "Is this coffee?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Вопрос и короткий ответ",
+        "en": "A question and a short answer"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "кто",
+            "en": "who"
+          },
+          "base": null,
+          "form": "[Kto] to jest? – To jest Ewa."
+        },
+        {
+          "who": {
+            "ru": "что",
+            "en": "what"
+          },
+          "base": null,
+          "form": "[Co] to jest? – To jest herbata.",
+          "note": {
+            "ru": "Читается «цо».",
+            "en": "Say “tso”."
+          }
+        },
+        {
+          "who": {
+            "ru": "где",
+            "en": "where"
+          },
+          "base": null,
+          "form": "[Gdzie] jesteś? – Tutaj."
+        },
+        {
+          "who": {
+            "ru": "куда",
+            "en": "where to"
+          },
+          "base": null,
+          "form": "[Dokąd] idziesz? – Do domu.",
+          "note": {
+            "ru": "Do domu это «домой».",
+            "en": "Do domu is “home”."
+          }
+        },
+        {
+          "who": {
+            "ru": "откуда",
+            "en": "where from"
+          },
+          "base": null,
+          "form": "[Skąd] jesteś? – Z Polski."
+        },
+        {
+          "who": {
+            "ru": "когда",
+            "en": "when"
+          },
+          "base": null,
+          "form": "[Kiedy] masz czas? – Jutro.",
+          "note": {
+            "ru": "Jutro это «завтра», а не «утро».",
+            "en": "Jutro is “tomorrow”."
+          }
+        },
+        {
+          "who": {
+            "ru": "как",
+            "en": "how"
+          },
+          "base": null,
+          "form": "[Jak] masz na imię? – Anna."
+        },
+        {
+          "who": {
+            "ru": "почему",
+            "en": "why"
+          },
+          "base": null,
+          "form": "[Dlaczego] tu jesteś? – Bo tu pracuję.",
+          "note": {
+            "ru": "Дословно «для чего». Bo это «потому что».",
+            "en": "Word for word “for what”. Bo is “because”."
+          }
+        },
+        {
+          "who": {
+            "ru": "сколько",
+            "en": "how much"
+          },
+          "base": null,
+          "form": "[Ile] to kosztuje? – Pięć złotych."
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Co это «что», kto это «кто». Не путай: co о вещах, kto о людях.",
+        "en": "Co is “what” and kto is “who”: co for things, kto for people."
+      },
+      "example": {
+        "text": "[Co] to jest? [Kto] to jest?",
+        "translation": {
+          "ru": "Что это? Кто это?",
+          "en": "What is this? Who is this?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В разговоре вместо dokąd часто слышно gdzie. Оба вопроса понятны.",
+        "en": "In everyday talk you often hear gdzie instead of dokąd. Both are fine."
+      },
+      "example": {
+        "text": "[Gdzie] idziesz?",
+        "translation": {
+          "ru": "Куда ты идёшь?",
+          "en": "Where are you going?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/polish/questions/wh-questions",
+    "https://elon.io/grammar/polish/questions/basic-questions-toolkit",
+    "https://elon.io/grammar/polish/questions/yes-no-czy",
+    "https://elon.io/grammar/polish/pronouns/interrogative/kto-co"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

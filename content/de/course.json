@@ -45,6 +45,7 @@
           },
           "parts": [
             "de.words.start",
+            "de.words.first",
             "de.words.signs"
           ]
         },
@@ -55,8 +56,8 @@
           },
           "parts": [
             "de.sentence.who",
-            "de.article.definite.a0",
-            "de.words.first"
+            "de.sentence.questions",
+            "de.article.definite.a0"
           ]
         }
       ]
@@ -843,6 +844,27 @@
           "parts": [
             {
               "code": "de.sentence.who",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "de.sentence.questions",
+          "name": "wer, was, wo, wann",
+          "title": {
+            "ru": "Кто? Что? Где? Когда?",
+            "en": "Who? What? Where? When?"
+          },
+          "example": {
+            "text": "[Wo] bist du?",
+            "translation": {
+              "ru": "Где ты?",
+              "en": "Where are you?"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.questions",
               "level": "A0"
             }
           ]

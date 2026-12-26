@@ -57,7 +57,7 @@ invented, and what a user learns for a level is what the exam asks at that level
 
 | Level | In one sentence | In the MVP |
 | --- | --- | --- |
-| A0 | Read, greet, ask "what is this?". Our own first step, close to Pre-A1 of the European scale: the state programme starts at A1 | Nine topics |
+| A0 | Read, greet, ask "what is this?". Our own first step, close to Pre-A1 of the European scale: the state programme starts at A1 | Ten topics |
 | A1 | Say who you are, order, buy, ask the way | Yes |
 | A2 | Talk about yesterday and plans, ask someone to do something, compare | Topics that B1 needs |
 | B1 | Tell a story, give an opinion, write a letter | What the exam asks |
@@ -242,7 +242,7 @@ are not shown.
 | Rule pages | 1 per grammar topic |
 | Word lists | 1 per word topic |
 | Exercises | 10 choices per topic; then 4 whole sentences in a grammar topic, or 2 replies and 2 sentences to hear in a word topic |
-| First steps (A0) | 9: the alphabet, letters with marks, pairs of letters, greetings, reading, first sentences, signs, "I, you, he, she", the three genders |
+| First steps (A0) | 10: the alphabet, letters with marks, pairs of letters, greetings, reading, first sentences, signs, "I, you, he, she", question words, the three genders |
 | Listening texts | 3 |
 | Reading texts | 3 |
 | Writing prompts with samples | 3 |
@@ -375,7 +375,10 @@ instead of a rule, and ten exercises:
 - before A1 the user has seen "I, you, he, she" with the verb "to be", and that things are "he", "she" or "it".
   Official programmes have no A0: they put both at the very start of A1. We give a first look at A0, with a
   table and the few words from the topics before it, and the full rules stay at A1. Without this look the first
-  topic of A1, "about me", is a list of words that nobody has explained.
+  topic of A1, "about me", is a list of words that nobody has explained;
+- right after "I, you, he, she" come the question words, all in one table: who, what, where, where to, where from,
+  when, how, why, how much. Each has a question and a short answer, and the exercises go from the answer back to
+  the question. The topics of A1 practise them again together with requests.
 
 The order depends on the language: how to read comes first, greetings as soon as they can be read. A
 language with another script needs more topics here, for example one for each group of letters.
@@ -415,7 +418,7 @@ and not with a full table of cases:
 the family, order and buy, make plans and get there. Each stage mixes words with the one rule that they need.
 Every word and phrase can be heard, and every word topic ends with short talks.
 
-`content/de` has 67 topic parts: 6 at A0, 27 at A1, 16 at A2 and 18 at B1. Nouns are always shown with their
+`content/de` has 70 topic parts: 8 at A0, 28 at A1, 16 at A2 and 18 at B1. Nouns are always shown with their
 article. The A1 themes and words follow the word list of the Goethe-Institut; the sentences are our own.
 
 | Level | Grammar | Themes |
@@ -453,7 +456,7 @@ noun is compared with Wiktionary. LanguageTool misses some wrong endings, so it 
 4. **Liking works the other way round:** `me gusta`, "it is pleasing to me". Pain works the same: `me duele`.
 5. **A question needs no extra word,** only `¿` and the voice.
 
-`content/es` has 74 topic parts: 5 at A0, 32 at A1, 17 at A2 and 20 at B1. There is a page about the language, four
+`content/es` has 78 topic parts: 8 at A0, 33 at A1, 17 at A2 and 20 at B1. There is a page about the language, four
 keys for Russian and four for English speakers, a page and a test for each of the four levels (17 questions at A0, 37
 at the others, the pass mark is 60%, as in the DELE exam), 17 writing and speaking tasks and eight stories. A1, A2 and
 B1 end with a topic that mixes everything before it. There is no mock exam: only Polish prepares for a state exam.

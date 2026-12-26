@@ -1,0 +1,196 @@
+{
+  "skill": "de.sentence.questions",
+  "name": "wer, was, wo, wann",
+  "title": {
+    "ru": "Кто? Что? Где? Когда?",
+    "en": "Who? What? Where? When?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Почти все немецкие вопросы начинаются на w, как английские на wh: was это what, wann это when.",
+      "en": "Almost every German question word starts with w, as English ones start with wh: was is what, wann is when."
+    },
+    "example": {
+      "text": "[Was] ist das?",
+      "translation": {
+        "ru": "Что это?",
+        "en": "What is this?"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Порядок простой: вопрос, глагол, потом кто.",
+        "en": "The question word comes first, then the verb. There is no “do”: “when come you?”."
+      },
+      "example": {
+        "text": "[Wann] kommst du?",
+        "translation": {
+          "ru": "Когда ты придёшь?",
+          "en": "When are you coming?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Hin это «туда», her это «сюда». Поэтому wohin «куда», а woher «откуда».",
+        "en": "Hin points away, her points here. So wohin is “where to” and woher is “where from”."
+      },
+      "example": {
+        "text": "[Woher] kommst du?",
+        "translation": {
+          "ru": "Откуда ты?",
+          "en": "Where are you from?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если ответ «да» или «нет», вопросительного слова нет, а глагол встаёт первым.",
+        "en": "For a yes-or-no question the verb goes first, as in “are you?”."
+      },
+      "example": {
+        "text": "[Bist] du Anna?",
+        "translation": {
+          "ru": "Ты Анна?",
+          "en": "Are you Anna?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Вопрос и короткий ответ",
+        "en": "A question and a short answer"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "кто",
+            "en": "who"
+          },
+          "base": null,
+          "form": "[Wer] ist das? – Das ist Anna."
+        },
+        {
+          "who": {
+            "ru": "что",
+            "en": "what"
+          },
+          "base": null,
+          "form": "[Was] ist das? – Das ist Tee."
+        },
+        {
+          "who": {
+            "ru": "где",
+            "en": "where"
+          },
+          "base": null,
+          "form": "[Wo] bist du? – Hier."
+        },
+        {
+          "who": {
+            "ru": "куда",
+            "en": "where to"
+          },
+          "base": null,
+          "form": "[Wohin] gehst du? – Nach Hause.",
+          "note": {
+            "ru": "Nach Hause это «домой».",
+            "en": "Nach Hause is “home”."
+          }
+        },
+        {
+          "who": {
+            "ru": "откуда",
+            "en": "where from"
+          },
+          "base": null,
+          "form": "[Woher] kommst du? – Aus Wien."
+        },
+        {
+          "who": {
+            "ru": "когда",
+            "en": "when"
+          },
+          "base": null,
+          "form": "[Wann] kommst du? – Morgen.",
+          "note": {
+            "ru": "Morgen это «завтра».",
+            "en": "Morgen is “tomorrow”."
+          }
+        },
+        {
+          "who": {
+            "ru": "как",
+            "en": "how"
+          },
+          "base": null,
+          "form": "[Wie] heißt du? – Anna."
+        },
+        {
+          "who": {
+            "ru": "почему",
+            "en": "why"
+          },
+          "base": null,
+          "form": "[Warum] bist du hier? – Ich arbeite hier."
+        },
+        {
+          "who": {
+            "ru": "сколько",
+            "en": "how much"
+          },
+          "base": null,
+          "form": "[Wie viel] kostet das? – Zwei Euro.",
+          "note": {
+            "ru": "Дословно «как много».",
+            "en": "Word for word “how much”."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Wer это «кто», wo это «где». Запомни по ответу: wer, er, «кто? он».",
+        "en": "They are false friends: wer looks like “where” but is “who”, and wo looks like “who” but is “where”."
+      },
+      "example": {
+        "text": "[Wer] ist das? [Wo] ist Anna?",
+        "translation": {
+          "ru": "Кто это? Где Анна?",
+          "en": "Who is this? Where is Anna?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Имя спрашивают словом wie, «как», а не was.",
+        "en": "Ask for a name with wie, “how”, not with was: “how are you called?”."
+      },
+      "example": {
+        "text": "[Wie] heißt du?",
+        "translation": {
+          "ru": "Как тебя зовут?",
+          "en": "What is your name?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/questions/w-questions",
+    "https://elon.io/grammar/german/questions/wo-wohin-woher",
+    "https://elon.io/grammar/german/questions/question-word-overview",
+    "https://elon.io/grammar/german/questions/yes-no-questions"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

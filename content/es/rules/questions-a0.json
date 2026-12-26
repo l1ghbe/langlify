@@ -1,0 +1,205 @@
+{
+  "skill": "es.sentence.questions.a0",
+  "name": "quién, qué, dónde, cuándo",
+  "title": {
+    "ru": "Кто? Что? Где? Когда?",
+    "en": "Who? What? Where? When?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Вопрос открывает перевёрнутый знак ¿, а над вопросительным словом всегда стоит чёрточка: qué, dónde.",
+      "en": "A question opens with ¿, and a question word always carries a mark: qué, dónde."
+    },
+    "example": {
+      "text": "¿[Qué] es esto?",
+      "translation": {
+        "ru": "Что это?",
+        "en": "What is this?"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Сначала вопрос, потом глагол. «Ты» обычно пропускают.",
+        "en": "The question word comes first, then the verb. There is no “do”, and “you” is usually left out."
+      },
+      "example": {
+        "text": "¿[Cuándo] vienes?",
+        "translation": {
+          "ru": "Когда ты придёшь?",
+          "en": "When are you coming?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Dónde это «где». Добавь a, «к», и выйдет «куда». Добавь de, «из», и выйдет «откуда».",
+        "en": "Dónde is “where”. Add a, “to”, or de, “from”: adónde is “where to”, de dónde is “where from”."
+      },
+      "example": {
+        "text": "¿[De dónde] eres?",
+        "translation": {
+          "ru": "Откуда ты?",
+          "en": "Where are you from?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если ответ «да» или «нет», вопросительного слова нет. Просто подними голос, как в русском.",
+        "en": "For a yes-or-no question just raise your voice at the end."
+      },
+      "example": {
+        "text": "¿[Eres] Ana?",
+        "translation": {
+          "ru": "Ты Ана?",
+          "en": "Are you Ana?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Вопрос и короткий ответ",
+        "en": "A question and a short answer"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "кто",
+            "en": "who"
+          },
+          "base": null,
+          "form": "¿[Quién] es? – Es Ana."
+        },
+        {
+          "who": {
+            "ru": "что",
+            "en": "what"
+          },
+          "base": null,
+          "form": "¿[Qué] es esto? – Es té.",
+          "note": {
+            "ru": "Читается «ке».",
+            "en": "Say “keh”."
+          }
+        },
+        {
+          "who": {
+            "ru": "где",
+            "en": "where"
+          },
+          "base": null,
+          "form": "¿[Dónde] estás? – Aquí."
+        },
+        {
+          "who": {
+            "ru": "куда",
+            "en": "where to"
+          },
+          "base": null,
+          "form": "¿[Adónde] vas? – A casa.",
+          "note": {
+            "ru": "A casa это «домой».",
+            "en": "A casa is “home”."
+          }
+        },
+        {
+          "who": {
+            "ru": "откуда",
+            "en": "where from"
+          },
+          "base": null,
+          "form": "¿[De dónde] eres? – De Madrid."
+        },
+        {
+          "who": {
+            "ru": "когда",
+            "en": "when"
+          },
+          "base": null,
+          "form": "¿[Cuándo] vienes? – Mañana.",
+          "note": {
+            "ru": "Mañana это «завтра».",
+            "en": "Mañana is “tomorrow”."
+          }
+        },
+        {
+          "who": {
+            "ru": "как",
+            "en": "how"
+          },
+          "base": null,
+          "form": "¿[Cómo] te llamas? – Me llamo Ana."
+        },
+        {
+          "who": {
+            "ru": "почему",
+            "en": "why"
+          },
+          "base": null,
+          "form": "¿[Por qué] estás aquí? – Porque trabajo aquí.",
+          "note": {
+            "ru": "Спрашивают двумя словами, отвечают одним: porque.",
+            "en": "Two words ask, one word answers: porque."
+          }
+        },
+        {
+          "who": {
+            "ru": "сколько",
+            "en": "how much"
+          },
+          "base": null,
+          "form": "¿[Cuánto] cuesta? – Dos euros.",
+          "note": {
+            "ru": "Родня слову «квант».",
+            "en": "A relative of “quantity”."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Cuándo это «когда», cuánto это «сколько». Разница в одной букве.",
+        "en": "Cuándo is “when”, cuánto is “how much”. One letter makes the difference."
+      },
+      "example": {
+        "text": "¿[Cuánto] cuesta?",
+        "translation": {
+          "ru": "Сколько это стоит?",
+          "en": "How much is it?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Имя спрашивают словом cómo, «как», а не qué.",
+        "en": "Ask for a name with cómo, “how”, not with qué: “how do you call yourself?”."
+      },
+      "example": {
+        "text": "¿[Cómo] te llamas?",
+        "translation": {
+          "ru": "Как тебя зовут?",
+          "en": "What is your name?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/questions/complete-guide",
+    "https://elon.io/grammar/spanish-spain/questions/donde",
+    "https://elon.io/grammar/spanish-spain/questions/cuanto",
+    "https://elon.io/grammar/spanish-spain/questions/por-que",
+    "https://elon.io/grammar/spanish-spain/questions/yes-no"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
