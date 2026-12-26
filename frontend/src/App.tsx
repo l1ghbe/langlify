@@ -10,6 +10,7 @@ import {
   type Start,
   type Topic,
 } from "./api/client";
+import { rememberAccount } from "./device";
 import { AccountMenu } from "./components/AccountMenu";
 import { AuthScreen } from "./components/AuthScreen";
 import { ComparisonScreen } from "./components/ComparisonScreen";
@@ -394,6 +395,11 @@ export function App() {
   useEffect(() => {
     document.documentElement.lang = language;
   }, [language]);
+
+  const isSignedIn = Boolean(me.data);
+  useEffect(() => {
+    if (isSignedIn) rememberAccount();
+  }, [isSignedIn]);
 
   /** Nothing of one user may stay on the screen of the next one. */
   const setUser = useCallback(
