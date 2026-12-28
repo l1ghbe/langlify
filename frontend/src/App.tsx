@@ -42,6 +42,8 @@ import { findScreen, nextStory, partPath, placesByCode, type Screen, storiesPath
 import { useIsPhone } from "./phone";
 import { codePath, HOME, Link, navigate, usePath } from "./router";
 import { LettersContext, TargetLanguageContext } from "./targetLanguage";
+import { GlossaryContext } from "./words";
+import { WordHelp } from "./components/WordHelp";
 
 /** Where a topic was opened: the list of its parts, or its section. */
 function backFrom(home: HomeData, topic: Topic) {
@@ -305,6 +307,7 @@ function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
   return (
     <TargetLanguageContext value={home.data?.language}>
       <LettersContext value={home.data?.letters ?? ""}>
+      <GlossaryContext value={home.data?.has_glossary ?? false}>
       <div className="page">
         <header>
           <Link className="brand" href={HOME}>
@@ -323,6 +326,7 @@ function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
         )}
         {hasTabs && <Tabs key={String(isPhone)} tabs={tabs} current={tab} isBar={isPhone} />}
         {home.isLoading && me.level !== null && mayHaveTabs(path) && <TabsSkeleton />}
+        {home.data?.has_glossary && <WordHelp language={home.data.language} />}
         <main ref={main} tabIndex={-1} data-from={direction}>
           {me.target_language === null ? (
             <LanguageChoice current={null} onChosen={onLearn} />
@@ -350,6 +354,7 @@ function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
           )}
         </main>
       </div>
+      </GlossaryContext>
       </LettersContext>
     </TargetLanguageContext>
   );

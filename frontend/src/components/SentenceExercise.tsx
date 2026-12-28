@@ -4,6 +4,7 @@ import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { useSpeech } from "../speech";
 import { useTargetLanguage } from "../targetLanguage";
+import { useWordHelp } from "../words";
 import { Feedback, NextActions } from "./Answered";
 import { Translation } from "./Translation";
 import { TypedInput } from "./TypedInput";
@@ -203,6 +204,7 @@ const TASKS = {
 /** The whole sentence is the answer: put it together, correct it or translate it. */
 export function SentenceExercise({ exercise, isLast, onNext, onOpenRule }: Props) {
   const { t } = useI18n();
+  const help = useWordHelp();
   const language = useTargetLanguage();
   const attempt = useMutation({ mutationFn: (text: string) => api.answer(exercise.id, text) });
   const result = attempt.data;
@@ -220,7 +222,7 @@ export function SentenceExercise({ exercise, isLast, onNext, onOpenRule }: Props
         )}
         {result && (
           <>
-            <p className="sentence-right" lang={language}>
+            <p {...help} className="sentence-right" lang={language}>
               {result.solution}
             </p>
             {/* The user may have written it in another order, and that is right as well. */}

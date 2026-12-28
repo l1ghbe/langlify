@@ -25,6 +25,7 @@ from app.api.schemas import (
     ExamTestOut,
     ExerciseOut,
     FoundKeyOut,
+    GlossaryWordOut,
     HomeOut,
     HookOut,
     KeyGuessIn,
@@ -65,6 +66,7 @@ from app.content import (
     LetterPage,
     SentenceExercise,
     WordPage,
+    glossary_of,
     letters_of,
     read_exercise,
 )
@@ -190,6 +192,24 @@ def read_language_page(
     return LanguagePageOut.of(item, language)
 
 
+@router.get("/languages/{code}/words")
+def read_words(
+    code: str, session: SessionDep, language: BaseLanguageDep
+) -> dict[str, GlossaryWordOut]:
+    """What every form in the phrases means. Empty while a language has no glossary."""
+    try:
+        read_language(session, code)
+    except UnknownLanguageError as error:
+        raise HTTPException(status_code=404, detail="Unknown language") from error
+    glossary = glossary_of(code)
+    if glossary is None:
+        return {}
+    return {
+        form: GlossaryWordOut(meaning=word.in_language(language), base=word.base)
+        for form, word in glossary.words.items()
+    }
+
+
 @router.get("/plan")
 def read_day_plan(
     session: SessionDep,
@@ -241,6 +261,7 @@ def read_home_screen(
     return HomeOut(
         language=user.target_language,
         letters=letters_of(user.target_language),
+        has_glossary=glossary_of(user.target_language) is not None,
         due=home.due,
         due_now=min(home.due, REVIEW_SIZE),
         checkpoint=CheckpointOut(kind=home.checkpoint.kind, level=home.checkpoint.level)

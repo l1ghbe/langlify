@@ -19,7 +19,8 @@ export function RuleDialog({ skillCode, onClose }: { skillCode: string; onClose:
           {t("close")}
         </button>
       </div>
-      <RulePage skillCode={skillCode} />
+      {/* After a mistake somebody looks for one word, so nothing is folded. */}
+      <RulePage skillCode={skillCode} isWhole />
     </dialog>
   );
 }

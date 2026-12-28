@@ -37,6 +37,7 @@ const level = (code: string, parts: string[]) => ({
 const home: HomeData = {
   language: "pl",
   letters: "ąę",
+  has_glossary: false,
   due: 0,
   due_now: 0,
   checkpoint: null,

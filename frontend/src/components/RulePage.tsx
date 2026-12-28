@@ -10,6 +10,7 @@ import { Skeleton } from "./Skeleton";
 import { LetterList } from "./LetterList";
 import { WordList } from "./WordList";
 import { widestWord } from "./Title";
+import { WordTip } from "./WordTip";
 
 function Points({ points }: { points: RulePoint[] }) {
   return (
@@ -53,7 +54,7 @@ interface EndingsProps {
   caption: ReactNode;
   rows: (Omit<EndingRow, "note"> & { note: string | null })[];
   /** Set when the notes are words of the language that is learned. */
-  noteLang?: string;
+  noteLang?: string | undefined;
   /** Rows of any length: a year in words does not fit on one line. */
   isWide?: boolean;
 }
@@ -74,18 +75,23 @@ function Endings({ caption, rows, noteLang, isWide }: EndingsProps) {
         {rows.map((row) => (
           <tr key={row.form}>
             <th scope="row">
-              {keepEndings(row.who)}
-              {row.note && (
-                <span className="row-note" lang={noteLang}>
-                  {keepEndings(row.note)}
+              {/* "ich" is what is learned here, so it comes before "I". */}
+              {noteLang && row.note ? (
+                <span className="row-person">
+                  <span lang={noteLang}>{row.note}</span> <span className="meaning">{row.who}</span>
                 </span>
+              ) : (
+                <>
+                  {keepEndings(row.who)}
+                  {row.note && <span className="row-note">{keepEndings(row.note)}</span>}
+                </>
               )}
             </th>
             <td>
               <span className="forms">
                 {row.base && (
                   <span className="form-base" lang={language}>
-                    {row.base}
+                    <MarkedText text={row.base} />
                   </span>
                 )}{" "}
                 <MarkedText text={row.form} />
@@ -98,12 +104,66 @@ function Endings({ caption, rows, noteLang, isWide }: EndingsProps) {
   );
 }
 
+/** A long list to look something up in. Closed, it still names everything inside. */
+function Fold({ title, lang, isOpen, children }: { title: string; lang?: string | undefined; isOpen: boolean; children: ReactNode }) {
+  return (
+    <details className="fold" open={isOpen}>
+      <summary>
+        <span lang={lang}>{title}</span>
+        <svg className="chevron" viewBox="0 0 12 8" width="14" height="9" aria-hidden="true">
+          <path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" strokeWidth="2" />
+        </svg>
+      </summary>
+      {children}
+    </details>
+  );
+}
+
+/** One idea fits into two tables. The rest is for looking up. */
+const SHOWN_TABLES = 2;
+
+interface TableToShow {
+  key: string;
+  title: string;
+  lang?: string | undefined;
+  caption: ReactNode;
+  table: Omit<EndingsProps, "caption">;
+}
+
 /** When do I need this, and what do I change? The parts are described in SPEC, "Rule pages". */
-function RuleArticle({ rule }: { rule: Rule }) {
+function RuleArticle({ rule, isWhole }: { rule: Rule; isWhole: boolean }) {
   const { t } = useI18n();
   const language = useTargetLanguage();
   const verbs = rule.signals.filter((signal) => signal.kind === "verb");
   const prepositions = rule.signals.filter((signal) => signal.kind === "preposition");
+  const words = (signals: SignalWord[]) => signals.map((signal) => signal.word).join(", ");
+  const tables: TableToShow[] = [
+    { key: "one", title: t("ruleSingular"), caption: t("ruleSingular"), table: { rows: rule.singular } },
+    { key: "many", title: t("rulePlural"), caption: t("rulePlural"), table: { rows: rule.plural } },
+    ...rule.verbs.map((verb) => ({
+      key: verb.verb,
+      title: verb.verb,
+      lang: language,
+      caption: (
+        <>
+          <span lang={language}>{verb.verb}</span> <span className="meaning">{verb.meaning}</span>
+          <span className="caption-note">{keepEndings(verb.note)}</span>
+        </>
+      ),
+      table: { rows: verb.rows, noteLang: language },
+    })),
+    ...rule.tables.map((table) => ({
+      key: table.title,
+      title: table.title,
+      caption: (
+        <>
+          {table.title}
+          {table.note && <span className="caption-note">{keepEndings(table.note)}</span>}
+        </>
+      ),
+      table: { rows: table.rows, isWide: true },
+    })),
+  ].filter(({ table }) => table.rows.length > 0);
   return (
     <article className="rule">
       <header className="rule-idea">
@@ -115,7 +175,10 @@ function RuleArticle({ rule }: { rule: Rule }) {
         </h1>
         <div>
           <p>{keepEndings(rule.idea.text)}</p>
-          <Example example={rule.idea.example} />
+          <div>
+            <Example example={rule.idea.example} />
+            <WordTip />
+          </div>
         </div>
       </header>
       <section>
@@ -125,51 +188,30 @@ function RuleArticle({ rule }: { rule: Rule }) {
       <section>
         <h2>{t("ruleEndings")}</h2>
         <div>
-          {rule.singular.length > 0 && (
-            <Endings caption={t("ruleSingular")} rows={rule.singular} />
-          )}
-          {rule.plural.length > 0 && <Endings caption={t("rulePlural")} rows={rule.plural} />}
-          {rule.verbs.map((table) => (
-            <Endings
-              key={table.verb}
-              caption={
-                <>
-                  <span lang={language}>{table.verb}</span>{" "}
-                  <span className="meaning">{table.meaning}</span>
-                  <span className="caption-note">{keepEndings(table.note)}</span>
-                </>
-              }
-              rows={table.rows}
-              noteLang={language}
-            />
+          {tables.slice(0, SHOWN_TABLES).map(({ key, caption, table }) => (
+            <Endings key={key} caption={caption} {...table} />
           ))}
-          {rule.tables.map((table) => (
-            <Endings
-              key={table.title}
-              caption={
-                <>
-                  {table.title}
-                  {table.note && (
-                    <span className="caption-note">{keepEndings(table.note)}</span>
-                  )}
-                </>
-              }
-              rows={table.rows}
-              isWide
-            />
+          {tables.slice(SHOWN_TABLES).map(({ key, title, lang, caption, table }) => (
+            <Fold key={key} title={title} lang={lang} isOpen={isWhole}>
+              <Endings caption={caption} {...table} />
+            </Fold>
           ))}
         </div>
       </section>
       {verbs.length > 0 && (
         <section>
           <h2>{t("ruleVerbs")}</h2>
-          <Signals signals={verbs} />
+          <Fold title={words(verbs)} lang={language} isOpen={isWhole}>
+            <Signals signals={verbs} />
+          </Fold>
         </section>
       )}
       {prepositions.length > 0 && (
         <section>
           <h2>{t("rulePrepositions")}</h2>
-          <Signals signals={prepositions} />
+          <Fold title={words(prepositions)} lang={language} isOpen={isWhole}>
+            <Signals signals={prepositions} />
+          </Fold>
         </section>
       )}
       <section>
@@ -181,7 +223,7 @@ function RuleArticle({ rule }: { rule: Rule }) {
 }
 
 /** What to read before the exercises: a rule, a word list or letters. */
-export function RulePage({ skillCode }: { skillCode: string }) {
+export function RulePage({ skillCode, isWhole = false }: { skillCode: string; isWhole?: boolean }) {
   const { t, language } = useI18n();
   const query = useQuery({
     queryKey: ["rule", skillCode, language],
@@ -196,5 +238,5 @@ export function RulePage({ skillCode }: { skillCode: string }) {
 
   if (query.data.kind === "words") return <WordList list={query.data} />;
   if (query.data.kind === "letters") return <LetterList page={query.data} />;
-  return <RuleArticle rule={query.data} />;
+  return <RuleArticle rule={query.data} isWhole={isWhole} />;
 }

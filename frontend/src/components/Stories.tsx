@@ -7,12 +7,14 @@ import { useOptionKeys } from "../optionKeys";
 import { codePath, Link } from "../router";
 import { playSound } from "../sound";
 import { useTargetLanguage } from "../targetLanguage";
+import { useWordHelp } from "../words";
 import { BackLink } from "./BackLink";
 import { ListenButton } from "./ListenButton";
 import { Notice } from "./Notice";
 import { HomeSkeleton } from "./Skeleton";
 import { Title } from "./Title";
 import { TypedInput } from "./TypedInput";
+import { WordTip } from "./WordTip";
 
 /** The tab with all stories. */
 export function Stories({ stories }: { stories: StoryCard[] }) {
@@ -50,6 +52,7 @@ export function Stories({ stories }: { stories: StoryCard[] }) {
 function Phrase({ step, isNow }: { step: StoryStep; isNow: boolean }) {
   const { t } = useI18n();
   const language = useTargetLanguage();
+  const help = useWordHelp();
   const isMine = step.kind === "answer";
   const speaker = isMine ? t("storyYou") : step.speaker;
   return (
@@ -59,7 +62,7 @@ function Phrase({ step, isNow }: { step: StoryStep; isNow: boolean }) {
           {speaker}
         </span>
       )}
-      <span className="story-text" lang={language}>
+      <span {...help} className="story-text" lang={language}>
         {step.text}
       </span>
       <span className="story-translation">{step.translation}</span>
@@ -225,6 +228,7 @@ function Reading({ story, home }: { story: Story; home: HomeData }) {
         value={step}
         max={story.total}
       />
+      <WordTip />
       <ol className="story-lines">
         {shown.map((item, number) => (
           <Phrase key={number} step={{ ...item, text: said[number] ?? item.text }} isNow={number === step} />
