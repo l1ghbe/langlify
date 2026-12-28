@@ -52,6 +52,22 @@ export interface Me {
   created_at: string;
 }
 
+export interface Plan {
+  /** Phrases for a day. */
+  goal: number;
+  /** One repetition never has more phrases than this. */
+  portion: number;
+  /** Yesterday, today and five days ahead. */
+  days: {
+    date: string;
+    done: number;
+    done_topics: string[];
+    due: number;
+    mistakes: number;
+    due_topics: string[];
+  }[];
+}
+
 export type MeChanges = Partial<
   Pick<Me, "name" | "base_language" | "level" | "exam" | "exam_date"> & {
     /** null: the same as the language of explanations. */
@@ -419,6 +435,8 @@ export interface HomeData {
   stories: StoryCard[];
   /** total 0: this pair of languages has no keys yet. */
   keys: { found: number; total: number };
+  /** A word that has been met, tied to a word of another language. Another one every day. */
+  hook: { word: string; meaning: string; note: string; code: string } | null;
 }
 
 export interface Skill {
@@ -645,10 +663,7 @@ export const api = {
   ) => request<ExamTest>(`/exams/${code}/tests/${test}/parts/${part}/answers`, "PUT", sent, isLeaving),
   dropTest: (code: string, test: string) => request<ExamTest>(`/exams/${code}/tests/${test}`, "DELETE"),
   home: () => request<HomeData>("/home"),
-  activity: () =>
-    request<{ date: string; answers: number; due: number }[]>(
-      `/activity?offset=${new Date().getTimezoneOffset()}`,
-    ),
+  plan: () => request<Plan>(`/plan?offset=${new Date().getTimezoneOffset()}`),
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
   rule: (code: string) => request<Rule | WordList | LetterPage>(`/skills/${encodeURIComponent(code)}/rule`),

@@ -21,6 +21,7 @@ const home: HomeData = {
   language: "pl",
   letters: "",
   keys: { found: 0, total: 0 },
+  hook: null,
   due: 0, due_now: 0, checkpoint: null,
   next_topic: null,
   levels: [{ code: "A1", title: "Первые фразы", about: "", start: "Знаю слова", stages: [], has_page: false }],
@@ -37,6 +38,7 @@ let sent: { call: string; body: unknown }[];
 beforeEach(() => {
   window.history.replaceState(null, "", "/");
   window.scrollTo = vi.fn();
+  localStorage.setItem("had-account", "yes");
   vi.spyOn(navigator, "language", "get").mockReturnValue("ru-RU");
   sent = [];
   server = {
@@ -48,7 +50,7 @@ beforeEach(() => {
     const call = `${init?.method ?? "GET"} ${String(url).replace("/api", "")}`;
     sent.push({ call, body: init?.body ? JSON.parse(String(init.body)) : undefined });
     // The week is an extra of the home screen. These tests are not about it.
-    if (call.startsWith("GET /activity")) return new Response("[]");
+    if (call.startsWith("GET /plan")) return new Response(JSON.stringify({ goal: 15, portion: 20, days: [] }));
     const answer = server[call] ?? [401, { detail: "signed_out" }];
     const [status, body] = typeof answer === "function" ? answer() : answer;
     return new Response(body === undefined ? null : JSON.stringify(body), { status });
@@ -72,7 +74,7 @@ const calls = () => sent.map((item) => item.call);
 
 test("before signing in every address asks to sign in, and then opens", async () => {
   open("/settings");
-  await screen.findByRole("heading", { name: "Вход" });
+  await screen.findByRole("heading", { name: "С возвращением" });
   expect(calls()).not.toContain("GET /home");
 
   await userEvent.click(screen.getByRole("button", { name: "Войти" }));
@@ -87,6 +89,32 @@ test("before signing in every address asks to sign in, and then opens", async ()
   server["POST /auth/sign-in"] = [200, anna];
   await userEvent.click(screen.getByRole("button", { name: "Войти" }));
   expect(await screen.findByRole("heading", { name: "Настройки" })).toBeTruthy();
+});
+
+test("the neighbours greet a new visitor by the first name", async () => {
+  localStorage.clear();
+  open();
+  await userEvent.type(await screen.findByLabelText("Имя"), "Анна Мария");
+  for (const hello of ["Cześć, Анна!", "Hallo, Анна!", "¡Hola, Анна!"]) expect(screen.getByText(hello)).toBeTruthy();
+
+  await userEvent.click(screen.getByText("Hallo, Анна!"));
+  expect(screen.getByText("Wie geht’s?")).toBeTruthy();
+  expect(screen.getByText("Как дела?")).toBeTruthy();
+  expect(sent.filter((item) => item.body)).toEqual([]);
+});
+
+test("a language that nobody has drawn gets a house too", async () => {
+  localStorage.clear();
+  const band = { color: "#fff", size: 1 };
+  const item = (code: string, name: string, hello: string) => ({
+    code, name, hello, title: { ru: name, en: name }, about: { ru: "", en: "" }, fact: { ru: "", en: "" },
+    flag: { direction: "rows", bands: [band] },
+  });
+  server["GET /languages"] = [200, [item("pl", "polski", "Cześć!"), item("fr", "français", "Bonjour !"), item("ja", "日本語", "こんにちは！"), item("en", "English", "Hello!")]];
+  open();
+  await userEvent.type(await screen.findByLabelText("Имя"), "Анна");
+  for (const hello of ["Cześć, Анна!", /^Bonjour, Анна\s!$/, "こんにちは、Анна！", "Hello, Анна!"]) expect(screen.getByText(hello)).toBeTruthy();
+  expect(screen.getByRole("button", { name: "Дальше по улице" })).toBeTruthy();
 });
 
 test("a new account speaks the chosen language and starts at home", async () => {
@@ -140,7 +168,7 @@ test("the menu leads to the profile and signs out", async () => {
 
   await userEvent.click(menu);
   await userEvent.click(screen.getByRole("button", { name: "Выйти" }));
-  expect(await screen.findByRole("heading", { name: "Вход" })).toBeTruthy();
+  expect(await screen.findByRole("heading", { name: "С возвращением" })).toBeTruthy();
   expect(window.location.pathname).toBe("/");
 });
 
@@ -170,5 +198,5 @@ test("deleting the account needs the password", async () => {
   expect(await screen.findByText("Пароль не подходит.")).toBeTruthy();
   server["POST /auth/delete-account"] = [204];
   await userEvent.click(screen.getByRole("button", { name: "Удалить навсегда" }));
-  await waitFor(() => expect(screen.getByRole("heading", { name: "Вход" })).toBeTruthy());
+  await waitFor(() => expect(screen.getByRole("heading", { name: "С возвращением" })).toBeTruthy());
 });

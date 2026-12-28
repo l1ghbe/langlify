@@ -181,8 +181,8 @@
       },
       "mistakes": {
         "mein": {
-          "ru": "Pass мужского рода, а «ищу что» это Akkusativ.",
-          "en": "Pass is masculine, and it is what I look for: Akkusativ."
+          "ru": "Pass мужского рода, а после «ищу» mein превращается в meinen.",
+          "en": "Pass is masculine, and after “look for” mein becomes meinen."
         },
         "meine": {
           "ru": "Meine для женского рода и для «много».",
@@ -349,34 +349,34 @@
       "human_reviewed": false
     },
     {
-      "id": "de-pos-010",
+      "id": "de-pos-015",
       "kind": "word",
-      "before": "Ich wohne bei ",
-      "after": " Mutter.",
+      "before": "Frau Klein, ist das ",
+      "after": " Auto?",
       "options": [
-        "meine",
-        "meinem",
-        "meiner"
+        "dein",
+        "Ihr",
+        "Ihre"
       ],
       "accepted": [
-        "meiner"
+        "Ihr"
       ],
       "translation": {
-        "ru": "Я живу у своей мамы.",
-        "en": "I live with my mother."
+        "ru": "Госпожа Кляйн, это ваша машина?",
+        "en": "Mrs Klein, is this your car?"
       },
       "reason": {
-        "ru": "Bei einer Mutter, значит bei meiner Mutter.",
-        "en": "Bei einer Mutter, so bei meiner Mutter."
+        "ru": "Вежливое «ваш» это Ihr с большой буквы.",
+        "en": "The polite “your” is Ihr with a capital letter."
       },
       "mistakes": {
-        "meine": {
-          "ru": "После bei нужен Dativ.",
-          "en": "Bei takes Dativ."
+        "dein": {
+          "ru": "Dein говорят другу, а здесь «госпожа Кляйн».",
+          "en": "Dein is for a friend, and this is Mrs Klein."
         },
-        "meinem": {
-          "ru": "Die Mutter женского рода: -er.",
-          "en": "Die Mutter is feminine: -er."
+        "Ihre": {
+          "ru": "Das Auto, -e не нужно.",
+          "en": "Das Auto takes no -e."
         }
       },
       "checks": [

@@ -1,0 +1,277 @@
+{
+  "story": "pl.story.clinic",
+  "level": "A2",
+  "position": 7,
+  "title": {
+    "ru": "Болит спина",
+    "en": "My back hurts"
+  },
+  "about": {
+    "ru": "Запишись к врачу, объясни, что болит, и пойми, как пить таблетки.",
+    "en": "Make an appointment, explain what hurts and understand how to take the pills."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Od trzech dni bolą cię plecy. Dzwonisz do przychodni.",
+      "translation": {
+        "ru": "У тебя уже три дня болит спина. Ты звонишь в поликлинику.",
+        "en": "Your back has been hurting for three days. You call the clinic."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Rejestratorka",
+      "text": "Przychodnia, słucham.",
+      "translation": {
+        "ru": "Поликлиника, слушаю.",
+        "en": "Clinic, hello."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что хочешь записаться к врачу",
+        "en": "Say that you want to make an appointment with a doctor"
+      },
+      "before": "Dzień dobry, chcę się zapisać do ",
+      "after": ".",
+      "options": [
+        "lekarz",
+        "lekarza",
+        "lekarzem"
+      ],
+      "accepted": [
+        "lekarza"
+      ],
+      "translation": {
+        "ru": "Добрый день, я хочу записаться к врачу.",
+        "en": "Hello, I want to make an appointment with a doctor."
+      },
+      "why": {
+        "ru": "К врачу это do и dopełniacz: do lekarza.",
+        "en": "To see a doctor is do with the genitive: do lekarza."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Rejestratorka",
+      "text": "Mam wolny termin dziś o piętnastej.",
+      "translation": {
+        "ru": "Есть свободное время сегодня в пятнадцать.",
+        "en": "I have a free slot today at three."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что тебе это подходит. Слово: pasować",
+        "en": "Say that it suits you. Word: pasować"
+      },
+      "before": "Tak, to mi ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "pasuje"
+      ],
+      "translation": {
+        "ru": "Да, мне это подходит.",
+        "en": "Yes, that suits me."
+      },
+      "why": {
+        "ru": "Pasować: to mi pasuje. Глаголы на -ować с «он, оно» дают -uje.",
+        "en": "Pasować: to mi pasuje. Verbs in -ować end in -uje with “it”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Rejestratorka",
+      "text": "Proszę wziąć dokument. Gabinet numer pięć.",
+      "translation": {
+        "ru": "Возьмите документ. Кабинет номер пять.",
+        "en": "Please bring an ID. Room number five."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "O piętnastej wchodzisz do gabinetu.",
+      "translation": {
+        "ru": "В пятнадцать ты заходишь в кабинет.",
+        "en": "At three you go into the room."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lekarka",
+      "text": "Dzień dobry. Co się dzieje?",
+      "translation": {
+        "ru": "Добрый день. Что случилось?",
+        "en": "Hello. What is the matter?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что у тебя болит спина",
+        "en": "Say that your back hurts"
+      },
+      "before": "",
+      "after": " mnie plecy.",
+      "options": [
+        "Boli",
+        "Bolą",
+        "Boję"
+      ],
+      "accepted": [
+        "Bolą"
+      ],
+      "translation": {
+        "ru": "У меня болит спина.",
+        "en": "My back hurts."
+      },
+      "why": {
+        "ru": "Plecy по-польски множественное число, поэтому bolą. Boli mnie głowa, но bolą mnie plecy.",
+        "en": "Plecy is plural in Polish, so bolą. Boli mnie głowa, but bolą mnie plecy."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lekarka",
+      "text": "Od kiedy?",
+      "translation": {
+        "ru": "С какого времени?",
+        "en": "Since when?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: три дня. Слово: dzień",
+        "en": "Answer: for three days. Word: dzień"
+      },
+      "before": "Od trzech ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "dni"
+      ],
+      "translation": {
+        "ru": "Уже три дня.",
+        "en": "For three days."
+      },
+      "why": {
+        "ru": "Od требует dopełniacz: trzy dni → od trzech dni.",
+        "en": "Od takes the genitive: trzy dni → od trzech dni."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lekarka",
+      "text": "Jakieś leki, uczulenia?",
+      "translation": {
+        "ru": "Какие-нибудь лекарства, аллергии?",
+        "en": "Any medicine, any allergies?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что у тебя аллергия на пенициллин",
+        "en": "Say that you are allergic to penicillin"
+      },
+      "before": "Tak, mam uczulenie ",
+      "after": " penicylinę.",
+      "options": [
+        "na",
+        "do",
+        "z"
+      ],
+      "accepted": [
+        "na"
+      ],
+      "translation": {
+        "ru": "Да, у меня аллергия на пенициллин.",
+        "en": "Yes, I am allergic to penicillin."
+      },
+      "why": {
+        "ru": "Uczulenie na, «аллергия на»: предлог тот же, что в русском, и biernik.",
+        "en": "Uczulenie goes with na and the accusative."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lekarka",
+      "text": "Dobrze. To nic poważnego. Przepiszę tabletki.",
+      "translation": {
+        "ru": "Хорошо. Ничего серьёзного. Я выпишу таблетки.",
+        "en": "All right. It is nothing serious. I will prescribe some pills."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, как часто их принимать",
+        "en": "Ask how often to take them"
+      },
+      "before": "Jak często mam je ",
+      "after": "?",
+      "options": [
+        "brać",
+        "biorę",
+        "bierze"
+      ],
+      "accepted": [
+        "brać"
+      ],
+      "translation": {
+        "ru": "Как часто мне их принимать?",
+        "en": "How often should I take them?"
+      },
+      "why": {
+        "ru": "Mam и глагол в словарной форме это «мне нужно, как велят»: mam brać.",
+        "en": "Mam with a verb in its dictionary form is “I am supposed to”: mam brać."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lekarka",
+      "text": "Dwa razy dziennie, po jedzeniu. I dużo spacerować.",
+      "translation": {
+        "ru": "Два раза в день после еды. И много гулять.",
+        "en": "Twice a day after meals. And walk a lot."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поблагодари и попрощайся: «до свидания»",
+        "en": "Say thank you and goodbye"
+      },
+      "before": "Dziękuję bardzo. Do ",
+      "after": "!",
+      "options": [
+        "widzenie",
+        "widzenia",
+        "widzeniem"
+      ],
+      "accepted": [
+        "widzenia"
+      ],
+      "translation": {
+        "ru": "Большое спасибо. До свидания!",
+        "en": "Thank you very much. Goodbye!"
+      },
+      "why": {
+        "ru": "После do всегда dopełniacz: widzenie → do widzenia.",
+        "en": "After do always the genitive: widzenie → do widzenia."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

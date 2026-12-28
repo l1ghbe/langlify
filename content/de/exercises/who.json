@@ -1,0 +1,490 @@
+{
+  "skill": "de.sentence.who",
+  "sources": [
+    "https://elon.io/grammar/german/verbs/present/sein-haben-werden-present",
+    "https://elon.io/grammar/german/pronouns/personal/overview",
+    "https://elon.io/grammar/german/pronouns/du-vs-sie",
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf"
+  ],
+  "exercises": [
+    {
+      "id": "de-who-001",
+      "kind": "word",
+      "before": "",
+      "after": " bin Anna.",
+      "options": [
+        "Du",
+        "Er",
+        "Ich"
+      ],
+      "accepted": [
+        "Ich"
+      ],
+      "translation": {
+        "ru": "Я Анна.",
+        "en": "I am Anna."
+      },
+      "reason": {
+        "ru": "О себе: ich bin.",
+        "en": "About yourself: ich bin."
+      },
+      "mistakes": {
+        "Du": {
+          "ru": "Du это «ты»: du bist.",
+          "en": "Du is “you”: du bist."
+        },
+        "Er": {
+          "ru": "Er это «он»: er ist.",
+          "en": "Er is “he”: er ist."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-002",
+      "kind": "word",
+      "before": "Ich ",
+      "after": " Olga.",
+      "options": [
+        "bist",
+        "bin",
+        "ist"
+      ],
+      "accepted": [
+        "bin"
+      ],
+      "translation": {
+        "ru": "Я Ольга.",
+        "en": "I am Olga."
+      },
+      "reason": {
+        "ru": "Ich и bin всегда вместе.",
+        "en": "Ich and bin always go together."
+      },
+      "mistakes": {
+        "bist": {
+          "ru": "Bist говорят с du, «ты».",
+          "en": "Bist goes with du, “you”."
+        },
+        "ist": {
+          "ru": "Ist говорят с er и sie, «он» и «она».",
+          "en": "Ist goes with er and sie, “he” and “she”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-003",
+      "kind": "word",
+      "before": "",
+      "after": " bist sehr nett.",
+      "options": [
+        "Du",
+        "Ich",
+        "Sie"
+      ],
+      "accepted": [
+        "Du"
+      ],
+      "translation": {
+        "ru": "Ты очень милый человек.",
+        "en": "You are very nice."
+      },
+      "reason": {
+        "ru": "Bist бывает только с du.",
+        "en": "Bist only goes with du."
+      },
+      "mistakes": {
+        "Ich": {
+          "ru": "Ich это «я»: ich bin.",
+          "en": "Ich is “I”: ich bin."
+        },
+        "Sie": {
+          "ru": "С sie было бы ist или sind.",
+          "en": "With sie it would be ist or sind."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-004",
+      "kind": "word",
+      "before": "Das ist Peter. ",
+      "after": " ist aus Berlin.",
+      "options": [
+        "Sie",
+        "Ich",
+        "Er"
+      ],
+      "accepted": [
+        "Er"
+      ],
+      "translation": {
+        "ru": "Это Петер. Он из Берлина.",
+        "en": "This is Peter. He is from Berlin."
+      },
+      "reason": {
+        "ru": "Петер мужчина, поэтому er.",
+        "en": "Peter is a man, so er."
+      },
+      "mistakes": {
+        "Sie": {
+          "ru": "Sie это «она», а Петер мужчина.",
+          "en": "Sie is “she”, and Peter is a man."
+        },
+        "Ich": {
+          "ru": "Ich это «я»: ich bin.",
+          "en": "Ich is “I”: ich bin."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-005",
+      "kind": "word",
+      "before": "Das ist Anna. ",
+      "after": " ist aus Wien.",
+      "options": [
+        "Er",
+        "Sie",
+        "Du"
+      ],
+      "accepted": [
+        "Sie"
+      ],
+      "translation": {
+        "ru": "Это Анна. Она из Вены.",
+        "en": "This is Anna. She is from Vienna."
+      },
+      "reason": {
+        "ru": "Анна женщина, поэтому sie.",
+        "en": "Anna is a woman, so sie."
+      },
+      "mistakes": {
+        "Er": {
+          "ru": "Er это «он», а Анна женщина.",
+          "en": "Er is “he”, and Anna is a woman."
+        },
+        "Du": {
+          "ru": "Du это «ты»: du bist.",
+          "en": "Du is “you”: du bist."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-006",
+      "kind": "word",
+      "before": "",
+      "after": " sind aus Berlin, Anna und ich.",
+      "options": [
+        "Wir",
+        "Ihr",
+        "Er"
+      ],
+      "accepted": [
+        "Wir"
+      ],
+      "translation": {
+        "ru": "Мы из Берлина, Анна и я.",
+        "en": "We are from Berlin, Anna and I."
+      },
+      "reason": {
+        "ru": "Анна и я это «мы»: wir sind.",
+        "en": "Anna and I are “we”: wir sind."
+      },
+      "mistakes": {
+        "Ihr": {
+          "ru": "Ihr это «вы, друзья»: ihr seid.",
+          "en": "Ihr is “you, friends”: ihr seid."
+        },
+        "Er": {
+          "ru": "Er это «он»: er ist.",
+          "en": "Er is “he”: er ist."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-007",
+      "kind": "word",
+      "before": "Hallo, Peter und Anna! Woher kommt ",
+      "after": "?",
+      "options": [
+        "du",
+        "wir",
+        "ihr"
+      ],
+      "accepted": [
+        "ihr"
+      ],
+      "translation": {
+        "ru": "Привет, Петер и Анна! Откуда вы?",
+        "en": "Hello, Peter and Anna! Where are you from?"
+      },
+      "reason": {
+        "ru": "Двое друзей: ihr kommt.",
+        "en": "Two friends: ihr kommt."
+      },
+      "mistakes": {
+        "du": {
+          "ru": "Du это один человек: kommst du.",
+          "en": "Du is one person: kommst du."
+        },
+        "wir": {
+          "ru": "Wir это «мы»: kommen wir.",
+          "en": "Wir is “we”: kommen wir."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-008",
+      "kind": "word",
+      "before": "Das sind Peter und Anna. ",
+      "after": " sind aus Wien.",
+      "options": [
+        "Er",
+        "Sie",
+        "Ihr"
+      ],
+      "accepted": [
+        "Sie"
+      ],
+      "translation": {
+        "ru": "Это Петер и Анна. Они из Вены.",
+        "en": "These are Peter and Anna. They are from Vienna."
+      },
+      "reason": {
+        "ru": "Sie sind это «они».",
+        "en": "Sie sind is “they are”."
+      },
+      "mistakes": {
+        "Er": {
+          "ru": "Er это один мужчина: er ist.",
+          "en": "Er is one man: er ist."
+        },
+        "Ihr": {
+          "ru": "Ihr это «вы, друзья»: ihr seid.",
+          "en": "Ihr is “you, friends”: ihr seid."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-009",
+      "kind": "word",
+      "before": "Guten Tag, Frau Weber! Woher kommen ",
+      "after": "?",
+      "options": [
+        "Sie",
+        "du",
+        "ihr"
+      ],
+      "accepted": [
+        "Sie"
+      ],
+      "translation": {
+        "ru": "Добрый день, госпожа Вебер! Откуда вы?",
+        "en": "Good afternoon, Mrs Weber! Where are you from?"
+      },
+      "reason": {
+        "ru": "С незнакомыми вежливо: Sie.",
+        "en": "With strangers use the polite Sie."
+      },
+      "mistakes": {
+        "du": {
+          "ru": "Du говорят друзьям и детям: kommst du.",
+          "en": "Du is for friends and children: kommst du."
+        },
+        "ihr": {
+          "ru": "Ihr говорят нескольким друзьям: kommt ihr.",
+          "en": "Ihr is for several friends: kommt ihr."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-010",
+      "kind": "word",
+      "before": "Das Kind ist hier. ",
+      "after": " ist klein.",
+      "options": [
+        "Ich",
+        "Du",
+        "Es"
+      ],
+      "accepted": [
+        "Es"
+      ],
+      "translation": {
+        "ru": "Ребёнок здесь. Он маленький.",
+        "en": "The child is here. It is small."
+      },
+      "reason": {
+        "ru": "Kind, «ребёнок», по-немецки оно: es.",
+        "en": "Kind, “child”, is an “it” in German: es."
+      },
+      "mistakes": {
+        "Ich": {
+          "ru": "Ich это «я»: ich bin.",
+          "en": "Ich is “I”: ich bin."
+        },
+        "Du": {
+          "ru": "Du это «ты»: du bist.",
+          "en": "Du is “you”: du bist."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-011",
+      "kind": "order",
+      "accepted": [
+        "Er kommt aus Berlin.",
+        "Aus Berlin kommt er."
+      ],
+      "extra": [
+        "sie",
+        "komme"
+      ],
+      "translation": {
+        "ru": "Он из Берлина.",
+        "en": "He comes from Berlin."
+      },
+      "reason": {
+        "ru": "Er kommt: «он», поэтому конец -t.",
+        "en": "Er kommt: “he”, so it ends in -t."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-012",
+      "kind": "order",
+      "accepted": [
+        "Wir sind aus Wien.",
+        "Aus Wien sind wir."
+      ],
+      "extra": [
+        "ihr",
+        "seid"
+      ],
+      "translation": {
+        "ru": "Мы из Вены.",
+        "en": "We are from Vienna."
+      },
+      "reason": {
+        "ru": "Wir sind это «мы».",
+        "en": "Wir sind is “we are”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-013",
+      "kind": "correct",
+      "accepted": [
+        "Du bist sehr nett."
+      ],
+      "wrong": "Du ist sehr nett.",
+      "translation": {
+        "ru": "Ты очень милый человек.",
+        "en": "You are very nice."
+      },
+      "reason": {
+        "ru": "С du только bist.",
+        "en": "Du only goes with bist."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-who-014",
+      "kind": "translate",
+      "accepted": [
+        "Sie ist aus Berlin.",
+        "Sie kommt aus Berlin.",
+        "Aus Berlin ist sie.",
+        "Aus Berlin kommt sie."
+      ],
+      "hint": "sie, sein, aus, Berlin",
+      "translation": {
+        "ru": "Она из Берлина.",
+        "en": "She is from Berlin."
+      },
+      "reason": {
+        "ru": "Она: sie ist.",
+        "en": "She is: sie ist."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

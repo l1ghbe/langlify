@@ -2,9 +2,9 @@ import { type CSSProperties, useLayoutEffect, useMemo, useRef, useState } from "
 import type { HomeData, Me, Start } from "../api/client";
 import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
-import { keysPath, languagePath, levelPath, levelTestPath, partPath, type Place, placesByCode, practicePath, testPath } from "../map";
+import { keysPath, languagePath, levelPath, levelTestPath, nextStory, partPath, type Place, placesByCode, practicePath, testPath } from "../map";
 import { flyMarks } from "../motion";
-import { codePath, Link, TODAY } from "../router";
+import { codePath, Link, MINUTE, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { Example } from "./Example";
 import { Flag } from "./Flag";
@@ -129,6 +129,21 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
             </Link>
           )
         )}
+        <div className="today-more">
+          {hasAnswers && (home.due > 0 || next) && (
+            <Link className="quiet" href={MINUTE}>
+              {t("minuteStart")}
+            </Link>
+          )}
+          {home.due > 0 && next && (
+            <Link
+              className="quiet"
+              href={(isStarted ? practicePath : partPath)(next.topic, next.part)}
+            >
+              {t("orNext", { name: next.topic.name })}
+            </Link>
+          )}
+        </div>
       </div>
       <div className="today-side">
         {!home.due && next && <Example example={next.topic.example} />}
@@ -380,6 +395,49 @@ function LanguageLink({ home }: { home: HomeData }) {
   );
 }
 
+/** A story is a reason to come back that is not a duty. */
+function StoryLink({ home, level }: { home: HomeData; level: string }) {
+  const { t } = useI18n();
+  const story = nextStory(home, level);
+  if (!story) return null;
+  return (
+    <Link className="keys-link" href={codePath(story.code)} opens={{ name: story.title }}>
+      <span className="keys-link-name story-link-name">{story.title}</span>
+      <span className="keys-link-about">{story.about}</span>
+      <span className="keys-link-count">
+        <span aria-hidden="true">
+          {story.step}/{story.total}
+        </span>
+        <span className="visually-hidden">
+          {t("storyStep", { count: story.step, total: story.total })}
+        </span>
+      </span>
+    </Link>
+  );
+}
+
+/** One word a day that Russian or English helps to remember. */
+function HookLink({ home, places }: { home: HomeData; places: Map<string, Place> }) {
+  const language = useTargetLanguage();
+  const { hook } = home;
+  const place = hook && places.get(hook.code);
+  if (!hook || !place) return null;
+  return (
+    <Link
+      className="keys-link hook-link"
+      href={partPath(place.topic, place.part)}
+      opens={{ name: place.topic.name, lang: language }}
+    >
+      <span className="keys-link-name" lang={language}>
+        {hook.word}
+      </span>
+      <span className="keys-link-about">
+        <b>{hook.meaning}.</b> {hook.note}
+      </span>
+    </Link>
+  );
+}
+
 /** What to do today, and the whole way from the first letters. */
 export function Home({ home, me, onStart }: HomeProps) {
   const { t, plural } = useI18n();
@@ -424,6 +482,8 @@ export function Home({ home, me, onStart }: HomeProps) {
         <Today home={home} places={places} />
       )}
       <div className="home-links">
+        <StoryLink home={home} level={level} />
+        <HookLink home={home} places={places} />
         <KeysLink home={home} />
         <LanguageLink home={home} />
       </div>

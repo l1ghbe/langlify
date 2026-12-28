@@ -1,0 +1,311 @@
+{
+  "story": "pl.story.interview",
+  "level": "B1",
+  "position": 10,
+  "title": {
+    "ru": "Собеседование",
+    "en": "The interview"
+  },
+  "about": {
+    "ru": "Расскажи о себе и узнай главное: договор, часы и зарплату.",
+    "en": "Talk about yourself and find out what matters: the contract, the hours and the pay."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Szukasz pracy od dwóch miesięcy. Dzisiaj masz rozmowę w firmie, która bardzo ci się podoba.",
+      "translation": {
+        "ru": "Ты ищешь работу два месяца. Сегодня у тебя собеседование в компании, которая тебе очень нравится.",
+        "en": "You have been looking for a job for two months. Today you have an interview at a company you like a lot."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kierowniczka",
+      "text": "Dzień dobry, zapraszam. Proszę opowiedzieć coś o sobie.",
+      "translation": {
+        "ru": "Добрый день, проходите. Расскажите немного о себе.",
+        "en": "Hello, come in. Please tell me something about yourself."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что работаешь в этой сфере три года. Слово: pracować",
+        "en": "Say that you have worked in this field for three years. Word: pracować"
+      },
+      "before": "",
+      "after": " w tej branży od trzech lat.",
+      "options": [],
+      "accepted": [
+        "Pracuję"
+      ],
+      "translation": {
+        "ru": "Я работаю в этой сфере три года.",
+        "en": "I have been working in this field for three years."
+      },
+      "why": {
+        "ru": "Началось раньше и длится до сих пор: настоящее время и od.",
+        "en": "It began in the past and still goes on: the present tense with od."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kierowniczka",
+      "text": "A skąd zainteresowanie naszą firmą?",
+      "translation": {
+        "ru": "А почему вас заинтересовала наша компания?",
+        "en": "And why are you interested in our company?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: ищешь работу, в которой можно развиваться",
+        "en": "Answer: you are looking for a job in which you can grow"
+      },
+      "before": "Szukam pracy, w ",
+      "after": " mogę się rozwijać.",
+      "options": [
+        "która",
+        "której",
+        "którą"
+      ],
+      "accepted": [
+        "której"
+      ],
+      "translation": {
+        "ru": "Я ищу работу, в которой могу развиваться.",
+        "en": "I am looking for a job in which I can grow."
+      },
+      "why": {
+        "ru": "W («в чём») требует miejscownik: która → w której.",
+        "en": "W (“in”) takes the locative: która → w której."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kierowniczka",
+      "text": "Jak wygląda sprawa z językiem polskim?",
+      "translation": {
+        "ru": "Как обстоят дела с польским?",
+        "en": "How is your Polish?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: понимаешь почти всё, хотя иногда делаешь ошибки",
+        "en": "Say: you understand almost everything, although you sometimes make mistakes"
+      },
+      "before": "Rozumiem prawie wszystko, ",
+      "after": " czasem robię błędy.",
+      "options": [
+        "dlatego",
+        "żeby",
+        "chociaż"
+      ],
+      "accepted": [
+        "chociaż"
+      ],
+      "translation": {
+        "ru": "Я понимаю почти всё, хотя иногда делаю ошибки.",
+        "en": "I understand almost everything, although I sometimes make mistakes."
+      },
+      "why": {
+        "ru": "Chociaż это «хотя». Dlatego значит «поэтому», żeby «чтобы».",
+        "en": "Chociaż is “although”. Dlatego is “that is why”, żeby is “in order to”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kierowniczka",
+      "text": "Słyszę, że idzie świetnie. A co było najtrudniejsze w poprzedniej pracy?",
+      "translation": {
+        "ru": "Слышу, что получается отлично. А что было самым трудным на прошлой работе?",
+        "en": "I can hear it is going very well. And what was the hardest thing in your last job?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: разговоры с недовольными клиентами. Слово: klient",
+        "en": "Say: talking to unhappy customers. Word: klient"
+      },
+      "before": "Rozmowy z niezadowolonymi ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "klientami"
+      ],
+      "translation": {
+        "ru": "Разговоры с недовольными клиентами.",
+        "en": "Talking to unhappy customers."
+      },
+      "why": {
+        "ru": "Z кем? Narzędnik, множественное число на -ami: z klientami. Как «с клиентами».",
+        "en": "With whom? The instrumental plural ends in -ami: z klientami."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kierowniczka",
+      "text": "Znamy to. Czy są jakieś pytania do mnie?",
+      "translation": {
+        "ru": "Знакомо. Есть ли вопросы ко мне?",
+        "en": "We know that one. Do you have any questions for me?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, какой это договор: трудовой или нет",
+        "en": "Ask if it is an employment contract"
+      },
+      "before": "Tak. Czy to będzie umowa o ",
+      "after": "?",
+      "options": [
+        "praca",
+        "pracę",
+        "pracy"
+      ],
+      "accepted": [
+        "pracę"
+      ],
+      "translation": {
+        "ru": "Да. Это будет трудовой договор?",
+        "en": "Yes. Will it be an employment contract?"
+      },
+      "why": {
+        "ru": "Umowa o pracę даёт отпуск и больничный. По umowa zlecenie прав обычно меньше, поэтому спрашивай сразу.",
+        "en": "Umowa o pracę gives you holidays and sick pay. An umowa zlecenie usually gives fewer rights, so ask early."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kierowniczka",
+      "text": "Tak, najpierw na okres próbny, na trzy miesiące.",
+      "translation": {
+        "ru": "Да, сначала на испытательный срок, на три месяца.",
+        "en": "Yes, first for a trial period of three months."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, в какие часы работают",
+        "en": "Ask about the working hours"
+      },
+      "before": "W jakich ",
+      "after": " się pracuje?",
+      "options": [
+        "godziny",
+        "godzin",
+        "godzinach"
+      ],
+      "accepted": [
+        "godzinach"
+      ],
+      "translation": {
+        "ru": "В какие часы вы работаете?",
+        "en": "What are the working hours?"
+      },
+      "why": {
+        "ru": "W требует miejscownik: jakie godziny → w jakich godzinach.",
+        "en": "W takes the locative: jakie godziny → w jakich godzinach."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kierowniczka",
+      "text": "Od ósmej do szesnastej, a w piątki można pracować z domu.",
+      "translation": {
+        "ru": "С восьми до шестнадцати, а по пятницам можно работать из дома.",
+        "en": "From eight to four, and on Fridays you can work from home."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, сколько это на руки",
+        "en": "Ask how much it is after tax"
+      },
+      "before": "A ile to będzie na ",
+      "after": "?",
+      "options": [
+        "ręce",
+        "rękę",
+        "ręką"
+      ],
+      "accepted": [
+        "rękę"
+      ],
+      "translation": {
+        "ru": "А сколько это будет на руки?",
+        "en": "And how much is it after tax?"
+      },
+      "why": {
+        "ru": "Na rękę, «на руки»: сумма после налогов, netto. Перед налогами говорят brutto.",
+        "en": "Na rękę, “into the hand”, is the sum after tax, netto. Before tax it is brutto."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kierowniczka",
+      "text": "Około sześciu tysięcy złotych.",
+      "translation": {
+        "ru": "Около шести тысяч злотых.",
+        "en": "About six thousand zlotys."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, когда ждать ответа",
+        "en": "Ask when to expect an answer"
+      },
+      "before": "Kiedy mogę spodziewać się ",
+      "after": "?",
+      "options": [
+        "odpowiedź",
+        "odpowiedzią",
+        "odpowiedzi"
+      ],
+      "accepted": [
+        "odpowiedzi"
+      ],
+      "translation": {
+        "ru": "Когда мне ждать ответа?",
+        "en": "When can I expect an answer?"
+      },
+      "why": {
+        "ru": "Spodziewać się требует dopełniacz, как «ждать ответа»: odpowiedzi.",
+        "en": "Spodziewać się takes the genitive: odpowiedzi."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kierowniczka",
+      "text": "Zadzwonimy do piątku. Dziękuję za rozmowę!",
+      "translation": {
+        "ru": "Мы позвоним до пятницы. Спасибо за беседу!",
+        "en": "We will call by Friday. Thank you for coming!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "W czwartek dzwoni telefon. Zaczynasz w poniedziałek.",
+      "translation": {
+        "ru": "В четверг звонит телефон. Ты начинаешь в понедельник.",
+        "en": "On Thursday the phone rings. You start on Monday."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

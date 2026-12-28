@@ -1,0 +1,527 @@
+{
+  "skill": "de.words.colours",
+  "sources": [
+    "https://en.wiktionary.org/wiki/Farbe",
+    "https://en.wiktionary.org/wiki/rot",
+    "https://en.wiktionary.org/wiki/gelb",
+    "https://en.wiktionary.org/wiki/blau",
+    "https://en.wiktionary.org/wiki/grün",
+    "https://en.wiktionary.org/wiki/schwarz",
+    "https://en.wiktionary.org/wiki/weiß",
+    "https://en.wiktionary.org/wiki/grau",
+    "https://en.wiktionary.org/wiki/braun",
+    "https://en.wiktionary.org/wiki/rosa",
+    "https://en.wiktionary.org/wiki/hell",
+    "https://en.wiktionary.org/wiki/dunkel"
+  ],
+  "exercises": [
+    {
+      "id": "de-clr-001",
+      "kind": "word",
+      "before": "Die Tomate ist ",
+      "after": ".",
+      "options": [
+        "blau",
+        "grau",
+        "rot"
+      ],
+      "accepted": [
+        "rot"
+      ],
+      "translation": {
+        "ru": "Помидор красный.",
+        "en": "The tomato is red."
+      },
+      "reason": {
+        "ru": "Rot это красный, как red.",
+        "en": "Rot is red."
+      },
+      "mistakes": {
+        "blau": {
+          "ru": "Blau это синий.",
+          "en": "Blau is blue."
+        },
+        "grau": {
+          "ru": "Grau это серый.",
+          "en": "Grau is grey."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-002",
+      "kind": "word",
+      "before": "Die Banane ist ",
+      "after": ".",
+      "options": [
+        "braun",
+        "gelb",
+        "weiß"
+      ],
+      "accepted": [
+        "gelb"
+      ],
+      "translation": {
+        "ru": "Банан жёлтый.",
+        "en": "The banana is yellow."
+      },
+      "reason": {
+        "ru": "Gelb это жёлтый, как yellow.",
+        "en": "Gelb is yellow."
+      },
+      "mistakes": {
+        "braun": {
+          "ru": "Braun это коричневый.",
+          "en": "Braun is brown."
+        },
+        "weiß": {
+          "ru": "Weiß это белый.",
+          "en": "Weiß is white."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-003",
+      "kind": "word",
+      "before": "Der Himmel ist heute ",
+      "after": ", die Sonne scheint.",
+      "options": [
+        "blau",
+        "schwarz",
+        "grün"
+      ],
+      "accepted": [
+        "blau"
+      ],
+      "translation": {
+        "ru": "Небо сегодня голубое, светит солнце.",
+        "en": "The sky is blue today, the sun is shining."
+      },
+      "reason": {
+        "ru": "Blau это и синий, и голубой.",
+        "en": "Blau is any blue."
+      },
+      "mistakes": {
+        "schwarz": {
+          "ru": "Schwarz это чёрный.",
+          "en": "Schwarz is black."
+        },
+        "grün": {
+          "ru": "Grün это зелёный.",
+          "en": "Grün is green."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-004",
+      "kind": "word",
+      "before": "Der Salat ist ",
+      "after": ".",
+      "options": [
+        "rosa",
+        "blau",
+        "grün"
+      ],
+      "accepted": [
+        "grün"
+      ],
+      "translation": {
+        "ru": "Салат зелёный.",
+        "en": "The salad is green."
+      },
+      "reason": {
+        "ru": "Grün это зелёный, как green.",
+        "en": "Grün is green."
+      },
+      "mistakes": {
+        "rosa": {
+          "ru": "Rosa это розовый.",
+          "en": "Rosa is pink."
+        },
+        "blau": {
+          "ru": "Blau это синий.",
+          "en": "Blau is blue."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-005",
+      "kind": "word",
+      "before": "Kaffee ohne Milch ist ",
+      "after": ".",
+      "options": [
+        "weiß",
+        "schwarz",
+        "rot"
+      ],
+      "accepted": [
+        "schwarz"
+      ],
+      "translation": {
+        "ru": "Кофе без молока чёрный.",
+        "en": "Coffee without milk is black."
+      },
+      "reason": {
+        "ru": "Schwarz это чёрный.",
+        "en": "Schwarz is black."
+      },
+      "mistakes": {
+        "weiß": {
+          "ru": "Weiß это белый.",
+          "en": "Weiß is white."
+        },
+        "rot": {
+          "ru": "Rot это красный.",
+          "en": "Rot is red."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-006",
+      "kind": "word",
+      "before": "Der Schnee ist ",
+      "after": ".",
+      "options": [
+        "weiß",
+        "gelb",
+        "schwarz"
+      ],
+      "accepted": [
+        "weiß"
+      ],
+      "translation": {
+        "ru": "Снег белый.",
+        "en": "The snow is white."
+      },
+      "reason": {
+        "ru": "Weiß это белый, как white.",
+        "en": "Weiß is white."
+      },
+      "mistakes": {
+        "gelb": {
+          "ru": "Gelb это жёлтый.",
+          "en": "Gelb is yellow."
+        },
+        "schwarz": {
+          "ru": "Schwarz это чёрный.",
+          "en": "Schwarz is black."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-007",
+      "kind": "word",
+      "before": "Schokolade ist ",
+      "after": ".",
+      "options": [
+        "grün",
+        "blau",
+        "braun"
+      ],
+      "accepted": [
+        "braun"
+      ],
+      "translation": {
+        "ru": "Шоколад коричневый.",
+        "en": "Chocolate is brown."
+      },
+      "reason": {
+        "ru": "Braun это коричневый, как brown.",
+        "en": "Braun is brown."
+      },
+      "mistakes": {
+        "grün": {
+          "ru": "Grün это зелёный.",
+          "en": "Grün is green."
+        },
+        "blau": {
+          "ru": "Blau это синий.",
+          "en": "Blau is blue."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-008",
+      "kind": "word",
+      "before": "Schwarz und Weiß ist zusammen ",
+      "after": ".",
+      "options": [
+        "rosa",
+        "grau",
+        "braun"
+      ],
+      "accepted": [
+        "grau"
+      ],
+      "translation": {
+        "ru": "Чёрный и белый вместе дают серый.",
+        "en": "Black and white together make grey."
+      },
+      "reason": {
+        "ru": "Grau это серый.",
+        "en": "Grau is grey."
+      },
+      "mistakes": {
+        "rosa": {
+          "ru": "Rosa это красный с белым.",
+          "en": "Rosa is red and white."
+        },
+        "braun": {
+          "ru": "Braun это коричневый.",
+          "en": "Braun is brown."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-009",
+      "kind": "word",
+      "before": "Es ist Nacht. Es ist ",
+      "after": ".",
+      "options": [
+        "dunkel",
+        "hell",
+        "gelb"
+      ],
+      "accepted": [
+        "dunkel"
+      ],
+      "translation": {
+        "ru": "Ночь. Темно.",
+        "en": "It is night. It is dark."
+      },
+      "reason": {
+        "ru": "Dunkel значит «темно».",
+        "en": "Dunkel is “dark”."
+      },
+      "mistakes": {
+        "hell": {
+          "ru": "Hell значит «светло».",
+          "en": "Hell is “bright”."
+        },
+        "gelb": {
+          "ru": "Gelb это жёлтый.",
+          "en": "Gelb is yellow."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-010",
+      "kind": "word",
+      "before": "Das Zimmer hat große Fenster und ist sehr ",
+      "after": ".",
+      "options": [
+        "dunkel",
+        "rot",
+        "hell"
+      ],
+      "accepted": [
+        "hell"
+      ],
+      "translation": {
+        "ru": "В комнате большие окна, она очень светлая.",
+        "en": "The room has large windows and is very bright."
+      },
+      "reason": {
+        "ru": "Hell значит «светлый».",
+        "en": "Hell is “bright”."
+      },
+      "mistakes": {
+        "dunkel": {
+          "ru": "Dunkel значит «тёмный».",
+          "en": "Dunkel is “dark”."
+        },
+        "rot": {
+          "ru": "С большими окнами комната светлая.",
+          "en": "Large windows make a room bright."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Es ist neu.",
+        "Es ist rot.",
+        "Es ist dort."
+      ],
+      "accepted": [
+        "Es ist rot."
+      ],
+      "say": "Welche Farbe hat das Auto?",
+      "translation": {
+        "ru": "Какого цвета машина?",
+        "en": "What colour is the car?"
+      },
+      "reason": {
+        "ru": "«Красная». По-немецки машина «имеет» цвет: hat.",
+        "en": "“It is red.” In German a car “has” a colour."
+      },
+      "mistakes": {
+        "Es ist neu.": {
+          "ru": "Это «Она новая». Спросили о цвете.",
+          "en": "This says “It is new.” The question is about the colour."
+        },
+        "Es ist dort.": {
+          "ru": "Это «Она там». Спросили о цвете.",
+          "en": "This says “It is over there.” The question is about the colour."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Nein, er ist braun.",
+        "Ja, die Farbe ist schön.",
+        "Nein, es ist dunkel."
+      ],
+      "accepted": [
+        "Nein, er ist braun."
+      ],
+      "say": "Ist der Hund schwarz?",
+      "translation": {
+        "ru": "Собака чёрная?",
+        "en": "Is the dog black?"
+      },
+      "reason": {
+        "ru": "«Нет, коричневая». Der Hund, поэтому er.",
+        "en": "“No, it is brown.” Der Hund, so er."
+      },
+      "mistakes": {
+        "Ja, die Farbe ist schön.": {
+          "ru": "Это «Да, цвет красивый». Спросили, чёрная ли собака.",
+          "en": "This says “Yes, the colour is beautiful.”"
+        },
+        "Nein, es ist dunkel.": {
+          "ru": "Это «Нет, темно». Спросили про собаку.",
+          "en": "This says “No, it is dark.” The question is about the dog."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-013",
+      "kind": "listen",
+      "accepted": [
+        "Der Himmel ist grau."
+      ],
+      "extra": [
+        "grün",
+        "blau"
+      ],
+      "translation": {
+        "ru": "Небо серое.",
+        "en": "The sky is grey."
+      },
+      "reason": {
+        "ru": "grau: серый.",
+        "en": "grau: grey."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-clr-014",
+      "kind": "listen",
+      "accepted": [
+        "Die Blume ist gelb und weiß."
+      ],
+      "extra": [
+        "rot",
+        "schwarz"
+      ],
+      "translation": {
+        "ru": "Цветок жёлто-белый.",
+        "en": "The flower is yellow and white."
+      },
+      "reason": {
+        "ru": "gelb: жёлтый, weiß: белый.",
+        "en": "gelb: yellow, weiß: white."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

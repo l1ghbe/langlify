@@ -7,8 +7,8 @@
     "en": "The last train"
   },
   "about": {
-    "ru": "Поезд ушёл, телефон сел, а до утра шесть часов.",
-    "en": "The train is gone, the phone is dead, and the morning is six hours away."
+    "ru": "Поезд ушёл, телефон сел, а до утра шесть часов. Что делать?",
+    "en": "The train is gone, the phone is dead, and the morning is six hours away. What now?"
   },
   "is_natural": true,
   "steps": [
@@ -31,12 +31,37 @@
       }
     },
     {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, когда следующий поезд в Краков",
+        "en": "Ask when the next train to Kraków is"
+      },
+      "before": "Przepraszam, kiedy jest ",
+      "after": " pociąg do Krakowa?",
+      "options": [
+        "następna",
+        "następny",
+        "następne"
+      ],
+      "accepted": [
+        "następny"
+      ],
+      "translation": {
+        "ru": "Извините, когда следующий поезд в Краков?",
+        "en": "Excuse me, when is the next train to Kraków?"
+      },
+      "why": {
+        "ru": "Pociąg это «он», поэтому następny.",
+        "en": "Pociąg is masculine, so następny."
+      }
+    },
+    {
       "kind": "line",
       "speaker": "Zawiadowca",
-      "text": "Następny pociąg będzie dopiero o piątej rano. Nie mówili o tym przez głośniki?",
+      "text": "Dopiero o piątej rano. Nie mówili o tym przez głośniki?",
       "translation": {
-        "ru": "Следующий поезд будет только в пять утра. Разве об этом не объявляли?",
-        "en": "The next train is only at five in the morning. Did they not announce it?"
+        "ru": "Только в пять утра. Разве об этом не объявляли?",
+        "en": "Not until five in the morning. Didn't they announce it?"
       }
     },
     {
@@ -67,21 +92,89 @@
     {
       "kind": "line",
       "speaker": "Zawiadowca",
-      "text": "Kto przyszedł o dziesiątej, ten siedzi teraz w ciepłym wagonie. Trudno. Proszę wejść, zrobię herbaty.",
+      "text": "Racja, leje jak z cebra.",
       "translation": {
-        "ru": "Кто пришёл в десять, тот сидит сейчас в тёплом вагоне. Что ж. Заходите, сделаю чаю.",
-        "en": "Whoever came at ten is sitting in a warm carriage now. Never mind. Come in, I will make some tea."
+        "ru": "И правда, льёт как из ведра.",
+        "en": "True, it is pouring."
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Поблагодари и скажи, что с удовольствием выпьешь чаю. Слово: chętnie",
-        "en": "Accept with pleasure. The word: chętnie"
+        "ru": "Спроси, действует ли ещё твой билет",
+        "en": "Ask if your ticket is still valid"
+      },
+      "before": "Czy mój bilet jest ",
+      "after": " ważny?",
+      "options": [
+        "jeszcze",
+        "już",
+        "dopiero"
+      ],
+      "accepted": [
+        "jeszcze"
+      ],
+      "translation": {
+        "ru": "Мой билет ещё действует?",
+        "en": "Is my ticket still valid?"
+      },
+      "why": {
+        "ru": "Jeszcze это «ещё», już «уже», dopiero «только, не раньше». Ważny bilet: действительный.",
+        "en": "Jeszcze is “still”, już is “already”, dopiero is “not until”. Ważny here is “valid”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Zawiadowca",
+      "text": "Na poranny pociąg trzeba go wymienić. Kasa będzie otwarta o wpół do piątej.",
+      "translation": {
+        "ru": "Для утреннего поезда его нужно обменять. Касса откроется в половине пятого.",
+        "en": "For the morning train you have to exchange it. The ticket office opens at half past four."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, можно ли подождать здесь до утра. Слово: móc",
+        "en": "Ask if you can wait here until the morning. Word: móc"
+      },
+      "before": "Czy ",
+      "after": " tu poczekać do rana?",
+      "options": [],
+      "accepted": [
+        "mogę"
+      ],
+      "translation": {
+        "ru": "Можно мне подождать здесь до утра?",
+        "en": "Can I wait here until the morning?"
+      },
+      "why": {
+        "ru": "Móc: ja mogę, ty możesz, on może. Почти как «могу, можешь, может».",
+        "en": "Móc: ja mogę, ty możesz, on może."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Zawiadowca",
+      "text": "Poczekalnia jest otwarta całą noc. A u mnie jest cieplej. Proszę wejść, zrobię herbaty.",
+      "translation": {
+        "ru": "Зал ожидания открыт всю ночь. А у меня теплее. Заходите, сделаю чаю.",
+        "en": "The waiting room is open all night. But it is warmer in my office. Come in, I will make some tea."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "С радостью согласись",
+        "en": "Accept gladly"
       },
       "before": "Dziękuję, ",
       "after": " się napiję.",
-      "options": [],
+      "options": [
+        "chętny",
+        "chętnie",
+        "chętna"
+      ],
       "accepted": [
         "chętnie"
       ],
@@ -91,50 +184,50 @@
       },
       "why": {
         "ru": "Chętnie значит «охотно». Это наречие, оно не меняется.",
-        "en": "Chętnie means “gladly”. It is an adverb and never changes."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": null,
-      "text": "W pokoju zawiadowcy wszędzie leżą książki. Na biurku stoi stara maszyna do pisania.",
-      "translation": {
-        "ru": "В комнате начальника станции повсюду лежат книги. На столе стоит старая пишущая машинка.",
-        "en": "There are books everywhere in the room. An old typewriter stands on the desk."
+        "en": "Chętnie is “gladly”. It is an adverb and never changes."
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Спроси, кто всё это читает. Вежливо, к мужчине",
-        "en": "Ask politely if he has read all of them"
+        "ru": "Спроси, где можно зарядить телефон",
+        "en": "Ask where you can charge your phone"
       },
-      "before": "Czy pan to wszystko ",
-      "after": "?",
+      "before": "Gdzie ",
+      "after": " naładować telefon?",
       "options": [
-        "przeczytał",
-        "przeczytała",
-        "przeczytać"
+        "można",
+        "mogą",
+        "możesz"
       ],
       "accepted": [
-        "przeczytał"
+        "można"
       ],
       "translation": {
-        "ru": "Вы всё это прочитали?",
-        "en": "Have you read all of this?"
+        "ru": "Где можно зарядить телефон?",
+        "en": "Where can I charge my phone?"
       },
       "why": {
-        "ru": "К мужчине на «вы»: pan + форма для «он», pan przeczytał.",
-        "en": "To a man: pan + the form for “he”, pan przeczytał."
+        "ru": "Można это «можно» вообще, для любого человека. Форма одна на все случаи.",
+        "en": "Można is “one can”, for anybody. It never changes."
       }
     },
     {
       "kind": "line",
       "speaker": "Zawiadowca",
-      "text": "Większość. W nocy jeździ tylko jeden pociąg, więc mam mnóstwo czasu. Ale najbardziej lubię pisać.",
+      "text": "Gniazdko jest pod oknem.",
       "translation": {
-        "ru": "Большинство. Ночью ходит только один поезд, так что времени у меня полно. Но больше всего я люблю писать.",
-        "en": "Most of them. Only one train runs at night, so I have plenty of time. But what I like most is writing."
+        "ru": "Розетка под окном.",
+        "en": "The socket is under the window."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "W pokoju wszędzie leżą książki. Na biurku stoi stara maszyna do pisania.",
+      "translation": {
+        "ru": "В комнате повсюду лежат книги. На столе стоит старая пишущая машинка.",
+        "en": "There are books everywhere in the room. An old typewriter stands on the desk."
       }
     },
     {
@@ -174,139 +267,87 @@
     {
       "kind": "line",
       "speaker": null,
-      "text": "Podaje ci gruby zeszyt. Pierwsze opowiadanie jest o kobiecie, która dzięki spóźnieniu poznała swojego męża.",
+      "text": "O wpół do piątej idziesz do kasy.",
       "translation": {
-        "ru": "Он протягивает тебе толстую тетрадь. Первый рассказ о женщине, которая благодаря опозданию познакомилась со своим мужем.",
-        "en": "He hands you a thick notebook. The first story is about a woman who met her husband because she was late."
+        "ru": "В половине пятого ты идёшь в кассу.",
+        "en": "At half past four you go to the ticket office."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Kasjerka",
+      "text": "Pociąg do Krakowa jest opóźniony o dwadzieścia minut.",
+      "translation": {
+        "ru": "Поезд в Краков опаздывает на двадцать минут.",
+        "en": "The train to Kraków is twenty minutes late."
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Скажи, что это интереснее, чем любой фильм",
-        "en": "Say that it is more interesting than any film"
+        "ru": "Спроси, с какого перрона он отправляется",
+        "en": "Ask which platform it leaves from"
       },
-      "before": "To jest ",
-      "after": " niż film!",
+      "before": "Z ",
+      "after": " peronu odjeżdża?",
       "options": [
-        "ciekawie",
-        "najciekawsze",
-        "ciekawsze"
+        "który",
+        "którym",
+        "którego"
       ],
       "accepted": [
-        "ciekawsze"
+        "którego"
       ],
       "translation": {
-        "ru": "Это интереснее, чем фильм!",
-        "en": "This is more interesting than a film!"
+        "ru": "С какого перрона он отправляется?",
+        "en": "Which platform does it leave from?"
       },
       "why": {
-        "ru": "To это «оно», поэтому ciekawsze. Перед niż всегда вторая форма сравнения.",
-        "en": "To is neuter, so ciekawsze, and niż needs the comparative."
+        "ru": "Z («с какого») требует dopełniacz: który peron → z którego peronu.",
+        "en": "Z (“from”) takes the genitive: który peron → z którego peronu."
       }
     },
     {
       "kind": "line",
-      "speaker": "Zawiadowca",
-      "text": "Napisałem czterdzieści opowiadań, ale nikomu ich nie pokazuję.",
+      "speaker": "Kasjerka",
+      "text": "Z drugiego.",
       "translation": {
-        "ru": "Я написал сорок рассказов, но никому их не показываю.",
-        "en": "I have written forty stories, but I never show them to anybody."
+        "ru": "Со второго.",
+        "en": "From platform two."
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Посоветуй отправить их в издательство",
-        "en": "Advise him to send them to a publisher"
+        "ru": "Поблагодари начальника станции за чай и помощь",
+        "en": "Thank the station master for the tea and the help"
       },
-      "before": "Powinien pan je ",
-      "after": " do wydawnictwa.",
+      "before": "Dziękuję ",
+      "after": " herbatę i za pomoc!",
       "options": [
-        "wysłać",
-        "wyśle",
-        "wysłał"
+        "dla",
+        "na",
+        "za"
       ],
       "accepted": [
-        "wysłać"
+        "za"
       ],
       "translation": {
-        "ru": "Вам стоит отправить их в издательство.",
-        "en": "You should send them to a publisher."
+        "ru": "Спасибо за чай и за помощь!",
+        "en": "Thank you for the tea and the help!"
       },
       "why": {
-        "ru": "После powinien («должен, стоит») глагол стоит в начальной форме: wysłać.",
-        "en": "After powinien, “should”, the verb stays in its basic form: wysłać."
+        "ru": "Благодарят, как и в русском, «за»: dziękuję za и biernik.",
+        "en": "You thank somebody za something, with the accusative."
       }
     },
     {
       "kind": "line",
       "speaker": "Zawiadowca",
-      "text": "Naprawdę? Nigdy nie miałem odwagi.",
+      "text": "Szczęśliwej podróży! Będzie o czym pisać.",
       "translation": {
-        "ru": "Правда? Мне всегда не хватало смелости.",
-        "en": "Really? I have never had the courage."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": null,
-      "text": "O czwartej budzi cię zapach kawy.",
-      "translation": {
-        "ru": "В четыре тебя будит запах кофе.",
-        "en": "At four the smell of coffee wakes you up."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": "Zawiadowca",
-      "text": "Pociąg za godzinę. Mam jedno pytanie: czy mogę opisać dzisiejszą noc?",
-      "translation": {
-        "ru": "Поезд через час. У меня один вопрос: можно я опишу сегодняшнюю ночь?",
-        "en": "The train comes in an hour. One question: may I describe tonight?"
-      }
-    },
-    {
-      "kind": "answer",
-      "prompt": {
-        "ru": "Согласись при условии: «если вы пришлёте мне книгу»",
-        "en": "Agree on one condition: “if you send me the book”"
-      },
-      "before": "Tak, ",
-      "after": " pan mi przyśle książkę.",
-      "options": [
-        "żeby",
-        "jeśli",
-        "chociaż"
-      ],
-      "accepted": [
-        "jeśli"
-      ],
-      "translation": {
-        "ru": "Да, если вы пришлёте мне книгу.",
-        "en": "Yes, if you send me the book."
-      },
-      "why": {
-        "ru": "Условие вводит jeśli. Żeby это «чтобы», chociaż это «хотя».",
-        "en": "Jeśli introduces a condition. Żeby is “so that”, chociaż is “although”."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": null,
-      "text": "Rok później listonosz przynosi ci paczkę. W środku jest książka pod tytułem „Ostatni pociąg”.",
-      "translation": {
-        "ru": "Через год почтальон приносит тебе посылку. Внутри книга под названием «Последний поезд».",
-        "en": "A year later the postman brings you a parcel. Inside is a book called “The Last Train”."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": null,
-      "text": "Na pierwszej stronie czytasz: „Dla osoby, która się spóźniła”.",
-      "translation": {
-        "ru": "На первой странице ты читаешь: «Человеку, который опоздал».",
-        "en": "On the first page you read: “For the person who was late”."
+        "ru": "Счастливого пути! Будет о чём написать.",
+        "en": "Have a good trip! Now I have something to write about."
       }
     }
   ],

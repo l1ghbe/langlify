@@ -161,10 +161,12 @@ export function burst(from: Element | null, delay = 0) {
   const layer = document.createElement("div");
   layer.className = "burst";
   layer.setAttribute("aria-hidden", "true");
+  // It lies on the page and not on the screen, so it stays with the answer when the page scrolls.
+  layer.style.height = `${document.documentElement.scrollHeight}px`;
   const moves = Array.from({ length: 16 }, (_, index) => {
     const block = document.createElement("i");
     const size = 8 + Math.random() * 16;
-    block.style.cssText = `left:${x + Math.random() * width}px;top:${y + height / 2}px;width:${size}px;height:${size}px`;
+    block.style.cssText = `left:${x + window.scrollX + Math.random() * width}px;top:${y + window.scrollY + height / 2}px;width:${size}px;height:${size}px`;
     layer.append(block);
     const side = (index / 15 - 0.5) * 2;
     const far = side * (90 + Math.random() * 130);

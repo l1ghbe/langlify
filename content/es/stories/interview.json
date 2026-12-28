@@ -1,0 +1,298 @@
+{
+  "story": "es.story.interview",
+  "level": "B1",
+  "position": 7,
+  "title": {
+    "ru": "Собеседование",
+    "en": "The interview"
+  },
+  "about": {
+    "ru": "Расскажи о себе, ответь на неудобный вопрос и узнай условия.",
+    "en": "Talk about yourself, answer a tricky question and find out the terms."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Llevas dos semanas preparando esta entrevista. Son las diez menos cinco.",
+      "translation": {
+        "ru": "Ты готовишься к этому собеседованию две недели. Без пяти десять.",
+        "en": "You have been preparing for this interview for two weeks. It is five to ten."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи на ресепшене, что у тебя собеседование в десять. Слово: tener",
+        "en": "Say at the front desk that you have an interview at ten. Word: tener"
+      },
+      "before": "Buenos días. ",
+      "after": " una entrevista a las diez.",
+      "options": [],
+      "accepted": [
+        "Tengo"
+      ],
+      "translation": {
+        "ru": "Доброе утро. У меня собеседование в десять.",
+        "en": "Good morning. I have an interview at ten."
+      },
+      "why": {
+        "ru": "Встречи, планы и записи по-испански «имеют»: tengo una entrevista, tengo una cita.",
+        "en": "Meetings and appointments take tener: tengo una entrevista, tengo una cita."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Directora",
+      "text": "Pase, siéntese, por favor. Hábleme de usted.",
+      "translation": {
+        "ru": "Проходите, садитесь, пожалуйста. Расскажите о себе.",
+        "en": "Come in, please sit down. Tell me about yourself."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что уже три года работаешь в этой сфере",
+        "en": "Say that you have been working in this field for three years"
+      },
+      "before": "",
+      "after": " tres años trabajando en este sector.",
+      "options": [
+        "Hago",
+        "Llevo",
+        "Soy"
+      ],
+      "accepted": [
+        "Llevo"
+      ],
+      "translation": {
+        "ru": "Я уже три года работаю в этой сфере.",
+        "en": "I have been working in this field for three years."
+      },
+      "why": {
+        "ru": "Llevo tres años trabajando: дословно «несу три года, работая». Так говорят о том, что ещё длится.",
+        "en": "Llevo tres años trabajando: literally “I carry three years working”. It is for what is still going on."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Directora",
+      "text": "¿Por qué quiere cambiar de trabajo?",
+      "translation": {
+        "ru": "Почему вы хотите сменить работу?",
+        "en": "Why do you want to change jobs?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: тебе хотелось бы научиться новому. Слово: gustar",
+        "en": "Answer: you would like to learn new things. Word: gustar"
+      },
+      "before": "Porque me ",
+      "after": " aprender cosas nuevas.",
+      "options": [],
+      "accepted": [
+        "gustaría"
+      ],
+      "translation": {
+        "ru": "Потому что мне хотелось бы научиться новому.",
+        "en": "Because I would like to learn new things."
+      },
+      "why": {
+        "ru": "Me gusta «мне нравится», me gustaría «мне бы хотелось».",
+        "en": "Me gusta is “I like”, me gustaría is “I would like”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Directora",
+      "text": "¿Qué haría con un cliente enfadado?",
+      "translation": {
+        "ru": "Что бы вы сделали с рассерженным клиентом?",
+        "en": "What would you do with an angry customer?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь с «бы»: сначала выслушать, потом искать решение",
+        "en": "Say: first listen, then look for a solution"
+      },
+      "before": "Primero lo ",
+      "after": " y después buscaría una solución.",
+      "options": [
+        "escucharé",
+        "escuchaba",
+        "escucharía"
+      ],
+      "accepted": [
+        "escucharía"
+      ],
+      "translation": {
+        "ru": "Сначала выслушать его, а потом искать решение.",
+        "en": "First I would listen, and then I would look for a solution."
+      },
+      "why": {
+        "ru": "Спросили haría, «что бы сделали», значит и отвечаем с «бы»: escucharía.",
+        "en": "She asked haría, “would do”, so the answer is “would” too: escucharía."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Directora",
+      "text": "Muy bien. ¿Habla otros idiomas?",
+      "translation": {
+        "ru": "Очень хорошо. Вы говорите на других языках?",
+        "en": "Very good. Do you speak other languages?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что говоришь по-английски и всё ещё учишь испанский",
+        "en": "Say that you speak English and are still learning Spanish"
+      },
+      "before": "Hablo inglés y ",
+      "after": " aprendiendo español.",
+      "options": [
+        "soy",
+        "sigo",
+        "voy"
+      ],
+      "accepted": [
+        "sigo"
+      ],
+      "translation": {
+        "ru": "Я говорю по-английски и продолжаю учить испанский.",
+        "en": "I speak English, and I am still learning Spanish."
+      },
+      "why": {
+        "ru": "Seguir и форма на -ndo это «продолжать»: sigo aprendiendo.",
+        "en": "Seguir with the -ndo form is “to keep doing”: sigo aprendiendo."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Directora",
+      "text": "Se nota. ¿Tiene alguna pregunta?",
+      "translation": {
+        "ru": "Это заметно. У вас есть вопросы?",
+        "en": "It shows. Do you have any questions?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, какой график работы",
+        "en": "Ask about the working hours"
+      },
+      "before": "Sí. ¿",
+      "after": " es el horario?",
+      "options": [
+        "Cuál",
+        "Qué",
+        "Cómo"
+      ],
+      "accepted": [
+        "Cuál"
+      ],
+      "translation": {
+        "ru": "Да. Какой график работы?",
+        "en": "Yes. What are the working hours?"
+      },
+      "why": {
+        "ru": "Перед es и существительным с артиклем говорят cuál: ¿cuál es el horario?",
+        "en": "Before es and a noun with an article it is cuál: ¿cuál es el horario?"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Directora",
+      "text": "De nueve a seis, con una hora para comer.",
+      "translation": {
+        "ru": "С девяти до шести, с часом на обед.",
+        "en": "From nine to six, with an hour for lunch."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, какой это договор",
+        "en": "Ask what kind of contract it is"
+      },
+      "before": "¿Qué ",
+      "after": " de contrato es?",
+      "options": [
+        "tipo",
+        "modo",
+        "gusto"
+      ],
+      "accepted": [
+        "tipo"
+      ],
+      "translation": {
+        "ru": "Какой это тип договора?",
+        "en": "What type of contract is it?"
+      },
+      "why": {
+        "ru": "Tipo de contrato: indefinido это бессрочный, temporal временный.",
+        "en": "Tipo de contrato: indefinido is permanent, temporal is for a limited time."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Directora",
+      "text": "Indefinido, con dos meses de prueba. ¿Cuándo podría empezar?",
+      "translation": {
+        "ru": "Бессрочный, с двумя месяцами испытательного срока. Когда вы могли бы начать?",
+        "en": "Permanent, with a two-month trial period. When could you start?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Предложи начать в понедельник, вежливо, с «бы». Слово: poder",
+        "en": "Say that you could start on Monday. Word: poder"
+      },
+      "before": "",
+      "after": " empezar el lunes.",
+      "options": [],
+      "accepted": [
+        "Podría"
+      ],
+      "translation": {
+        "ru": "Можно было бы начать в понедельник.",
+        "en": "I could start on Monday."
+      },
+      "why": {
+        "ru": "Podría в вопросе и podría в ответе: у «я» и у «вы» здесь одна форма.",
+        "en": "Podría in the question and podría in the answer: “I” and the polite “you” share the form."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Directora",
+      "text": "Perfecto. Le llamaremos antes del viernes.",
+      "translation": {
+        "ru": "Отлично. Мы позвоним вам до пятницы.",
+        "en": "Perfect. We will call you before Friday."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "El jueves suena el teléfono. Empiezas el lunes.",
+      "translation": {
+        "ru": "В четверг звонит телефон. Ты начинаешь в понедельник.",
+        "en": "On Thursday the phone rings. You start on Monday."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

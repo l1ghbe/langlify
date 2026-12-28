@@ -574,11 +574,22 @@ class StoryStepIn(BaseModel):
     step: int = Field(ge=0)
 
 
-class DayOut(BaseModel):
+class PlanDayOut(BaseModel):
     date: dt.date
-    answers: int
-    # Phrases to repeat on this day. What is late belongs to today.
+    done: int
+    done_topics: list[str]
+    # Phrases that come back on this day. What is late belongs to today.
     due: int
+    # How many of them had a mistake the last time. The rest were right.
+    mistakes: int
+    due_topics: list[str]
+
+
+class PlanOut(BaseModel):
+    goal: int
+    # One repetition never has more phrases than this.
+    portion: int
+    days: list[PlanDayOut]
 
 
 class FoundKeyOut(BaseModel):
@@ -642,6 +653,16 @@ class CheckpointOut(BaseModel):
     level: str
 
 
+class HookOut(BaseModel):
+    """A word that is easy to remember, because Russian or English has a relative of it."""
+
+    word: str
+    meaning: str
+    note: str
+    # The part of a topic that has this word.
+    code: str
+
+
 class HomeOut(BaseModel):
     language: str
     letters: str
@@ -656,6 +677,7 @@ class HomeOut(BaseModel):
     sections: list[SectionOut]
     stories: list[StoryCardOut]
     keys: KeysProgressOut
+    hook: HookOut | None
 
 
 class SkillOut(BaseModel):

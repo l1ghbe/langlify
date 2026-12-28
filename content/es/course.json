@@ -20,8 +20,8 @@
         "en": "First steps"
       },
       "about": {
-        "ru": "Узнаешь буквы и звуки, прочитаешь слово вслух и поздороваешься.",
-        "en": "Learn the letters and sounds, read a word aloud and say hello."
+        "ru": "Узнаешь звуки, поздороваешься, скажешь «я, ты, он» и поймёшь, где он, а где она.",
+        "en": "Learn the sounds, say hello, say “I, you, he” and tell “he” words from “she” words."
       },
       "start": {
         "ru": "Начинаю с нуля",
@@ -40,11 +40,24 @@
         },
         {
           "title": {
-            "ru": "Первые слова",
-            "en": "First words"
+            "ru": "Первые слова и вывески",
+            "en": "First words and signs"
           },
           "parts": [
-            "es.words.start"
+            "es.words.start",
+            "es.words.first",
+            "es.words.signs"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Я, ты и предметы вокруг",
+            "en": "You, me and the things around"
+          },
+          "parts": [
+            "es.sentence.who",
+            "es.sentence.questions.a0",
+            "es.article.gender.a0"
           ]
         }
       ]
@@ -89,6 +102,7 @@
             "es.words.looks",
             "es.article.adjectives",
             "es.words.home",
+            "es.words.colours",
             "es.verb.hay"
           ]
         },
@@ -389,8 +403,20 @@
           },
           "parts": [
             {
+              "code": "es.article.gender.a0",
+              "level": "A0",
+              "title": {
+                "ru": "Первое знакомство",
+                "en": "First look"
+              }
+            },
+            {
               "code": "es.article.gender",
-              "level": "A1"
+              "level": "A1",
+              "title": {
+                "ru": "Un, una и обманщики",
+                "en": "Un, una and the tricky ones"
+              }
             }
           ]
         },
@@ -967,6 +993,27 @@
       },
       "topics": [
         {
+          "code": "es.sentence.who",
+          "name": "yo, tú, él, ella",
+          "title": {
+            "ru": "Я, ты, он, она",
+            "en": "I, you, he, she"
+          },
+          "example": {
+            "text": "Yo [soy] Ana.",
+            "translation": {
+              "ru": "Я Ана.",
+              "en": "I am Ana."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sentence.who",
+              "level": "A0"
+            }
+          ]
+        },
+        {
           "code": "es.sentence.questions",
           "name": "¿Qué? ¿Dónde? No.",
           "title": {
@@ -982,8 +1029,20 @@
           },
           "parts": [
             {
+              "code": "es.sentence.questions.a0",
+              "level": "A0",
+              "title": {
+                "ru": "Кто, что, где, когда",
+                "en": "Who, what, where, when"
+              }
+            },
+            {
               "code": "es.sentence.questions",
-              "level": "A1"
+              "level": "A1",
+              "title": {
+                "ru": "Вопрос и «нет»",
+                "en": "Ask and say no"
+              }
             }
           ]
         },
@@ -1189,6 +1248,48 @@
           ]
         },
         {
+          "code": "es.words.first",
+          "name": "primeras frases",
+          "title": {
+            "ru": "Первые фразы",
+            "en": "First sentences"
+          },
+          "example": {
+            "text": "¿[Qué] es esto?",
+            "translation": {
+              "ru": "Что это?",
+              "en": "What is this?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.first",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "es.words.signs",
+          "name": "carteles",
+          "title": {
+            "ru": "Вывески и таблички",
+            "en": "Signs"
+          },
+          "example": {
+            "text": "¿Dónde está la [salida]?",
+            "translation": {
+              "ru": "Где выход?",
+              "en": "Where is the exit?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.signs",
+              "level": "A0"
+            }
+          ]
+        },
+        {
           "code": "es.words.about",
           "name": "sobre mí",
           "title": {
@@ -1289,6 +1390,27 @@
           "parts": [
             {
               "code": "es.words.home",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.colours",
+          "name": "los colores",
+          "title": {
+            "ru": "Цвета",
+            "en": "Colours"
+          },
+          "example": {
+            "text": "El tomate es [rojo].",
+            "translation": {
+              "ru": "Помидор красный.",
+              "en": "The tomato is red."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.colours",
               "level": "A1"
             }
           ]

@@ -1,15 +1,20 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { useEffect, useRef, useState } from "react";
+import { type CSSProperties, useEffect, useRef, useState } from "react";
 import { api, type FoundKey, type KeyPair, type LanguageKey } from "../api/client";
 import { useI18n } from "../i18n";
 import { burst } from "../motion";
 import { HOME, Link } from "../router";
+import { playSound } from "../sound";
 import { useTargetLanguage } from "../targetLanguage";
 import { BackLink } from "./BackLink";
 import { MarkedText } from "./MarkedText";
 import { Notice } from "./Notice";
 import { HomeSkeleton } from "./Skeleton";
 import { Title } from "./Title";
+
+/** For styles.css: the longest line, without the brackets around the marks. */
+const fit = (...lines: string[]) =>
+  ({ "--letters": Math.max(...lines.map((line) => line.replace(/[[\]]/g, "").length)) }) as CSSProperties;
 
 function Pair({ pair, known }: { pair: KeyPair; known: string }) {
   return (
@@ -40,31 +45,39 @@ function KeyGame({ item, known, next, onFound, onNext }: KeyGameProps) {
   const guess = useMutation({
     mutationFn: (answer: string) => api.guessKey(item.code, answer),
     onSuccess: (result) => {
-      if (result.is_right)
-        burst(answers.current?.querySelector('[aria-pressed="true"]') ?? null);
+      playSound(result.is_right ? "right" : "wrong");
       onFound(item.code, result.found);
     },
   });
   const { found } = item;
+  const lines = item.pairs.flatMap(({ word, meaning }) => [word, `= ${meaning}`]);
   const isAnswered = guess.isSuccess;
+  const isRight = guess.data?.is_right;
   useEffect(() => {
     if (!isAnswered) return;
     reason.current?.focus({ preventScroll: true });
     reason.current?.scrollIntoView?.({ block: "nearest" });
-  }, [isAnswered]);
+    if (!isRight) return;
+    // Only now everything stands where it stays: the rule has appeared, and the page has moved to it.
+    const pressed = answers.current?.querySelector('[aria-pressed="true"]');
+    const isSeen = pressed && pressed.getBoundingClientRect().top >= 0;
+    burst(isSeen ? pressed : (reason.current?.querySelector(".key-verdict") ?? null));
+  }, [isAnswered, isRight]);
 
   return (
     <div className="key-game">
-      <ol className="key-pairs">
-        {item.pairs.map((pair) => (
-          <li key={pair.word}>
-            <Pair pair={pair} known={known} />
-          </li>
-        ))}
-      </ol>
+      <div className="key-side">
+        <ol className="key-pairs" style={fit(...lines)}>
+          {item.pairs.map((pair) => (
+            <li key={pair.word}>
+              <Pair pair={pair} known={known} />
+            </li>
+          ))}
+        </ol>
+      </div>
       <div className="key-guess">
         <p>{t("keyQuestion")}</p>
-        <p className="key-word">
+        <p className="key-word" style={fit(item.word)}>
           <MarkedText text={item.word} />
         </p>
         <div ref={answers} className="key-options">

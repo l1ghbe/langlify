@@ -44,9 +44,9 @@ MEN = {
         "Weterynarz", "Wujek", "Zawiadowca",
     },
     "de": {
-        "Alter Mann", "Busfahrer", "Caruso", "Dieter", "Gast", "Herr Krüger", "Herr Lang", "Herr Otto",
-        "Herr Yilmaz", "Jonas", "Kellner", "Kollege", "Lehrer", "Mann", "Moderator", "Murat", "Paul",
-        "Peter", "Pizzabote", "Techniker", "Verkäufer", "B", "D",
+        "Alter Mann", "Arzthelfer", "Busfahrer", "Caruso", "Dieter", "Gast", "Herr Brandt", "Herr Krüger",
+        "Herr Lang", "Herr Otto", "Herr Yilmaz", "Jonas", "Kellner", "Kollege", "Lehrer",
+        "Mann", "Moderator", "Murat", "Paul", "Peter", "Pizzabote", "Techniker", "Verkäufer", "B", "D",
     },
     "es": {
         "Camarero", "Cliente", "Dueño", "Ernesto", "Hugo", "Loro", "Marcos", "Óscar", "Pablo", "Pastelero",

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { setSpeaking } from "./sound";
 
 /** Only voices of the device: a voice from the network would send the text away. */
 const localVoices = (language: string) =>
@@ -32,6 +33,7 @@ export function useSpeech(language: string, lines: SpokenLine[]) {
   const reading = useRef<{ audio?: HTMLAudioElement } | null>(null);
 
   const silence = () => {
+    if (reading.current) setSpeaking(false);
     reading.current?.audio?.pause();
     if (reading.current && "speechSynthesis" in window) speechSynthesis.cancel();
     reading.current = null;
@@ -85,6 +87,7 @@ export function useSpeech(language: string, lines: SpokenLine[]) {
       audio.play().catch(useDevice);
     };
     setIsPlaying(true);
+    setSpeaking(true);
     say(0);
   };
 

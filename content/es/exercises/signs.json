@@ -1,0 +1,527 @@
+{
+  "skill": "es.words.signs",
+  "sources": [
+    "https://en.wiktionary.org/wiki/entrada",
+    "https://en.wiktionary.org/wiki/salida",
+    "https://en.wiktionary.org/wiki/abierto",
+    "https://en.wiktionary.org/wiki/cerrado",
+    "https://en.wiktionary.org/wiki/empujar",
+    "https://en.wiktionary.org/wiki/tirar",
+    "https://en.wiktionary.org/wiki/aseo",
+    "https://en.wiktionary.org/wiki/caja",
+    "https://en.wiktionary.org/wiki/farmacia",
+    "https://en.wiktionary.org/wiki/parada",
+    "https://en.wiktionary.org/wiki/andén",
+    "https://en.wiktionary.org/wiki/cuidado"
+  ],
+  "exercises": [
+    {
+      "id": "es-sgn-001",
+      "kind": "word",
+      "before": "¿Dónde está la ",
+      "after": "?",
+      "options": [
+        "entrada",
+        "mesa",
+        "salida"
+      ],
+      "accepted": [
+        "salida"
+      ],
+      "translation": {
+        "ru": "Где выход?",
+        "en": "Where is the exit?"
+      },
+      "reason": {
+        "ru": "Salir это «выходить», отсюда salida.",
+        "en": "Salir is to go out, so salida is the exit."
+      },
+      "mistakes": {
+        "entrada": {
+          "ru": "Entrada это вход.",
+          "en": "Entrada is the way in."
+        },
+        "mesa": {
+          "ru": "Mesa это стол.",
+          "en": "Mesa is a table."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-002",
+      "kind": "word",
+      "before": "La ",
+      "after": " está aquí.",
+      "options": [
+        "salida",
+        "entrada",
+        "parada"
+      ],
+      "accepted": [
+        "entrada"
+      ],
+      "translation": {
+        "ru": "Вход здесь.",
+        "en": "The entrance is here."
+      },
+      "reason": {
+        "ru": "Entrada: вспомни enter.",
+        "en": "Entrada: think of enter."
+      },
+      "mistakes": {
+        "salida": {
+          "ru": "Salida это выход.",
+          "en": "Salida is the way out."
+        },
+        "parada": {
+          "ru": "Parada это остановка.",
+          "en": "Parada is a stop."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-003",
+      "kind": "word",
+      "before": "Hoy está ",
+      "after": ".",
+      "options": [
+        "cerrado",
+        "abierto",
+        "allí"
+      ],
+      "accepted": [
+        "cerrado"
+      ],
+      "translation": {
+        "ru": "Сегодня закрыто.",
+        "en": "It is closed today."
+      },
+      "reason": {
+        "ru": "Cerrado на двери: приходи завтра.",
+        "en": "If you see cerrado on a door, come back tomorrow."
+      },
+      "mistakes": {
+        "abierto": {
+          "ru": "Abierto значит «открыто».",
+          "en": "Abierto is “open”."
+        },
+        "allí": {
+          "ru": "Allí значит «там».",
+          "en": "Allí is “over there”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-004",
+      "kind": "word",
+      "before": "El museo está ",
+      "after": ".",
+      "options": [
+        "cerrado",
+        "aquí",
+        "abierto"
+      ],
+      "accepted": [
+        "abierto"
+      ],
+      "translation": {
+        "ru": "Музей открыт.",
+        "en": "The museum is open."
+      },
+      "reason": {
+        "ru": "Abierto значит «открыто».",
+        "en": "Abierto means “open”."
+      },
+      "mistakes": {
+        "cerrado": {
+          "ru": "Cerrado значит «закрыто».",
+          "en": "Cerrado is “closed”."
+        },
+        "aquí": {
+          "ru": "Aquí значит «здесь».",
+          "en": "Aquí is “here”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-005",
+      "kind": "word",
+      "before": "Hay que ",
+      "after": ".",
+      "options": [
+        "tirar",
+        "empujar",
+        "hablar"
+      ],
+      "accepted": [
+        "empujar"
+      ],
+      "translation": {
+        "ru": "Нужно толкать. (О двери.)",
+        "en": "You have to push. (A door.)"
+      },
+      "reason": {
+        "ru": "Empujar: дверь идёт от себя.",
+        "en": "Empujar means “push”."
+      },
+      "mistakes": {
+        "tirar": {
+          "ru": "Tirar значит «тянуть».",
+          "en": "Tirar is “pull”."
+        },
+        "hablar": {
+          "ru": "Hablar значит «говорить».",
+          "en": "Hablar is “speak”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-006",
+      "kind": "word",
+      "before": "Hay que ",
+      "after": ".",
+      "options": [
+        "tirar",
+        "empujar",
+        "hablar"
+      ],
+      "accepted": [
+        "tirar"
+      ],
+      "translation": {
+        "ru": "Нужно тянуть. (О двери.)",
+        "en": "You have to pull. (A door.)"
+      },
+      "reason": {
+        "ru": "Tirar: дверь идёт на себя.",
+        "en": "Tirar means “pull”."
+      },
+      "mistakes": {
+        "empujar": {
+          "ru": "Empujar значит «толкать».",
+          "en": "Empujar is “push”."
+        },
+        "hablar": {
+          "ru": "Hablar значит «говорить».",
+          "en": "Hablar is “speak”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-007",
+      "kind": "word",
+      "before": "¿Dónde está la ",
+      "after": "?",
+      "options": [
+        "farmacia",
+        "salida",
+        "caja"
+      ],
+      "accepted": [
+        "caja"
+      ],
+      "translation": {
+        "ru": "Где касса?",
+        "en": "Where is the checkout?"
+      },
+      "reason": {
+        "ru": "Caja это и касса, и коробка.",
+        "en": "Caja is both a checkout and a box."
+      },
+      "mistakes": {
+        "farmacia": {
+          "ru": "Farmacia это аптека.",
+          "en": "Farmacia is a pharmacy."
+        },
+        "salida": {
+          "ru": "Salida это выход.",
+          "en": "Salida is the exit."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-008",
+      "kind": "word",
+      "before": "El tren está en el ",
+      "after": " dos.",
+      "options": [
+        "aseo",
+        "andén",
+        "museo"
+      ],
+      "accepted": [
+        "andén"
+      ],
+      "translation": {
+        "ru": "Поезд на второй платформе.",
+        "en": "The train is at platform two."
+      },
+      "reason": {
+        "ru": "Поезд приходит на andén.",
+        "en": "Trains come to an andén."
+      },
+      "mistakes": {
+        "aseo": {
+          "ru": "Aseo это туалет.",
+          "en": "Aseo is a toilet."
+        },
+        "museo": {
+          "ru": "Museo это музей.",
+          "en": "Museo is a museum."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-009",
+      "kind": "word",
+      "before": "El autobús está en la ",
+      "after": ".",
+      "options": [
+        "parada",
+        "caja",
+        "farmacia"
+      ],
+      "accepted": [
+        "parada"
+      ],
+      "translation": {
+        "ru": "Автобус на остановке.",
+        "en": "The bus is at the stop."
+      },
+      "reason": {
+        "ru": "Parar это «останавливаться».",
+        "en": "Parar is to stop."
+      },
+      "mistakes": {
+        "caja": {
+          "ru": "Caja это касса.",
+          "en": "Caja is a checkout."
+        },
+        "farmacia": {
+          "ru": "Farmacia это аптека.",
+          "en": "Farmacia is a pharmacy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-010",
+      "kind": "word",
+      "before": "¡",
+      "after": ", perro!",
+      "options": [
+        "Gracias",
+        "Hola",
+        "Cuidado"
+      ],
+      "accepted": [
+        "Cuidado"
+      ],
+      "translation": {
+        "ru": "Осторожно, собака!",
+        "en": "Beware of the dog!"
+      },
+      "reason": {
+        "ru": "Cuidado предупреждает об опасности.",
+        "en": "Cuidado is a warning."
+      },
+      "mistakes": {
+        "Gracias": {
+          "ru": "Gracias значит «спасибо».",
+          "en": "Gracias is “thank you”."
+        },
+        "Hola": {
+          "ru": "Hola значит «привет».",
+          "en": "Hola is “hello”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Sí, está abierto.",
+        "Allí, a la derecha.",
+        "Hay que empujar."
+      ],
+      "accepted": [
+        "Allí, a la derecha."
+      ],
+      "say": "¿Dónde están los aseos?",
+      "translation": {
+        "ru": "Где туалеты?",
+        "en": "Where are the toilets?"
+      },
+      "reason": {
+        "ru": "«Там, справа». Dónde спрашивает о месте.",
+        "en": "“Over there, on the right.” Dónde asks about a place."
+      },
+      "mistakes": {
+        "Sí, está abierto.": {
+          "ru": "Это «Да, открыто». Dónde спрашивает о месте.",
+          "en": "This says “Yes, it is open.” Dónde asks about a place."
+        },
+        "Hay que empujar.": {
+          "ru": "Это «Нужно толкать». Dónde спрашивает о месте.",
+          "en": "This says “You have to push.” Dónde asks about a place."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "No, está cerrada.",
+        "En el andén dos.",
+        "La salida está allí."
+      ],
+      "accepted": [
+        "No, está cerrada."
+      ],
+      "say": "¿Está abierta la farmacia?",
+      "translation": {
+        "ru": "Аптека открыта?",
+        "en": "Is the pharmacy open?"
+      },
+      "reason": {
+        "ru": "«Нет, закрыта». La farmacia женского рода: cerrada.",
+        "en": "“No, it is closed.” La farmacia is a “she” word: cerrada."
+      },
+      "mistakes": {
+        "En el andén dos.": {
+          "ru": "Это «На второй платформе». Здесь ждут «да» или «нет».",
+          "en": "This says “At platform two.” The question wants a yes or a no."
+        },
+        "La salida está allí.": {
+          "ru": "Это «Выход там». Здесь ждут «да» или «нет».",
+          "en": "This says “The exit is over there.” The question wants a yes or a no."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-013",
+      "kind": "listen",
+      "accepted": [
+        "La salida está allí."
+      ],
+      "extra": [
+        "entrada",
+        "aquí"
+      ],
+      "translation": {
+        "ru": "Выход там.",
+        "en": "The exit is over there."
+      },
+      "reason": {
+        "ru": "la salida: выход.",
+        "en": "la salida: exit."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-sgn-014",
+      "kind": "listen",
+      "accepted": [
+        "La caja está cerrada."
+      ],
+      "extra": [
+        "abierta",
+        "farmacia"
+      ],
+      "translation": {
+        "ru": "Касса закрыта.",
+        "en": "The checkout is closed."
+      },
+      "reason": {
+        "ru": "la caja: касса.",
+        "en": "la caja: checkout."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

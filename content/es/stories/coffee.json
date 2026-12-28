@@ -1,0 +1,293 @@
+{
+  "story": "es.story.coffee",
+  "level": "A0",
+  "position": 0,
+  "title": {
+    "ru": "Первый кофе",
+    "en": "The first coffee"
+  },
+  "about": {
+    "ru": "Севилья, девять утра. Поздоровайся, закажи кофе и познакомься.",
+    "en": "Seville, nine in the morning. Say hello, order a coffee and meet somebody."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Un café en Sevilla. Son las nueve.",
+      "translation": {
+        "ru": "Кафе в Севилье. Девять часов.",
+        "en": "A café in Seville. It is nine o'clock."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lola",
+      "text": "¡Hola! ¡Buenos días!",
+      "translation": {
+        "ru": "Привет! Доброе утро!",
+        "en": "Hi! Good morning!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздоровайся: «доброе утро»",
+        "en": "Say: “good morning”"
+      },
+      "before": "Buenos ",
+      "after": ".",
+      "options": [
+        "noches",
+        "gracias",
+        "días"
+      ],
+      "accepted": [
+        "días"
+      ],
+      "translation": {
+        "ru": "Доброе утро.",
+        "en": "Good morning."
+      },
+      "why": {
+        "ru": "Días это «дни». Вечером говорят buenas noches.",
+        "en": "Días is “days”. At night you say buenas noches."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lola",
+      "text": "¿Qué tal?",
+      "translation": {
+        "ru": "Как дела?",
+        "en": "How are you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь, что всё хорошо",
+        "en": "Say you are fine"
+      },
+      "before": "Muy ",
+      "after": ", gracias.",
+      "options": [
+        "bien",
+        "hola",
+        "adiós"
+      ],
+      "accepted": [
+        "bien"
+      ],
+      "translation": {
+        "ru": "Очень хорошо, спасибо.",
+        "en": "Very well, thank you."
+      },
+      "why": {
+        "ru": "Bien это «хорошо».",
+        "en": "Bien is “well”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lola",
+      "text": "¿Qué quieres?",
+      "translation": {
+        "ru": "Что хочешь?",
+        "en": "What would you like?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси кофе вежливо",
+        "en": "Ask for a coffee politely"
+      },
+      "before": "Un café, por ",
+      "after": ".",
+      "options": [
+        "nada",
+        "favor",
+        "días"
+      ],
+      "accepted": [
+        "favor"
+      ],
+      "translation": {
+        "ru": "Кофе, пожалуйста.",
+        "en": "A coffee, please."
+      },
+      "why": {
+        "ru": "Por favor это «пожалуйста» в просьбе.",
+        "en": "Por favor is “please”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lola",
+      "text": "¿Con leche?",
+      "translation": {
+        "ru": "С молоком?",
+        "en": "With milk?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: «да, с молоком»",
+        "en": "Answer: “yes, with milk”"
+      },
+      "before": "",
+      "after": ", con leche.",
+      "options": [
+        "No",
+        "Sí",
+        "Adiós"
+      ],
+      "accepted": [
+        "Sí"
+      ],
+      "translation": {
+        "ru": "Да, с молоком.",
+        "en": "Yes, with milk."
+      },
+      "why": {
+        "ru": "Sí это «да», и у него есть ударение. Con leche это «с молоком».",
+        "en": "Sí is “yes”, with an accent mark. Con is “with”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lola",
+      "text": "Aquí tienes. Yo soy Lola. ¿Y tú?",
+      "translation": {
+        "ru": "Вот, держи. Я Лола. А ты?",
+        "en": "Here you are. I am Lola. And you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Представься: «меня зовут Саша»",
+        "en": "Introduce yourself: “my name is Sasha”"
+      },
+      "before": "Me ",
+      "after": " Sasha.",
+      "options": [
+        "llamas",
+        "hola",
+        "llamo"
+      ],
+      "accepted": [
+        "llamo"
+      ],
+      "translation": {
+        "ru": "Меня зовут Саша.",
+        "en": "My name is Sasha."
+      },
+      "why": {
+        "ru": "Me llamo это «меня зовут», а llamas говорят на «ты».",
+        "en": "Me llamo is “my name is”. Llamas is for “you”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "El café es muy bueno.",
+      "translation": {
+        "ru": "Кофе очень хороший.",
+        "en": "The coffee is very good."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, сколько с тебя",
+        "en": "Ask how much it is"
+      },
+      "before": "¿",
+      "after": " es?",
+      "options": [
+        "Cuánto",
+        "Dónde",
+        "Quién"
+      ],
+      "accepted": [
+        "Cuánto"
+      ],
+      "translation": {
+        "ru": "Сколько с меня?",
+        "en": "How much is it?"
+      },
+      "why": {
+        "ru": "Cuánto это «сколько». С этим вопросом платят и в кафе, и на рынке.",
+        "en": "Cuánto is “how much”. Use it in a café or at the market."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lola",
+      "text": "Dos euros.",
+      "translation": {
+        "ru": "Два евро.",
+        "en": "Two euros."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Дай деньги и поблагодари",
+        "en": "Give the money and say thank you"
+      },
+      "before": "Aquí tienes. ¡",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "Gracias"
+      ],
+      "translation": {
+        "ru": "Вот, держи. Спасибо!",
+        "en": "Here you are. Thank you!"
+      },
+      "why": {
+        "ru": "Gracias это «спасибо». Aquí tienes говорит тот, кто что-то даёт.",
+        "en": "Gracias is “thank you”. The one who gives something says aquí tienes."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Lola",
+      "text": "De nada. ¡Hasta luego!",
+      "translation": {
+        "ru": "Не за что. Пока!",
+        "en": "You are welcome. See you!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попрощайся",
+        "en": "Say goodbye"
+      },
+      "before": "¡",
+      "after": ", Lola!",
+      "options": [],
+      "accepted": [
+        "Adiós",
+        "Hasta luego"
+      ],
+      "translation": {
+        "ru": "Пока, Лола!",
+        "en": "Bye, Lola!"
+      },
+      "why": {
+        "ru": "Adiós это «до свидания». Можно и Hasta luego.",
+        "en": "Adiós is “goodbye”. Hasta luego is fine too."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

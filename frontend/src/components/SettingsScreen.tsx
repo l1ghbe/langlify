@@ -6,6 +6,7 @@ import { useI18n } from "../i18n";
 import { LANGUAGES } from "../languages";
 import { MOTION_SETTINGS, motionSetting, setMotion } from "../motion";
 import { HOME, LEARN, Link } from "../router";
+import { isSoundOn, playSound, setSound } from "../sound";
 import { BackLink } from "./BackLink";
 import { Field } from "./Field";
 import { useLanguages } from "./LanguageChoice";
@@ -163,6 +164,7 @@ export function SettingsScreen({ me, onChange, onDeleted }: Props) {
   const isSame = me.ui_language === me.base_language;
   const set = useMutation({ mutationFn: onChange });
   const [motion, setMotionShown] = useState(motionSetting);
+  const [sound, setSoundShown] = useState(isSoundOn);
   return (
     <div className="account-page">
       <BackLink href={HOME} title={t("myWay")} />
@@ -225,6 +227,30 @@ export function SettingsScreen({ me, onChange, onDeleted }: Props) {
             onChange={(code) => {
               setMotion(code);
               setMotionShown(code);
+            }}
+          />
+        </div>
+      </section>
+
+      <section aria-labelledby="settings-sound">
+        <h2 id="settings-sound">{t("sound")}</h2>
+        <div className="setting">
+          <div>
+            <h3>{t("soundLabel")}</h3>
+            <p>{t("soundAbout")}</p>
+          </div>
+          <Select
+            label={t("soundLabel")}
+            value={sound ? "on" : "off"}
+            options={[
+              { value: "on", name: t("soundOn") },
+              { value: "off", name: t("soundOff") },
+            ]}
+            onChange={(code) => {
+              setSound(code === "on");
+              setSoundShown(code === "on");
+              // Something to judge by at once.
+              playSound("right");
             }}
           />
         </div>

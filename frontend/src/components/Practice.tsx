@@ -22,6 +22,18 @@ export function buildQueue(exercises: Exercise[]): string[] {
   return [...idsIn("due"), ...idsIn("new"), ...idsIn("again")];
 }
 
+/** One minute: enough for a day without time, and enough to remember yesterday. */
+export const MINUTE_SIZE = 5;
+
+/** What is due comes first, then the next new phrases. */
+async function fetchMinute(): Promise<Exercise[]> {
+  const due = await api.due();
+  if (due.length >= MINUTE_SIZE) return due.slice(0, MINUTE_SIZE);
+  const { next_topic: next } = await api.home();
+  const fresh = next ? (await api.skill(next.code)).exercises : [];
+  return [...due, ...fresh.filter(({ state }) => state === "new")].slice(0, MINUTE_SIZE);
+}
+
 /** The last words of a topic are written from memory at once. */
 const TYPED_WORDS = 3;
 
@@ -48,19 +60,25 @@ export function learnedFrom(exercise: Exercise, solution: string): Learned | nul
 interface Props {
   /** null: what is due, from all topics. */
   skillCode: string | null;
+  /** Only a few phrases: what is due, and new ones. */
+  isShort?: boolean;
   back?: { href: string; title: string } | undefined;
   following?: { href: string; title: string; name: string } | undefined;
+  /** A story to read afterwards. */
+  story?: { href: string; title: string } | undefined;
 }
 
-export function Practice({ skillCode, back, following }: Props) {
+export function Practice({ skillCode, isShort = false, back, following, story }: Props) {
   const { t, plural, language } = useI18n();
   const targetLanguage = useTargetLanguage();
   const queryClient = useQueryClient();
   useEffect(warmUpVoices, []);
   const practice = useQuery({
-    queryKey: ["practice", skillCode, language],
+    queryKey: ["practice", skillCode, isShort, language],
     queryFn: async () =>
-      skillCode ? api.skill(skillCode) : { title: null, exercises: await api.due() },
+      skillCode
+        ? api.skill(skillCode)
+        : { title: null, exercises: await (isShort ? fetchMinute() : api.due()) },
     // When the language changes, the old texts stay until the new ones arrive.
     placeholderData: keepPreviousData,
     // The states are out of date after the first answer, so they are not kept for the next visit.
@@ -128,6 +146,7 @@ export function Practice({ skillCode, back, following }: Props) {
       <>
         <Finish
           topic={title}
+          isShort={isShort}
           learned={learned?.item ?? null}
           total={total}
           mistakes={mistakes}
@@ -150,8 +169,27 @@ export function Practice({ skillCode, back, following }: Props) {
               </button>
             </>
           )}
+          {isShort && (
+            <button
+              type="button"
+              className="primary"
+              // The next phrases are here already: they were asked for after the last answer.
+              disabled={practice.isFetching}
+              onClick={() => {
+                setLearned(null);
+                setStarted(null);
+              }}
+            >
+              {t("minuteMore")}
+            </button>
+          )}
+          {story && (
+            <Link className="quiet" href={story.href}>
+              {t("storyOffer", { title: story.title })}
+            </Link>
+          )}
           {/* Whatever comes next, there is always a way out. */}
-          {toHome(following ? "quiet" : "primary")}
+          {toHome(following || isShort ? "quiet" : "primary")}
         </Finish>
         {ruleDialog}
       </>

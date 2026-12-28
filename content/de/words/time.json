@@ -24,7 +24,12 @@
           "ru": "Который час?",
           "en": "What time is it?"
         }
-      }
+      },
+      "note": {
+        "ru": "Из латинского hora, «час», как и английское hour.",
+        "en": "From Latin hora, like English “hour”."
+      },
+      "hook": true
     },
     {
       "word": "heute",
@@ -93,6 +98,114 @@
       }
     },
     {
+      "word": "der Dienstag",
+      "gender": "m",
+      "meaning": {
+        "ru": "вторник",
+        "en": "Tuesday"
+      },
+      "example": {
+        "text": "Am [Dienstag] habe ich Deutsch.",
+        "translation": {
+          "ru": "Во вторник у меня немецкий.",
+          "en": "On Tuesday I have German."
+        }
+      }
+    },
+    {
+      "word": "der Mittwoch",
+      "gender": "m",
+      "meaning": {
+        "ru": "среда",
+        "en": "Wednesday"
+      },
+      "example": {
+        "text": "Am [Mittwoch] arbeite ich nicht.",
+        "translation": {
+          "ru": "В среду я не работаю.",
+          "en": "On Wednesday I do not work."
+        }
+      },
+      "note": {
+        "ru": "Mitte + Woche: «середина недели», как и «среда».",
+        "en": "Mitte + Woche: the middle of the week."
+      }
+    },
+    {
+      "word": "der Donnerstag",
+      "gender": "m",
+      "meaning": {
+        "ru": "четверг",
+        "en": "Thursday"
+      },
+      "example": {
+        "text": "Am [Donnerstag] komme ich spät.",
+        "translation": {
+          "ru": "В четверг я приду поздно.",
+          "en": "On Thursday I will be late."
+        }
+      },
+      "note": {
+        "ru": "Donner это гром: день громовержца.",
+        "en": "Donner is thunder: the day of Thor."
+      },
+      "hook": true
+    },
+    {
+      "word": "der Freitag",
+      "gender": "m",
+      "meaning": {
+        "ru": "пятница",
+        "en": "Friday"
+      },
+      "example": {
+        "text": "Heute ist [Freitag].",
+        "translation": {
+          "ru": "Сегодня пятница.",
+          "en": "Today is Friday."
+        }
+      }
+    },
+    {
+      "word": "der Samstag",
+      "gender": "m",
+      "meaning": {
+        "ru": "суббота",
+        "en": "Saturday"
+      },
+      "example": {
+        "text": "Am [Samstag] ist der Laden offen.",
+        "translation": {
+          "ru": "В субботу магазин открыт.",
+          "en": "The shop is open on Saturday."
+        }
+      },
+      "note": {
+        "ru": "На севере говорят ещё Sonnabend.",
+        "en": "In the north you also hear Sonnabend."
+      }
+    },
+    {
+      "word": "der Sonntag",
+      "gender": "m",
+      "meaning": {
+        "ru": "воскресенье",
+        "en": "Sunday"
+      },
+      "example": {
+        "text": "Am [Sonntag] schlafe ich lange.",
+        "translation": {
+          "ru": "В воскресенье я долго сплю.",
+          "en": "On Sunday I sleep late."
+        }
+      },
+      "note": {
+        "ru": "Sonne это солнце, как в Sunday.",
+        "en": "Sonne is the sun: Sunday."
+      },
+      "hook": true
+    },
+    {
       "word": "das Wochenende",
       "gender": "n",
       "meaning": {
@@ -109,7 +222,8 @@
       "note": {
         "ru": "Woche + Ende, как week + end.",
         "en": "Woche + Ende, like week + end."
-      }
+      },
+      "hook": true
     },
     {
       "word": "halb",

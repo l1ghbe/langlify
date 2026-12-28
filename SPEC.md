@@ -57,7 +57,7 @@ invented, and what a user learns for a level is what the exam asks at that level
 
 | Level | In one sentence | In the MVP |
 | --- | --- | --- |
-| A0 | Read, greet, ask "what is this?". Our own first step, close to Pre-A1 of the European scale: the state programme starts at A1 | Seven topics |
+| A0 | Read, greet, ask "what is this?". Our own first step, close to Pre-A1 of the European scale: the state programme starts at A1 | Ten topics |
 | A1 | Say who you are, order, buy, ask the way | Yes |
 | A2 | Talk about yesterday and plans, ask someone to do something, compare | Topics that B1 needs |
 | B1 | Tell a story, give an opinion, write a letter | What the exam asks |
@@ -242,7 +242,7 @@ are not shown.
 | Rule pages | 1 per grammar topic |
 | Word lists | 1 per word topic |
 | Exercises | 10 choices per topic; then 4 whole sentences in a grammar topic, or 2 replies and 2 sentences to hear in a word topic |
-| First steps (A0) | 7: the alphabet, letters with marks, pairs of letters, greetings, reading, first sentences, signs |
+| First steps (A0) | 10: the alphabet, letters with marks, pairs of letters, greetings, reading, first sentences, signs, "I, you, he, she", question words, the three genders |
 | Listening texts | 3 |
 | Reading texts | 3 |
 | Writing prompts with samples | 3 |
@@ -341,6 +341,18 @@ is an ending to press or a word to type. After it the right phrase stays in the 
 short reason, and the story goes on: a mistake never stops it and is not repeated later. The place is
 saved after every step. The user is never "he" or "she" in the text.
 
+A story is a rehearsal of a real situation, not a joke with grammar in it:
+
+- **One goal.** The user wants something: a coffee, a ticket, a repair, a job. The story ends when it is
+  reached.
+- **Sentences for next week.** Most answers can be said in real life with only a name, a number or a
+  thing changed. A sentence that nobody needs belongs in the exercises, not here.
+- **One small problem that really happens:** cash only, a late train, a word that is not clear. No
+  talking animals, coincidences or people taken for somebody else.
+- **Every line answers the line before.** Staff say what they really say, and somebody pays and says goodbye.
+- **The key sentence belongs to the user,** and the sentence in the title is said in the story.
+- **Help phrases are practised here:** "What does it mean?", "Again, please", "More slowly, please".
+
 ### Whole sentences
 
 Choosing an ending is easier than speaking. So every grammar topic goes from easy to hard: ten
@@ -371,7 +383,14 @@ instead of a rule, and ten exercises:
 - in an exercise the word can be heard before the answer. This is the only case when the solution
   reaches the browser early: hearing it is the task. The question also describes the sound in words,
   because not every device has a voice;
-- a sound is always chosen, never typed.
+- a sound is always chosen, never typed;
+- before A1 the user has seen "I, you, he, she" with the verb "to be", and that things are "he", "she" or "it".
+  Official programmes have no A0: they put both at the very start of A1. We give a first look at A0, with a
+  table and the few words from the topics before it, and the full rules stay at A1. Without this look the first
+  topic of A1, "about me", is a list of words that nobody has explained;
+- right after "I, you, he, she" come the question words, all in one table: who, what, where, where to, where from,
+  when, how, why, how much. Each has a question and a short answer, and the exercises go from the answer back to
+  the question. The topics of A1 practise them again together with requests.
 
 The order depends on the language: how to read comes first, greetings as soon as they can be read. A
 language with another script needs more topics here, for example one for each group of letters.
@@ -384,7 +403,7 @@ page to read, ten exercises, mistakes that come back. Instead of a rule, the pag
 - the word, its translation and one short phrase where it is used;
 - what is needed to use it: the gender for a noun, the three forms for an adjective, and a note if
   something surprises;
-- A0 has three word topics, greetings, first sentences and signs. Notes there also say how to read a word;
+- A0 in Polish has three word topics, greetings, first sentences and signs. Notes there also say how to read a word;
 - no pictures. In the topic of colours, a plain square shows the colour itself. The name is always
   next to it, so colour is never the only sign.
 
@@ -411,12 +430,12 @@ and not with a full table of cases:
 the family, order and buy, make plans and get there. Each stage mixes words with the one rule that they need.
 Every word and phrase can be heard, and every word topic ends with short talks.
 
-`content/de` has 64 topic parts: 3 at A0, 27 at A1, 16 at A2 and 18 at B1. Nouns are always shown with their
+`content/de` has 70 topic parts: 8 at A0, 28 at A1, 16 at A2 and 18 at B1. Nouns are always shown with their
 article. The A1 themes and words follow the word list of the Goethe-Institut; the sentences are our own.
 
 | Level | Grammar | Themes |
 | --- | --- | --- |
-| A1 | articles, present tense, word order, `nicht` and `kein`, Akkusativ, Dativ, `mein`, verbs that split, requests (`Komm!`), the past with `haben` | about me, questions, family, home, food, numbers, shopping, time, town, my day and work, health, months and dates, messages and forms, free time, weather |
+| A1 | articles, present tense, word order, `nicht` and `kein`, Akkusativ, Dativ, `mein`, verbs that split, requests (`Komm!`), the past with `haben` | about me, questions, family, home, colours, food, numbers, shopping, time, town, my day and work, health, months and dates, messages and forms, free time, weather |
 | A2 | the past with `sein`, `war` and `hatte`, `weil`, `dass`, `wenn`, comparison, `sich`, place and direction, endings of adjectives | travel, invitations, clothes, restaurant, forms and offices, school and exams, looks and character, music, films and sport |
 | B1 | relative clauses, `würde`, passive, Genitiv, `zu` and `um ... zu`, `obwohl` and `trotzdem`, the past in stories (`ging`, `kam`), `nachdem`, `bevor` and `als` | feelings, looking for a job, opinions, media, environment, renting and neighbours, education, insurance and money, traditions and society |
 
@@ -449,14 +468,14 @@ noun is compared with Wiktionary. LanguageTool misses some wrong endings, so it 
 4. **Liking works the other way round:** `me gusta`, "it is pleasing to me". Pain works the same: `me duele`.
 5. **A question needs no extra word,** only `¿` and the voice.
 
-`content/es` has 72 topic parts: 3 at A0, 32 at A1, 17 at A2 and 20 at B1. There is a page about the language, four
+`content/es` has 78 topic parts: 8 at A0, 33 at A1, 17 at A2 and 20 at B1. There is a page about the language, four
 keys for Russian and four for English speakers, a page and a test for each of the four levels (17 questions at A0, 37
 at the others, the pass mark is 60%, as in the DELE exam), 17 writing and speaking tasks and eight stories. A1, A2 and
 B1 end with a topic that mixes everything before it. There is no mock exam: only Polish prepares for a state exam.
 
 | Level | Grammar | Themes |
 | --- | --- | --- |
-| A1 | gender, plural, adjectives, `mi` and `su`, `este` and `ese`, present tense, `ser` and `estar`, `hay`, verbs with odd forms and with a new vowel, `gustar`, `me levanto`, `voy a` and `tengo que`, questions, small words | about me, questions, family, looks, home, food, numbers, shopping, time, dates, town, my day and work, health, free time, weather, messages |
+| A1 | gender, plural, adjectives, `mi` and `su`, `este` and `ese`, present tense, `ser` and `estar`, `hay`, verbs with odd forms and with a new vowel, `gustar`, `me levanto`, `voy a` and `tengo que`, questions, small words | about me, questions, family, looks, home, colours, food, numbers, shopping, time, dates, town, my day and work, health, free time, weather, messages |
 | A2 | `he comido`, `comí`, `comía`, `estoy comiendo`, requests (`ven`, `venga`), `lo`, `la`, `le`, comparison, `hay que`, `por` and `para` | clothes, restaurant, travel, post office and bank, invitations, studying, nature, films and sport |
 | B1 | two pasts in one story, `había comido`, future, `me gustaría`, the subjunctive after a wish, a doubt and `cuando`, `no hagas`, `el que` and `lo que`, `si tuviera`, reported speech, `acabo de` and its family | looking for a job, renting, opinions, feelings, news, the environment, the doctor, money and rights |
 
@@ -599,6 +618,7 @@ An attempt and its review card are saved in one transaction.
 | --- | --- |
 | `GET /api/languages` | What can be learned. Open before signing in |
 | `GET /api/home` | What is due today, the roadmap, all sections and topics with their progress |
+| `GET /api/plan` | The goal for a day, and seven days with what was done and what comes back |
 | `GET /api/exams/{code}` | The parts of the exam, its dates and the topics it requires. The progress of topics comes from `GET /api/home` |
 | `GET /api/exams/{code}/parts/{part}` | How to approach a part of the exam, and its texts with questions, without the answers |
 | `POST /api/exams/{code}/parts/{part}/tasks/{task}/check` | Checks all answers to one text and explains them. Nothing is saved |
@@ -655,13 +675,29 @@ Under the header there is one row of tabs, the same on every main screen:
 says hello in its own words. Later the choice is in the account menu ("Learning: Polish") and in the
 settings, at `/learn`. The level, the goal, the roadmap, the mistakes and the stories belong to a language: another
 one starts from its own first question, and everything is in its place after coming back. The list comes
-from the content, so a new language needs no code. The sign-in screen names the languages too.
+from the content, so a new language needs no code. The sign-in screen names the languages too, and its street gets a house for each of them: a drawn one, or a plain one from the name and the greeting (`components/Street.tsx`).
 
 **Today**, at the top of the home screen: how many phrases are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
 roadmap. **The next step is the title** ("Who is it? What is it?"), with one example: the largest words on
-the screen say what to do. After the first answers there is a week: yesterday, today and five days ahead,
-with the number of phrases that come back. It is a reason to return and never a streak.
+the screen say what to do. After the first answers there is a **week**: seven small squares for
+yesterday, today and five days ahead, with the number of phrases that come back. A square is a button. It opens a
+panel, on the right of a wide screen and at the bottom of a phone, which says in words what the number means: how
+many phrases, why (mistakes, or right answers to check again) and from which topics. Today it also shows how many of
+the 15 phrases of the day are done. Only the language being learned counts. It is a reason to return and never a
+streak.
+
+**For a day without time** there is "One minute: 5 phrases" under the main button: what is due, then new
+phrases, with an end of its own that says it is enough for today. When something is due, a second link leads on to
+the next topic, so a repetition never stands in the way. Under Today there are four doors: a **story** (the one left
+in the middle, or the next one of the level), the **hook of the day**, the keys and the facts about the language.
+
+**A hook** is a note that ties a word to a word of Russian or English: `kommen` and come, `azul` and «лазурь». In the
+content it has `"hook": true`. At most a third of the words of a topic have one. The home screen shows one hook a
+day, only from topics that have been started. A hook must be true: the origin is checked in a dictionary, and a
+word that only looks alike is called a false friend.
+
+**The keyboard** is enough for a whole topic or story: 1, 2 and 3 choose an option, Enter goes on.
 
 **The way through a level** has no dead end. When the topics of the user's level are done and nothing is
 due, Today leads to the test of the level (or to the mock exam, if the level has one). After a weak
@@ -713,6 +749,15 @@ language of motion, not a set of fades:
 - The setting is "like the system", on or off. It is kept on the device, not in the account: it is
   about the battery. `/?motion=on` and `/?motion=off` change it too.
 - No library: the browser's own animations and one variable font are enough.
+
+### Sound
+
+- After an answer in practice, in a story and in the language keys there is a short sound. Right: two
+  warm notes that go up. Wrong: one low, soft note. It never replaces the text.
+- Tests and the mock exam are silent, because they show the results only at the end.
+- A phrase that is being read aloud always wins: the sound does not play over it.
+- The switch is in the settings and belongs to the device. The sounds are on until they are turned off.
+- The browser makes the sounds itself: no files, no licences.
 
 ### Controls
 
@@ -819,7 +864,9 @@ Polish, articles in German, verb endings in Spanish), and a dictionary that can 
 ### Accounts
 
 **Nothing can be done before signing in.** Without an account every address opens the sign-in screen,
-and after signing in the user gets to the address they wanted. The question "where do you start?"
+and after signing in the user gets to the address they wanted. The screen is an evening
+street: every language has a house, and the form is a house too. A typed name is greeted in all languages. With more than three the street can be walked along. On a device where
+nobody has signed in yet the form offers to sign up, later it offers to sign in. The question "where do you start?"
 comes right after sign-up.
 
 | Screen | What is on it |
@@ -827,7 +874,7 @@ comes right after sign-up.
 | Sign-up | Name, email, password. The language of explanations can be chosen here, because nothing is known about the user yet |
 | Sign-in | Email and password. A wrong email and a wrong password give the same message |
 | Profile | Name, first letter, level and goal, what has been learned |
-| Settings | Language of explanations, language of buttons, motion (as the system, on, off), password, delete the account |
+| Settings | Language of explanations, language of buttons, motion (as the system, on, off), sound after an answer (on, off), password, delete the account |
 
 **The header.** An icon and the name of the user take the place of the language select. They open a
 menu: "Profile", "Settings", "Sign out". It follows the rules of "Controls". The final layout is

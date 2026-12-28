@@ -8,7 +8,7 @@
   },
   "about": {
     "ru": "Торт есть, гости есть. Нет только именинника.",
-    "en": "There is a cake, there are guests. Only the birthday boy is missing."
+    "en": "There is cake, there are guests. Only the birthday boy is missing."
   },
   "steps": [
     {
@@ -32,10 +32,10 @@
     {
       "kind": "line",
       "speaker": "Nina",
-      "text": "Wo bleibt er? Hast du ihn wirklich eingeladen?",
+      "text": "Wo bleibt er? Hast du ihn angerufen?",
       "translation": {
-        "ru": "Где же он? Он точно приглашён?",
-        "en": "Where is he? Did you really invite him?"
+        "ru": "Где же он? Был ли звонок?",
+        "en": "Where is he? Did you call him?"
       }
     },
     {
@@ -62,62 +62,44 @@
     {
       "kind": "line",
       "speaker": null,
-      "text": "Jemand öffnet die Haustür. Alle sind still.",
+      "text": "Es klingelt. Vor der Tür steht deine Nachbarin mit einem Geschenk.",
       "translation": {
-        "ru": "Кто-то открывает входную дверь. Все молчат.",
-        "en": "Somebody opens the front door. Everybody is quiet."
+        "ru": "Звонок в дверь. На пороге твоя соседка с подарком.",
+        "en": "The doorbell rings. Your neighbour is at the door with a present."
       }
     },
     {
       "kind": "line",
-      "speaker": "Alle",
-      "text": "Überraschung!",
+      "speaker": "Frau Wolf",
+      "text": "Guten Abend! Ist Paul schon da?",
       "translation": {
-        "ru": "Сюрприз!",
-        "en": "Surprise!"
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": null,
-      "text": "Vor der Tür steht ein Mann mit einer großen Pizza. Er ist nicht Paul.",
-      "translation": {
-        "ru": "За дверью стоит мужчина с большой пиццей. Это не Пауль.",
-        "en": "A man with a big pizza is standing at the door. He is not Paul."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": "Pizzabote",
-      "text": "Oh, danke! Woher wissen Sie, dass ich heute Geburtstag habe?",
-      "translation": {
-        "ru": "Ой, спасибо! Откуда вы знаете, что у меня сегодня день рождения?",
-        "en": "Oh, thank you! How do you know that it is my birthday today?"
+        "ru": "Добрый вечер! Пауль уже здесь?",
+        "en": "Good evening! Is Paul here yet?"
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Поздравь его",
-        "en": "Congratulate him"
+        "ru": "Ответь, что ещё нет",
+        "en": "Say that he is not here yet"
       },
-      "before": "Alles ",
-      "after": " zum Geburtstag!",
+      "before": "Nein, ",
+      "after": ".",
       "options": [
-        "Guten",
-        "Gut",
-        "Gute"
+        "nicht mehr",
+        "noch nicht",
+        "schon"
       ],
       "accepted": [
-        "Gute"
+        "noch nicht"
       ],
       "translation": {
-        "ru": "С днём рождения!",
-        "en": "Happy birthday!"
+        "ru": "Нет, ещё нет.",
+        "en": "No, not yet."
       },
       "why": {
-        "ru": "Alles Gute – «всего хорошего». После alles слово получает -e и большую букву.",
-        "en": "Alles Gute is “all the best”. After alles the word gets -e and a capital letter."
+        "ru": "Noch nicht это «ещё нет», nicht mehr «уже нет».",
+        "en": "Noch nicht is “not yet”, nicht mehr is “no longer”."
       }
     },
     {
@@ -157,10 +139,10 @@
     {
       "kind": "line",
       "speaker": "Paul",
-      "text": "Hallo! Ich stehe vor deinem Büro. Wo bist du?",
+      "text": "Hallo! Ich bin noch im Büro. Was gibt es?",
       "translation": {
-        "ru": "Привет! Я стою у твоего офиса. Ты где?",
-        "en": "Hi! I am in front of your office. Where are you?"
+        "ru": "Привет! Я ещё на работе. Что такое?",
+        "en": "Hi! I am still at the office. What is up?"
       }
     },
     {
@@ -191,20 +173,20 @@
     {
       "kind": "line",
       "speaker": "Paul",
-      "text": "Alle? Warum alle?",
+      "text": "Alle? Wieso alle?",
       "translation": {
         "ru": "Все? Почему все?",
-        "en": "All? Why all?"
+        "en": "Everybody? Why everybody?"
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Скажи, чтобы он пришёл, потому что пицца остывает",
-        "en": "Tell him to come because the pizza is getting cold"
+        "ru": "Поторопи его: пицца остывает",
+        "en": "Hurry him up: the pizza is getting cold"
       },
-      "before": "Komm schnell, weil die Pizza kalt ",
-      "after": "!",
+      "before": "Komm schnell, die Pizza ",
+      "after": " kalt!",
       "options": [
         "werden",
         "wirst",
@@ -214,30 +196,89 @@
         "wird"
       ],
       "translation": {
-        "ru": "Приходи скорее, потому что пицца остывает!",
-        "en": "Come quickly, because the pizza is getting cold!"
+        "ru": "Приходи скорее, пицца остывает!",
+        "en": "Come quickly, the pizza is getting cold!"
       },
       "why": {
-        "ru": "werden – становиться: es wird kalt. После weil глагол в конце.",
-        "en": "werden is to become: es wird kalt. After weil the verb is last."
+        "ru": "Werden это «становиться»: es wird kalt.",
+        "en": "Werden is “to become”: es wird kalt."
       }
     },
     {
       "kind": "line",
       "speaker": null,
-      "text": "Zwanzig Minuten später kommt Paul. Es gibt keine Pizza mehr, aber zwei Geburtstagskinder.",
+      "text": "Zwanzig Minuten später geht die Tür auf.",
       "translation": {
-        "ru": "Через двадцать минут приходит Пауль. Пиццы больше нет, зато именинников двое.",
-        "en": "Twenty minutes later Paul arrives. There is no pizza left, but there are two birthday boys."
+        "ru": "Через двадцать минут дверь открывается.",
+        "en": "Twenty minutes later the door opens."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Alle",
+      "text": "Überraschung!",
+      "translation": {
+        "ru": "Сюрприз!",
+        "en": "Surprise!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздравь Пауля с днём рождения",
+        "en": "Wish Paul a happy birthday"
+      },
+      "before": "Alles Gute ",
+      "after": " Geburtstag!",
+      "options": [
+        "am",
+        "zum",
+        "für"
+      ],
+      "accepted": [
+        "zum"
+      ],
+      "translation": {
+        "ru": "С днём рождения!",
+        "en": "Happy birthday!"
+      },
+      "why": {
+        "ru": "С праздником поздравляют со словом zu: zum Geburtstag.",
+        "en": "Wishes for a day take zu: zum Geburtstag."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, от кого подарок: от всех вас",
+        "en": "Say who the present is from: from all of you"
+      },
+      "before": "Das Geschenk ist von ",
+      "after": " allen.",
+      "options": [
+        "uns",
+        "wir",
+        "unser"
+      ],
+      "accepted": [
+        "uns"
+      ],
+      "translation": {
+        "ru": "Подарок от всех нас.",
+        "en": "The present is from all of us."
+      },
+      "why": {
+        "ru": "После von всегда Dativ: wir → von uns.",
+        "en": "After von always the dative: wir → von uns."
       }
     },
     {
       "kind": "line",
       "speaker": "Paul",
-      "text": "Das war die beste Party meines Lebens!",
+      "text": "Ihr seid verrückt! Danke!",
       "translation": {
-        "ru": "Это была лучшая вечеринка в моей жизни!",
-        "en": "That was the best party of my life!"
+        "ru": "Вы с ума сошли! Спасибо!",
+        "en": "You are crazy! Thank you!"
       }
     }
   ],

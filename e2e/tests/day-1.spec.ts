@@ -6,12 +6,13 @@ test.use({ viewport: { width: 390, height: 844 } });
 
 test("from the first question to a mistake", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Вход" })).toBeVisible();
-  await page.getByRole("button", { name: "Создать аккаунт" }).click();
+  await expect(page.getByRole("heading", { name: "Как тебя зовут?" })).toBeVisible();
   await page.getByLabel("Имя").fill(ANNA.name);
   await page.getByLabel("Почта").fill(ANNA.email);
   await page.getByLabel("Пароль", { exact: true }).fill(ANNA.password);
   await page.getByRole("button", { name: "Создать аккаунт" }).click();
+  // The street of this screen has a button "Польский" too.
+  await expect(page.getByLabel("Имя")).toBeHidden();
 
   await page.getByRole("button", { name: /Польский/ }).click();
   await expect(page.getByRole("heading", { name: "С чего начнём?" })).toBeVisible();

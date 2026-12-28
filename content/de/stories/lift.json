@@ -26,17 +26,17 @@
       "speaker": null,
       "text": "Zwischen dem dritten und dem vierten Stock bleibt der Aufzug plötzlich stehen.",
       "translation": {
-        "ru": "Между третьим и четвёртым этажом лифт вдруг останавливается.",
+        "ru": "Между четвёртым и пятым этажом лифт вдруг останавливается.",
         "en": "Between the third and the fourth floor the lift suddenly stops."
       }
     },
     {
       "kind": "line",
       "speaker": null,
-      "text": "Neben dir steht eine Frau, die eine Topfpflanze in der Hand hält.",
+      "text": "Neben dir steht eine Frau, die eine dicke Mappe in der Hand hält.",
       "translation": {
-        "ru": "Рядом с тобой стоит женщина, которая держит в руках цветок в горшке.",
-        "en": "Next to you is a woman who is holding a potted plant."
+        "ru": "Рядом с тобой стоит женщина, которая держит в руках толстую папку.",
+        "en": "Next to you is a woman who is holding a thick folder."
       }
     },
     {
@@ -51,22 +51,22 @@
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Скажи, что лучше пойти пешком. Слово: gehen",
-        "en": "Say that you would rather walk. The word: gehen"
+        "ru": "Скажи, что лучше бы сейчас пешком. Слово: werden",
+        "en": "Say that you would rather walk now. Word: werden"
       },
-      "before": "Ich würde jetzt lieber zu Fuß ",
-      "after": ".",
+      "before": "Ich ",
+      "after": " jetzt lieber zu Fuß gehen.",
       "options": [],
       "accepted": [
-        "gehen"
+        "würde"
       ],
       "translation": {
         "ru": "Сейчас лучше бы пешком.",
         "en": "I would rather walk now."
       },
       "why": {
-        "ru": "würde – это «бы», а второй глагол стоит в конце, как в словаре.",
-        "en": "würde, and the verb in its basic form at the end."
+        "ru": "Würde – это «бы», а второй глагол стоит в конце, как в словаре.",
+        "en": "Würde is “would”, and the second verb stands at the end in its dictionary form."
       }
     },
     {
@@ -192,10 +192,10 @@
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Ответь: двое и растение. Скажи, что вы ждёте помощи",
-        "en": "Answer: two and a plant. Say that you are waiting for help"
+        "ru": "Ответь: двое, и вы ждёте помощи",
+        "en": "Answer: two people, and you are waiting for help"
       },
-      "before": "Zwei und eine Pflanze. Wir warten ",
+      "before": "Zwei. Wir warten ",
       "after": " Hilfe.",
       "options": [
         "für",
@@ -206,12 +206,12 @@
         "auf"
       ],
       "translation": {
-        "ru": "Двое и растение. Мы ждём помощи.",
-        "en": "Two and a plant. We are waiting for help."
+        "ru": "Двое. Мы ждём помощи.",
+        "en": "Two. We are waiting for help."
       },
       "why": {
-        "ru": "warten всегда с auf: «ждать на». Запоминай их вместе.",
-        "en": "warten always takes auf, where English says wait for. Learn them together."
+        "ru": "Warten всегда с auf: «ждать на». Запоминай их вместе.",
+        "en": "Warten always goes with auf. Learn them together."
       }
     },
     {
@@ -226,49 +226,74 @@
     {
       "kind": "line",
       "speaker": null,
-      "text": "Im Büro wartest du allein. Dann kommt die Chefin herein, mit einer Topfpflanze.",
+      "text": "Im Büro wartest du allein. Dann kommt die Chefin herein. Es ist die Frau aus dem Aufzug.",
       "translation": {
-        "ru": "В кабинете ты ждёшь в одиночестве. Потом входит начальница с цветком в горшке.",
-        "en": "You wait alone in the office. Then the boss comes in, with a potted plant."
+        "ru": "В кабинете ты ждёшь в одиночестве. Потом входит начальница. Это женщина из лифта.",
+        "en": "You wait alone in the office. Then the boss comes in. It is the woman from the lift."
       }
     },
     {
       "kind": "line",
       "speaker": "Frau",
-      "text": "Wir kennen uns ja schon. Eigentlich habe ich nur noch eine Frage.",
+      "text": "Wir kennen uns ja schon. Welche Erfahrung haben Sie?",
       "translation": {
-        "ru": "Мы ведь уже знакомы. Собственно, у меня остался только один вопрос.",
-        "en": "We have already met. In fact I have only one question left."
-      }
-    },
-    {
-      "kind": "line",
-      "speaker": "Frau",
-      "text": "Wann können Sie anfangen?",
-      "translation": {
-        "ru": "Когда вы можете начать?",
-        "en": "When can you start?"
+        "ru": "Мы ведь уже знакомы. Какой у вас опыт?",
+        "en": "We have already met. What experience do you have?"
       }
     },
     {
       "kind": "answer",
       "prompt": {
-        "ru": "Скажи: завтра, если лифт починят. Слово: reparieren",
-        "en": "Say: tomorrow, if the lift is repaired. The word: reparieren"
+        "ru": "Скажи, что ты уже три года в этой профессии",
+        "en": "Say that you have worked in this job for three years"
       },
-      "before": "Morgen, wenn der Aufzug bis dahin ",
-      "after": " wird.",
-      "options": [],
+      "before": "Ich arbeite ",
+      "after": " drei Jahren in diesem Beruf.",
+      "options": [
+        "vor",
+        "seit",
+        "für"
+      ],
       "accepted": [
-        "repariert"
+        "seit"
       ],
       "translation": {
-        "ru": "Завтра, если лифт к тому времени починят.",
-        "en": "Tomorrow, if the lift is repaired by then."
+        "ru": "Я работаю по этой профессии три года.",
+        "en": "I have been doing this job for three years."
       },
       "why": {
-        "ru": "Пассив: wird … repariert. После wenn оба глагола в конце, а у слов на -ieren нет ge-.",
-        "en": "The passive: wird … repariert. After wenn both verbs go to the end, and verbs in -ieren have no ge-."
+        "ru": "Началось раньше и длится до сих пор: seit и настоящее время.",
+        "en": "It began in the past and still goes on: seit with the present tense."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Frau",
+      "text": "Und wann können Sie anfangen?",
+      "translation": {
+        "ru": "И когда вы можете начать?",
+        "en": "And when can you start?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: если всё получится, первого марта. Слово: klappen",
+        "en": "Answer: if all goes well, on the first of March. Word: klappen"
+      },
+      "before": "Wenn alles ",
+      "after": ", am ersten März.",
+      "options": [],
+      "accepted": [
+        "klappt"
+      ],
+      "translation": {
+        "ru": "Если всё получится, первого марта.",
+        "en": "If all goes well, on the first of March."
+      },
+      "why": {
+        "ru": "Klappen разговорное «получаться»: es klappt. После wenn глагол в конце.",
+        "en": "Klappen is an everyday word for “to work out”: es klappt. After wenn the verb goes to the end."
       }
     }
   ],

@@ -1,15 +1,26 @@
 """Use case: the map of the language that the user learns, by section and by level."""
 
 from collections import defaultdict
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
 from typing import Literal
 
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.content import Comparison, TensesPage
-from app.db.models import Attempt, Exam, Exercise, Level, ReviewCard, Section, Skill, Topic, User
+from app.content import Comparison, TensesPage, Word, WordPage
+from app.db.models import (
+    Attempt,
+    Exam,
+    Exercise,
+    Level,
+    ReviewCard,
+    Rule,
+    Section,
+    Skill,
+    Topic,
+    User,
+)
 from app.services.levels import is_passed, read_level
 from app.services.practice import NotFoundError
 
@@ -51,6 +62,24 @@ class Home:
     next_part: PartProgress | None
     next_is_started: bool
     checkpoint: Checkpoint | None
+    # A word from a topic that has been started, tied to a word of another language.
+    hook: tuple[PartProgress, Word] | None
+
+
+def _hook_of_the_day(
+    session: Session, roadmap: list[PartProgress], day: date
+) -> tuple[PartProgress, Word] | None:
+    """Another word every day. It has been met already, so it helps to remember."""
+    met = {part.skill.code: part for part in roadmap if part.answered}
+    rows = session.scalars(select(Rule).where(Rule.skill_code.in_(met)).order_by(Rule.skill_code))
+    hooks = [
+        (met[row.skill_code], word)
+        for row in rows
+        if row.payload["kind"] == "words"
+        for word in WordPage.model_validate(row.payload).words
+        if word.hook
+    ]
+    return hooks[day.toordinal() % len(hooks)] if hooks else None
 
 
 def _checkpoint(
@@ -147,6 +176,7 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
         next_part=left_last or next(iter(ahead), None),
         next_is_started=left_last is not None,
         checkpoint=_checkpoint(session, user, list(levels), list(exams), roadmap),
+        hook=_hook_of_the_day(session, roadmap, now.date()),
     )
 
 
@@ -168,35 +198,66 @@ def is_level(session: Session, user: User, code: str) -> bool:
     return session.get(Level, (user.target_language, code)) is not None
 
 
-def read_days(
-    session: Session, user: User, now: datetime, offset: timedelta
-) -> list[tuple[date, int, int]]:
-    """Yesterday, today and five days ahead in the user's own calendar: answers and what is due."""
+# About one topic, or one repetition: ten minutes.
+DAY_GOAL = 15
+
+
+@dataclass(slots=True)
+class PlanDay:
+    """A day in the language that is being learned: what was done on it and what comes back."""
+
+    date: date
+    # Different phrases, however many attempts there were.
+    done: int = 0
+    done_topics: list[str] = field(default_factory=list)
+    due: int = 0
+    # How many of them had a mistake the last time.
+    mistakes: int = 0
+    due_topics: list[str] = field(default_factory=list)
+
+
+def read_plan(session: Session, user: User, now: datetime, offset: timedelta) -> list[PlanDay]:
+    """Yesterday, today and five days ahead in the user's own calendar."""
     today = (now - offset).date()
-    days = [today + timedelta(days=number) for number in range(-1, 6)]
+    days = {
+        day: PlanDay(day) for day in (today + timedelta(days=number) for number in range(-1, 6))
+    }
     answered = func.date(func.timezone("UTC", Attempt.created_at) - offset)
-    answers: dict[date, int] = dict(
-        session.execute(
-            select(answered, func.count())
-            .where(Attempt.user_id == user.id, answered >= days[0])
-            .group_by(answered)
-        ).all()
-    )
+    phrases = func.count(Attempt.exercise_id.distinct())
+    for day, topic, count in session.execute(
+        select(answered, Topic.name, phrases)
+        .join(Exercise, Exercise.id == Attempt.exercise_id)
+        .join(Skill, Skill.code == Exercise.skill_code)
+        .join(Topic, Topic.code == Skill.topic_code)
+        .where(
+            Attempt.user_id == user.id,
+            Skill.language == user.target_language,
+            answered.in_(days),
+        )
+        .group_by(answered, Topic.code)
+        # The topic with the most phrases says best what the day was about.
+        .order_by(answered, phrases.desc(), Topic.code)
+    ):
+        days[day].done += count
+        days[day].done_topics.append(topic)
     # What is late is waiting today.
     returns = func.greatest(func.date(func.timezone("UTC", ReviewCard.due_at) - offset), today)
-    due: dict[date, int] = dict(
-        session.execute(
-            select(returns, func.count())
-            .join(Exercise, Exercise.id == ReviewCard.exercise_id)
-            .join(Skill, Skill.code == Exercise.skill_code)
-            .where(
-                ReviewCard.user_id == user.id,
-                ReviewCard.learned_at.is_(None),
-                Exercise.is_active,
-                Skill.language == user.target_language,
-                returns <= days[-1],
-            )
-            .group_by(returns)
-        ).all()
-    )
-    return [(day, answers.get(day, 0), due.get(day, 0)) for day in days]
+    for day, topic, count, mistakes in session.execute(
+        select(returns, Topic.name, func.count(), func.count().filter(ReviewCard.stage == 0))
+        .join(Exercise, Exercise.id == ReviewCard.exercise_id)
+        .join(Skill, Skill.code == Exercise.skill_code)
+        .join(Topic, Topic.code == Skill.topic_code)
+        .where(
+            ReviewCard.user_id == user.id,
+            ReviewCard.learned_at.is_(None),
+            Exercise.is_active,
+            Skill.language == user.target_language,
+            returns.in_(days),
+        )
+        .group_by(returns, Topic.code)
+        .order_by(returns, func.count().desc(), Topic.code)
+    ):
+        days[day].due += count
+        days[day].mistakes += mistakes
+        days[day].due_topics.append(topic)
+    return list(days.values())

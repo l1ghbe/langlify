@@ -20,8 +20,8 @@
         "en": "First steps"
       },
       "about": {
-        "ru": "Узнаешь буквы и звуки, прочитаешь слово вслух и поздороваешься.",
-        "en": "Learn the letters and sounds, read a word aloud and say hello."
+        "ru": "Узнаешь звуки, поздороваешься, скажешь «я, ты, он» и спросишь «что это?».",
+        "en": "Learn the sounds, say hello, say “I, you, he” and ask “what is this?”."
       },
       "start": {
         "ru": "Начинаю с нуля",
@@ -40,11 +40,24 @@
         },
         {
           "title": {
-            "ru": "Первые слова",
-            "en": "First words"
+            "ru": "Первые слова и вывески",
+            "en": "First words and signs"
           },
           "parts": [
-            "de.words.start"
+            "de.words.start",
+            "de.words.first",
+            "de.words.signs"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Я, ты и предметы вокруг",
+            "en": "You, me and the things around"
+          },
+          "parts": [
+            "de.sentence.who",
+            "de.sentence.questions",
+            "de.article.definite.a0"
           ]
         }
       ]
@@ -86,7 +99,8 @@
             "de.article.definite",
             "de.article.possessive",
             "de.sentence.negation",
-            "de.words.home"
+            "de.words.home",
+            "de.words.colours"
           ]
         },
         {
@@ -413,8 +427,20 @@
           },
           "parts": [
             {
+              "code": "de.article.definite.a0",
+              "level": "A0",
+              "title": {
+                "ru": "Первое знакомство",
+                "en": "First look"
+              }
+            },
+            {
               "code": "de.article.definite",
-              "level": "A1"
+              "level": "A1",
+              "title": {
+                "ru": "Подсказки и ловушки",
+                "en": "Clues and traps"
+              }
             }
           ]
         },
@@ -802,6 +828,48 @@
       },
       "topics": [
         {
+          "code": "de.sentence.who",
+          "name": "ich, du, er, sie",
+          "title": {
+            "ru": "Я, ты, он, она",
+            "en": "I, you, he, she"
+          },
+          "example": {
+            "text": "Ich [bin] Anna.",
+            "translation": {
+              "ru": "Я Анна.",
+              "en": "I am Anna."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.who",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "de.sentence.questions",
+          "name": "wer, was, wo, wann",
+          "title": {
+            "ru": "Кто? Что? Где? Когда?",
+            "en": "Who? What? Where? When?"
+          },
+          "example": {
+            "text": "[Wo] bist du?",
+            "translation": {
+              "ru": "Где ты?",
+              "en": "Where are you?"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.questions",
+              "level": "A0"
+            }
+          ]
+        },
+        {
           "code": "de.sentence.order",
           "name": "Wortstellung",
           "title": {
@@ -1045,6 +1113,48 @@
           ]
         },
         {
+          "code": "de.words.first",
+          "name": "erste Sätze",
+          "title": {
+            "ru": "Первые фразы",
+            "en": "First sentences"
+          },
+          "example": {
+            "text": "[Was] ist das?",
+            "translation": {
+              "ru": "Что это?",
+              "en": "What is this?"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.first",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "de.words.signs",
+          "name": "Schilder",
+          "title": {
+            "ru": "Вывески и таблички",
+            "en": "Signs"
+          },
+          "example": {
+            "text": "Wo ist der [Ausgang]?",
+            "translation": {
+              "ru": "Где выход?",
+              "en": "Where is the exit?"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.signs",
+              "level": "A0"
+            }
+          ]
+        },
+        {
           "code": "de.words.family",
           "name": "Familie",
           "title": {
@@ -1208,6 +1318,27 @@
           "parts": [
             {
               "code": "de.words.home",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.colours",
+          "name": "Farben",
+          "title": {
+            "ru": "Цвета",
+            "en": "Colours"
+          },
+          "example": {
+            "text": "Die Tomate ist [rot].",
+            "translation": {
+              "ru": "Помидор красный.",
+              "en": "The tomato is red."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.colours",
               "level": "A1"
             }
           ]

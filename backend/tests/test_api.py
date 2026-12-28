@@ -224,6 +224,23 @@ def test_what_was_right_comes_back_mixed_and_after_the_mistakes(
     assert set(due[1:3]) == {"pl.case.accusative", "pl.case.genitive"}
 
 
+def test_a_hook_ties_a_word_that_was_met_to_a_known_one(client: TestClient, clock: Clock) -> None:
+    assert client.get("/api/home").json()["hook"] is None
+    exercise = client.get("/api/skills/pl.words.drinks").json()["exercises"][0]
+    client.post(f"/api/exercises/{exercise['id']}/attempts", json={"answer": "?"})
+    hook = client.get("/api/home").json()["hook"]
+    assert (hook["word"], hook["code"]) == ("woda", "pl.words.drinks")
+    assert hook["note"]
+    # Another topic brings another word, one a day.
+    exercise = client.get("/api/skills/pl.words.food").json()["exercises"][0]
+    client.post(f"/api/exercises/{exercise['id']}/attempts", json={"answer": "?"})
+    words = set()
+    for _ in range(3):
+        words.add(client.get("/api/home").json()["hook"]["word"])
+        clock.now += timedelta(days=1)
+    assert len(words) > 1
+
+
 def test_a_word_topic_has_a_list_instead_of_a_rule(client: TestClient) -> None:
     page = client.get("/api/skills/pl.words.drinks/rule").json()
     assert page["kind"] == "words"
@@ -321,25 +338,46 @@ def test_a_whole_sentence_is_the_answer(client: TestClient) -> None:
     assert answer(translate, "To samochod mojej siostry")["verdict"] == "missing_marks"
 
 
-def test_the_week_follows_the_calendar_of_the_user(client: TestClient, clock: Clock) -> None:
-    exercise = client.get(SKILL).json()["exercises"][0]
-    url = f"/api/exercises/{exercise['id']}/attempts"
+def test_the_plan_follows_the_calendar_of_the_user(client: TestClient, clock: Clock) -> None:
+    exercises = client.get(SKILL).json()["exercises"]
+    url = f"/api/exercises/{exercises[0]['id']}/attempts"
     client.post(url, json={"answer": "a"})
     # 23:30 in UTC is already tomorrow in Warsaw.
     clock.now = clock.now.replace(hour=23, minute=30)
     client.post(url, json={"answer": "a"})
 
-    def days(offset: int) -> list[tuple[str, int]]:
-        week = client.get(f"/api/activity?offset={offset}").json()
-        assert len(week) == 7
-        return [(day["date"], day["answers"]) for day in week if day["answers"]]
+    def plan(offset: int = 0) -> list[dict[str, Any]]:
+        days: list[dict[str, Any]] = client.get(f"/api/plan?offset={offset}").json()["days"]
+        assert len(days) == 7
+        return [day for day in days if day["done"] or day["due"]]
 
-    assert days(0) == [("2027-01-01", 2)]
-    assert days(-60) == [("2027-01-01", 1), ("2027-01-02", 1)]
-    # Two wrong answers to one phrase are one phrase tomorrow.
-    ahead = client.get("/api/activity").json()
-    assert [day["due"] for day in ahead] == [0, 0, 1, 0, 0, 0, 0]
-    assert client.get("/api/activity?offset=9999").status_code == 422
+    # Two answers to one phrase are one phrase, today and tomorrow.
+    nothing: dict[str, Any] = {"done": 0, "done_topics": [], "due": 0, "mistakes": 0}
+    today = nothing | {"done": 1, "done_topics": ["biernik"], "due_topics": []}
+    tomorrow = nothing | {"due": 1, "mistakes": 1, "due_topics": ["biernik"]}
+    assert plan() == [{"date": "2027-01-01"} | today, {"date": "2027-01-02"} | tomorrow]
+    assert [(day["date"], day["done"], day["due"]) for day in plan(-60)] == [
+        ("2027-01-01", 1, 0),
+        ("2027-01-02", 1, 0),
+        ("2027-01-03", 0, 1),
+    ]
+    # What was right comes back in a week, and not as a mistake.
+    verdicts = [
+        client.post(
+            f"/api/exercises/{item['id']}/attempts", json={"answer": item["options"][0]}
+        ).json()["verdict"]
+        for item in exercises[1:10]
+    ]
+    right = verdicts.count("correct")
+    assert 0 < right < 9
+    assert plan()[0]["done"] == 10
+    clock.now += timedelta(days=5)
+    # The mistakes are late, so they wait today.
+    assert [(day["date"], day["due"], day["mistakes"]) for day in plan()] == [
+        ("2027-01-06", 10 - right, 10 - right),
+        ("2027-01-08", right, 0),
+    ]
+    assert client.get("/api/plan?offset=9999").status_code == 422
     assert client.get("/api/home").json()["letters"] == "ąćęłńóśźż"
 
 

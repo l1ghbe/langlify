@@ -2,6 +2,7 @@ import { useMutation } from "@tanstack/react-query";
 import { type CSSProperties, type FormEvent, useLayoutEffect, useRef, useState } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
+import { useOptionKeys } from "../optionKeys";
 import { useTargetLanguage } from "../targetLanguage";
 import { Feedback, NextActions } from "./Answered";
 import { ListenButton } from "./ListenButton";
@@ -31,6 +32,11 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
   const isSound = exercise.kind === "sound";
   const isCorrect = result?.verdict === "correct";
   const shown = result?.accepted;
+
+  useOptionKeys(exercise.options.length, isChoosing && !result && !attempt.isPending, (index) => {
+    const option = exercise.options[index];
+    if (option !== undefined) attempt.mutate(option);
+  });
 
   const send = (event: FormEvent) => {
     event.preventDefault();
@@ -123,12 +129,14 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
         )}
 
         {isChoosing && <div className={isStacked ? "endings endings-words" : "endings"} ref={endings} style={{ "--letters": ending } as CSSProperties}>
-          {exercise.options.map((ending) => (
+          {exercise.options.map((ending, index) => (
             <button
               key={ending}
               type="button"
               lang={language}
               className="ending"
+              data-key={index + 1}
+              aria-keyshortcuts={String(index + 1)}
               aria-pressed={attempt.variables === ending && !attempt.isError}
               data-result={result && (ending === shown ? "right" : attempt.variables === ending ? "wrong" : "other")}
               disabled={attempt.isPending || Boolean(result)}

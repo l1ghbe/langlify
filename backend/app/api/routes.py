@@ -1,5 +1,6 @@
 """HTTP routes: translate requests into use cases, and results into JSON."""
 
+from dataclasses import asdict
 from datetime import datetime, timedelta
 from typing import Annotated, Any
 
@@ -14,7 +15,6 @@ from app.api.schemas import (
     AttemptOut,
     CheckpointOut,
     ComparisonOut,
-    DayOut,
     ExamAnswerOut,
     ExamAnswersIn,
     ExamDraft,
@@ -26,6 +26,7 @@ from app.api.schemas import (
     ExerciseOut,
     FoundKeyOut,
     HomeOut,
+    HookOut,
     KeyGuessIn,
     KeyGuessOut,
     KeyOut,
@@ -40,6 +41,8 @@ from app.api.schemas import (
     MeUpdate,
     NextTopicOut,
     PartOut,
+    PlanDayOut,
+    PlanOut,
     ReportIn,
     RuleOut,
     SectionOut,
@@ -78,11 +81,12 @@ from app.services.exams import (
     set_goal,
 )
 from app.services.home import (
+    DAY_GOAL,
     PartProgress,
     is_level,
     read_comparison,
-    read_days,
     read_home,
+    read_plan,
     read_tenses,
 )
 from app.services.keys import find_key, list_keys
@@ -186,16 +190,18 @@ def read_language_page(
     return LanguagePageOut.of(item, language)
 
 
-@router.get("/activity")
-def read_activity(
+@router.get("/plan")
+def read_day_plan(
     session: SessionDep,
     user: UserDep,
     now: NowDep,
     offset: Annotated[int, Query(ge=-14 * 60, le=14 * 60)] = 0,
-) -> list[DayOut]:
+) -> PlanOut:
     """Yesterday, today and five days ahead. `offset`: minutes from the user's time to UTC."""
-    days = read_days(session, user, now, timedelta(minutes=offset))
-    return [DayOut(date=day, answers=answers, due=due) for day, answers, due in days]
+    days = read_plan(session, user, now, timedelta(minutes=offset))
+    return PlanOut(
+        goal=DAY_GOAL, portion=REVIEW_SIZE, days=[PlanDayOut(**asdict(day)) for day in days]
+    )
 
 
 @router.get("/home")
@@ -231,6 +237,7 @@ def read_home_screen(
         )
 
     following = home.next_part
+    hook = home.hook
     return HomeOut(
         language=user.target_language,
         letters=letters_of(user.target_language),
@@ -285,6 +292,14 @@ def read_home_screen(
         ],
         stories=[StoryCardOut.of(item, language) for item in list_stories(session, user)],
         keys=KeysProgressOut(found=sum(is_found for _, is_found in keys), total=len(keys)),
+        hook=HookOut(
+            word=hook[1].word,
+            meaning=hook[1].meaning.in_language(language),
+            note=hook[1].note.in_language(language),
+            code=hook[0].skill.code,
+        )
+        if hook and hook[1].note
+        else None,
     )
 
 
