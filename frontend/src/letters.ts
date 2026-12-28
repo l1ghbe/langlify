@@ -25,6 +25,9 @@ interface Dot {
   /** When it may start: the word is written from left to right. */
   wait: number;
   seed: number;
+  /** There is no room for it while a word is shown, so it fades. */
+  isSpare: boolean;
+  air: number;
 }
 
 type Pen = CanvasRenderingContext2D;
@@ -117,7 +120,7 @@ export function createLetters(canvas: HTMLCanvasElement, stage: () => HTMLElemen
     pen.clearRect(0, 0, size.width, size.height);
     for (const dot of dots) {
       const side = (LARGE * (0.7 + dot.seed * 0.5) * (1 - dot.shown) + small * dot.shown) * 1.5;
-      pen.globalAlpha = (0.12 + dot.seed * 0.26) * (1 - dot.shown) + dot.shown;
+      pen.globalAlpha = (0.12 + dot.seed * 0.26) * dot.air * (1 - dot.shown) + dot.shown;
       const row = dot.shown > 0.35 ? 1 : 0;
       pen.drawImage(sheet, dot.glyph * cell, row * cell, cell, cell, dot.x - side / 2, dot.y - side / 2, side, side);
     }
@@ -147,6 +150,7 @@ export function createLetters(canvas: HTMLCanvasElement, stage: () => HTMLElemen
       dot.y += dot.vy * step;
       const goal = isCalled && Math.hypot(dot.to!.x - dot.x, dot.to!.y - dot.y) < 110 ? 1 : 0;
       dot.shown += (goal - dot.shown) * Math.min(1, step * 6);
+      dot.air += (Number(!dot.isSpare) - dot.air) * Math.min(1, step * 2.5);
       if (dot.to) continue;
       // Who has left on one side comes back on the other.
       if (dot.x > size.width + 20) dot.x = -20;
@@ -182,7 +186,11 @@ export function createLetters(canvas: HTMLCanvasElement, stage: () => HTMLElemen
     // Neighbours stay neighbours, so one word flows into the next.
     const order = [...dots].sort((a, b) => Number(Boolean(b.to)) - Number(Boolean(a.to)));
     const chosen = order.slice(0, places.length).sort((a, b) => a.x - b.x);
-    for (const dot of order.slice(places.length)) dot.to = null;
+    const inAir = (size.width * size.height) / 5200;
+    order.forEach((dot, index) => {
+      if (index >= places.length) dot.to = null;
+      dot.isSpare = index >= places.length + inAir;
+    });
     places.sort((a, b) => a.x - b.x);
     chosen.forEach((dot, index) => {
       const place = places[index]!;
@@ -194,6 +202,7 @@ export function createLetters(canvas: HTMLCanvasElement, stage: () => HTMLElemen
       }
     });
     if (isMotionOn()) return wake(6500);
+    for (const dot of dots) dot.air = Number(!dot.isSpare);
     for (const dot of dots) if (dot.to) Object.assign(dot, dot.to, { vx: 0, vy: 0, shown: 1, wait: 0 });
     draw();
   };
@@ -230,6 +239,8 @@ export function createLetters(canvas: HTMLCanvasElement, stage: () => HTMLElemen
           shown: 0,
           wait: 0,
           seed: Math.random(),
+          isSpare: false,
+          air: 1,
         });
       if (!isFirst && text) gather(false);
     },
