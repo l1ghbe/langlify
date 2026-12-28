@@ -1,26 +1,33 @@
 import { useMutation } from "@tanstack/react-query";
-import { type FormEvent, useRef, useState } from "react";
+import { type FormEvent, useEffect, useRef, useState } from "react";
 import { explain, MIN_PASSWORD } from "../account";
 import { api, ApiError, type Me } from "../api/client";
 import { hadAccount } from "../device";
 import { useI18n } from "../i18n";
-import { openWithCurtain } from "../motion";
-import { FIRST_NEIGHBOURS, firstName, helloTo } from "../neighbours";
-import { useIsPhone } from "../phone";
+import { FIRST_LANGUAGES, firstName, helloTo, PHRASES } from "../greetings";
+import type { Mouth as Engine } from "../mouth";
+import { isMotionOn, openWithCurtain } from "../motion";
 import { HOME, navigate } from "../router";
 import { Field } from "./Field";
 import { useLanguages } from "./LanguageChoice";
-import { FarRoofs, Roof, Street } from "./Street";
-import { Title, widestWord } from "./Title";
+import { type Line, Mouth, Said } from "./Mouth";
+import { Title } from "./Title";
+import "../auth.css";
 
 const EMPTY = { name: "", email: "", password: "" };
 type Values = typeof EMPTY;
+
+/** The mouth goes through the greetings by itself this many times, and then waits to be pressed. */
+const ROUNDS = 2;
+const REST = 3400;
 
 /** The only screen before signing in. The address stays, so the user gets where they wanted. */
 export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
   const { t, language } = useI18n();
   const [isKnown] = useState(hadAccount);
   const form = useRef<HTMLFormElement>(null);
+  const box = useRef<HTMLElement>(null);
+  const mouth = useRef<Engine>(null);
   const [isNew, setIsNew] = useState(!isKnown);
   const [values, setValues] = useState<Values>(EMPTY);
   const [isChecked, setIsChecked] = useState(false);
@@ -36,10 +43,11 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
         if (isNew) navigate(HOME);
         onSignedIn(me);
       };
-      const door = form.current?.querySelector(".door");
-      if (door) void openWithCurtain(door, t("helloName", { name: firstName(me.name) }), language, enter);
-      else enter();
+      if (!box.current) return enter();
+      mouth.current?.gape();
+      void openWithCurtain(box.current, t("helloName", { name: firstName(me.name) }), language, enter, "mouth");
     },
+    onError: () => complain(),
   });
 
   const errors = {
@@ -51,15 +59,71 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
         ? t("passwordShort", { count: MIN_PASSWORD })
         : null,
   };
-  // The keyboard of a phone hides the street, so there the form itself says hello, and every
-  // right answer brings the next language.
-  const isPhone = useIsPhone();
   const languages = useLanguages().data;
-  const neighbours = languages?.length ? languages : FIRST_NEIGHBOURS;
+  const spoken = languages?.length ? languages : FIRST_LANGUAGES;
   const name = isNew ? firstName(values.name) : "";
-  const rightAnswers = errors.email ? 0 : errors.password ? 1 : 2;
-  const hello = isPhone && name ? (neighbours[rightAnswers % neighbours.length] ?? null) : null;
-  const title = hello ? helloTo(hello, name) : t(isNew ? "signUpTitle" : "signInTitle");
+
+  // All greetings come first, then the phrases, one of each language at a time.
+  const lines = [
+    ...spoken.map((one) => ({ text: helloTo(one, name), lang: one.code, caption: one.name })),
+    ...[0, 1].flatMap((round) =>
+      spoken.flatMap(({ code }) => {
+        const phrase = PHRASES[code]?.[round];
+        return phrase ? [{ text: phrase.text, lang: code, caption: phrase.meaning[language] }] : [];
+      }),
+    ),
+  ];
+  const [turn, setTurn] = useState(0);
+  const [round, setRound] = useState({ left: ROUNDS * FIRST_LANGUAGES.length, isTyping: false });
+  const [said, setSaid] = useState<Line>({ ...lines[0]!, turn: 0 });
+  const [isSecret, setIsSecret] = useState(false);
+  const isFirst = useRef(true);
+
+  const say = (next: number) => {
+    const line = lines[next % lines.length]!;
+    setTurn(next % lines.length);
+    setSaid({ ...line, turn: said.turn + 1 });
+    mouth.current?.say(line.text);
+  };
+
+  // The first word comes when the mouth has opened.
+  useEffect(() => {
+    if (!isMotionOn()) return;
+    const timer = setTimeout(() => {
+      isFirst.current = false;
+      say(0);
+    }, 900);
+    return () => clearTimeout(timer);
+  }, []);
+
+  // A visitor who writes the name is greeted after the last letter. Then the next language follows.
+  useEffect(() => {
+    if (isSecret || isFirst.current || round.left <= 0 || document.hidden) return;
+    const timer = setTimeout(
+      () => {
+        setRound({ left: round.left - 1, isTyping: false });
+        say((turn + 1) % spoken.length);
+      },
+      round.isTyping ? 420 : REST,
+    );
+    return () => clearTimeout(timer);
+  });
+
+  const typeName = (value: string) => {
+    set("name")(value);
+    if (value.length > values.name.length) mouth.current?.repeat(value.at(-1)!);
+    if (isMotionOn()) setRound({ left: spoken.length, isTyping: true });
+    else if (firstName(value) !== name) setSaid({ ...said, text: helloTo(spoken[0]!, firstName(value)) });
+  };
+
+  const focus = (isPassword: boolean) => {
+    setIsSecret(isPassword);
+    mouth.current?.feel(isPassword ? "sealed" : "relaxed");
+  };
+  const complain = () => {
+    mouth.current?.feel("upset");
+    setTimeout(() => mouth.current?.feel(document.activeElement?.getAttribute("name") === "password" ? "sealed" : "relaxed"), 1300);
+  };
 
   const isTaken = send.error instanceof ApiError && send.error.code === "email_taken";
 
@@ -73,8 +137,9 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
     if (send.isPending) return;
     setIsChecked(true);
     const wrong = (Object.keys(errors) as (keyof Values)[]).find((key) => errors[key]);
-    if (wrong) form.current?.querySelector<HTMLInputElement>(`[name="${wrong}"]`)?.focus();
-    else send.mutate(values);
+    if (!wrong) return send.mutate(values);
+    form.current?.querySelector<HTMLInputElement>(`[name="${wrong}"]`)?.focus();
+    complain();
   };
 
   const change = (toNew: boolean) => {
@@ -84,22 +149,31 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
   };
 
   return (
-    <div className="auth" data-known={isKnown} data-named={Boolean(name)}>
-      <FarRoofs />
-      <div className="auth-intro">
+    <div className="auth" data-known={isKnown}>
+      <div className="auth-words">
         <Title className="auth-title" text={t("welcomeTitle")} />
-        <p>{t("welcomeAbout")}</p>
+        <p className="auth-about">{t("welcomeAbout")}</p>
+        <Said line={said} mouth={box} />
       </div>
-      <Street name={name} />
-      {/* The fourth house of the street is yours. Every right answer lights a window. */}
-      <section className="house" aria-labelledby="house-title">
-        <Roof />
-        <h2 id="house-title">
-          <span key={hello?.code} lang={hello?.code} data-hello={Boolean(hello)} style={widestWord(title)}>
-            {title}
-          </span>
-        </h2>
-        <form ref={form} className="form" noValidate onSubmit={submit}>
+      <Mouth
+        ref={mouth}
+        box={box}
+        labelledBy="auth-question"
+        label={t("mouth")}
+        onPress={() => {
+          setRound({ left: 0, isTyping: false });
+          say(turn + 1);
+        }}
+      >
+        <h2 id="auth-question">{t(isNew ? "signUpTitle" : "signInTitle")}</h2>
+        <form
+          ref={form}
+          className="form"
+          noValidate
+          onSubmit={submit}
+          onFocus={({ target }) => focus((target as Element).getAttribute("name") === "password")}
+          onBlur={() => focus(false)}
+        >
           {isNew && (
             <Field
               label={t("name")}
@@ -109,7 +183,7 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
               required
               value={values.name}
               error={isChecked ? errors.name : null}
-              onChange={set("name")}
+              onChange={typeName}
             />
           )}
           <Field
@@ -140,9 +214,8 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
           <p className="form-error" role="alert">
             {send.isError && !isTaken && explain(send.error, t)}
           </p>
-          <button type="submit" className="door" aria-disabled={send.isPending}>
+          <button type="submit" className="auth-send" aria-disabled={send.isPending}>
             {t(isNew ? "signUp" : "signIn")}
-            <i aria-hidden="true" />
           </button>
           <p className="auth-other">
             {t(isNew ? "haveAccount" : "noAccount")}{" "}
@@ -151,7 +224,7 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
             </button>
           </p>
         </form>
-      </section>
+      </Mouth>
     </div>
   );
 }

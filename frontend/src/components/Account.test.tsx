@@ -91,30 +91,35 @@ test("before signing in every address asks to sign in, and then opens", async ()
   expect(await screen.findByRole("heading", { name: "Настройки" })).toBeTruthy();
 });
 
-test("the neighbours greet a new visitor by the first name", async () => {
+test("the mouth greets by the first name, and says more when it is pressed", async () => {
   localStorage.clear();
   open();
   await userEvent.type(await screen.findByLabelText("Имя"), "Анна Мария");
-  for (const hello of ["Cześć, Анна!", "Hallo, Анна!", "¡Hola, Анна!"]) expect(screen.getByText(hello)).toBeTruthy();
+  expect(screen.getByText("Cześć, Анна!")).toBeTruthy();
 
-  await userEvent.click(screen.getByText("Hallo, Анна!"));
-  expect(screen.getByText("Wie geht’s?")).toBeTruthy();
-  expect(screen.getByText("Как дела?")).toBeTruthy();
+  const mouth = screen.getByRole("button", { name: "Сказать ещё что-нибудь" });
+  for (const hello of ["Hallo, Анна!", "¡Hola, Анна!", "Kawa czy herbata?"]) {
+    await userEvent.click(mouth);
+    expect(screen.getByText(hello)).toBeTruthy();
+  }
+  expect(screen.getByText("Кофе или чай?")).toBeTruthy();
   expect(sent.filter((item) => item.body)).toEqual([]);
 });
 
-test("a language that nobody has drawn gets a house too", async () => {
+test("the mouth speaks a new language without new code", async () => {
   localStorage.clear();
-  const band = { color: "#fff", size: 1 };
   const item = (code: string, name: string, hello: string) => ({
     code, name, hello, title: { ru: name, en: name }, about: { ru: "", en: "" }, fact: { ru: "", en: "" },
-    flag: { direction: "rows", bands: [band] },
+    flag: { direction: "rows", bands: [{ color: "#fff", size: 1 }] },
   });
-  server["GET /languages"] = [200, [item("pl", "polski", "Cześć!"), item("fr", "français", "Bonjour !"), item("ja", "日本語", "こんにちは！"), item("en", "English", "Hello!")]];
+  server["GET /languages"] = [200, [item("pl", "polski", "Cześć!"), item("fr", "français", "Bonjour !"), item("ja", "日本語", "こんにちは！")]];
   open();
   await userEvent.type(await screen.findByLabelText("Имя"), "Анна");
-  for (const hello of ["Cześć, Анна!", /^Bonjour, Анна\s!$/, "こんにちは、Анна！", "Hello, Анна!"]) expect(screen.getByText(hello)).toBeTruthy();
-  expect(screen.getByRole("button", { name: "Дальше по улице" })).toBeTruthy();
+  const mouth = screen.getByRole("button", { name: "Сказать ещё что-нибудь" });
+  for (const hello of [/^Bonjour, Анна\s!$/, "こんにちは、Анна！"]) {
+    await userEvent.click(mouth);
+    expect(screen.getByText(hello)).toBeTruthy();
+  }
 });
 
 test("a new account speaks the chosen language and starts at home", async () => {

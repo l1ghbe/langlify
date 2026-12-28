@@ -1,0 +1,385 @@
+/* The first screen: a mouth that puts out its tongue. Its two own colours are used only here. */
+.auth {
+  --lip: #f0432f;
+  --throat: #2a0a18;
+  --edge: clamp(20px, 4vw, 48px);
+  position: relative;
+  /* Under the open list of languages in the header. */
+  z-index: 0;
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  margin: 0 calc(-1 * var(--edge)) -24px;
+  padding: 8px var(--edge) 36px;
+  overflow: clip;
+}
+
+/* The dark of the throat swallows the screen. */
+.curtain[data-from="mouth"] > i {
+  background: #2a0a18;
+}
+
+.curtain[data-from="mouth"] > p {
+  color: var(--pink);
+}
+
+.auth-title {
+  font-family: var(--display);
+  font-size: min(clamp(60px, 21vw, 112px), calc((100vw - 48px) / (var(--letters) * 0.45)));
+  font-weight: 900;
+  line-height: 0.88;
+  letter-spacing: var(--tracking);
+  color: var(--pink);
+}
+
+.auth-about {
+  max-width: 34em;
+  margin-top: 12px;
+  font-size: 18px;
+  line-height: 25px;
+}
+
+.said {
+  position: relative;
+  /* Letters fly over the lips. */
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 14px;
+  min-height: 48px;
+  margin-top: 14px;
+  pointer-events: none;
+}
+
+.said-text {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.22em;
+  font-family: var(--display);
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: var(--tracking);
+}
+
+.said .word {
+  white-space: nowrap;
+}
+
+.said .letter {
+  display: inline-block;
+}
+
+.said-caption {
+  font-size: 18px;
+  line-height: 24px;
+  color: var(--mint);
+  animation: said-caption 500ms var(--ease) 260ms backwards;
+}
+
+@keyframes said-caption {
+  from {
+    opacity: 0;
+  }
+}
+
+.mouth {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 480px);
+  margin-top: 4px;
+}
+
+.mouth-lines {
+  position: relative;
+  display: block;
+  width: 108%;
+  margin-left: -4%;
+  overflow: visible;
+}
+
+.mouth-front {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.lip {
+  fill: var(--lip);
+}
+
+.throat {
+  fill: var(--throat);
+}
+
+.teeth {
+  fill: white;
+}
+
+.mouth-press {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  width: 100%;
+  aspect-ratio: 600 / 240;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+}
+
+/* It starts deep in the mouth, so it goes back over the lower lip. */
+.tongue {
+  position: relative;
+  z-index: 1;
+  margin-top: -28%;
+  color: var(--green);
+}
+
+.tongue-shape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  fill: var(--pink);
+}
+
+.tongue-line {
+  fill: none;
+  stroke: #e67fac;
+  stroke-width: 7px;
+  stroke-linecap: round;
+}
+
+.tongue-form {
+  position: relative;
+  padding: 88px clamp(22px, 7%, 40px) 46px;
+  /* The engine moves this edge together with the tip. */
+  clip-path: inset(-20px -20px var(--in, -20%) -20px);
+}
+
+.tongue h2 {
+  font-family: var(--display);
+  font-size: clamp(42px, 11.5vw, 54px);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: var(--tracking);
+  text-align: center;
+}
+
+.tongue .form {
+  gap: 10px;
+  max-width: none;
+  margin-top: 14px;
+}
+
+.tongue :focus-visible {
+  outline-color: var(--green);
+}
+
+.tongue .field label {
+  margin: 0 0 4px 22px;
+  font-size: 17px;
+  line-height: 22px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+/* A pill on the tongue. */
+.tongue .field-row {
+  border: 0;
+  border-radius: 999px;
+  background: white;
+  color: var(--green);
+  transition: box-shadow var(--time-control);
+}
+
+.tongue .field-row input {
+  min-height: 54px;
+  padding: 4px 22px;
+  border-radius: inherit;
+  font-size: 21px;
+  font-weight: 700;
+  caret-color: var(--lip);
+}
+
+.tongue .field-row:has(input:focus-visible) {
+  outline: none;
+  box-shadow: 0 0 0 4px var(--green);
+}
+
+.tongue .field-row:has([aria-invalid="true"]) {
+  box-shadow: 0 0 0 4px #a01034;
+}
+
+.tongue input:autofill {
+  -webkit-text-fill-color: var(--green);
+  box-shadow: inset 0 0 0 100px white;
+}
+
+.tongue .field-show {
+  margin-right: 8px;
+  font-size: 16px;
+  color: var(--green);
+}
+
+.tongue :is(.field-hint, .field-error, .form-error) {
+  margin: 5px 22px 0;
+  font-size: 16px;
+  line-height: 21px;
+  font-weight: 500;
+  color: var(--green);
+}
+
+.tongue :is(.field-error, .form-error) {
+  font-weight: 700;
+  color: #8a1238;
+}
+
+.auth-send {
+  min-height: 66px;
+  padding: 2px 24px 7px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--green);
+  color: white;
+  font-family: var(--display);
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: var(--tracking);
+  transition:
+    background-color var(--time-control),
+    transform var(--time-content) var(--spring);
+}
+
+.auth-send:active {
+  transform: scale(0.96);
+}
+
+.auth-send[aria-disabled="true"] {
+  opacity: 0.75;
+}
+
+/* It stands on the tip, where the tongue is narrow. */
+.auth-other {
+  max-width: 230px;
+  margin: 2px auto 0;
+  font-size: 17px;
+  line-height: 24px;
+  text-align: center;
+}
+
+.auth-other .quiet {
+  font-size: inherit;
+  font-weight: 700;
+  color: inherit;
+}
+
+@media (min-width: 1000px) {
+  .auth {
+    grid-template-columns: minmax(0, 1fr) clamp(430px, 38vw, 560px);
+    column-gap: clamp(32px, 6vw, 110px);
+    align-content: stretch;
+    padding-bottom: 28px;
+  }
+
+  .auth-words {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 28px;
+  }
+
+  .auth-title {
+    font-size: min(clamp(120px, 15.5vw, 260px), 30vh);
+    line-height: 0.82;
+  }
+
+  .auth-about {
+    margin-top: 28px;
+    font-size: 21px;
+    line-height: 30px;
+  }
+
+  .said {
+    display: block;
+    margin-top: auto;
+    padding-top: 32px;
+  }
+
+  .said-text {
+    font-size: min(clamp(72px, 8.4vw, 140px), 15vh, calc(52vw / (var(--letters) * 0.45)));
+    line-height: 0.95;
+  }
+
+  .said-caption {
+    display: block;
+    margin-top: 8px;
+    font-size: 21px;
+    line-height: 28px;
+  }
+
+  .mouth {
+    width: 100%;
+    margin-top: -26px;
+  }
+
+  .tongue {
+    width: 86%;
+    margin-left: 7%;
+    margin-top: -26%;
+  }
+
+  .tongue-form {
+    padding-top: 96px;
+  }
+}
+
+/* A low laptop screen: the whole form without scrolling. */
+@media (min-width: 1000px) and (max-height: 860px) {
+  .auth {
+    grid-template-columns: minmax(0, 1fr) 440px;
+    padding-bottom: 12px;
+  }
+
+  .tongue-form {
+    padding: 76px 30px 26px;
+  }
+
+  .tongue h2 {
+    font-size: 44px;
+  }
+
+  .tongue .form {
+    gap: 7px;
+    margin-top: 6px;
+  }
+
+  .tongue .field label {
+    margin-bottom: 1px;
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .tongue .field-row input {
+    min-height: 46px;
+  }
+
+  .auth-send {
+    min-height: 56px;
+    font-size: 30px;
+  }
+}
+
+@media (hover: hover) {
+  .auth-send:hover {
+    background: var(--lip);
+    transform: scale(1.03);
+  }
+}
