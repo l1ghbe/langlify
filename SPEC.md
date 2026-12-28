@@ -299,7 +299,7 @@ rule that opens after a mistake nothing is folded.
 
 **A word in a phrase can be pressed** to see what it means and its dictionary form. The meanings stand in
 `content/<language>/glossary.json`, one for every form that the phrases use, and a test finds a form
-without one. German has it first. The words are not buttons: with a keyboard one phrase takes the focus,
+without one. German and Polish have it. The words are not buttons: with a keyboard one phrase takes the focus,
 and the arrow keys walk over its words. Answers to choose and tests have no such help.
 
 A topic always opens with this page, also when it is finished: the same press never leads to two

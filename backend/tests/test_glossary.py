@@ -57,5 +57,7 @@ def test_every_word_of_every_phrase_has_a_meaning() -> None:
 def test_meanings_come_in_the_language_of_explanations(client: TestClient) -> None:
     went = client.get("/api/languages/de/words").json()["ging"]
     assert went == {"meaning": "шёл, пошёл", "base": "gehen"}
+    coffee = client.get("/api/languages/pl/words").json()["kawę"]
+    assert coffee == {"meaning": "кофе", "base": "kawa"}
     assert client.get("/api/languages/es/words").json() == {}
     assert client.get("/api/languages/yy/words").status_code == 404
