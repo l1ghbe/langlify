@@ -3,7 +3,7 @@ import { createLetters } from "../letters";
 
 type Props = {
   text: string;
-  /** A new value blows the word away before the next one gathers. */
+  /** With a new value the word flows into the next one. */
   lang: string;
   /** The part of the screen for the word. The letters fly over all of it. */
   stage: RefObject<HTMLElement | null>;

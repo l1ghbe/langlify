@@ -866,8 +866,10 @@ Polish, articles in German, verb endings in Spanish), and a dictionary that can 
 **Nothing can be done before signing in.** Without an account every address opens the sign-in screen,
 and after signing in the user gets to the address they wanted. Next to the form
 letters of many alphabets drift in the air and gather into a greeting (`letters.ts`), by name once the name is
-typed. The languages of the server are listed under it, and pressing one shows its greeting. After two rounds
-the screen rests. Without motion the word stands still. On a device where
+typed. Every three seconds the letters flow into
+the greeting of the next language of the server, round and round. The languages are buttons under the word:
+pink is the chosen one, and a pressed one stays longer. The parts of the form glide between sign-in and
+sign-up. Without motion the word stands still. On a device where
 nobody has signed in yet the form offers to sign up, later it offers to sign in. The question "where do you start?"
 comes right after sign-up.
 

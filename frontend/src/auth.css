@@ -45,32 +45,54 @@
 }
 
 .auth-languages {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
-  gap: 0 20px;
+  gap: 8px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
+/* Pink is chosen. An outline can be pressed. */
+.auth-plate {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 12px;
+  background: var(--pink);
+  transition:
+    transform 700ms cubic-bezier(0.6, 0, 0.15, 1),
+    width 700ms cubic-bezier(0.6, 0, 0.15, 1);
+}
+
+[data-motion="off"] .auth-plate {
+  transition: none;
+}
+
 .auth-languages button {
+  position: relative;
   min-height: 44px;
-  padding: 0;
-  border: 0;
+  padding: 0 16px;
+  border: 1px solid rgb(207 229 220 / 0.4);
+  border-radius: 12px;
   background: none;
-  color: var(--mint);
+  color: white;
   font-size: 18px;
-  transition: color var(--time-control);
+  font-weight: 500;
+  transition:
+    color 200ms 260ms,
+    border-color var(--time-control),
+    background-color var(--time-control);
 }
 
 .auth-languages button[aria-pressed="true"] {
-  color: var(--pink);
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 8px;
+  border-color: transparent;
+  color: var(--green);
 }
 
 .entry {
+  position: relative;
   padding: 32px var(--edge) 40px;
   border-radius: 24px 24px 0 0;
   background: var(--sheet);
@@ -209,6 +231,15 @@
   color: var(--ink);
 }
 
+.page:has(.auth) > header .select-button {
+  border-radius: 12px;
+}
+
+.page:has(.auth) > header .select-list {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
 @media (min-width: 1000px) {
   .auth {
     grid-template: minmax(0, 1fr) / minmax(0, 1fr) clamp(440px, 36vw, 600px);
@@ -251,6 +282,10 @@
     color: #12382c;
   }
 
+  .page:has(.auth) > header .select-button:is(:hover, [aria-expanded="true"]) {
+    background: #e3ede7;
+  }
+
   .entry h2 {
     font-size: 40px;
     line-height: 44px;
@@ -278,8 +313,9 @@
 }
 
 @media (hover: hover) {
-  .auth-languages button:hover {
-    color: white;
+  .auth-languages button:not([aria-pressed="true"]):hover {
+    border-color: white;
+    background: rgb(207 229 220 / 0.14);
   }
 
   .entry-send:hover {

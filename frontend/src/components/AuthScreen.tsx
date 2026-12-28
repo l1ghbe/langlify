@@ -1,29 +1,33 @@
 import { useMutation } from "@tanstack/react-query";
-import { type FormEvent, useEffect, useRef, useState } from "react";
+import { type FormEvent, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { explain, MIN_PASSWORD } from "../account";
 import { api, ApiError, type Me } from "../api/client";
 import { hadAccount } from "../device";
 import { useI18n } from "../i18n";
 import { FIRST_LANGUAGES, firstName, helloTo } from "../greetings";
-import { isMotionOn, openWithCurtain } from "../motion";
+import { flowFrom, isMotionOn, openWithCurtain } from "../motion";
 import { HOME, navigate } from "../router";
 import { Field } from "./Field";
 import { useLanguages } from "./LanguageChoice";
+import { LanguageRow } from "./LanguageRow";
 import { LetterCloud } from "./LetterCloud";
 import "../auth.css";
 
 const EMPTY = { name: "", email: "", password: "" };
 type Values = typeof EMPTY;
 
-/** The greetings change by themselves this many times. Then the screen rests. */
-const TURNS = 7;
-const READING = 4200;
+/** Every greeting stays for so long. A pressed language stays longer, to be read in peace. */
+const READING = 3000;
+const PRESSED = 9000;
 
 /** The only screen before signing in. The address stays, so the user gets where they wanted. */
 export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
   const { t, language } = useI18n();
   const [isKnown] = useState(hadAccount);
   const form = useRef<HTMLFormElement>(null);
+  const entry = useRef<HTMLElement>(null);
+  /** Moves the parts of the form from their old places after sign-in and sign-up have changed. */
+  const flow = useRef<(() => void) | null>(null);
   const stage = useRef<HTMLDivElement>(null);
   const [isNew, setIsNew] = useState(!isKnown);
   const [values, setValues] = useState<Values>(EMPTY);
@@ -62,31 +66,28 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
   const name = isNew ? firstName(values.name) : "";
 
   const [place, setPlace] = useState(0);
-  const [turns, setTurns] = useState(TURNS);
+  const [time, setTime] = useState(READING);
+  const [isHeld, setIsHeld] = useState(false);
   const current = spoken[place % spoken.length]!;
   const hello = helloTo(current, name);
 
+  // Round and round, through as many languages as the server has.
   useEffect(() => {
-    if (!isMotionOn() || turns <= 0) return;
-    const timer = setTimeout(() => {
-      setTurns(turns - 1);
+    if (!isMotionOn() || isHeld || spoken.length < 2) return;
+    const timer = setInterval(() => {
+      if (document.hidden) return;
+      setTime(READING);
       setPlace((place + 1) % spoken.length);
-    }, READING);
+    }, time);
     // Every typed letter starts the time again, so nothing changes under the hands.
-    return () => clearTimeout(timer);
-  }, [place, turns, name, spoken.length]);
+    return () => clearInterval(timer);
+  }, [place, time, isHeld, name, spoken.length]);
 
   const isTaken = send.error instanceof ApiError && send.error.code === "email_taken";
 
   const set = (key: keyof Values) => (value: string) => {
     setValues({ ...values, [key]: value });
     if (send.isError) send.reset();
-  };
-
-  const typeName = (value: string) => {
-    set("name")(value);
-    // The new name is greeted in every language once.
-    setTurns(Math.max(turns, spoken.length));
   };
 
   const submit = (event: FormEvent) => {
@@ -98,7 +99,13 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
     form.current?.querySelector<HTMLInputElement>(`[name="${wrong}"]`)?.focus();
   };
 
+  useLayoutEffect(() => {
+    flow.current?.();
+    flow.current = null;
+  }, [isNew]);
+
   const change = (toNew: boolean) => {
+    if (entry.current) flow.current = flowFrom(entry.current);
     setIsNew(toNew);
     setIsChecked(false);
     setLeft({});
@@ -115,25 +122,18 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
             {hello}
           </span>
         </div>
-        <ul className="auth-languages" aria-label={t("welcomeLanguages")}>
-          {spoken.map((one, index) => (
-            <li key={one.code}>
-              <button
-                type="button"
-                lang={one.code}
-                aria-pressed={one === current}
-                onClick={() => {
-                  setTurns(0);
-                  setPlace(index);
-                }}
-              >
-                {one.name}
-              </button>
-            </li>
-          ))}
-        </ul>
+        <LanguageRow
+          label={t("welcomeLanguages")}
+          languages={spoken}
+          current={current.code}
+          onHold={setIsHeld}
+          onChange={(index) => {
+            setTime(PRESSED);
+            setPlace(index);
+          }}
+        />
       </section>
-      <section className="entry" aria-labelledby="auth-question">
+      <section className="entry" ref={entry} aria-labelledby="auth-question">
         <h2 id="auth-question">{t(isNew ? "signUpTitle" : "signInTitle")}</h2>
         <p className="entry-about">{t(isNew ? "welcomeAbout" : "welcomeBack")}</p>
         <form
@@ -155,7 +155,7 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
               required
               value={values.name}
               error={isChecked || left.name ? errors.name : null}
-              onChange={typeName}
+              onChange={set("name")}
             />
           )}
           <Field

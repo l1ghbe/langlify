@@ -122,7 +122,9 @@ main:focus {
   margin: 0;
   padding: 0;
   list-style: none;
-  background: var(--pink);
+  border: 1px solid #c3d3ca;
+  background: white;
+  box-shadow: 0 12px 32px rgb(5 32 23 / 0.22);
   color: var(--green);
   visibility: hidden;
   opacity: 0;
@@ -151,15 +153,18 @@ main:focus {
     color var(--time-control);
 }
 
-.option[aria-selected="true"]::after {
-  content: "";
-  width: 8px;
-  height: 8px;
-  background: currentColor;
+/* Chosen is heavier and has a tick. Pink is only the row under the pointer or the keyboard. */
+.option[aria-selected="true"] {
+  font-weight: 700;
+}
+
+.option > svg {
+  flex: none;
+  margin-left: 16px;
 }
 
 .option-active {
-  background: white;
+  background: #ffd3e4;
 }
 
 /* No single word alone on the last line, where the browser can help it. */
@@ -1695,11 +1700,6 @@ html[data-motion="off"] .finish::before {
 .page:has(.finish) .avatar {
   background: var(--green);
   color: var(--pink);
-}
-
-/* The open menu is pink too, so on this screen it is white. */
-.page:has(.finish) .account .select-list {
-  background: white;
 }
 
 .page:has(.finish) .account .option:is(:hover, :focus-visible) {
@@ -4824,7 +4824,7 @@ main[data-from="left"] > :is(.map, .home) {
 
 .account .option:hover,
 .account .option:focus-visible {
-  background: white;
+  background: #ffd3e4;
   outline: none;
 }
 

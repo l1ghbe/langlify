@@ -20,6 +20,10 @@ interface Dot {
   /** The place in the word. Without a place the letter drifts. */
   to: { x: number; y: number } | null;
   glyph: number;
+  /** While it goes to its place: where from, how long already, and how far it swings aside. */
+  from: { x: number; y: number };
+  way: number;
+  swing: number;
   /** From 0, in the air, to 1, in the word. */
   shown: number;
   /** When it may start: the word is written from left to right. */
@@ -95,6 +99,17 @@ function drawGlyphs(scale: number) {
   return { sheet, cell, count: signs.length };
 }
 
+const smooth = (part: number) => part * part * part * (part * (part * 6 - 15) + 10);
+
+/** Upright strips, each read from the top down: two words sorted like this have neighbours in the same order. */
+export function inStrips<Point extends { x: number; y: number }>(points: Point[], strips: number) {
+  const byX = [...points].sort((a, b) => a.x - b.x);
+  const size = points.length / strips;
+  return Array.from({ length: strips }, (_, index) =>
+    byX.slice(Math.round(index * size), Math.round((index + 1) * size)).sort((a, b) => a.y - b.y),
+  ).flat();
+}
+
 /** A slow wind without a beginning: it never carries all letters to one side. */
 const wind = (x: number, y: number, time: number, seed: number) => ({
   x: 16 * Math.sin(y / 130 + time * 0.35 + seed) + 7,
@@ -108,6 +123,8 @@ export function createLetters(canvas: HTMLCanvasElement, stage: () => HTMLElemen
   let size = { width: 0, height: 0, scale: 1 };
   let text = "";
   let small = 11;
+  /** Seconds on the way. */
+  let pace = 1;
   let frame = 0;
   let last = 0;
   let awakeUntil = 0;
@@ -131,9 +148,20 @@ export function createLetters(canvas: HTMLCanvasElement, stage: () => HTMLElemen
       dot.wait -= step;
       const isCalled = dot.to && dot.wait <= 0;
       if (isCalled) {
-        dot.vx += ((dot.to!.x - dot.x) * 46 - dot.vx * 11.5) * step;
-        dot.vy += ((dot.to!.y - dot.y) * 46 - dot.vy * 11.5) * step;
+        // The letter follows a point that glides to the place. So the pointer can still push it.
+        dot.way = Math.min(1, dot.way + step / pace);
+        const part = smooth(dot.way);
+        const aside = Math.sin(Math.PI * part) * dot.swing;
+        const [dx, dy] = [dot.to!.x - dot.from.x, dot.to!.y - dot.from.y];
+        dot.vx += ((dot.from.x + dx * part - dy * aside - dot.x) * 210 - dot.vx * 27) * step;
+        dot.vy += ((dot.from.y + dy * part + dx * aside - dot.y) * 210 - dot.vy * 27) * step;
+      } else if (dot.to && dot.shown > 0.5) {
+        // It waits for its turn in the old word.
+        dot.vx += ((dot.from.x - dot.x) * 210 - dot.vx * 27) * step;
+        dot.vy += ((dot.from.y - dot.y) * 210 - dot.vy * 27) * step;
       } else {
+        // It starts from where the wind has brought it.
+        dot.from = { x: dot.x, y: dot.y };
         const air = wind(dot.x, dot.y, time, dot.seed * 6);
         dot.vx += (air.x - dot.vx) * 1.6 * step;
         dot.vy += (air.y - dot.vy) * 1.6 * step;
@@ -148,7 +176,7 @@ export function createLetters(canvas: HTMLCanvasElement, stage: () => HTMLElemen
       }
       dot.x += dot.vx * step;
       dot.y += dot.vy * step;
-      const goal = isCalled && Math.hypot(dot.to!.x - dot.x, dot.to!.y - dot.y) < 110 ? 1 : 0;
+      const goal = dot.to && (dot.shown > 0.5 || (isCalled && dot.way > 0.45)) ? 1 : 0;
       dot.shown += (goal - dot.shown) * Math.min(1, step * 6);
       dot.air += (Number(!dot.isSpare) - dot.air) * Math.min(1, step * 2.5);
       if (dot.to) continue;
@@ -175,7 +203,7 @@ export function createLetters(canvas: HTMLCanvasElement, stage: () => HTMLElemen
     frame ||= requestAnimationFrame(tick);
   };
 
-  const gather = (isNew: boolean) => {
+  const gather = (how: "write" | "flow" | "nudge") => {
     const box = canvas.getBoundingClientRect();
     const inner = stage()?.getBoundingClientRect();
     if (!inner) return;
@@ -185,34 +213,45 @@ export function createLetters(canvas: HTMLCanvasElement, stage: () => HTMLElemen
     if (step) small = Math.min(13, Math.max(7, step * 1.7));
     // Neighbours stay neighbours, so one word flows into the next.
     const order = [...dots].sort((a, b) => Number(Boolean(b.to)) - Number(Boolean(a.to)));
-    const chosen = order.slice(0, places.length).sort((a, b) => a.x - b.x);
+    const chosen = order.slice(0, places.length);
+    const isWritten = how === "write";
+    // A longer word needs more letters. They come out of the ones that are already there.
+    const old = chosen.filter((dot) => dot.to);
+    if (old.length)
+      for (const dot of chosen)
+        if (!dot.to) {
+          const { x, y } = old[Math.floor(Math.random() * old.length)]!;
+          Object.assign(dot, { x, y, vx: 0, vy: 0, shown: 1, air: 0 });
+        }
     const inAir = (size.width * size.height) / 5200;
     order.forEach((dot, index) => {
       if (index >= places.length) dot.to = null;
       dot.isSpare = index >= places.length + inAir;
     });
-    places.sort((a, b) => a.x - b.x);
-    chosen.forEach((dot, index) => {
-      const place = places[index]!;
+    pace = how === "nudge" ? 0.55 : 1.15;
+    const strips = Math.max(1, Math.round(Math.sqrt(places.length)));
+    const goals = inStrips(places, strips);
+    inStrips(chosen, strips).forEach((dot, index) => {
+      const place = goals[index]!;
+      const late = (place.x - area.x) / Math.max(1, area.width);
       dot.to = place;
-      dot.wait = isNew ? 0.28 + ((place.x - area.x) / Math.max(1, area.width)) * 0.55 + Math.random() * 0.16 : 0;
-      if (isNew) {
-        dot.vx += (Math.random() - 0.5) * 420;
-        dot.vy += (Math.random() - 0.6) * 420;
-      }
+      dot.from = { x: dot.x, y: dot.y };
+      dot.way = 0;
+      dot.swing = how === "flow" ? 0.16 + dot.seed * 0.12 : 0;
+      dot.wait = isWritten ? 0.2 + late * 0.5 + Math.random() * 0.16 : how === "flow" ? late * 0.3 + dot.seed * 0.12 : 0;
     });
-    if (isMotionOn()) return wake(6500);
+    if (isMotionOn()) return wake(4500);
     for (const dot of dots) dot.air = Number(!dot.isSpare);
     for (const dot of dots) if (dot.to) Object.assign(dot, dot.to, { vx: 0, vy: 0, shown: 1, wait: 0 });
     draw();
   };
 
   return {
-    /** A new word blows the old one away. A longer name only moves the letters. */
-    show(next: string, isNew: boolean) {
+    /** The first word is written out of the air. The next ones flow out of each other. */
+    show(next: string, isOtherLanguage: boolean) {
       const isFirst = !text;
       text = next;
-      const go = () => text === next && dots.length > 0 && gather(isNew || isFirst);
+      const go = () => text === next && dots.length > 0 && gather(isFirst ? "write" : isOtherLanguage ? "flow" : "nudge");
       if (!document.fonts?.load) return go();
       void document.fonts.load(`900 100px ${FONT}`, next + ALPHABETS).then(() => {
         if (!glyphs && pen) glyphs = drawGlyphs(size.scale);
@@ -235,6 +274,9 @@ export function createLetters(canvas: HTMLCanvasElement, stage: () => HTMLElemen
           vx: 0,
           vy: 0,
           to: null,
+          from: { x: 0, y: 0 },
+          way: 0,
+          swing: 0,
           glyph: Math.floor(Math.random() * [...ALPHABETS].length),
           shown: 0,
           wait: 0,
@@ -242,7 +284,7 @@ export function createLetters(canvas: HTMLCanvasElement, stage: () => HTMLElemen
           isSpare: false,
           air: 1,
         });
-      if (!isFirst && text) gather(false);
+      if (!isFirst && text) gather("nudge");
     },
     point(place: { x: number; y: number } | null) {
       if (!isMotionOn()) return;
