@@ -675,7 +675,7 @@ Under the header there is one row of tabs, the same on every main screen:
 says hello in its own words. Later the choice is in the account menu ("Learning: Polish") and in the
 settings, at `/learn`. The level, the goal, the roadmap, the mistakes and the stories belong to a language: another
 one starts from its own first question, and everything is in its place after coming back. The list comes
-from the content, so a new language needs no code. The sign-in screen names the languages too, and its mouth greets in each of them (`components/Mouth.tsx`).
+from the content, so a new language needs no code. The sign-in screen names the languages too, and greets in each of them (`components/LetterCloud.tsx`).
 
 **Today**, at the top of the home screen: how many phrases are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
@@ -864,11 +864,10 @@ Polish, articles in German, verb endings in Spanish), and a dictionary that can 
 ### Accounts
 
 **Nothing can be done before signing in.** Without an account every address opens the sign-in screen,
-and after signing in the user gets to the address they wanted. The screen is a mouth
-that puts out its tongue, and the form is printed on the tongue. The mouth says hello in every language of
-the server, by name once the name is typed: lips move with the letters (`mouth.ts`), and the letters fly
-out of it. It closes its teeth while a password is typed, frowns at a mistake, and says more when it is
-pressed. Without motion the same greetings are plain text. On a device where
+and after signing in the user gets to the address they wanted. Next to the form
+letters of many alphabets drift in the air and gather into a greeting (`letters.ts`), by name once the name is
+typed. The languages of the server are listed under it, and pressing one shows its greeting. After two rounds
+the screen rests. Without motion the word stands still. On a device where
 nobody has signed in yet the form offers to sign up, later it offers to sign in. The question "where do you start?"
 comes right after sign-up.
 

@@ -195,13 +195,7 @@ const COLUMNS = 6;
  * The pressed row grows into a curtain with the name of the next screen. The screen changes behind
  * it, and the curtain leaves in columns. Clicks go through it: nobody has to wait for the end.
  */
-export async function openWithCurtain(
-  row: Element,
-  name: string,
-  lang: string | undefined,
-  go: () => void,
-  from: "row" | "mouth" = "row",
-) {
+export async function openWithCurtain(row: Element, name: string, lang: string | undefined, go: () => void) {
   if (!isMotionOn() || document.querySelector(".curtain")) {
     go();
     return;
@@ -210,7 +204,6 @@ export async function openWithCurtain(
   const { top, right, bottom, left } = row.getBoundingClientRect();
   const curtain = document.createElement("div");
   curtain.className = "curtain";
-  curtain.dataset.from = from;
   curtain.setAttribute("aria-hidden", "true");
   const columns = Array.from({ length: COLUMNS }, () => document.createElement("i"));
   const title = document.createElement("p");
@@ -241,19 +234,14 @@ export async function openWithCurtain(
         { duration: 380, delay: 60 + index * 14, easing: "cubic-bezier(0.2, 0.8, 0.2, 1)", fill: "backwards" },
       ),
     );
-    const middle = `${left + (right - left) / 2}px ${top + (right - left) * 0.24}px`;
-    const swallowed = [
-      { clipPath: `ellipse(${(right - left) * 0.3}px ${(right - left) * 0.08}px at ${middle})` },
-      { clipPath: `ellipse(${width * 1.5}px ${height * 1.5}px at ${middle})` },
-    ];
     await curtain.animate(
-      from === "mouth" ? swallowed : [
+      [
         {
           clipPath: `inset(${Math.max(0, top)}px ${Math.max(0, width - right)}px ${Math.max(0, height - bottom)}px ${Math.max(0, left)}px)`,
         },
         { clipPath: "inset(0px)" },
       ],
-      { duration: from === "mouth" ? 620 : 320, easing: "cubic-bezier(0.7, 0, 0.15, 1)", fill: "both" },
+      { duration: 320, easing: "cubic-bezier(0.7, 0, 0.15, 1)", fill: "both" },
     ).finished;
     // Somebody was quicker and has already gone to another screen.
     if (window.location.pathname === path) go();

@@ -4,33 +4,32 @@ import { explain, MIN_PASSWORD } from "../account";
 import { api, ApiError, type Me } from "../api/client";
 import { hadAccount } from "../device";
 import { useI18n } from "../i18n";
-import { FIRST_LANGUAGES, firstName, helloTo, PHRASES } from "../greetings";
-import type { Mouth as Engine } from "../mouth";
+import { FIRST_LANGUAGES, firstName, helloTo } from "../greetings";
 import { isMotionOn, openWithCurtain } from "../motion";
 import { HOME, navigate } from "../router";
 import { Field } from "./Field";
 import { useLanguages } from "./LanguageChoice";
-import { type Line, Mouth, Said } from "./Mouth";
-import { Title } from "./Title";
+import { LetterCloud } from "./LetterCloud";
 import "../auth.css";
 
 const EMPTY = { name: "", email: "", password: "" };
 type Values = typeof EMPTY;
 
-/** The mouth goes through the greetings by itself this many times, and then waits to be pressed. */
-const ROUNDS = 2;
-const REST = 3400;
+/** The greetings change by themselves this many times. Then the screen rests. */
+const TURNS = 7;
+const READING = 4200;
 
 /** The only screen before signing in. The address stays, so the user gets where they wanted. */
 export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
   const { t, language } = useI18n();
   const [isKnown] = useState(hadAccount);
   const form = useRef<HTMLFormElement>(null);
-  const box = useRef<HTMLElement>(null);
-  const mouth = useRef<Engine>(null);
+  const stage = useRef<HTMLDivElement>(null);
   const [isNew, setIsNew] = useState(!isKnown);
   const [values, setValues] = useState<Values>(EMPTY);
   const [isChecked, setIsChecked] = useState(false);
+  /** A field is checked after the visitor has left it, not while it is being filled in. */
+  const [left, setLeft] = useState<Partial<Record<keyof Values, boolean>>>({});
 
   const send = useMutation({
     mutationFn: ({ name, email, password }: Values) =>
@@ -43,11 +42,10 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
         if (isNew) navigate(HOME);
         onSignedIn(me);
       };
-      if (!box.current) return enter();
-      mouth.current?.gape();
-      void openWithCurtain(box.current, t("helloName", { name: firstName(me.name) }), language, enter, "mouth");
+      const button = form.current?.querySelector(".entry-send");
+      if (button) void openWithCurtain(button, t("helloName", { name: firstName(me.name) }), language, enter);
+      else enter();
     },
-    onError: () => complain(),
   });
 
   const errors = {
@@ -63,73 +61,32 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
   const spoken = languages?.length ? languages : FIRST_LANGUAGES;
   const name = isNew ? firstName(values.name) : "";
 
-  // All greetings come first, then the phrases, one of each language at a time.
-  const lines = [
-    ...spoken.map((one) => ({ text: helloTo(one, name), lang: one.code, caption: one.name })),
-    ...[0, 1].flatMap((round) =>
-      spoken.flatMap(({ code }) => {
-        const phrase = PHRASES[code]?.[round];
-        return phrase ? [{ text: phrase.text, lang: code, caption: phrase.meaning[language] }] : [];
-      }),
-    ),
-  ];
-  const [turn, setTurn] = useState(0);
-  const [round, setRound] = useState({ left: ROUNDS * FIRST_LANGUAGES.length, isTyping: false });
-  const [said, setSaid] = useState<Line>({ ...lines[0]!, turn: 0 });
-  const [isSecret, setIsSecret] = useState(false);
-  const isFirst = useRef(true);
+  const [place, setPlace] = useState(0);
+  const [turns, setTurns] = useState(TURNS);
+  const current = spoken[place % spoken.length]!;
+  const hello = helloTo(current, name);
 
-  const say = (next: number) => {
-    const line = lines[next % lines.length]!;
-    setTurn(next % lines.length);
-    setSaid({ ...line, turn: said.turn + 1 });
-    mouth.current?.say(line.text);
-  };
-
-  // The first word comes when the mouth has opened.
   useEffect(() => {
-    if (!isMotionOn()) return;
+    if (!isMotionOn() || turns <= 0) return;
     const timer = setTimeout(() => {
-      isFirst.current = false;
-      say(0);
-    }, 900);
+      setTurns(turns - 1);
+      setPlace((place + 1) % spoken.length);
+    }, READING);
+    // Every typed letter starts the time again, so nothing changes under the hands.
     return () => clearTimeout(timer);
-  }, []);
-
-  // A visitor who writes the name is greeted after the last letter. Then the next language follows.
-  useEffect(() => {
-    if (isSecret || isFirst.current || round.left <= 0 || document.hidden) return;
-    const timer = setTimeout(
-      () => {
-        setRound({ left: round.left - 1, isTyping: false });
-        say((turn + 1) % spoken.length);
-      },
-      round.isTyping ? 420 : REST,
-    );
-    return () => clearTimeout(timer);
-  });
-
-  const typeName = (value: string) => {
-    set("name")(value);
-    if (value.length > values.name.length) mouth.current?.repeat(value.at(-1)!);
-    if (isMotionOn()) setRound({ left: spoken.length, isTyping: true });
-    else if (firstName(value) !== name) setSaid({ ...said, text: helloTo(spoken[0]!, firstName(value)) });
-  };
-
-  const focus = (isPassword: boolean) => {
-    setIsSecret(isPassword);
-    mouth.current?.feel(isPassword ? "sealed" : "relaxed");
-  };
-  const complain = () => {
-    mouth.current?.feel("upset");
-    setTimeout(() => mouth.current?.feel(document.activeElement?.getAttribute("name") === "password" ? "sealed" : "relaxed"), 1300);
-  };
+  }, [place, turns, name, spoken.length]);
 
   const isTaken = send.error instanceof ApiError && send.error.code === "email_taken";
 
   const set = (key: keyof Values) => (value: string) => {
     setValues({ ...values, [key]: value });
     if (send.isError) send.reset();
+  };
+
+  const typeName = (value: string) => {
+    set("name")(value);
+    // The new name is greeted in every language once.
+    setTurns(Math.max(turns, spoken.length));
   };
 
   const submit = (event: FormEvent) => {
@@ -139,40 +96,55 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
     const wrong = (Object.keys(errors) as (keyof Values)[]).find((key) => errors[key]);
     if (!wrong) return send.mutate(values);
     form.current?.querySelector<HTMLInputElement>(`[name="${wrong}"]`)?.focus();
-    complain();
   };
 
   const change = (toNew: boolean) => {
     setIsNew(toNew);
     setIsChecked(false);
+    setLeft({});
     send.reset();
   };
 
   return (
     <div className="auth" data-known={isKnown}>
-      <div className="auth-words">
-        <Title className="auth-title" text={t("welcomeTitle")} />
-        <p className="auth-about">{t("welcomeAbout")}</p>
-        <Said line={said} mouth={box} />
-      </div>
-      <Mouth
-        ref={mouth}
-        box={box}
-        labelledBy="auth-question"
-        label={t("mouth")}
-        onPress={() => {
-          setRound({ left: 0, isTyping: false });
-          say(turn + 1);
-        }}
-      >
+      <section className="auth-scene">
+        <LetterCloud text={hello} lang={current.code} stage={stage} />
+        <h1>{t("welcomeTitle")}</h1>
+        <div className="auth-stage" ref={stage}>
+          <span className="visually-hidden" lang={current.code}>
+            {hello}
+          </span>
+        </div>
+        <ul className="auth-languages" aria-label={t("welcomeLanguages")}>
+          {spoken.map((one, index) => (
+            <li key={one.code}>
+              <button
+                type="button"
+                lang={one.code}
+                aria-pressed={one === current}
+                onClick={() => {
+                  setTurns(0);
+                  setPlace(index);
+                }}
+              >
+                {one.name}
+              </button>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section className="entry" aria-labelledby="auth-question">
         <h2 id="auth-question">{t(isNew ? "signUpTitle" : "signInTitle")}</h2>
+        <p className="entry-about">{t(isNew ? "welcomeAbout" : "welcomeBack")}</p>
         <form
           ref={form}
           className="form"
           noValidate
           onSubmit={submit}
-          onFocus={({ target }) => focus((target as Element).getAttribute("name") === "password")}
-          onBlur={() => focus(false)}
+          onBlur={({ target }) => {
+            const key = target.getAttribute("name") as keyof Values | null;
+            if (key && values[key]) setLeft({ ...left, [key]: true });
+          }}
         >
           {isNew && (
             <Field
@@ -182,7 +154,7 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
               maxLength={60}
               required
               value={values.name}
-              error={isChecked ? errors.name : null}
+              error={isChecked || left.name ? errors.name : null}
               onChange={typeName}
             />
           )}
@@ -194,7 +166,7 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
             maxLength={254}
             required
             value={values.email}
-            error={isTaken ? t("emailTaken") : isChecked ? errors.email : null}
+            error={isTaken ? t("emailTaken") : isChecked || left.email ? errors.email : null}
             onChange={set("email")}
           />
           <Field
@@ -208,23 +180,23 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
             required
             value={values.password}
             hint={isNew ? t("passwordHint", { count: MIN_PASSWORD }) : undefined}
-            error={isChecked ? errors.password : null}
+            error={isChecked || left.password ? errors.password : null}
             onChange={set("password")}
           />
           <p className="form-error" role="alert">
             {send.isError && !isTaken && explain(send.error, t)}
           </p>
-          <button type="submit" className="auth-send" aria-disabled={send.isPending}>
+          <button type="submit" className="entry-send" aria-disabled={send.isPending}>
             {t(isNew ? "signUp" : "signIn")}
           </button>
-          <p className="auth-other">
+          <p className="entry-other">
             {t(isNew ? "haveAccount" : "noAccount")}{" "}
             <button type="button" className="quiet" onClick={() => change(!isNew)}>
               {t(isNew ? "signIn" : "signUp")}
             </button>
           </p>
         </form>
-      </Mouth>
+      </section>
     </div>
   );
 }

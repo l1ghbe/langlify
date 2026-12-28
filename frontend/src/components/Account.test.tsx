@@ -91,35 +91,35 @@ test("before signing in every address asks to sign in, and then opens", async ()
   expect(await screen.findByRole("heading", { name: "Настройки" })).toBeTruthy();
 });
 
-test("the mouth greets by the first name, and says more when it is pressed", async () => {
+test("the first screen greets by the first name in the chosen language", async () => {
   localStorage.clear();
   open();
   await userEvent.type(await screen.findByLabelText("Имя"), "Анна Мария");
   expect(screen.getByText("Cześć, Анна!")).toBeTruthy();
-
-  const mouth = screen.getByRole("button", { name: "Сказать ещё что-нибудь" });
-  for (const hello of ["Hallo, Анна!", "¡Hola, Анна!", "Kawa czy herbata?"]) {
-    await userEvent.click(mouth);
-    expect(screen.getByText(hello)).toBeTruthy();
-  }
-  expect(screen.getByText("Кофе или чай?")).toBeTruthy();
+  await userEvent.click(screen.getByRole("button", { name: "Deutsch" }));
+  expect(screen.getByText("Hallo, Анна!")).toBeTruthy();
   expect(sent.filter((item) => item.body)).toEqual([]);
 });
 
-test("the mouth speaks a new language without new code", async () => {
+test("a new language of the server appears on the first screen without new code", async () => {
   localStorage.clear();
   const item = (code: string, name: string, hello: string) => ({
     code, name, hello, title: { ru: name, en: name }, about: { ru: "", en: "" }, fact: { ru: "", en: "" },
     flag: { direction: "rows", bands: [{ color: "#fff", size: 1 }] },
   });
-  server["GET /languages"] = [200, [item("pl", "polski", "Cześć!"), item("fr", "français", "Bonjour !"), item("ja", "日本語", "こんにちは！")]];
+  server["GET /languages"] = [200, [item("pl", "polski", "Cześć!"), item("ja", "日本語", "こんにちは！")]];
   open();
-  await userEvent.type(await screen.findByLabelText("Имя"), "Анна");
-  const mouth = screen.getByRole("button", { name: "Сказать ещё что-нибудь" });
-  for (const hello of [/^Bonjour, Анна\s!$/, "こんにちは、Анна！"]) {
-    await userEvent.click(mouth);
-    expect(screen.getByText(hello)).toBeTruthy();
-  }
+  await userEvent.click(await screen.findByRole("button", { name: "日本語" }));
+  expect(screen.getByText("こんにちは！")).toBeTruthy();
+});
+
+test("a wrong address is explained after the field is left, not while it is typed", async () => {
+  localStorage.clear();
+  open();
+  await userEvent.type(await screen.findByLabelText("Почта"), "anna@");
+  expect(screen.queryByText(/Проверь почту/)).toBeNull();
+  await userEvent.tab();
+  expect(screen.getByText(/Проверь почту/)).toBeTruthy();
 });
 
 test("a new account speaks the chosen language and starts at home", async () => {
