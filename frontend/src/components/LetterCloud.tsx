@@ -44,5 +44,5 @@ export function LetterCloud({ text, lang, stage }: Props) {
     shown.current = lang;
   }, [text, lang]);
 
-  return <canvas ref={canvas} className="letters" aria-hidden="true" />;
+  return <canvas ref={canvas} className="letter-cloud" aria-hidden="true" />;
 }
