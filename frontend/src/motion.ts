@@ -1,3 +1,5 @@
+import { useSyncExternalStore } from "react";
+
 /**
  * The switch for all motion. It belongs to the device and not to the user, because it is about the
  * battery: the same person may want motion on a laptop and none on an old phone.
@@ -29,6 +31,15 @@ function apply(setting: MotionSetting) {
 }
 
 export const isMotionOn = () => document.documentElement.dataset.motion === "on";
+
+/** For a component that shows something else without motion. */
+export function useMotion() {
+  return useSyncExternalStore((onChange) => {
+    const observer = new MutationObserver(onChange);
+    observer.observe(document.documentElement, { attributeFilter: ["data-motion"] });
+    return () => observer.disconnect();
+  }, isMotionOn);
+}
 
 export function setMotion(setting: MotionSetting) {
   try {

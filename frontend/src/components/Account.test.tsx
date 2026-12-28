@@ -113,6 +113,18 @@ test("a new language of the server appears on the first screen without new code"
   expect(screen.getByText("こんにちは！")).toBeTruthy();
 });
 
+test("where the system asks for less motion, the greetings can be started and paused", async () => {
+  localStorage.clear();
+  document.documentElement.dataset.motion = "off";
+  open();
+  await userEvent.click(await screen.findByRole("button", { name: "Включить анимацию" }));
+  expect(document.documentElement.dataset.motion).toBe("on");
+  expect(screen.getByText("Hallo!")).toBeTruthy();
+  await userEvent.click(await screen.findByRole("button", { name: "Остановить" }));
+  expect(screen.getByRole("button", { name: "Включить анимацию" })).toBeTruthy();
+  document.documentElement.dataset.motion = "off";
+});
+
 test("a wrong address is explained after the field is left, not while it is typed", async () => {
   localStorage.clear();
   open();

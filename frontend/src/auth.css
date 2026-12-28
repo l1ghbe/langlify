@@ -91,6 +91,27 @@
   color: var(--green);
 }
 
+/* Stands apart from the languages, so nobody takes it for one of them. */
+.auth-motion {
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 4px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--mint);
+  font-size: 16px;
+}
+
+/* Nothing moves: the button is the way to start it. */
+[data-motion="off"] .auth-motion {
+  color: var(--pink);
+  font-weight: 600;
+}
+
 .entry {
   position: relative;
   padding: 32px var(--edge) 40px;
@@ -316,6 +337,10 @@
   .auth-languages button:not([aria-pressed="true"]):hover {
     border-color: white;
     background: rgb(207 229 220 / 0.14);
+  }
+
+  .auth-motion:hover {
+    color: white;
   }
 
   .entry-send:hover {

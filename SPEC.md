@@ -869,7 +869,8 @@ letters of many alphabets drift in the air and gather into a greeting (`letters.
 typed. Every three seconds the letters flow into
 the greeting of the next language of the server, round and round. The languages are buttons under the word:
 pink is the chosen one, and a pressed one stays longer. The parts of the form glide between sign-in and
-sign-up. Without motion the word stands still. On a device where
+sign-up. Where the
+system asks for less motion the word stands still, and a button on the screen starts it. On a device where
 nobody has signed in yet the form offers to sign up, later it offers to sign in. The question "where do you start?"
 comes right after sign-up.
 

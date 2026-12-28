@@ -5,7 +5,7 @@ import { api, ApiError, type Me } from "../api/client";
 import { hadAccount } from "../device";
 import { useI18n } from "../i18n";
 import { FIRST_LANGUAGES, firstName, helloTo } from "../greetings";
-import { flowFrom, isMotionOn, openWithCurtain } from "../motion";
+import { flowFrom, openWithCurtain, setMotion, useMotion } from "../motion";
 import { HOME, navigate } from "../router";
 import { Field } from "./Field";
 import { useLanguages } from "./LanguageChoice";
@@ -68,12 +68,15 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
   const [place, setPlace] = useState(0);
   const [time, setTime] = useState(READING);
   const [isHeld, setIsHeld] = useState(false);
+  const [isPaused, setIsPaused] = useState(false);
+  const hasMotion = useMotion();
+  const isPlaying = hasMotion && !isPaused;
   const current = spoken[place % spoken.length]!;
   const hello = helloTo(current, name);
 
   // Round and round, through as many languages as the server has.
   useEffect(() => {
-    if (!isMotionOn() || isHeld || spoken.length < 2) return;
+    if (!isPlaying || isHeld || spoken.length < 2) return;
     const timer = setInterval(() => {
       if (document.hidden) return;
       setTime(READING);
@@ -81,7 +84,7 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
     }, time);
     // Every typed letter starts the time again, so nothing changes under the hands.
     return () => clearInterval(timer);
-  }, [place, time, isHeld, name, spoken.length]);
+  }, [place, time, isHeld, isPlaying, name, spoken.length]);
 
   const isTaken = send.error instanceof ApiError && send.error.code === "email_taken";
 
@@ -132,6 +135,24 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
             setPlace(index);
           }}
         />
+        {/* The system may ask for less motion, and then the word stands still. Here it can be started. */}
+        <button
+          type="button"
+          className="auth-motion"
+          onClick={() => {
+            setIsPaused(isPlaying);
+            if (isPlaying) return;
+            setMotion("on");
+            setTime(READING);
+            // The answer to the click is seen at once.
+            setPlace((place + 1) % spoken.length);
+          }}
+        >
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="currentColor">
+            <path d={isPlaying ? "M3 2h4v12H3zM9 2h4v12H9z" : "M4 1.5v13l10-6.5z"} />
+          </svg>
+          {t(isPlaying ? "motionPause" : "motionStart")}
+        </button>
       </section>
       <section className="entry" ref={entry} aria-labelledby="auth-question">
         <h2 id="auth-question">{t(isNew ? "signUpTitle" : "signInTitle")}</h2>
