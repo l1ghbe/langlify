@@ -749,6 +749,7 @@ language of motion, not a set of fades:
 - The setting is "like the system", on or off. It is kept on the device, not in the account: it is
   about the battery. `/?motion=on` and `/?motion=off` change it too.
 - No library: the browser's own animations and one variable font are enough.
+- One look for all screens: five text sizes, 12 px corners for what is pressed, 4 px for a marked piece of a word, and 2 px lines. They are variables at the top of `styles.css`.
 
 ### Sound
 

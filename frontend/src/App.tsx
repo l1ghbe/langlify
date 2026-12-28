@@ -125,6 +125,7 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted, onLea
           key="today"
           skillCode={null}
           back={{ href: HOME, title: t("myWay") }}
+          following={following(home, "")}
           story={storyLink(home, me)}
         />
       );

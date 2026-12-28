@@ -32,6 +32,10 @@ def get_settings() -> Settings:
     return Settings()
 
 
-@lru_cache
+# Made once at the start. Made at the first use, two requests at the same time got two keys,
+# and one of the new sessions was lost at once.
+_RANDOM_SECRET = secrets.token_urlsafe(48)
+
+
 def get_jwt_secret() -> str:
-    return get_settings().jwt_secret or secrets.token_urlsafe(48)
+    return get_settings().jwt_secret or _RANDOM_SECRET

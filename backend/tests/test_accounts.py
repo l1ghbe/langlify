@@ -5,6 +5,7 @@ from fastapi.testclient import TestClient
 from sqlalchemy import Connection, select
 from sqlalchemy.orm import Session
 
+from app.config import Settings, get_jwt_secret
 from app.db.models import Attempt, RefreshToken, User
 from tests.conftest import Clock
 
@@ -200,3 +201,8 @@ def test_another_site_cannot_change_anything(visitor: TestClient) -> None:
     for origin, status in (("https://evil.example", 403), ("null", 403), ("http://localhost", 200)):
         response = visitor.patch("/api/me", json=change, headers={"Origin": origin})
         assert response.status_code == status, origin
+
+
+def test_all_requests_get_the_same_key_when_none_is_set(monkeypatch):
+    monkeypatch.setattr("app.config.get_settings", lambda: Settings(jwt_secret=""))
+    assert get_jwt_secret() == get_jwt_secret() != ""
