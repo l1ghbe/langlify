@@ -1,6 +1,7 @@
 from datetime import timedelta
 from typing import Any
 
+import pytest
 from fastapi.testclient import TestClient
 from sqlalchemy import Connection, select
 from sqlalchemy.orm import Session
@@ -203,6 +204,6 @@ def test_another_site_cannot_change_anything(visitor: TestClient) -> None:
         assert response.status_code == status, origin
 
 
-def test_all_requests_get_the_same_key_when_none_is_set(monkeypatch):
+def test_all_requests_get_the_same_key_when_none_is_set(monkeypatch: pytest.MonkeyPatch) -> None:
     monkeypatch.setattr("app.config.get_settings", lambda: Settings(jwt_secret=""))
     assert get_jwt_secret() == get_jwt_secret() != ""
