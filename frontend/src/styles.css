@@ -99,8 +99,6 @@ main:focus {
 .field-row,
 .select-button,
 .select-list,
-.tab,
-.tab-block,
 .listen {
   border-radius: var(--round);
 }
@@ -148,6 +146,18 @@ main:focus {
   align-items: center;
   min-height: 44px;
   color: var(--pink);
+}
+
+/* Large letters have empty space on their left side. Without this they start to the right of all else. */
+:is(.today h1, .screen-title, .rule-name, .notice h1, .finish h1, .learn > h1, .language h1, .phrase, .sentence-task) {
+  margin-left: -0.03em;
+}
+
+.logo {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
 }
 
 .brand {
@@ -559,7 +569,7 @@ main {
 }
 
 /* A phone: four links under the thumb instead of three rows of tabs. */
-.tabs.bar .tab {
+.tabs.bar :is(.tab, .tab-block) {
   border-radius: var(--round);
 }
 
@@ -1840,7 +1850,7 @@ html[data-motion="off"] .finish::before {
   position: relative;
   display: flex;
   flex-wrap: wrap;
-  gap: 4px;
+  gap: 0 28px;
   margin: 12px 0 8px;
   padding: 4px 0;
   isolation: isolate;
@@ -1851,7 +1861,7 @@ html[data-motion="off"] .finish::before {
   display: flex;
   align-items: center;
   min-height: 44px;
-  padding: 0 14px 2px;
+  padding: 0 0 2px;
   font-size: var(--size-text);
   font-weight: 700;
   color: var(--pink);
@@ -1859,6 +1869,10 @@ html[data-motion="off"] .finish::before {
 }
 
 .tab[aria-current] {
+  color: white;
+}
+
+.bar .tab[aria-current] {
   color: var(--green);
 }
 
@@ -1866,18 +1880,8 @@ html[data-motion="off"] .finish::before {
   outline-offset: -3px;
 }
 
-/* The first name stands in line with the title under it. */
-.tabs:not(.bar) {
-  margin-inline: -14px;
-}
-
-@media (max-width: 899px) {
-  .tabs:not(.bar) {
-    margin-inline: -11px;
-  }
-}
-
-/* It lies under the open tab and slides to the next one. */
+/* It slides to the open tab. A line and not a filled plate: so every name starts exactly where the
+ * logo, the title and the buttons start. On a phone the bar has no such edge, and has the plate. */
 .tab-block {
   position: absolute;
   z-index: -1;
@@ -1885,12 +1889,18 @@ html[data-motion="off"] .finish::before {
   left: 0;
   /* A real width and not a stretched pixel: the corners stay round. */
   width: calc(var(--width) * 1px);
-  height: 44px;
+  height: 3px;
+  margin-top: 38px;
   background: var(--pink);
   transform: translate(var(--x), var(--y));
   transition:
     transform 700ms var(--spring),
     width 700ms var(--spring);
+}
+
+.bar .tab-block {
+  height: 48px;
+  margin-top: 0;
 }
 
 /* On a phone all tabs are in sight, in two rows. One that has to be looked for is never found. */
@@ -5018,7 +5028,7 @@ main[data-from="left"] > :is(.map, .home) {
   .start-answer:hover,
   .exam-session:not([aria-pressed="true"]):hover,
   .tab:not([aria-current]):hover {
-    background: rgb(255 176 208 / 0.14);
+    color: white;
   }
 
   /* The ending lands on its block again, as in practice. */

@@ -13,6 +13,7 @@ import {
 import { rememberAccount } from "./device";
 import { AccountMenu } from "./components/AccountMenu";
 import { AuthScreen } from "./components/AuthScreen";
+import { Brand } from "./components/Brand";
 import { ComparisonScreen } from "./components/ComparisonScreen";
 import { ExamPractice } from "./components/ExamPractice";
 import { ExamScreen } from "./components/ExamScreen";
@@ -307,7 +308,7 @@ function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
       <div className="page">
         <header>
           <Link className="brand" href={HOME}>
-            {productName}
+            <Brand name={productName} />
           </Link>
           <AccountMenu
             name={me.name}
@@ -370,7 +371,9 @@ function SignedOut({ language, onLanguage, onSignedIn }: SignedOutProps) {
   return (
     <div className="page">
       <header>
-        <span className="brand">{productName}</span>
+        <span className="brand">
+          <Brand name={productName} />
+        </span>
         <Select
           label={t("languageLabel")}
           value={language}
