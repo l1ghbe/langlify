@@ -53,6 +53,11 @@
   pointer-events: none;
 }
 
+/* Nobody has said it yet. */
+[data-motion="on"] .said[data-turn="0"] {
+  visibility: hidden;
+}
+
 .said-text {
   display: flex;
   flex-wrap: wrap;

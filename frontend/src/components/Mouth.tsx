@@ -110,7 +110,7 @@ export function Said({ line, mouth }: { line: Line; mouth: RefObject<HTMLElement
   const words = line.text.split(/[ \u00a0]/);
   let place = 0;
   return (
-    <p className="said">
+    <p className="said" data-turn={line.turn}>
       <span className="visually-hidden" lang={line.lang}>
         {line.text}
       </span>
