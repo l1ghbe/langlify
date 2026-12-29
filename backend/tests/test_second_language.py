@@ -56,7 +56,7 @@ def test_german_has_its_own_topics(client: TestClient) -> None:
     client.patch("/api/me", json={"target_language": "de", "level": "A0"})
     home = client.get("/api/home").json()
     assert (home["letters"], home["exams"], home["due"]) == ("äöüß", [], 0)
-    assert home["next_topic"]["code"] == "de.sounds.marks"
+    assert home["next_topic"]["code"] == "de.sounds.alphabet"
     answer = client.post("/api/exercises/de-acc-001/attempts", json={"answer": "einen"}).json()
     assert answer["verdict"] == "correct"
 
