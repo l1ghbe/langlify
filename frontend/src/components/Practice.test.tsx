@@ -12,6 +12,7 @@ const rule: Rule = {
   kind: "rule",
   name: "biernik",
   title: "Винительный падеж",
+  phrases: [],
   idea: { text: "Идея", example: { text: "Piję kaw[ę].", translation: "Я пью кофе." } },
   when: [],
   signals: [],
@@ -263,6 +264,7 @@ test("a word topic starts with its words and asks for a word", async () => {
     name: "napoje",
     title: "Напитки",
     about: "Двенадцать слов",
+    phrases: [],
     words: [
       {
         word: "kawa",

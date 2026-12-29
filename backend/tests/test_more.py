@@ -11,7 +11,8 @@ FOOD = "pl.words.food"
 def _part(client: TestClient, code: str) -> dict[str, int]:
     sections = client.get("/api/home").json()["sections"]
     parts = (part for section in sections for topic in section["topics"] for part in topic["parts"])
-    return next(part for part in parts if part["code"] == code)
+    found: dict[str, int] = next(part for part in parts if part["code"] == code)
+    return found
 
 
 def test_every_list_of_words_makes_a_drill() -> None:

@@ -79,9 +79,7 @@ def word_drill(page: WordPage) -> list[ChoiceExercise]:
                 accepted=[form],
                 translation=word.example.translation,
                 reason=reason,
-                mistakes={
-                    other_form: _meaning(other, other_form) for other, other_form in wrong
-                },
+                mistakes={other_form: _meaning(other, other_form) for other, other_form in wrong},
                 checks=page.checks,
                 human_reviewed=page.human_reviewed,
             )

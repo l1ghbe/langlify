@@ -113,6 +113,7 @@ beforeEach(() => {
     name: `Правило ${code}`,
     title: "",
     about: "",
+    phrases: [],
     words: [],
   }));
   vi.spyOn(api, "skill").mockImplementation(async (code) => ({

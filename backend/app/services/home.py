@@ -142,9 +142,7 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
         .group_by(Skill.code, Topic.code, Level.position)
         .order_by(Level.position, Skill.position)
     ).all()
-    roadmap = [
-        PartProgress(skill, topic, *counts) for skill, topic, *counts, _ in rows
-    ]
+    roadmap = [PartProgress(skill, topic, *counts) for skill, topic, *counts, _ in rows]
     last_attempts = {skill.code: last for skill, *_, last in rows if last is not None}
 
     by_topic: defaultdict[str, list[PartProgress]] = defaultdict(list)

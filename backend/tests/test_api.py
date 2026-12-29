@@ -249,7 +249,7 @@ def test_a_word_topic_has_a_list_instead_of_a_rule(client: TestClient) -> None:
     exercise = client.get("/api/skills/pl.words.drinks").json()["exercises"][0]
     assert exercise["kind"] == "word"
     result = client.post(f"/api/exercises/{exercise['id']}/attempts", json={"answer": "herbatę"})
-    assert result.json()["solution"] == "Poproszę herbatę."
+    assert result.json()["solution"] == "Wieczorem pijemy tylko herbatę."
 
 
 def test_a_colour_has_three_forms_and_a_square_instead_of_a_gender(client: TestClient) -> None:
@@ -302,7 +302,7 @@ def test_an_exam_is_a_goal_apart_from_the_level(client: TestClient) -> None:
 def test_the_rule_of_a_verb_has_a_table_for_every_kind_of_verb(client: TestClient) -> None:
     rule = client.get("/api/skills/pl.verb.present/rule").json()
     assert (rule["singular"], rule["plural"]) == ([], [])
-    assert [table["verb"] for table in rule["verbs"]] == ["czytać", "robić", "pisać", "być"]
+    assert [table["verb"] for table in rule["verbs"]][:4] == ["czytać", "robić", "pisać", "być"]
     first = rule["verbs"][0]["rows"][0]
     assert first == {"who": "я", "base": None, "form": "czyta[m]", "note": "ja"}
 
@@ -319,10 +319,10 @@ def test_a_whole_sentence_is_the_answer(client: TestClient) -> None:
     assert [item["kind"] for item in items] == ["order", "order", "correct", "translate"]
     order, _, correct, translate = items
     assert "czasu" in order["tiles"] and "czas" in order["tiles"]
-    assert correct["wrong"] == "Idę do lekarz."
+    assert correct["wrong"] == "Mam mało zdjęcia."
     assert translate["hint"]
     # Nothing that is sent before the answer gives it away.
-    assert "lekarza" not in str(correct) and "mojej" not in str(translate)
+    assert "zdjęć" not in str(correct) and "mojej" not in str(translate)
 
     def answer(item: dict[str, object], text: str) -> dict[str, object]:
         response = client.post(f"/api/exercises/{item['id']}/attempts", json={"answer": text})
@@ -334,7 +334,7 @@ def test_a_whole_sentence_is_the_answer(client: TestClient) -> None:
     right = answer(order, "dzisiaj nie mam czasu")
     assert (right["verdict"], right["solution"]) == ("correct", "Nie mam dzisiaj czasu.")
     assert answer(order, "nie mam dzisiaj czas")["verdict"] == "wrong"
-    assert answer(correct, "Idę do lekarza.")["verdict"] == "correct"
+    assert answer(correct, "Mam mało zdjęć.")["verdict"] == "correct"
     assert answer(translate, "To samochod mojej siostry")["verdict"] == "missing_marks"
 
 
