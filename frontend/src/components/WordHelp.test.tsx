@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
+import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, expect, test, vi } from "vitest";
 import { api } from "../api/client";
 import { GlossaryContext, placesOf, rangeOf } from "../words";
@@ -16,14 +16,17 @@ const show = async () => {
     ich: { meaning: "I", base: null },
     wohne: { meaning: "live", base: "wohnen" },
   });
+  const client = new QueryClient();
   render(
-    <QueryClientProvider client={new QueryClient()}>
+    <QueryClientProvider client={client}>
       <GlossaryContext value={true}>
         <WordHelp language="de" />
         <Example example={{ text: "Ich wohn[e] in Berlin.", translation: "I live in Berlin." }} />
       </GlossaryContext>
     </QueryClientProvider>,
   );
+  await waitFor(() => expect(client.getQueriesData({ queryKey: ["words"] })[0]?.[1]).toBeDefined());
+  // The answer is here, and one moment later it is on the page.
   await waitForWords();
 };
 const waitForWords = () => act(async () => void (await new Promise((done) => setTimeout(done, 0))));
