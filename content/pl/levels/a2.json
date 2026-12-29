@@ -503,6 +503,74 @@
               "topic": "pl.words.travel"
             }
           ]
+        },
+        {
+          "id": "announcements",
+          "title": {
+            "ru": "Объявления",
+            "en": "Announcements"
+          },
+          "lines": [
+            {
+              "speaker": "Dworzec",
+              "text": "Uwaga, autobus do Lublina odjedzie dziś za piętnaście szósta ze stanowiska czwartego."
+            },
+            {
+              "speaker": "Sklep",
+              "text": "Drodzy klienci, za kwadrans zamykamy sklep. Prosimy podejść do kasy."
+            },
+            {
+              "speaker": "Poczta głosowa",
+              "text": "Tu numer dwieście osiem, trzysta czternaście, dziewięćdziesiąt. Proszę zostawić wiadomość."
+            }
+          ],
+          "questions": [
+            {
+              "id": "1",
+              "text": "O której odjedzie autobus?",
+              "options": [
+                "O 5:45",
+                "O 6:15",
+                "O 5:15"
+              ],
+              "answer": "O 5:45",
+              "why": {
+                "ru": "za piętnaście szósta: без пятнадцати шесть.",
+                "en": "za piętnaście szósta is a quarter to six."
+              },
+              "topic": "pl.number.time"
+            },
+            {
+              "id": "2",
+              "text": "Co mają zrobić klienci?",
+              "options": [
+                "Wrócić jutro",
+                "Zapłacić za zakupy",
+                "Czekać kwadrans"
+              ],
+              "answer": "Zapłacić za zakupy",
+              "why": {
+                "ru": "Просят подойти к кассе: магазин закроется через пятнадцать минут.",
+                "en": "They are asked to go to the till: the shop closes in fifteen minutes."
+              },
+              "topic": "pl.words.services"
+            },
+            {
+              "id": "3",
+              "text": "Jaki to numer?",
+              "options": [
+                "208 304 90",
+                "280 314 19",
+                "208 314 90"
+              ],
+              "answer": "208 314 90",
+              "why": {
+                "ru": "czternaście это 14, а cztery 4. dziewięćdziesiąt это 90, dziewiętnaście 19.",
+                "en": "czternaście is 14, cztery is 4. dziewięćdziesiąt is 90, dziewiętnaście is 19."
+              },
+              "topic": "pl.number.count"
+            }
+          ]
         }
       ]
     },

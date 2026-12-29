@@ -441,6 +441,74 @@
               "topic": "pl.case.instrumental"
             }
           ]
+        },
+        {
+          "id": "numbers",
+          "title": {
+            "ru": "Числа на слух",
+            "en": "Numbers by ear"
+          },
+          "lines": [
+            {
+              "speaker": "Marta",
+              "text": "Mój numer to sześćset dwa, sto pięćdziesiąt, trzydzieści cztery."
+            },
+            {
+              "speaker": "Kasjer",
+              "text": "To będzie czterdzieści siedem złotych i pięćdziesiąt groszy."
+            },
+            {
+              "speaker": "Ola",
+              "text": "Spotkajmy się o wpół do ósmej."
+            }
+          ],
+          "questions": [
+            {
+              "id": "1",
+              "text": "Numer telefonu Marty:",
+              "options": [
+                "602 115 34",
+                "602 150 34",
+                "612 150 43"
+              ],
+              "answer": "602 150 34",
+              "why": {
+                "ru": "sto pięćdziesiąt это 150, а sto piętnaście 115.",
+                "en": "sto pięćdziesiąt is 150, sto piętnaście is 115."
+              },
+              "topic": "pl.number.count"
+            },
+            {
+              "id": "2",
+              "text": "Ile trzeba zapłacić?",
+              "options": [
+                "47,50 zł",
+                "74,50 zł",
+                "47,15 zł"
+              ],
+              "answer": "47,50 zł",
+              "why": {
+                "ru": "Сначала десятки, как в русском: czterdzieści siedem это 47.",
+                "en": "The tens come first, as in English: czterdzieści siedem is 47."
+              },
+              "topic": "pl.number.count"
+            },
+            {
+              "id": "3",
+              "text": "O której chce się spotkać Ola?",
+              "options": [
+                "O 8:30",
+                "O 8:00",
+                "O 7:30"
+              ],
+              "answer": "O 7:30",
+              "why": {
+                "ru": "wpół do ósmej: половина восьмого, 7:30.",
+                "en": "wpół do ósmej is half past seven: half of the way to eight."
+              },
+              "topic": "pl.number.time"
+            }
+          ]
         }
       ]
     },
@@ -699,7 +767,7 @@
               ],
               "answer": "była",
               "why": {
-                "ru": "Прошедшее время знает род, как в русском: была, была.",
+                "ru": "Прошедшее время знает род: он był, она była.",
                 "en": "The past tense shows a man or a woman: był, była."
               },
               "topic": "pl.verb.past"
@@ -829,7 +897,7 @@
           "questions": [
             {
               "id": "1",
-              "text": "Tata mojej mamy to mój ___.",
+              "text": "Brat mojej mamy to mój ___.",
               "options": [
                 "wujek",
                 "dziadek",
