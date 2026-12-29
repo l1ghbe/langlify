@@ -7,32 +7,32 @@
     {
       "id": "pl-pma-001",
       "kind": "word",
-      "before": "Idę do ",
-      "after": ".",
+      "before": "Wracam do ",
+      "after": " o drugiej.",
       "options": [
-        "szkołę",
-        "szkole",
-        "szkoły"
+        "pracę",
+        "pracy",
+        "pracą"
       ],
       "accepted": [
-        "szkoły"
+        "pracy"
       ],
       "translation": {
-        "ru": "Я иду в школу.",
-        "en": "I am going to school."
+        "ru": "Я возвращаюсь на работу в два.",
+        "en": "I am going back to work at two."
       },
       "reason": {
-        "ru": "Подсказка это do: после него dopełniacz, szkoła → szkoły.",
-        "en": "The clue is do: it takes the genitive, szkoła → szkoły."
+        "ru": "Подсказка это do: после него dopełniacz, praca → pracy.",
+        "en": "The clue is do: it takes the genitive, praca → pracy."
       },
       "mistakes": {
-        "szkołę": {
-          "ru": "Это biernik. Do всегда требует dopełniacz: szkoły.",
-          "en": "This is the accusative. Do always takes the genitive: szkoły."
+        "pracę": {
+          "ru": "Это biernik: mam pracę. Do всегда требует dopełniacz: pracy.",
+          "en": "This is the accusative: mam pracę. Do always takes the genitive: pracy."
         },
-        "szkole": {
-          "ru": "Szkole отвечает на «где»: w szkole. А здесь «куда» с do.",
-          "en": "Szkole answers “where”: w szkole. Here it is “where to” with do."
+        "pracą": {
+          "ru": "Pracą отвечает на «чем»: interesuję się pracą. А здесь do: pracy.",
+          "en": "Pracą is the instrumental, “with work”. Here do needs pracy."
         }
       },
       "checks": [
@@ -171,7 +171,7 @@
       ],
       "translation": {
         "ru": "Я живу в Кракове.",
-        "en": "I live in Krakow."
+        "en": "I live in Kraków."
       },
       "reason": {
         "ru": "W «где» требует miejscownik: w Krakowie. В русском тоже -е.",
@@ -273,32 +273,32 @@
     {
       "id": "pl-pma-008",
       "kind": "word",
-      "before": "Rozmawiam z ",
+      "before": "Byłam w kinie z ",
       "after": ".",
       "options": [
-        "siostrę",
-        "siostrą",
-        "siostry"
+        "córki",
+        "córkę",
+        "córką"
       ],
       "accepted": [
-        "siostrą"
+        "córką"
       ],
       "translation": {
-        "ru": "Я разговариваю с сестрой.",
-        "en": "I am talking to my sister."
+        "ru": "Я была в кино с дочерью. (Говорит женщина.)",
+        "en": "I was at the cinema with my daughter. (A woman says this.)"
       },
       "reason": {
-        "ru": "Z «с кем» требует narzędnik: z siostrą.",
-        "en": "Z meaning “with” takes the instrumental: z siostrą."
+        "ru": "Z «с кем» требует narzędnik: z córką.",
+        "en": "Z meaning “with” takes the instrumental: z córką."
       },
       "mistakes": {
-        "siostrę": {
-          "ru": "Siostrę это biernik: mam siostrę.",
-          "en": "Siostrę is the accusative: mam siostrę."
+        "córki": {
+          "ru": "Córki значит «дочери»: одной дочери или несколько дочерей.",
+          "en": "Córki is “of a daughter” or “daughters”."
         },
-        "siostry": {
-          "ru": "Siostry значит «сёстры» или «сестры».",
-          "en": "Siostry is “sisters” or “of a sister”."
+        "córkę": {
+          "ru": "Córkę это biernik: mam córkę.",
+          "en": "Córkę is the accusative: mam córkę."
         }
       },
       "checks": [
@@ -414,7 +414,13 @@
       "accepted": [
         "Nie mam dzisiaj czasu",
         "Dzisiaj nie mam czasu",
-        "Nie mam czasu dzisiaj"
+        "Nie mam czasu dzisiaj",
+        "Czasu dzisiaj nie mam",
+        "Czasu nie mam dzisiaj",
+        "Dzisiaj czasu nie mam",
+        "Czasu dzisiaj nie mam.",
+        "Czasu nie mam dzisiaj.",
+        "Dzisiaj czasu nie mam."
       ],
       "extra": [
         "czas"

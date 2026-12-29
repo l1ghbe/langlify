@@ -10,8 +10,8 @@
     {
       "id": "de-prt-001",
       "kind": "ending",
-      "before": "Ich wohn",
-      "after": " in Berlin.",
+      "before": "Ich trink",
+      "after": " nur Wasser.",
       "options": [
         "st",
         "t",
@@ -21,8 +21,8 @@
         "e"
       ],
       "translation": {
-        "ru": "Я живу в Берлине.",
-        "en": "I live in Berlin."
+        "ru": "Я пью только воду.",
+        "en": "I only drink water."
       },
       "reason": {
         "ru": "С ich окончание -e.",
@@ -30,12 +30,12 @@
       },
       "mistakes": {
         "st": {
-          "ru": "-st говорят о «ты»: du wohnst.",
-          "en": "-st goes with du: du wohnst."
+          "ru": "-st говорят о «ты»: du trinkst.",
+          "en": "-st goes with du: du trinkst."
         },
         "t": {
-          "ru": "-t говорят о «он, она»: er wohnt.",
-          "en": "-t goes with er and sie: er wohnt."
+          "ru": "-t говорят о «он, она»: er trinkt.",
+          "en": "-t goes with er and sie: er trinkt."
         }
       },
       "checks": [
@@ -201,7 +201,7 @@
       "id": "de-prt-006",
       "kind": "word",
       "before": "Ich ",
-      "after": " Anna.",
+      "after": " heute zu Hause.",
       "options": [
         "bin",
         "ist",
@@ -211,21 +211,21 @@
         "bin"
       ],
       "translation": {
-        "ru": "Я Анна.",
-        "en": "I am Anna."
+        "ru": "Я сегодня дома.",
+        "en": "I am at home today."
       },
       "reason": {
-        "ru": "По-русски глагола нет, а в немецком нужен: ich bin.",
-        "en": "Ich bin is “I am”."
+        "ru": "Sein: ich bin, du bist, er ist.",
+        "en": "Sein: ich bin, du bist, er ist."
       },
       "mistakes": {
         "ist": {
-          "ru": "Ist бывает с er и sie.",
-          "en": "Ist goes with er and sie, like “is”."
+          "ru": "Ist говорят о «он, она»: er ist zu Hause.",
+          "en": "Ist goes with er and sie: er ist zu Hause."
         },
         "bist": {
-          "ru": "Bist бывает с du.",
-          "en": "Bist goes with du."
+          "ru": "Bist говорят о «ты»: du bist zu Hause.",
+          "en": "Bist goes with du: du bist zu Hause."
         }
       },
       "checks": [
@@ -352,32 +352,32 @@
     {
       "id": "de-prt-010",
       "kind": "word",
-      "before": "Er ",
-      "after": " gut Deutsch.",
+      "before": "Anna ",
+      "after": " jeden Abend ein Buch.",
       "options": [
-        "sprecht",
-        "sprechen",
-        "spricht"
+        "lest",
+        "lesen",
+        "liest"
       ],
       "accepted": [
-        "spricht"
+        "liest"
       ],
       "translation": {
-        "ru": "Он хорошо говорит по-немецки.",
-        "en": "He speaks German well."
+        "ru": "Анна каждый вечер читает книгу.",
+        "en": "Anna reads a book every evening."
       },
       "reason": {
-        "ru": "В sprechen с du и er гласный e меняется на i: spricht.",
-        "en": "In sprechen the e turns into i with du and er: spricht."
+        "ru": "Lesen меняет e на ie: sie liest.",
+        "en": "Lesen changes e to ie: sie liest."
       },
       "mistakes": {
-        "sprecht": {
-          "ru": "Sprecht бывает с ihr.",
-          "en": "Sprecht goes with ihr."
+        "lest": {
+          "ru": "Lest говорят о «вы», нескольким друзьям: ihr lest.",
+          "en": "Lest goes with ihr: ihr lest."
         },
-        "sprechen": {
-          "ru": "Sprechen бывает с wir и sie.",
-          "en": "Sprechen goes with wir and with “they”."
+        "lesen": {
+          "ru": "Lesen говорят о «мы» и «они».",
+          "en": "Lesen goes with “we” and “they”."
         }
       },
       "checks": [
@@ -391,21 +391,20 @@
       "id": "de-prt-011",
       "kind": "order",
       "accepted": [
-        "Heute gehe ich ins Kino.",
-        "Ich gehe heute ins Kino.",
-        "Ins Kino gehe ich heute."
+        "Am Abend kocht mein Vater.",
+        "Mein Vater kocht am Abend."
       ],
       "extra": [
-        "geht",
-        "gehst"
+        "kochen",
+        "koche"
       ],
       "translation": {
-        "ru": "Сегодня я иду в кино.",
-        "en": "Today I am going to the cinema."
+        "ru": "Вечером готовит мой папа.",
+        "en": "My father cooks in the evening."
       },
       "reason": {
-        "ru": "Глагол на втором месте: heute gehe ich или ich gehe heute.",
-        "en": "The verb is second: heute gehe ich, or ich gehe heute."
+        "ru": "Папа это «он»: er kocht.",
+        "en": "My father is “he”: er kocht."
       },
       "checks": [
         "dictionary",

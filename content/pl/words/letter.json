@@ -176,7 +176,7 @@
       "example": {
         "text": "Proszę o szybką [odpowiedź].",
         "translation": {
-          "ru": "Прошу быстро ответить.",
+          "ru": "Прошу ответить как можно скорее.",
           "en": "Please reply quickly."
         }
       }
@@ -188,15 +188,217 @@
         "en": "Yours faithfully"
       },
       "example": {
-        "text": "Z [poważaniem], Anna Nowak",
+        "text": "Z [poważaniem] Anna Nowak",
         "translation": {
           "ru": "С уважением, Анна Новак",
           "en": "Yours faithfully, Anna Nowak"
         }
       },
       "note": {
-        "ru": "Конец официального письма, без точки.",
-        "en": "The end of a formal letter."
+        "ru": "Конец официального письма. Без запятой и без точки, имя пишут с новой строки.",
+        "en": "The end of a formal letter. No comma and no full stop: the name goes on a new line."
+      }
+    },
+    {
+      "word": "dotyczy",
+      "meaning": {
+        "ru": "касается (тема письма)",
+        "en": "re:, concerning"
+      },
+      "example": {
+        "text": "[Dotyczy]: umowa numer pięć.",
+        "translation": {
+          "ru": "Тема: договор номер пять.",
+          "en": "Re: contract number five."
+        }
+      }
+    },
+    {
+      "word": "uprzejmie proszę",
+      "meaning": {
+        "ru": "убедительно прошу",
+        "en": "I kindly ask"
+      },
+      "example": {
+        "text": "[Uprzejmie proszę] o informację.",
+        "translation": {
+          "ru": "Прошу вас сообщить.",
+          "en": "I kindly ask for information."
+        }
+      }
+    },
+    {
+      "word": "składać",
+      "meaning": {
+        "ru": "подавать",
+        "en": "to submit"
+      },
+      "example": {
+        "text": "[Składam] reklamację.",
+        "translation": {
+          "ru": "Я подаю претензию.",
+          "en": "I am making a complaint."
+        }
+      }
+    },
+    {
+      "word": "domagać się",
+      "meaning": {
+        "ru": "требовать",
+        "en": "to demand"
+      },
+      "example": {
+        "text": "[Domagam się] zwrotu pieniędzy.",
+        "translation": {
+          "ru": "Я требую вернуть деньги.",
+          "en": "I demand a refund."
+        }
+      },
+      "note": {
+        "ru": "Требовать чего: после него zwrotu.",
+        "en": "Goes with the genitive: zwrotu."
+      }
+    },
+    {
+      "word": "w związku z",
+      "meaning": {
+        "ru": "в связи с",
+        "en": "in connection with"
+      },
+      "example": {
+        "text": "Piszę [w związku z] ogłoszeniem.",
+        "translation": {
+          "ru": "Пишу в связи с объявлением.",
+          "en": "I am writing in connection with the advertisement."
+        }
+      }
+    },
+    {
+      "word": "załączam",
+      "meaning": {
+        "ru": "прилагаю",
+        "en": "I enclose"
+      },
+      "example": {
+        "text": "[Załączam] kopię paragonu.",
+        "translation": {
+          "ru": "Прилагаю копию чека.",
+          "en": "I enclose a copy of the receipt."
+        }
+      }
+    },
+    {
+      "word": "termin",
+      "gender": "m",
+      "meaning": {
+        "ru": "срок, дата",
+        "en": "deadline, date"
+      },
+      "example": {
+        "text": "Proszę podać [termin] spotkania.",
+        "translation": {
+          "ru": "Укажите дату встречи.",
+          "en": "Please give the date of the meeting."
+        }
+      }
+    },
+    {
+      "word": "prosić o rozpatrzenie",
+      "meaning": {
+        "ru": "просить рассмотреть",
+        "en": "to ask to consider"
+      },
+      "example": {
+        "text": "[Proszę o rozpatrzenie] mojej prośby.",
+        "translation": {
+          "ru": "Прошу рассмотреть мою просьбу.",
+          "en": "Please consider my request."
+        }
+      }
+    },
+    {
+      "word": "niezadowolony",
+      "meaning": {
+        "ru": "недовольный",
+        "en": "dissatisfied"
+      },
+      "example": {
+        "text": "Jestem [niezadowolony] z usługi.",
+        "translation": {
+          "ru": "Я недоволен услугой.",
+          "en": "I am dissatisfied with the service."
+        }
+      },
+      "note": {
+        "ru": "Женщина напишет niezadowolona.",
+        "en": "A woman writes niezadowolona."
+      }
+    },
+    {
+      "word": "nadawca",
+      "gender": "m",
+      "meaning": {
+        "ru": "отправитель",
+        "en": "sender"
+      },
+      "example": {
+        "text": "Kto jest [nadawcą] listu?",
+        "translation": {
+          "ru": "Кто отправитель письма?",
+          "en": "Who is the sender of the letter?"
+        }
+      },
+      "note": {
+        "ru": "Мужчина, а меняется как «мама». Кому пишут — adresat.",
+        "en": "Changes like mama. The person you write to is adresat."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Czy mogłaby Pani przesłać mi formularz?",
+      "translation": {
+        "ru": "Не могли бы вы прислать мне бланк? (Женщине.)",
+        "en": "Could you send me the form? (To a woman.)"
+      }
+    },
+    {
+      "text": "Uprzejmie informuję, że rezygnuję z kursu.",
+      "translation": {
+        "ru": "Сообщаю, что отказываюсь от курса.",
+        "en": "I would like to inform you that I am leaving the course."
+      }
+    },
+    {
+      "text": "Chciałabym się dowiedzieć, ile kosztuje kurs.",
+      "translation": {
+        "ru": "Я хотела бы узнать, сколько стоит курс.",
+        "en": "I would like to know how much the course costs. (A woman says this.)"
+      }
+    },
+    {
+      "text": "Czekam na odpowiedź.",
+      "translation": {
+        "ru": "Жду ответа.",
+        "en": "I look forward to your reply."
+      }
+    },
+    {
+      "text": "Tydzień temu kupiłem w Państwa sklepie czajnik.",
+      "translation": {
+        "ru": "Неделю назад я купил в вашем магазине чайник.",
+        "en": "A week ago I bought a kettle in your shop. (a man says this)"
+      },
+      "note": {
+        "ru": "В письме Pan, Pani и Państwo пишут с большой буквы.",
+        "en": "In a letter Pan, Pani and Państwo have a capital."
+      }
+    },
+    {
+      "text": "Proszę o wymianę towaru albo zwrot pieniędzy.",
+      "translation": {
+        "ru": "Прошу обменять товар или вернуть деньги.",
+        "en": "Please exchange the goods or refund the money."
       }
     }
   ],

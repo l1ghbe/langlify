@@ -95,8 +95,8 @@
         "base": "Kasia",
         "form": "Kasi[u]",
         "note": {
-          "ru": "Так же babcia → babciu.",
-          "en": "The same in babcia → babciu (grandma)."
+          "ru": "Так же babcia → babciu, Ola → Olu. А полные имена на -ia берут -o: Mario, Zofio, Julio.",
+          "en": "The same in babcia → babciu (grandma), Ola → Olu. Full names in -ia take -o: Mario, Zofio, Julio."
         }
       },
       {
@@ -151,6 +151,48 @@
       }
     ]
   },
+  "tables": [
+    {
+      "title": {
+        "ru": "Семья",
+        "en": "Family"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сын",
+            "en": "son"
+          },
+          "base": "syn",
+          "form": "syn[u]"
+        },
+        {
+          "who": {
+            "ru": "дедушка",
+            "en": "grandpa"
+          },
+          "base": "dziadek",
+          "form": "dziadk[u]"
+        },
+        {
+          "who": {
+            "ru": "отец",
+            "en": "father"
+          },
+          "base": "ojciec",
+          "form": "ojcz[e]"
+        },
+        {
+          "who": {
+            "ru": "мальчик",
+            "en": "boy"
+          },
+          "base": "chłopiec",
+          "form": "chłopcz[e]"
+        }
+      ]
+    }
+  ],
   "traps": [
     {
       "text": {
@@ -191,6 +233,49 @@
           "ru": "Я люблю тебя, мама!",
           "en": "I love you, mum!"
         }
+      }
+    },
+    {
+      "text": {
+        "ru": "По фамилии, panie Nowak, обращаются только свысока. Имя вежливее.",
+        "en": "Panie Nowak, with a surname, sounds rude. Use the first name."
+      },
+      "example": {
+        "text": "Pan[ie] Marku, proszę wejść.",
+        "translation": {
+          "ru": "Пан Марек, входите.",
+          "en": "Please come in, Marek. (polite)"
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Proszę pani!",
+      "translation": {
+        "ru": "Извините! (Женщине.)",
+        "en": "Excuse me! (To a woman.)"
+      }
+    },
+    {
+      "text": "Proszę państwa!",
+      "translation": {
+        "ru": "Дамы и господа!",
+        "en": "Ladies and gentlemen!"
+      }
+    },
+    {
+      "text": "Panie Marku, ma pan chwilę?",
+      "translation": {
+        "ru": "Пан Марек, у вас есть минута?",
+        "en": "Marek, do you have a moment? (polite)"
+      }
+    },
+    {
+      "text": "Pani Aniu, dziękuję.",
+      "translation": {
+        "ru": "Пани Аня, спасибо.",
+        "en": "Thank you, Ania. (polite)"
       }
     }
   ],

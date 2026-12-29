@@ -18,32 +18,32 @@
     {
       "id": "pl-hol-001",
       "kind": "word",
-      "before": "Mam dzisiaj ",
-      "after": ".",
+      "before": "Moje ",
+      "after": " są w maju.",
       "options": [
         "imieniny",
-        "życzenia",
-        "urodziny"
+        "urodziny",
+        "wakacje"
       ],
       "accepted": [
         "urodziny"
       ],
       "translation": {
-        "ru": "У меня сегодня день рождения.",
-        "en": "It is my birthday today."
+        "ru": "Мой день рождения в мае.",
+        "en": "My birthday is in May."
       },
       "reason": {
-        "ru": "Urodziny от urodzić się, «родиться».",
-        "en": "Urodziny comes from urodzić się, to be born."
+        "ru": "Urodziny от urodzić się, «родиться». Слово всегда во множественном числе: są.",
+        "en": "Urodziny comes from urodzić się, to be born. The word is always plural: są."
       },
       "mistakes": {
         "imieniny": {
           "ru": "Imieniny это именины.",
           "en": "Imieniny means: name day."
         },
-        "życzenia": {
-          "ru": "Życzenia это пожелания.",
-          "en": "Życzenia means: wishes."
+        "wakacje": {
+          "ru": "Wakacje это каникулы, отпуск.",
+          "en": "Wakacje means: holidays."
         }
       },
       "checks": [
@@ -56,32 +56,32 @@
     {
       "id": "pl-hol-002",
       "kind": "word",
-      "before": "To ",
-      "after": " dla ciebie.",
+      "before": "Dziękuję za piękny ",
+      "after": "!",
       "options": [
-        "gość",
-        "prezent",
-        "tort"
+        "tort",
+        "kwiat",
+        "prezent"
       ],
       "accepted": [
         "prezent"
       ],
       "translation": {
-        "ru": "Это подарок для тебя.",
-        "en": "This is a present for you."
+        "ru": "Спасибо за прекрасный подарок!",
+        "en": "Thank you for the beautiful present!"
       },
       "reason": {
         "ru": "Prezent это подарок.",
         "en": "Prezent is a present."
       },
       "mistakes": {
-        "gość": {
-          "ru": "Gość это гость.",
-          "en": "Gość means: guest."
-        },
         "tort": {
           "ru": "Tort это торт.",
           "en": "Tort means: birthday cake."
+        },
+        "kwiat": {
+          "ru": "Kwiat это цветок.",
+          "en": "Kwiat means: flower."
         }
       },
       "checks": [
@@ -94,32 +94,32 @@
     {
       "id": "pl-hol-003",
       "kind": "word",
-      "before": "Najlepsze ",
-      "after": "!",
+      "before": "Dziękujemy za miłe ",
+      "after": ".",
       "options": [
         "życzenia",
-        "święta",
-        "ciasta"
+        "słowa",
+        "święta"
       ],
       "accepted": [
         "życzenia"
       ],
       "translation": {
-        "ru": "Наилучшие пожелания!",
-        "en": "Best wishes!"
+        "ru": "Спасибо за добрые пожелания.",
+        "en": "Thank you for the kind wishes."
       },
       "reason": {
         "ru": "Życzyć это «желать», życzenia это пожелания.",
         "en": "Życzyć is to wish."
       },
       "mistakes": {
+        "słowa": {
+          "ru": "Słowa это слова.",
+          "en": "Słowa means: words."
+        },
         "święta": {
           "ru": "Święta от слова święto: праздник.",
           "en": "Święta comes from święto: holiday."
-        },
-        "ciasta": {
-          "ru": "Ciasta это пироги.",
-          "en": "Ciasta means: cakes."
         }
       },
       "checks": [
@@ -284,32 +284,32 @@
     {
       "id": "pl-hol-008",
       "kind": "word",
-      "before": "Idziemy na ",
-      "after": " brata.",
+      "before": "Na ",
+      "after": " było sto osób.",
       "options": [
-        "święto",
-        "wesele",
-        "zdjęcie"
+        "koncercie",
+        "weselu",
+        "imprezie"
       ],
       "accepted": [
-        "wesele"
+        "weselu"
       ],
       "translation": {
-        "ru": "Мой брат женится, мы идём на свадьбу.",
-        "en": "My brother is getting married, we are going to the wedding."
+        "ru": "На свадьбе было сто человек.",
+        "en": "There were a hundred people at the wedding."
       },
       "reason": {
         "ru": "Wesele это праздник после венчания.",
         "en": "Wesele is the party after the ceremony."
       },
       "mistakes": {
-        "święto": {
-          "ru": "Święto это праздник.",
-          "en": "Święto means: holiday."
+        "koncercie": {
+          "ru": "Koncercie от слова koncert: концерт.",
+          "en": "Koncercie comes from koncert: concert."
         },
-        "zdjęcie": {
-          "ru": "Zdjęcie это фотография.",
-          "en": "Zdjęcie means: a photo."
+        "imprezie": {
+          "ru": "Imprezie от слова impreza: вечеринка.",
+          "en": "Imprezie comes from impreza: party."
         }
       },
       "checks": [
@@ -477,15 +477,15 @@
       "id": "pl-hol-013",
       "kind": "listen",
       "accepted": [
-        "W piątek jest impreza."
+        "Nasza impreza zaczyna się o ósmej."
       ],
       "extra": [
-        "życzenia",
-        "choinka"
+        "nasze",
+        "ósma"
       ],
       "translation": {
-        "ru": "В пятницу вечеринка.",
-        "en": "There is a party on Friday."
+        "ru": "Наша вечеринка начинается в восемь.",
+        "en": "Our party starts at eight."
       },
       "reason": {
         "ru": "impreza: вечеринка.",
@@ -502,15 +502,15 @@
       "id": "pl-hol-014",
       "kind": "listen",
       "accepted": [
-        "W domu stoi choinka."
+        "Ta choinka jest za duża."
       ],
       "extra": [
-        "ciebie",
-        "urodziny"
+        "ten",
+        "duży"
       ],
       "translation": {
-        "ru": "Дома стоит ёлка.",
-        "en": "There is a Christmas tree at home."
+        "ru": "Эта ёлка слишком большая.",
+        "en": "This Christmas tree is too big."
       },
       "reason": {
         "ru": "choinka: ёлка.",

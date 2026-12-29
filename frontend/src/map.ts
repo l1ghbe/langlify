@@ -8,6 +8,8 @@ export const partPath = (topic: Topic, part: Part) =>
 /** The phrases have their own address, so the same link always opens the same screen. */
 export const practicePath = (topic: Topic, part: Part) => `${partPath(topic, part)}/practice`;
 
+export const morePath = (topic: Topic, part: Part) => `${partPath(topic, part)}/more`;
+
 export const topicsOf = (home: HomeData) => home.sections.flatMap((section) => section.topics);
 
 export interface Place {
@@ -46,6 +48,7 @@ export type Screen =
   | { kind: "topic"; topic: Topic }
   | { kind: "part"; topic: Topic; part: Part }
   | { kind: "practice"; topic: Topic; part: Part }
+  | { kind: "more"; topic: Topic; part: Part }
   | { kind: "unknown" };
 
 /** The first test has the short address, which is in bookmarks already. */
@@ -138,6 +141,8 @@ export function findScreen(home: HomeData, path: string): Screen {
       (item) => item.total > 0 && practicePath(topic, item) === path,
     );
     if (practised) return { kind: "practice", topic, part: practised };
+    const extended = topic.parts.find((item) => item.more > 0 && morePath(topic, item) === path);
+    if (extended) return { kind: "more", topic, part: extended };
   }
   return { kind: "unknown" };
 }

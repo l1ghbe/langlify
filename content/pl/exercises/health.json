@@ -18,7 +18,7 @@
     {
       "id": "pl-hea-001",
       "kind": "word",
-      "before": "Boli mnie ",
+      "before": "W nocy bolał mnie ",
       "after": ".",
       "options": [
         "brzuch",
@@ -29,12 +29,12 @@
         "ząb"
       ],
       "translation": {
-        "ru": "У меня болит зуб.",
-        "en": "I have a toothache."
+        "ru": "Ночью у меня болел зуб.",
+        "en": "I had toothache in the night."
       },
       "reason": {
-        "ru": "Boli mnie и то, что болит: ząb, głowa, gardło.",
-        "en": "Say boli mnie and then what hurts: ząb, głowa, gardło."
+        "ru": "Ząb это зуб.",
+        "en": "Ząb means tooth."
       },
       "mistakes": {
         "brzuch": {
@@ -56,8 +56,8 @@
     {
       "id": "pl-hea-002",
       "kind": "word",
-      "before": "Dziecko ma wysoką ",
-      "after": ".",
+      "before": "Kiedy mam ",
+      "after": ", zostaję w łóżku.",
       "options": [
         "receptę",
         "gorączkę",
@@ -67,21 +67,21 @@
         "gorączkę"
       ],
       "translation": {
-        "ru": "У ребёнка высокая температура.",
-        "en": "The child has a high fever."
+        "ru": "Когда у меня температура, я остаюсь в постели.",
+        "en": "When I have a fever, I stay in bed."
       },
       "reason": {
-        "ru": "Gorączka от слова gorący, «горячий».",
-        "en": "Gorączka comes from gorący, “hot”."
+        "ru": "Gorączka это высокая температура.",
+        "en": "Gorączka means fever."
       },
       "mistakes": {
         "receptę": {
-          "ru": "Receptę от слова recepta: рецепт на лекарство.",
-          "en": "Receptę comes from recepta: prescription."
+          "ru": "Recepta это рецепт на лекарство.",
+          "en": "Recepta means: prescription."
         },
         "wizytę": {
-          "ru": "Wizytę от слова wizyta: приём, визит.",
-          "en": "Wizytę comes from wizyta: appointment, visit."
+          "ru": "Wizyta это приём у врача.",
+          "en": "Wizyta means: appointment."
         }
       },
       "checks": [
@@ -208,8 +208,8 @@
     {
       "id": "pl-hea-006",
       "kind": "word",
-      "before": "Mam silny ",
-      "after": " głowy.",
+      "before": "Ta tabletka jest na ",
+      "after": " gardła.",
       "options": [
         "ból",
         "katar",
@@ -219,12 +219,12 @@
         "ból"
       ],
       "translation": {
-        "ru": "У меня сильно болит голова.",
-        "en": "I have a bad headache."
+        "ru": "Эта таблетка от боли в горле.",
+        "en": "This tablet is for a sore throat."
       },
       "reason": {
-        "ru": "Ból głowy это головная боль.",
-        "en": "Ból głowy is a headache."
+        "ru": "Ból это боль. Лекарство «от» чего-то по-польски na.",
+        "en": "Ból means pain. A medicine “for” something is na."
       },
       "mistakes": {
         "katar": {
@@ -284,30 +284,30 @@
     {
       "id": "pl-hea-008",
       "kind": "word",
-      "before": "Jutro rano mam ",
-      "after": " krwi.",
+      "before": "Wynik ",
+      "after": " jest dobry.",
       "options": [
-        "zwolnienie",
-        "badanie",
-        "zdrowie"
+        "zwolnienia",
+        "badania",
+        "zdrowia"
       ],
       "accepted": [
-        "badanie"
+        "badania"
       ],
       "translation": {
-        "ru": "Завтра утром у меня анализ крови.",
-        "en": "I have a blood test tomorrow morning."
+        "ru": "Результат обследования хороший.",
+        "en": "The test result is good."
       },
       "reason": {
-        "ru": "Badanie krwi это анализ крови.",
-        "en": "Badanie krwi is a blood test."
+        "ru": "Badanie это обследование, анализ.",
+        "en": "Badanie means a medical test."
       },
       "mistakes": {
-        "zwolnienie": {
+        "zwolnienia": {
           "ru": "Zwolnienie это больничный.",
-          "en": "Zwolnienie means: sick leave."
+          "en": "Zwolnienie means: sick note."
         },
-        "zdrowie": {
+        "zdrowia": {
           "ru": "Zdrowie это здоровье.",
           "en": "Zdrowie means: health."
         }
@@ -477,19 +477,19 @@
       "id": "pl-hea-013",
       "kind": "listen",
       "accepted": [
-        "Przychodnia jest otwarta od ósmej."
+        "Zapisałam się na szczepienie w piątek."
       ],
       "extra": [
-        "gorączkę",
-        "ten"
+        "pisałam",
+        "szczepić"
       ],
       "translation": {
-        "ru": "Поликлиника открыта с восьми.",
-        "en": "The clinic is open from eight."
+        "ru": "Я записалась на прививку в пятницу. (Говорит женщина.)",
+        "en": "I signed up for a vaccination on Friday. (A woman says this.)"
       },
       "reason": {
-        "ru": "przychodnia: поликлиника.",
-        "en": "przychodnia: clinic."
+        "ru": "szczepienie: прививка.",
+        "en": "szczepienie: vaccination."
       },
       "checks": [
         "dictionary",
@@ -502,19 +502,19 @@
       "id": "pl-hea-014",
       "kind": "listen",
       "accepted": [
-        "Ten lek jest na receptę."
+        "Kicham, kiedy jestem blisko kota."
       ],
       "extra": [
-        "silny",
-        "mam"
+        "kichać",
+        "koty"
       ],
       "translation": {
-        "ru": "Это лекарство по рецепту.",
-        "en": "You need a prescription for this medicine."
+        "ru": "Я чихаю, когда я рядом с котом.",
+        "en": "I sneeze when I am near a cat."
       },
       "reason": {
-        "ru": "recepta: рецепт на лекарство.",
-        "en": "recepta: prescription."
+        "ru": "kicham: чихаю.",
+        "en": "kicham: I sneeze."
       },
       "checks": [
         "dictionary",

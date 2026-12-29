@@ -6,6 +6,7 @@ import { useTargetLanguage } from "../targetLanguage";
 import { Example, keepEndings } from "./Example";
 import { MarkedText } from "./MarkedText";
 import { Notice } from "./Notice";
+import { Phrases } from "./Phrases";
 import { Skeleton } from "./Skeleton";
 import { LetterList } from "./LetterList";
 import { WordList } from "./WordList";
@@ -218,6 +219,7 @@ function RuleArticle({ rule, isWhole }: { rule: Rule; isWhole: boolean }) {
         <h2>{t("ruleTraps")}</h2>
         <Points points={rule.traps} />
       </section>
+      <Phrases phrases={rule.phrases} />
     </article>
   );
 }

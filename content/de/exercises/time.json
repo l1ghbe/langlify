@@ -7,8 +7,8 @@
     {
       "id": "de-tim-001",
       "kind": "word",
-      "before": "Es ist sieben ",
-      "after": ".",
+      "before": "Der Laden ist bis zwanzig ",
+      "after": " offen.",
       "options": [
         "Stunde",
         "Tage",
@@ -18,21 +18,21 @@
         "Uhr"
       ],
       "translation": {
-        "ru": "Семь часов.",
-        "en": "It is seven o'clock."
+        "ru": "Магазин открыт до двадцати часов.",
+        "en": "The shop is open until eight in the evening."
       },
       "reason": {
-        "ru": "Время на часах: sieben Uhr.",
-        "en": "The time on a clock: sieben Uhr."
+        "ru": "Время на часах: Uhr.",
+        "en": "Time on the clock: Uhr."
       },
       "mistakes": {
         "Stunde": {
-          "ru": "Stunde это час как длительность.",
-          "en": "Stunde is an hour of time that passes."
+          "ru": "Stunde это час как шестьдесят минут.",
+          "en": "Stunde is an hour of sixty minutes."
         },
         "Tage": {
           "ru": "Tage это «дни».",
-          "en": "Tage means “days”."
+          "en": "Tage is “days”."
         }
       },
       "checks": [
@@ -45,32 +45,32 @@
     {
       "id": "de-tim-002",
       "kind": "word",
-      "before": "7:30. Es ist halb ",
+      "before": "14:30. Der Film beginnt um halb ",
       "after": ".",
       "options": [
-        "sieben",
-        "acht",
-        "neun"
+        "zwei",
+        "drei",
+        "vier"
       ],
       "accepted": [
-        "acht"
+        "drei"
       ],
       "translation": {
-        "ru": "Половина восьмого.",
-        "en": "It is half past seven."
+        "ru": "Фильм начинается в половине третьего.",
+        "en": "The film starts at half past two."
       },
       "reason": {
-        "ru": "Как «половина восьмого»: считаем к следующему часу.",
-        "en": "Count towards the next hour: half of the way to eight."
+        "ru": "Halb drei: половина третьего, как в русском.",
+        "en": "Halb drei is halfway to three, so half past two."
       },
       "mistakes": {
-        "sieben": {
-          "ru": "Halb sieben это 6:30.",
-          "en": "Halb sieben is 6:30."
+        "zwei": {
+          "ru": "Halb zwei это 13:30.",
+          "en": "Halb zwei is half past one."
         },
-        "neun": {
-          "ru": "Halb neun это 8:30.",
-          "en": "Halb neun is 8:30."
+        "vier": {
+          "ru": "Halb vier это 15:30.",
+          "en": "Halb vier is half past three."
         }
       },
       "checks": [
@@ -121,8 +121,8 @@
     {
       "id": "de-tim-004",
       "kind": "word",
-      "before": "Ich ",
-      "after": " um sieben auf.",
+      "before": "Am Sonntag ",
+      "after": " ich spät auf.",
       "options": [
         "frühstücke",
         "schlafe",
@@ -132,21 +132,21 @@
         "stehe"
       ],
       "translation": {
-        "ru": "Я встаю в семь.",
-        "en": "I get up at seven."
+        "ru": "В воскресенье я встаю поздно.",
+        "en": "I get up late on Sunday."
       },
       "reason": {
-        "ru": "Aufstehen разрывается: ich stehe ... auf.",
-        "en": "Aufstehen splits: ich stehe ... auf."
+        "ru": "Aufstehen: stehe … auf.",
+        "en": "Aufstehen: stehe … auf."
       },
       "mistakes": {
         "frühstücke": {
-          "ru": "Frühstücken не делится на части и без auf.",
-          "en": "Frühstücken does not split and has no auf."
+          "ru": "Frühstücken это «завтракать», auf ему не нужно.",
+          "en": "Frühstücken is “to have breakfast”. It takes no auf."
         },
         "schlafe": {
-          "ru": "Schlafen это «спать».",
-          "en": "Schlafen means “to sleep”."
+          "ru": "Schlafen это «спать», auf ему не нужно.",
+          "en": "Schlafen is “to sleep”. It takes no auf."
         }
       },
       "checks": [
@@ -349,8 +349,8 @@
     {
       "id": "de-tim-010",
       "kind": "word",
-      "before": "Eine ",
-      "after": " hat sieben Tage.",
+      "before": "Ich habe eine ",
+      "after": " Urlaub.",
       "options": [
         "Uhr",
         "Stunde",
@@ -360,21 +360,21 @@
         "Woche"
       ],
       "translation": {
-        "ru": "В неделе семь дней.",
-        "en": "A week has seven days."
+        "ru": "У меня неделя отпуска.",
+        "en": "I have a week of holiday."
       },
       "reason": {
-        "ru": "Die Woche похоже на week.",
-        "en": "Die Woche is a relative of week."
+        "ru": "Woche это «неделя», родня английскому week.",
+        "en": "Woche and week are relatives."
       },
       "mistakes": {
         "Uhr": {
-          "ru": "Uhr это часы.",
-          "en": "Uhr is a clock."
+          "ru": "Eine Uhr это «часы».",
+          "en": "Eine Uhr is a clock."
         },
         "Stunde": {
-          "ru": "Stunde это час.",
-          "en": "Stunde is an hour."
+          "ru": "Eine Stunde это «час».",
+          "en": "Eine Stunde is an hour."
         }
       },
       "checks": [
@@ -390,30 +390,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Es ist halb neun.",
-        "Am Montag.",
-        "Eine Woche."
+        "Um halb neun.",
+        "Am Montag arbeite ich.",
+        "Es ist schon spät."
       ],
       "accepted": [
-        "Es ist halb neun."
+        "Um halb neun."
       ],
-      "say": "Wie viel Uhr ist es?",
+      "say": "Wann frühstückst du?",
       "translation": {
-        "ru": "Который час?",
-        "en": "What time is it?"
+        "ru": "Когда ты завтракаешь?",
+        "en": "When do you have breakfast?"
       },
       "reason": {
-        "ru": "«Половина девятого.» Спросили, сколько времени на часах.",
-        "en": "“It is half past eight.” They asked for the time on the clock."
+        "ru": "«В половине девятого.» На вопрос «во сколько» отвечают с um.",
+        "en": "“At half past eight.” A time takes um."
       },
       "mistakes": {
-        "Am Montag.": {
-          "ru": "Это «В понедельник.» Спросили, сколько времени на часах.",
-          "en": "This says “On Monday.” They asked for the time on the clock."
+        "Am Montag arbeite ich.": {
+          "ru": "Это «В понедельник я работаю». Спросили о завтраке.",
+          "en": "This says “I work on Monday”. The question is about breakfast."
         },
-        "Eine Woche.": {
-          "ru": "Это «Неделю.» Спросили, сколько времени на часах.",
-          "en": "This says “One week.” They asked for the time on the clock."
+        "Es ist schon spät.": {
+          "ru": "Это «Уже поздно». Время завтрака ты так не назовёшь.",
+          "en": "This says “It is already late”. That is not the time of your breakfast."
         }
       },
       "checks": [
@@ -429,30 +429,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Ja, am Abend.",
-        "Es ist acht Uhr.",
-        "Heute ist Dienstag."
+        "Nein, ich habe frei.",
+        "Es ist Viertel vor zwei.",
+        "Heute ist Mittwoch."
       ],
       "accepted": [
-        "Ja, am Abend."
+        "Nein, ich habe frei."
       ],
-      "say": "Hast du morgen Zeit?",
+      "say": "Arbeitest du am Samstag?",
       "translation": {
-        "ru": "У тебя завтра есть время?",
-        "en": "Are you free tomorrow?"
+        "ru": "Ты работаешь в субботу?",
+        "en": "Do you work on Saturday?"
       },
       "reason": {
-        "ru": "«Да, вечером.» Morgen это завтра, и спросили, свободен ли ты.",
-        "en": "“Yes, in the evening.” Morgen is tomorrow, and they asked if you are free."
+        "ru": "«Нет, у меня выходной.» Frei haben: быть свободным от работы.",
+        "en": "“No, I have the day off.” Frei haben is to have time off."
       },
       "mistakes": {
-        "Es ist acht Uhr.": {
-          "ru": "Это «Восемь часов.» Morgen это завтра, и спросили, свободен ли ты.",
-          "en": "This says “It is eight o'clock.” Morgen is tomorrow, and they asked if you are free."
+        "Es ist Viertel vor zwei.": {
+          "ru": "Это «Без четверти два». Который час, не спрашивали.",
+          "en": "This says “It is a quarter to two”. Nobody asked for the time."
         },
-        "Heute ist Dienstag.": {
-          "ru": "Это «Сегодня вторник.» Morgen это завтра, и спросили, свободен ли ты.",
-          "en": "This says “Today is Tuesday.” Morgen is tomorrow, and they asked if you are free."
+        "Heute ist Mittwoch.": {
+          "ru": "Это «Сегодня среда». А спросили о субботе.",
+          "en": "This says “Today is Wednesday”. The question is about Saturday."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "de-tim-013",
       "kind": "listen",
       "accepted": [
-        "Wie viel Uhr ist es?"
+        "Am Dienstag stehe ich früh auf."
       ],
       "extra": [
-        "neun",
-        "lange"
+        "Donnerstag",
+        "spät"
       ],
       "translation": {
-        "ru": "Который час?",
-        "en": "What time is it?"
+        "ru": "Во вторник я встаю рано.",
+        "en": "I get up early on Tuesday."
       },
       "reason": {
-        "ru": "die Uhr: часы; час на часах.",
-        "en": "die Uhr: clock; o'clock."
+        "ru": "Dienstag это вторник, Donnerstag четверг.",
+        "en": "Dienstag is Tuesday, Donnerstag is Thursday."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "de-tim-014",
       "kind": "listen",
       "accepted": [
-        "Es ist Viertel nach neun."
+        "Es ist Viertel vor zehn."
       ],
       "extra": [
-        "lese",
-        "frei"
+        "halb",
+        "nach"
       ],
       "translation": {
-        "ru": "Четверть десятого.",
-        "en": "It is a quarter past nine."
+        "ru": "Сейчас без четверти десять.",
+        "en": "It is a quarter to ten."
       },
       "reason": {
-        "ru": "das Viertel: четверть.",
-        "en": "das Viertel: quarter."
+        "ru": "Vor: до, nach: после.",
+        "en": "Vor is before, nach is after."
       },
       "checks": [
         "dictionary",

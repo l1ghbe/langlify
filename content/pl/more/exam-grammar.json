@@ -1,0 +1,487 @@
+{
+  "skill": "pl.sentence.mix.b1",
+  "sources": [
+    "https://certyfikatpolski.pl/o-egzaminie/struktura-egzaminu/",
+    "https://en.wikipedia.org/wiki/Polish_grammar"
+  ],
+  "exercises": [
+    {
+      "id": "pl-exg-001",
+      "kind": "word",
+      "before": "Inżynier zaprojektował ten tunel. Ten tunel został ",
+      "after": " przez inżyniera.",
+      "options": [
+        "zaprojektował",
+        "zaprojektowano",
+        "zaprojektowany"
+      ],
+      "accepted": [
+        "zaprojektowany"
+      ],
+      "translation": {
+        "ru": "Инженер спроектировал этот тоннель. Этот тоннель спроектирован инженером.",
+        "en": "An engineer designed this tunnel. This tunnel was designed by an engineer."
+      },
+      "reason": {
+        "ru": "Został и форма на -ny: zaprojektowany.",
+        "en": "Został with a form in -ny: zaprojektowany."
+      },
+      "mistakes": {
+        "zaprojektował": {
+          "ru": "Zaprojektował это «он спроектировал». После został: zaprojektowany.",
+          "en": "Zaprojektował is “he designed”. After został: zaprojektowany."
+        },
+        "zaprojektowano": {
+          "ru": "Zaprojektowano стоит само, без został.",
+          "en": "Zaprojektowano stands alone, without został."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-002",
+      "kind": "word",
+      "before": "„Kup chleb” – powiedział tata do Oli. Tata poprosił Olę, żeby ",
+      "after": " chleb.",
+      "options": [
+        "kupi",
+        "kupiła",
+        "kupić"
+      ],
+      "accepted": [
+        "kupiła"
+      ],
+      "translation": {
+        "ru": "«Купи хлеб», – сказал папа Оле. Папа попросил Олю, чтобы она купила хлеб.",
+        "en": "“Buy some bread,” Dad said to Ola. Dad asked Ola to buy some bread."
+      },
+      "reason": {
+        "ru": "Чужая просьба: żeby и форма прошедшего.",
+        "en": "Somebody's request: żeby with the past form."
+      },
+      "mistakes": {
+        "kupi": {
+          "ru": "После żeby форма как в прошлом: kupiła.",
+          "en": "After żeby use the past form: kupiła."
+        },
+        "kupić": {
+          "ru": "Kupić можно, если человек один: chcę kupić. Здесь двое: żeby kupiła.",
+          "en": "Kupić works for one person: chcę kupić. Here there are two: żeby kupiła."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-003",
+      "kind": "word",
+      "before": "Znam chłopaka. Jego siostra jest aktorką. Znam chłopaka, ",
+      "after": " siostra jest aktorką.",
+      "options": [
+        "którego",
+        "który",
+        "któremu"
+      ],
+      "accepted": [
+        "którego"
+      ],
+      "translation": {
+        "ru": "Я знаю парня. Его сестра актриса. Я знаю парня, сестра которого актриса.",
+        "en": "I know a boy. His sister is an actress. I know a boy whose sister is an actress."
+      },
+      "reason": {
+        "ru": "Чья? Dopełniacz: którego.",
+        "en": "Whose? The genitive: którego."
+      },
+      "mistakes": {
+        "który": {
+          "ru": "Który это «который». Чья сестра? Którego.",
+          "en": "Który is “who”. Whose sister? Którego."
+        },
+        "któremu": {
+          "ru": "Któremu это «которому». Чья сестра? Którego.",
+          "en": "Któremu is “to whom”. Whose sister? Którego."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-004",
+      "kind": "word",
+      "before": "„Wrócę o ósmej” – powiedziała Ewa. Ewa powiedziała, że ",
+      "after": " o ósmej.",
+      "options": [
+        "wrócę",
+        "wróciła",
+        "wróci"
+      ],
+      "accepted": [
+        "wróci"
+      ],
+      "translation": {
+        "ru": "«Я вернусь в восемь», – сказала Эва. Эва сказала, что вернётся в восемь.",
+        "en": "“I will be back at eight,” said Ewa. Ewa said that she would be back at eight."
+      },
+      "reason": {
+        "ru": "Время то же, меняется только лицо.",
+        "en": "The tense stays, only the person changes."
+      },
+      "mistakes": {
+        "wrócę": {
+          "ru": "Wrócę говорит сама Ева. О ней: wróci.",
+          "en": "Wrócę is what Ewa says herself. About her: wróci."
+        },
+        "wróciła": {
+          "ru": "Wróciła это прошлое, а она ещё в пути: wróci.",
+          "en": "Wróciła is the past, and she is not back yet: wróci."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-005",
+      "kind": "word",
+      "before": "Kasia jest starsza niż Ola. Ola jest ",
+      "after": " niż Kasia.",
+      "options": [
+        "młoda",
+        "młodsza",
+        "najmłodsza"
+      ],
+      "accepted": [
+        "młodsza"
+      ],
+      "translation": {
+        "ru": "Кася старше Оли. Оля младше Каси.",
+        "en": "Kasia is older than Ola. Ola is younger than Kasia."
+      },
+      "reason": {
+        "ru": "Обратное сравнение: młodsza.",
+        "en": "The other way round: młodsza."
+      },
+      "mistakes": {
+        "młoda": {
+          "ru": "Рядом niż, поэтому сравнение: młodsza.",
+          "en": "Niż needs a comparison: młodsza."
+        },
+        "najmłodsza": {
+          "ru": "Najmłodsza это «самая младшая», без niż.",
+          "en": "Najmłodsza is “the youngest”, without niż."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-006",
+      "kind": "word",
+      "before": "Było zimno, ale poszliśmy na plażę. Poszliśmy na plażę, ",
+      "after": " było zimno.",
+      "options": [
+        "chociaż",
+        "dlatego",
+        "żeby"
+      ],
+      "accepted": [
+        "chociaż"
+      ],
+      "translation": {
+        "ru": "Было холодно, но мы пошли на пляж. Мы пошли на пляж, хотя было холодно.",
+        "en": "It was cold, but we went to the beach. We went to the beach although it was cold."
+      },
+      "reason": {
+        "ru": "Ale в середине превращается в chociaż.",
+        "en": "Ale turns into chociaż."
+      },
+      "mistakes": {
+        "dlatego": {
+          "ru": "Dlatego это «поэтому». Мороз им помешал бы: chociaż.",
+          "en": "Dlatego is “that is why”. The cold was a reason not to go: chociaż."
+        },
+        "żeby": {
+          "ru": "Żeby это «чтобы». Здесь «хотя»: chociaż.",
+          "en": "Żeby is “so that”. Here it is “although”: chociaż."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-007",
+      "kind": "word",
+      "before": "Nie widziałem ",
+      "after": " filmów. (te nowe)",
+      "options": [
+        "te nowe",
+        "tym nowym",
+        "tych nowych"
+      ],
+      "accepted": [
+        "tych nowych"
+      ],
+      "translation": {
+        "ru": "Я не видел этих новых фильмов. (говорит мужчина)",
+        "en": "I have not seen these new films. (a man says)"
+      },
+      "reason": {
+        "ru": "Не видел чего? Tych nowych filmów.",
+        "en": "After nie: tych nowych filmów."
+      },
+      "mistakes": {
+        "te nowe": {
+          "ru": "После nie нужен dopełniacz: tych nowych.",
+          "en": "After nie use the genitive: tych nowych."
+        },
+        "tym nowym": {
+          "ru": "Tym nowym это «с этим новым». Чего: tych nowych.",
+          "en": "Tym nowym is “with this new”. Of what: tych nowych."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-008",
+      "kind": "word",
+      "before": "Od lat zajmuję się ",
+      "after": ". (muzyka dawna)",
+      "options": [
+        "muzykę dawną",
+        "muzyką dawną",
+        "muzyki dawnej"
+      ],
+      "accepted": [
+        "muzyką dawną"
+      ],
+      "translation": {
+        "ru": "Я много лет занимаюсь старинной музыкой.",
+        "en": "I have worked with early music for years."
+      },
+      "reason": {
+        "ru": "Zajmować się чем: narzędnik.",
+        "en": "Zajmować się takes the instrumental."
+      },
+      "mistakes": {
+        "muzykę dawną": {
+          "ru": "Biernik после «вижу». Заниматься чем: muzyką dawną.",
+          "en": "The accusative goes after “I see”. Zajmować się needs muzyką dawną."
+        },
+        "muzyki dawnej": {
+          "ru": "Dopełniacz после «нет». Заниматься чем: muzyką dawną.",
+          "en": "The genitive goes after “no”. Zajmować się needs muzyką dawną."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-009",
+      "kind": "word",
+      "before": "Pisaliśmy o ",
+      "after": ". (nasze plany)",
+      "options": [
+        "naszych planach",
+        "nasze plany",
+        "naszym planom"
+      ],
+      "accepted": [
+        "naszych planach"
+      ],
+      "translation": {
+        "ru": "Мы писали о наших планах.",
+        "en": "We wrote about our plans."
+      },
+      "reason": {
+        "ru": "О чём? Miejscownik: naszych planach.",
+        "en": "About what? The locative: naszych planach."
+      },
+      "mistakes": {
+        "nasze plany": {
+          "ru": "Без изменений после o здесь нельзя: o naszych planach.",
+          "en": "After this o the words change: o naszych planach."
+        },
+        "naszym planom": {
+          "ru": "Planom это «планам», кому. О чём: planach.",
+          "en": "Planom is “to the plans”. About what: planach."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-010",
+      "kind": "word",
+      "before": "Na spotkanie przyszło ",
+      "after": " mężczyzn. (cztery)",
+      "options": [
+        "cztery",
+        "czterej",
+        "czterech"
+      ],
+      "accepted": [
+        "czterech"
+      ],
+      "translation": {
+        "ru": "На встречу пришли четверо мужчин.",
+        "en": "Four men came to the meeting."
+      },
+      "reason": {
+        "ru": "Przyszło и mężczyzn подсказывают: czterech.",
+        "en": "Przyszło and mężczyzn give it away: czterech."
+      },
+      "mistakes": {
+        "cztery": {
+          "ru": "Cztery это вещи и женщины. Мужчины: czterech.",
+          "en": "Cztery is for things and women. Men: czterech."
+        },
+        "czterej": {
+          "ru": "Czterej просит przyszli mężczyźni. А здесь przyszło mężczyzn: czterech.",
+          "en": "Czterej needs przyszli mężczyźni. Here it is przyszło mężczyzn: czterech."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-011",
+      "kind": "order",
+      "accepted": [
+        "Gdybym miał czas, uczyłbym się codziennie.",
+        "Uczyłbym się codziennie, gdybym miał czas.",
+        "Gdybym miał czas, codziennie uczyłbym się.",
+        "Codziennie uczyłbym się, gdybym miał czas."
+      ],
+      "extra": [
+        "będę"
+      ],
+      "translation": {
+        "ru": "Если бы у меня было время, я бы учился каждый день. (говорит мужчина)",
+        "en": "If I had time, I would study every day. (a man says)"
+      },
+      "reason": {
+        "ru": "«Бы» в обеих частях: gdybym и uczyłbym się.",
+        "en": "“Would” in both parts: gdybym and uczyłbym się."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-012",
+      "kind": "order",
+      "accepted": [
+        "Zanim wyjechali, sprzedali stary samochód.",
+        "Sprzedali stary samochód, zanim wyjechali.",
+        "Zanim wyjechali, stary samochód sprzedali."
+      ],
+      "extra": [
+        "dopóki"
+      ],
+      "translation": {
+        "ru": "Прежде чем уехать, они продали старую машину.",
+        "en": "Before they left, they sold their old car."
+      },
+      "reason": {
+        "ru": "Прежде чем: zanim, и форма с лицом.",
+        "en": "Before: zanim, with a full verb form."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-013",
+      "kind": "correct",
+      "accepted": [
+        "To najciekawsza książka, jaką czytałam."
+      ],
+      "wrong": "To najciekawsza książka, jaka czytałam.",
+      "translation": {
+        "ru": "Это самая интересная книга, которую я читала. (говорит женщина)",
+        "en": "It is the most interesting book I have read. (a woman says)"
+      },
+      "reason": {
+        "ru": "Читала что? Jaką.",
+        "en": "Read what? Jaką."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-exg-014",
+      "kind": "translate",
+      "accepted": [
+        "Nie wiem, kto to zrobił.",
+        "Nie wiem, kto zrobił to."
+      ],
+      "hint": "wiedzieć, zrobić",
+      "translation": {
+        "ru": "Я не знаю, кто это сделал.",
+        "en": "I do not know who did it."
+      },
+      "reason": {
+        "ru": "Перед kto запятая, а порядок простой.",
+        "en": "A comma before kto, and plain word order."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

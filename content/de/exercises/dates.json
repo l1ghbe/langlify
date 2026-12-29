@@ -7,8 +7,8 @@
     {
       "id": "de-dte-001",
       "kind": "word",
-      "before": "Heute ist der ",
-      "after": " Mai.",
+      "before": "Morgen ist der ",
+      "after": " Juni.",
       "options": [
         "eins",
         "ersten",
@@ -18,21 +18,21 @@
         "erste"
       ],
       "translation": {
-        "ru": "Сегодня первое мая.",
-        "en": "Today is the first of May."
+        "ru": "Завтра первое июня.",
+        "en": "Tomorrow is the first of June."
       },
       "reason": {
-        "ru": "Eins, но der erste, как one и first.",
-        "en": "Eins, but der erste, like one and first."
+        "ru": "После der: der erste.",
+        "en": "After der: der erste."
       },
       "mistakes": {
         "eins": {
-          "ru": "Для даты нужно «первый», а не «один».",
-          "en": "A date needs “first”, not “one”."
+          "ru": "Eins это просто цифра «один».",
+          "en": "Eins is just the number “one”."
         },
         "ersten": {
-          "ru": "Ersten стоит после am.",
-          "en": "Ersten follows am."
+          "ru": "Ersten стоит после am: am ersten Juni.",
+          "en": "Ersten follows am: am ersten Juni."
         }
       },
       "checks": [
@@ -83,32 +83,32 @@
     {
       "id": "de-dte-003",
       "kind": "word",
-      "before": "",
-      "after": " Januar ist es oft kalt.",
+      "before": "Wir heiraten ",
+      "after": " September.",
       "options": [
-        "Im",
-        "Am",
-        "Um"
+        "im",
+        "am",
+        "um"
       ],
       "accepted": [
-        "Im"
+        "im"
       ],
       "translation": {
-        "ru": "В январе часто холодно.",
-        "en": "It is often cold in January."
+        "ru": "Мы поженимся в сентябре.",
+        "en": "We are getting married in September."
       },
       "reason": {
-        "ru": "Месяц im, день am, час um.",
-        "en": "A month takes im, a day am, an hour um."
+        "ru": "С месяцем im.",
+        "en": "A month takes im."
       },
       "mistakes": {
-        "Am": {
-          "ru": "Am говорят о дне: am ersten Januar.",
-          "en": "Am is for a day: am ersten Januar."
+        "am": {
+          "ru": "Am нужно с днём: am dritten September.",
+          "en": "Am goes with a day: am dritten September."
         },
-        "Um": {
-          "ru": "Um говорят о часах: um acht.",
-          "en": "Um is for a time: um acht."
+        "um": {
+          "ru": "Um нужно со временем: um acht Uhr.",
+          "en": "Um goes with a time: um acht Uhr."
         }
       },
       "checks": [
@@ -311,8 +311,8 @@
     {
       "id": "de-dte-009",
       "kind": "word",
-      "before": "Ein Jahr hat zwölf ",
-      "after": ".",
+      "before": "Das Baby ist drei ",
+      "after": " alt.",
       "options": [
         "Monate",
         "Tage",
@@ -322,8 +322,8 @@
         "Monate"
       ],
       "translation": {
-        "ru": "В году двенадцать месяцев.",
-        "en": "A year has twelve months."
+        "ru": "Малышу три месяца.",
+        "en": "The baby is three months old."
       },
       "reason": {
         "ru": "Der Monat, die Monate.",
@@ -331,12 +331,12 @@
       },
       "mistakes": {
         "Tage": {
-          "ru": "Дней в году 365.",
-          "en": "A year has 365 days."
+          "ru": "Tage это «дни».",
+          "en": "Tage are days."
         },
         "Wochen": {
-          "ru": "Недель в году 52.",
-          "en": "A year has 52 weeks."
+          "ru": "Wochen это «недели».",
+          "en": "Wochen are weeks."
         }
       },
       "checks": [
@@ -429,30 +429,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Bis August.",
-        "Im Juni.",
-        "Am Abend."
+        "Bis Dezember.",
+        "Im Februar.",
+        "Der dritte Monat."
       ],
       "accepted": [
-        "Im Juni."
+        "Im Februar."
       ],
-      "say": "Wann beginnt der Sommer?",
+      "say": "Wann fliegst du nach Rom?",
       "translation": {
-        "ru": "Когда начинается лето?",
-        "en": "When does summer start?"
+        "ru": "Когда ты летишь в Рим?",
+        "en": "When are you flying to Rome?"
       },
       "reason": {
-        "ru": "«В июне.» Месяц говорят с im.",
-        "en": "“In June.” A month goes with im."
+        "ru": "«В феврале.» С месяцем im.",
+        "en": "“In February.” A month takes im."
       },
       "mistakes": {
-        "Bis August.": {
-          "ru": "Это «До августа.» Месяц говорят с im.",
-          "en": "This says “Until August.” A month goes with im."
+        "Bis Dezember.": {
+          "ru": "Это «До декабря». Так отвечают на «как долго».",
+          "en": "This says “Until December”. That answers “how long”."
         },
-        "Am Abend.": {
-          "ru": "Это «Вечером.» Месяц говорят с im.",
-          "en": "This says “In the evening.” A month goes with im."
+        "Der dritte Monat.": {
+          "ru": "Это «Третий месяц». О полёте ни слова.",
+          "en": "This says “The third month”. Not a word about the flight."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "de-dte-015",
       "kind": "listen",
       "accepted": [
-        "Heute ist der siebte Tag."
+        "Der Kurs endet am zwanzigsten Juni."
       ],
       "extra": [
-        "Monat",
-        "dritte"
+        "Juli",
+        "zweiten"
       ],
       "translation": {
-        "ru": "Сегодня седьмой день.",
-        "en": "Today is the seventh day."
+        "ru": "Курс заканчивается двадцатого июня.",
+        "en": "The course ends on the twentieth of June."
       },
       "reason": {
-        "ru": "siebte: седьмой.",
-        "en": "siebte: seventh."
+        "ru": "Juni и Juli на слух похожи: слушай n и l.",
+        "en": "Juni and Juli sound alike: listen for n and l."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "de-dte-014",
       "kind": "listen",
       "accepted": [
-        "Ich bin im August geboren."
+        "Im Dezember sind die Tage kurz."
       ],
       "extra": [
-        "habe",
-        "zwanzigste"
+        "November",
+        "Monate"
       ],
       "translation": {
-        "ru": "Мой день рождения в августе.",
-        "en": "I was born in August."
+        "ru": "В декабре дни короткие.",
+        "en": "In December the days are short."
       },
       "reason": {
-        "ru": "geboren: рождённый.",
-        "en": "geboren: born."
+        "ru": "Tage это «дни».",
+        "en": "Tage are days."
       },
       "checks": [
         "dictionary",

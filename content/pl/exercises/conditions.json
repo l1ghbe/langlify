@@ -355,7 +355,7 @@
       "after": " nie ty, spóźniłabym się.",
       "options": [
         "Jeśli",
-        "Żeby",
+        "Chociaż",
         "Gdyby"
       ],
       "accepted": [
@@ -374,9 +374,9 @@
           "ru": "Jeśli это «если», а тут «если бы не».",
           "en": "Jeśli is a real “if”."
         },
-        "Żeby": {
-          "ru": "Żeby это «чтобы».",
-          "en": "Żeby is “so that”."
+        "Chociaż": {
+          "ru": "Chociaż это «хотя».",
+          "en": "Chociaż is “although”."
         }
       },
       "checks": [
@@ -390,18 +390,21 @@
       "id": "pl-conb-011",
       "kind": "order",
       "accepted": [
-        "Im więcej czytam, tym więcej rozumiem."
+        "Im dłużej czekam, tym bardziej się denerwuję.",
+        "Im dłużej czekam, tym bardziej denerwuję się.",
+        "Im dłużej czekam, tym się bardziej denerwuję.",
+        "Tym bardziej się denerwuję, im dłużej czekam."
       ],
       "extra": [
         "jak"
       ],
       "translation": {
-        "ru": "Чем больше я читаю, тем больше понимаю.",
-        "en": "The more I read, the more I understand."
+        "ru": "Чем дольше я жду, тем больше нервничаю.",
+        "en": "The longer I wait, the more nervous I get."
       },
       "reason": {
-        "ru": "Im… tym…: «чем… тем…».",
-        "en": "Im… tym…: the more, the more."
+        "ru": "Чем… тем… это im… tym… Слово jak здесь не нужно.",
+        "en": "“The more… the more…” is im… tym… Jak is not needed here."
       },
       "checks": [
         "dictionary",
@@ -439,7 +442,8 @@
       "id": "pl-conb-013",
       "kind": "correct",
       "accepted": [
-        "Jeśli będzie zimno, zostanę w domu."
+        "Jeśli będzie zimno, zostanę w domu.",
+        "Jeżeli będzie zimno, zostanę w domu."
       ],
       "wrong": "Gdyby będzie zimno, zostanę w domu.",
       "translation": {
@@ -461,19 +465,33 @@
       "id": "pl-conb-014",
       "kind": "translate",
       "accepted": [
-        "Jeśli zdążę, zadzwonię.",
-        "Jeżeli zdążę, zadzwonię.",
-        "Zadzwonię, jeśli zdążę.",
-        "Zadzwonię, jeżeli zdążę."
+        "Jeśli będę miał czas, pomogę ci.",
+        "Pomogę ci, jeśli będę miał czas.",
+        "Jeśli będę miał czas, to ci pomogę.",
+        "Jeśli będę miała czas, pomogę ci.",
+        "Pomogę ci, jeśli będę miała czas.",
+        "Jeśli będę miała czas, to ci pomogę.",
+        "Jeśli będę mieć czas, pomogę ci.",
+        "Pomogę ci, jeśli będę mieć czas.",
+        "Jeśli będę mieć czas, to ci pomogę.",
+        "Jeżeli będę miał czas, pomogę ci.",
+        "Pomogę ci, jeżeli będę miał czas.",
+        "Jeżeli będę miał czas, to ci pomogę.",
+        "Jeżeli będę miała czas, pomogę ci.",
+        "Pomogę ci, jeżeli będę miała czas.",
+        "Jeżeli będę miała czas, to ci pomogę.",
+        "Jeżeli będę mieć czas, pomogę ci.",
+        "Pomogę ci, jeżeli będę mieć czas.",
+        "Jeżeli będę mieć czas, to ci pomogę."
       ],
-      "hint": "jeśli, zdążyć, zadzwonić",
+      "hint": "mieć, czas, pomóc",
       "translation": {
-        "ru": "Если успею, позвоню.",
-        "en": "If I have time, I will call. (Use zdążyć.)"
+        "ru": "Если у меня будет время, я тебе помогу.",
+        "en": "If I have time, I will help you."
       },
       "reason": {
-        "ru": "Jeśli и два будущих.",
-        "en": "Jeśli and two future forms."
+        "ru": "Это ещё может быть, поэтому jeśli и будущее время в обеих частях.",
+        "en": "It can still happen, so jeśli. Polish uses the future in both parts: “if I will have time”."
       },
       "checks": [
         "dictionary",

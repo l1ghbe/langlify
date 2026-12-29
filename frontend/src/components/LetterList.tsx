@@ -2,6 +2,7 @@ import type { LetterPage } from "../api/client";
 import { useTargetLanguage } from "../targetLanguage";
 import { Example, keepEndings } from "./Example";
 import { ListenButton } from "./ListenButton";
+import { Phrases } from "./Phrases";
 
 /** The page of the first steps: what a sign sounds like, with a word to hear it in. */
 export function LetterList({ page }: { page: LetterPage }) {
@@ -38,6 +39,7 @@ export function LetterList({ page }: { page: LetterPage }) {
           </ul>
         </section>
       ))}
+      <Phrases phrases={page.phrases} />
     </article>
   );
 }

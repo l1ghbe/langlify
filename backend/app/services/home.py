@@ -32,6 +32,9 @@ class PartProgress:
     total: int
     answered: int
     due: int
+    # Optional phrases: a topic is finished without them.
+    more: int
+    more_answered: int
 
     @property
     def has_new(self) -> bool:
@@ -117,9 +120,11 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
         select(
             Skill,
             Topic,
-            func.count(Exercise.id),
-            func.count(answered.c.exercise_id),
+            func.count(Exercise.id).filter(~Exercise.is_extra),
+            func.count(answered.c.exercise_id).filter(~Exercise.is_extra),
             func.count(ReviewCard.exercise_id),
+            func.count(Exercise.id).filter(Exercise.is_extra),
+            func.count(answered.c.exercise_id).filter(Exercise.is_extra),
             func.max(answered.c.last_attempt),
         )
         .join(Topic, Topic.code == Skill.topic_code)
@@ -137,10 +142,8 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
         .group_by(Skill.code, Topic.code, Level.position)
         .order_by(Level.position, Skill.position)
     ).all()
-    roadmap = [
-        PartProgress(skill, topic, total, done, due) for skill, topic, total, done, due, _ in rows
-    ]
-    last_attempts = {skill.code: last for skill, _, _, _, _, last in rows if last is not None}
+    roadmap = [PartProgress(skill, topic, *counts) for skill, topic, *counts, _ in rows]
+    last_attempts = {skill.code: last for skill, *_, last in rows if last is not None}
 
     by_topic: defaultdict[str, list[PartProgress]] = defaultdict(list)
     for part in roadmap:

@@ -1,0 +1,369 @@
+{
+  "skill": "pl.verb.passive",
+  "name": "zbudowany, zamknięto",
+  "title": {
+    "ru": "Построен, закрыто: важно дело, а не кто",
+    "en": "Built, closed: what matters is the result"
+  },
+  "idea": {
+    "text": {
+      "ru": "Иногда важно, что сделано, а не кто это сделал: «дом построен», «улицу закрыли». Так пишут новости, вывески и письма.",
+      "en": "Sometimes the result matters, not who did it: “the house was built”, “the street is closed”. News, signs and letters are written this way."
+    },
+    "example": {
+      "text": "Ten most został zbudowa[ny] w 1970 roku.",
+      "translation": {
+        "ru": "Этот мост был построен в 1970 году.",
+        "en": "This bridge was built in 1970."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Каким предмет стал: jest и форма на -ny или -ty.",
+        "en": "What state a thing is in: jest with a form in -ny or -ty."
+      },
+      "example": {
+        "text": "Bank jest już zamknię[ty].",
+        "translation": {
+          "ru": "Банк уже закрыт.",
+          "en": "The bank is already closed."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Что произошло: został, в будущем zostanie.",
+        "en": "What happened: został, in the future zostanie."
+      },
+      "example": {
+        "text": "Paczka [została] wysłana wczoraj.",
+        "translation": {
+          "ru": "Посылку отправили вчера.",
+          "en": "The parcel was sent yesterday."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кто это сделал: przez и biernik.",
+        "en": "Who did it: przez with the accusative."
+      },
+      "example": {
+        "text": "Obraz został namalowany [przez] dziecko.",
+        "translation": {
+          "ru": "Картина нарисована ребёнком.",
+          "en": "The picture was painted by a child."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В новостях и объявлениях: форма на -no или -to, без «кто».",
+        "en": "In news and notices: a form in -no or -to, with nobody named."
+      },
+      "example": {
+        "text": "Znalezio[no] klucze.",
+        "translation": {
+          "ru": "Найдены ключи.",
+          "en": "Keys have been found."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Как обычно делают все: się.",
+        "en": "What people usually do: się."
+      },
+      "example": {
+        "text": "Tu [się] nie pali.",
+        "translation": {
+          "ru": "Здесь не курят.",
+          "en": "People do not smoke here."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Как сделать форму",
+        "en": "How to make the form"
+      },
+      "note": {
+        "ru": "-ać даёт -any, -ić чаще -ony, короткие глаголы -ty.",
+        "en": "-ać gives -any, -ić mostly -ony, short verbs -ty."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "написать",
+            "en": "to write"
+          },
+          "base": "napisać",
+          "form": "napisa[ny]"
+        },
+        {
+          "who": {
+            "ru": "сделать",
+            "en": "to do"
+          },
+          "base": "zrobić",
+          "form": "zrobi[ony]"
+        },
+        {
+          "who": {
+            "ru": "купить",
+            "en": "to buy"
+          },
+          "base": "kupić",
+          "form": "kupi[ony]"
+        },
+        {
+          "who": {
+            "ru": "закрыть",
+            "en": "to close"
+          },
+          "base": "zamknąć",
+          "form": "zamknię[ty]"
+        },
+        {
+          "who": {
+            "ru": "открыть",
+            "en": "to open"
+          },
+          "base": "otworzyć",
+          "form": "otwar[ty]"
+        },
+        {
+          "who": {
+            "ru": "помыть",
+            "en": "to wash"
+          },
+          "base": "umyć",
+          "form": "umy[ty]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "По роду и числу",
+        "en": "By gender and number"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "ten dom",
+            "en": "ten dom"
+          },
+          "form": "zbudowan[y]"
+        },
+        {
+          "who": {
+            "ru": "ta szkoła",
+            "en": "ta szkoła"
+          },
+          "form": "zbudowan[a]"
+        },
+        {
+          "who": {
+            "ru": "to kino",
+            "en": "to kino"
+          },
+          "form": "zbudowan[e]"
+        },
+        {
+          "who": {
+            "ru": "вещи, женщины",
+            "en": "things, women"
+          },
+          "form": "zaproszon[e]"
+        },
+        {
+          "who": {
+            "ru": "группа с мужчиной",
+            "en": "a group with a man"
+          },
+          "form": "zaprosz[eni]",
+          "note": {
+            "ru": "-ony меняется на -eni",
+            "en": "-ony turns into -eni"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Когда",
+        "en": "When"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сейчас строится",
+            "en": "being built now"
+          },
+          "form": "jest budowany"
+        },
+        {
+          "who": {
+            "ru": "уже построен",
+            "en": "built already"
+          },
+          "form": "jest zbudowany"
+        },
+        {
+          "who": {
+            "ru": "был построен",
+            "en": "was built"
+          },
+          "form": "[został] zbudowany"
+        },
+        {
+          "who": {
+            "ru": "будет построен",
+            "en": "will be built"
+          },
+          "form": "[zostanie] zbudowany"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Без «кто»",
+        "en": "Nobody is named"
+      },
+      "note": {
+        "ru": "Берёшь форму на -ny или -ty и меняешь конец на -no, -to. Она не меняется.",
+        "en": "Take the form in -ny or -ty and end it in -no, -to. It never changes."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "закрыли",
+            "en": "has been closed"
+          },
+          "form": "zamknię[to]"
+        },
+        {
+          "who": {
+            "ru": "открыли",
+            "en": "has been opened"
+          },
+          "form": "otwar[to]"
+        },
+        {
+          "who": {
+            "ru": "построили",
+            "en": "has been built"
+          },
+          "form": "zbudowa[no]"
+        },
+        {
+          "who": {
+            "ru": "отменили",
+            "en": "has been cancelled"
+          },
+          "form": "odwoła[no]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "После формы на -no и -to предмет стоит как после «вижу».",
+        "en": "After -no and -to the thing takes its “I see” form."
+      },
+      "example": {
+        "text": "Zamknięto ulic[ę] Długą.",
+        "translation": {
+          "ru": "Закрыли улицу Длугую.",
+          "en": "Długa Street has been closed."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Не творительный, как в русском «ребёнком», а przez.",
+        "en": "“By” is always przez."
+      },
+      "example": {
+        "text": "List podpisany przez dyrektor[a].",
+        "translation": {
+          "ru": "Письмо, подписанное директором.",
+          "en": "A letter signed by the director."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В разговоре чаще говорят просто «построили».",
+        "en": "In everyday speech people rather say “they built”."
+      },
+      "example": {
+        "text": "Zbudowa[li] tu szkołę.",
+        "translation": {
+          "ru": "Здесь построили школу.",
+          "en": "They have built a school here."
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Koncert został odwołany.",
+      "translation": {
+        "ru": "Концерт отменён.",
+        "en": "The concert has been cancelled."
+      }
+    },
+    {
+      "text": "Wszystkie bilety są już sprzedane.",
+      "translation": {
+        "ru": "Все билеты уже проданы.",
+        "en": "All the tickets are sold out."
+      }
+    },
+    {
+      "text": "Jak to się pisze?",
+      "translation": {
+        "ru": "Как это пишется?",
+        "en": "How is it spelled?"
+      }
+    },
+    {
+      "text": "Mówi się, że będzie drożej.",
+      "translation": {
+        "ru": "Говорят, что станет дороже.",
+        "en": "They say prices will go up."
+      }
+    },
+    {
+      "text": "Zrobione!",
+      "translation": {
+        "ru": "Готово!",
+        "en": "Done!"
+      },
+      "note": {
+        "ru": "Так отвечают, когда просьба выполнена.",
+        "en": "What you say when a request is carried out."
+      }
+    }
+  ],
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Strona_bierna",
+    "https://en.wikipedia.org/wiki/Polish_verbs",
+    "https://en.wiktionary.org/wiki/zostać",
+    "https://en.wiktionary.org/wiki/przez",
+    "https://en.wiktionary.org/wiki/zamknięty"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

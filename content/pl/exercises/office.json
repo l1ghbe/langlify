@@ -1,0 +1,520 @@
+{
+  "skill": "pl.words.office",
+  "sources": [
+    "https://www.gov.pl/web/uw-mazowiecki/legalizacja-pobytu",
+    "https://en.wiktionary.org/wiki/wniosek",
+    "https://en.wiktionary.org/wiki/urząd",
+    "https://en.wiktionary.org/wiki/dowód",
+    "https://en.wiktionary.org/wiki/podpis"
+  ],
+  "exercises": [
+    {
+      "id": "pl-off-001",
+      "kind": "word",
+      "before": "Czy mogę złożyć ",
+      "after": " przez internet?",
+      "options": [
+        "numerek",
+        "dowód",
+        "wniosek"
+      ],
+      "accepted": [
+        "wniosek"
+      ],
+      "translation": {
+        "ru": "Можно подать заявление через интернет?",
+        "en": "Can I send the application online?"
+      },
+      "reason": {
+        "ru": "Wniosek: заявление.",
+        "en": "Wniosek: an application."
+      },
+      "mistakes": {
+        "numerek": {
+          "ru": "Numerek это номерок в очереди.",
+          "en": "Numerek is a queue number."
+        },
+        "dowód": {
+          "ru": "Dowód это удостоверение или доказательство.",
+          "en": "Dowód is an identity card or a proof."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-off-002",
+      "kind": "word",
+      "before": "Na końcu listu musi być twój ",
+      "after": ".",
+      "options": [
+        "termin",
+        "podpis",
+        "urząd"
+      ],
+      "accepted": [
+        "podpis"
+      ],
+      "translation": {
+        "ru": "В конце письма должна быть твоя подпись.",
+        "en": "Your signature has to be at the end of the letter."
+      },
+      "reason": {
+        "ru": "Podpis: подпись.",
+        "en": "Podpis: a signature."
+      },
+      "mistakes": {
+        "termin": {
+          "ru": "Termin это дата или срок.",
+          "en": "Termin is a date or a deadline."
+        },
+        "urząd": {
+          "ru": "Urząd это учреждение.",
+          "en": "Urząd is an office."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-off-003",
+      "kind": "word",
+      "before": "Była długa ",
+      "after": ", stałam dwie godziny.",
+      "options": [
+        "kolejka",
+        "opłata",
+        "decyzja"
+      ],
+      "accepted": [
+        "kolejka"
+      ],
+      "translation": {
+        "ru": "Была длинная очередь, я простояла два часа. (говорит женщина)",
+        "en": "There was a long queue, I stood there for two hours. (a woman says)"
+      },
+      "reason": {
+        "ru": "Kolejka: очередь.",
+        "en": "Kolejka: a queue."
+      },
+      "mistakes": {
+        "opłata": {
+          "ru": "Opłata это сбор, деньги.",
+          "en": "Opłata is a fee."
+        },
+        "decyzja": {
+          "ru": "Decyzja это решение.",
+          "en": "Decyzja is a decision."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-off-004",
+      "kind": "word",
+      "before": "Bilet jest ",
+      "after": " tylko dzisiaj.",
+      "options": [
+        "wolny",
+        "pilny",
+        "ważny"
+      ],
+      "accepted": [
+        "ważny"
+      ],
+      "translation": {
+        "ru": "Билет действителен только сегодня.",
+        "en": "The ticket is only valid today."
+      },
+      "reason": {
+        "ru": "Ważny: действительный, а ещё «важный».",
+        "en": "Ważny: valid, and also important."
+      },
+      "mistakes": {
+        "wolny": {
+          "ru": "Wolny это свободный или медленный.",
+          "en": "Wolny is free or slow."
+        },
+        "pilny": {
+          "ru": "Pilny это срочный или старательный.",
+          "en": "Pilny is urgent or hard-working."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-off-005",
+      "kind": "word",
+      "before": "Proszę ",
+      "after": " ten formularz długopisem.",
+      "options": [
+        "załatwić",
+        "wypełnić",
+        "zapłacić"
+      ],
+      "accepted": [
+        "wypełnić"
+      ],
+      "translation": {
+        "ru": "Заполните этот бланк ручкой.",
+        "en": "Please fill in this form with a pen."
+      },
+      "reason": {
+        "ru": "Wypełnić: заполнить, от pełny «полный».",
+        "en": "Wypełnić: to fill in, from pełny, “full”."
+      },
+      "mistakes": {
+        "załatwić": {
+          "ru": "Załatwić это уладить дело.",
+          "en": "Załatwić is to get something done."
+        },
+        "zapłacić": {
+          "ru": "Zapłacić это заплатить.",
+          "en": "Zapłacić is to pay."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-off-006",
+      "kind": "word",
+      "before": "",
+      "after": " mówi po polsku i po wietnamsku.",
+      "options": [
+        "Tłumacz",
+        "Termin",
+        "Okienko"
+      ],
+      "accepted": [
+        "Tłumacz"
+      ],
+      "translation": {
+        "ru": "Переводчик говорит по-польски и по-вьетнамски.",
+        "en": "The translator speaks Polish and Vietnamese."
+      },
+      "reason": {
+        "ru": "Tłumacz: переводчик, почти «толмач».",
+        "en": "Tłumacz: a translator."
+      },
+      "mistakes": {
+        "Termin": {
+          "ru": "Termin это дата, а говорит человек.",
+          "en": "Termin is a date, and a person speaks."
+        },
+        "Okienko": {
+          "ru": "Okienko это окошко.",
+          "en": "Okienko is a counter."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-off-007",
+      "kind": "word",
+      "before": "Wolny ",
+      "after": " jest dopiero za miesiąc.",
+      "options": [
+        "podpis",
+        "wniosek",
+        "termin"
+      ],
+      "accepted": [
+        "termin"
+      ],
+      "translation": {
+        "ru": "Свободная дата будет только через месяц.",
+        "en": "The next free appointment is only in a month."
+      },
+      "reason": {
+        "ru": "Termin: дата записи, а не «термин».",
+        "en": "Termin: an appointment, not a term."
+      },
+      "mistakes": {
+        "podpis": {
+          "ru": "Podpis это подпись.",
+          "en": "Podpis is a signature."
+        },
+        "wniosek": {
+          "ru": "Wniosek это заявление.",
+          "en": "Wniosek is an application."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-off-008",
+      "kind": "word",
+      "before": "Ile wynosi ",
+      "after": " za parkowanie?",
+      "options": [
+        "kolejka",
+        "opłata",
+        "urzędniczka"
+      ],
+      "accepted": [
+        "opłata"
+      ],
+      "translation": {
+        "ru": "Сколько стоит парковка?",
+        "en": "How much is the parking fee?"
+      },
+      "reason": {
+        "ru": "Opłata: плата, сбор.",
+        "en": "Opłata: a fee."
+      },
+      "mistakes": {
+        "kolejka": {
+          "ru": "Kolejka это очередь.",
+          "en": "Kolejka is a queue."
+        },
+        "urzędniczka": {
+          "ru": "Urzędniczka это сотрудница.",
+          "en": "Urzędniczka is a clerk."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-off-009",
+      "kind": "word",
+      "before": "Zgubiłem ",
+      "after": " i muszę zrobić nowy.",
+      "options": [
+        "dowód osobisty",
+        "kartę pobytu",
+        "okienko"
+      ],
+      "accepted": [
+        "dowód osobisty"
+      ],
+      "translation": {
+        "ru": "Я потерял удостоверение и должен сделать новое. (говорит мужчина)",
+        "en": "I have lost my identity card and need a new one. (a man says)"
+      },
+      "reason": {
+        "ru": "Dowód osobisty: удостоверение личности.",
+        "en": "Dowód osobisty: an identity card."
+      },
+      "mistakes": {
+        "kartę pobytu": {
+          "ru": "Nowy говорят о «он», а karta «она».",
+          "en": "Nowy goes with a “he”, and karta is a “she”."
+        },
+        "okienko": {
+          "ru": "Окошко не теряют: okienko.",
+          "en": "You cannot lose a counter: okienko."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-off-010",
+      "kind": "word",
+      "before": "Wszystko już ",
+      "after": ", możemy wracać.",
+      "options": [
+        "wypełnione",
+        "ważne",
+        "załatwione"
+      ],
+      "accepted": [
+        "załatwione"
+      ],
+      "translation": {
+        "ru": "Всё уже улажено, можем возвращаться.",
+        "en": "It is all done, we can go back."
+      },
+      "reason": {
+        "ru": "Załatwione: улажено, от załatwić.",
+        "en": "Załatwione: done, from załatwić."
+      },
+      "mistakes": {
+        "wypełnione": {
+          "ru": "Wypełnione бывают бланки: «заполненные». Дело улажено: załatwione.",
+          "en": "Forms are wypełnione, “filled in”. A matter that is done is załatwione."
+        },
+        "ważne": {
+          "ru": "Ważne это «важно» или «действительно».",
+          "en": "Ważne is important or valid."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-off-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Przy trzecim okienku.",
+        "Kartą albo gotówką.",
+        "Do piątku."
+      ],
+      "accepted": [
+        "Kartą albo gotówką."
+      ],
+      "translation": {
+        "ru": "Чем можно заплатить?",
+        "en": "How can I pay?"
+      },
+      "reason": {
+        "ru": "«Картой или наличными.» Czym спрашивает о способе.",
+        "en": "“By card or in cash.” Czym asks how."
+      },
+      "mistakes": {
+        "Przy trzecim okienku.": {
+          "ru": "Это ответ на «где».",
+          "en": "This answers “where”."
+        },
+        "Do piątku.": {
+          "ru": "Это ответ на «до какого дня».",
+          "en": "This answers “by when”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false,
+      "say": "Czym mogę zapłacić?"
+    },
+    {
+      "id": "pl-off-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Najpóźniej za dwa miesiące.",
+        "W pokoju numer sześć.",
+        "Tak, jest ważny."
+      ],
+      "accepted": [
+        "Najpóźniej za dwa miesiące."
+      ],
+      "translation": {
+        "ru": "Когда будет решение?",
+        "en": "When will the decision come?"
+      },
+      "reason": {
+        "ru": "«Самое позднее через два месяца.» Kiedy: ждут срок.",
+        "en": "“In two months at the latest.” Kiedy: they want a time."
+      },
+      "mistakes": {
+        "W pokoju numer sześć.": {
+          "ru": "Это ответ на «где».",
+          "en": "This answers “where”."
+        },
+        "Tak, jest ważny.": {
+          "ru": "Kiedy это «когда», а не «да или нет».",
+          "en": "Kiedy is “when”, not a yes-or-no question."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false,
+      "say": "Kiedy będzie decyzja?"
+    },
+    {
+      "id": "pl-off-013",
+      "kind": "listen",
+      "accepted": [
+        "Proszę wziąć numerek i czekać."
+      ],
+      "extra": [
+        "numer",
+        "czekam"
+      ],
+      "translation": {
+        "ru": "Возьмите номерок и ждите.",
+        "en": "Please take a number and wait."
+      },
+      "reason": {
+        "ru": "numerek: номерок в очереди.",
+        "en": "numerek: a queue number."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-off-014",
+      "kind": "listen",
+      "accepted": [
+        "Ten dokument jest już nieważny."
+      ],
+      "extra": [
+        "ważny",
+        "nie"
+      ],
+      "translation": {
+        "ru": "Этот документ уже недействителен.",
+        "en": "This document is no longer valid."
+      },
+      "reason": {
+        "ru": "nieważny: недействительный, пишется вместе.",
+        "en": "nieważny: not valid, written as one word."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

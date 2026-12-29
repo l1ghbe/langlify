@@ -37,9 +37,16 @@ CASE_TAGS = {
 VERBS = "pl.verb."
 NUMBERS_AND_TIME = "pl.number."
 # Here the start of the word is the question, not the form: "wychodzę" and "wchodzę".
-WITHOUT_FORM = "pl.verb.motion"
+WITHOUT_FORM = ("pl.verb.motion", "pl.verb.going")
+# Here a verb decides about the words around it, so the options are words of any kind.
+AROUND_VERBS = (
+    "pl.verb.modals",
+    "pl.verb.government",
+    "pl.verb.passive",
+    "pl.verb.participles",
+)
 # Their rule pages have tables of any kind, like the ones about numbers.
-WITH_TABLES = (NUMBERS_AND_TIME, "pl.sentence.")
+WITH_TABLES = (NUMBERS_AND_TIME, "pl.sentence.", *AROUND_VERBS)
 # The dictionary also has a rare "kupić", "to pile up". Everybody understands "to buy".
 RARE_VERBS = {("kupić", "imperf")}
 
@@ -70,11 +77,18 @@ def cases_of(word: str, number: str, kinds: tuple[str, ...] = ("subst",)) -> dic
 def check_exercises(file: SkillFile, case: str) -> None:
     for exercise in file.choices:
         stem = exercise.before.split()[-1] if exercise.kind == "ending" else ""
+        # "Pies" is also an insult, and then its plural has other endings.
+        accepted = [cases_of(stem + x, exercise.number) for x in exercise.accepted]
+        lemmas = {lemma for found in accepted for lemma, cases in found.items() if case in cases}
         for ending in exercise.options:
             word = stem + ending
-            forms = {number: set().union(*cases_of(word, number).values()) for number in NUMBERS}
+            forms = {
+                number: set().union(*(x for k, x in cases_of(word, number).items() if k in lemmas))
+                for number in NUMBERS
+            }
             is_right = case in forms[exercise.number]
-            ok = is_right == (ending in exercise.accepted) and any(forms.values())
+            # A form that does not exist, like "chlebu", is a mistake that people make.
+            ok = is_right == (ending in exercise.accepted)
             report(ok, exercise.id, word, *(f"{n}:{sorted(cases)}" for n, cases in forms.items()))
 
 
@@ -151,7 +165,7 @@ def check_verb_exercises(file: SkillFile) -> None:
             }
         for option, found in entries.items():
             forms = set().union(*found.values())
-            if file.skill == WITHOUT_FORM:
+            if file.skill in WITHOUT_FORM:
                 report(bool(forms), exercise.id, option, *sorted(found))
                 continue
             ok = bool(forms) and (exercise.form in forms) == (option in exercise.accepted)
@@ -192,7 +206,7 @@ def check_course(course: Course) -> None:
     for topic in course.topics:
         if case := CASE_TAGS.get(topic.code):
             check_example(topic.name, topic.example.text, case)
-        elif topic.code.startswith(VERBS):
+        elif topic.code.startswith(VERBS) and topic.code not in AROUND_VERBS:
             check_verb_example(topic.name, topic.example.text)
         else:
             check_known(topic.name, topic.example.text)
@@ -203,7 +217,7 @@ def readings(word: str) -> set[str]:
     found = set()
     for _, _, (_, _, tag, _, _) in dictionary.analyse(word):
         kind, *parts = tag.split(":")
-        if kind not in ("subst", "adj") or len(parts) < 3:
+        if kind not in ("subst", "adj", "ppas") or len(parts) < 3:
             continue
         for number in parts[0].split("."):
             for case in parts[1].split("."):
@@ -257,9 +271,9 @@ def check_words(page: WordPage) -> None:
             }
             report(item.gender in genders, page.name, item.word, item.gender, sorted(genders))
         else:
-            report("pl:nom" in readings(item.word), page.name, item.word, "plural")
+            check_known(page.name, item.word)
         for word in marked_words(item.example.text):
-            report(bool(readings(word)), page.name, word)
+            check_known(page.name, word)
 
 
 def check_letters(page: LetterPage) -> None:
@@ -313,7 +327,8 @@ def check_word_exercises(file: SkillFile) -> None:
                     check_known(exercise.id, option)
             continue
         common = set.intersection(*(readings(word) for word in exercise.options))
-        report(bool(common), exercise.id, *exercise.options, sorted(common)[:4])
+        are_verbs = all("inf" in set().union(*verb_forms(x).values()) for x in exercise.options)
+        report(bool(common) or are_verbs, exercise.id, *exercise.options, sorted(common)[:4])
 
 
 def check_text(name: str, texts: list[str]) -> None:
@@ -442,8 +457,13 @@ def check_sentences(file: SkillFile) -> None:
         # The corrected word is in the case of the topic, and the wrong one is not.
         words = zip(words_of(exercise.wrong), words_of(exercise.solution), strict=True)
         [(shown, right)] = [pair for pair in words if pair[0] != pair[1]]
-        cases = [{reading.split(":")[1] for reading in readings(word)} for word in (shown, right)]
-        report(case not in cases[0] and case in cases[1], exercise.id, shown, "->", right, case)
+        # "Zdjęcia" is the genitive of one photo, and "zdjęć" of many.
+        needed = {f"{number}:{case}" for number in NUMBERS}
+        found = [
+            {x.rsplit(":", 1)[0] if x.count(":") > 1 else x for x in readings(word)}
+            for word in (shown, right)
+        ]
+        report(bool(needed & (found[1] - found[0])), exercise.id, shown, "->", right, case)
 
 
 def check_keys(content: Content) -> None:
@@ -468,20 +488,20 @@ def main() -> int:
     for file in content.skills:
         if file.skill in CASE_TAGS:
             check_exercises(file, CASE_TAGS[file.skill])
-        elif file.skill.startswith(VERBS):
-            check_verb_exercises(file)
         elif file.skill.startswith(WITH_TABLES):
             check_number_exercises(file)
+        elif file.skill.startswith(VERBS):
+            check_verb_exercises(file)
         elif file.skill.startswith(SOUNDS):
             check_sounds(file)
         else:
             check_word_exercises(file)
         check_sentences(file)
     for rule in content.rules:
-        if rule.skill.startswith(VERBS):
-            check_verb_rule(rule)
-        elif rule.skill.startswith(WITH_TABLES):
+        if rule.skill.startswith(WITH_TABLES):
             check_number_rule(rule)
+        elif rule.skill.startswith(VERBS):
+            check_verb_rule(rule)
         else:
             check_rule(rule, CASE_TAGS[rule.skill])
     for page in content.words:

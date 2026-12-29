@@ -24,7 +24,7 @@ def _examples(item: Any) -> Iterator[str]:
 
 def _phrases(language: str) -> Iterator[str]:
     content = read_content(CONTENT, language)
-    for file in content.skills:
+    for file in [*content.skills, *content.more]:
         for choice in file.choices:
             yield choice.before + choice.accepted[0] + choice.after
             yield choice.say or ""

@@ -56,32 +56,32 @@
     {
       "id": "pl-wea-002",
       "kind": "word",
-      "before": "Świeci ",
-      "after": ".",
+      "before": "W grudniu ",
+      "after": " świeci krótko.",
       "options": [
-        "lato",
+        "światło",
         "słońce",
-        "światło"
+        "niebo"
       ],
       "accepted": [
         "słońce"
       ],
       "translation": {
-        "ru": "Светит солнце.",
-        "en": "The sun is shining."
+        "ru": "В декабре солнце светит недолго.",
+        "en": "In December the sun does not shine for long."
       },
       "reason": {
         "ru": "Słońce это «солнце».",
         "en": "Słońce is the sun. Think of “solar”."
       },
       "mistakes": {
-        "lato": {
-          "ru": "Lato это лето.",
-          "en": "Lato means: summer."
-        },
         "światło": {
           "ru": "Światło это свет.",
           "en": "Światło means: a light."
+        },
+        "niebo": {
+          "ru": "Niebo это небо.",
+          "en": "Niebo means: sky."
         }
       },
       "checks": [
@@ -94,32 +94,32 @@
     {
       "id": "pl-wea-003",
       "kind": "word",
-      "before": "W nocy była ",
+      "before": "Mój pies boi się ",
       "after": ".",
       "options": [
-        "burza",
-        "chmura",
-        "wiosna"
+        "zimy",
+        "wiatru",
+        "burzy"
       ],
       "accepted": [
-        "burza"
+        "burzy"
       ],
       "translation": {
-        "ru": "Ночью была гроза.",
-        "en": "There was a storm at night."
+        "ru": "Моя собака боится грозы.",
+        "en": "My dog is afraid of storms."
       },
       "reason": {
         "ru": "Burza это гроза.",
         "en": "Burza is a storm with thunder."
       },
       "mistakes": {
-        "chmura": {
-          "ru": "Chmura это туча, облако.",
-          "en": "Chmura means: cloud."
+        "zimy": {
+          "ru": "Zimy от слова zima: зима.",
+          "en": "Zimy comes from zima: winter."
         },
-        "wiosna": {
-          "ru": "Wiosna это весна.",
-          "en": "Wiosna means: spring."
+        "wiatru": {
+          "ru": "Wiatru от слова wiatr: ветер.",
+          "en": "Wiatru comes from wiatr: wind."
         }
       },
       "checks": [
@@ -143,7 +143,7 @@
         "zimy"
       ],
       "translation": {
-        "ru": "Зимой холодно, я не люблю зиму.",
+        "ru": "Я не люблю зиму.",
         "en": "I do not like winter."
       },
       "reason": {
@@ -170,19 +170,19 @@
     {
       "id": "pl-wea-005",
       "kind": "word",
-      "before": "Dzisiaj jest dziesięć ",
+      "before": "W nocy będzie tylko pięć ",
       "after": ".",
       "options": [
-        "chmur",
         "stopni",
+        "chmur",
         "dni"
       ],
       "accepted": [
         "stopni"
       ],
       "translation": {
-        "ru": "Сегодня десять градусов.",
-        "en": "It is ten degrees today."
+        "ru": "Ночью будет только пять градусов.",
+        "en": "It will be only five degrees at night."
       },
       "reason": {
         "ru": "Градус по-польски stopień, как «ступень».",
@@ -208,23 +208,23 @@
     {
       "id": "pl-wea-006",
       "kind": "word",
-      "before": "Wieje silny ",
+      "before": "Nad morzem zawsze jest ",
       "after": ".",
       "options": [
-        "wiatr",
         "deszcz",
+        "wiatr",
         "śnieg"
       ],
       "accepted": [
         "wiatr"
       ],
       "translation": {
-        "ru": "Дует сильный ветер.",
-        "en": "A strong wind is blowing."
+        "ru": "На море всегда ветер.",
+        "en": "It is always windy at the seaside."
       },
       "reason": {
         "ru": "Wiatr это «ветер».",
-        "en": "Wiatr is the wind. It wieje, blows."
+        "en": "Wiatr is the wind. Word for word: “there is always wind”."
       },
       "mistakes": {
         "deszcz": {
@@ -284,32 +284,32 @@
     {
       "id": "pl-wea-008",
       "kind": "word",
-      "before": "",
-      "after": " jest ciepła.",
+      "before": "Po zimie przychodzi ",
+      "after": ".",
       "options": [
-        "Zima",
-        "Wiosna",
-        "Chmura"
+        "jesień",
+        "burza",
+        "wiosna"
       ],
       "accepted": [
-        "Wiosna"
+        "wiosna"
       ],
       "translation": {
-        "ru": "Весной всё цветёт. Весна тёплая.",
-        "en": "Everything flowers in spring. Spring is warm."
+        "ru": "После зимы приходит весна.",
+        "en": "After winter comes spring."
       },
       "reason": {
         "ru": "Wiosna это «весна».",
         "en": "Wiosna is spring."
       },
       "mistakes": {
-        "Zima": {
-          "ru": "Zima это зима.",
-          "en": "Zima means: winter."
+        "jesień": {
+          "ru": "Jesień это осень.",
+          "en": "Jesień means: autumn."
         },
-        "Chmura": {
-          "ru": "Chmura это туча, облако.",
-          "en": "Chmura means: cloud."
+        "burza": {
+          "ru": "Burza это гроза.",
+          "en": "Burza means: storm."
         }
       },
       "checks": [
@@ -401,30 +401,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Świeci słońce.",
-        "Dzisiaj jest piątek.",
-        "Bardzo ładna kurtka."
+        "Tak, to mój parasol.",
+        "Nie, będzie mróz.",
+        "Nie, wolę lato."
       ],
       "accepted": [
-        "Świeci słońce."
+        "Nie, będzie mróz."
       ],
-      "say": "Jaka jest dzisiaj pogoda?",
+      "say": "Czy jutro będzie ciepło?",
       "translation": {
-        "ru": "Какая сегодня погода?",
-        "en": "What is the weather like today?"
+        "ru": "Завтра будет тепло?",
+        "en": "Will it be warm tomorrow?"
       },
       "reason": {
-        "ru": "«Светит солнце.» Pogoda это погода.",
-        "en": "“The sun is shining.” Pogoda is the weather."
+        "ru": "«Нет, будет мороз.» Спрашивают о погоде на завтра, а mróz это мороз.",
+        "en": "“No, there will be frost.” The question is about tomorrow’s weather, and mróz is frost."
       },
       "mistakes": {
-        "Dzisiaj jest piątek.": {
-          "ru": "Это «Сегодня пятница.» Pogoda это погода.",
-          "en": "This says “Today is Friday.” Pogoda is the weather."
+        "Tak, to mój parasol.": {
+          "ru": "Это «Да, это мой зонт.» А спрашивают о погоде.",
+          "en": "This says “Yes, this is my umbrella.” But the question is about the weather."
         },
-        "Bardzo ładna kurtka.": {
-          "ru": "Это «Очень красивая куртка.» Pogoda это погода.",
-          "en": "This says “A very nice jacket.” Pogoda is the weather."
+        "Nie, wolę lato.": {
+          "ru": "Это «Нет, я больше люблю лето.» А спрашивают, как будет завтра.",
+          "en": "This says “No, I prefer summer.” But the question is about tomorrow."
         }
       },
       "checks": [
@@ -440,30 +440,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Tak, jest bardzo słonecznie.",
-        "Tak, lubię lato.",
-        "Tak, weź parasol."
+        "Bo pada deszcz.",
+        "Bo jest niedziela.",
+        "Jest w szafie."
       ],
       "accepted": [
-        "Tak, weź parasol."
+        "Bo pada deszcz."
       ],
-      "say": "Czy pada deszcz?",
+      "say": "Dlaczego masz ze sobą parasol?",
       "translation": {
-        "ru": "Идёт дождь?",
-        "en": "Is it raining?"
+        "ru": "Почему у тебя с собой зонт?",
+        "en": "Why do you have an umbrella with you?"
       },
       "reason": {
-        "ru": "«Да, возьми зонт.» В дождь нужен зонт, parasol.",
-        "en": "“Yes, take an umbrella.” You need an umbrella, parasol, in the rain."
+        "ru": "«Потому что идёт дождь.» На dlaczego отвечают с bo, а зонт нужен в дождь, deszcz.",
+        "en": "“Because it is raining.” Dlaczego wants bo, and you need an umbrella in the rain, deszcz."
       },
       "mistakes": {
-        "Tak, jest bardzo słonecznie.": {
-          "ru": "Это «Да, очень солнечно.» В дождь нужен зонт, parasol.",
-          "en": "This says “Yes, it is very sunny.” You need an umbrella, parasol, in the rain."
+        "Bo jest niedziela.": {
+          "ru": "Это «Потому что воскресенье.» Зонт берут из-за дождя, а не из-за дня недели.",
+          "en": "This says “Because it is Sunday.” You take an umbrella because of the rain, not the day."
         },
-        "Tak, lubię lato.": {
-          "ru": "Это «Да, я люблю лето.» В дождь нужен зонт, parasol.",
-          "en": "This says “Yes, I like summer.” You need an umbrella, parasol, in the rain."
+        "Jest w szafie.": {
+          "ru": "Это «Он в шкафу.» Так отвечают на вопрос «где?».",
+          "en": "This says “It is in the wardrobe.” That answers “where?”."
         }
       },
       "checks": [
@@ -477,15 +477,15 @@
       "id": "pl-wea-013",
       "kind": "listen",
       "accepted": [
-        "W Polsce zima jest zimna."
+        "Ta zima jest bardzo długa."
       ],
       "extra": [
-        "była",
-        "burza"
+        "zimno",
+        "długi"
       ],
       "translation": {
-        "ru": "В Польше зима холодная.",
-        "en": "Winter in Poland is cold."
+        "ru": "Эта зима очень длинная.",
+        "en": "This winter is very long."
       },
       "reason": {
         "ru": "zima: зима.",
@@ -502,15 +502,15 @@
       "id": "pl-wea-014",
       "kind": "listen",
       "accepted": [
-        "W górach leży śnieg."
+        "Dzieci bardzo lubią śnieg."
       ],
       "extra": [
-        "była",
-        "deszcz"
+        "deszcz",
+        "lubi"
       ],
       "translation": {
-        "ru": "В горах лежит снег.",
-        "en": "There is snow in the mountains."
+        "ru": "Дети очень любят снег.",
+        "en": "Children like snow very much."
       },
       "reason": {
         "ru": "śnieg: снег.",

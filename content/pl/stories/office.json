@@ -1,0 +1,250 @@
+{
+  "story": "pl.story.office",
+  "level": "A2",
+  "position": 6,
+  "title": {
+    "ru": "Номерок сто двенадцать",
+    "en": "Number one hundred and twelve"
+  },
+  "about": {
+    "ru": "Подаёшь заявление на карту побыту, вид на жительство. Одной бумаги не хватает.",
+    "en": "You apply for a residence card. One paper is missing."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "W urzędzie bierzesz numerek i czekasz godzinę.",
+      "translation": {
+        "ru": "В учреждении ты берёшь номерок и ждёшь час.",
+        "en": "At the office you take a number and wait an hour."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "Numer sto dwanaście, okienko trzecie.",
+      "translation": {
+        "ru": "Номер сто двенадцать, третье окошко.",
+        "en": "Number one hundred and twelve, window three."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что хочешь подать заявление. Слово: wniosek",
+        "en": "Say that you want to hand in an application. Word: wniosek"
+      },
+      "before": "Dzień dobry, chcę złożyć ",
+      "after": " o kartę pobytu.",
+      "options": [],
+      "accepted": [
+        "wniosek"
+      ],
+      "translation": {
+        "ru": "Добрый день, я хочу подать заявление на карту побыту.",
+        "en": "Hello, I want to apply for a residence card."
+      },
+      "why": {
+        "ru": "Złożyć wniosek: подать заявление. Слово здесь не меняется.",
+        "en": "Złożyć wniosek: to hand in an application. The word stays the same."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "Czy są wszystkie dokumenty?",
+      "translation": {
+        "ru": "Все документы есть?",
+        "en": "Do you have all the documents?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Перечисли: паспорт, фото и трудовой договор",
+        "en": "Name them: passport, photos and a work contract"
+      },
+      "before": "Tak, mam paszport, zdjęcia i ",
+      "after": " o pracę.",
+      "options": [
+        "umowa",
+        "umową",
+        "umowę"
+      ],
+      "accepted": [
+        "umowę"
+      ],
+      "translation": {
+        "ru": "Да, у меня есть паспорт, фотографии и трудовой договор.",
+        "en": "Yes, I have my passport, photos and a work contract."
+      },
+      "why": {
+        "ru": "Mam что? Umowę.",
+        "en": "Have what? Umowę."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "Brakuje potwierdzenia opłaty.",
+      "translation": {
+        "ru": "Не хватает подтверждения оплаты.",
+        "en": "The proof of payment is missing."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, где можно заплатить",
+        "en": "Ask where you can pay"
+      },
+      "before": "Gdzie ",
+      "after": " zapłacić?",
+      "options": [
+        "można",
+        "trzeba",
+        "wolno"
+      ],
+      "accepted": [
+        "można"
+      ],
+      "translation": {
+        "ru": "Где можно заплатить?",
+        "en": "Where can one pay?"
+      },
+      "why": {
+        "ru": "Не о себе, а вообще: można.",
+        "en": "For anybody: można."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "W kasie na parterze albo przelewem.",
+      "translation": {
+        "ru": "В кассе на первом этаже или переводом.",
+        "en": "At the cash desk on the ground floor, or by bank transfer."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, можно ли вернуться без очереди. Слово: kolejka",
+        "en": "Ask if you can come back without queuing. Word: kolejka"
+      },
+      "before": "Czy mogę wrócić bez ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "kolejki"
+      ],
+      "translation": {
+        "ru": "Можно мне вернуться без очереди?",
+        "en": "May I come back without queuing?"
+      },
+      "why": {
+        "ru": "Bez чего? Kolejki.",
+        "en": "After bez: kolejki."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "Tak, proszę podejść prosto do mnie.",
+      "translation": {
+        "ru": "Да, подойдите прямо ко мне.",
+        "en": "Yes, come straight to me."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Płacisz i wracasz po dziesięciu minutach.",
+      "translation": {
+        "ru": "Ты платишь и возвращаешься через десять минут.",
+        "en": "You pay and come back ten minutes later."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, сколько ждать решения. Слово: decyzja",
+        "en": "Ask how long the decision takes. Word: decyzja"
+      },
+      "before": "Jak długo trzeba czekać na ",
+      "after": "?",
+      "options": [
+        "decyzji",
+        "decyzję",
+        "decyzja"
+      ],
+      "accepted": [
+        "decyzję"
+      ],
+      "translation": {
+        "ru": "Сколько нужно ждать решения?",
+        "en": "How long does one wait for the decision?"
+      },
+      "why": {
+        "ru": "Czekać na что: decyzję.",
+        "en": "Czekać na: decyzję."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "Kilka miesięcy. Wyślemy list, dlatego adres musi być aktualny.",
+      "translation": {
+        "ru": "Несколько месяцев. Мы пришлём письмо, поэтому адрес должен быть верным.",
+        "en": "A few months. We will send a letter, so your address must be up to date."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси подтверждение. Слово: potwierdzenie",
+        "en": "Ask for a confirmation. Word: potwierdzenie"
+      },
+      "before": "Czy mogę dostać ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "potwierdzenie"
+      ],
+      "translation": {
+        "ru": "Можно мне получить подтверждение?",
+        "en": "Can I get a confirmation?"
+      },
+      "why": {
+        "ru": "Слово среднего рода не меняется: potwierdzenie.",
+        "en": "An “it” word stays the same: potwierdzenie."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Urzędniczka",
+      "text": "Oczywiście, proszę bardzo.",
+      "translation": {
+        "ru": "Конечно, пожалуйста.",
+        "en": "Of course, here you are."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Masz potwierdzenie z datą i pieczątką.",
+      "translation": {
+        "ru": "У тебя есть подтверждение с датой и печатью.",
+        "en": "You have a confirmation with a date and a stamp."
+      }
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

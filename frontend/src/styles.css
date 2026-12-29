@@ -4518,7 +4518,13 @@ li:not(:last-child) > .step::before {
 
 .rule-start {
   bottom: 0;
+  gap: 12px;
   padding: 12px 0;
+}
+
+.rule-start .secondary {
+  display: flex;
+  align-items: center;
 }
 
 .rule-start .primary {

@@ -1,0 +1,502 @@
+{
+  "skill": "pl.verb.going",
+  "sources": [
+    "https://en.wiktionary.org/wiki/iść",
+    "https://en.wiktionary.org/wiki/chodzić",
+    "https://en.wiktionary.org/wiki/jechać",
+    "https://en.wiktionary.org/wiki/jeździć",
+    "https://en.wiktionary.org/wiki/pójść",
+    "https://en.wikipedia.org/wiki/Polish_verbs"
+  ],
+  "exercises": [
+    {
+      "id": "pl-goi-001",
+      "kind": "word",
+      "before": "Patrz, Marek ",
+      "after": " do nas przez ulicę!",
+      "options": [
+        "chodzi",
+        "jeździ",
+        "idzie"
+      ],
+      "accepted": [
+        "idzie"
+      ],
+      "translation": {
+        "ru": "Смотри, Марек идёт к нам через улицу!",
+        "en": "Look, Marek is coming across the street to us!"
+      },
+      "reason": {
+        "ru": "Сейчас и пешком: idzie.",
+        "en": "Now and on foot: idzie."
+      },
+      "mistakes": {
+        "chodzi": {
+          "ru": "Chodzi это «ходит», вообще. А он идёт прямо сейчас: idzie.",
+          "en": "Chodzi is a habit. He is coming right now: idzie."
+        },
+        "jeździ": {
+          "ru": "Jeździ это «ездит». Марек идёт пешком: idzie.",
+          "en": "Jeździ is by transport, usually. Marek is walking now: idzie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-002",
+      "kind": "word",
+      "before": "W każdy czwartek ",
+      "after": " na jogę.",
+      "options": [
+        "idę",
+        "chodzę",
+        "pójdę"
+      ],
+      "accepted": [
+        "chodzę"
+      ],
+      "translation": {
+        "ru": "Каждый четверг я хожу на йогу.",
+        "en": "I go to yoga every Thursday."
+      },
+      "reason": {
+        "ru": "Регулярно и пешком: chodzę.",
+        "en": "Regularly, on foot: chodzę."
+      },
+      "mistakes": {
+        "idę": {
+          "ru": "Idę это «иду сейчас». Каждый четверг: chodzę.",
+          "en": "Idę is one trip now. Every Thursday: chodzę."
+        },
+        "pójdę": {
+          "ru": "Pójdę это «пойду» один раз. Каждый четверг: chodzę.",
+          "en": "Pójdę is one trip in the future. Every Thursday: chodzę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-003",
+      "kind": "word",
+      "before": "Zwykle ",
+      "after": " do pracy metrem.",
+      "options": [
+        "jeżdżę",
+        "chodzę",
+        "jadę"
+      ],
+      "accepted": [
+        "jeżdżę"
+      ],
+      "translation": {
+        "ru": "Обычно я езжу на работу на метро.",
+        "en": "I usually go to work by metro."
+      },
+      "reason": {
+        "ru": "Обычно и на транспорте: jeżdżę.",
+        "en": "Usually, by transport: jeżdżę."
+      },
+      "mistakes": {
+        "chodzę": {
+          "ru": "Chodzę пешком. А здесь метро: jeżdżę.",
+          "en": "Chodzę is on foot. This is the metro: jeżdżę."
+        },
+        "jadę": {
+          "ru": "Jadę это «еду сейчас». Обычно: jeżdżę.",
+          "en": "Jadę is one trip now. Usually: jeżdżę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-004",
+      "kind": "word",
+      "before": "Już ",
+      "after": " tramwajem, będę za pięć minut.",
+      "options": [
+        "idę",
+        "jeżdżę",
+        "jadę"
+      ],
+      "accepted": [
+        "jadę"
+      ],
+      "translation": {
+        "ru": "Я уже еду на трамвае, буду через пять минут.",
+        "en": "I am already on the tram, I will be there in five minutes."
+      },
+      "reason": {
+        "ru": "Сейчас и на транспорте: jadę.",
+        "en": "Now, by transport: jadę."
+      },
+      "mistakes": {
+        "idę": {
+          "ru": "Idę пешком, а здесь трамвай: jadę.",
+          "en": "Idę is on foot, but this is a tram: jadę."
+        },
+        "jeżdżę": {
+          "ru": "Jeżdżę это «езжу», привычка. Сейчас: jadę.",
+          "en": "Jeżdżę is a habit. Right now: jadę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-005",
+      "kind": "ending",
+      "before": "Chłopcy, dokąd id",
+      "after": " tak późno?",
+      "options": [
+        "ą",
+        "ziecie",
+        "ziemy"
+      ],
+      "accepted": [
+        "ziecie"
+      ],
+      "translation": {
+        "ru": "Мальчики, куда вы идёте так поздно?",
+        "en": "Boys, where are you going so late?"
+      },
+      "reason": {
+        "ru": "«Вы» узнают по -cie: idziecie.",
+        "en": "“You”, several people, ends in -cie: idziecie."
+      },
+      "mistakes": {
+        "ą": {
+          "ru": "Idą это «они идут». А мальчиков спрашивают: idziecie.",
+          "en": "Idą is “they are going”. You are asking the boys: idziecie."
+        },
+        "ziemy": {
+          "ru": "Idziemy это «мы идём». Их спрашивают «вы»: idziecie.",
+          "en": "Idziemy is “we are going”. You are asking them: idziecie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-006",
+      "kind": "ending",
+      "before": "Nasi sąsiedzi często je",
+      "after": " nad jezioro.",
+      "options": [
+        "żdżą",
+        "ździ",
+        "ździmy"
+      ],
+      "accepted": [
+        "żdżą"
+      ],
+      "translation": {
+        "ru": "Наши соседи часто ездят на озеро.",
+        "en": "Our neighbours often go to the lake."
+      },
+      "reason": {
+        "ru": "Они и часто: jeżdżą, с żdż.",
+        "en": "They, and often: jeżdżą, with żdż."
+      },
+      "mistakes": {
+        "ździ": {
+          "ru": "Jeździ один человек. Соседи это «они»: jeżdżą.",
+          "en": "Jeździ is for one person. The neighbours are “they”: jeżdżą."
+        },
+        "ździmy": {
+          "ru": "Jeździmy это «мы». Соседи это «они»: jeżdżą.",
+          "en": "Jeździmy is “we”. The neighbours are “they”: jeżdżą."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-007",
+      "kind": "word",
+      "before": "W lipcu ",
+      "after": " na Mazury samochodem.",
+      "options": [
+        "pójdziemy",
+        "jeździliśmy",
+        "pojedziemy"
+      ],
+      "accepted": [
+        "pojedziemy"
+      ],
+      "translation": {
+        "ru": "В июле мы поедем на Мазуры на машине.",
+        "en": "In July we will go to Masuria by car."
+      },
+      "reason": {
+        "ru": "Один раз в будущем и на машине: pojedziemy.",
+        "en": "Once, in the future, by car: pojedziemy."
+      },
+      "mistakes": {
+        "pójdziemy": {
+          "ru": "Pójdziemy пешком. На машине: pojedziemy.",
+          "en": "Pójdziemy is on foot. By car: pojedziemy."
+        },
+        "jeździliśmy": {
+          "ru": "Jeździliśmy это «мы ездили». Будущее: pojedziemy.",
+          "en": "Jeździliśmy is the past. The future is pojedziemy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-008",
+      "kind": "word",
+      "before": "Ola już ",
+      "after": " do dentysty.",
+      "options": [
+        "poszedł",
+        "poszła",
+        "pójdzie"
+      ],
+      "accepted": [
+        "poszła"
+      ],
+      "translation": {
+        "ru": "Оля уже пошла к зубному.",
+        "en": "Ola has already gone to the dentist."
+      },
+      "reason": {
+        "ru": "Она и уже: poszła, как «пошла».",
+        "en": "She, and already: poszła."
+      },
+      "mistakes": {
+        "poszedł": {
+          "ru": "Poszedł это «он пошёл». Оля она: poszła.",
+          "en": "Poszedł is “he went”. Ola is a woman: poszła."
+        },
+        "pójdzie": {
+          "ru": "Pójdzie это «пойдёт». Она уже ушла: poszła.",
+          "en": "Pójdzie is “will go”. She has already gone: poszła."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-009",
+      "kind": "word",
+      "before": "Nasz syn ma siedem lat i ",
+      "after": " do pierwszej klasy.",
+      "options": [
+        "chodzi",
+        "idzie",
+        "jedzie"
+      ],
+      "accepted": [
+        "chodzi"
+      ],
+      "translation": {
+        "ru": "Нашему сыну семь лет, и он ходит в первый класс.",
+        "en": "Our son is seven and goes to the first class."
+      },
+      "reason": {
+        "ru": "Учиться в школе это chodzić do szkoły.",
+        "en": "To be a pupil is chodzić do szkoły."
+      },
+      "mistakes": {
+        "idzie": {
+          "ru": "Idzie это «идёт сейчас». А он там учится: chodzi.",
+          "en": "Idzie is one walk now. He is a pupil there: chodzi."
+        },
+        "jedzie": {
+          "ru": "Jedzie это «едет сейчас». А он там учится: chodzi.",
+          "en": "Jedzie is one ride now. He is a pupil there: chodzi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-010",
+      "kind": "word",
+      "before": "My ",
+      "after": " pociągiem, a oni samochodem.",
+      "options": [
+        "jadą",
+        "idziemy",
+        "jedziemy"
+      ],
+      "accepted": [
+        "jedziemy"
+      ],
+      "translation": {
+        "ru": "Мы едем на поезде, а они на машине.",
+        "en": "We are going by train, and they are going by car."
+      },
+      "reason": {
+        "ru": "«Мы» и поезд: jedziemy.",
+        "en": "“We”, and a train: jedziemy."
+      },
+      "mistakes": {
+        "jadą": {
+          "ru": "Jadą это «они едут». Мы: jedziemy.",
+          "en": "Jadą is “they are going”. We: jedziemy."
+        },
+        "idziemy": {
+          "ru": "Idziemy пешком. На поезде: jedziemy.",
+          "en": "Idziemy is on foot. By train: jedziemy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-011",
+      "kind": "order",
+      "accepted": [
+        "Codziennie chodzimy z psem do parku.",
+        "Codziennie chodzimy do parku z psem.",
+        "Chodzimy codziennie z psem do parku.",
+        "Chodzimy z psem do parku codziennie.",
+        "Z psem chodzimy codziennie do parku.",
+        "Codziennie z psem chodzimy do parku."
+      ],
+      "extra": [
+        "idziemy"
+      ],
+      "translation": {
+        "ru": "Каждый день мы ходим с собакой в парк.",
+        "en": "We take the dog to the park every day."
+      },
+      "reason": {
+        "ru": "Каждый день: chodzimy. Idziemy это «идём сейчас».",
+        "en": "Every day: chodzimy. Idziemy is one walk now."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-012",
+      "kind": "order",
+      "accepted": [
+        "Za tydzień pojadę do Wrocławia.",
+        "Pojadę za tydzień do Wrocławia.",
+        "Pojadę do Wrocławia za tydzień.",
+        "Do Wrocławia pojadę za tydzień."
+      ],
+      "extra": [
+        "pójdę"
+      ],
+      "translation": {
+        "ru": "Через неделю я поеду во Вроцлав.",
+        "en": "In a week I will go to Wrocław."
+      },
+      "reason": {
+        "ru": "В другой город едут: pojadę.",
+        "en": "You go to another city by transport: pojadę."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-013",
+      "kind": "correct",
+      "accepted": [
+        "Często chodzę do teatru."
+      ],
+      "wrong": "Często idę do teatru.",
+      "translation": {
+        "ru": "Я часто хожу в театр.",
+        "en": "I often go to the theatre."
+      },
+      "reason": {
+        "ru": "Często, «часто», это привычка: chodzę.",
+        "en": "Często, “often”, is a habit: chodzę."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-goi-014",
+      "kind": "translate",
+      "accepted": [
+        "Dzisiaj jadę do pracy rowerem.",
+        "Dziś jadę do pracy rowerem.",
+        "Jadę dzisiaj do pracy rowerem.",
+        "Jadę dziś do pracy rowerem.",
+        "Dzisiaj do pracy jadę rowerem.",
+        "Dziś do pracy jadę rowerem.",
+        "Dzisiaj jadę rowerem do pracy.",
+        "Dziś jadę rowerem do pracy.",
+        "Dzisiaj jadę do pracy na rowerze.",
+        "Dziś jadę do pracy na rowerze."
+      ],
+      "hint": "dzisiaj, jechać, praca, rower",
+      "translation": {
+        "ru": "Сегодня я еду на работу на велосипеде.",
+        "en": "Today I am cycling to work."
+      },
+      "reason": {
+        "ru": "Один раз и на колёсах: jadę. Велосипед без предлога: rowerem.",
+        "en": "Once, on wheels: jadę. The bike needs no preposition: rowerem."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -18,32 +18,32 @@
     {
       "id": "pl-hma-001",
       "kind": "word",
-      "before": "Mleko jest w ",
-      "after": ".",
+      "before": "Nasza ",
+      "after": " jest pusta.",
       "options": [
-        "szafie",
-        "sypialni",
-        "lodówce"
+        "szafa",
+        "lodówka",
+        "sypialnia"
       ],
       "accepted": [
-        "lodówce"
+        "lodówka"
       ],
       "translation": {
-        "ru": "Молоко в холодильнике.",
-        "en": "The milk is in the fridge."
+        "ru": "Наш холодильник пустой.",
+        "en": "Our fridge is empty."
       },
       "reason": {
         "ru": "Lodówka от lód, «лёд».",
         "en": "Lodówka comes from lód, ice."
       },
       "mistakes": {
-        "szafie": {
-          "ru": "Szafie от слова szafa: шкаф.",
-          "en": "Szafie comes from szafa: wardrobe."
+        "szafa": {
+          "ru": "Szafa это шкаф.",
+          "en": "Szafa means: wardrobe."
         },
-        "sypialni": {
-          "ru": "Sypialni от слова sypialnia: спальня.",
-          "en": "Sypialni comes from sypialnia: bedroom."
+        "sypialnia": {
+          "ru": "Sypialnia это спальня.",
+          "en": "Sypialnia means: bedroom."
         }
       },
       "checks": [
@@ -208,32 +208,32 @@
     {
       "id": "pl-hma-006",
       "kind": "word",
-      "before": "Zupa jest na ",
-      "after": ".",
+      "before": "Nowy ",
+      "after": " jest bardzo duży.",
       "options": [
-        "stole",
-        "domu",
-        "ogrodzie"
+        "stół",
+        "dom",
+        "ogród"
       ],
       "accepted": [
-        "stole"
+        "stół"
       ],
       "translation": {
-        "ru": "Суп на столе.",
-        "en": "The soup is on the table."
+        "ru": "Новый стол очень большой.",
+        "en": "The new table is very big."
       },
       "reason": {
-        "ru": "Stół меняет ó на o: na stole.",
-        "en": "Stół changes ó to o: na stole."
+        "ru": "Stół это стол. Но «на столе»: na stole, без ó.",
+        "en": "Stół is a table. “On the table” is na stole, without ó."
       },
       "mistakes": {
-        "domu": {
-          "ru": "Domu от слова dom: дом.",
-          "en": "Domu comes from dom: house, home."
+        "dom": {
+          "ru": "Dom это дом.",
+          "en": "Dom means: house, home."
         },
-        "ogrodzie": {
-          "ru": "Ogrodzie от слова ogród: сад.",
-          "en": "Ogrodzie comes from ogród: garden."
+        "ogród": {
+          "ru": "Ogród это сад.",
+          "en": "Ogród means: garden."
         }
       },
       "checks": [
@@ -401,30 +401,30 @@
       "before": "",
       "after": "",
       "options": [
-        "W szafie na ubrania.",
-        "Tak, z mlekiem.",
-        "W lodówce."
+        "Tak, jest bardzo duży.",
+        "W lodówce, obok mleka.",
+        "Na dywanie, przy kanapie."
       ],
       "accepted": [
-        "W lodówce."
+        "Na dywanie, przy kanapie."
       ],
-      "say": "Gdzie jest mleko?",
+      "say": "Gdzie śpi wasz pies?",
       "translation": {
-        "ru": "Где молоко?",
-        "en": "Where is the milk?"
+        "ru": "Где спит ваша собака? (Вопрос друзьям.)",
+        "en": "Where does your dog sleep? (To friends.)"
       },
       "reason": {
-        "ru": "«В холодильнике.» Молоко стоит в холодильнике: lodówka.",
-        "en": "“In the fridge.” Milk is kept in the fridge: lodówka."
+        "ru": "«На ковре, у дивана.» Gdzie спрашивает о месте, а dywan это ковёр.",
+        "en": "“On the rug, by the sofa.” Gdzie asks about a place, and dywan is a rug."
       },
       "mistakes": {
-        "W szafie na ubrania.": {
-          "ru": "Это «В шкафу для одежды.» Молоко стоит в холодильнике: lodówka.",
-          "en": "This says “In the wardrobe.” Milk is kept in the fridge: lodówka."
+        "Tak, jest bardzo duży.": {
+          "ru": "Это «Да, она очень большая.» А спрашивают о месте.",
+          "en": "This says “Yes, he is very big.” But the question is about a place."
         },
-        "Tak, z mlekiem.": {
-          "ru": "Это «Да, с молоком.» Молоко стоит в холодильнике: lodówka.",
-          "en": "This says “Yes, with milk.” Milk is kept in the fridge: lodówka."
+        "W lodówce, obok mleka.": {
+          "ru": "Это «В холодильнике, рядом с молоком.» Там собака не уснёт: она на dywanie.",
+          "en": "This says “In the fridge, next to the milk.” No place for a dog: he is on the dywan."
         }
       },
       "checks": [
@@ -477,15 +477,15 @@
       "id": "pl-hma-013",
       "kind": "listen",
       "accepted": [
-        "Lampa stoi obok łóżka."
+        "Ta nowa lampa jest bardzo ładna."
       ],
       "extra": [
-        "domem",
-        "dom"
+        "mapa",
+        "ładny"
       ],
       "translation": {
-        "ru": "Лампа стоит возле кровати.",
-        "en": "The lamp is next to the bed."
+        "ru": "Эта новая лампа очень красивая.",
+        "en": "This new lamp is very pretty."
       },
       "reason": {
         "ru": "lampa: лампа.",
@@ -502,19 +502,19 @@
       "id": "pl-hma-014",
       "kind": "listen",
       "accepted": [
-        "Obiad jest na stole."
+        "Przy stole są cztery krzesła."
       ],
       "extra": [
-        "łóżka",
-        "domem"
+        "stół",
+        "krzesło"
       ],
       "translation": {
-        "ru": "Обед на столе.",
-        "en": "Dinner is on the table."
+        "ru": "За столом четыре стула.",
+        "en": "There are four chairs at the table."
       },
       "reason": {
-        "ru": "stół: стол.",
-        "en": "stół: table."
+        "ru": "stół: стол. «За столом»: przy stole.",
+        "en": "stół: table. “At the table” is przy stole."
       },
       "checks": [
         "dictionary",

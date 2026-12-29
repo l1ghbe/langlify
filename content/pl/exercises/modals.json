@@ -1,0 +1,496 @@
+{
+  "skill": "pl.verb.modals",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Czasownik_modalny",
+    "https://en.wiktionary.org/wiki/musieć",
+    "https://en.wiktionary.org/wiki/móc",
+    "https://en.wiktionary.org/wiki/trzeba",
+    "https://en.wiktionary.org/wiki/powinien",
+    "https://en.wiktionary.org/wiki/wolno"
+  ],
+  "exercises": [
+    {
+      "id": "pl-mod-001",
+      "kind": "word",
+      "before": "Jutro ",
+      "after": " wstać o piątej.",
+      "options": [
+        "mogę",
+        "wolno",
+        "muszę"
+      ],
+      "accepted": [
+        "muszę"
+      ],
+      "translation": {
+        "ru": "Завтра мне надо встать в пять.",
+        "en": "Tomorrow I have to get up at five."
+      },
+      "reason": {
+        "ru": "«Мне надо» о себе: muszę.",
+        "en": "“I have to”: muszę."
+      },
+      "mistakes": {
+        "mogę": {
+          "ru": "Mogę это «могу». Здесь выбора нет: muszę.",
+          "en": "Mogę is “I can”. Here there is no choice: muszę."
+        },
+        "wolno": {
+          "ru": "Wolno это «разрешено». Здесь «мне надо»: muszę.",
+          "en": "Wolno is “it is allowed”. Here it is “I have to”: muszę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-002",
+      "kind": "word",
+      "before": "Czy ",
+      "after": " tu zrobić zdjęcie?",
+      "options": [
+        "trzeba",
+        "można",
+        "warto"
+      ],
+      "accepted": [
+        "można"
+      ],
+      "translation": {
+        "ru": "Здесь можно сделать фото?",
+        "en": "Is it allowed to take a photo here?"
+      },
+      "reason": {
+        "ru": "Почти по-русски: można, «можно».",
+        "en": "“May one”, whoever it is: można."
+      },
+      "mistakes": {
+        "trzeba": {
+          "ru": "Trzeba спрашивает «надо ли». А «можно»: można.",
+          "en": "Trzeba asks if one has to. “May one” is można."
+        },
+        "warto": {
+          "ru": "Warto это «стоит ли». А «можно»: można.",
+          "en": "Warto asks if it is worth it. “May one” is można."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-003",
+      "kind": "word",
+      "before": "W szpitalu nie ",
+      "after": " palić.",
+      "options": [
+        "wolno",
+        "trzeba",
+        "muszę"
+      ],
+      "accepted": [
+        "wolno"
+      ],
+      "translation": {
+        "ru": "В больнице нельзя курить.",
+        "en": "Smoking is not allowed in a hospital."
+      },
+      "reason": {
+        "ru": "Запрет для всех: nie wolno.",
+        "en": "A ban for everybody: nie wolno."
+      },
+      "mistakes": {
+        "trzeba": {
+          "ru": "Nie trzeba это «не нужно». Запрет: nie wolno.",
+          "en": "Nie trzeba is “no need to”. A ban is nie wolno."
+        },
+        "muszę": {
+          "ru": "Nie muszę это «я не обязан». Запрет для всех: nie wolno.",
+          "en": "Nie muszę is “I do not have to”. A ban for everybody is nie wolno."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-004",
+      "kind": "word",
+      "before": "Nie ",
+      "after": " przynosić jedzenia, wszystko już jest.",
+      "options": [
+        "wolno",
+        "można",
+        "trzeba"
+      ],
+      "accepted": [
+        "trzeba"
+      ],
+      "translation": {
+        "ru": "Не нужно приносить еду, всё уже есть.",
+        "en": "No need to bring food, everything is here already."
+      },
+      "reason": {
+        "ru": "«Не нужно» это nie trzeba.",
+        "en": "“No need to” is nie trzeba."
+      },
+      "mistakes": {
+        "wolno": {
+          "ru": "Nie wolno запрещает. А тут просто нет нужды: nie trzeba.",
+          "en": "Nie wolno forbids it. Here there is just no need: nie trzeba."
+        },
+        "można": {
+          "ru": "Nie można это «нельзя». А тут просто нет нужды: nie trzeba.",
+          "en": "Nie można is “one cannot”. Here there is just no need: nie trzeba."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-005",
+      "kind": "ending",
+      "before": "Anno, powin",
+      "after": " więcej spać.",
+      "options": [
+        "ieneś",
+        "naś",
+        "nam"
+      ],
+      "accepted": [
+        "naś"
+      ],
+      "translation": {
+        "ru": "Анна, тебе стоит больше спать.",
+        "en": "Anna, you should sleep more."
+      },
+      "reason": {
+        "ru": "Совет женщине: powinnaś.",
+        "en": "Advice to a woman: powinnaś."
+      },
+      "mistakes": {
+        "ieneś": {
+          "ru": "Powinieneś говорят мужчине. Анне: powinnaś.",
+          "en": "Powinieneś is for a man. To Anna: powinnaś."
+        },
+        "nam": {
+          "ru": "Powinnam женщина говорит о себе. Анне: powinnaś.",
+          "en": "A woman says powinnam about herself. To Anna: powinnaś."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-006",
+      "kind": "ending",
+      "before": "Dzieci mu",
+      "after": " umyć ręce.",
+      "options": [
+        "szą",
+        "si",
+        "simy"
+      ],
+      "accepted": [
+        "szą"
+      ],
+      "translation": {
+        "ru": "Дети должны помыть руки.",
+        "en": "The children have to wash their hands."
+      },
+      "reason": {
+        "ru": "«Они» и s превращается в sz: muszą.",
+        "en": "“They”, and s turns into sz: muszą."
+      },
+      "mistakes": {
+        "si": {
+          "ru": "Musi один: dziecko musi. Детей несколько: muszą.",
+          "en": "Musi is for one child. For several: muszą."
+        },
+        "simy": {
+          "ru": "Musimy это «мы должны». Дети это «они»: muszą.",
+          "en": "Musimy is “we have to”. The children are “they”: muszą."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-007",
+      "kind": "ending",
+      "before": "Czy mo",
+      "after": " pan powtórzyć?",
+      "options": [
+        "gę",
+        "gą",
+        "że"
+      ],
+      "accepted": [
+        "że"
+      ],
+      "translation": {
+        "ru": "Вы можете повторить? (мужчине)",
+        "en": "Can you repeat that? (to a man)"
+      },
+      "reason": {
+        "ru": "Pan и глагол как для «он»: może.",
+        "en": "Pan takes the verb as for “he”: może."
+      },
+      "mistakes": {
+        "gę": {
+          "ru": "Mogę говорят о себе. С pan глагол как для «он»: może.",
+          "en": "Mogę is about yourself. With pan the verb is as for “he”: może."
+        },
+        "gą": {
+          "ru": "Mogą это «они могут». Pan один: może.",
+          "en": "Mogą is “they can”. Pan is one person: może."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-008",
+      "kind": "word",
+      "before": "",
+      "after": " obejrzeć ten film, jest świetny.",
+      "options": [
+        "Nie wolno",
+        "Warto",
+        "Trzeba było"
+      ],
+      "accepted": [
+        "Warto"
+      ],
+      "translation": {
+        "ru": "Этот фильм стоит посмотреть, он отличный.",
+        "en": "This film is worth watching, it is great."
+      },
+      "reason": {
+        "ru": "«Стоит» это warto, и дальше глагол «делать».",
+        "en": "“It is worth” is warto, with the “to do” form after it."
+      },
+      "mistakes": {
+        "Nie wolno": {
+          "ru": "Nie wolno это запрет. А фильм советуют: warto.",
+          "en": "Nie wolno forbids it. The film is recommended: warto."
+        },
+        "Trzeba było": {
+          "ru": "Trzeba było это «надо было», о прошлом. Совет сейчас: warto.",
+          "en": "Trzeba było is about the past. Advice now: warto."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-009",
+      "kind": "word",
+      "before": "Trzeba ",
+      "after": " zamówić stolik, teraz nie ma miejsc.",
+      "options": [
+        "było",
+        "będzie",
+        "jest"
+      ],
+      "accepted": [
+        "było"
+      ],
+      "translation": {
+        "ru": "Надо было заказать столик, теперь нет мест.",
+        "en": "We should have booked a table, there are no seats now."
+      },
+      "reason": {
+        "ru": "Прошлое: trzeba и było.",
+        "en": "For the past add było."
+      },
+      "mistakes": {
+        "będzie": {
+          "ru": "Będzie о будущем. А мест уже нет: trzeba było.",
+          "en": "Będzie is about the future. There are no seats now: trzeba było."
+        },
+        "jest": {
+          "ru": "С trzeba слово jest не ставят. О прошлом: trzeba było.",
+          "en": "Trzeba never takes jest. For the past: trzeba było."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-010",
+      "kind": "ending",
+      "before": "My też mo",
+      "after": " pomóc.",
+      "options": [
+        "żecie",
+        "gą",
+        "żemy"
+      ],
+      "accepted": [
+        "żemy"
+      ],
+      "translation": {
+        "ru": "Мы тоже можем помочь.",
+        "en": "We can help too."
+      },
+      "reason": {
+        "ru": "«Мы» узнают по -my: możemy.",
+        "en": "“We” ends in -my: możemy."
+      },
+      "mistakes": {
+        "żecie": {
+          "ru": "Możecie это «вы можете». Мы: możemy.",
+          "en": "Możecie is “you can”. We: możemy."
+        },
+        "gą": {
+          "ru": "Mogą это «они могут». Мы: możemy.",
+          "en": "Mogą is “they can”. We: możemy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-011",
+      "kind": "order",
+      "accepted": [
+        "Tutaj nie wolno robić zdjęć.",
+        "Nie wolno tutaj robić zdjęć.",
+        "Nie wolno robić tutaj zdjęć.",
+        "Nie wolno robić zdjęć tutaj.",
+        "Tutaj robić zdjęć nie wolno."
+      ],
+      "extra": [
+        "trzeba"
+      ],
+      "translation": {
+        "ru": "Здесь нельзя фотографировать.",
+        "en": "You must not take photos here."
+      },
+      "reason": {
+        "ru": "Запрет для всех: nie wolno. А nie trzeba это «не нужно».",
+        "en": "A ban for everybody: nie wolno. Nie trzeba is “no need to”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-012",
+      "kind": "order",
+      "accepted": [
+        "Powinniśmy kupić bilety wcześniej.",
+        "Powinniśmy wcześniej kupić bilety.",
+        "Bilety powinniśmy kupić wcześniej.",
+        "Wcześniej powinniśmy kupić bilety."
+      ],
+      "extra": [
+        "powinienem"
+      ],
+      "translation": {
+        "ru": "Нам стоит купить билеты заранее.",
+        "en": "We should buy the tickets in advance."
+      },
+      "reason": {
+        "ru": "«Мы»: powinniśmy. Powinienem это «мне стоит».",
+        "en": "“We”: powinniśmy. Powinienem is “I should”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-013",
+      "kind": "correct",
+      "accepted": [
+        "Muszę pracować w sobotę."
+      ],
+      "wrong": "Muszę pracuję w sobotę.",
+      "translation": {
+        "ru": "Мне надо работать в субботу.",
+        "en": "I have to work on Saturday."
+      },
+      "reason": {
+        "ru": "Меняется только первый глагол, второй остаётся в форме «делать»: pracować.",
+        "en": "Only the first verb changes, the second keeps its “to do” form: pracować."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-mod-014",
+      "kind": "translate",
+      "accepted": [
+        "Czy mogę wejść?",
+        "Mogę wejść?",
+        "Czy można wejść?",
+        "Można wejść?",
+        "Czy wolno wejść?"
+      ],
+      "hint": "móc, wejść",
+      "translation": {
+        "ru": "Можно войти? (о себе)",
+        "en": "May I come in?"
+      },
+      "reason": {
+        "ru": "О себе: mogę. Можно спросить и просто: Można?",
+        "en": "About yourself: mogę. You can also just ask: Można?"
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

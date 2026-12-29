@@ -1,0 +1,168 @@
+{
+  "story": "pl.story.neighbour",
+  "level": "B1",
+  "position": 14,
+  "title": {
+    "ru": "Музыка в одиннадцать вечера",
+    "en": "Music at eleven at night"
+  },
+  "about": {
+    "ru": "Наверху праздник, а завтра рано вставать. Попросить тише и не поссориться.",
+    "en": "There is a party upstairs and you get up early. Ask for quiet without a quarrel."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Jest dwudziesta trzecia. Nad tobą gra głośna muzyka.",
+      "translation": {
+        "ru": "Одиннадцать вечера. Над тобой играет громкая музыка.",
+        "en": "It is eleven at night. Loud music is playing above you."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Извинись за поздний визит. Слово: pora",
+        "en": "Apologise for coming so late. Word: pora"
+      },
+      "before": "Dobry wieczór. Przepraszam, że przeszkadzam o tej ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "porze"
+      ],
+      "translation": {
+        "ru": "Добрый вечер. Извините, что беспокою в такое время.",
+        "en": "Good evening. I am sorry to bother you at this hour."
+      },
+      "why": {
+        "ru": "O tej porze: в такое время.",
+        "en": "O tej porze: at this hour."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiad",
+      "text": "Nic nie szkodzi. Coś się stało?",
+      "translation": {
+        "ru": "Ничего страшного. Что-то случилось?",
+        "en": "It is all right. Has something happened?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Вежливо попроси сделать музыку тише",
+        "en": "Politely ask him to turn it down"
+      },
+      "before": "Czy ",
+      "after": " pan trochę ściszyć muzykę?",
+      "options": [
+        "mógłby",
+        "może by",
+        "mogła"
+      ],
+      "accepted": [
+        "mógłby"
+      ],
+      "translation": {
+        "ru": "Не могли бы вы сделать музыку немного тише?",
+        "en": "Could you turn the music down a little?"
+      },
+      "why": {
+        "ru": "Мужчине вежливо: mógłby pan.",
+        "en": "Politely, to a man: mógłby pan."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiad",
+      "text": "Mam dziś urodziny. Myślałem, że nic nie słychać.",
+      "translation": {
+        "ru": "У меня сегодня день рождения. Я думал, что ничего не слышно.",
+        "en": "It is my birthday today. I thought nothing could be heard."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздравь его",
+        "en": "Wish him well"
+      },
+      "before": "Wszystkiego ",
+      "after": "! Ale jutro wstaję o piątej.",
+      "options": [],
+      "accepted": [
+        "najlepszego"
+      ],
+      "translation": {
+        "ru": "Всего наилучшего! Но завтра я встаю в пять.",
+        "en": "All the best! But I get up at five tomorrow."
+      },
+      "why": {
+        "ru": "Wszystkiego najlepszego: так поздравляют почти со всем.",
+        "en": "Wszystkiego najlepszego fits almost any occasion."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiad",
+      "text": "Przepraszam, już ściszam. Może kawałek tortu?",
+      "translation": {
+        "ru": "Извините, уже делаю тише. Может, кусочек торта?",
+        "en": "Sorry, I am turning it down. A piece of cake, perhaps?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Вежливо откажись и предложи завтра",
+        "en": "Politely say no and suggest tomorrow"
+      },
+      "before": "Dziękuję, bardzo chętnie, ale może ",
+      "after": ".",
+      "options": [
+        "wczoraj",
+        "jutro",
+        "teraz"
+      ],
+      "accepted": [
+        "jutro"
+      ],
+      "translation": {
+        "ru": "Спасибо, с большим удовольствием, но, может быть, завтра.",
+        "en": "Thank you, I would love to, but maybe tomorrow."
+      },
+      "why": {
+        "ru": "Отказ смягчают словами chętnie, ale.",
+        "en": "Chętnie, ale softens a refusal."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sąsiad",
+      "text": "Jasne. Gdyby znów było za głośno, proszę dzwonić.",
+      "translation": {
+        "ru": "Конечно. Если снова будет слишком громко, звоните.",
+        "en": "Sure. If it is ever too loud again, please ring."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Po minucie jest cicho. Rano na wycieraczce czeka tort.",
+      "translation": {
+        "ru": "Через минуту тихо. Утром на коврике ждёт торт.",
+        "en": "A minute later it is quiet. In the morning there is cake on your doormat."
+      }
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
