@@ -7,32 +7,32 @@
     {
       "id": "es-foo-001",
       "kind": "word",
-      "before": "Quiero un vaso de ",
-      "after": ".",
+      "before": "Tengo sed. Una botella de ",
+      "after": ", por favor.",
       "options": [
-        "pan",
-        "carne",
-        "agua"
+        "leche",
+        "agua",
+        "carne"
       ],
       "accepted": [
         "agua"
       ],
       "translation": {
-        "ru": "Я хочу стакан воды.",
-        "en": "I want a glass of water."
+        "ru": "Я хочу пить. Бутылку воды, пожалуйста.",
+        "en": "I am thirsty. A bottle of water, please."
       },
       "reason": {
-        "ru": "El agua: в стакане, un vaso.",
-        "en": "El agua comes in a glass, un vaso."
+        "ru": "Agua это вода.",
+        "en": "Agua is water."
       },
       "mistakes": {
-        "pan": {
-          "ru": "Хлеб не наливают в стакан.",
-          "en": "You do not pour bread into a glass."
+        "leche": {
+          "ru": "Leche это «молоко».",
+          "en": "Leche is “milk”."
         },
         "carne": {
-          "ru": "Мясо не наливают в стакан.",
-          "en": "You do not pour meat into a glass."
+          "ru": "Carne это «мясо», его не пьют.",
+          "en": "Carne is “meat”, and you cannot drink it."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "es-foo-013",
       "kind": "listen",
       "accepted": [
-        "Compro pan todos los días."
+        "Este pescado está muy rico."
       ],
       "extra": [
-        "verdura",
-        "muy"
+        "esta",
+        "queso"
       ],
       "translation": {
-        "ru": "Я покупаю хлеб каждый день.",
-        "en": "I buy bread every day."
+        "ru": "Эта рыба очень вкусная.",
+        "en": "This fish is very tasty."
       },
       "reason": {
-        "ru": "el pan: хлеб.",
-        "en": "el pan: bread."
+        "ru": "el pescado: рыба на тарелке. Живая рыба это el pez.",
+        "en": "el pescado: fish on a plate. A live fish is el pez."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "es-foo-014",
       "kind": "listen",
       "accepted": [
-        "Como fruta por la mañana."
+        "¿Quieres fruta o queso?"
       ],
       "extra": [
-        "todos",
-        "los"
+        "quiero",
+        "verdura"
       ],
       "translation": {
-        "ru": "Утром я ем фрукты.",
-        "en": "I eat fruit in the morning."
+        "ru": "Хочешь фруктов или сыра?",
+        "en": "Do you want fruit or cheese?"
       },
       "reason": {
-        "ru": "la fruta: фрукты.",
-        "en": "la fruta: fruit."
+        "ru": "el queso: сыр.",
+        "en": "el queso: cheese."
       },
       "checks": [
         "dictionary",

@@ -197,32 +197,32 @@
     {
       "id": "es-trv-006",
       "kind": "word",
-      "before": "Un billete de ida y ",
-      "after": ", por favor.",
+      "before": "¿Solo ida o ida y ",
+      "after": "?",
       "options": [
+        "vuelo",
         "vuelta",
-        "viaje",
-        "vuelo"
+        "viaje"
       ],
       "accepted": [
         "vuelta"
       ],
       "translation": {
-        "ru": "Билет туда и обратно, пожалуйста.",
-        "en": "A return ticket, please."
+        "ru": "Только туда или туда и обратно?",
+        "en": "One way or return?"
       },
       "reason": {
-        "ru": "Ida y vuelta: туда и обратно.",
-        "en": "Ida y vuelta: there and back."
+        "ru": "Ida y vuelta: «туда и обратно». Vuelta от volver, «возвращаться».",
+        "en": "Ida y vuelta: there and back. Vuelta comes from volver, to return."
       },
       "mistakes": {
-        "viaje": {
-          "ru": "Viaje это поездка.",
-          "en": "Viaje is a trip."
-        },
         "vuelo": {
-          "ru": "Vuelo это рейс.",
-          "en": "Vuelo is a flight."
+          "ru": "Vuelo это «рейс», похоже только на вид.",
+          "en": "Vuelo is a flight, it only looks similar."
+        },
+        "viaje": {
+          "ru": "Viaje это «поездка».",
+          "en": "Viaje is a trip."
         }
       },
       "checks": [
@@ -466,15 +466,15 @@
       "id": "es-trv-013",
       "kind": "listen",
       "accepted": [
-        "El vuelo dura tres horas."
+        "¿A qué hora sale el vuelo?"
       ],
       "extra": [
-        "lejos",
-        "perder"
+        "ahora",
+        "vuela"
       ],
       "translation": {
-        "ru": "Полёт длится три часа.",
-        "en": "The flight takes three hours."
+        "ru": "Во сколько вылетает рейс?",
+        "en": "What time does the flight leave?"
       },
       "reason": {
         "ru": "el vuelo: рейс, полёт.",
@@ -491,19 +491,19 @@
       "id": "es-trv-014",
       "kind": "listen",
       "accepted": [
-        "Vamos a perder el avión."
+        "Nunca viajo con mucho equipaje."
       ],
       "extra": [
-        "baño",
-        "alquilar"
+        "equipo",
+        "mucha"
       ],
       "translation": {
-        "ru": "Мы опоздаем на самолёт.",
-        "en": "We are going to miss the plane."
+        "ru": "Я никогда не езжу с большим багажом.",
+        "en": "I never travel with much luggage."
       },
       "reason": {
-        "ru": "perder: потерять, опоздать на.",
-        "en": "perder: to lose, to miss."
+        "ru": "el equipaje: багаж.",
+        "en": "el equipaje: luggage."
       },
       "checks": [
         "dictionary",

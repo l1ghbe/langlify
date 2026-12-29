@@ -8,31 +8,31 @@
       "id": "es-ask-001",
       "kind": "word",
       "before": "¿Cómo se ",
-      "after": " «спасибо» en español?",
+      "after": " «taxi» en español? – Igual: taxi.",
       "options": [
-        "llama",
+        "dice",
         "entiende",
-        "dice"
+        "habla"
       ],
       "accepted": [
         "dice"
       ],
       "translation": {
-        "ru": "Как сказать «спасибо» по-испански?",
-        "en": "How do you say “спасибо” in Spanish?"
+        "ru": "Как по-испански «такси»? – Так же: taxi.",
+        "en": "How do you say “taxi” in Spanish? – The same: taxi."
       },
       "reason": {
-        "ru": "Decir это «сказать»: ¿cómo se dice?",
-        "en": "Decir is “to say”: ¿cómo se dice?"
+        "ru": "Se dice: так говорят. От decir, «сказать».",
+        "en": "Se dice: people say. From decir, to say."
       },
       "mistakes": {
-        "llama": {
-          "ru": "Llama спрашивает об имени человека или предмета.",
-          "en": "Llama asks for the name of a person or a thing."
-        },
         "entiende": {
-          "ru": "Entiende это «понимает».",
-          "en": "Entiende is “understands”."
+          "ru": "Entender это «понимать».",
+          "en": "Entender is “to understand”."
+        },
+        "habla": {
+          "ru": "Hablar это «говорить» на языке, а слово «говорят» с decir.",
+          "en": "Hablar is to speak a language. A word you “say”: decir."
         }
       },
       "checks": [
@@ -45,8 +45,8 @@
     {
       "id": "es-ask-002",
       "kind": "word",
-      "before": "No entiendo. ¿Puede hablar más ",
-      "after": "?",
+      "before": "Escribo el número. Más ",
+      "after": ", por favor.",
       "options": [
         "rápido",
         "despacio",
@@ -56,17 +56,17 @@
         "despacio"
       ],
       "translation": {
-        "ru": "Я не понимаю. Можете говорить медленнее?",
-        "en": "I do not understand. Can you speak more slowly?"
+        "ru": "Я записываю номер. Помедленнее, пожалуйста.",
+        "en": "I am writing the number down. More slowly, please."
       },
       "reason": {
-        "ru": "Más это «более», despacio «медленно».",
-        "en": "Más is “more”, despacio is “slowly”."
+        "ru": "Despacio это «медленно».",
+        "en": "Despacio is “slowly”."
       },
       "mistakes": {
         "rápido": {
-          "ru": "Быстрее не поможет понять.",
-          "en": "Faster does not help."
+          "ru": "Rápido это «быстро», а ты не успеваешь.",
+          "en": "Rápido is “fast”, and you cannot keep up."
         },
         "palabra": {
           "ru": "Palabra это «слово».",
@@ -390,30 +390,30 @@
       "before": "",
       "after": "",
       "options": [
-        "No, ¿puedes repetir?",
-        "No, soy de Moscú.",
-        "Sí, tengo hambre."
+        "Sí, es mi hermana.",
+        "No, no tengo hambre.",
+        "Sí, significa «caro»."
       ],
       "accepted": [
-        "No, ¿puedes repetir?"
+        "Sí, significa «caro»."
       ],
-      "say": "¿Entiendes?",
+      "say": "¿Sabes qué significa esta palabra?",
       "translation": {
-        "ru": "Понимаешь?",
-        "en": "Do you understand?"
+        "ru": "Знаешь, что значит это слово?",
+        "en": "Do you know what this word means?"
       },
       "reason": {
-        "ru": "«Нет, можешь повторить?» Если непонятно, попроси повторить.",
-        "en": "“No, can you repeat that?” If it is not clear, ask to repeat."
+        "ru": "«Да, оно значит \"дорогой\"». Ответ повторяет глагол вопроса: significa.",
+        "en": "“Yes, it means expensive.” The answer repeats the verb of the question: significa."
       },
       "mistakes": {
-        "No, soy de Moscú.": {
-          "ru": "Это «Нет, я из Москвы.» Если непонятно, попроси повторить.",
-          "en": "This says “No, I am from Moscow.” If it is not clear, ask to repeat."
+        "Sí, es mi hermana.": {
+          "ru": "Это «Да, это моя сестра». А спросили о слове.",
+          "en": "This says “Yes, she is my sister.” But the question is about a word."
         },
-        "Sí, tengo hambre.": {
-          "ru": "Это «Да, я хочу есть.» Если непонятно, попроси повторить.",
-          "en": "This says “Yes, I am hungry.” If it is not clear, ask to repeat."
+        "No, no tengo hambre.": {
+          "ru": "Это «Нет, я не хочу есть». А спросили о слове.",
+          "en": "This says “No, I am not hungry.” But the question is about a word."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "es-ask-013",
       "kind": "listen",
       "accepted": [
-        "Otra vez, por favor."
+        "¿Cómo se escribe tu apellido?"
       ],
       "extra": [
-        "esta",
-        "entiendo"
+        "escribir",
+        "palabra"
       ],
       "translation": {
-        "ru": "Ещё раз, пожалуйста.",
-        "en": "Once more, please."
+        "ru": "Как пишется твоя фамилия?",
+        "en": "How do you spell your surname?"
       },
       "reason": {
-        "ru": "otra vez: ещё раз.",
-        "en": "otra vez: once more."
+        "ru": "escribir: писать.",
+        "en": "escribir: to write."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "es-ask-014",
       "kind": "listen",
       "accepted": [
-        "¿Me lo puede escribir?"
+        "Hoy no entiendo nada."
       ],
       "extra": [
-        "más",
-        "ayudar"
+        "entiendes",
+        "nadie"
       ],
       "translation": {
-        "ru": "Можете мне это написать?",
-        "en": "Can you write it down for me?"
+        "ru": "Сегодня я ничего не понимаю.",
+        "en": "I do not understand anything today."
       },
       "reason": {
-        "ru": "escribir: писать.",
-        "en": "escribir: write."
+        "ru": "entender: понимать.",
+        "en": "entender: to understand."
       },
       "checks": [
         "dictionary",

@@ -8,31 +8,31 @@
       "id": "es-ela-001",
       "kind": "word",
       "before": "",
-      "after": " libro es nuevo.",
+      "after": " vino es de España.",
       "options": [
         "La",
-        "Los",
-        "El"
+        "El",
+        "Los"
       ],
       "accepted": [
         "El"
       ],
       "translation": {
-        "ru": "Книга новая.",
-        "en": "The book is new."
+        "ru": "Вино из Испании.",
+        "en": "The wine is from Spain."
       },
       "reason": {
-        "ru": "Libro на -o: el.",
-        "en": "Libro ends in -o: el."
+        "ru": "Vino на -o: el vino. Не как русское «оно», а «он».",
+        "en": "Vino ends in -o: el vino."
       },
       "mistakes": {
         "La": {
-          "ru": "La для «она»: la casa.",
-          "en": "La is for “she”: la casa."
+          "ru": "La для слов на -a: la casa.",
+          "en": "La goes with words in -a: la casa."
         },
         "Los": {
-          "ru": "Los, если предметов много: los libros.",
-          "en": "Los is for many: los libros."
+          "ru": "Los это много, а вино одно.",
+          "en": "Los is for many, and this is one wine."
         }
       },
       "checks": [
@@ -46,31 +46,31 @@
       "id": "es-ela-002",
       "kind": "word",
       "before": "",
-      "after": " casa es bonita.",
+      "after": " farmacia está aquí.",
       "options": [
         "El",
-        "La",
-        "Las"
+        "Las",
+        "La"
       ],
       "accepted": [
         "La"
       ],
       "translation": {
-        "ru": "Дом красивый.",
-        "en": "The house is pretty."
+        "ru": "Аптека здесь.",
+        "en": "The pharmacy is here."
       },
       "reason": {
-        "ru": "Casa на -a: la.",
-        "en": "Casa ends in -a: la."
+        "ru": "Farmacia на -a: la farmacia.",
+        "en": "Farmacia ends in -a: la farmacia."
       },
       "mistakes": {
         "El": {
-          "ru": "По-русски дом «он», а casa на -a.",
-          "en": "El is for “he”: el libro."
+          "ru": "El для слов на -o: el libro.",
+          "en": "El goes with words in -o: el libro."
         },
         "Las": {
-          "ru": "Las, если предметов много: las casas.",
-          "en": "Las is for many: las casas."
+          "ru": "Las это много, а аптека одна.",
+          "en": "Las is for many, and there is one pharmacy."
         }
       },
       "checks": [
@@ -160,31 +160,31 @@
       "id": "es-ela-005",
       "kind": "word",
       "before": "",
-      "after": " mesa es pequeña.",
+      "after": " chicas son de Madrid.",
       "options": [
-        "El",
-        "La",
-        "Las"
-      ],
-      "accepted": [
+        "Los",
+        "Las",
         "La"
       ],
+      "accepted": [
+        "Las"
+      ],
       "translation": {
-        "ru": "Стол маленький.",
-        "en": "The table is small."
+        "ru": "Девушки из Мадрида.",
+        "en": "The girls are from Madrid."
       },
       "reason": {
-        "ru": "Mesa на -a: la.",
-        "en": "Mesa ends in -a: la."
+        "ru": "Chicas это много «она»: las chicas.",
+        "en": "Chicas is more than one “she”: las chicas."
       },
       "mistakes": {
-        "El": {
-          "ru": "По-русски стол «он», а mesa на -a.",
-          "en": "El is for “he”: el libro."
+        "Los": {
+          "ru": "Los chicos это парни или смешанная компания.",
+          "en": "Los chicos is boys, or a mixed group."
         },
-        "Las": {
-          "ru": "Las, если столов много: las mesas.",
-          "en": "Las is for many: las mesas."
+        "La": {
+          "ru": "La это одна: la chica.",
+          "en": "La is for one: la chica."
         }
       },
       "checks": [
@@ -274,31 +274,31 @@
       "id": "es-ela-008",
       "kind": "word",
       "before": "",
-      "after": " hotel es nuevo.",
+      "after": " mapa está aquí.",
       "options": [
-        "La",
         "El",
+        "La",
         "Los"
       ],
       "accepted": [
         "El"
       ],
       "translation": {
-        "ru": "Отель новый.",
-        "en": "The hotel is new."
+        "ru": "Карта здесь.",
+        "en": "The map is here."
       },
       "reason": {
-        "ru": "Hotel на согласную, такие слова запоминают: el hotel.",
-        "en": "Hotel ends in a consonant, so you learn it: el hotel."
+        "ru": "Mapa кончается на -a, но это «он»: el mapa. Запомни как исключение.",
+        "en": "Mapa ends in -a, but it is a “he”: el mapa. Learn it as an exception."
       },
       "mistakes": {
         "La": {
-          "ru": "Hotel, как и «отель», это «он».",
-          "en": "Hotel is a “he”."
+          "ru": "Обычно -a это la, но mapa исключение: el mapa.",
+          "en": "Usually -a means la, but mapa is an exception: el mapa."
         },
         "Los": {
-          "ru": "Los, если отелей много: los hoteles.",
-          "en": "Los is for many: los hoteles."
+          "ru": "Los это много, а карта одна.",
+          "en": "Los is for many, and there is one map."
         }
       },
       "checks": [
@@ -388,21 +388,21 @@
       "id": "es-ela-011",
       "kind": "order",
       "accepted": [
-        "La casa es muy grande.",
-        "Es muy grande la casa.",
-        "Muy grande es la casa."
+        "La playa es muy grande.",
+        "Es muy grande la playa.",
+        "Muy grande es la playa."
       ],
       "extra": [
         "el",
-        "los"
+        "las"
       ],
       "translation": {
-        "ru": "Дом очень большой.",
-        "en": "The house is very big."
+        "ru": "Пляж очень большой.",
+        "en": "The beach is very big."
       },
       "reason": {
-        "ru": "Casa на -a: la casa.",
-        "en": "Casa ends in -a: la casa."
+        "ru": "Playa на -a: la playa. По-русски «он», а по-испански «она».",
+        "en": "Playa ends in -a: la playa."
       },
       "checks": [
         "dictionary",
@@ -443,16 +443,16 @@
       "id": "es-ela-013",
       "kind": "correct",
       "accepted": [
-        "La mesa es nueva."
+        "El café está muy bueno."
       ],
-      "wrong": "El mesa es nueva.",
+      "wrong": "La café está muy bueno.",
       "translation": {
-        "ru": "Стол новый.",
-        "en": "The table is new."
+        "ru": "Кофе очень вкусный.",
+        "en": "The coffee is very good."
       },
       "reason": {
-        "ru": "Mesa это «она»: la mesa.",
-        "en": "Mesa is a “she”: la mesa."
+        "ru": "Café это «он»: el café. По-русски тоже «чёрный кофе».",
+        "en": "Café is a “he”: el café."
       },
       "checks": [
         "dictionary",

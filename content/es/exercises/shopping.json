@@ -83,32 +83,32 @@
     {
       "id": "es-shp-003",
       "kind": "word",
-      "before": "¿Puedo pagar con ",
-      "after": "?",
+      "before": "No llevo dinero, pero tengo la ",
+      "after": " del banco.",
       "options": [
-        "tarjeta",
         "talla",
-        "tienda"
+        "tienda",
+        "tarjeta"
       ],
       "accepted": [
         "tarjeta"
       ],
       "translation": {
-        "ru": "Можно заплатить картой?",
-        "en": "Can I pay by card?"
+        "ru": "У меня нет с собой денег, но есть банковская карта.",
+        "en": "I have no money on me, but I have my bank card."
       },
       "reason": {
-        "ru": "Con tarjeta или en efectivo.",
-        "en": "Con tarjeta or en efectivo."
+        "ru": "Tarjeta это карта.",
+        "en": "Tarjeta is a card."
       },
       "mistakes": {
         "talla": {
-          "ru": "Talla это «размер».",
-          "en": "Talla is “size”."
+          "ru": "Talla это «размер» одежды.",
+          "en": "Talla is a clothes size."
         },
         "tienda": {
           "ru": "Tienda это «магазин».",
-          "en": "Tienda is “shop”."
+          "en": "Tienda is a shop."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "es-shp-013",
       "kind": "listen",
       "accepted": [
-        "Me gusta esta camiseta azul."
+        "Estas camisetas son muy baratas."
       ],
       "extra": [
-        "tengo",
-        "tienda"
+        "estos",
+        "barato"
       ],
       "translation": {
-        "ru": "Мне нравится эта синяя футболка.",
-        "en": "I like this blue T-shirt."
+        "ru": "Эти футболки очень дешёвые.",
+        "en": "These T-shirts are very cheap."
       },
       "reason": {
-        "ru": "la camiseta: футболка.",
-        "en": "la camiseta: T-shirt."
+        "ru": "barato: дешёвый.",
+        "en": "barato: cheap."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "es-shp-014",
       "kind": "listen",
       "accepted": [
-        "Estos zapatos son muy caros."
+        "¿Cuánto cuestan los zapatos rojos?"
       ],
       "extra": [
-        "gusta",
-        "precio"
+        "cuesta",
+        "zapato"
       ],
       "translation": {
-        "ru": "Эти туфли очень дорогие.",
-        "en": "These shoes are very expensive."
+        "ru": "Сколько стоят красные туфли?",
+        "en": "How much are the red shoes?"
       },
       "reason": {
-        "ru": "caro: дорогой.",
-        "en": "caro: expensive."
+        "ru": "los zapatos: туфли, ботинки.",
+        "en": "los zapatos: shoes."
       },
       "checks": [
         "dictionary",

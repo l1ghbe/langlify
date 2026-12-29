@@ -86,32 +86,32 @@
     {
       "id": "es-irr-003",
       "kind": "word",
-      "before": "¿Adónde ",
-      "after": ", Clara?",
+      "before": "¿",
+      "after": " al trabajo en coche, Ana?",
       "options": [
-        "vas",
-        "va",
-        "ires"
+        "Va",
+        "Vas",
+        "Ires"
       ],
       "accepted": [
-        "vas"
+        "Vas"
       ],
       "translation": {
-        "ru": "Куда ты идёшь, Клара?",
-        "en": "Where are you going, Clara?"
+        "ru": "Ты ездишь на работу на машине, Ана?",
+        "en": "Do you go to work by car, Ana?"
       },
       "reason": {
         "ru": "Ir: tú vas.",
         "en": "Ir: tú vas."
       },
       "mistakes": {
-        "va": {
-          "ru": "К Кларе обращаются на «ты».",
-          "en": "Clara is a friend, so tú."
+        "Va": {
+          "ru": "Va это «он» или вежливое «вы».",
+          "en": "Va is “he” or the polite “you”."
         },
-        "ires": {
-          "ru": "Ir меняется целиком: vas.",
-          "en": "Ir changes completely: vas."
+        "Ires": {
+          "ru": "Такой формы нет: ir меняется целиком, tú vas.",
+          "en": "There is no such form: ir changes completely, tú vas."
         }
       },
       "checks": [
@@ -391,19 +391,23 @@
       "id": "es-irr-011",
       "kind": "order",
       "accepted": [
-        "Mi hija tiene ocho años."
+        "Mi vecina sale de casa a las siete.",
+        "A las siete mi vecina sale de casa.",
+        "Mi vecina a las siete sale de casa.",
+        "A las siete sale mi vecina de casa.",
+        "A las siete sale de casa mi vecina."
       ],
       "extra": [
-        "es",
-        "tener"
+        "salgo",
+        "salimos"
       ],
       "translation": {
-        "ru": "Моей дочке восемь лет.",
-        "en": "My daughter is eight."
+        "ru": "Моя соседка выходит из дома в семь.",
+        "en": "My neighbour leaves home at seven."
       },
       "reason": {
-        "ru": "Годы «имеют»: tiene ocho años.",
-        "en": "You “have” years: tiene ocho años."
+        "ru": "Salir: ella sale. Только у «я» есть g: salgo.",
+        "en": "Salir: ella sale. Only “I” has the g: salgo."
       },
       "checks": [
         "dictionary",
@@ -442,16 +446,16 @@
       "id": "es-irr-013",
       "kind": "correct",
       "accepted": [
-        "Tengo veinte años."
+        "Los sábados hago deporte."
       ],
-      "wrong": "Soy veinte años.",
+      "wrong": "Los sábados haco deporte.",
       "translation": {
-        "ru": "Мне двадцать лет.",
-        "en": "I am twenty."
+        "ru": "По субботам я занимаюсь спортом.",
+        "en": "I do sport on Saturdays."
       },
       "reason": {
-        "ru": "Возраст говорят с tener.",
-        "en": "Age takes tener."
+        "ru": "Hacer: yo hago, с буквой g.",
+        "en": "Hacer: yo hago, with a g."
       },
       "checks": [
         "dictionary",
@@ -464,17 +468,17 @@
       "id": "es-irr-014",
       "kind": "translate",
       "accepted": [
-        "Tengo hambre.",
-        "Yo tengo hambre."
+        "Tengo prisa.",
+        "Yo tengo prisa."
       ],
-      "hint": "tener, hambre",
+      "hint": "tener, prisa (yo)",
       "translation": {
-        "ru": "Я хочу есть.",
-        "en": "I am hungry."
+        "ru": "Я спешу.",
+        "en": "I am in a hurry."
       },
       "reason": {
-        "ru": "Буквально «имею голод».",
-        "en": "Word for word “I have hunger”."
+        "ru": "Спешку по-испански «имеют», как голод: tengo prisa.",
+        "en": "In Spanish you “have” hurry, just like hunger: tengo prisa."
       },
       "checks": [
         "dictionary",

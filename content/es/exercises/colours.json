@@ -18,32 +18,32 @@
     {
       "id": "es-clr-001",
       "kind": "word",
-      "before": "El tomate es ",
-      "after": ".",
+      "before": "El semáforo está en ",
+      "after": ". ¡Espera!",
       "options": [
-        "azul",
-        "gris",
-        "rojo"
+        "verde",
+        "rojo",
+        "blanco"
       ],
       "accepted": [
         "rojo"
       ],
       "translation": {
-        "ru": "Помидор красный.",
-        "en": "The tomato is red."
+        "ru": "Горит красный. Подожди!",
+        "en": "The light is red. Wait!"
       },
       "reason": {
-        "ru": "Rojo это красный. J звучит как «х».",
-        "en": "Rojo is red. The j is a throaty “h”."
+        "ru": "Rojo это красный: на светофоре значит «стой».",
+        "en": "Rojo is red: at the traffic lights it means stop."
       },
       "mistakes": {
-        "azul": {
-          "ru": "Azul это синий.",
-          "en": "Azul is blue."
+        "verde": {
+          "ru": "Verde это «зелёный», тогда ждать не надо.",
+          "en": "Verde is “green”, and then you need not wait."
         },
-        "gris": {
-          "ru": "Gris это серый.",
-          "en": "Gris is grey."
+        "blanco": {
+          "ru": "Blanco это «белый».",
+          "en": "Blanco is “white”."
         }
       },
       "checks": [
@@ -56,32 +56,32 @@
     {
       "id": "es-clr-002",
       "kind": "word",
-      "before": "El plátano es ",
-      "after": ".",
+      "before": "¿Quieres la manzana roja o la ",
+      "after": "?",
       "options": [
-        "negro",
         "amarillo",
-        "rojo"
+        "negra",
+        "amarilla"
       ],
       "accepted": [
-        "amarillo"
+        "amarilla"
       ],
       "translation": {
-        "ru": "Банан жёлтый.",
-        "en": "The banana is yellow."
+        "ru": "Тебе красное яблоко или жёлтое?",
+        "en": "Do you want the red apple or the yellow one?"
       },
       "reason": {
-        "ru": "Amarillo это жёлтый.",
-        "en": "Amarillo is yellow."
+        "ru": "Manzana женского рода: roja, amarilla.",
+        "en": "Manzana is feminine: roja, amarilla."
       },
       "mistakes": {
-        "negro": {
-          "ru": "Negro это чёрный.",
-          "en": "Negro is black."
+        "amarillo": {
+          "ru": "Цвет тот, но manzana женского рода: amarilla.",
+          "en": "The right colour, but manzana is feminine: amarilla."
         },
-        "rojo": {
-          "ru": "Rojo это красный.",
-          "en": "Rojo is red."
+        "negra": {
+          "ru": "Negra это «чёрная».",
+          "en": "Negra is “black”."
         }
       },
       "checks": [
@@ -246,32 +246,32 @@
     {
       "id": "es-clr-007",
       "kind": "word",
-      "before": "El chocolate es ",
+      "before": "Yo tengo los ojos verdes y mi madre los tiene ",
       "after": ".",
       "options": [
-        "azul",
-        "verde",
-        "marrón"
+        "marrones",
+        "marrón",
+        "negros"
       ],
       "accepted": [
-        "marrón"
+        "marrones"
       ],
       "translation": {
-        "ru": "Шоколад коричневый.",
-        "en": "Chocolate is brown."
+        "ru": "У меня зелёные глаза, а у мамы карие.",
+        "en": "I have green eyes and my mother has brown ones."
       },
       "reason": {
-        "ru": "Marrón это коричневый.",
-        "en": "Marrón is brown."
+        "ru": "Глаз два: marrón, marrones. Чёрточка пропадает.",
+        "en": "Two eyes: marrón, marrones. The mark disappears."
       },
       "mistakes": {
-        "azul": {
-          "ru": "Azul это синий.",
-          "en": "Azul is blue."
+        "marrón": {
+          "ru": "Глаз два, а marrón говорят об одном предмете.",
+          "en": "There are two eyes, and marrón is for one thing."
         },
-        "verde": {
-          "ru": "Verde это зелёный.",
-          "en": "Verde is green."
+        "negros": {
+          "ru": "Negros это «чёрные».",
+          "en": "Negros is “black”."
         }
       },
       "checks": [
@@ -401,30 +401,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Es de Ana.",
-        "Es marrón.",
-        "Está aquí."
+        "Es muy rápida.",
+        "Negra o gris.",
+        "Por la mañana."
       ],
       "accepted": [
-        "Es marrón."
+        "Negra o gris."
       ],
-      "say": "¿De qué color es el perro?",
+      "say": "¿De qué color quieres la bici?",
       "translation": {
-        "ru": "Какого цвета собака?",
-        "en": "What colour is the dog?"
+        "ru": "Какого цвета велосипед ты хочешь?",
+        "en": "What colour bike do you want?"
       },
       "reason": {
-        "ru": "«Коричневая».",
-        "en": "“It is brown.”"
+        "ru": "«Чёрный или серый». Bici женского рода, поэтому negra.",
+        "en": "“Black or grey.” Bici is feminine, so negra."
       },
       "mistakes": {
-        "Es de Ana.": {
-          "ru": "Это «Аны». Спросили о цвете.",
-          "en": "This says “It is Ana's.” The question is about the colour."
+        "Es muy rápida.": {
+          "ru": "Это «Он очень быстрый». А спросили о цвете.",
+          "en": "This says “It is very fast.” But they asked about the colour."
         },
-        "Está aquí.": {
-          "ru": "Это «Он здесь». Спросили о цвете.",
-          "en": "This says “It is here.” The question is about the colour."
+        "Por la mañana.": {
+          "ru": "Это «Утром». А спросили о цвете.",
+          "en": "This says “In the morning.” But they asked about the colour."
         }
       },
       "checks": [
@@ -440,30 +440,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Blanco, por favor.",
-        "Es verde.",
-        "Sí, claro."
+        "No, prefiero el oscuro.",
+        "No, no es mi casa.",
+        "Sí, está en la mesa."
       ],
       "accepted": [
-        "Blanco, por favor."
+        "No, prefiero el oscuro."
       ],
-      "say": "¿Vino blanco o tinto?",
+      "say": "¿Te gusta el azul claro?",
       "translation": {
-        "ru": "Вино белое или красное?",
-        "en": "White or red wine?"
+        "ru": "Тебе нравится голубой?",
+        "en": "Do you like light blue?"
       },
       "reason": {
-        "ru": "Красное вино по-испански tinto, а не rojo.",
-        "en": "Red wine is tinto in Spanish, not rojo."
+        "ru": "«Нет, мне больше нравится тёмный». Claro светлый, oscuro тёмный.",
+        "en": "“No, I prefer the dark one.” Claro is light, oscuro is dark."
       },
       "mistakes": {
-        "Es verde.": {
-          "ru": "Это «Он зелёный». Предложили выбрать.",
-          "en": "This says “It is green.” You were asked to choose."
+        "No, no es mi casa.": {
+          "ru": "Это «Нет, это не мой дом».",
+          "en": "This says “No, it is not my house.”"
         },
-        "Sí, claro.": {
-          "ru": "Это «Да, конечно». Но какое из двух?",
-          "en": "This says “Yes, of course.” But which of the two?"
+        "Sí, está en la mesa.": {
+          "ru": "Это «Да, он на столе». А спросили, нравится ли.",
+          "en": "This says “Yes, it is on the table.” But they asked if you like it."
         }
       },
       "checks": [
@@ -477,15 +477,15 @@
       "id": "es-clr-013",
       "kind": "listen",
       "accepted": [
-        "El cielo está gris."
+        "Mi gato es gris y blanco."
       ],
       "extra": [
-        "azul",
-        "es"
+        "negro",
+        "está"
       ],
       "translation": {
-        "ru": "Небо серое.",
-        "en": "The sky is grey."
+        "ru": "Мой кот серо-белый.",
+        "en": "My cat is grey and white."
       },
       "reason": {
         "ru": "gris: серый.",
