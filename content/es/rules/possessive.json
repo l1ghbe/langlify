@@ -57,6 +57,32 @@
           "en": "Where is your hotel?"
         }
       }
+    },
+    {
+      "text": {
+        "ru": "Чей: предмет, de, хозяин.",
+        "en": "Whose: the thing, de, the owner. Spanish has no 's."
+      },
+      "example": {
+        "text": "El coche [de] Ana es rojo.",
+        "translation": {
+          "ru": "Машина Аны красная.",
+          "en": "Ana's car is red."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Спросить «чей?»: ¿de quién es?",
+        "en": "To ask “whose?”: ¿de quién es?"
+      },
+      "example": {
+        "text": "¿[De quién] es esta chaqueta?",
+        "translation": {
+          "ru": "Чья это куртка?",
+          "en": "Whose jacket is this?"
+        }
+      }
     }
   ],
   "tables": [
@@ -111,6 +137,46 @@
           }
         }
       ]
+    },
+    {
+      "title": {
+        "ru": "Наши и ваши, когда предметов много",
+        "en": "Our and your with many things"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "наши, «он»",
+            "en": "our, “he” words"
+          },
+          "base": "nosotros",
+          "form": "[nuestros] amigos"
+        },
+        {
+          "who": {
+            "ru": "наши, «она»",
+            "en": "our, “she” words"
+          },
+          "base": "nosotros",
+          "form": "[nuestras] amigas"
+        },
+        {
+          "who": {
+            "ru": "ваши, «он»",
+            "en": "your, “he” words"
+          },
+          "base": "vosotros",
+          "form": "[vuestros] amigos"
+        },
+        {
+          "who": {
+            "ru": "ваши, «она»",
+            "en": "your, “she” words"
+          },
+          "base": "vosotros",
+          "form": "[vuestras] amigas"
+        }
+      ]
     }
   ],
   "traps": [
@@ -150,6 +216,19 @@
         "translation": {
           "ru": "Кофе мой.",
           "en": "The coffee is mine."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Su это и «его», и «её», и «их». Если непонятно чей, скажи de él, de ella.",
+        "en": "Su is his, her, their and your. If it is not clear, say de él, de ella."
+      },
+      "example": {
+        "text": "No es su coche, es el [de ella].",
+        "translation": {
+          "ru": "Это не его машина, а её.",
+          "en": "It is not his car, it is hers."
         }
       }
     }

@@ -99,6 +99,46 @@
           "form": "me pidió que [esperara]"
         }
       ]
+    },
+    {
+      "title": {
+        "ru": "Время и место тоже сдвигаются",
+        "en": "Time and place move too"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сегодня",
+            "en": "today"
+          },
+          "base": "hoy",
+          "form": "[ese día]"
+        },
+        {
+          "who": {
+            "ru": "завтра",
+            "en": "tomorrow"
+          },
+          "base": "mañana",
+          "form": "[al día siguiente]"
+        },
+        {
+          "who": {
+            "ru": "вчера",
+            "en": "yesterday"
+          },
+          "base": "ayer",
+          "form": "[el día anterior]"
+        },
+        {
+          "who": {
+            "ru": "здесь",
+            "en": "here"
+          },
+          "base": "aquí",
+          "form": "[allí]"
+        }
+      ]
     }
   ],
   "traps": [
@@ -138,6 +178,19 @@
         "translation": {
           "ru": "Он сказал, что живёт в Кадисе.",
           "en": "He said he lived in Cádiz."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Me preguntó это «спросил», me pidió «попросил».",
+        "en": "Me preguntó is “he asked a question”, me pidió is “he asked for something”."
+      },
+      "example": {
+        "text": "Me [preguntó] la hora y me [pidió] un bolígrafo.",
+        "translation": {
+          "ru": "Он спросил, который час, и попросил ручку.",
+          "en": "He asked me the time and asked me for a pen."
         }
       }
     }
