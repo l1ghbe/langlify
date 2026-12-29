@@ -23,6 +23,7 @@ from app.content import (
     LanguagePage,
     LetterPage,
     LevelPage,
+    PagePhrase,
     RuleExample,
     RulePage,
     RulePoint,
@@ -737,6 +738,20 @@ class RuleTableOut(BaseModel):
     rows: list[TableRowOut]
 
 
+class PagePhraseOut(BaseModel):
+    text: str
+    translation: str
+    note: str | None
+
+    @classmethod
+    def of(cls, item: PagePhrase, language: BaseLanguage) -> Self:
+        return cls(
+            text=item.text,
+            translation=item.translation.in_language(language),
+            note=item.note.in_language(language) if item.note else None,
+        )
+
+
 class RuleOut(BaseModel):
     kind: Literal["rule"] = "rule"
     name: str
@@ -749,9 +764,10 @@ class RuleOut(BaseModel):
     plural: list[EndingRowOut]
     # Empty for a noun.
     verbs: list[VerbTableOut]
-    # Empty for both: numbers, hours, months.
+    # Anything else: numbers, hours, what changes next to a noun.
     tables: list[RuleTableOut]
     traps: list[RulePointOut]
+    phrases: list[PagePhraseOut]
 
     @classmethod
     def of(cls, rule: RulePage, language: BaseLanguage) -> Self:
@@ -821,6 +837,7 @@ class RuleOut(BaseModel):
                 for table in rule.tables
             ],
             traps=[point(item) for item in rule.traps],
+            phrases=[PagePhraseOut.of(item, language) for item in rule.phrases],
         )
 
 
@@ -840,6 +857,7 @@ class WordListOut(BaseModel):
     title: str
     about: str
     words: list[WordOut]
+    phrases: list[PagePhraseOut]
 
     @classmethod
     def of(cls, page: WordPage, language: BaseLanguage) -> Self:
@@ -862,6 +880,7 @@ class WordListOut(BaseModel):
                 )
                 for item in page.words
             ],
+            phrases=[PagePhraseOut.of(item, language) for item in page.phrases],
         )
 
 
@@ -884,6 +903,7 @@ class LetterPageOut(BaseModel):
     title: str
     about: str
     groups: list[LetterGroupOut]
+    phrases: list[PagePhraseOut]
 
     @classmethod
     def of(cls, page: LetterPage, language: BaseLanguage) -> Self:
@@ -910,6 +930,7 @@ class LetterPageOut(BaseModel):
                 )
                 for group in page.groups
             ],
+            phrases=[PagePhraseOut.of(item, language) for item in page.phrases],
         )
 
 

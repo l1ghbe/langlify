@@ -312,6 +312,15 @@ class RuleTable(StrictModel):
     rows: list[TableRow] = Field(min_length=2)
 
 
+class PagePhrase(StrictModel):
+    """Something to say in life, ready to use. It shows the topic at work after the page is read."""
+
+    text: str = Field(min_length=1)
+    translation: LocalizedText
+    # What else to know about it: when it is said, or what a word in it means.
+    note: LocalizedText | None = None
+
+
 class RulePage(StrictModel):
     """When do I need this, and what do I change? The parts are described in SPEC, "Rule pages"."""
 
@@ -330,14 +339,17 @@ class RulePage(StrictModel):
     # For topics that are neither nouns by gender nor verbs by person.
     tables: list[RuleTable] = []
     traps: list[RulePoint] = Field(min_length=1)
+    phrases: list[PagePhrase] = []
     sources: list[str] = Field(min_length=1)
     checks: list[Check] = []
     human_reviewed: bool = False
 
     @model_validator(mode="after")
-    def has_one_kind_of_table(self) -> Self:
-        kinds = [self.endings is not None, bool(self.conjugations), bool(self.tables)]
-        if sum(kinds) != 1:
+    def has_tables(self) -> Self:
+        """Other tables may stand next to either: "tę nową kawę" next to "kawę"."""
+        if self.endings and self.conjugations:
+            raise ValueError(f"{self.skill}: endings of nouns and of verbs need two topics")
+        if not (self.endings or self.conjugations or self.tables):
             raise ValueError(f"{self.skill}: a rule needs endings, conjugations or tables")
         return self
 
@@ -382,6 +394,7 @@ class WordPage(StrictModel):
     title: LocalizedText
     about: LocalizedText
     words: list[Word] = Field(min_length=1)
+    phrases: list[PagePhrase] = []
     sources: list[str] = Field(min_length=1)
     checks: list[Check] = []
     human_reviewed: bool = False
@@ -412,6 +425,7 @@ class LetterPage(StrictModel):
     title: LocalizedText
     about: LocalizedText
     groups: list[LetterGroup] = Field(min_length=1)
+    phrases: list[PagePhrase] = []
     sources: list[str] = Field(min_length=1)
     checks: list[Check] = []
     human_reviewed: bool = False

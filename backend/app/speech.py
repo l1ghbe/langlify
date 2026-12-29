@@ -56,6 +56,9 @@ def spoken_lines(content: Content) -> Iterator[Line]:
         for group in page.groups:
             for letter in group.letters:
                 yield Line(page.skill.split(".")[0], without_marks(letter.example.text))
+    for topic_page in content.pages:
+        for phrase in topic_page.phrases:
+            yield Line(topic_page.skill.split(".")[0], phrase.text)
     for tenses in content.tenses:
         for verb in tenses.verbs:
             for tense in verb.tenses:

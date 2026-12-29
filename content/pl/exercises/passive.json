@@ -1,0 +1,498 @@
+{
+  "skill": "pl.verb.passive",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Strona_bierna",
+    "https://en.wikipedia.org/wiki/Polish_verbs",
+    "https://en.wiktionary.org/wiki/zostać",
+    "https://en.wiktionary.org/wiki/przez",
+    "https://en.wiktionary.org/wiki/zamknięty"
+  ],
+  "exercises": [
+    {
+      "id": "pl-pas-001",
+      "kind": "ending",
+      "before": "Kolacja jest już przygotowan",
+      "after": ".",
+      "options": [
+        "y",
+        "o",
+        "a"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Ужин уже готов.",
+        "en": "Supper is ready."
+      },
+      "reason": {
+        "ru": "Kolacja, она: przygotowana.",
+        "en": "Kolacja is a “she”: przygotowana."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Przygotowany подходит к ten. Kolacja это «она»: przygotowana.",
+          "en": "Przygotowany goes with ten. Kolacja is a “she”: przygotowana."
+        },
+        "o": {
+          "ru": "Przygotowano стоит без jest и без «кто». Kolacja jest przygotowana.",
+          "en": "Przygotowano stands without jest. Kolacja jest przygotowana."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-002",
+      "kind": "ending",
+      "before": "Te zdjęcia zostały zrobi",
+      "after": " w Tatrach.",
+      "options": [
+        "ony",
+        "one",
+        "ono"
+      ],
+      "accepted": [
+        "one"
+      ],
+      "translation": {
+        "ru": "Эти фотографии сделаны в Татрах.",
+        "en": "These photos were taken in the Tatras."
+      },
+      "reason": {
+        "ru": "Много вещей: zrobione.",
+        "en": "Many things: zrobione."
+      },
+      "mistakes": {
+        "ony": {
+          "ru": "Zrobiony один и «он». Фотографий много: zrobione.",
+          "en": "Zrobiony is one, a “he”. There are many photos: zrobione."
+        },
+        "ono": {
+          "ru": "Zrobiono стоит само, без zostały. Zdjęcia zostały zrobione.",
+          "en": "Zrobiono stands alone, without zostały. Zdjęcia zostały zrobione."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-003",
+      "kind": "word",
+      "before": "Ta książka została napisana ",
+      "after": " znanego lekarza.",
+      "options": [
+        "przez",
+        "z",
+        "od"
+      ],
+      "accepted": [
+        "przez"
+      ],
+      "translation": {
+        "ru": "Эта книга написана известным врачом.",
+        "en": "This book was written by a well-known doctor."
+      },
+      "reason": {
+        "ru": "Русское «кем» здесь przez кого: przez lekarza.",
+        "en": "“By” is przez with the accusative: przez lekarza."
+      },
+      "mistakes": {
+        "z": {
+          "ru": "Z это «с» или «из». Кем сделано: przez.",
+          "en": "Z is “with” or “from”. “By” is przez."
+        },
+        "od": {
+          "ru": "Od это «от». Кем сделано: przez.",
+          "en": "Od is “from”. “By” is przez."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-004",
+      "kind": "word",
+      "before": "Nowa linia metra ",
+      "after": " otwarta w przyszłym roku.",
+      "options": [
+        "została",
+        "zostało",
+        "zostanie"
+      ],
+      "accepted": [
+        "zostanie"
+      ],
+      "translation": {
+        "ru": "Новую линию метро откроют в следующем году.",
+        "en": "A new metro line will be opened next year."
+      },
+      "reason": {
+        "ru": "Событие в будущем: zostanie otwarta.",
+        "en": "An event in the future: zostanie otwarta."
+      },
+      "mistakes": {
+        "została": {
+          "ru": "Została это прошлое. В следующем году: zostanie.",
+          "en": "Została is the past. Next year: zostanie."
+        },
+        "zostało": {
+          "ru": "Zostało прошлое и «оно». В следующем году: zostanie.",
+          "en": "Zostało is the past, for an “it”. Next year: zostanie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-005",
+      "kind": "word",
+      "before": "W nocy ",
+      "after": " samochód mojego sąsiada.",
+      "options": [
+        "ukradziony",
+        "ukradziono",
+        "ukradzione"
+      ],
+      "accepted": [
+        "ukradziono"
+      ],
+      "translation": {
+        "ru": "Ночью угнали машину моего соседа.",
+        "en": "My neighbour's car was stolen in the night."
+      },
+      "reason": {
+        "ru": "Кто угнал, неизвестно: форма на -no.",
+        "en": "Nobody knows who did it: the form in -no."
+      },
+      "mistakes": {
+        "ukradziony": {
+          "ru": "Ukradziony требует został. Без «кто» и одним словом: ukradziono.",
+          "en": "Ukradziony needs został. One word, nobody named: ukradziono."
+        },
+        "ukradzione": {
+          "ru": "Ukradzione говорят о вещах во множественном. Одним словом: ukradziono.",
+          "en": "Ukradzione is for several things. One word, nobody named: ukradziono."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-006",
+      "kind": "word",
+      "before": "Jak ",
+      "after": " gra w tę grę?",
+      "options": [
+        "się",
+        "ty",
+        "kto"
+      ],
+      "accepted": [
+        "się"
+      ],
+      "translation": {
+        "ru": "Как играют в эту игру?",
+        "en": "How do you play this game?"
+      },
+      "reason": {
+        "ru": "Как это вообще делают: się и глагол как для «он».",
+        "en": "How it is done in general: się with the verb as for “he”."
+      },
+      "mistakes": {
+        "ty": {
+          "ru": "С ty глагол другой: ty grasz. Как это делают вообще: się.",
+          "en": "Ty needs another form: ty grasz. How people do it in general: się."
+        },
+        "kto": {
+          "ru": "Kto это «кто». Как это делают вообще: się.",
+          "en": "Kto is “who”. How people do it in general: się."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-007",
+      "kind": "ending",
+      "before": "Okno było otwar",
+      "after": " całą noc.",
+      "options": [
+        "to",
+        "ty",
+        "te"
+      ],
+      "accepted": [
+        "te"
+      ],
+      "translation": {
+        "ru": "Окно было открыто всю ночь.",
+        "en": "The window was open all night."
+      },
+      "reason": {
+        "ru": "Состояние, и okno это «оно»: otwarte.",
+        "en": "A state, and okno is an “it”: otwarte."
+      },
+      "mistakes": {
+        "to": {
+          "ru": "Otwarto это «открыли», оно стоит без było. Каким было окно: otwarte.",
+          "en": "Otwarto is “was opened”, and it stands without było. The state of the window: otwarte."
+        },
+        "ty": {
+          "ru": "Otwarty подходит к ten. Okno это «оно»: otwarte.",
+          "en": "Otwarty goes with ten. Okno is an “it”: otwarte."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-008",
+      "kind": "word",
+      "before": "Wypadek ",
+      "after": " zgłoszony na policję.",
+      "options": [
+        "zostało",
+        "został",
+        "zostali"
+      ],
+      "accepted": [
+        "został"
+      ],
+      "translation": {
+        "ru": "Об аварии сообщили в полицию.",
+        "en": "The accident was reported to the police."
+      },
+      "reason": {
+        "ru": "Событие в прошлом, wypadek «он»: został.",
+        "en": "A past event, and wypadek is a “he”: został."
+      },
+      "mistakes": {
+        "zostało": {
+          "ru": "Zostało для «оно». Wypadek это «он»: został.",
+          "en": "Zostało is for an “it”. Wypadek is a “he”: został."
+        },
+        "zostali": {
+          "ru": "Zostali для группы с мужчиной. Wypadek один: został.",
+          "en": "Zostali is for a group with a man. Wypadek is one: został."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-009",
+      "kind": "ending",
+      "before": "Goście zostali zaprosz",
+      "after": " na ósmą.",
+      "options": [
+        "eni",
+        "one",
+        "ony"
+      ],
+      "accepted": [
+        "eni"
+      ],
+      "translation": {
+        "ru": "Гости приглашены к восьми.",
+        "en": "The guests have been invited for eight."
+      },
+      "reason": {
+        "ru": "Группа с мужчинами: -ony меняется на -eni.",
+        "en": "A group with men: -ony turns into -eni."
+      },
+      "mistakes": {
+        "one": {
+          "ru": "Zaproszone только о женщинах, детях и вещах. Goście: zaproszeni.",
+          "en": "Zaproszone is for women, children and things. Goście: zaproszeni."
+        },
+        "ony": {
+          "ru": "Zaproszony один человек. Гостей много: zaproszeni.",
+          "en": "Zaproszony is one person. There are many guests: zaproszeni."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-010",
+      "kind": "ending",
+      "before": "Przy szkole znaleziono czarn",
+      "after": " kota.",
+      "options": [
+        "y",
+        "ym",
+        "ego"
+      ],
+      "accepted": [
+        "ego"
+      ],
+      "translation": {
+        "ru": "Возле школы нашли чёрного кота.",
+        "en": "A black cat has been found near the school."
+      },
+      "reason": {
+        "ru": "Нашли кого? Czarnego kota.",
+        "en": "Found whom? Czarnego kota."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Czarny kot это «кто». После znaleziono как после «вижу»: czarnego kota.",
+          "en": "Czarny kot is “who”. After znaleziono, as after “I see”: czarnego kota."
+        },
+        "ym": {
+          "ru": "Czarnym отвечает на «с каким». После znaleziono: czarnego kota.",
+          "en": "Czarnym is for “with which”. After znaleziono: czarnego kota."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-011",
+      "kind": "order",
+      "accepted": [
+        "Ten zamek został zbudowany przez króla.",
+        "Ten zamek przez króla został zbudowany.",
+        "Przez króla został zbudowany ten zamek.",
+        "Przez króla ten zamek został zbudowany."
+      ],
+      "extra": [
+        "królem"
+      ],
+      "translation": {
+        "ru": "Этот замок построен королём.",
+        "en": "This castle was built by a king."
+      },
+      "reason": {
+        "ru": "Кем? Przez króla.",
+        "en": "By whom? Przez króla."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-012",
+      "kind": "order",
+      "accepted": [
+        "W Polsce pije się dużo herbaty.",
+        "W Polsce dużo się pije herbaty.",
+        "Dużo herbaty pije się w Polsce.",
+        "W Polsce dużo herbaty się pije.",
+        "Dużo się pije w Polsce herbaty."
+      ],
+      "extra": [
+        "piją"
+      ],
+      "translation": {
+        "ru": "В Польше пьют много чая.",
+        "en": "People drink a lot of tea in Poland."
+      },
+      "reason": {
+        "ru": "Все вообще: się и глагол как для «он», pije się.",
+        "en": "People in general: się with the verb as for “he”, pije się."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-013",
+      "kind": "correct",
+      "accepted": [
+        "Zamknięto główną drogę."
+      ],
+      "wrong": "Zamknięto główna drogę.",
+      "translation": {
+        "ru": "Главную дорогу закрыли.",
+        "en": "The main road has been closed."
+      },
+      "reason": {
+        "ru": "Закрыли что? Główną drogę.",
+        "en": "Closed what? Główną drogę."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-pas-014",
+      "kind": "translate",
+      "accepted": [
+        "Mail został wysłany wczoraj.",
+        "Mail został wczoraj wysłany.",
+        "Wczoraj został wysłany mail.",
+        "Mail był wysłany wczoraj.",
+        "Mail wysłano wczoraj.",
+        "Maila wysłano wczoraj.",
+        "E-mail został wysłany wczoraj.",
+        "E-mail został wczoraj wysłany."
+      ],
+      "hint": "mail, zostać, wysłać",
+      "translation": {
+        "ru": "Письмо отправлено вчера. (электронное)",
+        "en": "The email was sent yesterday."
+      },
+      "reason": {
+        "ru": "Событие в прошлом: został wysłany.",
+        "en": "A past event: został wysłany."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

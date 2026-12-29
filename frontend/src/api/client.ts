@@ -484,6 +484,13 @@ export interface EndingRow {
   note: string;
 }
 
+/** Something to say in life, ready to use. */
+export interface PagePhrase {
+  text: string;
+  translation: string;
+  note: string | null;
+}
+
 export interface WordList {
   kind: "words";
   name: string;
@@ -501,6 +508,7 @@ export interface WordList {
     note: string | null;
     example: Example;
   }[];
+  phrases: PagePhrase[];
 }
 
 /** How to read: letters, pairs of letters or whole words. */
@@ -514,6 +522,7 @@ export interface LetterPage {
     about: string | null;
     letters: { sign: string; sound: string; example: Example; note: string | null }[];
   }[];
+  phrases: PagePhrase[];
 }
 
 /** One model verb: a row for every person, with the pronoun as its note. */
@@ -542,9 +551,10 @@ export interface Rule {
   plural: EndingRow[];
   /** Empty for a noun. */
   verbs: VerbTable[];
-  /** Empty for both: numbers, hours, months. */
+  /** Anything else: numbers, hours, what changes next to a noun. */
   tables: RuleTable[];
   traps: RulePoint[];
+  phrases: PagePhrase[];
 }
 
 export interface AttemptResult {

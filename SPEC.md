@@ -286,7 +286,10 @@ Every page has the same parts, in this order:
 4. **Endings:** a table by gender, singular and plural, with one model word in each row.
    Changes inside the word (`książka → książce`) are shown next to the ending.
 5. **Exceptions and traps:** only the frequent ones.
+6. **In real life:** a few ready phrases, to read and to hear. Word topics and letters can have them too.
+   They show the topic at work, and no exercise repeats them.
 
+What changes next to a noun (`tę nową kawę`) stands in a table of its own after the endings.
 For verbs, part 4 has one table for each kind of verb instead: a model verb, all its persons with their
 pronouns, and other frequent verbs that change in the same way. Part 3 is left out when the form does not
 depend on another word.
@@ -427,8 +430,12 @@ page to read, ten exercises, mistakes that come back. Instead of a rule, the pag
 - what is needed to use it: the gender for a noun, the three forms for an adjective, and a note if
   something surprises;
 - A0 in Polish has three word topics, greetings, first sentences and signs. Notes there also say how to read a word;
+- after the words, a few ready phrases for the same situation;
 - no pictures. In the topic of colours, a plain square shows the colour itself. The name is always
   next to it, so colour is never the only sign.
+
+**An exercise never repeats a phrase of its own page**, in a word topic or a grammar one. Somebody who has
+just read `Pomagam bratu` has to think again only if the task says `Pomagam sąsiadowi`. A test compares them.
 
 Exercises ask for the word inside a phrase, not for a bare translation. The first time the word is
 chosen. When it comes back, in the same practice or on another day, it is typed: remembering is harder
