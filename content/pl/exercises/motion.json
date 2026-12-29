@@ -161,32 +161,32 @@
     {
       "id": "pl-mot-005",
       "kind": "word",
-      "before": "Pociąg ",
-      "after": " o szóstej.",
+      "before": "Nasz autobus już ",
+      "after": ".",
       "options": [
-        "dojeżdża",
-        "odjeżdża",
-        "wjeżdża"
+        "dojechał",
+        "odjechał",
+        "wjechał"
       ],
       "accepted": [
-        "odjeżdża"
+        "odjechał"
       ],
       "translation": {
-        "ru": "Поезд отправляется в шесть.",
-        "en": "The train leaves at six."
+        "ru": "Наш автобус уже уехал.",
+        "en": "Our bus has already left."
       },
       "reason": {
-        "ru": "Прочь: od-.",
-        "en": "Away: od-."
+        "ru": "Od- это «прочь», как русское «у-» и «от-»: odjechał.",
+        "en": "Od- means away: odjechał, it left."
       },
       "mistakes": {
-        "dojeżdża": {
-          "ru": "Dojeżdża это «доезжает».",
-          "en": "Dojeżdża is “gets as far as”."
+        "dojechał": {
+          "ru": "Dojechał это «доехал»: он на месте.",
+          "en": "Dojechał means: it arrived, it reached the place."
         },
-        "wjeżdża": {
-          "ru": "Wjeżdża это «въезжает».",
-          "en": "Wjeżdża is “drives in”."
+        "wjechał": {
+          "ru": "Wjechał это «въехал» внутрь.",
+          "en": "Wjechał means: it drove in."
         }
       },
       "checks": [
@@ -313,32 +313,32 @@
     {
       "id": "pl-mot-009",
       "kind": "word",
-      "before": "",
-      "after": " od okna!",
+      "before": "Pies nie chce ",
+      "after": " od drzwi.",
       "options": [
-        "Odejdź",
-        "Wejdź",
-        "Przyjdź"
+        "odejść",
+        "wejść",
+        "przyjść"
       ],
       "accepted": [
-        "Odejdź"
+        "odejść"
       ],
       "translation": {
-        "ru": "Отойди от окна!",
-        "en": "Move away from the window!"
+        "ru": "Собака не хочет отойти от двери.",
+        "en": "The dog does not want to move away from the door."
       },
       "reason": {
-        "ru": "Прочь от чего-то: od-.",
-        "en": "Away from something: od-."
+        "ru": "Od- это «прочь», и предлог такой же: odejść od drzwi.",
+        "en": "Od- means away, and the same od follows: odejść od drzwi."
       },
       "mistakes": {
-        "Wejdź": {
-          "ru": "Wejdź это «войди».",
-          "en": "Wejdź is “come in”."
+        "wejść": {
+          "ru": "Wejść это «войти».",
+          "en": "Wejść means: to come in."
         },
-        "Przyjdź": {
-          "ru": "Przyjdź это «приди».",
-          "en": "Przyjdź is “come here”."
+        "przyjść": {
+          "ru": "Przyjść это «прийти».",
+          "en": "Przyjść means: to come."
         }
       },
       "checks": [
@@ -390,24 +390,24 @@
       "id": "pl-mot-011",
       "kind": "order",
       "accepted": [
-        "Codziennie wychodzę z domu o ósmej.",
-        "Wychodzę z domu codziennie o ósmej.",
-        "Codziennie o ósmej wychodzę z domu.",
-        "O ósmej codziennie wychodzę z domu.",
-        "Wychodzę codziennie z domu o ósmej.",
-        "O ósmej wychodzę codziennie z domu.",
-        "Z domu wychodzę codziennie o ósmej."
+        "Listonosz przychodzi do nas po południu.",
+        "Po południu przychodzi do nas listonosz.",
+        "Po południu listonosz przychodzi do nas.",
+        "Listonosz po południu przychodzi do nas.",
+        "Listonosz przychodzi po południu do nas.",
+        "Listonosz do nas przychodzi po południu.",
+        "Do nas listonosz przychodzi po południu."
       ],
       "extra": [
-        "wyjdę"
+        "przyjdzie"
       ],
       "translation": {
-        "ru": "Каждый день я выхожу из дома в восемь.",
-        "en": "Every day I leave home at eight."
+        "ru": "Почтальон приходит к нам после обеда.",
+        "en": "The postman comes to us in the afternoon."
       },
       "reason": {
-        "ru": "Каждый день: wychodzę.",
-        "en": "Every day: wychodzę."
+        "ru": "Каждый день, значит, przychodzi. А przyjdzie это «придёт», один раз.",
+        "en": "He comes every day, so przychodzi. Przyjdzie means “he will come”, once."
       },
       "checks": [
         "dictionary",

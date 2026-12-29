@@ -9,8 +9,8 @@
     {
       "id": "pl-ppl-001",
       "kind": "word",
-      "before": "Mam ",
-      "after": " braci.",
+      "before": "Na zdjęciu widzę ",
+      "after": " chłopców.",
       "options": [
         "dwa",
         "dwie",
@@ -20,21 +20,21 @@
         "dwóch"
       ],
       "translation": {
-        "ru": "У меня два брата.",
-        "en": "I have two brothers."
+        "ru": "На фотографии я вижу двух мальчиков.",
+        "en": "I can see two boys in the photo."
       },
       "reason": {
-        "ru": "О мужчинах: dwóch.",
-        "en": "For men: dwóch."
+        "ru": "Мальчиков считают как мужчин: dwóch chłopców.",
+        "en": "Boys are counted like men: dwóch chłopców."
       },
       "mistakes": {
         "dwa": {
-          "ru": "Dwa говорят о вещах и животных: dwa koty.",
-          "en": "Dwa is for things and animals: dwa koty."
+          "ru": "Dwa говорят о животных и вещах: dwa psy.",
+          "en": "Dwa is for animals and things: dwa psy."
         },
         "dwie": {
-          "ru": "Dwie идёт с женским родом: dwie siostry, dwie książki.",
-          "en": "Dwie goes with feminine words: dwie siostry, dwie książki."
+          "ru": "Dwie говорят о «она»: dwie dziewczyny.",
+          "en": "Dwie is for she-words: dwie dziewczyny."
         }
       },
       "checks": [
@@ -465,17 +465,23 @@
       "id": "pl-ppl-014",
       "kind": "translate",
       "accepted": [
-        "Mam trzech synów.",
-        "Ja mam trzech synów."
+        "W samochodzie siedzi czterech mężczyzn.",
+        "Czterech mężczyzn siedzi w samochodzie.",
+        "W samochodzie siedzą czterej mężczyźni.",
+        "Czterej mężczyźni siedzą w samochodzie.",
+        "W aucie siedzi czterech mężczyzn.",
+        "Czterech mężczyzn siedzi w aucie.",
+        "W aucie siedzą czterej mężczyźni.",
+        "Czterej mężczyźni siedzą w aucie."
       ],
-      "hint": "mieć, trzy, syn",
+      "hint": "samochód, siedzieć, cztery, mężczyzna",
       "translation": {
-        "ru": "У меня три сына.",
-        "en": "I have three sons."
+        "ru": "В машине сидят четверо мужчин.",
+        "en": "Four men are sitting in the car."
       },
       "reason": {
-        "ru": "О мужчинах: trzech.",
-        "en": "For men: trzech."
+        "ru": "Мужчин считают особо: czterech mężczyzn, и глагол как «оно»: siedzi.",
+        "en": "Men have their own number, czterech, and the verb stays singular: siedzi."
       },
       "checks": [
         "dictionary",

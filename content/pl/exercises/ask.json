@@ -57,7 +57,7 @@
       "id": "pl-ask-002",
       "kind": "word",
       "before": "",
-      "after": " jesteś?",
+      "after": " jedzie ten pociąg?",
       "options": [
         "Dokąd",
         "Skąd",
@@ -67,8 +67,8 @@
         "Skąd"
       ],
       "translation": {
-        "ru": "Откуда ты?",
-        "en": "Where are you from?"
+        "ru": "Откуда едет этот поезд?",
+        "en": "Where is this train coming from?"
       },
       "reason": {
         "ru": "Skąd это «откуда», dokąd это «куда».",
@@ -170,28 +170,28 @@
     {
       "id": "pl-ask-005",
       "kind": "word",
-      "before": "Proszę mówić ",
+      "before": "Proszę iść trochę ",
       "after": ".",
       "options": [
-        "głośniej",
-        "wolniej",
-        "ciszej"
+        "szybciej",
+        "ciszej",
+        "wolniej"
       ],
       "accepted": [
         "wolniej"
       ],
       "translation": {
-        "ru": "Говорите медленнее, пожалуйста.",
-        "en": "Please speak more slowly."
+        "ru": "Идите чуть медленнее, пожалуйста.",
+        "en": "Please walk a little more slowly."
       },
       "reason": {
         "ru": "Wolniej от wolno, «медленно».",
         "en": "Wolniej comes from wolno, slowly."
       },
       "mistakes": {
-        "głośniej": {
-          "ru": "Głośniej это громче.",
-          "en": "Głośniej means: louder."
+        "szybciej": {
+          "ru": "Szybciej это быстрее.",
+          "en": "Szybciej means: faster."
         },
         "ciszej": {
           "ru": "Ciszej это тише.",
@@ -208,19 +208,19 @@
     {
       "id": "pl-ask-006",
       "kind": "word",
-      "before": "Proszę ",
-      "after": ".",
+      "before": "Czy może pan ",
+      "after": " pytanie?",
       "options": [
         "powtórzyć",
         "napisać",
-        "zapłacić"
+        "przeczytać"
       ],
       "accepted": [
         "powtórzyć"
       ],
       "translation": {
-        "ru": "Повторите, пожалуйста.",
-        "en": "Please repeat."
+        "ru": "Вы можете повторить вопрос? (К мужчине.)",
+        "en": "Can you repeat the question? (To a man.)"
       },
       "reason": {
         "ru": "Powtórzyć это «повторить».",
@@ -231,9 +231,9 @@
           "ru": "Napisać это написать.",
           "en": "Napisać means: to write down."
         },
-        "zapłacić": {
-          "ru": "Zapłacić это заплатить.",
-          "en": "Zapłacić means: to pay."
+        "przeczytać": {
+          "ru": "Przeczytać это прочитать.",
+          "en": "Przeczytać means: to read."
         }
       },
       "checks": [
@@ -246,19 +246,19 @@
     {
       "id": "pl-ask-007",
       "kind": "word",
-      "before": "Co ",
-      "after": " to słowo?",
+      "before": "Nie wiem, co to ",
+      "after": ".",
       "options": [
         "robi",
-        "mówi",
-        "znaczy"
+        "znaczy",
+        "mówi"
       ],
       "accepted": [
         "znaczy"
       ],
       "translation": {
-        "ru": "Что значит это слово?",
-        "en": "What does this word mean?"
+        "ru": "Я не знаю, что это значит.",
+        "en": "I do not know what this means."
       },
       "reason": {
         "ru": "Znaczy это «значит».",
@@ -285,27 +285,27 @@
       "id": "pl-ask-008",
       "kind": "word",
       "before": "",
-      "after": " pani mówi po rosyjsku?",
+      "after": " ten autobus jedzie do centrum?",
       "options": [
-        "Jak",
         "Czy",
+        "Kiedy",
         "Skąd"
       ],
       "accepted": [
         "Czy"
       ],
       "translation": {
-        "ru": "Вы говорите по-русски? (К женщине.)",
-        "en": "Do you speak Russian?"
+        "ru": "Этот автобус едет в центр?",
+        "en": "Does this bus go to the centre?"
       },
       "reason": {
         "ru": "Czy превращает фразу в вопрос. Порядок слов не меняется.",
         "en": "Czy turns a sentence into a question. The word order stays."
       },
       "mistakes": {
-        "Jak": {
-          "ru": "Jak это как.",
-          "en": "Jak means: how."
+        "Kiedy": {
+          "ru": "Kiedy это когда.",
+          "en": "Kiedy means: when."
         },
         "Skąd": {
           "ru": "Skąd это откуда.",
@@ -477,15 +477,15 @@
       "id": "pl-ask-013",
       "kind": "listen",
       "accepted": [
-        "Czy mówi pan po angielsku?"
+        "Czy macie jutro czas?"
       ],
       "extra": [
-        "kosztuje",
-        "jesz"
+        "co",
+        "mamy"
       ],
       "translation": {
-        "ru": "Вы говорите по-английски?",
-        "en": "Do you speak English? (To a man.)"
+        "ru": "У вас завтра есть время? (К друзьям.)",
+        "en": "Do you have time tomorrow? (To friends.)"
       },
       "reason": {
         "ru": "czy: вопрос «да или нет».",
@@ -502,15 +502,15 @@
       "id": "pl-ask-014",
       "kind": "listen",
       "accepted": [
-        "Czy może pani to napisać?"
+        "Proszę napisać swój adres."
       ],
       "extra": [
-        "powtórzyć",
-        "idziesz"
+        "zapytać",
+        "twój"
       ],
       "translation": {
-        "ru": "Вы можете это написать?",
-        "en": "Can you write it down? (To a woman.)"
+        "ru": "Напишите, пожалуйста, свой адрес.",
+        "en": "Please write down your address."
       },
       "reason": {
         "ru": "napisać: написать.",

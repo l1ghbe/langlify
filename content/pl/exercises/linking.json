@@ -11,8 +11,8 @@
     {
       "id": "pl-lnk-001",
       "kind": "word",
-      "before": "Wiem, ",
-      "after": " masz rację.",
+      "before": "Słyszałam, ",
+      "after": " szukasz pracy.",
       "options": [
         "żeby",
         "co",
@@ -22,12 +22,12 @@
         "że"
       ],
       "translation": {
-        "ru": "Я знаю, что ты прав.",
-        "en": "I know that you are right."
+        "ru": "Я слышала, что ты ищешь работу. (Говорит женщина.)",
+        "en": "I heard that you are looking for a job. (A woman says this.)"
       },
       "reason": {
-        "ru": "Факт после «знаю, думаю, говорю» вводит że.",
-        "en": "After “know, think, say” a fact starts with że."
+        "ru": "Факт после «слышу, знаю, говорю» вводит że.",
+        "en": "After “hear, know, say” a fact starts with że."
       },
       "mistakes": {
         "żeby": {
@@ -35,7 +35,7 @@
           "en": "Żeby is for a wish. This is a fact."
         },
         "co": {
-          "ru": "По-русски «что», но здесь оно соединяет две мысли: że.",
+          "ru": "По-русски «что», но co это вопрос «что?».",
           "en": "Co is the question “what?”."
         }
       },
@@ -49,32 +49,32 @@
     {
       "id": "pl-lnk-002",
       "kind": "word",
-      "before": "Chcę, ",
-      "after": " mi pomógł.",
+      "before": "Mama chce, ",
+      "after": " więcej spał.",
       "options": [
         "że",
-        "żebyś",
-        "żebym"
-      ],
-      "accepted": [
+        "żebym",
         "żebyś"
       ],
+      "accepted": [
+        "żebym"
+      ],
       "translation": {
-        "ru": "Я хочу, чтобы ты мне помог.",
-        "en": "I want you to help me. (To a man.)"
+        "ru": "Мама хочет, чтобы я больше спал. (Говорит мужчина.)",
+        "en": "Mum wants me to sleep more. (A man says this.)"
       },
       "reason": {
-        "ru": "«Чтобы ты» одно слово: żebyś.",
-        "en": "“That you” after a wish is one word: żebyś."
+        "ru": "Чтобы я: конец -m показывает, что речь о тебе самом.",
+        "en": "Żebym: the ending -m says “I”."
       },
       "mistakes": {
         "że": {
-          "ru": "Że говорят о факте, а это желание.",
-          "en": "Że is for a fact, and this is a wish."
+          "ru": "Że вводит факт. А после «хочет» нужно «чтобы».",
+          "en": "Że brings in a fact. After “wants” you need żeby."
         },
-        "żebym": {
-          "ru": "Żebym значит «чтобы я».",
-          "en": "Żebym is “so that I”."
+        "żebyś": {
+          "ru": "Żebyś это «чтобы ты».",
+          "en": "Żebyś is about “you”."
         }
       },
       "checks": [
@@ -404,18 +404,19 @@
       "id": "pl-lnk-011",
       "kind": "order",
       "accepted": [
-        "Myślę, że masz rację."
+        "Boję się, że zgubiłem paszport.",
+        "Boję się, że paszport zgubiłem."
       ],
       "extra": [
         "żeby"
       ],
       "translation": {
-        "ru": "Я думаю, что ты прав.",
-        "en": "I think that you are right."
+        "ru": "Я боюсь, что потерял паспорт. (Говорит мужчина.)",
+        "en": "I am afraid that I have lost my passport. (A man says this.)"
       },
       "reason": {
-        "ru": "Это мнение, а не желание, поэтому że.",
-        "en": "It is an opinion, not a wish, so że."
+        "ru": "Это сообщение о том, что могло случиться: że.",
+        "en": "It says what may have happened, so że."
       },
       "checks": [
         "dictionary",
@@ -429,8 +430,7 @@
       "kind": "order",
       "accepted": [
         "Chcę, żebyś zadzwoniła jutro.",
-        "Chcę, żebyś jutro zadzwoniła.",
-        "Jutro chcę, żebyś zadzwoniła."
+        "Chcę, żebyś jutro zadzwoniła."
       ],
       "extra": [
         "że"
@@ -477,20 +477,19 @@
       "id": "pl-lnk-014",
       "kind": "translate",
       "accepted": [
-        "Myślę, że to dobry pomysł.",
-        "Myślę, że to jest dobry pomysł.",
-        "Uważam, że to dobry pomysł.",
-        "Uważam, że to jest dobry pomysł.",
-        "Ja myślę, że to dobry pomysł."
+        "Powiedział, że zadzwoni jutro.",
+        "Powiedział, że jutro zadzwoni.",
+        "On powiedział, że zadzwoni jutro.",
+        "On powiedział, że jutro zadzwoni."
       ],
-      "hint": "myśleć, to, dobry, pomysł",
+      "hint": "powiedzieć, zadzwonić, jutro",
       "translation": {
-        "ru": "Я думаю, что это хорошая идея.",
-        "en": "I think that this is a good idea."
+        "ru": "Он сказал, что позвонит завтра.",
+        "en": "He said that he would call tomorrow."
       },
       "reason": {
-        "ru": "Мнение вводит że, и его нельзя пропустить.",
-        "en": "An opinion starts with że, and you cannot leave it out."
+        "ru": "Że это «что», а перед ним запятая. Время то же, что по-русски: zadzwoni.",
+        "en": "Że means “that”, with a comma before it. Polish keeps the future: zadzwoni, “he will call”."
       },
       "checks": [
         "dictionary",

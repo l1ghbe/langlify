@@ -18,32 +18,32 @@
     {
       "id": "pl-abt-001",
       "kind": "word",
-      "before": "Moje ",
-      "after": " to Kowalska.",
+      "before": "Jak się pisze twoje ",
+      "after": "?",
       "options": [
-        "miasto",
-        "mieszkanie",
-        "nazwisko"
+        "imię",
+        "nazwisko",
+        "miasto"
       ],
       "accepted": [
         "nazwisko"
       ],
       "translation": {
-        "ru": "Моя фамилия Ковальская.",
-        "en": "My surname is Kowalska."
+        "ru": "Как пишется твоя фамилия?",
+        "en": "How do you spell your surname?"
       },
       "reason": {
         "ru": "Nazwisko это фамилия, imię это имя.",
         "en": "Nazwisko is a surname, imię is a first name."
       },
       "mistakes": {
+        "imię": {
+          "ru": "Imię это имя.",
+          "en": "Imię means: first name."
+        },
         "miasto": {
           "ru": "Miasto это город.",
           "en": "Miasto means: town, city."
-        },
-        "mieszkanie": {
-          "ru": "Mieszkanie это квартира.",
-          "en": "Mieszkanie means: a flat."
         }
       },
       "checks": [
@@ -170,32 +170,32 @@
     {
       "id": "pl-abt-005",
       "kind": "word",
-      "before": "Mój brat jest ",
-      "after": ".",
+      "before": "Autobus już jest, a gdzie jest ",
+      "after": "?",
       "options": [
-        "kucharzem",
-        "kierowcą",
-        "studentem"
+        "nauczyciel",
+        "kucharz",
+        "kierowca"
       ],
       "accepted": [
-        "kierowcą"
+        "kierowca"
       ],
       "translation": {
-        "ru": "Мой брат водитель.",
-        "en": "My brother is a driver."
+        "ru": "Автобус уже здесь, а где водитель?",
+        "en": "The bus is here, but where is the driver?"
       },
       "reason": {
         "ru": "Kierowca от kierować, «управлять».",
         "en": "Kierowca comes from kierować, to steer."
       },
       "mistakes": {
-        "kucharzem": {
-          "ru": "Kucharzem от слова kucharz: повар.",
-          "en": "Kucharzem comes from kucharz: cook."
+        "nauczyciel": {
+          "ru": "Nauczyciel это учитель.",
+          "en": "Nauczyciel means: teacher."
         },
-        "studentem": {
-          "ru": "Studentem от слова student: студент.",
-          "en": "Studentem comes from student: student."
+        "kucharz": {
+          "ru": "Kucharz это повар.",
+          "en": "Kucharz means: cook."
         }
       },
       "checks": [
@@ -208,32 +208,32 @@
     {
       "id": "pl-abt-006",
       "kind": "word",
-      "before": "Anna jest ",
-      "after": ".",
+      "before": "Ta ",
+      "after": " pracuje w nocy.",
       "options": [
-        "pielęgniarką",
-        "studentką",
-        "nauczycielką"
+        "pielęgniarka",
+        "studentka",
+        "nauczycielka"
       ],
       "accepted": [
-        "pielęgniarką"
+        "pielęgniarka"
       ],
       "translation": {
-        "ru": "Анна медсестра.",
-        "en": "Anna is a nurse."
+        "ru": "Эта медсестра работает ночью.",
+        "en": "This nurse works at night."
       },
       "reason": {
         "ru": "Pielęgniarka от pielęgnować, «ухаживать».",
         "en": "Pielęgniarka comes from pielęgnować, to care for."
       },
       "mistakes": {
-        "studentką": {
-          "ru": "Studentką это студентка.",
-          "en": "Studentką means: a student."
+        "studentka": {
+          "ru": "Studentka это студентка.",
+          "en": "Studentka means: a student."
         },
-        "nauczycielką": {
-          "ru": "Nauczycielką это учительница.",
-          "en": "Nauczycielką means: a teacher."
+        "nauczycielka": {
+          "ru": "Nauczycielka это учительница.",
+          "en": "Nauczycielka means: a teacher."
         }
       },
       "checks": [
@@ -246,32 +246,32 @@
     {
       "id": "pl-abt-007",
       "kind": "word",
-      "before": "",
-      "after": " robi obiad.",
+      "before": "Ten ",
+      "after": " pracuje w hotelu.",
       "options": [
-        "Kierowca",
-        "Informatyk",
-        "Kucharz"
+        "informatyk",
+        "kucharz",
+        "kierowca"
       ],
       "accepted": [
-        "Kucharz"
+        "kucharz"
       ],
       "translation": {
-        "ru": "Повар готовит обед.",
-        "en": "The cook is making lunch."
+        "ru": "Этот повар работает в гостинице.",
+        "en": "This cook works in a hotel."
       },
       "reason": {
         "ru": "Kucharz работает на кухне: kuchnia.",
         "en": "A kucharz works in a kuchnia, a kitchen."
       },
       "mistakes": {
-        "Kierowca": {
-          "ru": "Kierowca это водитель.",
-          "en": "Kierowca means: driver."
-        },
-        "Informatyk": {
+        "informatyk": {
           "ru": "Informatyk это айтишник.",
           "en": "Informatyk means: IT specialist."
+        },
+        "kierowca": {
+          "ru": "Kierowca это водитель.",
+          "en": "Kierowca means: driver."
         }
       },
       "checks": [
@@ -477,15 +477,15 @@
       "id": "pl-abt-013",
       "kind": "listen",
       "accepted": [
-        "Kraków to piękne miasto."
+        "Moje miasto nie jest duże."
       ],
       "extra": [
-        "studentem",
-        "języki"
+        "miejsce",
+        "duży"
       ],
       "translation": {
-        "ru": "Краков красивый город.",
-        "en": "Kraków is a beautiful city."
+        "ru": "Мой город небольшой.",
+        "en": "My city is not big."
       },
       "reason": {
         "ru": "miasto: город.",
@@ -502,19 +502,19 @@
       "id": "pl-abt-014",
       "kind": "listen",
       "accepted": [
-        "Mój tata jest kierowcą."
+        "Ten kierowca jest bardzo miły."
       ],
       "extra": [
-        "piękne",
-        "kraj"
+        "ta",
+        "kierowcą"
       ],
       "translation": {
-        "ru": "Мой папа водитель.",
-        "en": "My dad is a driver."
+        "ru": "Этот водитель очень приятный.",
+        "en": "This driver is very nice."
       },
       "reason": {
-        "ru": "kierowca: водитель.",
-        "en": "kierowca: driver."
+        "ru": "kierowca: водитель. Слово на -a, но это он: ten.",
+        "en": "kierowca: driver. It ends in -a, but it goes with ten."
       },
       "checks": [
         "dictionary",

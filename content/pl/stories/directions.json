@@ -1,0 +1,191 @@
+{
+  "story": "pl.story.directions",
+  "level": "A1",
+  "position": 9,
+  "title": {
+    "ru": "Где почта?",
+    "en": "Where is the post office?"
+  },
+  "about": {
+    "ru": "Телефон сел, а почту надо найти. Спрашиваешь прохожую.",
+    "en": "Your phone is dead and you need the post office. You ask a passer-by."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Szukasz poczty, ale telefon nie działa.",
+      "translation": {
+        "ru": "Ты ищешь почту, но телефон не работает.",
+        "en": "You are looking for the post office, but your phone does not work."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Обратись вежливо и спроси дорогу",
+        "en": "Be polite and ask the way"
+      },
+      "before": "Przepraszam, jak dojść na ",
+      "after": "?",
+      "options": [
+        "poczta",
+        "pocztę",
+        "poczcie"
+      ],
+      "accepted": [
+        "pocztę"
+      ],
+      "translation": {
+        "ru": "Извините, как пройти на почту?",
+        "en": "Excuse me, how do I get to the post office?"
+      },
+      "why": {
+        "ru": "Куда? Na pocztę. А na poczcie это «на почте».",
+        "en": "Where to? Na pocztę. Na poczcie is “at the post office”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pani",
+      "text": "Proszę iść prosto, a potem w lewo.",
+      "translation": {
+        "ru": "Идите прямо, а потом налево.",
+        "en": "Go straight on and then left."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Уточни: налево у церкви? Слово: kościół",
+        "en": "Check: left at the church? Word: kościół"
+      },
+      "before": "W lewo przy ",
+      "after": "?",
+      "options": [
+        "kościele",
+        "kościół",
+        "kościoła"
+      ],
+      "accepted": [
+        "kościele"
+      ],
+      "translation": {
+        "ru": "Налево у церкви?",
+        "en": "Left at the church?"
+      },
+      "why": {
+        "ru": "После przy: kościele.",
+        "en": "After przy: kościele."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pani",
+      "text": "Nie, za kościołem. Obok parku.",
+      "translation": {
+        "ru": "Нет, за церковью. Рядом с парком.",
+        "en": "No, behind the church. Next to the park."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Слишком быстро. Попроси говорить медленнее",
+        "en": "Too fast. Ask her to slow down"
+      },
+      "before": "Przepraszam, proszę mówić ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "wolniej",
+        "powoli",
+        "wolno"
+      ],
+      "translation": {
+        "ru": "Извините, говорите, пожалуйста, медленнее.",
+        "en": "Sorry, please speak more slowly."
+      },
+      "why": {
+        "ru": "Wolniej: медленнее.",
+        "en": "Wolniej: more slowly."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pani",
+      "text": "Prosto. Kościół. Park. I w lewo.",
+      "translation": {
+        "ru": "Прямо. Церковь. Парк. И налево.",
+        "en": "Straight. The church. The park. And left."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, далеко ли это",
+        "en": "Ask if it is far"
+      },
+      "before": "Czy to jest ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "daleko"
+      ],
+      "translation": {
+        "ru": "Это далеко?",
+        "en": "Is it far?"
+      },
+      "why": {
+        "ru": "Daleko: далеко. Рядом: blisko.",
+        "en": "Daleko: far. Near: blisko."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pani",
+      "text": "Nie, pięć minut pieszo.",
+      "translation": {
+        "ru": "Нет, пять минут пешком.",
+        "en": "No, five minutes on foot."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поблагодари",
+        "en": "Thank her"
+      },
+      "before": "Teraz rozumiem. ",
+      "after": " bardzo!",
+      "options": [],
+      "accepted": [
+        "Dziękuję"
+      ],
+      "translation": {
+        "ru": "Теперь понятно. Большое спасибо!",
+        "en": "Now I understand. Thank you very much!"
+      },
+      "why": {
+        "ru": "Dziękuję bardzo: большое спасибо.",
+        "en": "Dziękuję bardzo: thank you very much."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Po pięciu minutach widzisz pocztę. Jest otwarta.",
+      "translation": {
+        "ru": "Через пять минут ты видишь почту. Она открыта.",
+        "en": "Five minutes later you see the post office. It is open."
+      }
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

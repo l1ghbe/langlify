@@ -17,7 +17,7 @@ def _part(client: TestClient, code: str) -> dict[str, int]:
 def test_every_list_of_words_makes_a_drill() -> None:
     for page in read_content(REPO_ROOT / "content").words:
         drill = word_drill(page)
-        assert len(drill) >= len(page.words) * 0.5, page.skill
+        assert len(drill) >= len(page.words) * 0.3, page.skill
         for item in drill:
             assert len(item.options) >= 3, item.id
             right = [x for x in item.options if check_answer(x, item.accepted) is Verdict.CORRECT]

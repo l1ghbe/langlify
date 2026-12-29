@@ -88,33 +88,32 @@
     {
       "id": "pl-lnb-003",
       "kind": "word",
-      "before": "Byłam chora, ",
-      "after": " nie przyszłam.",
+      "before": "Autobus nie przyjechał, ",
+      "after": " wziąłem taksówkę.",
       "options": [
         "dlatego",
         "dlatego że",
         "żeby"
       ],
       "accepted": [
-        "dlatego",
-        "więc"
+        "dlatego"
       ],
       "translation": {
-        "ru": "Я болела, поэтому не пришла. (Говорит женщина.)",
-        "en": "I was ill, that is why I did not come. (A woman says this.)"
+        "ru": "Автобус не приехал, поэтому я взял такси. (Говорит мужчина.)",
+        "en": "The bus did not come, so I took a taxi. (A man says this.)"
       },
       "reason": {
-        "ru": "Сначала причина, потом итог: dlatego.",
-        "en": "First the reason, then the result: dlatego."
+        "ru": "Сначала причина, потом что из неё вышло: dlatego, «поэтому».",
+        "en": "First the reason, then the result: dlatego, “so”."
       },
       "mistakes": {
         "dlatego że": {
-          "ru": "Dlatego że это «потому что», а здесь итог.",
-          "en": "Dlatego że is “because”, and here it is the result."
+          "ru": "Dlatego że это «потому что». Получилось бы, что автобус не приехал из-за такси.",
+          "en": "Dlatego że means “because”. It would say the taxi was the reason."
         },
         "żeby": {
-          "ru": "Żeby это «чтобы»: оно говорит о цели.",
-          "en": "Żeby is “to”: it gives the aim."
+          "ru": "Żeby это «чтобы».",
+          "en": "Żeby means “in order to”."
         }
       },
       "checks": [
@@ -127,35 +126,32 @@
     {
       "id": "pl-lnb-004",
       "kind": "word",
-      "before": "Nie przyszłam, ",
-      "after": " byłam chora.",
+      "before": "Nie kupiłem tych butów, ",
+      "after": " były za małe.",
       "options": [
         "dlatego",
         "żeby",
         "dlatego że"
       ],
       "accepted": [
-        "dlatego że",
-        "bo",
-        "ponieważ",
-        "gdyż"
+        "dlatego że"
       ],
       "translation": {
-        "ru": "Я не пришла, потому что болела. (Говорит женщина.)",
-        "en": "I did not come because I was ill. (A woman says this.)"
+        "ru": "Я не купил эти ботинки, потому что они были малы. (Говорит мужчина.)",
+        "en": "I did not buy these shoes because they were too small. (A man says this.)"
       },
       "reason": {
-        "ru": "После запятой причина: dlatego że.",
-        "en": "The reason follows: dlatego że."
+        "ru": "Дальше стоит причина: dlatego że, «потому что».",
+        "en": "The reason follows: dlatego że, “because”."
       },
       "mistakes": {
         "dlatego": {
-          "ru": "Dlatego это «поэтому», а здесь причина.",
-          "en": "Dlatego is “that is why”, and here it is the reason."
+          "ru": "Dlatego это «поэтому». За ним идёт следствие, а не причина.",
+          "en": "Dlatego means “so”. A result follows it, not a reason."
         },
         "żeby": {
-          "ru": "Żeby это «чтобы»: оно говорит о цели.",
-          "en": "Żeby is “to”: it gives the aim."
+          "ru": "Żeby это «чтобы».",
+          "en": "Żeby means “in order to”."
         }
       },
       "checks": [
@@ -430,19 +426,20 @@
       "id": "pl-lnb-012",
       "kind": "order",
       "accepted": [
-        "Uczę się, żeby zdać egzamin.",
-        "Uczę się, żeby egzamin zdać."
+        "Idę do biblioteki, żeby oddać książkę.",
+        "Idę do biblioteki, żeby książkę oddać.",
+        "Żeby oddać książkę, idę do biblioteki."
       ],
       "extra": [
         "że"
       ],
       "translation": {
-        "ru": "Я учусь, чтобы сдать экзамен.",
-        "en": "I am studying to pass the exam."
+        "ru": "Я иду в библиотеку, чтобы вернуть книгу.",
+        "en": "I am going to the library to return a book."
       },
       "reason": {
-        "ru": "Цель: żeby zdać.",
-        "en": "An aim: żeby zdać."
+        "ru": "Зачем? Żeby, «чтобы». Всё делаешь ты, поэтому oddać.",
+        "en": "What for? Żeby. You do both things yourself, so oddać follows."
       },
       "checks": [
         "dictionary",

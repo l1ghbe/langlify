@@ -9,8 +9,8 @@
     {
       "id": "pl-rps-001",
       "kind": "word",
-      "before": "Powiedział, ",
-      "after": " jest zajęty.",
+      "before": "Syn napisał, ",
+      "after": " wróci późno.",
       "options": [
         "czy",
         "żeby",
@@ -20,21 +20,21 @@
         "że"
       ],
       "translation": {
-        "ru": "Он сказал, что занят.",
-        "en": "He said that he was busy."
+        "ru": "Сын написал, что вернётся поздно.",
+        "en": "My son wrote that he would be back late."
       },
       "reason": {
-        "ru": "Это новость: że.",
-        "en": "This is news: że."
+        "ru": "Это новость, поэтому że, «что».",
+        "en": "It is a piece of news, so że, “that”."
       },
       "mistakes": {
         "czy": {
-          "ru": "Czy передаёт вопрос.",
-          "en": "Czy passes on a question."
+          "ru": "Czy это «ли», для вопроса.",
+          "en": "Czy means “if, whether”, for a question."
         },
         "żeby": {
-          "ru": "Żeby передаёт просьбу.",
-          "en": "Żeby passes on a request."
+          "ru": "Żeby это «чтобы», для просьбы.",
+          "en": "Żeby is for a request."
         }
       },
       "checks": [
@@ -390,18 +390,20 @@
       "id": "pl-rps-011",
       "kind": "order",
       "accepted": [
-        "Zapytał, czy mam czas."
+        "Kelner zapytał, czy chcemy deser.",
+        "Kelner zapytał, czy deser chcemy.",
+        "Zapytał kelner, czy chcemy deser."
       ],
       "extra": [
         "że"
       ],
       "translation": {
-        "ru": "Он спросил, есть ли у меня время.",
-        "en": "He asked if I had time."
+        "ru": "Официант спросил, хотим ли мы десерт.",
+        "en": "The waiter asked if we wanted dessert."
       },
       "reason": {
-        "ru": "Вопрос: czy.",
-        "en": "A question: czy."
+        "ru": "Вопрос с «ли»: czy, и оно стоит первым.",
+        "en": "A yes-or-no question is passed on with czy."
       },
       "checks": [
         "dictionary",

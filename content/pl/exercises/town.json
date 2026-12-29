@@ -18,32 +18,32 @@
     {
       "id": "pl-twn-001",
       "kind": "word",
-      "before": "Gdzie jest najbliższa ",
-      "after": "?",
+      "before": "Czy ",
+      "after": " jest jeszcze otwarta?",
       "options": [
-        "ulica",
         "szkoła",
-        "poczta"
+        "poczta",
+        "apteka"
       ],
       "accepted": [
         "poczta"
       ],
       "translation": {
-        "ru": "Где ближайшая почта?",
-        "en": "Where is the nearest post office?"
+        "ru": "Почта ещё открыта?",
+        "en": "Is the post office still open?"
       },
       "reason": {
         "ru": "Poczta это почта.",
         "en": "Poczta: think of “post”."
       },
       "mistakes": {
-        "ulica": {
-          "ru": "Ulica это улица.",
-          "en": "Ulica means: street."
-        },
         "szkoła": {
           "ru": "Szkoła это школа.",
           "en": "Szkoła means: school."
+        },
+        "apteka": {
+          "ru": "Apteka это аптека.",
+          "en": "Apteka means: pharmacy."
         }
       },
       "checks": [
@@ -132,32 +132,32 @@
     {
       "id": "pl-twn-004",
       "kind": "word",
-      "before": "Idę do ",
-      "after": ".",
+      "before": "Mój ",
+      "after": " mówi po rosyjsku.",
       "options": [
-        "lekarza",
-        "kucharza",
-        "fryzjera"
+        "lekarz",
+        "sąsiad",
+        "fryzjer"
       ],
       "accepted": [
-        "fryzjera"
+        "fryzjer"
       ],
       "translation": {
-        "ru": "Я иду к парикмахеру.",
-        "en": "I am going to the hairdresser."
+        "ru": "Мой парикмахер говорит по-русски.",
+        "en": "My hairdresser speaks Russian."
       },
       "reason": {
-        "ru": "К человеку идут do: do fryzjera.",
-        "en": "You go do a person: do fryzjera."
+        "ru": "Fryzjer делает fryzurę, причёску.",
+        "en": "A fryzjer makes your fryzura, your hairstyle."
       },
       "mistakes": {
-        "lekarza": {
-          "ru": "Lekarza от слова lekarz: врач.",
-          "en": "Lekarza comes from lekarz: a doctor."
+        "lekarz": {
+          "ru": "Lekarz это врач.",
+          "en": "Lekarz means: a doctor."
         },
-        "kucharza": {
-          "ru": "Kucharza от слова kucharz: повар.",
-          "en": "Kucharza comes from kucharz: a cook."
+        "sąsiad": {
+          "ru": "Sąsiad это сосед.",
+          "en": "Sąsiad means: a neighbour."
         }
       },
       "checks": [
@@ -401,30 +401,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Proszę iść prosto.",
-        "Pociąg jest o ósmej.",
-        "Dworzec jest stary."
+        "Do czwartej.",
+        "Naprzeciwko szkoły.",
+        "Tak, mam kartę."
       ],
       "accepted": [
-        "Proszę iść prosto."
+        "Naprzeciwko szkoły."
       ],
-      "say": "Przepraszam, jak dojść do dworca?",
+      "say": "Przepraszam, gdzie jest najbliższy bank?",
       "translation": {
-        "ru": "Извините, как пройти к вокзалу?",
-        "en": "Excuse me, how do I get to the station?"
+        "ru": "Извините, где ближайший банк?",
+        "en": "Excuse me, where is the nearest bank?"
       },
       "reason": {
-        "ru": "«Идите прямо.» Jak dojść спрашивает дорогу.",
-        "en": "“Go straight on.” Jak dojść asks the way."
+        "ru": "«Напротив школы.» Gdzie спрашивает о месте.",
+        "en": "“Opposite the school.” Gdzie asks about a place."
       },
       "mistakes": {
-        "Pociąg jest o ósmej.": {
-          "ru": "Это «Поезд в восемь.» Jak dojść спрашивает дорогу.",
-          "en": "This says “The train is at eight.” Jak dojść asks the way."
+        "Do czwartej.": {
+          "ru": "Это «До четырёх.» Так отвечают на вопрос «до какого часа?».",
+          "en": "This says “Until four.” That answers “until what time?”."
         },
-        "Dworzec jest stary.": {
-          "ru": "Это «Вокзал старый.» Jak dojść спрашивает дорогу.",
-          "en": "This says “The station is old.” Jak dojść asks the way."
+        "Tak, mam kartę.": {
+          "ru": "Это «Да, у меня есть карта.» А спрашивают о месте.",
+          "en": "This says “Yes, I have a card.” But the question is about a place."
         }
       },
       "checks": [
@@ -477,15 +477,15 @@
       "id": "pl-twn-013",
       "kind": "listen",
       "accepted": [
-        "Dzieci bawią się w parku."
+        "Ten park jest bardzo stary."
       ],
       "extra": [
-        "mostem",
-        "fryzjera"
+        "bank",
+        "stara"
       ],
       "translation": {
-        "ru": "Дети играют в парке.",
-        "en": "The children are playing in the park."
+        "ru": "Этот парк очень старый.",
+        "en": "This park is very old."
       },
       "reason": {
         "ru": "park: парк.",
@@ -502,15 +502,15 @@
       "id": "pl-twn-014",
       "kind": "listen",
       "accepted": [
-        "Bank jest po lewej stronie."
+        "Czy tu jest jakiś bank?"
       ],
       "extra": [
-        "poczta",
-        "rynek"
+        "park",
+        "jaki"
       ],
       "translation": {
-        "ru": "Банк слева.",
-        "en": "The bank is on the left."
+        "ru": "Здесь есть какой-нибудь банк?",
+        "en": "Is there a bank here?"
       },
       "reason": {
         "ru": "bank: банк.",

@@ -18,7 +18,7 @@
     {
       "id": "pl-srv-001",
       "kind": "word",
-      "before": "Chcę wysłać ",
+      "before": "Kurier przywiózł dla ciebie ",
       "after": ".",
       "options": [
         "kolejkę",
@@ -29,21 +29,21 @@
         "paczkę"
       ],
       "translation": {
-        "ru": "Я хочу отправить посылку.",
-        "en": "I want to send a parcel."
+        "ru": "Курьер привёз тебе посылку.",
+        "en": "The courier has brought a parcel for you."
       },
       "reason": {
         "ru": "Paczka это посылка.",
-        "en": "Paczka: think of “package”."
+        "en": "Paczka means parcel."
       },
       "mistakes": {
         "kolejkę": {
-          "ru": "Kolejkę от слова kolejka: очередь.",
-          "en": "Kolejkę comes from kolejka: queue."
+          "ru": "Kolejka это очередь.",
+          "en": "Kolejka means: queue."
         },
         "pralnię": {
-          "ru": "Pralnię от слова pralnia: прачечная, химчистка.",
-          "en": "Pralnię comes from pralnia: laundry."
+          "ru": "Pralnia это прачечная.",
+          "en": "Pralnia means: laundry."
         }
       },
       "checks": [
@@ -132,30 +132,30 @@
     {
       "id": "pl-srv-004",
       "kind": "word",
-      "before": "Poproszę ",
-      "after": " na list.",
+      "before": "Na tej kopercie nie ma ",
+      "after": ".",
       "options": [
-        "formularz",
-        "przelew",
-        "znaczek"
+        "formularza",
+        "przelewu",
+        "znaczka"
       ],
       "accepted": [
-        "znaczek"
+        "znaczka"
       ],
       "translation": {
-        "ru": "Марку на письмо, пожалуйста.",
-        "en": "A stamp for a letter, please."
+        "ru": "На этом конверте нет марки.",
+        "en": "There is no stamp on this envelope."
       },
       "reason": {
-        "ru": "Znaczek это и марка, и значок.",
-        "en": "Znaczek is a stamp, and also a badge."
+        "ru": "Znaczek это марка.",
+        "en": "Znaczek means stamp."
       },
       "mistakes": {
-        "formularz": {
+        "formularza": {
           "ru": "Formularz это бланк.",
           "en": "Formularz means: form."
         },
-        "przelew": {
+        "przelewu": {
           "ru": "Przelew это банковский перевод.",
           "en": "Przelew means: bank transfer."
         }
@@ -246,32 +246,32 @@
     {
       "id": "pl-srv-007",
       "kind": "word",
-      "before": "Mój samochód jest w ",
+      "before": "Muszę odebrać auto z ",
       "after": ".",
       "options": [
-        "urzędzie",
-        "liście",
-        "warsztacie"
+        "urzędu",
+        "listu",
+        "warsztatu"
       ],
       "accepted": [
-        "warsztacie"
+        "warsztatu"
       ],
       "translation": {
-        "ru": "Моя машина в автосервисе.",
-        "en": "My car is at the garage."
+        "ru": "Мне нужно забрать машину из автосервиса.",
+        "en": "I have to pick up the car from the garage."
       },
       "reason": {
-        "ru": "В warsztat чинят.",
-        "en": "Things are repaired in a warsztat."
+        "ru": "Warsztat это автосервис, мастерская.",
+        "en": "Warsztat means garage, repair shop."
       },
       "mistakes": {
-        "urzędzie": {
-          "ru": "Urzędzie от слова urząd: учреждение, ведомство.",
-          "en": "Urzędzie comes from urząd: public office."
+        "urzędu": {
+          "ru": "Urząd это учреждение.",
+          "en": "Urząd means: public office."
         },
-        "liście": {
-          "ru": "Liście от слова list: письмо.",
-          "en": "Liście comes from list: letter."
+        "listu": {
+          "ru": "List это письмо.",
+          "en": "List means: letter."
         }
       },
       "checks": [
@@ -403,28 +403,28 @@
       "options": [
         "Bankomat jest za rogiem.",
         "Książka jest wypożyczona.",
-        "Proszę wypełnić ten formularz."
+        "Trzeba złożyć wniosek w urzędzie."
       ],
       "accepted": [
-        "Proszę wypełnić ten formularz."
+        "Trzeba złożyć wniosek w urzędzie."
       ],
-      "say": "Chcę wysłać paczkę do Niemiec.",
+      "say": "Nie mam jeszcze karty pobytu.",
       "translation": {
-        "ru": "Я хочу отправить посылку в Германию.",
-        "en": "I want to send a parcel to Germany."
+        "ru": "У меня ещё нет вида на жительство.",
+        "en": "I do not have a residence card yet."
       },
       "reason": {
-        "ru": "«Заполните этот бланк.» На почте для посылки заполняют бланк.",
-        "en": "“Please fill in this form.” At the post office you fill in a form for a parcel."
+        "ru": "«Нужно подать заявление в учреждении.» Так получают вид на жительство.",
+        "en": "“You have to apply at the office.” That is how you get the card."
       },
       "mistakes": {
         "Bankomat jest za rogiem.": {
-          "ru": "Это «Банкомат за углом.» На почте для посылки заполняют бланк.",
-          "en": "This says “The cash machine is round the corner.” At the post office you fill in a form for a parcel."
+          "ru": "Это «Банкомат за углом.» Там дают деньги, а не документы.",
+          "en": "This says “The cash machine is around the corner.” It gives money, not documents."
         },
         "Książka jest wypożyczona.": {
-          "ru": "Это «Книга на руках.» На почте для посылки заполняют бланк.",
-          "en": "This says “The book is on loan.” At the post office you fill in a form for a parcel."
+          "ru": "Это «Книга на руках.» Так скажут в библиотеке.",
+          "en": "This says “The book is out on loan.” You hear that in a library."
         }
       },
       "checks": [
@@ -477,19 +477,19 @@
       "id": "pl-srv-013",
       "kind": "listen",
       "accepted": [
-        "Na poczcie jest długa kolejka."
+        "Przy okienku czeka pięć osób."
       ],
       "extra": [
-        "wysłać",
-        "zamknięta"
+        "okno",
+        "osoby"
       ],
       "translation": {
-        "ru": "На почте длинная очередь.",
-        "en": "There is a long queue at the post office."
+        "ru": "У окошка ждут пять человек.",
+        "en": "Five people are waiting at the counter."
       },
       "reason": {
-        "ru": "kolejka: очередь.",
-        "en": "kolejka: queue."
+        "ru": "okienko: окошко в банке или на почте.",
+        "en": "okienko: counter, word for word “little window”."
       },
       "checks": [
         "dictionary",
@@ -502,19 +502,19 @@
       "id": "pl-srv-014",
       "kind": "listen",
       "accepted": [
-        "Biblioteka jest zamknięta w poniedziałek."
+        "Wypłacam pieniądze z bankomatu."
       ],
       "extra": [
-        "kolejka",
-        "list"
+        "wpłacam",
+        "bankomat"
       ],
       "translation": {
-        "ru": "Библиотека закрыта в понедельник.",
-        "en": "The library is closed on Monday."
+        "ru": "Я снимаю деньги в банкомате.",
+        "en": "I am taking money out of the cash machine."
       },
       "reason": {
-        "ru": "biblioteka: библиотека.",
-        "en": "biblioteka: library."
+        "ru": "wypłacam: снимаю. А wpłacam это вношу.",
+        "en": "wypłacam: I take money out. Wpłacam means I pay it in."
       },
       "checks": [
         "dictionary",

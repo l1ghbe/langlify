@@ -49,7 +49,7 @@
       "id": "pl-start-002",
       "kind": "word",
       "before": "",
-      "after": "!",
+      "after": ", czy to hotel?",
       "options": [
         "Do widzenia",
         "Dzień dobry",
@@ -59,21 +59,21 @@
         "Dzień dobry"
       ],
       "translation": {
-        "ru": "Доброе утро! (В магазине.)",
-        "en": "Good morning! (In a shop.)"
+        "ru": "Добрый день, это гостиница?",
+        "en": "Good morning, is this the hotel?"
       },
       "reason": {
-        "ru": "Dzień dobry говорят весь день, с самого утра.",
-        "en": "Dzień dobry works all day, from early morning."
+        "ru": "Разговор только начинается, поэтому dzień dobry.",
+        "en": "The conversation is just starting, so dzień dobry."
       },
       "mistakes": {
-        "Dobranoc": {
-          "ru": "Dobranoc говорят перед сном. Утром: dzień dobry.",
-          "en": "Dobranoc is for bedtime. In the morning say dzień dobry."
-        },
         "Do widzenia": {
-          "ru": "Do widzenia говорят, когда уходят. При встрече: dzień dobry.",
-          "en": "Do widzenia is for leaving. When you come in, say dzień dobry."
+          "ru": "Do widzenia говорят на прощание, а здесь разговор только начинается.",
+          "en": "Do widzenia is for leaving, and here the conversation is only starting."
+        },
+        "Dobranoc": {
+          "ru": "Dobranoc говорят перед сном: «спокойной ночи».",
+          "en": "Dobranoc is for bedtime: “good night”."
         }
       },
       "checks": [
@@ -87,7 +87,7 @@
       "id": "pl-start-003",
       "kind": "word",
       "before": "",
-      "after": "!",
+      "after": ", do jutra!",
       "options": [
         "Do widzenia",
         "Dzień dobry",
@@ -97,21 +97,21 @@
         "Do widzenia"
       ],
       "translation": {
-        "ru": "До свидания!",
-        "en": "Goodbye!"
+        "ru": "До свидания, до завтра!",
+        "en": "Goodbye, see you tomorrow!"
       },
       "reason": {
-        "ru": "Когда уходят из магазина или с работы, говорят do widzenia.",
-        "en": "When you leave a shop or an office, say do widzenia."
+        "ru": "Do jutra это «до завтра». Значит, прощаемся: do widzenia.",
+        "en": "Do jutra is “see you tomorrow”, so this is a goodbye: do widzenia."
       },
       "mistakes": {
         "Dzień dobry": {
-          "ru": "Dzień dobry говорят при встрече. На прощание: do widzenia.",
-          "en": "Dzień dobry is for arriving. When you leave, say do widzenia."
+          "ru": "Dzień dobry говорят при встрече, а здесь уже уходят.",
+          "en": "Dzień dobry is for arriving, and here somebody is leaving."
         },
         "Dobry wieczór": {
-          "ru": "Dobry wieczór говорят вечером при встрече. На прощание: do widzenia.",
-          "en": "Dobry wieczór is for arriving in the evening. When you leave, say do widzenia."
+          "ru": "Dobry wieczór это вечернее приветствие, а не прощание.",
+          "en": "Dobry wieczór is an evening greeting, not a goodbye."
         }
       },
       "checks": [
@@ -315,22 +315,22 @@
       "id": "pl-start-009",
       "kind": "ending",
       "before": "Dobry wiecz",
-      "after": "!",
+      "after": ", pani doktor!",
       "options": [
-        "ór",
         "ur",
-        "or"
+        "or",
+        "ór"
       ],
       "accepted": [
         "ór"
       ],
       "translation": {
-        "ru": "Добрый вечер! (Как это пишется?)",
-        "en": "Good evening! (How is it spelled?)"
+        "ru": "Добрый вечер, доктор! (К женщине. Как это пишется?)",
+        "en": "Good evening, doctor! (To a woman. How is it spelled?)"
       },
       "reason": {
         "ru": "Слышно «у», а пишут ó: wieczór.",
-        "en": "You hear “oo”, but here it is written ó: wieczór."
+        "en": "You hear “oo”, but this word is written with ó: wieczór."
       },
       "mistakes": {
         "ur": {
@@ -352,19 +352,19 @@
     {
       "id": "pl-start-010",
       "kind": "word",
-      "before": "Mówię po ",
+      "before": "Tu mówimy po ",
       "after": ".",
       "options": [
         "angielsku",
-        "rosyjsku",
-        "polsku"
+        "polsku",
+        "rosyjsku"
       ],
       "accepted": [
         "polsku"
       ],
       "translation": {
-        "ru": "Я говорю по-польски.",
-        "en": "I speak Polish."
+        "ru": "Здесь мы говорим по-польски.",
+        "en": "Here we speak Polish."
       },
       "reason": {
         "ru": "По-польски это po polsku, два слова.",
@@ -372,12 +372,12 @@
       },
       "mistakes": {
         "angielsku": {
-          "ru": "Angielsku это «по-английски». «По-польски»: po polsku.",
-          "en": "Po angielsku is “in English”. “In Polish” is po polsku."
+          "ru": "Po angielsku это «по-английски».",
+          "en": "Po angielsku is “in English”."
         },
         "rosyjsku": {
-          "ru": "Rosyjsku это «по-русски». «По-польски»: po polsku.",
-          "en": "Po rosyjsku is “in Russian”. “In Polish” is po polsku."
+          "ru": "Po rosyjsku это «по-русски».",
+          "en": "Po rosyjsku is “in Russian”."
         }
       },
       "checks": [
@@ -432,30 +432,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Do widzenia.",
-        "Mam na imię Ola.",
-        "Nie, dziękuję."
+        "Dobranoc, mamo.",
+        "Nie, dziękuję.",
+        "A ja mam na imię Ola."
       ],
       "accepted": [
-        "Mam na imię Ola."
+        "A ja mam na imię Ola."
       ],
-      "say": "Jak masz na imię?",
+      "say": "Cześć, jestem Marek. A ty?",
       "translation": {
-        "ru": "Как тебя зовут?",
-        "en": "What is your name?"
+        "ru": "Привет, я Марек. А ты?",
+        "en": "Hi, I am Marek. And you?"
       },
       "reason": {
-        "ru": "«Меня зовут Оля.» Imię это имя, поэтому и в ответе mam na imię.",
-        "en": "“My name is Ola.” Imię is a name, so the answer starts with mam na imię."
+        "ru": "«А меня зовут Оля.» Марек назвал себя и ждёт твоё имя, imię.",
+        "en": "“And my name is Ola.” Marek has told you his name and wants yours, your imię."
       },
       "mistakes": {
-        "Do widzenia.": {
-          "ru": "Это «До свидания.» Imię это имя, поэтому и в ответе mam na imię.",
-          "en": "This says “Goodbye.” Imię is a name, so the answer starts with mam na imię."
+        "Dobranoc, mamo.": {
+          "ru": "Это «Спокойной ночи, мама.» А Марек хочет узнать имя.",
+          "en": "This says “Good night, Mum.” Marek wants to know a name."
         },
         "Nie, dziękuję.": {
-          "ru": "Это «Нет, спасибо.» Imię это имя, поэтому и в ответе mam na imię.",
-          "en": "This says “No, thank you.” Imię is a name, so the answer starts with mam na imię."
+          "ru": "Это «Нет, спасибо.» Так отказываются, а Марек хочет узнать имя.",
+          "en": "This says “No, thank you.” That turns down an offer, and Marek wants to know a name."
         }
       },
       "checks": [
@@ -469,15 +469,15 @@
       "id": "pl-start-013",
       "kind": "listen",
       "accepted": [
-        "Mówię trochę po polsku."
+        "Czy pan mówi po polsku?"
       ],
       "extra": [
-        "imię",
-        "wieczór"
+        "pani",
+        "mówię"
       ],
       "translation": {
-        "ru": "Я немного говорю по-польски.",
-        "en": "I speak a little Polish."
+        "ru": "Вы говорите по-польски? (К мужчине.)",
+        "en": "Do you speak Polish? (To a man.)"
       },
       "reason": {
         "ru": "po polsku: по-польски.",
@@ -494,18 +494,18 @@
       "id": "pl-start-014",
       "kind": "listen",
       "accepted": [
-        "Mam na imię Anna."
+        "Twoje imię jest bardzo ładne."
       ],
       "extra": [
-        "rezerwację",
-        "mamo"
+        "mam",
+        "moje"
       ],
       "translation": {
-        "ru": "Меня зовут Анна.",
-        "en": "My name is Anna."
+        "ru": "У тебя очень красивое имя.",
+        "en": "Your name is very pretty."
       },
       "reason": {
-        "ru": "imię: имя.",
+        "ru": "imię: имя. Дословно: «твоё имя очень красивое».",
         "en": "imię: first name."
       },
       "checks": [

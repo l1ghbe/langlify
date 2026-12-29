@@ -8,33 +8,33 @@
     {
       "id": "pl-time-001",
       "kind": "ending",
-      "before": "Jest ósm",
+      "before": "Która jest godzina? – Jest trzeci",
       "after": ".",
       "options": [
         "ej",
-        "a",
-        "ą"
+        "ą",
+        "a"
       ],
       "accepted": [
         "a"
       ],
       "form": "sg:nom:f",
       "translation": {
-        "ru": "Сейчас восемь часов.",
-        "en": "It is eight o'clock."
+        "ru": "Который час? – Три часа.",
+        "en": "What time is it? – It is three o’clock."
       },
       "reason": {
-        "ru": "Просто называем час: ósma.",
-        "en": "You just name the hour: ósma."
+        "ru": "Просто называем час: trzecia.",
+        "en": "You just name the hour: trzecia."
       },
       "mistakes": {
         "ej": {
-          "ru": "Ósmej нужно после o, po и do.",
-          "en": "Ósmej comes after o, po and do."
+          "ru": "Trzeciej нужно после o, po и do.",
+          "en": "Trzeciej comes after o, po and do."
         },
         "ą": {
-          "ru": "Ósmą говорят после przed: przed ósmą.",
-          "en": "Ósmą comes after przed: przed ósmą."
+          "ru": "Trzecią говорят после przed: przed trzecią.",
+          "en": "Trzecią comes after przed: przed trzecią."
         }
       },
       "checks": [
@@ -47,11 +47,11 @@
     {
       "id": "pl-time-002",
       "kind": "ending",
-      "before": "Film jest o siódm",
+      "before": "Obiad jest o pierwsz",
       "after": ".",
       "options": [
-        "ej",
         "a",
+        "ej",
         "ą"
       ],
       "accepted": [
@@ -59,8 +59,8 @@
       ],
       "form": "sg:loc:f",
       "translation": {
-        "ru": "Фильм в семь.",
-        "en": "The film is at seven."
+        "ru": "Обед в час.",
+        "en": "Lunch is at one."
       },
       "reason": {
         "ru": "Во сколько? После o окончание -ej.",
@@ -68,12 +68,12 @@
       },
       "mistakes": {
         "a": {
-          "ru": "Siódma отвечает на вопрос «который час».",
-          "en": "Siódma only names the hour: it is seven."
+          "ru": "Pierwsza отвечает на вопрос «который час».",
+          "en": "Pierwsza only names the hour: it is one."
         },
         "ą": {
-          "ru": "Siódmą говорят после przed: до семи.",
-          "en": "Siódmą comes after przed: before seven."
+          "ru": "Pierwszą говорят после przed: до часу.",
+          "en": "Pierwszą comes after przed: before one."
         }
       },
       "checks": [
@@ -86,33 +86,33 @@
     {
       "id": "pl-time-003",
       "kind": "word",
-      "before": "Spotkajmy się ",
-      "after": " piątej.",
+      "before": "Zadzwonię do ciebie ",
+      "after": " dziewiątej.",
       "options": [
-        "za",
+        "o",
         "do",
-        "o"
+        "za"
       ],
       "accepted": [
         "o"
       ],
       "form": null,
       "translation": {
-        "ru": "Давай встретимся в пять.",
-        "en": "Let's meet at five."
+        "ru": "Я позвоню тебе в девять.",
+        "en": "I will call you at nine."
       },
       "reason": {
-        "ru": "«В пять» это o piątej.",
-        "en": "“At five” is o piątej."
+        "ru": "«В девять» это o dziewiątej.",
+        "en": "“At nine” is o dziewiątej."
       },
       "mistakes": {
-        "za": {
-          "ru": "Za показывает, сколько минут осталось: za pięć piąta.",
-          "en": "Za shows how many minutes are left: za pięć piąta."
-        },
         "do": {
-          "ru": "Do это «до какого времени»: do piątej.",
-          "en": "Do means until: do piątej."
+          "ru": "Do это «до какого времени»: do dziewiątej.",
+          "en": "Do means until: do dziewiątej."
+        },
+        "za": {
+          "ru": "Za показывает, сколько минут осталось: za pięć dziewiąta.",
+          "en": "Za shows how many minutes are left: za pięć dziewiąta."
         }
       },
       "checks": [
@@ -125,33 +125,33 @@
     {
       "id": "pl-time-004",
       "kind": "word",
-      "before": "Zadzwoń ",
-      "after": " piątej.",
+      "before": "Wracam do domu ",
+      "after": " siódmej.",
       "options": [
         "o",
-        "po",
-        "za"
+        "za",
+        "po"
       ],
       "accepted": [
         "po"
       ],
       "form": null,
       "translation": {
-        "ru": "Позвони после пяти.",
-        "en": "Call after five."
+        "ru": "Я возвращаюсь домой после семи.",
+        "en": "I come back home after seven."
       },
       "reason": {
-        "ru": "После пяти: po piątej.",
-        "en": "After five is po piątej."
+        "ru": "После семи: po siódmej.",
+        "en": "After seven is po siódmej."
       },
       "mistakes": {
         "o": {
-          "ru": "O piątej это ровно в пять.",
-          "en": "O piątej is exactly at five."
+          "ru": "O siódmej это ровно в семь.",
+          "en": "O siódmej is exactly at seven."
         },
         "za": {
-          "ru": "Za показывает, сколько минут осталось: za pięć piąta.",
-          "en": "Za shows how many minutes are left: za pięć piąta."
+          "ru": "Za показывает, сколько минут осталось: za pięć siódma.",
+          "en": "Za shows how many minutes are left: za pięć siódma."
         }
       },
       "checks": [
@@ -164,11 +164,11 @@
     {
       "id": "pl-time-005",
       "kind": "word",
-      "before": "Jest dziesięć ",
-      "after": " ósmej.",
+      "before": "Jest dwadzieścia ",
+      "after": " czwartej.",
       "options": [
-        "po",
         "za",
+        "po",
         "o"
       ],
       "accepted": [
@@ -176,21 +176,21 @@
       ],
       "form": null,
       "translation": {
-        "ru": "Сейчас 8:10.",
-        "en": "It is ten past eight."
+        "ru": "Сейчас 4:20.",
+        "en": "It is twenty past four."
       },
       "reason": {
-        "ru": "Восемь уже было, прошло ещё десять минут: po.",
-        "en": "Eight has passed, and ten more minutes: po."
+        "ru": "Четыре уже было, прошло ещё двадцать минут: po.",
+        "en": "Four has passed, and twenty more minutes: po."
       },
       "mistakes": {
         "za": {
-          "ru": "Za стоит перед минутами: za dziesięć ósma, 7:50.",
-          "en": "Za comes before the minutes: za dziesięć ósma, 7:50."
+          "ru": "Za стоит перед минутами: za dwadzieścia czwarta, 3:40.",
+          "en": "Za comes before the minutes: za dwadzieścia czwarta, 3:40."
         },
         "o": {
-          "ru": "O стоит перед часом, когда минут нет: o ósmej.",
-          "en": "O goes before an hour without minutes: o ósmej."
+          "ru": "O стоит перед часом, когда минут нет: o czwartej.",
+          "en": "O goes before an hour without minutes: o czwartej."
         }
       },
       "checks": [
@@ -242,31 +242,31 @@
     {
       "id": "pl-time-007",
       "kind": "word",
-      "before": "Jest wpół do ",
+      "before": "Jemy obiad o wpół do ",
       "after": ".",
       "options": [
-        "ósmej",
-        "dziewiątej",
-        "dziewiąta"
+        "drugiej",
+        "trzecia",
+        "trzeciej"
       ],
       "accepted": [
-        "dziewiątej"
+        "trzeciej"
       ],
       "form": null,
       "translation": {
-        "ru": "Сейчас 8:30, половина девятого.",
-        "en": "It is half past eight."
+        "ru": "Мы обедаем в половине третьего, в 14:30.",
+        "en": "We have lunch at half past two."
       },
       "reason": {
-        "ru": "Называем час, который будет: dziewiątej.",
-        "en": "You name the hour that comes: dziewiątej."
+        "ru": "Называем час, который будет: trzeciej.",
+        "en": "You name the hour that comes: trzeciej."
       },
       "mistakes": {
-        "ósmej": {
-          "ru": "Wpół do ósmej это 7:30.",
-          "en": "Wpół do ósmej is 7:30."
+        "drugiej": {
+          "ru": "Wpół do drugiej это 13:30.",
+          "en": "Wpół do drugiej is 1:30."
         },
-        "dziewiąta": {
+        "trzecia": {
           "ru": "Час верный, но после do нужно -ej.",
           "en": "The hour is right, but after do it ends in -ej."
         }
@@ -359,29 +359,29 @@
     {
       "id": "pl-time-010",
       "kind": "word",
-      "before": "Śpię osiem ",
+      "before": "Ten film trwa trzy ",
       "after": ".",
       "options": [
-        "godziny",
         "godzin",
+        "godziny",
         "godzina"
       ],
       "accepted": [
-        "godzin"
+        "godziny"
       ],
-      "form": "pl:gen",
+      "form": "pl:acc:f",
       "translation": {
-        "ru": "Я сплю восемь часов.",
-        "en": "I sleep eight hours."
+        "ru": "Этот фильм идёт три часа.",
+        "en": "This film lasts three hours."
       },
       "reason": {
-        "ru": "Сколько времени: osiem godzin, как после пяти.",
-        "en": "How long: osiem godzin, as after five."
+        "ru": "После 2, 3 и 4 говорят godziny.",
+        "en": "After 2, 3 and 4 it is godziny."
       },
       "mistakes": {
-        "godziny": {
-          "ru": "Godziny подходит к 2, 3 и 4.",
-          "en": "Godziny goes with 2, 3 and 4."
+        "godzin": {
+          "ru": "Godzin нужно с пяти: pięć godzin.",
+          "en": "Godzin starts from five: pięć godzin."
         },
         "godzina": {
           "ru": "Godzina бывает одна.",
@@ -399,20 +399,24 @@
       "id": "pl-time-011",
       "kind": "order",
       "accepted": [
-        "Spotkajmy się o szóstej.",
-        "O szóstej spotkajmy się."
+        "Jutro wstaję o piątej.",
+        "Wstaję jutro o piątej.",
+        "Jutro o piątej wstaję.",
+        "Wstaję o piątej jutro.",
+        "O piątej wstaję jutro.",
+        "O piątej jutro wstaję."
       ],
       "extra": [
-        "szósta",
-        "za"
+        "piąta",
+        "do"
       ],
       "translation": {
-        "ru": "Давай встретимся в шесть.",
-        "en": "Let's meet at six."
+        "ru": "Завтра я встаю в пять.",
+        "en": "Tomorrow I am getting up at five."
       },
       "reason": {
-        "ru": "Во сколько? O szóstej.",
-        "en": "At what time? O szóstej."
+        "ru": "Во сколько? O piątej.",
+        "en": "At what time? O piątej."
       },
       "checks": [
         "dictionary",
@@ -473,17 +477,16 @@
       "id": "pl-time-014",
       "kind": "translate",
       "accepted": [
-        "Pracuję od ósmej do czwartej.",
-        "Pracuję od ósmej do szesnastej.",
-        "Ja pracuję od ósmej do czwartej.",
-        "Ja pracuję od ósmej do szesnastej.",
-        "Od ósmej do czwartej pracuję.",
-        "Od ósmej do szesnastej pracuję."
+        "Śpię od jedenastej do szóstej.",
+        "Ja śpię od jedenastej do szóstej.",
+        "Od jedenastej do szóstej śpię.",
+        "Śpię od dwudziestej trzeciej do szóstej.",
+        "Ja śpię od dwudziestej trzeciej do szóstej."
       ],
-      "hint": "pracować, ósma, czwarta",
+      "hint": "spać, jedenasta, szósta",
       "translation": {
-        "ru": "Я работаю с восьми до четырёх.",
-        "en": "I work from eight to four."
+        "ru": "Я сплю с одиннадцати до шести.",
+        "en": "I sleep from eleven to six."
       },
       "reason": {
         "ru": "Od и do, оба раза -ej.",

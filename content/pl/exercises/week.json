@@ -56,30 +56,30 @@
     {
       "id": "pl-wek-002",
       "kind": "word",
-      "before": "",
-      "after": " ma siedem dni.",
+      "before": "Ten ",
+      "after": " jest bardzo długi.",
       "options": [
-        "Weekend",
-        "Tydzień",
-        "Wieczór"
+        "weekend",
+        "tydzień",
+        "wieczór"
       ],
       "accepted": [
-        "Tydzień"
+        "tydzień"
       ],
       "translation": {
-        "ru": "В неделе семь дней.",
-        "en": "A week has seven days."
+        "ru": "Эта неделя очень длинная.",
+        "en": "This week is very long."
       },
       "reason": {
-        "ru": "Неделя это tydzień.",
+        "ru": "Неделя это tydzień, по-польски «он».",
         "en": "A week is tydzień."
       },
       "mistakes": {
-        "Weekend": {
+        "weekend": {
           "ru": "Weekend это выходные.",
           "en": "Weekend means: weekend."
         },
-        "Wieczór": {
+        "wieczór": {
           "ru": "Wieczór это вечер.",
           "en": "Wieczór means: evening."
         }
@@ -132,30 +132,30 @@
     {
       "id": "pl-wek-004",
       "kind": "word",
-      "before": "We ",
-      "after": " nie mam czasu.",
+      "before": "",
+      "after": " to mój wolny dzień.",
       "options": [
-        "czwartek",
-        "poniedziałek",
-        "wtorek"
+        "Czwartek",
+        "Poniedziałek",
+        "Wtorek"
       ],
       "accepted": [
-        "wtorek"
+        "Wtorek"
       ],
       "translation": {
-        "ru": "Во вторник у меня нет времени.",
-        "en": "I have no time on Tuesday."
+        "ru": "Вторник мой выходной.",
+        "en": "Tuesday is my day off."
       },
       "reason": {
-        "ru": "Wtorek это вторник. We вместо w, потому что w wtorek трудно произнести.",
-        "en": "Wtorek is Tuesday. It is we and not w, because “w wtorek” is hard to say."
+        "ru": "Wtorek это вторник. В обоих словах спрятано «второй».",
+        "en": "Wtorek is Tuesday, the second day of the week."
       },
       "mistakes": {
-        "czwartek": {
+        "Czwartek": {
           "ru": "Czwartek это четверг.",
           "en": "Czwartek means: Thursday."
         },
-        "poniedziałek": {
+        "Poniedziałek": {
           "ru": "Poniedziałek это понедельник.",
           "en": "Poniedziałek means: Monday."
         }
@@ -322,32 +322,32 @@
     {
       "id": "pl-wek-009",
       "kind": "word",
-      "before": "Miłego ",
-      "after": "!",
+      "before": "Dzisiaj jest piękny ",
+      "after": ".",
       "options": [
-        "wieczoru",
-        "dnia",
-        "weekendu"
+        "wieczór",
+        "dzień",
+        "ranek"
       ],
       "accepted": [
-        "wieczoru"
+        "wieczór"
       ],
       "translation": {
-        "ru": "Приятного вечера!",
-        "en": "Have a nice evening!"
+        "ru": "Сегодня прекрасный вечер.",
+        "en": "It is a beautiful evening today."
       },
       "reason": {
         "ru": "Wieczór это «вечер».",
         "en": "Wieczór is evening."
       },
       "mistakes": {
-        "dnia": {
-          "ru": "Dnia от слова dzień: день.",
-          "en": "Dnia comes from dzień: day."
+        "dzień": {
+          "ru": "Dzień это день.",
+          "en": "Dzień means: day."
         },
-        "weekendu": {
-          "ru": "Weekendu от слова weekend: выходные.",
-          "en": "Weekendu comes from weekend: weekend."
+        "ranek": {
+          "ru": "Ranek это утро.",
+          "en": "Ranek means: morning."
         }
       },
       "checks": [
@@ -360,19 +360,19 @@
     {
       "id": "pl-wek-010",
       "kind": "word",
-      "before": "Jaki dzisiaj jest ",
-      "after": "?",
+      "before": "Poniedziałek to trudny ",
+      "after": ".",
       "options": [
         "tydzień",
-        "wieczór",
-        "dzień"
+        "dzień",
+        "wieczór"
       ],
       "accepted": [
         "dzień"
       ],
       "translation": {
-        "ru": "Какой сегодня день?",
-        "en": "What day is it today?"
+        "ru": "Понедельник трудный день.",
+        "en": "Monday is a difficult day."
       },
       "reason": {
         "ru": "Dzień слышно и в dzień dobry.",
@@ -401,30 +401,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Dwie godziny.",
-        "W parku.",
-        "W sobotę rano."
+        "W niedzielę wieczorem.",
+        "Trzy dni.",
+        "Z bratem."
       ],
       "accepted": [
-        "W sobotę rano."
+        "W niedzielę wieczorem."
       ],
-      "say": "Kiedy masz czas?",
+      "say": "Kiedy wracasz z Krakowa?",
       "translation": {
-        "ru": "Когда у тебя есть время?",
-        "en": "When are you free?"
+        "ru": "Когда ты возвращаешься из Кракова?",
+        "en": "When are you coming back from Kraków?"
       },
       "reason": {
-        "ru": "«В субботу утром.» Kiedy это «когда», здесь подходит день недели.",
-        "en": "“On Saturday morning.” Kiedy is “when”, and a day answers it."
+        "ru": "«В воскресенье вечером.» Kiedy это «когда», здесь подходит день недели.",
+        "en": "“On Sunday evening.” Kiedy is “when”, and a day answers it."
       },
       "mistakes": {
-        "Dwie godziny.": {
-          "ru": "Это «Два часа.» Kiedy это «когда», здесь подходит день недели.",
-          "en": "This says “Two hours.” Kiedy is “when”, and a day answers it."
+        "Trzy dni.": {
+          "ru": "Это «Три дня.» Так отвечают на вопрос «сколько времени?».",
+          "en": "This says “Three days.” That answers “how long?”."
         },
-        "W parku.": {
-          "ru": "Это «В парке.» Kiedy это «когда», здесь подходит день недели.",
-          "en": "This says “In the park.” Kiedy is “when”, and a day answers it."
+        "Z bratem.": {
+          "ru": "Это «С братом.» Так отвечают на вопрос «с кем?».",
+          "en": "This says “With my brother.” That answers “with whom?”."
         }
       },
       "checks": [
@@ -440,30 +440,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Dzisiaj jest zimno.",
-        "Dzisiaj pracuję.",
-        "Dzisiaj jest środa."
+        "Nie, dzisiaj jest zimno.",
+        "Tak, to moja lekcja.",
+        "Nie, dopiero w czwartek."
       ],
       "accepted": [
-        "Dzisiaj jest środa."
+        "Nie, dopiero w czwartek."
       ],
-      "say": "Jaki jest dzisiaj dzień?",
+      "say": "Czy w środę masz wolne?",
       "translation": {
-        "ru": "Какой сегодня день?",
-        "en": "What day is it today?"
+        "ru": "В среду у тебя выходной?",
+        "en": "Do you have Wednesday off?"
       },
       "reason": {
-        "ru": "«Сегодня среда.» Dzień здесь про день недели.",
-        "en": "“Today is Wednesday.” Dzień here is the day of the week."
+        "ru": "«Нет, только в четверг.» Спрашивают про день, и в ответе другой день.",
+        "en": "“No, not until Thursday.” The question is about a day, and so is the answer."
       },
       "mistakes": {
-        "Dzisiaj jest zimno.": {
-          "ru": "Это «Сегодня холодно.» Dzień здесь про день недели.",
-          "en": "This says “It is cold today.” Dzień here is the day of the week."
+        "Nie, dzisiaj jest zimno.": {
+          "ru": "Это «Нет, сегодня холодно.» Про выходной здесь ничего нет.",
+          "en": "This says “No, it is cold today.” It says nothing about a day off."
         },
-        "Dzisiaj pracuję.": {
-          "ru": "Это «Сегодня я работаю.» Dzień здесь про день недели.",
-          "en": "This says “I am working today.” Dzień here is the day of the week."
+        "Tak, to moja lekcja.": {
+          "ru": "Это «Да, это мой урок.» Про выходной здесь ничего нет.",
+          "en": "This says “Yes, this is my lesson.” It says nothing about a day off."
         }
       },
       "checks": [
@@ -477,15 +477,15 @@
       "id": "pl-wek-013",
       "kind": "listen",
       "accepted": [
-        "W piątek idziemy do kina."
+        "Piątek to mój ulubiony dzień."
       ],
       "extra": [
-        "jest",
-        "wtorek"
+        "piąty",
+        "tydzień"
       ],
       "translation": {
-        "ru": "В пятницу мы идём в кино.",
-        "en": "On Friday we are going to the cinema."
+        "ru": "Пятница мой любимый день.",
+        "en": "Friday is my favourite day."
       },
       "reason": {
         "ru": "piątek: пятница.",
@@ -502,15 +502,15 @@
       "id": "pl-wek-014",
       "kind": "listen",
       "accepted": [
-        "Sklep jest otwarty w czwartek."
+        "W czwartek nie mam lekcji."
       ],
       "extra": [
-        "wieczoru",
-        "siedem"
+        "wtorek",
+        "ma"
       ],
       "translation": {
-        "ru": "Магазин открыт в четверг.",
-        "en": "The shop is open on Thursday."
+        "ru": "В четверг у меня нет уроков.",
+        "en": "I have no lessons on Thursday."
       },
       "reason": {
         "ru": "czwartek: четверг.",
