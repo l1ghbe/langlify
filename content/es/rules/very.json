@@ -1,0 +1,204 @@
+{
+  "skill": "es.sentence.very",
+  "name": "muy, mucho",
+  "title": {
+    "ru": "Очень и много",
+    "en": "Very and a lot"
+  },
+  "idea": {
+    "text": {
+      "ru": "Muy это «очень» перед «какой» и «как»: muy alto, muy bien. Mucho это «много», и русское «очень» перед глаголом тоже mucho: me gusta mucho.",
+      "en": "Muy is “very”: muy alto, muy bien. Mucho is “much, many, a lot”: trabaja mucho, mucha gente."
+    },
+    "example": {
+      "text": "Trabaja [mucho] y está [muy] cansada.",
+      "translation": {
+        "ru": "Она много работает и очень устала.",
+        "en": "She works a lot and is very tired."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Перед «какой»: muy. Оно никогда не меняется.",
+        "en": "Before a describing word: muy. It never changes."
+      },
+      "example": {
+        "text": "Las calles son [muy] estrechas.",
+        "translation": {
+          "ru": "Улицы очень узкие.",
+          "en": "The streets are very narrow."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Перед «как»: muy bien, muy tarde, muy lejos.",
+        "en": "Before “how”: muy bien, muy tarde, muy lejos."
+      },
+      "example": {
+        "text": "Hablas [muy] rápido.",
+        "translation": {
+          "ru": "Ты говоришь очень быстро.",
+          "en": "You speak very fast."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После глагола: mucho. Тоже не меняется.",
+        "en": "After a verb: mucho. It does not change either."
+      },
+      "example": {
+        "text": "Me gusta [mucho] tu casa.",
+        "translation": {
+          "ru": "Мне очень нравится твой дом.",
+          "en": "I like your house very much."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Перед предметом mucho меняется: mucho pan, mucha gente, muchos libros, muchas cosas.",
+        "en": "Before a noun mucho agrees: mucho pan, mucha gente, muchos libros, muchas cosas."
+      },
+      "example": {
+        "text": "Hay [mucha] gente en la playa.",
+        "translation": {
+          "ru": "На пляже много людей.",
+          "en": "There are a lot of people on the beach."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что стоит рядом",
+        "en": "What stands next to it"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "какой",
+            "en": "what like"
+          },
+          "base": "cansado",
+          "form": "[muy] cansado"
+        },
+        {
+          "who": {
+            "ru": "как",
+            "en": "how"
+          },
+          "base": "bien",
+          "form": "[muy] bien"
+        },
+        {
+          "who": {
+            "ru": "глагол",
+            "en": "a verb"
+          },
+          "base": "duerme",
+          "form": "duerme [mucho]"
+        },
+        {
+          "who": {
+            "ru": "предмет, «он»",
+            "en": "a noun, he"
+          },
+          "base": "frío",
+          "form": "[mucho] frío"
+        },
+        {
+          "who": {
+            "ru": "предмет, «она»",
+            "en": "a noun, she"
+          },
+          "base": "prisa",
+          "form": "[mucha] prisa"
+        },
+        {
+          "who": {
+            "ru": "много предметов",
+            "en": "many things"
+          },
+          "base": "amigos",
+          "form": "[muchos] amigos"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Как? Добавь -mente",
+        "en": "How? Add -mente"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "медленный",
+            "en": "slow"
+          },
+          "base": "lento, lenta",
+          "form": "lenta[mente]"
+        },
+        {
+          "who": {
+            "ru": "лёгкий",
+            "en": "easy"
+          },
+          "base": "fácil",
+          "form": "fácil[mente]"
+        },
+        {
+          "who": {
+            "ru": "обычный",
+            "en": "normal"
+          },
+          "base": "normal",
+          "form": "normal[mente]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "На вопрос отвечают mucho, а не muy: ¿Estás cansado? Sí, mucho.",
+        "en": "A short answer is mucho, not muy: ¿Estás cansado? Sí, mucho."
+      },
+      "example": {
+        "text": "– ¿Te duele? – Sí, [mucho].",
+        "translation": {
+          "ru": "– Болит? – Да, очень.",
+          "en": "– Does it hurt? – Yes, a lot."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Холодно и жарко по-испански предметы, «холод» и «жара»: hace mucho frío.",
+        "en": "Cold and heat are nouns in Spanish: hace mucho frío, not muy frío."
+      },
+      "example": {
+        "text": "Hoy hace [mucho] calor.",
+        "translation": {
+          "ru": "Сегодня очень жарко.",
+          "en": "It is very hot today."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/adverbs/muy-vs-mucho",
+    "https://elon.io/grammar/spanish-spain/determiners/mucho-poco-bastante",
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

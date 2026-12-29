@@ -1,0 +1,258 @@
+{
+  "skill": "es.sentence.porpara",
+  "name": "por, para",
+  "title": {
+    "ru": "По какой причине и для чего",
+    "en": "Because of and in order to"
+  },
+  "idea": {
+    "text": {
+      "ru": "Para смотрит вперёд: на цель, на человека, на срок. Por смотрит назад, на причину, или показывает путь и обмен.",
+      "en": "English “for” hides two words. Para looks ahead: a goal, a person, a deadline. Por looks back at a reason, or shows a way or an exchange."
+    },
+    "example": {
+      "text": "Lo hago [por] ti y [para] ti.",
+      "translation": {
+        "ru": "Я делаю это из-за тебя и для тебя.",
+        "en": "I do it because of you and for you."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Para: чтобы, для кого.",
+        "en": "Para: in order to, for whom."
+      },
+      "example": {
+        "text": "Llamo [para] preguntar el precio.",
+        "translation": {
+          "ru": "Я звоню, чтобы узнать цену.",
+          "en": "I am calling to ask the price."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Para: к какому сроку и куда.",
+        "en": "Para: by when, and where to."
+      },
+      "example": {
+        "text": "El trabajo es [para] el viernes.",
+        "translation": {
+          "ru": "Работу нужно сделать к пятнице.",
+          "en": "The work is for Friday."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Por: из-за чего, почему.",
+        "en": "Por: because of what."
+      },
+      "example": {
+        "text": "Cerramos [por] vacaciones.",
+        "translation": {
+          "ru": "Мы закрыты: отпуск.",
+          "en": "We are closed for the holidays."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Por: через, вдоль, по городу.",
+        "en": "Por: through, along, around."
+      },
+      "example": {
+        "text": "Paseamos [por] el centro.",
+        "translation": {
+          "ru": "Мы гуляем по центру.",
+          "en": "We walk around the centre."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Por: за сколько, по телефону, утром, раз в неделю.",
+        "en": "Por: the price, by phone, in the morning, times a week."
+      },
+      "example": {
+        "text": "Compré la bici [por] cien euros.",
+        "translation": {
+          "ru": "Я купил велосипед за сто евро.",
+          "en": "I bought the bike for a hundred euros."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Para: вперёд",
+        "en": "Para: ahead"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "цель",
+            "en": "goal"
+          },
+          "base": "¿para qué?",
+          "form": "[para] descansar"
+        },
+        {
+          "who": {
+            "ru": "кому",
+            "en": "who gets it"
+          },
+          "base": "¿para quién?",
+          "form": "[para] mi madre"
+        },
+        {
+          "who": {
+            "ru": "срок",
+            "en": "deadline"
+          },
+          "base": "¿para cuándo?",
+          "form": "[para] mañana"
+        },
+        {
+          "who": {
+            "ru": "направление",
+            "en": "direction"
+          },
+          "base": "¿hacia dónde?",
+          "form": "el tren [para] Vigo"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Por: причина, путь, обмен",
+        "en": "Por: reason, way, exchange"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "причина",
+            "en": "reason"
+          },
+          "base": "¿por qué?",
+          "form": "[por] la lluvia"
+        },
+        {
+          "who": {
+            "ru": "путь",
+            "en": "way"
+          },
+          "base": "¿por dónde?",
+          "form": "[por] el parque"
+        },
+        {
+          "who": {
+            "ru": "обмен",
+            "en": "exchange"
+          },
+          "base": "¿por cuánto?",
+          "form": "[por] diez euros"
+        },
+        {
+          "who": {
+            "ru": "средство",
+            "en": "means"
+          },
+          "base": "¿cómo?",
+          "form": "[por] teléfono"
+        },
+        {
+          "who": {
+            "ru": "часть дня",
+            "en": "part of the day"
+          },
+          "base": "¿cuándo?",
+          "form": "[por] la tarde"
+        },
+        {
+          "who": {
+            "ru": "частота",
+            "en": "how often"
+          },
+          "base": "¿cuántas veces?",
+          "form": "dos veces [por] semana"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Gracias всегда с por: gracias por venir, gracias por todo.",
+        "en": "Gracias always takes por: gracias por venir, gracias por todo."
+      },
+      "example": {
+        "text": "Gracias [por] tu ayuda.",
+        "translation": {
+          "ru": "Спасибо за помощь.",
+          "en": "Thank you for your help."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "¿Por qué? спрашивает о причине, ¿para qué? о цели, как «почему» и «зачем».",
+        "en": "¿Por qué? asks for the reason, ¿para qué? for the goal: “why” and “what for”."
+      },
+      "example": {
+        "text": "¿[Para qué] sirve esto?",
+        "translation": {
+          "ru": "Для чего это нужно?",
+          "en": "What is this for?"
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Por fin.",
+      "translation": {
+        "ru": "Наконец-то.",
+        "en": "At last."
+      }
+    },
+    {
+      "text": "Por supuesto.",
+      "translation": {
+        "ru": "Конечно.",
+        "en": "Of course."
+      }
+    },
+    {
+      "text": "Por si acaso.",
+      "translation": {
+        "ru": "На всякий случай.",
+        "en": "Just in case."
+      }
+    },
+    {
+      "text": "Para siempre.",
+      "translation": {
+        "ru": "Навсегда.",
+        "en": "For ever."
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/choosing/por-vs-para",
+    "https://elon.io/grammar/spanish-spain/prepositions/para-purpose",
+    "https://elon.io/grammar/spanish-spain/prepositions/por-cause",
+    "https://elon.io/grammar/spanish-spain/prepositions/por-exchange",
+    "https://elon.io/grammar/spanish-spain/prepositions/por-through",
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

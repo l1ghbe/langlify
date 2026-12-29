@@ -1,0 +1,200 @@
+{
+  "skill": "es.verb.haya",
+  "name": "haya llegado",
+  "title": {
+    "ru": "Надеюсь, ты доехал",
+    "en": "I hope you have arrived"
+  },
+  "idea": {
+    "text": {
+      "ru": "После «надеюсь, рад, не думаю» ты уже ставишь venga. А если дело уже сделано, бери haya и второе слово: haya venido.",
+      "en": "After “I hope, I am glad, I do not think” you already use venga. If it has already happened, take haya with the second word: haya venido."
+    },
+    "example": {
+      "text": "Espero que [hayas] [llegado] bien.",
+      "translation": {
+        "ru": "Надеюсь, ты хорошо доехал.",
+        "en": "I hope you have arrived safely."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Чувство о том, что уже случилось: me alegra que, siento que, qué pena que.",
+        "en": "A feeling about something that has happened: me alegra que, siento que, qué pena que."
+      },
+      "example": {
+        "text": "Siento que [hayáis] [esperado] tanto.",
+        "translation": {
+          "ru": "Жаль, что вам пришлось так долго ждать.",
+          "en": "I am sorry you have waited so long."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сомнение: no creo que, es posible que, quizás.",
+        "en": "Doubt: no creo que, es posible que, quizás."
+      },
+      "example": {
+        "text": "No creo que [haya] [leído] el correo.",
+        "translation": {
+          "ru": "Не думаю, что он прочитал письмо.",
+          "en": "I do not think he has read the email."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Когда закончишь»: cuando hayas terminado.",
+        "en": "“When you have finished”: cuando hayas terminado."
+      },
+      "example": {
+        "text": "Llámame cuando [hayas] [hablado] con ella.",
+        "translation": {
+          "ru": "Позвони мне, когда поговоришь с ней.",
+          "en": "Call me when you have spoken to her."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "He меняется на haya, второе слово прежнее",
+        "en": "He turns into haya, the second word stays"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "he comido",
+          "form": "[haya] comido"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "base": "has comido",
+          "form": "[hayas] comido"
+        },
+        {
+          "who": {
+            "ru": "он, она, вы",
+            "en": "he, she, polite you"
+          },
+          "base": "ha comido",
+          "form": "[haya] comido"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "hemos comido",
+          "form": "[hayamos] comido"
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, friends"
+          },
+          "base": "habéis comido",
+          "form": "[hayáis] comido"
+        },
+        {
+          "who": {
+            "ru": "они, вы",
+            "en": "they, polite you"
+          },
+          "base": "han comido",
+          "form": "[hayan] comido"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Ещё будет или уже было",
+        "en": "Still to come or already done"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "ещё будет",
+            "en": "still to come"
+          },
+          "base": "espero que",
+          "form": "[venga] mañana"
+        },
+        {
+          "who": {
+            "ru": "уже было",
+            "en": "already done"
+          },
+          "base": "espero que",
+          "form": "[haya venido] ya"
+        },
+        {
+          "who": {
+            "ru": "уверен",
+            "en": "you are sure"
+          },
+          "base": "creo que",
+          "form": "[ha venido]"
+        },
+        {
+          "who": {
+            "ru": "не уверен",
+            "en": "you are not sure"
+          },
+          "base": "no creo que",
+          "form": "[haya venido]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Creo que и sé que это уверенность, поэтому там обычное ha: creo que ha salido.",
+        "en": "Creo que and sé que are certain, so they keep ha: creo que ha salido."
+      },
+      "example": {
+        "text": "Sé que [ha] [salido] ya.",
+        "translation": {
+          "ru": "Я знаю, что он уже ушёл.",
+          "en": "I know he has already left."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Не путай с halla (находит) и allá (там): звучат почти одинаково.",
+        "en": "Do not mix it up with halla (finds) and allá (over there): they sound almost the same."
+      },
+      "example": {
+        "text": "Ojalá no [haya] [pasado] nada.",
+        "translation": {
+          "ru": "Хоть бы ничего не случилось.",
+          "en": "I hope nothing has happened."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/present/perfect",
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/present/irregular-haber",
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/present/triggers-emotions",
+    "https://elon.io/grammar/spanish-spain/verbs/subjunctive/present/triggers-doubt"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

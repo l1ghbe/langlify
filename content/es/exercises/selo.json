@@ -1,0 +1,487 @@
+{
+  "skill": "es.sentence.selo",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/pronouns/combined-order",
+    "https://elon.io/grammar/spanish-spain/pronouns/le-to-se",
+    "https://elon.io/grammar/spanish-spain/pronouns/combined-with-commands",
+    "https://elon.io/grammar/spanish-spain/pronouns/combined-with-infinitives"
+  ],
+  "exercises": [
+    {
+      "id": "es-slo-001",
+      "kind": "word",
+      "before": "¿Las gafas? ",
+      "after": " he dejado en casa.",
+      "options": [
+        "Las me",
+        "Me las",
+        "Me los"
+      ],
+      "accepted": [
+        "Me las"
+      ],
+      "translation": {
+        "ru": "Очки? Я их дома оставил.",
+        "en": "My glasses? I have left them at home."
+      },
+      "reason": {
+        "ru": "Сначала me, потом las.",
+        "en": "First me, then las."
+      },
+      "mistakes": {
+        "Las me": {
+          "ru": "Сначала me, а вещь за ним.",
+          "en": "Me comes first, the thing after it."
+        },
+        "Me los": {
+          "ru": "Las gafas женского рода.",
+          "en": "Las gafas is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-002",
+      "kind": "word",
+      "before": "Pablo no sabe la noticia. ¿",
+      "after": " cuentas tú?",
+      "options": [
+        "Le la",
+        "La se",
+        "Se la"
+      ],
+      "accepted": [
+        "Se la"
+      ],
+      "translation": {
+        "ru": "Пабло не знает новость. Расскажешь ему?",
+        "en": "Pablo does not know the news. Will you tell him?"
+      },
+      "reason": {
+        "ru": "Le перед la становится se: se la.",
+        "en": "Le turns into se before la: se la."
+      },
+      "mistakes": {
+        "Le la": {
+          "ru": "Le и la рядом не живут.",
+          "en": "Le and la cannot stand together."
+        },
+        "La se": {
+          "ru": "Сначала кому, потом что.",
+          "en": "First to whom, then what."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-003",
+      "kind": "word",
+      "before": "Si te gusta este disco, ",
+      "after": " regalo.",
+      "options": [
+        "te lo",
+        "lo te",
+        "te la"
+      ],
+      "accepted": [
+        "te lo"
+      ],
+      "translation": {
+        "ru": "Если тебе нравится эта пластинка, я её тебе дарю.",
+        "en": "If you like this record, I will give it to you."
+      },
+      "reason": {
+        "ru": "El disco, тебе: te lo.",
+        "en": "El disco, to you: te lo."
+      },
+      "mistakes": {
+        "lo te": {
+          "ru": "Сначала te, потом lo.",
+          "en": "First te, then lo."
+        },
+        "te la": {
+          "ru": "Disco мужского рода, хотя пластинка «она».",
+          "en": "Disco is masculine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-004",
+      "kind": "word",
+      "before": "Marta, los niños quieren ver las fotos. ",
+      "after": ", por favor.",
+      "options": [
+        "Enséñaleslas",
+        "Enséñaselas",
+        "Enséñalasles"
+      ],
+      "accepted": [
+        "Enséñaselas"
+      ],
+      "translation": {
+        "ru": "Марта, дети хотят посмотреть фотографии. Покажи их им, пожалуйста.",
+        "en": "Marta, the children want to see the photos. Show them, please."
+      },
+      "reason": {
+        "ru": "Les перед las становится se: enséñaselas.",
+        "en": "Les turns into se before las: enséñaselas."
+      },
+      "mistakes": {
+        "Enséñaleslas": {
+          "ru": "Les и las рядом не живут.",
+          "en": "Les and las cannot stand together."
+        },
+        "Enséñalasles": {
+          "ru": "Сначала кому, и вместо les говорят se.",
+          "en": "First to whom, and les turns into se."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-005",
+      "kind": "word",
+      "before": "Nuestros vecinos venden el coche y ",
+      "after": " dejan barato.",
+      "options": [
+        "nos lo",
+        "lo nos",
+        "se lo"
+      ],
+      "accepted": [
+        "nos lo"
+      ],
+      "translation": {
+        "ru": "Наши соседи продают машину и отдают её нам недорого.",
+        "en": "Our neighbours are selling their car and letting us have it cheap."
+      },
+      "reason": {
+        "ru": "Нам, машину: nos lo.",
+        "en": "To us, the car: nos lo."
+      },
+      "mistakes": {
+        "lo nos": {
+          "ru": "Сначала nos, потом lo.",
+          "en": "First nos, then lo."
+        },
+        "se lo": {
+          "ru": "Se это «ему» или «им», а отдают нам.",
+          "en": "Se is “to him” or “to them”. Here it is to us."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-006",
+      "kind": "word",
+      "before": "El jefe pide los papeles. ¿Puedes ",
+      "after": "?",
+      "options": [
+        "llevarleslos",
+        "se los llevar",
+        "llevárselos"
+      ],
+      "accepted": [
+        "llevárselos"
+      ],
+      "translation": {
+        "ru": "Начальник просит бумаги. Можешь ему их отнести?",
+        "en": "The boss is asking for the papers. Can you take them to him?"
+      },
+      "reason": {
+        "ru": "Llevar + se + los, и знак над a.",
+        "en": "Llevar + se + los, with an accent on the a."
+      },
+      "mistakes": {
+        "llevarleslos": {
+          "ru": "Le и les перед los становятся se.",
+          "en": "Le and les turn into se before los."
+        },
+        "se los llevar": {
+          "ru": "С глаголом из словаря они приклеены к концу.",
+          "en": "With the dictionary form they stick to the end."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-007",
+      "kind": "word",
+      "before": "Es un secreto: no ",
+      "after": " digas a nadie.",
+      "options": [
+        "se lo",
+        "le lo",
+        "lo se"
+      ],
+      "accepted": [
+        "se lo"
+      ],
+      "translation": {
+        "ru": "Это секрет: никому его не говори.",
+        "en": "It is a secret: do not tell anybody."
+      },
+      "reason": {
+        "ru": "Никому, это: se lo.",
+        "en": "To nobody, it: se lo."
+      },
+      "mistakes": {
+        "le lo": {
+          "ru": "Le перед lo становится se.",
+          "en": "Le turns into se before lo."
+        },
+        "lo se": {
+          "ru": "Сначала кому, потом что.",
+          "en": "First to whom, then what."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-008",
+      "kind": "word",
+      "before": "¿Os gusta la paella? Mañana ",
+      "after": " preparo.",
+      "options": [
+        "la os",
+        "os lo",
+        "os la"
+      ],
+      "accepted": [
+        "os la"
+      ],
+      "translation": {
+        "ru": "Вам нравится паэлья? Завтра я вам её приготовлю.",
+        "en": "Do you like paella? I will make it for you tomorrow."
+      },
+      "reason": {
+        "ru": "Вам, её: os la.",
+        "en": "For you, it: os la."
+      },
+      "mistakes": {
+        "la os": {
+          "ru": "Сначала os, потом la.",
+          "en": "First os, then la."
+        },
+        "os lo": {
+          "ru": "Paella женского рода.",
+          "en": "Paella is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-009",
+      "kind": "word",
+      "before": "Necesito tu paraguas. ",
+      "after": ", por favor.",
+      "options": [
+        "Déjalome",
+        "Déjamelo",
+        "Me lo deja"
+      ],
+      "accepted": [
+        "Déjamelo"
+      ],
+      "translation": {
+        "ru": "Мне нужен твой зонт. Одолжи его мне, пожалуйста.",
+        "en": "I need your umbrella. Lend it to me, please."
+      },
+      "reason": {
+        "ru": "Просьба: всё приклеено к концу, сначала me.",
+        "en": "A request: both stick to the end, me first."
+      },
+      "mistakes": {
+        "Déjalome": {
+          "ru": "Сначала me, потом lo: déjamelo.",
+          "en": "First me, then lo: déjamelo."
+        },
+        "Me lo deja": {
+          "ru": "Это «он мне его одалживает», а не просьба.",
+          "en": "This is “he lends it to me”, not a request."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-010",
+      "kind": "word",
+      "before": "– ¿Quién te ha dicho eso? – ",
+      "after": " dicho Irene.",
+      "options": [
+        "Me lo ha",
+        "Lo me ha",
+        "Me ha lo"
+      ],
+      "accepted": [
+        "Me lo ha"
+      ],
+      "translation": {
+        "ru": "– Кто тебе это сказал? – Мне это сказала Ирене.",
+        "en": "– Who told you that? – Irene did."
+      },
+      "reason": {
+        "ru": "Оба слова стоят перед ha: me lo ha dicho.",
+        "en": "Both words go before ha: me lo ha dicho."
+      },
+      "mistakes": {
+        "Lo me ha": {
+          "ru": "Сначала me, потом lo.",
+          "en": "First me, then lo."
+        },
+        "Me ha lo": {
+          "ru": "Между ha и dicho ничего не ставят.",
+          "en": "Nothing goes between ha and dicho."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-011",
+      "kind": "order",
+      "accepted": [
+        "El camarero nos lo ha explicado todo.",
+        "Nos lo ha explicado todo el camarero."
+      ],
+      "extra": [
+        "se"
+      ],
+      "translation": {
+        "ru": "Официант нам всё объяснил.",
+        "en": "The waiter has explained everything to us."
+      },
+      "reason": {
+        "ru": "Нам, это: nos lo.",
+        "en": "To us, it: nos lo."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-012",
+      "kind": "order",
+      "accepted": [
+        "Se las voy a comprar a mi hija.",
+        "A mi hija se las voy a comprar."
+      ],
+      "extra": [
+        "les",
+        "le"
+      ],
+      "translation": {
+        "ru": "Я куплю их моей дочке. (botas)",
+        "en": "I am going to buy them for my daughter. (botas)"
+      },
+      "reason": {
+        "ru": "Las botas, ей: se las.",
+        "en": "Las botas, for her: se las."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-013",
+      "kind": "correct",
+      "accepted": [
+        "Tengo la dirección y se la mando ahora."
+      ],
+      "wrong": "Tengo la dirección y le la mando ahora.",
+      "translation": {
+        "ru": "У меня есть адрес, сейчас я его вам пришлю.",
+        "en": "I have the address and will send it to you now."
+      },
+      "reason": {
+        "ru": "Le перед la становится se.",
+        "en": "Le turns into se before la."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-slo-014",
+      "kind": "translate",
+      "accepted": [
+        "¿Me lo puedes explicar?",
+        "¿Puedes explicármelo?"
+      ],
+      "hint": "poder, explicar, me, lo",
+      "translation": {
+        "ru": "Можешь мне это объяснить?",
+        "en": "Can you explain it to me?"
+      },
+      "reason": {
+        "ru": "Впереди обоих глаголов или в конце: me lo puedes explicar, puedes explicármelo.",
+        "en": "Before both verbs or at the end: me lo puedes explicar, puedes explicármelo."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
