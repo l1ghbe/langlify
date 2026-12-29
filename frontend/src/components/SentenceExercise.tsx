@@ -1,6 +1,7 @@
 import { useMutation } from "@tanstack/react-query";
-import { type FormEvent, useMemo, useState } from "react";
+import { type FormEvent, useMemo, useRef, useState } from "react";
 import { api, type Exercise } from "../api/client";
+import { useWidestWord } from "../fit";
 import { useI18n } from "../i18n";
 import { useSpeech } from "../speech";
 import { useTargetLanguage } from "../targetLanguage";
@@ -29,6 +30,12 @@ function Order({ exercise, isPending, onAnswer }: TaskProps) {
   // Places in the list, not words: a sentence may have the same word twice.
   const [chosen, setChosen] = useState<number[]>([]);
   const word = (index: number) => exercise.tiles[index] ?? "";
+  const tiles = useRef<HTMLDivElement>(null);
+  const takeBack = (index: number) => {
+    setChosen(chosen.filter((item) => item !== index));
+    // The pressed word disappears, so the keyboard goes on from its old place.
+    tiles.current?.querySelectorAll("button")[index]?.focus({ preventScroll: true });
+  };
   return (
     <>
       <ol className="built" lang={language} aria-label={t("yourSentence")}>
@@ -38,21 +45,22 @@ function Order({ exercise, isPending, onAnswer }: TaskProps) {
               type="button"
               className="tile"
               aria-label={t("takeBack", { word: word(index) })}
-              onClick={() => setChosen(chosen.filter((item) => item !== index))}
+              onClick={() => takeBack(index)}
             >
               {word(index)}
             </button>
           </li>
         ))}
       </ol>
-      <div className="tiles" lang={language}>
+      <div ref={tiles} className="tiles" lang={language}>
         {exercise.tiles.map((tile, index) => (
           <button
             key={index}
             type="button"
             className="tile"
-            disabled={chosen.includes(index)}
-            onClick={() => setChosen([...chosen, index])}
+            // Not "disabled": that would take the focus away from the keyboard.
+            aria-disabled={chosen.includes(index)}
+            onClick={() => chosen.includes(index) || setChosen([...chosen, index])}
           >
             {tile}
           </button>
@@ -160,6 +168,15 @@ function Translate({ exercise, isPending, onAnswer }: TaskProps) {
   );
 }
 
+/** What to say, in large letters. */
+function SentenceTitle({ text }: { text: string }) {
+  return (
+    <h1 className="translation sentence-task" style={useWidestWord(text)}>
+      {text}
+    </h1>
+  );
+}
+
 /** The sentence is only heard. Its text comes with the answer. */
 function Hear({ exercise }: { exercise: Exercise }) {
   const { t } = useI18n();
@@ -169,7 +186,7 @@ function Hear({ exercise }: { exercise: Exercise }) {
   );
   const { hasVoice, isPlaying, play, stop } = useSpeech(useTargetLanguage() ?? "", lines);
   // Without the recording the translation is enough to put the sentence together.
-  if (!hasVoice) return <h1 className="translation sentence-task">{exercise.translation}</h1>;
+  if (!hasVoice) return <SentenceTitle text={exercise.translation} />;
   return (
     <>
       <h1 className="reply-said">{t("listenTitle")}</h1>
@@ -209,20 +226,21 @@ export function SentenceExercise({ exercise, isLast, onNext, onOpenRule }: Props
   const attempt = useMutation({ mutationFn: (text: string) => api.answer(exercise.id, text) });
   const result = attempt.data;
   const isCorrect = result?.verdict === "correct";
+  const solution = useWidestWord(result?.solution ?? "");
   const { Task, text } = TASKS[exercise.kind as keyof typeof TASKS];
   return (
     <section className="exercise sentence">
       <div className="phrase-side">
         {exercise.kind === "listen" && !result ? (
           <Hear exercise={exercise} />
+        ) : result ? (
+          <h1 className="translation">{exercise.translation}</h1>
         ) : (
-          <h1 className={result ? "translation" : "translation sentence-task"}>
-            {exercise.translation}
-          </h1>
+          <SentenceTitle text={exercise.translation} />
         )}
         {result && (
           <>
-            <p {...help} className="sentence-right" lang={language}>
+            <p {...help} className="sentence-right" lang={language} style={solution}>
               {result.solution}
             </p>
             {/* The user may have written it in another order, and that is right as well. */}

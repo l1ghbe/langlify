@@ -126,6 +126,25 @@ test("explains a mistake, repeats it, and finishes after the right answer", asyn
   ).toBeTruthy();
 });
 
+test("the phrase has a place for the longest ending, so its size stays after the answer", async () => {
+  const size = () => Number(document.querySelector<HTMLElement>(".phrase")!.style.getPropertyValue("--width"));
+  vi.spyOn(api, "skill").mockResolvedValue(skill({ ...exercise("1", "new"), before: "Mam kawiarni", options: ["ę", "ą"] }));
+  mockAnswers();
+  renderPractice();
+  await screen.findByRole("button", { name: "ę" });
+  const short = size();
+  cleanup();
+
+  vi.spyOn(api, "skill").mockResolvedValue(skill({ ...exercise("1", "new"), before: "Mam kawiarni", options: ["ę", "ami"] }));
+  renderPractice();
+  const button = await screen.findByRole("button", { name: "ę" });
+  const long = size();
+  expect(long).toBeGreaterThan(short);
+  await userEvent.click(button);
+  expect(await screen.findByText("Верно")).toBeTruthy();
+  expect(size()).toBe(long);
+});
+
 test("a mistake waits for the other phrases, and repeats until it is right", async () => {
   vi.spyOn(api, "skill").mockResolvedValue(skill(exercise("1", "new"), exercise("2", "new")));
   const answer = mockAnswers();
@@ -340,7 +359,9 @@ test("a sentence is put together, corrected and translated", async () => {
   await screen.findByText(/Собери фразу/);
   await press("kawa");
   await press("piję");
-  expect((screen.getByRole("button", { name: "kawa" }) as HTMLButtonElement).disabled).toBe(true);
+  // It cannot be taken twice, and the keyboard goes on from it.
+  expect(screen.getByRole("button", { name: "kawa" }).getAttribute("aria-disabled")).toBe("true");
+  expect(document.activeElement).toBe(screen.getByRole("button", { name: "piję" }));
   await press("Убрать: kawa");
   await press("kawę");
   await press("Проверить");

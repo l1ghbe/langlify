@@ -169,7 +169,7 @@ function RunningPart({ exam, test: testId, part, onChange }: RunningProps) {
           type="button"
           className="primary"
           onClick={finish}
-          disabled={save.isPending && isOver}
+          disabled={save.isPending && (isOver || save.variables)}
         >
           {t(answered < part.questions ? "testFinishEarly" : "testFinish")}
         </button>

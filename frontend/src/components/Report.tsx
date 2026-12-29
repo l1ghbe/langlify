@@ -1,10 +1,10 @@
 import { useMutation } from "@tanstack/react-query";
-import { type FormEvent, useRef, useState } from "react";
+import { type FormEvent, useEffect, useRef, useState } from "react";
 import { api } from "../api/client";
 import { useI18n } from "../i18n";
 
 /** "Something is wrong here": about the exercise itself and not about the user's answer. */
-export function Report({ exerciseId }: { exerciseId: string }) {
+export function Report({ exerciseId, isHidden = false }: { exerciseId: string; isHidden?: boolean }) {
   const { t } = useI18n();
   const dialog = useRef<HTMLDialogElement>(null);
   const [comment, setComment] = useState("");
@@ -12,14 +12,19 @@ export function Report({ exerciseId }: { exerciseId: string }) {
     mutationFn: () => api.report(exerciseId, comment.trim()),
     onSuccess: () => dialog.current?.close(),
   });
+  // The button that opened the dialog is gone, so the keyboard goes on from the thanks.
+  const thanks = useRef<HTMLParagraphElement>(null);
+  useEffect(() => {
+    if (report.isSuccess) thanks.current?.focus({ preventScroll: true });
+  }, [report.isSuccess]);
   const send = (event: FormEvent) => {
     event.preventDefault();
     if (comment.trim() && !report.isPending) report.mutate();
   };
   return (
-    <div className="report">
+    <div className={isHidden ? "report hidden" : "report"}>
       {report.isSuccess ? (
-        <p role="status">{t("reportThanks")}</p>
+        <p ref={thanks} role="status" tabIndex={-1}>{t("reportThanks")}</p>
       ) : (
         <button type="button" className="quiet" onClick={() => dialog.current?.showModal()}>
           {t("report")}

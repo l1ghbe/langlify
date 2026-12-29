@@ -1,5 +1,6 @@
 import { useMutation } from "@tanstack/react-query";
 import { api, type Exercise } from "../api/client";
+import { useWidestWord } from "../fit";
 import { useI18n } from "../i18n";
 import { useOptionKeys } from "../optionKeys";
 import { useTargetLanguage } from "../targetLanguage";
@@ -20,6 +21,7 @@ export function ReplyExercise({ exercise, isLast, onNext, onOpenRule }: Props) {
   const { t } = useI18n();
   const language = useTargetLanguage();
   const help = useWordHelp();
+  const size = useWidestWord(exercise.say ?? "");
   const attempt = useMutation({ mutationFn: (reply: string) => api.answer(exercise.id, reply) });
   const result = attempt.data;
   useOptionKeys(exercise.options.length, !result && !attempt.isPending, (index) => {
@@ -29,7 +31,7 @@ export function ReplyExercise({ exercise, isLast, onNext, onOpenRule }: Props) {
   return (
     <section className="exercise reply">
       <div className="phrase-side">
-        <h1 {...help} className="reply-said" lang={language}>
+        <h1 {...help} className="reply-said" lang={language} style={size}>
           {exercise.say}
         </h1>
         <Translation exercise={exercise} isAnswered={Boolean(result)} />

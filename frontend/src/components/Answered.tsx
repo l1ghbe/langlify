@@ -82,7 +82,8 @@ export function NextActions({ exercise, result, isLast, onNext, onOpenRule }: Ne
         {isLast && isCorrect ? t("finish") : t("next")}
       </button>
     </div>
-    {result && <Report exerciseId={exercise.id} />}
+    {/* Its place is kept, so the options do not move when the answer comes. */}
+    <Report exerciseId={exercise.id} isHidden={!result} />
     </>
   );
 }

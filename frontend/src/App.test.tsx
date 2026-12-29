@@ -456,7 +456,7 @@ test("a day of the week tells what comes back and why", async () => {
   await userEvent.click(screen.getByRole("button", { name: "Завтра: Повторить 25 фраз" }));
   const tomorrow = screen.getByRole("dialog", { name: "Завтра" });
   expect(tomorrow.textContent).toContain("29 декабря");
-  expect(tomorrow.textContent).toContain("Они были верными");
+  expect(tomorrow.textContent).toContain("Здесь всё было верно");
   expect(within(tomorrow).getAllByRole("listitem").map((item) => item.textContent)).toEqual([
     "biernik",
     "dom",
