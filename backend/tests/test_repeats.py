@@ -25,7 +25,7 @@ def _texts(item: Any) -> Iterator[str]:
         yield _plain(item)
 
 
-@pytest.mark.parametrize("language", ["pl"])
+@pytest.mark.parametrize("language", ["pl", "es"])
 def test_an_exercise_is_not_an_example_of_its_own_page(language: str) -> None:
     """Whoever has just read "Pomagam bratu" does not have to think about it again."""
     content = read_content(CONTENT, language)

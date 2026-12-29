@@ -11,8 +11,8 @@
     {
       "id": "es-prp-001",
       "kind": "word",
-      "before": "Vivo ",
-      "after": " Barcelona.",
+      "before": "Mi hermana estudia ",
+      "after": " Londres.",
       "options": [
         "a",
         "de",
@@ -22,21 +22,21 @@
         "en"
       ],
       "translation": {
-        "ru": "Я живу в Барселоне.",
-        "en": "I live in Barcelona."
+        "ru": "Моя сестра учится в Лондоне.",
+        "en": "My sister studies in London."
       },
       "reason": {
-        "ru": "Где? En.",
+        "ru": "Где? En. Для «где» русское «в» это en.",
         "en": "Where? En."
       },
       "mistakes": {
         "a": {
-          "ru": "A это «куда», а здесь «где».",
-          "en": "A is “to”, but here it is “where”."
+          "ru": "A это «куда»: voy a Londres.",
+          "en": "A is “to”: voy a Londres."
         },
         "de": {
-          "ru": "De это «откуда».",
-          "en": "De is “from”."
+          "ru": "De это «откуда»: soy de Londres.",
+          "en": "De is “from”: soy de Londres."
         }
       },
       "checks": [
@@ -468,19 +468,18 @@
       "id": "es-prp-014",
       "kind": "translate",
       "accepted": [
-        "Agua sin gas.",
-        "Agua sin gas, por favor.",
-        "Un agua sin gas, por favor.",
-        "Un agua sin gas."
+        "Un café sin azúcar, por favor.",
+        "Por favor, un café sin azúcar.",
+        "Café sin azúcar, por favor."
       ],
-      "hint": "agua, gas (sin)",
+      "hint": "café, azúcar (sin), por favor",
       "translation": {
-        "ru": "Вода без газа.",
-        "en": "Still water."
+        "ru": "Кофе без сахара, пожалуйста.",
+        "en": "A coffee without sugar, please."
       },
       "reason": {
-        "ru": "Sin это «без», артикль не нужен.",
-        "en": "Sin is “without”, and no article follows."
+        "ru": "Sin это «без», артикль не нужен: sin azúcar.",
+        "en": "Sin is “without”, and no article follows: sin azúcar."
       },
       "checks": [
         "dictionary",

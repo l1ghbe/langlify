@@ -8,22 +8,22 @@
       "id": "es-who-001",
       "kind": "word",
       "before": "",
-      "after": " soy Elena, ¿y tú?",
+      "after": " soy de México, ¿y usted?",
       "options": [
         "Tú",
-        "Él",
-        "Yo"
+        "Yo",
+        "Él"
       ],
       "accepted": [
         "Yo"
       ],
       "translation": {
-        "ru": "Я Елена, а ты?",
-        "en": "I am Elena, and you?"
+        "ru": "Я из Мексики, а вы?",
+        "en": "I am from Mexico, and you?"
       },
       "reason": {
-        "ru": "О себе: yo soy.",
-        "en": "About yourself: yo soy."
+        "ru": "Soy это «я»: yo soy.",
+        "en": "Soy is “I am”: yo soy."
       },
       "mistakes": {
         "Tú": {
@@ -388,22 +388,22 @@
       "id": "es-who-011",
       "kind": "order",
       "accepted": [
-        "Él es de Madrid.",
-        "Él de Madrid es.",
-        "De Madrid es él.",
-        "Es de Madrid él."
+        "Usted es muy amable, señora.",
+        "Es usted muy amable, señora.",
+        "Señora, usted es muy amable.",
+        "Señora, es usted muy amable."
       ],
       "extra": [
-        "ella",
-        "soy"
+        "tú",
+        "eres"
       ],
       "translation": {
-        "ru": "Он из Мадрида.",
-        "en": "He is from Madrid."
+        "ru": "Вы очень любезны, сеньора.",
+        "en": "You are very kind, madam."
       },
       "reason": {
-        "ru": "Он: él es.",
-        "en": "He is: él es."
+        "ru": "Вежливое «вы» берёт форму «он, она»: usted es.",
+        "en": "The polite “you” takes the he/she form: usted es."
       },
       "checks": [
         "dictionary",
@@ -465,20 +465,19 @@
       "id": "es-who-014",
       "kind": "translate",
       "accepted": [
-        "Ella es de Madrid.",
-        "Es de Madrid.",
-        "De Madrid es ella.",
-        "Es de Madrid ella.",
-        "Ella viene de Madrid."
+        "Ellas son de Barcelona.",
+        "Son de Barcelona.",
+        "Son ellas de Barcelona.",
+        "De Barcelona son ellas."
       ],
-      "hint": "ella, ser, de, Madrid",
+      "hint": "ellas, ser, de, Barcelona",
       "translation": {
-        "ru": "Она из Мадрида.",
-        "en": "She is from Madrid."
+        "ru": "Они из Барселоны. (Ана и Эва)",
+        "en": "They are from Barcelona. (Ana and Eva)"
       },
       "reason": {
-        "ru": "Она: ella es.",
-        "en": "She is: ella es."
+        "ru": "Две женщины: ellas son.",
+        "en": "Two women: ellas son."
       },
       "checks": [
         "dictionary",

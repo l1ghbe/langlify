@@ -123,32 +123,32 @@
     {
       "id": "es-plr-004",
       "kind": "word",
-      "before": "",
-      "after": " tiendas están abiertas.",
+      "before": "En invierno ",
+      "after": " noches son muy largas.",
       "options": [
-        "La",
-        "Los",
-        "Las"
+        "los",
+        "la",
+        "las"
       ],
       "accepted": [
-        "Las"
+        "las"
       ],
       "translation": {
-        "ru": "Магазины открыты.",
-        "en": "The shops are open."
+        "ru": "Зимой ночи очень длинные.",
+        "en": "In winter the nights are very long."
       },
       "reason": {
-        "ru": "La tienda, las tiendas.",
-        "en": "La tienda, las tiendas."
+        "ru": "La noche, las noches: женский род, и их много.",
+        "en": "La noche, las noches: feminine, and more than one."
       },
       "mistakes": {
-        "La": {
-          "ru": "La говорят об одной: la tienda.",
-          "en": "La is for one: la tienda."
+        "los": {
+          "ru": "Noche женского рода: las noches.",
+          "en": "Noche is feminine: las noches."
         },
-        "Los": {
-          "ru": "Los мужского рода, а tienda женского.",
-          "en": "Los is masculine, but tienda is feminine."
+        "la": {
+          "ru": "La это одна ночь.",
+          "en": "La is for one night."
         }
       },
       "checks": [
@@ -313,32 +313,32 @@
     {
       "id": "es-plr-009",
       "kind": "word",
-      "before": "No trabajo ",
-      "after": " lunes.",
+      "before": "",
+      "after": " domingos comemos paella.",
       "options": [
-        "los",
-        "las",
-        "unas"
+        "Las",
+        "Los",
+        "El"
       ],
       "accepted": [
-        "los"
+        "Los"
       ],
       "translation": {
-        "ru": "Я не работаю по понедельникам.",
-        "en": "I do not work on Mondays."
+        "ru": "По воскресеньям мы едим паэлью.",
+        "en": "We eat paella on Sundays."
       },
       "reason": {
-        "ru": "El lunes это «в понедельник», los lunes «по понедельникам».",
-        "en": "El lunes is “on Monday”, los lunes is “on Mondays”."
+        "ru": "Каждое воскресенье: los domingos.",
+        "en": "Every Sunday: los domingos."
       },
       "mistakes": {
-        "las": {
-          "ru": "Дни недели мужского рода.",
-          "en": "The days of the week are masculine."
+        "Las": {
+          "ru": "Дни недели мужского рода: los.",
+          "en": "Weekdays are masculine: los."
         },
-        "unas": {
-          "ru": "Дни недели мужского рода: los lunes.",
-          "en": "The days of the week are masculine: los lunes."
+        "El": {
+          "ru": "El domingo это одно воскресенье.",
+          "en": "El domingo is one Sunday."
         }
       },
       "checks": [
@@ -390,22 +390,20 @@
       "id": "es-plr-011",
       "kind": "order",
       "accepted": [
-        "Las tiendas están cerradas hoy.",
-        "Hoy las tiendas están cerradas.",
-        "Hoy están cerradas las tiendas.",
-        "Las tiendas hoy están cerradas.",
-        "Hoy están las tiendas cerradas."
+        "Los niños están en el parque.",
+        "En el parque están los niños."
       ],
       "extra": [
-        "la"
+        "niño",
+        "está"
       ],
       "translation": {
-        "ru": "Магазины сегодня закрыты.",
-        "en": "The shops are closed today."
+        "ru": "Дети в парке.",
+        "en": "The children are in the park."
       },
       "reason": {
-        "ru": "Las tiendas, много: и cerradas тоже на -s.",
-        "en": "Las tiendas is plural, and cerradas has an -s too."
+        "ru": "Их много: los niños están.",
+        "en": "There are several: los niños están."
       },
       "checks": [
         "dictionary",

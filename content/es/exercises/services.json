@@ -429,30 +429,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Escriba aquí la dirección.",
-        "Tiene una cita a las cinco.",
-        "El cajero no funciona."
+        "Con un bolígrafo azul.",
+        "Para abrir una cuenta.",
+        "Hay mucha cola."
       ],
       "accepted": [
-        "Escriba aquí la dirección."
+        "Para abrir una cuenta."
       ],
-      "say": "Quiero enviar este paquete a Polonia.",
+      "say": "¿Para qué es este formulario?",
       "translation": {
-        "ru": "Хочу отправить эту посылку в Польшу.",
-        "en": "I want to send this parcel to Poland."
+        "ru": "Для чего эта анкета?",
+        "en": "What is this form for?"
       },
       "reason": {
-        "ru": "«Напишите здесь адрес.» Для посылки нужен адрес.",
-        "en": "“Write the address here.” A parcel needs an address."
+        "ru": "«Чтобы открыть счёт». На para qué отвечают с para.",
+        "en": "“To open an account.” Para qué gets an answer with para."
       },
       "mistakes": {
-        "Tiene una cita a las cinco.": {
-          "ru": "Это «У вас запись на пять.» Для посылки нужен адрес.",
-          "en": "This says “You have an appointment at five.” A parcel needs an address."
+        "Con un bolígrafo azul.": {
+          "ru": "Это «Синей ручкой». Так отвечают, чем писать.",
+          "en": "This says “With a blue pen.” That tells you what to write with."
         },
-        "El cajero no funciona.": {
-          "ru": "Это «Банкомат не работает.» Для посылки нужен адрес.",
-          "en": "This says “The cash machine is not working.” A parcel needs an address."
+        "Hay mucha cola.": {
+          "ru": "Это «Большая очередь».",
+          "en": "This says “There is a long queue.”"
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "es-srv-013",
       "kind": "listen",
       "accepted": [
-        "Tengo que enviar un paquete."
+        "Hoy no puedo sacar dinero."
       ],
       "extra": [
-        "sacar",
-        "por"
+        "sacan",
+        "puede"
       ],
       "translation": {
-        "ru": "Мне надо отправить посылку.",
-        "en": "I have to send a parcel."
+        "ru": "Сегодня я не могу снять деньги.",
+        "en": "I cannot take money out today."
       },
       "reason": {
-        "ru": "el paquete: посылка.",
-        "en": "el paquete: parcel."
+        "ru": "sacar dinero: снять деньги.",
+        "en": "sacar dinero: to take money out."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "es-srv-014",
       "kind": "listen",
       "accepted": [
-        "Tengo cita a las diez."
+        "Nadie contesta a mis llamadas."
       ],
       "extra": [
-        "perdidas",
-        "favor"
+        "llamada",
+        "llamar"
       ],
       "translation": {
-        "ru": "У меня запись на десять.",
-        "en": "I have an appointment at ten."
+        "ru": "Никто не отвечает на мои звонки.",
+        "en": "Nobody answers my calls."
       },
       "reason": {
-        "ru": "la cita: запись на приём, свидание.",
-        "en": "la cita: appointment, date."
+        "ru": "la llamada: звонок.",
+        "en": "la llamada: call."
       },
       "checks": [
         "dictionary",
