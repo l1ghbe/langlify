@@ -33,8 +33,8 @@
           "en": "Dwa is for things and animals: dwa koty."
         },
         "dwie": {
-          "ru": "Dwie говорят о женщинах: dwie siostry.",
-          "en": "Dwie is for women: dwie siostry."
+          "ru": "Dwie идёт с женским родом: dwie siostry, dwie książki.",
+          "en": "Dwie goes with feminine words: dwie siostry, dwie książki."
         }
       },
       "checks": [
@@ -71,8 +71,8 @@
           "en": "Dwóch is for men."
         },
         "Dwa": {
-          "ru": "Dwa говорят о вещах: dwa domy.",
-          "en": "Dwa is for things: dwa domy."
+          "ru": "Dwa идёт с мужским и средним родом, если это не мужчины: dwa domy, dwa okna.",
+          "en": "Dwa goes with masculine and neuter words, but not with men: dwa domy, dwa okna."
         }
       },
       "checks": [
@@ -416,7 +416,8 @@
       "kind": "order",
       "accepted": [
         "Trzech panów czeka na lekarza.",
-        "Na lekarza czeka trzech panów."
+        "Na lekarza czeka trzech panów.",
+        "Czeka na lekarza trzech panów."
       ],
       "extra": [
         "czekają"
@@ -440,7 +441,9 @@
       "id": "pl-ppl-013",
       "kind": "correct",
       "accepted": [
-        "W pokoju jest dwóch studentów."
+        "W pokoju jest dwóch studentów.",
+        "W pokoju jest dwoje studentów.",
+        "W pokoju są dwaj studenci."
       ],
       "wrong": "W pokoju jest dwa studentów.",
       "translation": {
@@ -448,8 +451,8 @@
         "en": "There are two students in the room."
       },
       "reason": {
-        "ru": "О группе с мужчиной: dwóch.",
-        "en": "For a group with a man: dwóch."
+        "ru": "О двух мужчинах: dwóch.",
+        "en": "For two men: dwóch."
       },
       "checks": [
         "dictionary",
