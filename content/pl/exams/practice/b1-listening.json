@@ -288,6 +288,192 @@
           }
         }
       ]
+    },
+    {
+      "id": "hotel-notes",
+      "title": {
+        "ru": "Заметка: впиши слово или число",
+        "en": "Notes: fill in a word or a number"
+      },
+      "lines": [
+        {
+          "speaker": null,
+          "text": "Dzień dobry, dzwonię z hotelu „Pod Zamkiem”. Potwierdzam rezerwację na nazwisko Kowalska, na trzy noce, od dwunastego lipca."
+        },
+        {
+          "speaker": null,
+          "text": "Pokój jest na drugim piętrze, z widokiem na rzekę. Śniadania podajemy od siódmej do dziesiątej."
+        },
+        {
+          "speaker": null,
+          "text": "Parking jest płatny, trzydzieści złotych za dobę. Prosimy przyjechać przed dwudziestą drugą, bo później recepcja jest zamknięta."
+        }
+      ],
+      "questions": [
+        {
+          "id": "a",
+          "text": "Liczba nocy: ___",
+          "options": [],
+          "answer": "3",
+          "also": [
+            "trzy"
+          ],
+          "why": {
+            "ru": "Rezerwacja на три ночи: na trzy noce.",
+            "en": "The booking is for three nights: na trzy noce."
+          }
+        },
+        {
+          "id": "b",
+          "text": "Miesiąc: ___",
+          "options": [],
+          "answer": "lipiec",
+          "also": [
+            "lipca"
+          ],
+          "why": {
+            "ru": "В записи od dwunastego lipca. В заметку вписывают само слово: lipiec.",
+            "en": "You hear od dwunastego lipca. In the notes you write the plain word: lipiec."
+          }
+        },
+        {
+          "id": "c",
+          "text": "Piętro: ___",
+          "options": [],
+          "answer": "2",
+          "also": [
+            "drugie",
+            "drugim",
+            "dwa"
+          ],
+          "why": {
+            "ru": "Na drugim piętrze: число два.",
+            "en": "Na drugim piętrze: number two."
+          }
+        },
+        {
+          "id": "d",
+          "text": "Pokój z widokiem na ___",
+          "options": [],
+          "answer": "rzekę",
+          "why": {
+            "ru": "Widok na «что»: rzeka → rzekę.",
+            "en": "Widok na takes the accusative: rzeka → rzekę."
+          }
+        },
+        {
+          "id": "e",
+          "text": "Śniadanie do godziny ___",
+          "options": [],
+          "answer": "10",
+          "also": [
+            "10:00",
+            "10.00",
+            "dziesiątej"
+          ],
+          "why": {
+            "ru": "Od siódmej do dziesiątej: с семи до десяти. Нужно второе число.",
+            "en": "Od siódmej do dziesiątej: from seven to ten. You need the second number."
+          }
+        },
+        {
+          "id": "f",
+          "text": "Cena parkingu za dobę: ___ zł",
+          "options": [],
+          "answer": "30",
+          "also": [
+            "trzydzieści"
+          ],
+          "why": {
+            "ru": "Trzydzieści это тридцать, trzynaście тринадцать.",
+            "en": "Trzydzieści is thirty, trzynaście is thirteen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-meat",
+      "title": {
+        "ru": "TAK или NIE: год без мяса",
+        "en": "TAK or NIE: a year without meat"
+      },
+      "lines": [
+        {
+          "speaker": null,
+          "text": "Mam na imię Beata i od roku nie jem mięsa. Zaczęło się od zakładu z bratem: miałam wytrzymać miesiąc. Wytrzymałam i zauważyłam, że lepiej śpię."
+        },
+        {
+          "speaker": null,
+          "text": "Mąż nadal je kotlety, ale w domu gotujemy razem warzywa. Najtrudniej jest u teściowej, bo ona uważa, że kurczak to nie mięso."
+        }
+      ],
+      "questions": [
+        {
+          "id": "a",
+          "text": "Beata nie je mięsa od miesiąca.",
+          "options": [
+            "TAK",
+            "NIE"
+          ],
+          "answer": "NIE",
+          "why": {
+            "ru": "Od roku: уже год. Месяц был только условием спора.",
+            "en": "Od roku: for a year. A month was only the bet."
+          }
+        },
+        {
+          "id": "b",
+          "text": "Pomysł zaczął się od zakładu.",
+          "options": [
+            "TAK",
+            "NIE"
+          ],
+          "answer": "TAK",
+          "why": {
+            "ru": "Zakład это пари. Она поспорила с братом.",
+            "en": "Zakład is a bet. She made it with her brother."
+          }
+        },
+        {
+          "id": "c",
+          "text": "Mąż Beaty też nie je mięsa.",
+          "options": [
+            "TAK",
+            "NIE"
+          ],
+          "answer": "NIE",
+          "why": {
+            "ru": "Mąż nadal je kotlety: муж по-прежнему ест котлеты.",
+            "en": "Mąż nadal je kotlety: her husband still eats meat."
+          }
+        },
+        {
+          "id": "d",
+          "text": "Beata śpi teraz lepiej.",
+          "options": [
+            "TAK",
+            "NIE"
+          ],
+          "answer": "TAK",
+          "why": {
+            "ru": "«Zauważyłam, że lepiej śpię»: она заметила это уже через месяц.",
+            "en": "“Zauważyłam, że lepiej śpię”: she noticed it after a month."
+          }
+        },
+        {
+          "id": "e",
+          "text": "Teściowa gotuje dla Beaty tylko warzywa.",
+          "options": [
+            "TAK",
+            "NIE"
+          ],
+          "answer": "NIE",
+          "why": {
+            "ru": "Свекровь считает, что курица это не мясо, поэтому у неё Беате труднее всего.",
+            "en": "Her mother-in-law thinks that chicken is not meat, so it is hardest there."
+          }
+        }
+      ]
     }
   ],
   "checks": [

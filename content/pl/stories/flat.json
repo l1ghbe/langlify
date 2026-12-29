@@ -1,7 +1,7 @@
 {
   "story": "pl.story.flat",
   "level": "B1",
-  "position": 13,
+  "position": 15,
   "title": {
     "ru": "Подозрительно дешёвая квартира",
     "en": "The flat that was too cheap"
@@ -212,6 +212,40 @@
       "translation": {
         "ru": "На год. О расторжении нужно предупредить за месяц.",
         "en": "For a year. You have to give one month's notice."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, можно ли здесь прописаться",
+        "en": "Ask if you can register this address"
+      },
+      "before": "Czy mogę się tu ",
+      "after": "?",
+      "options": [
+        "zameldować",
+        "zameldowanie",
+        "melduję"
+      ],
+      "accepted": [
+        "zameldować"
+      ],
+      "translation": {
+        "ru": "Можно мне здесь прописаться?",
+        "en": "Can I register this address as mine?"
+      },
+      "why": {
+        "ru": "Zameldować się это официально записать адрес. Он нужен для многих документов, поэтому спроси до подписания.",
+        "en": "Zameldować się is to register your address officially. You need it for many papers, so ask before you sign."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Właścicielka",
+      "text": "Tak, nie ma problemu. Pójdziemy razem do urzędu.",
+      "translation": {
+        "ru": "Да, без проблем. Вместе сходим в учреждение.",
+        "en": "Yes, no problem. We will go to the office together."
       }
     },
     {

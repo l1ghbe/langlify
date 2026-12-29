@@ -197,32 +197,32 @@
     {
       "id": "pl-pma-006",
       "kind": "word",
-      "before": "Jadę do pracy ",
+      "before": "Wracam do domu ",
       "after": ".",
       "options": [
-        "autobusem",
-        "autobus",
-        "autobusie"
+        "tramwajem",
+        "tramwaj",
+        "tramwaju"
       ],
       "accepted": [
-        "autobusem"
+        "tramwajem"
       ],
       "translation": {
-        "ru": "Я еду на работу на автобусе.",
-        "en": "I go to work by bus."
+        "ru": "Я возвращаюсь домой на трамвае.",
+        "en": "I go home by tram."
       },
       "reason": {
-        "ru": "Транспорт стоит в narzędnik без предлога: autobusem, как «автобусом».",
-        "en": "Transport takes the instrumental with no preposition: autobusem."
+        "ru": "Транспорт стоит в narzędnik без предлога: tramwajem, как «трамваем».",
+        "en": "Transport takes the instrumental with no preposition: tramwajem."
       },
       "mistakes": {
-        "autobus": {
-          "ru": "Едем «чем»: autobusem.",
-          "en": "You go “by” something: autobusem."
+        "tramwaj": {
+          "ru": "Едем «чем»: tramwajem.",
+          "en": "You go “by” something: tramwajem."
         },
-        "autobusie": {
-          "ru": "Autobusie отвечает на «где»: w autobusie.",
-          "en": "Autobusie answers “where”: w autobusie."
+        "tramwaju": {
+          "ru": "Tramwaju отвечает на «где»: w tramwaju.",
+          "en": "Tramwaju answers “where”: w tramwaju."
         }
       },
       "checks": [
@@ -388,7 +388,7 @@
       "id": "pl-pma-011",
       "kind": "order",
       "accepted": [
-        "To jest prezent dla mamy"
+        "To jest prezent dla mamy."
       ],
       "extra": [
         "mama"
@@ -412,26 +412,22 @@
       "id": "pl-pma-012",
       "kind": "order",
       "accepted": [
-        "Nie mam dzisiaj czasu",
-        "Dzisiaj nie mam czasu",
-        "Nie mam czasu dzisiaj",
-        "Czasu dzisiaj nie mam",
-        "Czasu nie mam dzisiaj",
-        "Dzisiaj czasu nie mam",
-        "Czasu dzisiaj nie mam.",
-        "Czasu nie mam dzisiaj.",
-        "Dzisiaj czasu nie mam."
+        "Dzisiaj nie ma zupy.",
+        "Nie ma dzisiaj zupy.",
+        "Zupy dzisiaj nie ma.",
+        "Nie ma zupy dzisiaj.",
+        "Dzisiaj zupy nie ma."
       ],
       "extra": [
-        "czas"
+        "zupa"
       ],
       "translation": {
-        "ru": "У меня сегодня нет времени.",
-        "en": "I have no time today."
+        "ru": "Сегодня нет супа.",
+        "en": "There is no soup today."
       },
       "reason": {
-        "ru": "Nie mam требует dopełniacz: czas → czasu.",
-        "en": "Nie mam takes the genitive: czas → czasu."
+        "ru": "Nie ma требует dopełniacz: zupa → zupy.",
+        "en": "Nie ma takes the genitive: zupa → zupy."
       },
       "checks": [
         "dictionary",
@@ -466,17 +462,18 @@
       "id": "pl-pma-014",
       "kind": "translate",
       "accepted": [
-        "Pracuję w banku.",
-        "Ja pracuję w banku."
+        "Pracuję w szpitalu.",
+        "Ja pracuję w szpitalu.",
+        "W szpitalu pracuję."
       ],
-      "hint": "pracować, bank",
+      "hint": "pracować, szpital",
       "translation": {
-        "ru": "Я работаю в банке.",
-        "en": "I work at a bank."
+        "ru": "Я работаю в больнице.",
+        "en": "I work at a hospital."
       },
       "reason": {
-        "ru": "Pracować → pracuję, а «где» это miejscownik: w banku.",
-        "en": "Pracować → pracuję, and “where” is the locative: w banku."
+        "ru": "Pracować → pracuję, а «где» это miejscownik: w szpitalu.",
+        "en": "Pracować → pracuję, and “where” is the locative: w szpitalu."
       },
       "checks": [
         "dictionary",
