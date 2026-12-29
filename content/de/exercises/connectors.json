@@ -1,0 +1,484 @@
+{
+  "skill": "de.sentence.connectors",
+  "sources": [
+    "https://elon.io/grammar/german/conjunctions/two-part-correlative",
+    "https://elon.io/grammar/german/complex/ellipsis-and-coordination-advanced"
+  ],
+  "exercises": [
+    {
+      "id": "de-con-001",
+      "kind": "word",
+      "before": "Du kannst entweder mit dem Bus ",
+      "after": " mit der Bahn fahren.",
+      "options": [
+        "noch",
+        "oder",
+        "und"
+      ],
+      "accepted": [
+        "oder"
+      ],
+      "translation": {
+        "ru": "Ты можешь поехать или на автобусе, или на поезде.",
+        "en": "You can go either by bus or by train."
+      },
+      "reason": {
+        "ru": "Entweder ждёт пару oder.",
+        "en": "Entweder waits for oder."
+      },
+      "mistakes": {
+        "noch": {
+          "ru": "Noch пара к weder.",
+          "en": "Noch is the partner of weder."
+        },
+        "und": {
+          "ru": "С entweder выбирают одно, и пара к нему oder.",
+          "en": "With entweder you choose one of the two, so the partner is oder."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-002",
+      "kind": "word",
+      "before": "Ich esse ",
+      "after": " Fleisch noch Fisch. Ich bin Vegetarier.",
+      "options": [
+        "entweder",
+        "sowohl",
+        "weder"
+      ],
+      "accepted": [
+        "weder"
+      ],
+      "translation": {
+        "ru": "Я не ем ни мяса, ни рыбы. Я вегетарианец.",
+        "en": "I eat neither meat nor fish. I am a vegetarian."
+      },
+      "reason": {
+        "ru": "Перед noch стоит weder: ни то ни другое.",
+        "en": "Weder goes with noch: neither of the two."
+      },
+      "mistakes": {
+        "entweder": {
+          "ru": "Entweder ходит с oder.",
+          "en": "Entweder goes with oder."
+        },
+        "sowohl": {
+          "ru": "Sowohl ходит с als auch и значит «и то и другое».",
+          "en": "Sowohl goes with als auch and means both."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-003",
+      "kind": "word",
+      "before": "Die Wohnung hat sowohl einen Balkon ",
+      "after": " einen Garten.",
+      "options": [
+        "als auch",
+        "sondern auch",
+        "noch"
+      ],
+      "accepted": [
+        "als auch"
+      ],
+      "translation": {
+        "ru": "В квартире есть и балкон, и сад.",
+        "en": "The flat has both a balcony and a garden."
+      },
+      "reason": {
+        "ru": "Sowohl … als auch: и то и другое.",
+        "en": "Sowohl … als auch: both."
+      },
+      "mistakes": {
+        "sondern auch": {
+          "ru": "Sondern auch ходит с nicht nur.",
+          "en": "Sondern auch goes with nicht nur."
+        },
+        "noch": {
+          "ru": "Noch ходит с weder.",
+          "en": "Noch goes with weder."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-004",
+      "kind": "word",
+      "before": "Sie arbeitet nicht nur schnell, ",
+      "after": " sehr genau.",
+      "options": [
+        "aber auch",
+        "als auch",
+        "sondern auch"
+      ],
+      "accepted": [
+        "sondern auch"
+      ],
+      "translation": {
+        "ru": "Она работает не только быстро, но и очень точно.",
+        "en": "She works not only fast but also very carefully."
+      },
+      "reason": {
+        "ru": "После nicht nur идёт sondern auch.",
+        "en": "After nicht nur comes sondern auch."
+      },
+      "mistakes": {
+        "aber auch": {
+          "ru": "После nicht nur «но» это sondern.",
+          "en": "After nicht nur, “but” is sondern."
+        },
+        "als auch": {
+          "ru": "Als auch ходит с sowohl.",
+          "en": "Als auch goes with sowohl."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-005",
+      "kind": "word",
+      "before": "Je älter ich werde, ",
+      "after": " ruhiger bin ich.",
+      "options": [
+        "je",
+        "desto",
+        "als"
+      ],
+      "accepted": [
+        "desto"
+      ],
+      "translation": {
+        "ru": "Чем старше я становлюсь, тем я спокойнее.",
+        "en": "The older I get, the calmer I am."
+      },
+      "reason": {
+        "ru": "Je … desto: чем, тем.",
+        "en": "Je … desto: the more, the more."
+      },
+      "mistakes": {
+        "je": {
+          "ru": "Je стоит в первой части, а во второй desto.",
+          "en": "Je opens the first part. The second takes desto."
+        },
+        "als": {
+          "ru": "Als стоит после сравнения: ruhiger als früher.",
+          "en": "Als comes after a comparison: ruhiger als früher."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-006",
+      "kind": "word",
+      "before": "Einerseits verdiene ich hier gut, ",
+      "after": " habe ich keine Freizeit.",
+      "options": [
+        "sondern",
+        "oder",
+        "andererseits"
+      ],
+      "accepted": [
+        "andererseits"
+      ],
+      "translation": {
+        "ru": "С одной стороны, я здесь хорошо зарабатываю, с другой, у меня нет свободного времени.",
+        "en": "On the one hand I earn well here, on the other hand I have no free time."
+      },
+      "reason": {
+        "ru": "Einerseits ждёт andererseits.",
+        "en": "Einerseits waits for andererseits."
+      },
+      "mistakes": {
+        "sondern": {
+          "ru": "Sondern бывает только после nicht или kein.",
+          "en": "Sondern comes only after nicht or kein."
+        },
+        "oder": {
+          "ru": "Oder это выбор. А здесь две стороны одного дела.",
+          "en": "Oder is a choice. Here we have two sides of the same thing."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-007",
+      "kind": "word",
+      "before": "Ich habe weder ein Auto ",
+      "after": " einen Führerschein.",
+      "options": [
+        "oder",
+        "und",
+        "noch"
+      ],
+      "accepted": [
+        "noch"
+      ],
+      "translation": {
+        "ru": "У меня нет ни машины, ни прав.",
+        "en": "I have neither a car nor a driving licence."
+      },
+      "reason": {
+        "ru": "Weder ждёт пару noch.",
+        "en": "Weder waits for noch."
+      },
+      "mistakes": {
+        "oder": {
+          "ru": "Oder ходит с entweder.",
+          "en": "Oder goes with entweder."
+        },
+        "und": {
+          "ru": "Und соединяет то, что есть, а здесь нет ни того ни другого.",
+          "en": "Und joins things that are true. Here neither is."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-008",
+      "kind": "word",
+      "before": "Je länger wir warten, desto teurer ",
+      "after": ".",
+      "options": [
+        "die Tickets werden",
+        "werden die Tickets",
+        "werden"
+      ],
+      "accepted": [
+        "werden die Tickets"
+      ],
+      "translation": {
+        "ru": "Чем дольше мы ждём, тем дороже становятся билеты.",
+        "en": "The longer we wait, the more expensive the tickets get."
+      },
+      "reason": {
+        "ru": "После desto teurer глагол идёт сразу: werden die Tickets.",
+        "en": "After desto teurer the verb comes at once: werden die Tickets."
+      },
+      "mistakes": {
+        "die Tickets werden": {
+          "ru": "Глагол в конце бывает в части с je, а здесь desto.",
+          "en": "The verb is last in the part with je. This is the part with desto."
+        },
+        "werden": {
+          "ru": "Надо назвать, что дорожает: die Tickets.",
+          "en": "You have to say what gets expensive: die Tickets."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-009",
+      "kind": "word",
+      "before": "",
+      "after": " du räumst jetzt auf, oder wir gehen nicht ins Kino!",
+      "options": [
+        "Entweder",
+        "Sowohl",
+        "Weder"
+      ],
+      "accepted": [
+        "Entweder"
+      ],
+      "translation": {
+        "ru": "Или ты сейчас убираешь, или мы не идём в кино!",
+        "en": "Either you tidy up now or we are not going to the cinema!"
+      },
+      "reason": {
+        "ru": "Дальше стоит oder, значит в начале entweder.",
+        "en": "There is an oder later, so it starts with entweder."
+      },
+      "mistakes": {
+        "Sowohl": {
+          "ru": "Sowohl ходит с als auch.",
+          "en": "Sowohl goes with als auch."
+        },
+        "Weder": {
+          "ru": "Weder ходит с noch.",
+          "en": "Weder goes with noch."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-010",
+      "kind": "word",
+      "before": "Das ist nicht mein Mantel, ",
+      "after": " der von Paul.",
+      "options": [
+        "aber",
+        "sondern",
+        "oder"
+      ],
+      "accepted": [
+        "sondern"
+      ],
+      "translation": {
+        "ru": "Это не моё пальто, а Пауля.",
+        "en": "This is not my coat but Paul's."
+      },
+      "reason": {
+        "ru": "Исправляешь после nicht: sondern.",
+        "en": "You correct something after nicht: sondern."
+      },
+      "mistakes": {
+        "aber": {
+          "ru": "Aber добавляет другую мысль, а здесь исправление: не моё, а его.",
+          "en": "Aber adds another thought. This is a correction: not mine but his."
+        },
+        "oder": {
+          "ru": "Oder предлагает выбор, а здесь всё ясно.",
+          "en": "Oder offers a choice. Here it is clear."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-011",
+      "kind": "order",
+      "accepted": [
+        "Der Film war weder lustig noch spannend.",
+        "Der Film war weder spannend noch lustig.",
+        "Weder lustig noch spannend war der Film."
+      ],
+      "extra": [
+        "nicht"
+      ],
+      "translation": {
+        "ru": "Фильм был ни смешным, ни захватывающим.",
+        "en": "The film was neither funny nor exciting."
+      },
+      "reason": {
+        "ru": "Weder … noch уже отрицает, nicht лишнее.",
+        "en": "Weder … noch is negative on its own, so nicht is not needed."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-012",
+      "kind": "order",
+      "accepted": [
+        "Er kann sowohl kochen als auch backen.",
+        "Er kann sowohl backen als auch kochen."
+      ],
+      "extra": [
+        "und"
+      ],
+      "translation": {
+        "ru": "Он умеет и готовить, и печь.",
+        "en": "He can both cook and bake."
+      },
+      "reason": {
+        "ru": "Sowohl … als auch, оба глагола после kann.",
+        "en": "Sowohl … als auch, and both verbs come after kann."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-013",
+      "kind": "correct",
+      "accepted": [
+        "Wir haben weder Hunger noch Durst."
+      ],
+      "wrong": "Wir haben weder Hunger oder Durst.",
+      "translation": {
+        "ru": "Мы не хотим ни есть, ни пить.",
+        "en": "We are neither hungry nor thirsty."
+      },
+      "reason": {
+        "ru": "К weder пара noch.",
+        "en": "The partner of weder is noch."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-con-014",
+      "kind": "translate",
+      "accepted": [
+        "Je mehr ich lerne, desto mehr verstehe ich."
+      ],
+      "hint": "je, desto, mehr, lernen, verstehen",
+      "translation": {
+        "ru": "Чем больше я учу, тем больше понимаю.",
+        "en": "The more I learn, the more I understand."
+      },
+      "reason": {
+        "ru": "После je глагол в конце, после desto mehr сразу verstehe.",
+        "en": "After je the verb is last, and after desto mehr comes verstehe."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

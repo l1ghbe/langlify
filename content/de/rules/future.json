@@ -1,0 +1,206 @@
+{
+  "skill": "de.verb.future",
+  "name": "Futur I: werden",
+  "title": {
+    "ru": "Будет, станет, наверное",
+    "en": "Will, become, probably"
+  },
+  "idea": {
+    "text": {
+      "ru": "Werden делает будущее так же, как русское «буду»: ich werde lernen, «я буду учить». Werden стоит вторым, а действие уходит в конец.",
+      "en": "Werden is the German “will”: ich werde lernen, I will learn. Werden comes second, and the action goes to the end."
+    },
+    "example": {
+      "text": "Ich [werde] dich nie [vergessen].",
+      "translation": {
+        "ru": "Я никогда тебя не забуду.",
+        "en": "I will never forget you."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Обещание, план, прогноз.",
+        "en": "A promise, a plan, a forecast."
+      },
+      "example": {
+        "text": "Morgen [wird] es [regnen].",
+        "translation": {
+          "ru": "Завтра будет дождь.",
+          "en": "Tomorrow it will rain."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Догадка о том, что сейчас. Часто рядом wohl, «наверное».",
+        "en": "A guess about now. Wohl, “probably”, is often next to it."
+      },
+      "example": {
+        "text": "Er ist nicht da. Er [wird] wohl krank [sein].",
+        "translation": {
+          "ru": "Его нет. Он, наверное, болеет.",
+          "en": "He is not here. He is probably ill."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если есть слово о времени, хватает настоящего. Так говорят чаще всего.",
+        "en": "With a time word the present is enough. That is what people mostly say."
+      },
+      "example": {
+        "text": "Ich [komme] morgen.",
+        "translation": {
+          "ru": "Я приду завтра.",
+          "en": "I am coming tomorrow."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Формы",
+        "en": "The forms"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "ich",
+          "form": "[werde]"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "base": "du",
+          "form": "[wirst]",
+          "note": {
+            "ru": "Без d: wirst.",
+            "en": "No d: wirst."
+          }
+        },
+        {
+          "who": {
+            "ru": "он, она, оно",
+            "en": "he, she, it"
+          },
+          "base": "er, sie, es",
+          "form": "[wird]"
+        },
+        {
+          "who": {
+            "ru": "мы, они, вы",
+            "en": "we, they, you"
+          },
+          "base": "wir, sie, Sie",
+          "form": "[werden]"
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, several friends"
+          },
+          "base": "ihr",
+          "form": "[werdet]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Одно слово, три дела",
+        "en": "One word, three jobs"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "будущее",
+            "en": "the future"
+          },
+          "base": "werden + kochen",
+          "form": "Er [wird] morgen [kochen]."
+        },
+        {
+          "who": {
+            "ru": "становиться",
+            "en": "to become"
+          },
+          "base": "werden + kalt",
+          "form": "Es [wird] [kalt]."
+        },
+        {
+          "who": {
+            "ru": "делают кем-то: Passiv",
+            "en": "it is done: Passiv"
+          },
+          "base": "werden + gekocht",
+          "form": "Die Suppe [wird] [gekocht]."
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Ich will это «я хочу», а не будущее.",
+        "en": "Ich will is not “I will”. It means “I want to”."
+      },
+      "example": {
+        "text": "Ich [will] das nicht.",
+        "translation": {
+          "ru": "Я этого не хочу.",
+          "en": "I do not want that."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Он будет врачом» по-немецки короче: er wird Arzt. Второй глагол не нужен.",
+        "en": "“He will become a doctor” is short in German: er wird Arzt. One werden is enough."
+      },
+      "example": {
+        "text": "Meine Tochter [wird] bald zehn.",
+        "translation": {
+          "ru": "Моей дочери скоро будет десять.",
+          "en": "My daughter will soon be ten."
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Das wird schon!",
+      "translation": {
+        "ru": "Всё получится!",
+        "en": "It will be all right!"
+      },
+      "note": {
+        "ru": "Так подбадривают друга.",
+        "en": "This cheers up a friend."
+      }
+    },
+    {
+      "text": "Was wirst du jetzt machen?",
+      "translation": {
+        "ru": "Что ты теперь будешь делать?",
+        "en": "What will you do now?"
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/verbs/futur/futur-1",
+    "https://elon.io/grammar/german/verbs/future/present-as-future"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

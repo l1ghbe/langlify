@@ -1,0 +1,345 @@
+{
+  "skill": "de.case.accusative",
+  "sources": [
+    "https://elon.io/grammar/german/articles/definite-declension-table",
+    "https://elon.io/grammar/german/articles/indefinite-declension-table"
+  ],
+  "exercises": [
+    {
+      "id": "de-xac-001",
+      "kind": "word",
+      "before": "Siehst du ",
+      "after": " Mann mit dem Hut?",
+      "options": [
+        "der",
+        "dem",
+        "den"
+      ],
+      "accepted": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Видишь мужчину в шляпе?",
+        "en": "Do you see the man with the hat?"
+      },
+      "reason": {
+        "ru": "Вижу кого? Den Mann.",
+        "en": "See whom? Den Mann."
+      },
+      "mistakes": {
+        "der": {
+          "ru": "Der Mann это тот, кто сам что-то делает.",
+          "en": "Der Mann is the one who does something."
+        },
+        "dem": {
+          "ru": "Dem Mann это «мужчине»: ему помогают.",
+          "en": "Dem goes with verbs like helfen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xac-002",
+      "kind": "word",
+      "before": "",
+      "after": " Bus kommt in fünf Minuten.",
+      "options": [
+        "Der",
+        "Den",
+        "Das"
+      ],
+      "accepted": [
+        "Der"
+      ],
+      "translation": {
+        "ru": "Автобус придёт через пять минут.",
+        "en": "The bus is coming in five minutes."
+      },
+      "reason": {
+        "ru": "Кто придёт? Der Bus. Он действует сам, ничего не меняется.",
+        "en": "Who is coming? Der Bus. It does the action, so nothing changes."
+      },
+      "mistakes": {
+        "Den": {
+          "ru": "Den Bus был бы после «жду» или «беру». Здесь автобус сам едет.",
+          "en": "Den Bus is for “I take the bus”. Here the bus does the action."
+        },
+        "Das": {
+          "ru": "Bus мужского рода: der Bus.",
+          "en": "Bus is a der word."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xac-003",
+      "kind": "word",
+      "before": "Wir brauchen ",
+      "after": " Kühlschrank für die neue Küche.",
+      "options": [
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "accepted": [
+        "einen"
+      ],
+      "translation": {
+        "ru": "Нам нужен холодильник для новой кухни.",
+        "en": "We need a fridge for the new kitchen."
+      },
+      "reason": {
+        "ru": "Der Kühlschrank, нужен «что»: einen.",
+        "en": "Der Kühlschrank, need what? Einen."
+      },
+      "mistakes": {
+        "ein": {
+          "ru": "Ein остаётся у das, а Kühlschrank это der.",
+          "en": "Ein stays with das words. Kühlschrank is a der word."
+        },
+        "eine": {
+          "ru": "Eine для слов на die.",
+          "en": "Eine is for die words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xac-004",
+      "kind": "word",
+      "before": "Ohne ",
+      "after": " Kaffee kann ich morgens nicht denken.",
+      "options": [
+        "mein",
+        "meine",
+        "meinen"
+      ],
+      "accepted": [
+        "meinen"
+      ],
+      "translation": {
+        "ru": "Без моего кофе я утром не могу думать.",
+        "en": "I cannot think in the morning without my coffee."
+      },
+      "reason": {
+        "ru": "После ohne всегда Akkusativ: meinen Kaffee.",
+        "en": "After ohne it is always Akkusativ: meinen Kaffee."
+      },
+      "mistakes": {
+        "mein": {
+          "ru": "Mein Kaffee стоит там, где кофе «сам»: Mein Kaffee ist kalt.",
+          "en": "Mein Kaffee is for the subject: Mein Kaffee ist kalt."
+        },
+        "meine": {
+          "ru": "Meine для слов на die.",
+          "en": "Meine is for die words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xac-005",
+      "kind": "word",
+      "before": "Zum Frühstück isst sie ",
+      "after": " Ei.",
+      "options": [
+        "ein",
+        "einen",
+        "eine"
+      ],
+      "accepted": [
+        "ein"
+      ],
+      "translation": {
+        "ru": "На завтрак она ест яйцо.",
+        "en": "She has an egg for breakfast."
+      },
+      "reason": {
+        "ru": "Das Ei: у среднего рода ein не меняется.",
+        "en": "Das Ei: with das words ein stays the same."
+      },
+      "mistakes": {
+        "einen": {
+          "ru": "Einen только для слов на der.",
+          "en": "Einen is only for der words."
+        },
+        "eine": {
+          "ru": "Eine для слов на die.",
+          "en": "Eine is for die words."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xac-006",
+      "kind": "word",
+      "before": "Das ist ",
+      "after": " Fehler.",
+      "options": [
+        "einen",
+        "ein",
+        "eine"
+      ],
+      "accepted": [
+        "ein"
+      ],
+      "translation": {
+        "ru": "Это ошибка.",
+        "en": "This is a mistake."
+      },
+      "reason": {
+        "ru": "После sein предмет просто называют: ein Fehler.",
+        "en": "After sein you just name the thing: ein Fehler."
+      },
+      "mistakes": {
+        "einen": {
+          "ru": "Einen будет после «вижу» или «нашёл». После ist нет.",
+          "en": "Einen comes after “I see” or “I found”, but not after ist."
+        },
+        "eine": {
+          "ru": "Fehler мужского рода: der Fehler.",
+          "en": "Fehler is a der word."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xac-007",
+      "kind": "word",
+      "before": "Er fragt ",
+      "after": ".",
+      "options": [
+        "der Lehrer",
+        "dem Lehrer",
+        "den Lehrer"
+      ],
+      "accepted": [
+        "den Lehrer"
+      ],
+      "translation": {
+        "ru": "Он спрашивает учителя.",
+        "en": "He is asking the teacher."
+      },
+      "reason": {
+        "ru": "Спрашивает кого? Den Lehrer.",
+        "en": "Fragen takes the Akkusativ: den Lehrer."
+      },
+      "mistakes": {
+        "der Lehrer": {
+          "ru": "Тогда двое в одной фразе были бы «кто».",
+          "en": "Er is already the one who asks."
+        },
+        "dem Lehrer": {
+          "ru": "Fragen берёт «кого», а не «кому».",
+          "en": "Fragen takes the Akkusativ, not the Dativ."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xac-008",
+      "kind": "order",
+      "accepted": [
+        "Ich suche einen Parkplatz.",
+        "Einen Parkplatz suche ich."
+      ],
+      "extra": [
+        "ein"
+      ],
+      "translation": {
+        "ru": "Я ищу место для парковки.",
+        "en": "I am looking for a parking space."
+      },
+      "reason": {
+        "ru": "Der Parkplatz, ищу «что»: einen.",
+        "en": "Der Parkplatz, look for what? Einen."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xac-009",
+      "kind": "correct",
+      "accepted": [
+        "Heute kaufe ich den Computer."
+      ],
+      "wrong": "Heute kaufe ich der Computer.",
+      "translation": {
+        "ru": "Сегодня я куплю этот компьютер.",
+        "en": "I am buying the computer today."
+      },
+      "reason": {
+        "ru": "Покупаю что? Den Computer.",
+        "en": "Buy what? Den Computer."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xac-010",
+      "kind": "translate",
+      "accepted": [
+        "Sie hat keinen Bruder.",
+        "Einen Bruder hat sie nicht."
+      ],
+      "hint": "haben, kein, der Bruder",
+      "translation": {
+        "ru": "У неё нет брата.",
+        "en": "She has no brother."
+      },
+      "reason": {
+        "ru": "Der Bruder, после hat: keinen.",
+        "en": "Der Bruder, and after hat: keinen."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

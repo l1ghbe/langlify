@@ -1,0 +1,483 @@
+{
+  "skill": "de.sentence.whether",
+  "sources": [
+    "https://elon.io/grammar/german/conjunctions/ob-and-indirect-questions",
+    "https://elon.io/grammar/german/questions/indirect-questions",
+    "https://elon.io/grammar/german/choosing/wenn-vs-ob"
+  ],
+  "exercises": [
+    {
+      "id": "de-whe-001",
+      "kind": "word",
+      "before": "Ich rufe im Museum an und frage, ",
+      "after": " es am Montag offen ist.",
+      "options": [
+        "wenn",
+        "dass",
+        "ob"
+      ],
+      "accepted": [
+        "ob"
+      ],
+      "translation": {
+        "ru": "Я позвоню в музей и спрошу, открыт ли он в понедельник.",
+        "en": "I will call the museum and ask if it is open on Monday."
+      },
+      "reason": {
+        "ru": "«Открыт ли»: ответ «да» или «нет», значит ob.",
+        "en": "The answer is yes or no, so “whether”: ob."
+      },
+      "mistakes": {
+        "wenn": {
+          "ru": "Wenn это «если» или «когда», а здесь «ли».",
+          "en": "You could say “whether” here, so it is ob and not wenn."
+        },
+        "dass": {
+          "ru": "Dass это «что», с ним сообщают. А fragen это вопрос.",
+          "en": "Dass reports a fact. After fragen there is a question."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-002",
+      "kind": "word",
+      "before": "Ich komme mit, ",
+      "after": " ich Zeit habe.",
+      "options": [
+        "ob",
+        "wenn",
+        "wann"
+      ],
+      "accepted": [
+        "wenn"
+      ],
+      "translation": {
+        "ru": "Я пойду с вами, если будет время.",
+        "en": "I will come along if I have time."
+      },
+      "reason": {
+        "ru": "Это условие: «если».",
+        "en": "It is a condition, and “whether” does not fit: wenn."
+      },
+      "mistakes": {
+        "ob": {
+          "ru": "Ob это «ли». «Пойду, есть ли время» не скажешь.",
+          "en": "“Whether” does not fit here, so ob is wrong."
+        },
+        "wann": {
+          "ru": "Wann это вопрос «когда?».",
+          "en": "Wann asks “at what time?”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-003",
+      "kind": "word",
+      "before": "Können Sie mir sagen, wie viel das ",
+      "after": "?",
+      "options": [
+        "kosten",
+        "kostet",
+        "kostest"
+      ],
+      "accepted": [
+        "kostet"
+      ],
+      "translation": {
+        "ru": "Вы не скажете, сколько это стоит?",
+        "en": "Can you tell me how much this costs?"
+      },
+      "reason": {
+        "ru": "Das kostet: глагол для das, просто в конце.",
+        "en": "Das kostet: the normal form, only it stands at the end."
+      },
+      "mistakes": {
+        "kosten": {
+          "ru": "Kosten это из словаря или о многих предметах. А das одно.",
+          "en": "Kosten is the dictionary form, or for many things. Das is one thing."
+        },
+        "kostest": {
+          "ru": "Kostest было бы с du.",
+          "en": "Kostest would go with du."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-004",
+      "kind": "word",
+      "before": "Er fragt, ",
+      "after": " du gestern nicht da warst. – Ich war krank.",
+      "options": [
+        "wo",
+        "dass",
+        "warum"
+      ],
+      "accepted": [
+        "warum"
+      ],
+      "translation": {
+        "ru": "Он спрашивает, почему тебя вчера не было. – Я болел.",
+        "en": "He is asking why you were not there yesterday. – I was ill."
+      },
+      "reason": {
+        "ru": "Ответ называет причину: Ich war krank. Значит, спросили warum.",
+        "en": "The answer gives a reason: Ich war krank. So the question was warum."
+      },
+      "mistakes": {
+        "wo": {
+          "ru": "Wo это «где». Ответ был бы о месте.",
+          "en": "Wo is “where”. The answer would be a place."
+        },
+        "dass": {
+          "ru": "После fragen стоит вопросительное слово, а не «что».",
+          "en": "After fragen you need a question word or ob."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-005",
+      "kind": "word",
+      "before": "Weißt du noch, wo ",
+      "after": "?",
+      "options": [
+        "ist die Quittung",
+        "die Quittung ist",
+        "die Quittung"
+      ],
+      "accepted": [
+        "die Quittung ist"
+      ],
+      "translation": {
+        "ru": "Помнишь, где чек?",
+        "en": "Do you remember where the receipt is?"
+      },
+      "reason": {
+        "ru": "Глагол в самом конце: wo die Quittung ist.",
+        "en": "The verb is at the very end, as in English: where the receipt is."
+      },
+      "mistakes": {
+        "ist die Quittung": {
+          "ru": "Такой порядок в прямом вопросе: Wo ist die Quittung?",
+          "en": "That is the order of a direct question: Wo ist die Quittung?"
+        },
+        "die Quittung": {
+          "ru": "Ist пропускать нельзя, даже если по-русски его нет.",
+          "en": "You cannot leave out ist."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-006",
+      "kind": "word",
+      "before": "Ich möchte wissen, ob ich hier ",
+      "after": ".",
+      "options": [
+        "rauchen darf",
+        "darf rauchen",
+        "rauche darf"
+      ],
+      "accepted": [
+        "rauchen darf"
+      ],
+      "translation": {
+        "ru": "Я хочу узнать, можно ли здесь курить.",
+        "en": "I would like to know if I can smoke here."
+      },
+      "reason": {
+        "ru": "Два глагола в конце: сначала rauchen, последним darf.",
+        "en": "Two verbs at the end: first rauchen, and darf last."
+      },
+      "mistakes": {
+        "darf rauchen": {
+          "ru": "Последним стоит тот, что меняется: darf.",
+          "en": "The verb that changes comes last: darf."
+        },
+        "rauche darf": {
+          "ru": "После darf второй глагол как в словаре: rauchen.",
+          "en": "With darf the other verb is in the dictionary form: rauchen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-007",
+      "kind": "word",
+      "before": "Meine Schwester weiß nicht, ",
+      "after": " sie den Job nehmen soll.",
+      "options": [
+        "was",
+        "ob",
+        "wenn"
+      ],
+      "accepted": [
+        "ob"
+      ],
+      "translation": {
+        "ru": "Моя сестра не знает, брать ли ей эту работу.",
+        "en": "My sister does not know whether to take the job."
+      },
+      "reason": {
+        "ru": "«Брать ли»: ob.",
+        "en": "“Whether to take it”: ob."
+      },
+      "mistakes": {
+        "was": {
+          "ru": "Was это «что», а «что брать» уже названо: den Job.",
+          "en": "Was is “what”, but we already know what: den Job."
+        },
+        "wenn": {
+          "ru": "Wenn это «если», а здесь «ли».",
+          "en": "Wenn is a condition. Here you can say “whether”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-008",
+      "kind": "word",
+      "before": "Frag bitte den Fahrer, ",
+      "after": " der Bus ankommt. Ich brauche die Uhrzeit.",
+      "options": [
+        "wann",
+        "ob",
+        "wenn"
+      ],
+      "accepted": [
+        "wann"
+      ],
+      "translation": {
+        "ru": "Спроси, пожалуйста, у водителя, когда приедет автобус. Мне нужно точное время.",
+        "en": "Please ask the driver when the bus arrives. I need the time."
+      },
+      "reason": {
+        "ru": "Нужно время, значит wann.",
+        "en": "You need the time, so wann."
+      },
+      "mistakes": {
+        "ob": {
+          "ru": "На ob ответят «да», а время не назовут.",
+          "en": "With ob the answer would be just “yes”, with no time."
+        },
+        "wenn": {
+          "ru": "В вопросе о времени «когда» это всегда wann.",
+          "en": "Asking for a time is always wann. Wenn is “if” or “whenever”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-009",
+      "kind": "word",
+      "before": "Wissen Sie, ob der Arzt heute noch ",
+      "after": "?",
+      "options": [
+        "kommen",
+        "kommst",
+        "kommt"
+      ],
+      "accepted": [
+        "kommt"
+      ],
+      "translation": {
+        "ru": "Вы знаете, придёт ли врач ещё сегодня?",
+        "en": "Do you know if the doctor is still coming today?"
+      },
+      "reason": {
+        "ru": "Der Arzt kommt: окончание обычное, место последнее.",
+        "en": "Der Arzt kommt: the usual ending, the last place."
+      },
+      "mistakes": {
+        "kommen": {
+          "ru": "Kommen было бы о нескольких врачах.",
+          "en": "Kommen would be for several doctors."
+        },
+        "kommst": {
+          "ru": "Kommst говорят с du.",
+          "en": "Kommst goes with du."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-010",
+      "kind": "word",
+      "before": "Ich bin nicht sicher, ob ich die Tür ",
+      "after": ".",
+      "options": [
+        "abgeschlossen",
+        "habe abgeschlossen",
+        "abgeschlossen habe"
+      ],
+      "accepted": [
+        "abgeschlossen habe"
+      ],
+      "translation": {
+        "ru": "Я не уверен, что закрыл дверь на ключ.",
+        "en": "I am not sure if I locked the door."
+      },
+      "reason": {
+        "ru": "В прошедшем последним стоит habe.",
+        "en": "In the past, habe comes last."
+      },
+      "mistakes": {
+        "abgeschlossen": {
+          "ru": "Без habe прошедшего нет.",
+          "en": "There is no past without habe."
+        },
+        "habe abgeschlossen": {
+          "ru": "Habe уходит за abgeschlossen, в самый конец.",
+          "en": "Habe moves behind abgeschlossen, to the very end."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-011",
+      "kind": "order",
+      "accepted": [
+        "Ich weiß nicht, ob sie Fleisch isst.",
+        "Ob sie Fleisch isst, weiß ich nicht."
+      ],
+      "extra": [
+        "wenn"
+      ],
+      "translation": {
+        "ru": "Я не знаю, ест ли она мясо.",
+        "en": "I do not know if she eats meat."
+      },
+      "reason": {
+        "ru": "Ob в начале части, isst в конце.",
+        "en": "Ob starts the part, and isst ends it."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-012",
+      "kind": "order",
+      "accepted": [
+        "Können Sie mir erklären, wie das funktioniert?"
+      ],
+      "extra": [
+        "funktionieren"
+      ],
+      "translation": {
+        "ru": "Вы можете объяснить мне, как это работает?",
+        "en": "Can you explain to me how this works?"
+      },
+      "reason": {
+        "ru": "Wie начинает вторую часть, funktioniert стоит последним.",
+        "en": "Wie starts the second part, and funktioniert is last."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-013",
+      "kind": "correct",
+      "accepted": [
+        "Er fragt, ob wir Lust haben."
+      ],
+      "wrong": "Er fragt, dass wir Lust haben.",
+      "translation": {
+        "ru": "Он спрашивает, хотим ли мы.",
+        "en": "He is asking if we feel like it."
+      },
+      "reason": {
+        "ru": "Он спрашивает, «хотим ли»: ob.",
+        "en": "He is asking “whether we feel like it”: ob."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-whe-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich weiß nicht, wo er wohnt."
+      ],
+      "hint": "wissen, wo, wohnen",
+      "translation": {
+        "ru": "Я не знаю, где он живёт.",
+        "en": "I do not know where he lives."
+      },
+      "reason": {
+        "ru": "Wo начинает часть, wohnt её закрывает.",
+        "en": "Wo opens the part, and wohnt closes it."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

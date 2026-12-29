@@ -1,0 +1,483 @@
+{
+  "skill": "de.sentence.pronouns",
+  "sources": [
+    "https://elon.io/grammar/german/pronouns/personal/accusative-dative",
+    "https://elon.io/grammar/german/cases/case-on-pronouns",
+    "https://elon.io/grammar/german/pronouns/personal/overview"
+  ],
+  "exercises": [
+    {
+      "id": "de-prn-001",
+      "kind": "word",
+      "before": "Kennst du Herrn Weber? – Ja, ich kenne ",
+      "after": ".",
+      "options": [
+        "er",
+        "ihm",
+        "ihn"
+      ],
+      "accepted": [
+        "ihn"
+      ],
+      "translation": {
+        "ru": "Ты знаешь господина Вебера? – Да, я его знаю.",
+        "en": "Do you know Mr Weber? – Yes, I know him."
+      },
+      "reason": {
+        "ru": "Знаю кого? Ihn.",
+        "en": "Kennen takes the “whom” form: ihn."
+      },
+      "mistakes": {
+        "er": {
+          "ru": "Er это «он», тот, кто сам что-то делает.",
+          "en": "Er is “he”, the one who does something."
+        },
+        "ihm": {
+          "ru": "Ihm это «ему», а здесь «его».",
+          "en": "Ihm goes with verbs like helfen. Kennen takes ihn."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-002",
+      "kind": "word",
+      "before": "Der Kurs ist gut. Er hilft ",
+      "after": ".",
+      "options": [
+        "mir",
+        "mich",
+        "ich"
+      ],
+      "accepted": [
+        "mir"
+      ],
+      "translation": {
+        "ru": "Курс хороший. Он мне помогает.",
+        "en": "The course is good. It helps me."
+      },
+      "reason": {
+        "ru": "Помогает кому? Mir.",
+        "en": "Helfen takes the “to whom” form: mir."
+      },
+      "mistakes": {
+        "mich": {
+          "ru": "Mich это «меня». А helfen спрашивает «кому».",
+          "en": "Mich is for verbs like kennen or sehen. Helfen takes mir."
+        },
+        "ich": {
+          "ru": "Ich это «я».",
+          "en": "Ich is “I”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-003",
+      "kind": "word",
+      "before": "Das Geschenk ist für ",
+      "after": ".",
+      "options": [
+        "dir",
+        "du",
+        "dich"
+      ],
+      "accepted": [
+        "dich"
+      ],
+      "translation": {
+        "ru": "Подарок для тебя.",
+        "en": "The present is for you."
+      },
+      "reason": {
+        "ru": "После für всегда mich, dich, ihn.",
+        "en": "After für it is always mich, dich, ihn."
+      },
+      "mistakes": {
+        "dir": {
+          "ru": "Dir это «тебе». После für стоит dich.",
+          "en": "Dir comes after mit or helfen. After für it is dich."
+        },
+        "du": {
+          "ru": "Du это «ты».",
+          "en": "Du is for the one who does something."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-004",
+      "kind": "word",
+      "before": "Wo ist meine Tasche? Ich finde ",
+      "after": " nicht.",
+      "options": [
+        "ihn",
+        "sie",
+        "es"
+      ],
+      "accepted": [
+        "sie"
+      ],
+      "translation": {
+        "ru": "Где моя сумка? Я её не нахожу.",
+        "en": "Where is my bag? I cannot find it."
+      },
+      "reason": {
+        "ru": "Die Tasche, значит sie.",
+        "en": "Die Tasche, so sie."
+      },
+      "mistakes": {
+        "ihn": {
+          "ru": "Ihn для слов на der, а это die Tasche.",
+          "en": "Ihn is for der words. This is die Tasche."
+        },
+        "es": {
+          "ru": "Es для слов на das, а это die Tasche.",
+          "en": "Es is for das words. This is die Tasche."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-005",
+      "kind": "word",
+      "before": "Meine Großeltern sind alt. Ich helfe ",
+      "after": " oft.",
+      "options": [
+        "sie",
+        "ihn",
+        "ihnen"
+      ],
+      "accepted": [
+        "ihnen"
+      ],
+      "translation": {
+        "ru": "Мои бабушка и дедушка старые. Я часто им помогаю.",
+        "en": "My grandparents are old. I often help them."
+      },
+      "reason": {
+        "ru": "Помогаю кому? Им, ihnen.",
+        "en": "Helfen takes ihnen for “them”."
+      },
+      "mistakes": {
+        "sie": {
+          "ru": "Sie это «они» и «их». После helfen нужно «им».",
+          "en": "Sie is “they”, or “them” after verbs like sehen. Helfen takes ihnen."
+        },
+        "ihn": {
+          "ru": "Ihn это «его», а их двое.",
+          "en": "Ihn is one man, and there are two people."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-006",
+      "kind": "word",
+      "before": "Wir gehen ins Kino. Kommst du mit ",
+      "after": "?",
+      "options": [
+        "wir",
+        "uns",
+        "euch"
+      ],
+      "accepted": [
+        "uns"
+      ],
+      "translation": {
+        "ru": "Мы идём в кино. Пойдёшь с нами?",
+        "en": "We are going to the cinema. Are you coming with us?"
+      },
+      "reason": {
+        "ru": "С нами: mit uns.",
+        "en": "With us: mit uns."
+      },
+      "mistakes": {
+        "wir": {
+          "ru": "Wir это «мы». После mit оно меняется.",
+          "en": "Wir is “we”. After mit it changes."
+        },
+        "euch": {
+          "ru": "Euch это «вы, друзья», а в кино идём мы.",
+          "en": "Euch is “you all”, and it is we who are going."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-007",
+      "kind": "word",
+      "before": "Der Kuchen ist noch warm. Möchtest du ",
+      "after": " probieren?",
+      "options": [
+        "ihn",
+        "es",
+        "ihm"
+      ],
+      "accepted": [
+        "ihn"
+      ],
+      "translation": {
+        "ru": "Пирог ещё тёплый. Хочешь его попробовать?",
+        "en": "The cake is still warm. Would you like to try it?"
+      },
+      "reason": {
+        "ru": "Der Kuchen, значит ihn.",
+        "en": "Der Kuchen, so ihn."
+      },
+      "mistakes": {
+        "es": {
+          "ru": "Es для слов на das, а это der Kuchen.",
+          "en": "Es is for das words. This is der Kuchen."
+        },
+        "ihm": {
+          "ru": "Ihm это «ему», а пробуют «его».",
+          "en": "Ihm goes with helfen or mit. Probieren takes ihn."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-008",
+      "kind": "word",
+      "before": "Frau Lang, wie geht es ",
+      "after": "?",
+      "options": [
+        "Sie",
+        "ihr",
+        "Ihnen"
+      ],
+      "accepted": [
+        "Ihnen"
+      ],
+      "translation": {
+        "ru": "Госпожа Ланг, как у вас дела?",
+        "en": "Mrs Lang, how are you?"
+      },
+      "reason": {
+        "ru": "«Как идёт вам?»: Ihnen, с большой буквы.",
+        "en": "Word for word “how does it go to you?”: Ihnen, with a capital letter."
+      },
+      "mistakes": {
+        "Sie": {
+          "ru": "Sie это «вы» и «вас». А в этом вопросе «вам».",
+          "en": "Sie is the plain “you”. This question takes Ihnen."
+        },
+        "ihr": {
+          "ru": "Ihr это «ей», а спрашивают саму госпожу Ланг.",
+          "en": "Ihr is “to her”, but we are talking to Mrs Lang herself."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-009",
+      "kind": "word",
+      "before": "Lisa hat heute Geburtstag. Wir rufen ",
+      "after": " an.",
+      "options": [
+        "ihr",
+        "sie",
+        "ihnen"
+      ],
+      "accepted": [
+        "sie"
+      ],
+      "translation": {
+        "ru": "У Лизы сегодня день рождения. Мы ей позвоним.",
+        "en": "It is Lisa's birthday today. We will call her."
+      },
+      "reason": {
+        "ru": "Anrufen берёт «кого»: sie.",
+        "en": "Anrufen takes the “whom” form: sie."
+      },
+      "mistakes": {
+        "ihr": {
+          "ru": "По-русски «ей», но anrufen спрашивает «кого».",
+          "en": "Ihr goes with helfen or gefallen. Anrufen takes sie."
+        },
+        "ihnen": {
+          "ru": "Ihnen это «им», а Лиза одна.",
+          "en": "Ihnen is “to them”, and Lisa is one person."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-010",
+      "kind": "word",
+      "before": "Tom und Jan, ich habe Tickets für ",
+      "after": ". Viel Spaß im Konzert!",
+      "options": [
+        "ihr",
+        "uns",
+        "euch"
+      ],
+      "accepted": [
+        "euch"
+      ],
+      "translation": {
+        "ru": "Том и Ян, у меня билеты для вас. Хорошо провести время на концерте!",
+        "en": "Tom and Jan, I have tickets for you. Have fun at the concert!"
+      },
+      "reason": {
+        "ru": "Двум друзьям после für говорят euch.",
+        "en": "To two friends you say euch after für."
+      },
+      "mistakes": {
+        "ihr": {
+          "ru": "Ihr это «вы», те, кто что-то делает. После für оно меняется.",
+          "en": "Ihr is for the ones who do something. After für it changes."
+        },
+        "uns": {
+          "ru": "Uns это «нас», а развлекаться желают только им.",
+          "en": "Uns is “us”, but the wish is only for the two of them."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-011",
+      "kind": "order",
+      "accepted": [
+        "Kannst du mir das Salz geben?"
+      ],
+      "extra": [
+        "mich"
+      ],
+      "translation": {
+        "ru": "Можешь передать мне соль?",
+        "en": "Can you pass me the salt?"
+      },
+      "reason": {
+        "ru": "Дать кому? Mir.",
+        "en": "Give to whom? Mir."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-012",
+      "kind": "order",
+      "accepted": [
+        "Ich verstehe dich nicht gut.",
+        "Dich verstehe ich nicht gut."
+      ],
+      "extra": [
+        "dir"
+      ],
+      "translation": {
+        "ru": "Я тебя плохо понимаю.",
+        "en": "I cannot understand you well."
+      },
+      "reason": {
+        "ru": "Понимаю кого? Dich.",
+        "en": "Verstehen takes dich."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-013",
+      "kind": "correct",
+      "accepted": [
+        "Die Jacke gefällt mir."
+      ],
+      "wrong": "Die Jacke gefällt mich.",
+      "translation": {
+        "ru": "Мне нравится куртка.",
+        "en": "I like the jacket."
+      },
+      "reason": {
+        "ru": "Нравится кому? Mir.",
+        "en": "Gefallen takes the “to whom” form: mir."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-prn-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich gehe mit ihm nach Hause."
+      ],
+      "hint": "gehen, mit, er, nach Hause",
+      "translation": {
+        "ru": "Я иду с ним домой.",
+        "en": "I am going home with him."
+      },
+      "reason": {
+        "ru": "После mit: ihm.",
+        "en": "After mit: ihm."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

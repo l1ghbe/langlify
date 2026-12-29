@@ -1,0 +1,239 @@
+{
+  "skill": "de.sentence.pronouns",
+  "name": "ich, mich, mir",
+  "title": {
+    "ru": "Я, меня, мне",
+    "en": "I, me, to me"
+  },
+  "idea": {
+    "text": {
+      "ru": "Русские «я, меня, мне» и немецкие ich, mich, mir устроены одинаково. Mich отвечает на «кого», mir на «кому».",
+      "en": "English has two forms, I and me. German has three: ich is “I”, mich is “me”, and mir is “to me”."
+    },
+    "example": {
+      "text": "Er kennt [mich] und hilft [mir].",
+      "translation": {
+        "ru": "Он знает меня и помогает мне.",
+        "en": "He knows me and helps me."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Mich, dich, ihn: «кого» и после für.",
+        "en": "Mich, dich, ihn: after most verbs and after für."
+      },
+      "example": {
+        "text": "Der Brief ist für [dich].",
+        "translation": {
+          "ru": "Письмо для тебя.",
+          "en": "The letter is for you."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Mir, dir, ihm: «кому» и после mit, bei, von, zu.",
+        "en": "Mir, dir, ihm: after helfen, geben, gefallen and after mit, bei, von, zu."
+      },
+      "example": {
+        "text": "Kommst du mit [mir]?",
+        "translation": {
+          "ru": "Пойдёшь со мной?",
+          "en": "Are you coming with me?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вместо предмета тоже говорят er, sie, es. Смотри на артикль: der, значит er и ihn.",
+        "en": "For things you also say er, sie or es. Look at the article: der becomes er or ihn."
+      },
+      "example": {
+        "text": "Der Mantel ist schön. Ich nehme [ihn].",
+        "translation": {
+          "ru": "Пальто красивое. Я его возьму.",
+          "en": "The coat is nice. I will take it."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Кто, кого, кому",
+        "en": "Who, whom, to whom"
+      },
+      "note": {
+        "ru": "Слева «кто». Дальше «кого», потом «кому».",
+        "en": "On the left “who”, then “whom”, then “to whom”."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "ich",
+          "form": "[mich], [mir]"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "base": "du",
+          "form": "[dich], [dir]"
+        },
+        {
+          "who": {
+            "ru": "он",
+            "en": "he"
+          },
+          "base": "er",
+          "form": "[ihn], [ihm]",
+          "note": {
+            "ru": "Ihn кончается на n, как den. Ihm на m, как dem.",
+            "en": "Ihn ends like den, ihm ends like dem and like him."
+          }
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "she"
+          },
+          "base": "sie",
+          "form": "[sie], [ihr]",
+          "note": {
+            "ru": "Ihr похоже на her.",
+            "en": "Ihr looks like her."
+          }
+        },
+        {
+          "who": {
+            "ru": "оно",
+            "en": "it"
+          },
+          "base": "es",
+          "form": "[es], [ihm]"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "wir",
+          "form": "[uns], [uns]"
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, several friends"
+          },
+          "base": "ihr",
+          "form": "[euch], [euch]"
+        },
+        {
+          "who": {
+            "ru": "они",
+            "en": "they"
+          },
+          "base": "sie",
+          "form": "[sie], [ihnen]"
+        },
+        {
+          "who": {
+            "ru": "вы, вежливо",
+            "en": "you, polite"
+          },
+          "base": "Sie",
+          "form": "[Sie], [Ihnen]",
+          "note": {
+            "ru": "С большой буквы.",
+            "en": "With a capital letter."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Anrufen и fragen берут «кого», а не «кому»: ich rufe dich an, хотя по-русски «позвоню тебе».",
+        "en": "English has only “me” and “him”, so learn the verbs that take mir: helfen, danken, gefallen, gehören, antworten."
+      },
+      "example": {
+        "text": "Ich rufe [dich] morgen an.",
+        "translation": {
+          "ru": "Я позвоню тебе завтра.",
+          "en": "I will call you tomorrow."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "О предмете с der не говорят es. Стол это er.",
+        "en": "A thing is not always es. A table is er, because it is der Tisch."
+      },
+      "example": {
+        "text": "Wo ist der Schlüssel? Ich finde [ihn] nicht.",
+        "translation": {
+          "ru": "Где ключ? Я его не нахожу.",
+          "en": "Where is the key? I cannot find it."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ihr это и «вы, друзья», и «ей». Помогает место: перед глаголом это обычно «вы».",
+        "en": "Ihr is both “you all” and “to her”. If the verb ends in -t and ihr is next to it, it is “you all”."
+      },
+      "example": {
+        "text": "[Ihr] wohnt hier, und ich helfe [ihr].",
+        "translation": {
+          "ru": "Вы живёте здесь, а я помогаю ей.",
+          "en": "You live here, and I help her."
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Wie geht es dir? – Gut, und dir?",
+      "translation": {
+        "ru": "Как у тебя дела? – Хорошо, а у тебя?",
+        "en": "How are you? – Fine, and you?"
+      },
+      "note": {
+        "ru": "Буквально «как идёт тебе?», поэтому dir.",
+        "en": "Word for word “how does it go to you?”, so dir."
+      }
+    },
+    {
+      "text": "Das gefällt mir.",
+      "translation": {
+        "ru": "Мне это нравится.",
+        "en": "I like it."
+      }
+    },
+    {
+      "text": "Kannst du mir helfen?",
+      "translation": {
+        "ru": "Можешь мне помочь?",
+        "en": "Can you help me?"
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/pronouns/personal/accusative-dative",
+    "https://elon.io/grammar/german/cases/case-on-pronouns",
+    "https://elon.io/grammar/german/pronouns/personal/overview"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

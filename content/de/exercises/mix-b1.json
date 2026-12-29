@@ -162,32 +162,32 @@
     {
       "id": "de-mxc-005",
       "kind": "word",
-      "before": "Nachdem wir gegessen ",
-      "after": ", gingen wir spazieren.",
+      "before": "Nachdem alle Gäste gegangen ",
+      "after": ", räumten wir die Küche auf.",
       "options": [
         "haben",
         "hatten",
         "waren"
       ],
       "accepted": [
-        "hatten"
+        "waren"
       ],
       "translation": {
-        "ru": "После того как мы поели, мы пошли гулять.",
-        "en": "After we had eaten, we went for a walk."
+        "ru": "После того как все гости ушли, мы убрали на кухне.",
+        "en": "After all the guests had left, we tidied the kitchen."
       },
       "reason": {
-        "ru": "Сначала одно, потом другое: hatten gegessen, потом gingen.",
-        "en": "First one thing, then the other: hatten gegessen, then gingen."
+        "ru": "Гости ушли раньше, чем мы начали убирать: Plusquamperfekt. У gehen он с sein: waren gegangen.",
+        "en": "The guests left before we started to tidy: Plusquamperfekt. Gehen builds it with sein: waren gegangen."
       },
       "mistakes": {
         "haben": {
-          "ru": "Прогулка уже в прошлом, а ужин был ещё раньше: hatten.",
-          "en": "The walk is in the past and the meal was even earlier: hatten."
+          "ru": "Gehen это движение, оно берёт sein. И уборка уже в прошлом, поэтому waren.",
+          "en": "Gehen is a movement, so it takes sein. And the tidying is already in the past, so waren."
         },
-        "waren": {
-          "ru": "Essen берёт haben, а не sein.",
-          "en": "Essen takes haben, not sein."
+        "hatten": {
+          "ru": "Время верное, но gehen это движение и берёт sein: waren.",
+          "en": "The right tense, but gehen is a movement and takes sein: waren."
         }
       },
       "checks": [
@@ -319,7 +319,7 @@
       "options": [
         "unseren neuen",
         "unsere neuen",
-        "unserem neuen"
+        "unseren neue"
       ],
       "accepted": [
         "unseren neuen"
@@ -337,9 +337,9 @@
           "ru": "После mit нужен Dativ, во множественном -en: unseren.",
           "en": "Mit takes the dative, in the plural -en: unseren."
         },
-        "unserem neuen": {
-          "ru": "Unserem это об одном соседе. Тогда был бы один человек.",
-          "en": "Unserem would be one neighbour."
+        "unseren neue": {
+          "ru": "Unseren верно, но после него и прилагательное берёт -en: neuen.",
+          "en": "Unseren is right, but after it the adjective takes -en too: neuen."
         }
       },
       "checks": [
@@ -395,15 +395,15 @@
         "Er ging zur Arbeit, obwohl er krank war"
       ],
       "extra": [
-        "trotzdem"
+        "weil"
       ],
       "translation": {
         "ru": "Хотя он был болен, он пошёл на работу.",
         "en": "Although he was ill, he went to work."
       },
       "reason": {
-        "ru": "В части с obwohl глагол в конце. Trotzdem здесь лишнее.",
-        "en": "In the part with obwohl the verb is last. Trotzdem is not needed."
+        "ru": "В части с obwohl глагол в конце: krank war. Weil объясняло бы причину, а тут всё наоборот.",
+        "en": "In the part with obwohl the verb is last: krank war. Weil would give the reason, and here it is the opposite."
       },
       "checks": [
         "dictionary",
@@ -463,7 +463,8 @@
       "id": "de-mxc-014",
       "kind": "translate",
       "accepted": [
-        "Ich lerne Deutsch, um in Berlin zu arbeiten."
+        "Ich lerne Deutsch, um in Berlin zu arbeiten.",
+        "Um in Berlin zu arbeiten, lerne ich Deutsch."
       ],
       "hint": "ich, Deutsch lernen, um zu, in Berlin arbeiten",
       "translation": {

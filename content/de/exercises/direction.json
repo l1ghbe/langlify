@@ -1,0 +1,486 @@
+{
+  "skill": "de.case.direction",
+  "sources": [
+    "https://elon.io/grammar/german/prepositions/nach-vs-zu",
+    "https://elon.io/grammar/german/choosing/wo-vs-wohin-vs-woher",
+    "https://elon.io/grammar/german/articles/with-countries-and-places"
+  ],
+  "exercises": [
+    {
+      "id": "de-dir-001",
+      "kind": "word",
+      "before": "Im Mai fliegen wir ",
+      "after": " Portugal.",
+      "options": [
+        "in",
+        "zu",
+        "nach"
+      ],
+      "accepted": [
+        "nach"
+      ],
+      "translation": {
+        "ru": "В мае мы летим в Португалию.",
+        "en": "We are flying to Portugal in May."
+      },
+      "reason": {
+        "ru": "Страна без артикля: nach.",
+        "en": "A country without an article: nach."
+      },
+      "mistakes": {
+        "in": {
+          "ru": "In Portugal ответит на «где», а здесь «куда».",
+          "en": "In Portugal answers “where”. Here it is “where to”."
+        },
+        "zu": {
+          "ru": "Zu ведёт к человеку или к цели рядом, а не в страну.",
+          "en": "Zu is for people and nearby targets, not for countries."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-002",
+      "kind": "word",
+      "before": "Mein Bruder zieht bald ",
+      "after": " Türkei.",
+      "options": [
+        "nach die",
+        "in der",
+        "in die"
+      ],
+      "accepted": [
+        "in die"
+      ],
+      "translation": {
+        "ru": "Мой брат скоро переезжает в Турцию.",
+        "en": "My brother is moving to Turkey soon."
+      },
+      "reason": {
+        "ru": "Die Türkei, страна с артиклем, и вопрос «куда»: in die.",
+        "en": "Die Türkei has an article, and it is “where to”: in die."
+      },
+      "mistakes": {
+        "nach die": {
+          "ru": "После nach артикля не бывает.",
+          "en": "After nach there is no article."
+        },
+        "in der": {
+          "ru": "In der Türkei это «где», а он только переезжает.",
+          "en": "In der Türkei is “where”, and he is still moving."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-003",
+      "kind": "word",
+      "before": "Ich habe Zahnschmerzen und gehe ",
+      "after": " Zahnarzt.",
+      "options": [
+        "zum",
+        "ins",
+        "nach"
+      ],
+      "accepted": [
+        "zum"
+      ],
+      "translation": {
+        "ru": "У меня болит зуб, и я иду к зубному.",
+        "en": "I have toothache and I am going to the dentist."
+      },
+      "reason": {
+        "ru": "К человеку: zu, а zu dem это zum.",
+        "en": "To a person: zu, and zu dem becomes zum."
+      },
+      "mistakes": {
+        "ins": {
+          "ru": "Ins это «внутрь». В человека зайти нельзя.",
+          "en": "Ins is “into”, and you do not go into a person."
+        },
+        "nach": {
+          "ru": "Nach говорят о городах и странах.",
+          "en": "Nach is for towns and countries."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-004",
+      "kind": "word",
+      "before": "Es ist spät. Ich fahre jetzt ",
+      "after": " Hause.",
+      "options": [
+        "zu",
+        "nach",
+        "in"
+      ],
+      "accepted": [
+        "nach"
+      ],
+      "translation": {
+        "ru": "Поздно. Я еду домой.",
+        "en": "It is late. I am going home now."
+      },
+      "reason": {
+        "ru": "Домой: nach Hause.",
+        "en": "Going home: nach Hause."
+      },
+      "mistakes": {
+        "zu": {
+          "ru": "Zu Hause это «дома», а ты ещё в пути.",
+          "en": "Zu Hause is “at home”, and you are still on your way."
+        },
+        "in": {
+          "ru": "С Hause говорят только nach или zu.",
+          "en": "Hause goes only with nach or zu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-005",
+      "kind": "word",
+      "before": "Am Sonntag waren wir ",
+      "after": " meinen Eltern und haben zusammen gekocht.",
+      "options": [
+        "zu",
+        "nach",
+        "bei"
+      ],
+      "accepted": [
+        "bei"
+      ],
+      "translation": {
+        "ru": "В воскресенье мы были у моих родителей и вместе готовили.",
+        "en": "On Sunday we were at my parents' and cooked together."
+      },
+      "reason": {
+        "ru": "У родителей, «где»: bei.",
+        "en": "At someone's place, “where”: bei."
+      },
+      "mistakes": {
+        "zu": {
+          "ru": "Zu это «к ним», а вы там уже были.",
+          "en": "Zu is “to them”, and you were already there."
+        },
+        "nach": {
+          "ru": "Nach говорят о городах и странах, и это «куда».",
+          "en": "Nach is for towns and countries, and for “where to”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-006",
+      "kind": "word",
+      "before": "Morgen kann ich nicht kommen, ich bleibe ",
+      "after": ".",
+      "options": [
+        "zu Hause",
+        "nach Hause",
+        "zum Haus"
+      ],
+      "accepted": [
+        "zu Hause"
+      ],
+      "translation": {
+        "ru": "Завтра я не смогу прийти, я останусь дома.",
+        "en": "I cannot come tomorrow, I am staying at home."
+      },
+      "reason": {
+        "ru": "Остаться дома: zu Hause.",
+        "en": "To stay at home: zu Hause."
+      },
+      "mistakes": {
+        "nach Hause": {
+          "ru": "Nach Hause это «домой», нужно движение.",
+          "en": "Nach Hause needs a movement."
+        },
+        "zum Haus": {
+          "ru": "Zum Haus это «к зданию».",
+          "en": "Zum Haus is “to the building”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-007",
+      "kind": "word",
+      "before": "Es regnet. Gehen wir ",
+      "after": " Museum?",
+      "options": [
+        "zu",
+        "nach dem",
+        "ins"
+      ],
+      "accepted": [
+        "ins"
+      ],
+      "translation": {
+        "ru": "Идёт дождь. Пойдём в музей?",
+        "en": "It is raining. Shall we go to the museum?"
+      },
+      "reason": {
+        "ru": "В здание, внутрь: in das, коротко ins.",
+        "en": "Into a building: in das, ins for short."
+      },
+      "mistakes": {
+        "zu": {
+          "ru": "С музеем нужен артикль: zum Museum. Просто zu не хватает.",
+          "en": "You would need the article: zum Museum. Zu alone is not enough."
+        },
+        "nach dem": {
+          "ru": "Nach dem Museum это «после музея».",
+          "en": "Nach dem Museum is “after the museum”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-008",
+      "kind": "word",
+      "before": "Frau Sato kommt ",
+      "after": " Japan, wohnt aber schon lange in Hamburg.",
+      "options": [
+        "von",
+        "aus",
+        "bei"
+      ],
+      "accepted": [
+        "aus"
+      ],
+      "translation": {
+        "ru": "Госпожа Сато из Японии, но давно живёт в Гамбурге.",
+        "en": "Mrs Sato is from Japan but has lived in Hamburg for a long time."
+      },
+      "reason": {
+        "ru": "Страна, откуда ты родом: aus.",
+        "en": "The country you are from: aus."
+      },
+      "mistakes": {
+        "von": {
+          "ru": "Von это от человека или от места, а о родине говорят aus.",
+          "en": "Von is from a person or a spot. Your home country takes aus."
+        },
+        "bei": {
+          "ru": "Bei это «у» или «рядом».",
+          "en": "Bei is “at” or “near”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-009",
+      "kind": "word",
+      "before": "Ich komme gerade ",
+      "after": " Friseur. Gefällt dir die Frisur?",
+      "options": [
+        "aus dem",
+        "vom",
+        "nach"
+      ],
+      "accepted": [
+        "vom"
+      ],
+      "translation": {
+        "ru": "Я только что от парикмахера. Тебе нравится причёска?",
+        "en": "I have just been to the hairdresser. Do you like my hair?"
+      },
+      "reason": {
+        "ru": "От человека: von dem, коротко vom.",
+        "en": "From a person: von dem, vom for short."
+      },
+      "mistakes": {
+        "aus dem": {
+          "ru": "Aus это «изнутри», а Friseur это человек.",
+          "en": "Aus is “out of”, and a Friseur is a person."
+        },
+        "nach": {
+          "ru": "Nach это «куда» или «после», а здесь «откуда».",
+          "en": "Nach is “to” or “after”. Here it is “from”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-010",
+      "kind": "word",
+      "before": "Entschuldigung, wie komme ich ",
+      "after": " Haltestelle?",
+      "options": [
+        "zu",
+        "zum",
+        "zur"
+      ],
+      "accepted": [
+        "zur"
+      ],
+      "translation": {
+        "ru": "Извините, как пройти к остановке?",
+        "en": "Excuse me, how do I get to the stop?"
+      },
+      "reason": {
+        "ru": "Die Haltestelle: zu der, коротко zur.",
+        "en": "Die Haltestelle: zu der, zur for short."
+      },
+      "mistakes": {
+        "zu": {
+          "ru": "Здесь нужен артикль, он прячется в zur.",
+          "en": "You need the article. It hides in zur."
+        },
+        "zum": {
+          "ru": "Zum это zu dem, для der и das. А здесь die.",
+          "en": "Zum is zu dem, for der and das. This is die."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-011",
+      "kind": "order",
+      "accepted": [
+        "Nach der Schule geht er zu seinem Freund.",
+        "Er geht nach der Schule zu seinem Freund.",
+        "Zu seinem Freund geht er nach der Schule."
+      ],
+      "extra": [
+        "bei"
+      ],
+      "translation": {
+        "ru": "После школы он идёт к другу.",
+        "en": "After school he goes to his friend's place."
+      },
+      "reason": {
+        "ru": "К человеку: zu + Dativ, zu seinem Freund.",
+        "en": "To a person: zu + Dativ, zu seinem Freund."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-012",
+      "kind": "order",
+      "accepted": [
+        "Wir fahren im Sommer nach Wien.",
+        "Im Sommer fahren wir nach Wien.",
+        "Nach Wien fahren wir im Sommer."
+      ],
+      "extra": [
+        "zu"
+      ],
+      "translation": {
+        "ru": "Летом мы едем в Вену.",
+        "en": "We are going to Vienna in summer."
+      },
+      "reason": {
+        "ru": "В город: nach.",
+        "en": "To a town: nach."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-013",
+      "kind": "correct",
+      "accepted": [
+        "Am Abend sind die Kinder zu Hause."
+      ],
+      "wrong": "Am Abend sind die Kinder nach Hause.",
+      "translation": {
+        "ru": "Вечером дети дома.",
+        "en": "In the evening the children are at home."
+      },
+      "reason": {
+        "ru": "Они там, а не в пути: zu Hause.",
+        "en": "They are there, not on the way: zu Hause."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-dir-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich fahre zu meiner Schwester."
+      ],
+      "hint": "fahren, zu, meine Schwester",
+      "translation": {
+        "ru": "Я еду к сестре.",
+        "en": "I am going to my sister's."
+      },
+      "reason": {
+        "ru": "Zu + Dativ: meine становится meiner.",
+        "en": "Zu + Dativ: meine becomes meiner."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

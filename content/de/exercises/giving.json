@@ -1,0 +1,487 @@
+{
+  "skill": "de.case.giving",
+  "sources": [
+    "https://elon.io/grammar/german/pronouns/personal/word-order-of-objects",
+    "https://elon.io/grammar/german/pronouns/personal/pronoun-vs-noun-order",
+    "https://elon.io/grammar/german/cases/overview"
+  ],
+  "exercises": [
+    {
+      "id": "de-giv-001",
+      "kind": "word",
+      "before": "Zum Geburtstag schenke ich ",
+      "after": " ein Buch.",
+      "options": [
+        "mein Vater",
+        "meinen Vater",
+        "meinem Vater"
+      ],
+      "accepted": [
+        "meinem Vater"
+      ],
+      "translation": {
+        "ru": "На день рождения я подарю папе книгу.",
+        "en": "I am giving my father a book for his birthday."
+      },
+      "reason": {
+        "ru": "Дарю кому? Папе: Dativ, meinem Vater.",
+        "en": "Giving to whom? Dativ: meinem Vater."
+      },
+      "mistakes": {
+        "mein Vater": {
+          "ru": "Так зовут того, кто дарит сам.",
+          "en": "This form is for the one who gives."
+        },
+        "meinen Vater": {
+          "ru": "Это «кого». Тогда бы папу самого подарили.",
+          "en": "This is the Akkusativ. Then your father would be the present."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-002",
+      "kind": "word",
+      "before": "Die Lehrerin erklärt den Schülern ",
+      "after": ".",
+      "options": [
+        "die Aufgabe",
+        "der Aufgabe",
+        "den Aufgaben"
+      ],
+      "accepted": [
+        "die Aufgabe"
+      ],
+      "translation": {
+        "ru": "Учительница объясняет ученикам задание.",
+        "en": "The teacher is explaining the exercise to the pupils."
+      },
+      "reason": {
+        "ru": "Объясняет что? Akkusativ: die Aufgabe.",
+        "en": "Explaining what? Akkusativ: die Aufgabe."
+      },
+      "mistakes": {
+        "der Aufgabe": {
+          "ru": "Это «кому». А «кому» здесь уже есть: den Schülern.",
+          "en": "This is the Dativ, and we already have one: den Schülern."
+        },
+        "den Aufgaben": {
+          "ru": "Это тоже «кому», а нужно «что».",
+          "en": "This is the Dativ too, and we need the thing."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-003",
+      "kind": "word",
+      "before": "Wo ist mein Handy? Kannst du ",
+      "after": " bringen?",
+      "options": [
+        "mir es",
+        "mir ihn",
+        "es mir"
+      ],
+      "accepted": [
+        "es mir"
+      ],
+      "translation": {
+        "ru": "Где мой телефон? Можешь мне его принести?",
+        "en": "Where is my phone? Can you bring it to me?"
+      },
+      "reason": {
+        "ru": "Два коротких слова: сначала вещь (es), потом человек (mir).",
+        "en": "Two short words: first the thing (es), then the person (mir)."
+      },
+      "mistakes": {
+        "mir es": {
+          "ru": "Если оба слова короткие, вещь идёт первой.",
+          "en": "With two short words the thing goes first."
+        },
+        "mir ihn": {
+          "ru": "Das Handy это es, и вещь стоит первой.",
+          "en": "Das Handy is es, and the thing goes first."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-004",
+      "kind": "word",
+      "before": "Der Kellner bringt ",
+      "after": " die Speisekarte.",
+      "options": [
+        "die Gäste",
+        "der Gäste",
+        "den Gästen"
+      ],
+      "accepted": [
+        "den Gästen"
+      ],
+      "translation": {
+        "ru": "Официант приносит гостям меню.",
+        "en": "The waiter is bringing the guests the menu."
+      },
+      "reason": {
+        "ru": "Гостям, их много: den Gästen, с -n.",
+        "en": "To the guests, plural: den Gästen, with -n."
+      },
+      "mistakes": {
+        "die Gäste": {
+          "ru": "Это «кто» или «кого», а меню приносят «кому».",
+          "en": "This is not the Dativ, and the menu goes to them."
+        },
+        "der Gäste": {
+          "ru": "На «много» Dativ это den, а не der.",
+          "en": "In the plural the Dativ is den, not der."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-005",
+      "kind": "word",
+      "before": "Ich habe ",
+      "after": " gestern eine Nachricht geschickt.",
+      "options": [
+        "dir",
+        "dich",
+        "du"
+      ],
+      "accepted": [
+        "dir"
+      ],
+      "translation": {
+        "ru": "Вчера я отправил тебе сообщение.",
+        "en": "I sent you a message yesterday."
+      },
+      "reason": {
+        "ru": "Отправил кому? Dir.",
+        "en": "Sent to whom? Dir."
+      },
+      "mistakes": {
+        "dich": {
+          "ru": "Dich это «тебя», а здесь «тебе».",
+          "en": "Dich is the Akkusativ. Here the message goes to you: dir."
+        },
+        "du": {
+          "ru": "Du это «ты», тот, кто действует.",
+          "en": "Du is for the one who does something."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-006",
+      "kind": "word",
+      "before": "Opa liest ",
+      "after": " jeden Abend eine Geschichte vor.",
+      "options": [
+        "die Kinder",
+        "den Kindern",
+        "das Kind"
+      ],
+      "accepted": [
+        "den Kindern"
+      ],
+      "translation": {
+        "ru": "Дедушка каждый вечер читает детям сказку.",
+        "en": "Grandpa reads the children a story every evening."
+      },
+      "reason": {
+        "ru": "Читает кому? Детям: den Kindern.",
+        "en": "Reads to whom? Den Kindern."
+      },
+      "mistakes": {
+        "die Kinder": {
+          "ru": "Это «дети» или «детей», а нужно «детям».",
+          "en": "This is not the Dativ. He reads to them."
+        },
+        "das Kind": {
+          "ru": "«Ребёнку» было бы dem Kind.",
+          "en": "“To the child” would be dem Kind."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-007",
+      "kind": "word",
+      "before": "Das ist Annas Buch. Ich gebe ",
+      "after": " morgen zurück.",
+      "options": [
+        "ihr es",
+        "ihr ihn",
+        "es ihr"
+      ],
+      "accepted": [
+        "es ihr"
+      ],
+      "translation": {
+        "ru": "Это книга Анны. Завтра я ей её верну.",
+        "en": "This is Anna's book. I will give it back to her tomorrow."
+      },
+      "reason": {
+        "ru": "Вещь (es) идёт перед человеком (ihr).",
+        "en": "The thing (es) goes before the person (ihr)."
+      },
+      "mistakes": {
+        "ihr es": {
+          "ru": "Оба слова короткие, поэтому вещь первая.",
+          "en": "Both words are short, so the thing goes first."
+        },
+        "ihr ihn": {
+          "ru": "Das Buch это es, и вещь стоит первой.",
+          "en": "Das Buch is es, and the thing goes first."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-008",
+      "kind": "word",
+      "before": "Kannst du meiner Kollegin ",
+      "after": " Drucker zeigen?",
+      "options": [
+        "der",
+        "den",
+        "dem"
+      ],
+      "accepted": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Можешь показать моей коллеге принтер?",
+        "en": "Can you show my colleague the printer?"
+      },
+      "reason": {
+        "ru": "Показать что? Akkusativ: den Drucker.",
+        "en": "Show what? Akkusativ: den Drucker."
+      },
+      "mistakes": {
+        "der": {
+          "ru": "Der Drucker это из словаря. Показать «что» требует den.",
+          "en": "Der Drucker is the dictionary form. For the thing you show, der becomes den."
+        },
+        "dem": {
+          "ru": "Dem это «кому», а показывают принтер, и не ему.",
+          "en": "Dem would be the person. The printer is the thing."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-009",
+      "kind": "word",
+      "before": "Wem gehört der Schirm? Gib ",
+      "after": " bitte dem Mann an der Tür.",
+      "options": [
+        "ihm",
+        "er",
+        "ihn"
+      ],
+      "accepted": [
+        "ihn"
+      ],
+      "translation": {
+        "ru": "Чей это зонт? Отдай его, пожалуйста, мужчине у двери.",
+        "en": "Whose umbrella is this? Please give it to the man at the door."
+      },
+      "reason": {
+        "ru": "Der Schirm, отдай что? Ihn.",
+        "en": "Der Schirm, give what? Ihn."
+      },
+      "mistakes": {
+        "ihm": {
+          "ru": "Ihm это «ему». А «кому» здесь dem Mann.",
+          "en": "Ihm is “to him”, and here that is dem Mann."
+        },
+        "er": {
+          "ru": "Er это «он» для того, кто действует.",
+          "en": "Er is for the one who does something."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-010",
+      "kind": "word",
+      "before": "Die Bank hat uns ",
+      "after": " geschickt.",
+      "options": [
+        "einen Brief",
+        "einem Brief",
+        "ein Brief"
+      ],
+      "accepted": [
+        "einen Brief"
+      ],
+      "translation": {
+        "ru": "Банк прислал нам письмо.",
+        "en": "The bank has sent us a letter."
+      },
+      "reason": {
+        "ru": "Прислал что? Akkusativ: einen Brief.",
+        "en": "Sent what? Akkusativ: einen Brief."
+      },
+      "mistakes": {
+        "einem Brief": {
+          "ru": "Einem это «кому», а нам уже есть: uns.",
+          "en": "Einem is the Dativ, and we already have one: uns."
+        },
+        "ein Brief": {
+          "ru": "У слов на der после «прислал» ein становится einen.",
+          "en": "With der words ein becomes einen for the thing you send."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-011",
+      "kind": "order",
+      "accepted": [
+        "Sie leiht ihrer Freundin das Kleid.",
+        "Sie leiht das Kleid ihrer Freundin.",
+        "Das Kleid leiht sie ihrer Freundin.",
+        "Ihrer Freundin leiht sie das Kleid."
+      ],
+      "extra": [
+        "ihre"
+      ],
+      "translation": {
+        "ru": "Она одалживает подруге платье.",
+        "en": "She is lending her friend the dress."
+      },
+      "reason": {
+        "ru": "Одалживает кому? Ihrer Freundin. Что? Das Kleid.",
+        "en": "Lending to whom? Ihrer Freundin. What? Das Kleid."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-012",
+      "kind": "order",
+      "accepted": [
+        "Ich bringe dir einen Tee.",
+        "Einen Tee bringe ich dir."
+      ],
+      "extra": [
+        "dich"
+      ],
+      "translation": {
+        "ru": "Я принесу тебе чай.",
+        "en": "I will bring you a tea."
+      },
+      "reason": {
+        "ru": "Сначала dir, потом einen Tee.",
+        "en": "First dir, then einen Tee."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-013",
+      "kind": "correct",
+      "accepted": [
+        "Er kauft seinem Sohn ein Fahrrad."
+      ],
+      "wrong": "Er kauft seinen Sohn ein Fahrrad.",
+      "translation": {
+        "ru": "Он покупает сыну велосипед.",
+        "en": "He is buying his son a bike."
+      },
+      "reason": {
+        "ru": "Покупает кому? Сыну: seinem Sohn.",
+        "en": "Buying for whom? Dativ: seinem Sohn."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-giv-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich zeige dir meine Wohnung.",
+        "Meine Wohnung zeige ich dir."
+      ],
+      "hint": "zeigen, du, meine Wohnung",
+      "translation": {
+        "ru": "Я покажу тебе свою квартиру.",
+        "en": "I will show you my flat."
+      },
+      "reason": {
+        "ru": "Кому: dir. Что: meine Wohnung.",
+        "en": "To whom: dir. What: meine Wohnung."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

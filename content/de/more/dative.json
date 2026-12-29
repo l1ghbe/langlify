@@ -1,0 +1,347 @@
+{
+  "skill": "de.case.dative",
+  "sources": [
+    "https://elon.io/grammar/german/articles/definite-declension-table",
+    "https://elon.io/grammar/german/pronouns/personal/accusative-dative"
+  ],
+  "exercises": [
+    {
+      "id": "de-xda-001",
+      "kind": "word",
+      "before": "Seit ",
+      "after": " Monat lerne ich Deutsch.",
+      "options": [
+        "ein",
+        "einen",
+        "einem"
+      ],
+      "accepted": [
+        "einem"
+      ],
+      "translation": {
+        "ru": "Я учу немецкий уже месяц.",
+        "en": "I have been learning German for a month."
+      },
+      "reason": {
+        "ru": "После seit всегда Dativ: der Monat, einem Monat.",
+        "en": "After seit it is always Dativ: der Monat, einem Monat."
+      },
+      "mistakes": {
+        "ein": {
+          "ru": "Ein Monat это из словаря. После seit оно меняется.",
+          "en": "Ein Monat is the dictionary form. After seit it changes."
+        },
+        "einen": {
+          "ru": "Einen это Akkusativ, а seit берёт Dativ.",
+          "en": "Einen is Akkusativ. Seit takes Dativ."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xda-002",
+      "kind": "word",
+      "before": "Der Schlüssel liegt in ",
+      "after": " Tasche.",
+      "options": [
+        "die",
+        "der",
+        "dem"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Ключ лежит в сумке.",
+        "en": "The key is in the bag."
+      },
+      "reason": {
+        "ru": "Где? Die Tasche, in der Tasche.",
+        "en": "Where? Die Tasche, in der Tasche."
+      },
+      "mistakes": {
+        "die": {
+          "ru": "In die Tasche это «куда», а ключ уже там.",
+          "en": "In die Tasche is “into”. The key is there already."
+        },
+        "dem": {
+          "ru": "Dem бывает у der и das. А это die Tasche.",
+          "en": "Dem comes from der or das. This is die Tasche."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xda-003",
+      "kind": "word",
+      "before": "Nach ",
+      "after": " Kurs gehe ich einkaufen.",
+      "options": [
+        "der",
+        "den",
+        "dem"
+      ],
+      "accepted": [
+        "dem"
+      ],
+      "translation": {
+        "ru": "После курса я иду за покупками.",
+        "en": "After the course I go shopping."
+      },
+      "reason": {
+        "ru": "Nach берёт Dativ: der Kurs, dem Kurs.",
+        "en": "Nach takes the Dativ: der Kurs, dem Kurs."
+      },
+      "mistakes": {
+        "der": {
+          "ru": "Der Kurs это из словаря. После nach он меняется.",
+          "en": "Der Kurs is the dictionary form. After nach it changes."
+        },
+        "den": {
+          "ru": "Den это Akkusativ, а nach берёт Dativ.",
+          "en": "Den is Akkusativ. Nach takes the Dativ."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xda-004",
+      "kind": "word",
+      "before": "Sie spricht oft mit ",
+      "after": " Nachbarn.",
+      "options": [
+        "ihre",
+        "ihren",
+        "ihrer"
+      ],
+      "accepted": [
+        "ihren"
+      ],
+      "translation": {
+        "ru": "Она часто говорит со своими соседями.",
+        "en": "She often talks to her neighbours."
+      },
+      "reason": {
+        "ru": "Соседей много, после mit: ihren Nachbarn.",
+        "en": "Several neighbours, after mit: ihren Nachbarn."
+      },
+      "mistakes": {
+        "ihre": {
+          "ru": "После mit нужен Dativ.",
+          "en": "Mit takes the Dativ."
+        },
+        "ihrer": {
+          "ru": "Ihrer было бы об одной женщине: mit ihrer Nachbarin.",
+          "en": "Ihrer would be one woman: mit ihrer Nachbarin."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xda-005",
+      "kind": "word",
+      "before": "Diese Schuhe gehören ",
+      "after": " Sohn.",
+      "options": [
+        "mein",
+        "meinen",
+        "meinem"
+      ],
+      "accepted": [
+        "meinem"
+      ],
+      "translation": {
+        "ru": "Эти ботинки моего сына.",
+        "en": "These shoes belong to my son."
+      },
+      "reason": {
+        "ru": "Gehören: принадлежат кому? Meinem Sohn.",
+        "en": "Gehören takes the Dativ: meinem Sohn."
+      },
+      "mistakes": {
+        "mein": {
+          "ru": "Mein Sohn это тот, кто сам действует.",
+          "en": "Mein Sohn is the one who does something."
+        },
+        "meinen": {
+          "ru": "Meinen это «кого», а gehören спрашивает «кому».",
+          "en": "Meinen is Akkusativ. Gehören takes the Dativ."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xda-006",
+      "kind": "word",
+      "before": "Kommst du gerade ",
+      "after": " Arbeit?",
+      "options": [
+        "von die",
+        "von der",
+        "aus die"
+      ],
+      "accepted": [
+        "von der"
+      ],
+      "translation": {
+        "ru": "Ты сейчас с работы?",
+        "en": "Are you just coming from work?"
+      },
+      "reason": {
+        "ru": "Von всегда берёт Dativ: von der Arbeit.",
+        "en": "Von always takes the Dativ: von der Arbeit."
+      },
+      "mistakes": {
+        "von die": {
+          "ru": "После von die становится der.",
+          "en": "After von, die becomes der."
+        },
+        "aus die": {
+          "ru": "Aus тоже берёт Dativ, а с работы идут von der Arbeit.",
+          "en": "Aus takes the Dativ too, and “from work” is von der Arbeit."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xda-007",
+      "kind": "word",
+      "before": "Der Film gefällt ",
+      "after": " nicht.",
+      "options": [
+        "meine Eltern",
+        "meinen Eltern",
+        "mein Eltern"
+      ],
+      "accepted": [
+        "meinen Eltern"
+      ],
+      "translation": {
+        "ru": "Моим родителям фильм не нравится.",
+        "en": "My parents do not like the film."
+      },
+      "reason": {
+        "ru": "Не нравится кому? Meinen Eltern.",
+        "en": "Gefallen takes the Dativ: meinen Eltern."
+      },
+      "mistakes": {
+        "meine Eltern": {
+          "ru": "«Мои родители» это не «моим». Здесь Dativ.",
+          "en": "Word for word the film does not please them, so it is Dativ."
+        },
+        "mein Eltern": {
+          "ru": "Eltern это двое, поэтому mein не подходит.",
+          "en": "Eltern are two people, so mein does not fit."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xda-008",
+      "kind": "order",
+      "accepted": [
+        "Wir fahren mit dem Auto zu den Großeltern.",
+        "Wir fahren zu den Großeltern mit dem Auto.",
+        "Mit dem Auto fahren wir zu den Großeltern.",
+        "Zu den Großeltern fahren wir mit dem Auto."
+      ],
+      "extra": [
+        "das"
+      ],
+      "translation": {
+        "ru": "Мы едем на машине к бабушке с дедушкой.",
+        "en": "We are going to our grandparents by car."
+      },
+      "reason": {
+        "ru": "Mit и zu берут Dativ: dem Auto, den Großeltern.",
+        "en": "Mit and zu take the Dativ: dem Auto, den Großeltern."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xda-009",
+      "kind": "correct",
+      "accepted": [
+        "Ich wohne bei meiner Tante."
+      ],
+      "wrong": "Ich wohne bei meine Tante.",
+      "translation": {
+        "ru": "Я живу у тёти.",
+        "en": "I live at my aunt's."
+      },
+      "reason": {
+        "ru": "После bei: meiner Tante.",
+        "en": "After bei: meiner Tante."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xda-010",
+      "kind": "translate",
+      "accepted": [
+        "Das Buch gehört mir.",
+        "Mir gehört das Buch."
+      ],
+      "hint": "das Buch, gehören, ich",
+      "translation": {
+        "ru": "Эта книга моя.",
+        "en": "The book belongs to me."
+      },
+      "reason": {
+        "ru": "Принадлежит кому? Mir.",
+        "en": "Gehören takes the Dativ: mir."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
