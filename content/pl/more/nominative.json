@@ -1,0 +1,716 @@
+{
+  "skill": "pl.case.nominative",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Mianownik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/nominative/forms-and-subject",
+    "https://elon.io/grammar/polish/cases/nominative/predicate-and-naming"
+  ],
+  "exercises": [
+    {
+      "id": "pl-nom-101",
+      "kind": "word",
+      "before": "Nasz ",
+      "after": " jest bardzo spokojny.",
+      "options": [
+        "dentysta",
+        "dentystę",
+        "dentysty"
+      ],
+      "accepted": [
+        "dentysta"
+      ],
+      "translation": {
+        "ru": "Наш зубной врач очень спокойный.",
+        "en": "Our dentist is very calm."
+      },
+      "reason": {
+        "ru": "Кто спокойный? Dentysta. Слово на -a, но это мужчина, поэтому nasz.",
+        "en": "He is the one who is calm, so the dictionary form stays. A man, even with -a: nasz dentysta."
+      },
+      "mistakes": {
+        "dentystę": {
+          "ru": "Dentystę видят или ждут: czekam na dentystę.",
+          "en": "Dentystę is for someone you see or wait for: czekam na dentystę."
+        },
+        "dentysty": {
+          "ru": "Dentysty это «к врачу, от врача»: idę do dentysty.",
+          "en": "Dentysty goes with do and od: idę do dentysty."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-102",
+      "kind": "word",
+      "before": "Na stole jest pieprz, a gdzie jest ",
+      "after": "?",
+      "options": [
+        "soli",
+        "solą",
+        "sól"
+      ],
+      "accepted": [
+        "sól"
+      ],
+      "translation": {
+        "ru": "На столе есть перец, а где соль?",
+        "en": "There is pepper on the table, but where is the salt?"
+      },
+      "reason": {
+        "ru": "Где что? Sól. На конце согласная, но это «она», как русская соль.",
+        "en": "The salt is what you ask about, so nothing changes: sól. It is feminine, although it ends in a consonant."
+      },
+      "mistakes": {
+        "soli": {
+          "ru": "Soli это «без соли»: bez soli.",
+          "en": "Soli is for salt that is missing: bez soli."
+        },
+        "solą": {
+          "ru": "Solą это «с солью»: z solą.",
+          "en": "Solą means “with salt”: z solą."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-103",
+      "kind": "word",
+      "before": "Twoje ",
+      "after": " jest bardzo jasne.",
+      "options": [
+        "mieszkania",
+        "mieszkanie",
+        "mieszkaniem"
+      ],
+      "accepted": [
+        "mieszkanie"
+      ],
+      "translation": {
+        "ru": "Твоя квартира очень светлая.",
+        "en": "Your flat is very bright."
+      },
+      "reason": {
+        "ru": "По-русски «она», а mieszkanie это «оно»: twoje mieszkanie jest jasne.",
+        "en": "Words in -e are neuter: twoje mieszkanie. The verb jest says that it is one."
+      },
+      "mistakes": {
+        "mieszkania": {
+          "ru": "Mieszkania это или «квартиры» (тогда są), или «нет квартиры».",
+          "en": "Mieszkania means several flats, and then the verb is są."
+        },
+        "mieszkaniem": {
+          "ru": "Mieszkaniem бывает после «перед» и «за»: przed mieszkaniem.",
+          "en": "Mieszkaniem follows przed or za: przed mieszkaniem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-104",
+      "kind": "word",
+      "before": "Podoba mi się ta ",
+      "after": ".",
+      "options": [
+        "piosenkę",
+        "piosenka",
+        "piosenki"
+      ],
+      "accepted": [
+        "piosenka"
+      ],
+      "translation": {
+        "ru": "Мне нравится эта песня.",
+        "en": "I like this song."
+      },
+      "reason": {
+        "ru": "Нравится что? Ta piosenka. После podoba mi się слово как в словаре.",
+        "en": "The song does the pleasing, so it keeps the dictionary form: ta piosenka."
+      },
+      "mistakes": {
+        "piosenkę": {
+          "ru": "Piosenkę поют и слышат, и рядом стоит tę: znam tę piosenkę.",
+          "en": "Piosenkę is for a song you know or sing: znam tę piosenkę."
+        },
+        "piosenki": {
+          "ru": "Piosenki это «песни», тогда было бы podobają mi się te piosenki.",
+          "en": "Piosenki is more than one: podobają mi się te piosenki."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-105",
+      "kind": "word",
+      "before": "Od wczoraj bolą mnie ",
+      "after": ".",
+      "options": [
+        "plecy",
+        "plecach",
+        "plecami"
+      ],
+      "accepted": [
+        "plecy"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Со вчерашнего дня у меня болит спина.",
+        "en": "My back has been hurting since yesterday."
+      },
+      "reason": {
+        "ru": "По-польски спина всегда во множественном числе: plecy, поэтому и глагол bolą.",
+        "en": "In Polish the back is always plural, so the verb is bolą: plecy."
+      },
+      "mistakes": {
+        "plecach": {
+          "ru": "Plecach это «на спине»: na plecach.",
+          "en": "Plecach means “on the back”: na plecach."
+        },
+        "plecami": {
+          "ru": "Plecami это «за спиной»: za plecami.",
+          "en": "Plecami goes with “behind”: za plecami."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-106",
+      "kind": "word",
+      "before": "Te ",
+      "after": " są stare, ale wygodne.",
+      "options": [
+        "krzesło",
+        "krzeseł",
+        "krzesła"
+      ],
+      "accepted": [
+        "krzesła"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Эти стулья старые, но удобные.",
+        "en": "These chairs are old but comfortable."
+      },
+      "reason": {
+        "ru": "Средний род, много: krzesło, krzesła. То же правило, что «окно, окна».",
+        "en": "Neuter words change -o to -a for more than one: krzesło, krzesła."
+      },
+      "mistakes": {
+        "krzesło": {
+          "ru": "Krzesło один стул: to krzesło jest stare.",
+          "en": "Krzesło is one chair: to krzesło jest stare."
+        },
+        "krzeseł": {
+          "ru": "Krzeseł говорят после чисел и «много»: pięć krzeseł.",
+          "en": "Krzeseł follows numbers and “a lot”: pięć krzeseł."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-107",
+      "kind": "word",
+      "before": "Gdzie są nasze ",
+      "after": "?",
+      "options": [
+        "walizkę",
+        "walizek",
+        "walizki"
+      ],
+      "accepted": [
+        "walizki"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Где наши чемоданы?",
+        "en": "Where are our suitcases?"
+      },
+      "reason": {
+        "ru": "Их несколько, и после k пишут -i: walizki.",
+        "en": "There are several. After k Polish writes -i, not -y: walizki."
+      },
+      "mistakes": {
+        "walizkę": {
+          "ru": "Walizkę берут, и она одна: biorę walizkę.",
+          "en": "Walizkę is one suitcase that you take: biorę walizkę."
+        },
+        "walizek": {
+          "ru": "Walizek говорят, когда их нет: nie ma walizek.",
+          "en": "Walizek is for suitcases that are not there: nie ma walizek."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-108",
+      "kind": "word",
+      "before": "Uważaj, te ",
+      "after": " są bardzo ostre!",
+      "options": [
+        "nożem",
+        "noże",
+        "noży"
+      ],
+      "accepted": [
+        "noże"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Осторожно, эти ножи очень острые!",
+        "en": "Careful, these knives are very sharp!"
+      },
+      "reason": {
+        "ru": "После ż во множественном числе -e: nóż, noże. И ó становится o.",
+        "en": "After ż the plural takes -e, and ó turns into o: nóż, noże."
+      },
+      "mistakes": {
+        "nożem": {
+          "ru": "Nożem режут: kroję nożem.",
+          "en": "Nożem means “with a knife”: kroję nożem."
+        },
+        "noży": {
+          "ru": "Noży говорят после числа или «нет»: pięć noży.",
+          "en": "Noży follows a number or “there are no”: pięć noży."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-109",
+      "kind": "word",
+      "before": "Moi ",
+      "after": " mają małego psa.",
+      "options": [
+        "sąsiedzi",
+        "sąsiadom",
+        "sąsiadów"
+      ],
+      "accepted": [
+        "sąsiedzi"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "У моих соседей маленькая собака.",
+        "en": "My neighbours have a small dog."
+      },
+      "reason": {
+        "ru": "Среди них есть мужчины: moi, и конец мягкий. Sąsiad, sąsiedzi: d стало dzi, а a стало e.",
+        "en": "A group with a man in it: moi, and a soft ending. Sąsiad, sąsiedzi: d turns into dzi and a into e."
+      },
+      "mistakes": {
+        "sąsiadom": {
+          "ru": "Sąsiadom помогают: pomagam sąsiadom.",
+          "en": "Sąsiadom is for people you help: pomagam sąsiadom."
+        },
+        "sąsiadów": {
+          "ru": "Sąsiadów видят или считают: znam sąsiadów.",
+          "en": "Sąsiadów is for people you know or count: znam sąsiadów."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-110",
+      "kind": "word",
+      "before": "W naszej firmie pracują ",
+      "after": " i Hiszpanie.",
+      "options": [
+        "Polacy",
+        "Polakiem",
+        "Polaków"
+      ],
+      "accepted": [
+        "Polacy"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "В нашей фирме работают поляки и испанцы.",
+        "en": "Poles and Spaniards work in our company."
+      },
+      "reason": {
+        "ru": "Люди, поэтому k становится c: Polak, Polacy.",
+        "en": "For people k turns into c: Polak, Polacy."
+      },
+      "mistakes": {
+        "Polakiem": {
+          "ru": "Polakiem быть: jestem Polakiem. И это один человек.",
+          "en": "Polakiem is one man, after jestem: jestem Polakiem."
+        },
+        "Polaków": {
+          "ru": "Polaków видят или считают: pięciu Polaków.",
+          "en": "Polaków is for people you see or count: pięciu Polaków."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-111",
+      "kind": "word",
+      "before": "Twoi ",
+      "after": " są już dorośli.",
+      "options": [
+        "synom",
+        "synów",
+        "synowie"
+      ],
+      "accepted": [
+        "synowie"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Твои сыновья уже взрослые.",
+        "en": "Your sons are already grown up."
+      },
+      "reason": {
+        "ru": "У слов о семье часто -owie: syn, synowie. Похоже на «сыновья».",
+        "en": "Some family words take -owie: syn, synowie."
+      },
+      "mistakes": {
+        "synom": {
+          "ru": "Synom дают или помогают: pomagam synom.",
+          "en": "Synom is for giving and helping: pomagam synom."
+        },
+        "synów": {
+          "ru": "Synów имеют: mam dwóch synów.",
+          "en": "Synów is for sons you have: mam dwóch synów."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-112",
+      "kind": "word",
+      "before": "Rano w parku głośno śpiewają ",
+      "after": ".",
+      "options": [
+        "ptaków",
+        "ptaki",
+        "ptakami"
+      ],
+      "accepted": [
+        "ptaki"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Утром в парке громко поют птицы.",
+        "en": "Birds sing loudly in the park in the morning."
+      },
+      "reason": {
+        "ru": "Животные меняются как вещи, а не как люди: ptak, ptaki.",
+        "en": "Animals follow things, not people: ptak, ptaki."
+      },
+      "mistakes": {
+        "ptaków": {
+          "ru": "Ptaków говорят после «много» и чисел: dużo ptaków.",
+          "en": "Ptaków follows “a lot” and numbers: dużo ptaków."
+        },
+        "ptakami": {
+          "ru": "Ptakami интересуются: interesuję się ptakami.",
+          "en": "Ptakami goes with “to be interested in”: interesuję się ptakami."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-113",
+      "kind": "word",
+      "before": "Ci ",
+      "after": " jeżdżą za szybko.",
+      "options": [
+        "kierowca",
+        "kierowcy",
+        "kierowców"
+      ],
+      "accepted": [
+        "kierowcy"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Эти водители ездят слишком быстро.",
+        "en": "These drivers drive too fast."
+      },
+      "reason": {
+        "ru": "Мужчины на -ca: kierowca, kierowcy. Ci подсказывает, что их несколько.",
+        "en": "Men in -ca take -cy when there are several. Ci means “these”: ci kierowcy."
+      },
+      "mistakes": {
+        "kierowca": {
+          "ru": "Kierowca один: ten kierowca jeździ.",
+          "en": "Kierowca is one man: ten kierowca jeździ."
+        },
+        "kierowców": {
+          "ru": "Kierowców ищут или видят: szukamy kierowców.",
+          "en": "Kierowców is for drivers you look for: szukamy kierowców."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-114",
+      "kind": "word",
+      "before": "Wszyscy moi ",
+      "after": " lubią piłkę nożną.",
+      "options": [
+        "koledzy",
+        "kolegom",
+        "kolegów"
+      ],
+      "accepted": [
+        "koledzy"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Все мои приятели любят футбол.",
+        "en": "All my friends like football."
+      },
+      "reason": {
+        "ru": "Kolega, koledzy: перед мягким окончанием g становится dz.",
+        "en": "Before the soft ending g turns into dz: kolega, koledzy."
+      },
+      "mistakes": {
+        "kolegom": {
+          "ru": "Kolegom помогают: pomagam kolegom.",
+          "en": "Kolegom is for helping them: pomagam kolegom."
+        },
+        "kolegów": {
+          "ru": "Kolegów имеют или ждут: czekam na kolegów.",
+          "en": "Kolegów is for friends you wait for: czekam na kolegów."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-115",
+      "kind": "order",
+      "accepted": [
+        "Te jabłka są bardzo słodkie."
+      ],
+      "extra": [
+        "jabłko",
+        "słodki"
+      ],
+      "translation": {
+        "ru": "Эти яблоки очень сладкие.",
+        "en": "These apples are very sweet."
+      },
+      "reason": {
+        "ru": "Много и средний род: te jabłka, słodkie.",
+        "en": "Neuter and more than one: te jabłka, słodkie."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-116",
+      "kind": "order",
+      "accepted": [
+        "Gdzie mieszkają twoi dziadkowie?",
+        "Gdzie twoi dziadkowie mieszkają?"
+      ],
+      "extra": [
+        "twoje",
+        "mieszka"
+      ],
+      "translation": {
+        "ru": "Где живут твои бабушка и дедушка?",
+        "en": "Where do your grandparents live?"
+      },
+      "reason": {
+        "ru": "Dziadkowie это и дедушка, и бабушка вместе. Среди них мужчина, поэтому twoi.",
+        "en": "Dziadkowie are both grandparents. There is a man among them, so twoi."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-117",
+      "kind": "correct",
+      "accepted": [
+        "To są moi rodzice."
+      ],
+      "wrong": "To są moje rodzice.",
+      "translation": {
+        "ru": "Это мои родители.",
+        "en": "These are my parents."
+      },
+      "reason": {
+        "ru": "О людях, среди которых есть мужчина, говорят moi. Moje подходит вещам и женщинам: moje buty, moje siostry.",
+        "en": "For people with a man among them it is moi. Moje is for things and women: moje buty, moje siostry."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-118",
+      "kind": "correct",
+      "accepted": [
+        "Ten pies jest głodny."
+      ],
+      "wrong": "Ta pies jest głodny.",
+      "translation": {
+        "ru": "Эта собака голодная.",
+        "en": "This dog is hungry."
+      },
+      "reason": {
+        "ru": "По-русски собака «она», а pies это «он»: ten pies, głodny.",
+        "en": "Pies ends in a consonant, so it is masculine: ten pies, głodny."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-119",
+      "kind": "correct",
+      "accepted": [
+        "W tym hotelu mieszkają Polacy i Niemcy."
+      ],
+      "wrong": "W tym hotelu mieszkają Polaki i Niemcy.",
+      "translation": {
+        "ru": "В этой гостинице живут поляки и немцы.",
+        "en": "Poles and Germans are staying at this hotel."
+      },
+      "reason": {
+        "ru": "Русское «поляки» подсказывает k, но у людей k становится c: Polacy.",
+        "en": "Things and animals keep the k: ptaki. For people it turns into c: Polacy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-120",
+      "kind": "translate",
+      "accepted": [
+        "Gdzie są moje okulary?",
+        "Gdzie moje okulary?",
+        "Gdzie moje okulary są?"
+      ],
+      "hint": "gdzie, mój, okulary",
+      "translation": {
+        "ru": "Где мои очки?",
+        "en": "Where are my glasses?"
+      },
+      "reason": {
+        "ru": "Очки всегда во множественном числе, как в русском: są moje okulary.",
+        "en": "Glasses are always plural, as in English: są moje okulary."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nom-121",
+      "kind": "translate",
+      "accepted": [
+        "Te kubki są czyste."
+      ],
+      "hint": "ten, kubek, czysty",
+      "translation": {
+        "ru": "Эти кружки чистые.",
+        "en": "These mugs are clean."
+      },
+      "reason": {
+        "ru": "Kubek, kubki: e исчезает, а после k стоит -i. Глагол są не пропускают.",
+        "en": "Kubek, kubki: the e drops out, and after k you write -i."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

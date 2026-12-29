@@ -1,0 +1,691 @@
+{
+  "skill": "pl.case.locative",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Miejscownik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/locative/forms",
+    "https://elon.io/grammar/polish/cases/locative/summary",
+    "https://elon.io/grammar/polish/cases/locative/location-w-na"
+  ],
+  "exercises": [
+    {
+      "id": "pl-loc-101",
+      "kind": "word",
+      "before": "Masło jest w ",
+      "after": ".",
+      "options": [
+        "lodówce",
+        "lodówkę",
+        "lodówki"
+      ],
+      "accepted": [
+        "lodówce"
+      ],
+      "translation": {
+        "ru": "Масло в холодильнике.",
+        "en": "The butter is in the fridge."
+      },
+      "reason": {
+        "ru": "Где? Холодильник по-польски «она»: lodówka, а k перед -e становится c.",
+        "en": "Where is it? Before -e the k turns into c: lodówka, w lodówce."
+      },
+      "mistakes": {
+        "lodówkę": {
+          "ru": "Lodówkę открывают: otwieram lodówkę.",
+          "en": "Lodówkę is for a fridge you open: otwieram lodówkę."
+        },
+        "lodówki": {
+          "ru": "Do lodówki кладут: wkładam mleko do lodówki.",
+          "en": "Lodówki follows do: wkładam mleko do lodówki."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-102",
+      "kind": "word",
+      "before": "Latem jemy kolację w ",
+      "after": ".",
+      "options": [
+        "ogród",
+        "ogrodu",
+        "ogrodzie"
+      ],
+      "accepted": [
+        "ogrodzie"
+      ],
+      "translation": {
+        "ru": "Летом мы ужинаем в саду.",
+        "en": "In summer we have dinner in the garden."
+      },
+      "reason": {
+        "ru": "Где? Ogród: ó становится o, а d становится dzi.",
+        "en": "Two changes at once: ó turns into o, and d into dzi: ogrodzie."
+      },
+      "mistakes": {
+        "ogród": {
+          "ru": "Ogród это слово как в словаре: mamy ogród.",
+          "en": "Ogród is the dictionary form: mamy ogród."
+        },
+        "ogrodu": {
+          "ru": "Do ogrodu идут: idę do ogrodu.",
+          "en": "Ogrodu follows do: idę do ogrodu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-103",
+      "kind": "word",
+      "before": "Wczoraj byliśmy w ",
+      "after": ".",
+      "options": [
+        "teatr",
+        "teatrze",
+        "teatru"
+      ],
+      "accepted": [
+        "teatrze"
+      ],
+      "translation": {
+        "ru": "Вчера мы были в театре.",
+        "en": "Yesterday we were at the theatre."
+      },
+      "reason": {
+        "ru": "Где? Буква r перед -e становится rz: teatrze.",
+        "en": "Where? Before -e the r turns into rz: teatrze."
+      },
+      "mistakes": {
+        "teatr": {
+          "ru": "Teatr это слово как в словаре: lubię teatr.",
+          "en": "Teatr is the dictionary form: lubię teatr."
+        },
+        "teatru": {
+          "ru": "Do teatru идут: idziemy do teatru.",
+          "en": "Teatru follows do: idziemy do teatru."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-104",
+      "kind": "word",
+      "before": "Cały czas myślę o ",
+      "after": ".",
+      "options": [
+        "urlop",
+        "urlopie",
+        "urlopem"
+      ],
+      "accepted": [
+        "urlopie"
+      ],
+      "translation": {
+        "ru": "Я всё время думаю об отпуске.",
+        "en": "I think about my holiday all the time."
+      },
+      "reason": {
+        "ru": "О чём? Urlop-ie: i только смягчает p.",
+        "en": "About what? The i only makes the p soft: urlopie."
+      },
+      "mistakes": {
+        "urlop": {
+          "ru": "O urlop просят начальника: proszę o urlop. А думают o urlopie.",
+          "en": "O urlop is for asking the boss for it. When you think about it, it is o urlopie."
+        },
+        "urlopem": {
+          "ru": "Urlopem бывает после «перед»: przed urlopem.",
+          "en": "Urlopem follows przed: przed urlopem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-105",
+      "kind": "word",
+      "before": "Po ",
+      "after": " idę do pracy.",
+      "options": [
+        "śniadaniu",
+        "śniadanie",
+        "śniadania"
+      ],
+      "accepted": [
+        "śniadaniu"
+      ],
+      "translation": {
+        "ru": "После завтрака я иду на работу.",
+        "en": "After breakfast I go to work."
+      },
+      "reason": {
+        "ru": "После чего? Мягкие слова на -e берут -u: śniadaniu.",
+        "en": "After what? Soft words in -e take -u: śniadaniu."
+      },
+      "mistakes": {
+        "śniadanie": {
+          "ru": "Śniadanie едят: jem śniadanie.",
+          "en": "Śniadanie is what you eat: jem śniadanie."
+        },
+        "śniadania": {
+          "ru": "По-русски «после завтрака», но po просит другое окончание: śniadaniu.",
+          "en": "Śniadania follows do and bez. After po it is śniadaniu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-106",
+      "kind": "word",
+      "before": "Pani doktor jest w ",
+      "after": ".",
+      "options": [
+        "gabinet",
+        "gabinetu",
+        "gabinecie"
+      ],
+      "accepted": [
+        "gabinecie"
+      ],
+      "translation": {
+        "ru": "Врач в кабинете. (Женщина.)",
+        "en": "The doctor is in her office."
+      },
+      "reason": {
+        "ru": "Где? Буква t перед -e становится ci: gabinecie.",
+        "en": "Where? Before -e the t turns into ci: gabinecie."
+      },
+      "mistakes": {
+        "gabinet": {
+          "ru": "Gabinet это слово как в словаре: to jest gabinet.",
+          "en": "Gabinet is the dictionary form: to jest gabinet."
+        },
+        "gabinetu": {
+          "ru": "Do gabinetu входят: proszę wejść do gabinetu.",
+          "en": "Gabinetu follows do: proszę wejść do gabinetu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-107",
+      "kind": "word",
+      "before": "Na ",
+      "after": " leży śnieg.",
+      "options": [
+        "drogę",
+        "drogi",
+        "drodze"
+      ],
+      "accepted": [
+        "drodze"
+      ],
+      "translation": {
+        "ru": "На дороге лежит снег.",
+        "en": "There is snow on the road."
+      },
+      "reason": {
+        "ru": "Где? Буква g перед -e становится dz: droga, drodze.",
+        "en": "Where? Before -e the g turns into dz: droga, na drodze."
+      },
+      "mistakes": {
+        "drogę": {
+          "ru": "O drogę спрашивают: pytam o drogę.",
+          "en": "Drogę is for asking the way: pytam o drogę."
+        },
+        "drogi": {
+          "ru": "Drogi говорят, когда её нет: nie ma drogi.",
+          "en": "Drogi goes with “there is no”: nie ma drogi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-108",
+      "kind": "word",
+      "before": "Jesienią w ",
+      "after": " jest dużo grzybów.",
+      "options": [
+        "las",
+        "lesie",
+        "lasu"
+      ],
+      "accepted": [
+        "lesie"
+      ],
+      "translation": {
+        "ru": "Осенью в лесу много грибов.",
+        "en": "In autumn there are a lot of mushrooms in the forest."
+      },
+      "reason": {
+        "ru": "Где? Las меняется внутри: a становится e, w lesie. Похоже на miasto, w mieście.",
+        "en": "Where? The a inside turns into e, as in miasto, w mieście: las, w lesie."
+      },
+      "mistakes": {
+        "las": {
+          "ru": "Las это слово как в словаре. Где? W lesie.",
+          "en": "Las is the dictionary form. For “where” it is w lesie."
+        },
+        "lasu": {
+          "ru": "По-русски «в лесу», поэтому так и тянет к -u. Но lasu бывает после do: do lasu.",
+          "en": "Lasu follows do: do lasu, “to the forest”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-109",
+      "kind": "word",
+      "before": "Latem byliśmy u babci na ",
+      "after": ".",
+      "options": [
+        "wsi",
+        "wieś",
+        "wsią"
+      ],
+      "accepted": [
+        "wsi"
+      ],
+      "translation": {
+        "ru": "Летом мы были у бабушки в деревне.",
+        "en": "In summer we were at our grandma’s in the country."
+      },
+      "reason": {
+        "ru": "Wieś теряет гласную: na wsi. И по-польски «на деревне», а не «в».",
+        "en": "Wieś loses its vowel: na wsi. Polish says “on” the country, na."
+      },
+      "mistakes": {
+        "wieś": {
+          "ru": "Na wieś едут: jedziemy na wieś.",
+          "en": "Na wieś is for going there: jedziemy na wieś."
+        },
+        "wsią": {
+          "ru": "Wsią бывает после «за»: za wsią.",
+          "en": "Wsią follows za, “behind”: za wsią."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-110",
+      "kind": "word",
+      "before": "W tym ",
+      "after": " zawsze jest ciepło.",
+      "options": [
+        "kraju",
+        "kraj",
+        "krajem"
+      ],
+      "accepted": [
+        "kraju"
+      ],
+      "translation": {
+        "ru": "В этой стране всегда тепло.",
+        "en": "It is always warm in this country."
+      },
+      "reason": {
+        "ru": "Kraj мужского рода и мягкий, поэтому -u: w kraju.",
+        "en": "Kraj is masculine and ends in a soft sound, so -u: w kraju."
+      },
+      "mistakes": {
+        "kraj": {
+          "ru": "Kraj это слово как в словаре: to piękny kraj.",
+          "en": "Kraj is the dictionary form: to piękny kraj."
+        },
+        "krajem": {
+          "ru": "Krajem бывает после jest: Polska jest krajem.",
+          "en": "Krajem goes with jest: Polska jest krajem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-111",
+      "kind": "word",
+      "before": "W naszych ",
+      "after": " jest zimno.",
+      "options": [
+        "pokoje",
+        "pokojami",
+        "pokojach"
+      ],
+      "accepted": [
+        "pokojach"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "В наших комнатах холодно.",
+        "en": "It is cold in our rooms."
+      },
+      "reason": {
+        "ru": "Много: у всех слов -ach. И ó снова становится o: pokojach.",
+        "en": "More than one: every word takes -ach. And ó turns into o: pokojach."
+      },
+      "mistakes": {
+        "pokoje": {
+          "ru": "Pokoje называет их: to są nasze pokoje.",
+          "en": "Pokoje names them: to są nasze pokoje."
+        },
+        "pokojami": {
+          "ru": "Pokojami бывает после «между»: między pokojami.",
+          "en": "Pokojami follows między, “between”: między pokojami."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-112",
+      "kind": "word",
+      "before": "Mam urodziny w ",
+      "after": ".",
+      "options": [
+        "marzec",
+        "marcu",
+        "marca"
+      ],
+      "accepted": [
+        "marcu"
+      ],
+      "translation": {
+        "ru": "Мой день рождения в марте.",
+        "en": "My birthday is in March."
+      },
+      "reason": {
+        "ru": "Когда? Marzec, w marcu: e исчезает, а rz становится r.",
+        "en": "When? The e drops out and rz turns back into r: marzec, w marcu."
+      },
+      "mistakes": {
+        "marzec": {
+          "ru": "Marzec это название месяца. После w: marcu.",
+          "en": "Marzec only names the month. After w it is marcu."
+        },
+        "marca": {
+          "ru": "Marca говорят с датой: piąty marca.",
+          "en": "Marca goes with a date: piąty marca."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-113",
+      "kind": "word",
+      "before": "Opowiedz mi o swoich ",
+      "after": ".",
+      "options": [
+        "dzieci",
+        "dzieciach",
+        "dziećmi"
+      ],
+      "accepted": [
+        "dzieciach"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Расскажи мне о своих детях.",
+        "en": "Tell me about your children."
+      },
+      "reason": {
+        "ru": "О ком? Dzieci-ach, как «дет-ях».",
+        "en": "About whom? The plural is always -ach: dzieciach."
+      },
+      "mistakes": {
+        "dzieci": {
+          "ru": "Dzieci имеют: mam dzieci.",
+          "en": "Dzieci is for having them: mam dzieci."
+        },
+        "dziećmi": {
+          "ru": "Dziećmi это «с детьми»: z dziećmi.",
+          "en": "Dziećmi means “with the children”: z dziećmi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-114",
+      "kind": "word",
+      "before": "W tym roku spędzamy urlop we ",
+      "after": ".",
+      "options": [
+        "Włoszech",
+        "Włochy",
+        "Włoch"
+      ],
+      "accepted": [
+        "Włoszech"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "В этом году мы проводим отпуск в Италии.",
+        "en": "This year we are spending our holiday in Italy."
+      },
+      "reason": {
+        "ru": "Исключение, как w Niemczech: we Włoszech.",
+        "en": "An odd one, like w Niemczech: we Włoszech."
+      },
+      "mistakes": {
+        "Włochy": {
+          "ru": "Włochy это название страны: lubię Włochy.",
+          "en": "Włochy is the name of the country: lubię Włochy."
+        },
+        "Włoch": {
+          "ru": "Do Włoch едут: jedziemy do Włoch.",
+          "en": "Włoch is for going there: jedziemy do Włoch."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-115",
+      "kind": "order",
+      "accepted": [
+        "Zdjęcia wiszą na ścianie.",
+        "Na ścianie wiszą zdjęcia.",
+        "Zdjęcia na ścianie wiszą."
+      ],
+      "extra": [
+        "ściana",
+        "ścianę"
+      ],
+      "translation": {
+        "ru": "Фотографии висят на стене.",
+        "en": "The photos are hanging on the wall."
+      },
+      "reason": {
+        "ru": "Где? Na ścianie. Если вешать, то куда? Na ścianę.",
+        "en": "Where are they? Na ścianie. Na ścianę is for putting them there."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-116",
+      "kind": "order",
+      "accepted": [
+        "W tym tygodniu nie pracuję.",
+        "Nie pracuję w tym tygodniu."
+      ],
+      "extra": [
+        "tydzień"
+      ],
+      "translation": {
+        "ru": "На этой неделе я не работаю.",
+        "en": "I am not working this week."
+      },
+      "reason": {
+        "ru": "Когда? Tydzień меняется сильно: w tygodniu.",
+        "en": "When? Tydzień changes a lot: w tygodniu."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-117",
+      "kind": "correct",
+      "accepted": [
+        "Klucze są w mojej kieszeni."
+      ],
+      "wrong": "Klucze są w mojej kieszeń.",
+      "translation": {
+        "ru": "Ключи в моём кармане.",
+        "en": "The keys are in my pocket."
+      },
+      "reason": {
+        "ru": "Где? Kieszeń это «она» и мягкая, поэтому -i: kieszeni.",
+        "en": "Where? Kieszeń is feminine and ends in a soft sound: kieszeni."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-118",
+      "kind": "correct",
+      "accepted": [
+        "Mój kolega pracuje w banku."
+      ],
+      "wrong": "Mój kolega pracuje w bank.",
+      "translation": {
+        "ru": "Мой приятель работает в банке.",
+        "en": "My friend works in a bank."
+      },
+      "reason": {
+        "ru": "Где? По-русски -е, а после польского k у мужских слов -u: w banku.",
+        "en": "Where? After k masculine words take -u: w banku."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-119",
+      "kind": "translate",
+      "accepted": [
+        "Mój paszport jest w plecaku.",
+        "W plecaku jest mój paszport.",
+        "Paszport jest w plecaku.",
+        "Mój paszport jest w moim plecaku."
+      ],
+      "hint": "mój, paszport, być, w, plecak",
+      "translation": {
+        "ru": "Мой паспорт в рюкзаке.",
+        "en": "My passport is in the backpack."
+      },
+      "reason": {
+        "ru": "Где? После k у мужских слов -u: plecaku.",
+        "en": "Where? After k masculine words take -u: plecaku."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-loc-120",
+      "kind": "translate",
+      "accepted": [
+        "Ania jest w szpitalu.",
+        "W szpitalu jest Ania."
+      ],
+      "hint": "Ania, być, w, szpital",
+      "translation": {
+        "ru": "Аня в больнице.",
+        "en": "Ania is in hospital."
+      },
+      "reason": {
+        "ru": "По-русски больница «она», а szpital «он». После l берёт -u: szpitalu.",
+        "en": "Szpital is masculine, and after l it takes -u: szpitalu."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

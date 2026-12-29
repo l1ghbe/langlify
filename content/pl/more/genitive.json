@@ -1,0 +1,699 @@
+{
+  "skill": "pl.case.genitive",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Dope%C5%82niacz_(przypadek)",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/genitive/forms",
+    "https://elon.io/grammar/polish/cases/genitive/of-negation",
+    "https://elon.io/grammar/polish/prepositions/overview",
+    "https://www.lingq.com/pl/grammar-resource/polish/noun-cases/"
+  ],
+  "exercises": [
+    {
+      "id": "pl-gen-101",
+      "kind": "word",
+      "before": "Moje dzieci nie lubią ",
+      "after": ".",
+      "options": [
+        "zimy",
+        "zimę",
+        "zimą"
+      ],
+      "accepted": [
+        "zimy"
+      ],
+      "translation": {
+        "ru": "Мои дети не любят зиму.",
+        "en": "My children do not like winter."
+      },
+      "reason": {
+        "ru": "Lubię zimę, но с «не» окончание другое: nie lubię zimy.",
+        "en": "You like zimę, but “not” changes the ending: nie lubię zimy."
+      },
+      "mistakes": {
+        "zimę": {
+          "ru": "Zimę верно без «не»: lubię zimę.",
+          "en": "Zimę is right without “not”: lubię zimę."
+        },
+        "zimą": {
+          "ru": "Zimą это «зимой»: zimą jest zimno.",
+          "en": "Zimą means “in winter”: zimą jest zimno."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-102",
+      "kind": "word",
+      "before": "W niedzielę jedziemy do ",
+      "after": ".",
+      "options": [
+        "las",
+        "lesie",
+        "lasu"
+      ],
+      "accepted": [
+        "lasu"
+      ],
+      "translation": {
+        "ru": "В воскресенье мы едем в лес.",
+        "en": "On Sunday we are going to the forest."
+      },
+      "reason": {
+        "ru": "После do у многих мест -u: las, lasu.",
+        "en": "After do many places take -u: las, lasu."
+      },
+      "mistakes": {
+        "las": {
+          "ru": "Las это слово как в словаре. После do: lasu.",
+          "en": "Las is the dictionary form. After do it is lasu."
+        },
+        "lesie": {
+          "ru": "Lesie говорят, когда ты уже там: w lesie.",
+          "en": "Lesie is for being there already: w lesie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-103",
+      "kind": "word",
+      "before": "Nie ma już ",
+      "after": ".",
+      "options": [
+        "masło",
+        "masła",
+        "masłem"
+      ],
+      "accepted": [
+        "masła"
+      ],
+      "translation": {
+        "ru": "Масла больше нет.",
+        "en": "There is no butter left."
+      },
+      "reason": {
+        "ru": "Чего нет? Масла: masło, masła. Как в русском.",
+        "en": "The butter is missing. Neuter -o turns into -a: masła."
+      },
+      "mistakes": {
+        "masło": {
+          "ru": "Masło это слово как в словаре: masło jest w lodówce.",
+          "en": "Masło is the dictionary form: masło jest w lodówce."
+        },
+        "masłem": {
+          "ru": "Masłem это «с маслом»: chleb z masłem.",
+          "en": "Masłem means “with butter”: chleb z masłem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-104",
+      "kind": "word",
+      "before": "Poproszę szklankę ",
+      "after": ".",
+      "options": [
+        "sok",
+        "soku",
+        "sokiem"
+      ],
+      "accepted": [
+        "soku"
+      ],
+      "translation": {
+        "ru": "Стакан сока, пожалуйста.",
+        "en": "A glass of juice, please."
+      },
+      "reason": {
+        "ru": "Стакан чего? Soku. Напитки и другие вещества берут -u.",
+        "en": "A glass of what? Drinks and materials often take -u: soku."
+      },
+      "mistakes": {
+        "sok": {
+          "ru": "Sok просят без стакана: poproszę sok.",
+          "en": "Sok is right without the glass: poproszę sok."
+        },
+        "sokiem": {
+          "ru": "Sokiem это «с соком»: szklanka z sokiem.",
+          "en": "Sokiem means “with juice”: szklanka z sokiem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-105",
+      "kind": "word",
+      "before": "Jaki jest numer twojego ",
+      "after": "?",
+      "options": [
+        "pokoju",
+        "pokój",
+        "pokojem"
+      ],
+      "accepted": [
+        "pokoju"
+      ],
+      "translation": {
+        "ru": "Какой номер твоей комнаты?",
+        "en": "What is your room number?"
+      },
+      "reason": {
+        "ru": "Номер чего? Pokój, pokoju: ó становится o.",
+        "en": "The number of what? In pokój the ó turns into o: pokoju."
+      },
+      "mistakes": {
+        "pokój": {
+          "ru": "Pokój это слово как в словаре: to mój pokój.",
+          "en": "Pokój is the dictionary form: to mój pokój."
+        },
+        "pokojem": {
+          "ru": "Pokojem бывает после «перед»: przed pokojem.",
+          "en": "Pokojem follows przed, “in front of”: przed pokojem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-106",
+      "kind": "word",
+      "before": "Mój kot boi się ",
+      "after": ".",
+      "options": [
+        "burzę",
+        "burzą",
+        "burzy"
+      ],
+      "accepted": [
+        "burzy"
+      ],
+      "translation": {
+        "ru": "Мой кот боится грозы.",
+        "en": "My cat is afraid of storms."
+      },
+      "reason": {
+        "ru": "Боится чего? Burzy. После rz остаётся -y.",
+        "en": "What you are afraid of takes this ending: burza, burzy."
+      },
+      "mistakes": {
+        "burzę": {
+          "ru": "Burzę видят или слышат: słyszę burzę.",
+          "en": "Burzę is for a storm you hear: słyszę burzę."
+        },
+        "burzą": {
+          "ru": "Burzą бывает после «перед»: przed burzą.",
+          "en": "Burzą follows przed, “before”: przed burzą."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-107",
+      "kind": "word",
+      "before": "Czy to jest samochód twojego ",
+      "after": "?",
+      "options": [
+        "ojciec",
+        "ojcu",
+        "ojca"
+      ],
+      "accepted": [
+        "ojca"
+      ],
+      "translation": {
+        "ru": "Это машина твоего отца?",
+        "en": "Is this your father’s car?"
+      },
+      "reason": {
+        "ru": "Чья? Ojciec, ojca: гласные исчезают, а конец как у brata.",
+        "en": "Whose car? Ojciec becomes short: ojca."
+      },
+      "mistakes": {
+        "ojciec": {
+          "ru": "Ojciec это «кто»: mój ojciec pracuje.",
+          "en": "Ojciec is the one who does something: mój ojciec pracuje."
+        },
+        "ojcu": {
+          "ru": "Ojcu дают или помогают: pomagam ojcu.",
+          "en": "Ojcu is for giving and helping: pomagam ojcu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-108",
+      "kind": "word",
+      "before": "Właśnie wracam od ",
+      "after": ".",
+      "options": [
+        "dentystę",
+        "dentysty",
+        "dentystą"
+      ],
+      "accepted": [
+        "dentysty"
+      ],
+      "translation": {
+        "ru": "Я как раз возвращаюсь от зубного врача.",
+        "en": "I am just on my way back from the dentist."
+      },
+      "reason": {
+        "ru": "От кого? Мужчины на -a меняются как kawa: dentysty.",
+        "en": "From whom? Men in -a change like kawa: dentysty."
+      },
+      "mistakes": {
+        "dentystę": {
+          "ru": "Dentystę ждут или знают: znam dobrego dentystę.",
+          "en": "Dentystę is for a dentist you know: znam dobrego dentystę."
+        },
+        "dentystą": {
+          "ru": "Dentystą быть: chcę być dentystą.",
+          "en": "Dentystą is for being one: chcę być dentystą."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-109",
+      "kind": "word",
+      "before": "Pracuję tutaj od ",
+      "after": ".",
+      "options": [
+        "stycznia",
+        "styczeń",
+        "styczniu"
+      ],
+      "accepted": [
+        "stycznia"
+      ],
+      "translation": {
+        "ru": "Я работаю здесь с января.",
+        "en": "I have been working here since January."
+      },
+      "reason": {
+        "ru": "С какого времени? Od stycznia: месяцы мужского рода берут -a.",
+        "en": "Od means “since”. Most months take -a, and the e drops out: stycznia."
+      },
+      "mistakes": {
+        "styczeń": {
+          "ru": "Styczeń это название месяца. После od: stycznia.",
+          "en": "Styczeń only names the month. After od it is stycznia."
+        },
+        "styczniu": {
+          "ru": "Styczniu говорят после w: w styczniu.",
+          "en": "Styczniu follows w, “in”: w styczniu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-110",
+      "kind": "word",
+      "before": "W lodówce jest tylko pięć ",
+      "after": ".",
+      "options": [
+        "jajek",
+        "jajka",
+        "jajkami"
+      ],
+      "accepted": [
+        "jajek"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "В холодильнике только пять яиц.",
+        "en": "There are only five eggs in the fridge."
+      },
+      "reason": {
+        "ru": "После пяти «чего?», окончание исчезает и появляется e: jajek.",
+        "en": "From five up the ending disappears, and an e slips in: jajek."
+      },
+      "mistakes": {
+        "jajka": {
+          "ru": "Jajka подходит к 2, 3 и 4: trzy jajka.",
+          "en": "Jajka goes with two, three and four: trzy jajka."
+        },
+        "jajkami": {
+          "ru": "Jajkami это «с яйцами»: kanapka z jajkami.",
+          "en": "Jajkami means “with eggs”: kanapka z jajkami."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-111",
+      "kind": "word",
+      "before": "Mam do ciebie kilka ",
+      "after": ".",
+      "options": [
+        "pytania",
+        "pytaniom",
+        "pytań"
+      ],
+      "accepted": [
+        "pytań"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "У меня к тебе несколько вопросов.",
+        "en": "I have a few questions for you."
+      },
+      "reason": {
+        "ru": "После kilka «чего?»: pytanie, pytań.",
+        "en": "Kilka means “a few” and works like five: the ending goes, pytań."
+      },
+      "mistakes": {
+        "pytania": {
+          "ru": "Pytania это «вопросы»: to są moje pytania.",
+          "en": "Pytania simply names them: to są moje pytania."
+        },
+        "pytaniom": {
+          "ru": "Pytaniom отвечает на «чему?». После kilka: pytań.",
+          "en": "Pytaniom means “to the questions”. After kilka it is pytań."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-112",
+      "kind": "word",
+      "before": "Przepraszam, w tym autobusie nie ma wolnych ",
+      "after": ".",
+      "options": [
+        "miejsca",
+        "miejsc",
+        "miejscami"
+      ],
+      "accepted": [
+        "miejsc"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Извините, в этом автобусе нет свободных мест.",
+        "en": "Sorry, there are no free seats on this bus."
+      },
+      "reason": {
+        "ru": "Нет чего? Miejsc: средний род теряет окончание, как «мест».",
+        "en": "Something is missing, and there are many: neuter words lose the ending."
+      },
+      "mistakes": {
+        "miejsca": {
+          "ru": "Miejsca говорят, когда они есть: są wolne miejsca.",
+          "en": "Miejsca is for seats that are there: są wolne miejsca."
+        },
+        "miejscami": {
+          "ru": "Miejscami можно меняться: zamienić się miejscami.",
+          "en": "Miejscami is for swapping seats: zamienić się miejscami."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-113",
+      "kind": "word",
+      "before": "Od rana szukam ",
+      "after": ".",
+      "options": [
+        "okulary",
+        "okularów",
+        "okularami"
+      ],
+      "accepted": [
+        "okularów"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Я с утра ищу очки.",
+        "en": "I have been looking for my glasses since the morning."
+      },
+      "reason": {
+        "ru": "По-русски «ищу что», а szukać просит «чего»: okularów.",
+        "en": "Szukać always asks for this case, and masculine plurals take -ów: okularów."
+      },
+      "mistakes": {
+        "okulary": {
+          "ru": "Okulary носят: noszę okulary.",
+          "en": "Okulary is for glasses you wear: noszę okulary."
+        },
+        "okularami": {
+          "ru": "Okularami бывает после «под»: pod okularami.",
+          "en": "Okularami means “with glasses”. After szukam it is okularów."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-114",
+      "kind": "word",
+      "before": "Pokój dla ",
+      "after": " jest na górze.",
+      "options": [
+        "gości",
+        "goście",
+        "gośćmi"
+      ],
+      "accepted": [
+        "gości"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Комната для гостей наверху.",
+        "en": "The guest room is upstairs."
+      },
+      "reason": {
+        "ru": "Для кого? Gość мягкое слово, поэтому -i, а не -ów: gości.",
+        "en": "Dla means “for”. A soft word takes -i, not -ów: gości."
+      },
+      "mistakes": {
+        "goście": {
+          "ru": "Goście приходят: goście już są.",
+          "en": "Goście are the ones who come: goście już są."
+        },
+        "gośćmi": {
+          "ru": "Gośćmi это «с гостями»: z gośćmi.",
+          "en": "Gośćmi means “with guests”: z gośćmi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-115",
+      "kind": "order",
+      "accepted": [
+        "Nie lubię zimnej herbaty.",
+        "Zimnej herbaty nie lubię."
+      ],
+      "extra": [
+        "zimną",
+        "herbatę"
+      ],
+      "translation": {
+        "ru": "Я не люблю холодный чай.",
+        "en": "I do not like cold tea."
+      },
+      "reason": {
+        "ru": "С «не» меняются оба слова: zimnej herbaty.",
+        "en": "After “not” both words change: zimnej herbaty."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-116",
+      "kind": "order",
+      "accepted": [
+        "Szukam prezentu dla córki.",
+        "Szukam dla córki prezentu.",
+        "Dla córki szukam prezentu.",
+        "Prezentu dla córki szukam."
+      ],
+      "extra": [
+        "prezent",
+        "córkę"
+      ],
+      "translation": {
+        "ru": "Я ищу подарок для дочки.",
+        "en": "I am looking for a present for my daughter."
+      },
+      "reason": {
+        "ru": "Szukam чего? Prezentu. Dla кого? Córki.",
+        "en": "Both szukam and dla ask for this case: prezentu, córki."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-117",
+      "kind": "correct",
+      "accepted": [
+        "Nie mam jeszcze biletu."
+      ],
+      "wrong": "Nie mam jeszcze bilet.",
+      "translation": {
+        "ru": "У меня ещё нет билета.",
+        "en": "I do not have a ticket yet."
+      },
+      "reason": {
+        "ru": "Mam bilet, но nie mam biletu: у предметов часто -u.",
+        "en": "You have bilet, but you do not have biletu."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-118",
+      "kind": "correct",
+      "accepted": [
+        "Moja żona nie je mięsa."
+      ],
+      "wrong": "Moja żona nie je mięso.",
+      "translation": {
+        "ru": "Моя жена не ест мясо.",
+        "en": "My wife does not eat meat."
+      },
+      "reason": {
+        "ru": "Je mięso, а с «не» чего? Mięsa.",
+        "en": "She eats mięso, but with “not” it is mięsa."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-119",
+      "kind": "translate",
+      "accepted": [
+        "Poproszę zupę bez cebuli.",
+        "Zupę bez cebuli poproszę.",
+        "Zupę bez cebuli, proszę.",
+        "Proszę zupę bez cebuli."
+      ],
+      "hint": "poproszę, zupa, bez, cebula",
+      "translation": {
+        "ru": "Суп без лука, пожалуйста.",
+        "en": "Soup without onion, please."
+      },
+      "reason": {
+        "ru": "Прошу что? Zupę. Без чего? Cebuli, потому что l здесь мягкое.",
+        "en": "You ask for zupę, and after bez the word cebula takes -i: cebuli."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gen-120",
+      "kind": "translate",
+      "accepted": [
+        "W hotelu nie ma windy.",
+        "Nie ma windy w hotelu.",
+        "W hotelu windy nie ma.",
+        "W tym hotelu nie ma windy.",
+        "Windy w hotelu nie ma."
+      ],
+      "hint": "w, hotel, być, winda",
+      "translation": {
+        "ru": "В гостинице нет лифта.",
+        "en": "There is no lift in the hotel."
+      },
+      "reason": {
+        "ru": "«Нет» здесь nie ma, а после него «чего»: windy.",
+        "en": "“There is no” is nie ma, and winda turns into windy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
