@@ -477,3 +477,17 @@ test("one minute takes what is due, then new phrases, and offers five more", asy
   await press("Ещё пять");
   expect(await screen.findByText("Осталась 1 фраза")).toBeTruthy();
 });
+
+test("with nothing to repeat, the next topic is one press away", async () => {
+  vi.spyOn(api, "due").mockResolvedValue([]);
+  render(
+    <QueryClientProvider client={new QueryClient()}>
+      <Practice
+        skillCode={null}
+        following={{ href: "/de/words/about", title: "О себе", name: "über mich" }}
+      />
+    </QueryClientProvider>,
+  );
+  const next = await screen.findByRole("link", { name: "Дальше: О себе über mich" });
+  expect(next.getAttribute("href")).toBe("/de/words/about");
+});

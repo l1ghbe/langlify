@@ -129,7 +129,9 @@ export function Practice({ skillCode, isShort = false, back, following, story }:
   if (!current && !skillCode && !queue.length) {
     return (
       <Notice title={t("doneTitle")} text={t("doneClean")}>
-        {toHome("primary")}
+        {/* Nothing to repeat is not the end: the way goes on from here. */}
+        {following && <TopicButton {...following} action={t("nextTopic")} />}
+        {toHome(following ? "quiet" : "primary")}
       </Notice>
     );
   }

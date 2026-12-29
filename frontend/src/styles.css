@@ -1,4 +1,15 @@
+/* The look of the whole app is set here, so that every screen has the same. */
 :root {
+  /* Text: a note, a normal text, an introduction, a name, a small title. Larger is only display type. */
+  --size-small: 17px;
+  --size-text: 19px;
+  --size-lead: 22px;
+  --size-name: 25px;
+  --size-head: 30px;
+  /* Corners: what is pressed or holds content, what is small, and a marked piece of a word. */
+  --round: 12px;
+  --round-small: 8px;
+  --round-mark: 4px;
   --green: #0c4634;
   --pink: #ffb0d0;
   --mint: #cfe5dc;
@@ -55,6 +66,67 @@ main:focus {
   outline: none;
 }
 
+/* One set of corners for the whole app. */
+.ending,
+.typed input,
+.learn-card,
+.level-filter button,
+.week button,
+.day-panel,
+.keys-link,
+.key-shelf button,
+.key-options button,
+.tile,
+.primary,
+.secondary,
+.exam-session,
+.exam-notice,
+.exam-option,
+.prompt-text,
+.exam-input,
+.start-answer,
+.level-button,
+.sheet-numbers button,
+.compare-words button,
+.compare-topics button,
+.tense-choice button,
+.tense,
+.tense-persons button,
+.story-line,
+.story-options button,
+.report-dialog,
+.report-dialog textarea,
+.field-row,
+.select-button,
+.select-list,
+.tab,
+.tab-block,
+.listen {
+  border-radius: var(--round);
+}
+
+.letters button,
+.avatar,
+.level-chip,
+.step-now,
+.learn-now,
+.topic-state strong {
+  border-radius: var(--round-small);
+}
+
+.stage-strip i,
+.step-mark,
+.mark,
+.slot,
+.fix-new,
+.compare-ending,
+.sheet-hidden,
+.flag,
+.swatch,
+.key-meaning .mark {
+  border-radius: var(--round-mark);
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
@@ -82,18 +154,19 @@ main:focus {
   display: flex;
   align-items: center;
   min-height: 44px;
-  font-size: 26px;
+  font-size: var(--size-name);
   font-weight: 700;
 }
 
 .select {
   position: relative;
   z-index: 1;
-  font-size: 17px;
+  font-size: var(--size-small);
   font-weight: 500;
 }
 
 .select-button {
+  white-space: nowrap;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -106,6 +179,7 @@ main:focus {
 }
 
 .chevron {
+  flex: none;
   transition: transform var(--time-control) var(--ease);
 }
 
@@ -185,7 +259,7 @@ main {
   justify-content: space-between;
   gap: 2px 24px;
   margin-top: 8px;
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 24px;
   color: var(--mint);
 }
@@ -200,7 +274,7 @@ main {
 }
 
 .translation {
-  font-size: 22px;
+  font-size: var(--size-lead);
   line-height: 30px;
 }
 
@@ -258,12 +332,12 @@ main {
   flex-direction: column;
   justify-content: flex-end;
   gap: 6px;
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 27px;
 }
 
 .feedback h2 {
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 30px;
   color: var(--pink);
 }
@@ -281,7 +355,7 @@ main {
 .ending {
   height: 96px;
   padding: 0 0 10px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   background: transparent;
   color: var(--pink);
   font-family: var(--display);
@@ -342,12 +416,11 @@ main {
   min-width: 0;
   min-height: 64px;
   padding: 6px 16px 10px;
-  border: 3px solid var(--pink);
-  border-radius: 0;
+  border: 2px solid var(--pink);
   background: white;
   color: var(--green);
   font: inherit;
-  font-size: 26px;
+  font-size: var(--size-name);
   font-weight: 700;
 }
 
@@ -415,7 +488,7 @@ main {
   height: 100%;
   min-height: 220px;
   padding: 16px 20px 22px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   background: none;
   color: white;
   text-align: left;
@@ -429,7 +502,7 @@ main {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 30px;
   font-weight: 700;
 }
@@ -448,7 +521,7 @@ main {
 }
 
 .learn-fact {
-  font-size: 20px;
+  font-size: var(--size-text);
   font-weight: 700;
 }
 
@@ -486,6 +559,10 @@ main {
 }
 
 /* A phone: four links under the thumb instead of three rows of tabs. */
+.tabs.bar .tab {
+  border-radius: var(--round);
+}
+
 .tabs.bar {
   position: fixed;
   inset: auto 0 0;
@@ -495,7 +572,7 @@ main {
   min-height: 0;
   margin: 0;
   padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
-  border-top: 3px solid var(--pink);
+  border-top: 1px solid rgb(255 176 208 / 0.4);
   background: var(--green);
 }
 
@@ -504,7 +581,7 @@ main {
   justify-content: center;
   min-height: 48px;
   padding: 0 8px 2px;
-  font-size: 17px;
+  font-size: var(--size-small);
 }
 
 .page:has(> .bar) {
@@ -536,7 +613,7 @@ main {
 }
 
 .section-row-count {
-  font-size: 17px;
+  font-size: var(--size-small);
   color: var(--mint);
 }
 
@@ -561,10 +638,10 @@ main {
   min-width: 52px;
   min-height: 44px;
   padding: 2px 12px 5px;
-  border: 3px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(255 176 208 / 0.65);
   background: none;
   color: white;
-  font-size: 18px;
+  font-size: var(--size-small);
   font-weight: 700;
   transition:
     background-color var(--time-control),
@@ -620,7 +697,7 @@ main {
 }
 
 .stage-name {
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 30px;
   font-weight: 700;
 }
@@ -630,7 +707,7 @@ main {
 }
 
 .stage-count {
-  font-size: 17px;
+  font-size: var(--size-small);
   color: var(--mint);
 }
 
@@ -747,7 +824,7 @@ main {
   justify-self: start;
   align-self: start;
   min-height: 44px;
-  font-size: 19px;
+  font-size: var(--size-text);
   font-weight: 700;
   color: var(--pink);
   text-underline-offset: 5px;
@@ -770,7 +847,7 @@ main {
   padding: 0 0 4px;
   border: 0;
   background: rgb(255 176 208 / 0.18);
-  font-size: 22px;
+  font-size: var(--size-lead);
   font-weight: 700;
   transition: background-color var(--time-control);
 }
@@ -822,8 +899,8 @@ main {
   place-content: center;
   justify-items: center;
   height: 60px;
-  border: 3px solid rgb(255 176 208 / 0.35);
-  font-size: 17px;
+  border: 2px solid rgb(255 176 208 / 0.35);
+  font-size: var(--size-small);
   font-weight: 700;
 }
 
@@ -840,7 +917,7 @@ main {
 
 .week button b {
   font-family: var(--display);
-  font-size: 26px;
+  font-size: var(--size-name);
   line-height: 24px;
   color: var(--pink);
 }
@@ -851,7 +928,7 @@ main {
 
 .today .week p {
   margin: 14px 0 0;
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 24px;
 }
 
@@ -898,7 +975,7 @@ html:has(.day-panel[open]) {
 
 .today .day-panel p {
   margin: 0;
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 27px;
 }
 
@@ -913,7 +990,7 @@ html:has(.day-panel[open]) {
 
 .day-panel h3 {
   margin: 0;
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 30px;
 }
 
@@ -934,7 +1011,7 @@ html:has(.day-panel[open]) {
   margin: 0;
   padding: 0;
   list-style: none;
-  font-size: 19px;
+  font-size: var(--size-text);
   font-weight: 700;
   line-height: 27px;
 }
@@ -985,7 +1062,7 @@ html:has(.day-panel[open]) {
   gap: 2px 20px;
   margin-top: 36px;
   padding: 16px 20px 20px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   transition:
     background-color var(--time-control),
     color var(--time-control);
@@ -999,7 +1076,7 @@ html:has(.day-panel[open]) {
 }
 .keys-link-about {
   grid-row: 2;
-  font-size: 18px;
+  font-size: var(--size-small);
   line-height: 25px;
 }
 .keys-link-count {
@@ -1007,7 +1084,7 @@ html:has(.day-panel[open]) {
   grid-column: 2;
   font-family: var(--display);
   font-weight: 900;
-  font-size: 52px;
+  font-size: 34px;
   line-height: 1;
   color: var(--pink);
 }
@@ -1028,10 +1105,6 @@ html:has(.day-panel[open]) {
   grid-column: 1 / -1;
 }
 
-.keys-link:has(.story-link-name) .keys-link-count {
-  font-size: 30px;
-}
-
 /* The digit that chooses the option. Only where there is a keyboard under the hands. */
 @media (hover: hover) and (pointer: fine) {
   button[data-key] {
@@ -1045,7 +1118,7 @@ html:has(.day-panel[open]) {
     position: absolute;
     top: 6px;
     right: 9px;
-    font-family: "Onest", sans-serif;
+    font-family: "Sofia Sans Variable", sans-serif;
     font-size: 14px;
     font-weight: 700;
     line-height: 1;
@@ -1059,8 +1132,9 @@ html:has(.day-panel[open]) {
 }
 
 @media (min-width: 900px) {
+  /* Two, three or four cards fill the row without a hole. */
   .home-links {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   }
 }
 
@@ -1124,7 +1198,7 @@ html:has(.day-panel[open]) {
 }
 
 .language-page {
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 28px;
 }
 
@@ -1165,7 +1239,7 @@ html:has(.day-panel[open]) {
 
 .language-part dt,
 .language-words b {
-  font-size: 21px;
+  font-size: var(--size-lead);
   font-weight: 700;
 }
 
@@ -1215,7 +1289,7 @@ html:has(.day-panel[open]) {
 .key-shelf button {
   min-height: 60px;
   padding: 0 2px 5px;
-  border: 3px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(255 176 208 / 0.65);
   background: transparent;
   color: var(--pink);
   font-family: var(--display);
@@ -1279,7 +1353,7 @@ html:has(.day-panel[open]) {
   animation: rise var(--time-ending) var(--ease) 1350ms backwards;
 }
 .key-guess > p:first-child {
-  font-size: 22px;
+  font-size: var(--size-lead);
 }
 .key-word {
   font-family: var(--display);
@@ -1300,10 +1374,10 @@ html:has(.day-panel[open]) {
   min-width: max-content;
   min-height: 64px;
   padding: 0 16px 4px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   background: transparent;
   color: var(--pink);
-  font-weight: 800;
+  font-weight: 900;
   font-size: clamp(19px, 5vw, 24px);
   transition:
     background-color var(--time-control),
@@ -1319,17 +1393,17 @@ html:has(.day-panel[open]) {
 .key-rule {
   margin-top: 28px;
   scroll-margin-bottom: 24px;
-  font-size: 20px;
+  font-size: var(--size-text);
   line-height: 29px;
   outline: none;
   animation: rise var(--time-content) var(--ease) backwards;
 }
 .key-verdict {
-  font-weight: 800;
+  font-weight: 900;
 }
 .key-rule h2 {
   margin: 4px 0 8px;
-  font-size: 30px;
+  font-size: var(--size-head);
   line-height: 36px;
   color: var(--pink);
 }
@@ -1339,7 +1413,7 @@ html:has(.day-panel[open]) {
 }
 .key-rule h3 {
   margin: 24px 0 8px;
-  font-size: 20px;
+  font-size: var(--size-text);
 }
 .key-opens {
   display: grid;
@@ -1349,7 +1423,7 @@ html:has(.day-panel[open]) {
   padding: 0;
   list-style: none;
   font-weight: 700;
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 32px;
 }
 .key-opens li {
@@ -1437,7 +1511,7 @@ h1.sentence-task {
 
 .sentence-given {
   margin-top: 16px;
-  font-size: 20px;
+  font-size: var(--size-text);
   line-height: 28px;
 }
 
@@ -1460,7 +1534,7 @@ h1.sentence-task {
 }
 
 .fix {
-  font-size: 30px;
+  font-size: var(--size-head);
   line-height: 48px;
   font-weight: 700;
 }
@@ -1514,9 +1588,9 @@ h1.sentence-task {
 .tile {
   min-height: 48px;
   padding: 2px 16px 6px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   background: transparent;
-  font-size: 22px;
+  font-size: var(--size-lead);
   font-weight: 700;
   transition:
     background-color var(--time-control),
@@ -1537,7 +1611,7 @@ h1.sentence-task {
 
 .hint {
   width: 100%;
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 26px;
 }
 
@@ -1577,7 +1651,7 @@ h1.sentence-task {
   min-height: 60px;
   padding: 8px 18px 12px;
   font-family: inherit;
-  font-size: 21px;
+  font-size: var(--size-lead);
   font-weight: 700;
   line-height: 28px;
   letter-spacing: normal;
@@ -1596,7 +1670,7 @@ h1.sentence-task {
   border: 0;
   background: white;
   color: var(--green);
-  font-size: 20px;
+  font-size: var(--size-text);
   font-weight: 700;
   transition:
     background-color var(--time-control),
@@ -1606,10 +1680,10 @@ h1.sentence-task {
 .secondary {
   min-height: 60px;
   padding: 0 24px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   background: transparent;
   color: var(--pink);
-  font-size: 20px;
+  font-size: var(--size-text);
   font-weight: 700;
   transition:
     background-color var(--time-control),
@@ -1639,7 +1713,7 @@ a.secondary {
   flex-direction: column;
   align-items: flex-start;
   gap: 20px;
-  font-size: 22px;
+  font-size: var(--size-lead);
   line-height: 30px;
 }
 
@@ -1655,7 +1729,8 @@ a.secondary {
 .notice-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  align-items: center;
+  gap: 12px 24px;
 }
 
 /* The finish: the only screen that is all pink. The field rises from the button that was pressed. */
@@ -1667,7 +1742,7 @@ a.secondary {
   margin: auto 0;
   padding: 24px 0;
   color: var(--green);
-  font-size: 22px;
+  font-size: var(--size-lead);
   line-height: 30px;
 }
 
@@ -1755,7 +1830,7 @@ html[data-motion="off"] .finish::before {
 }
 
 .topic-button > :last-child {
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 22px;
   font-weight: 500;
 }
@@ -1777,7 +1852,7 @@ html[data-motion="off"] .finish::before {
   align-items: center;
   min-height: 44px;
   padding: 0 14px 2px;
-  font-size: 19px;
+  font-size: var(--size-text);
   font-weight: 700;
   color: var(--pink);
   transition: color var(--time-content);
@@ -1802,18 +1877,20 @@ html[data-motion="off"] .finish::before {
   }
 }
 
-/* One pixel wide and stretched, so that only the transform moves. */
+/* It lies under the open tab and slides to the next one. */
 .tab-block {
   position: absolute;
   z-index: -1;
   top: 0;
   left: 0;
-  width: 1px;
+  /* A real width and not a stretched pixel: the corners stay round. */
+  width: calc(var(--width) * 1px);
   height: 44px;
   background: var(--pink);
-  transform: translate(var(--x), var(--y)) scaleX(var(--width));
-  transform-origin: left;
-  transition: transform 700ms var(--spring);
+  transform: translate(var(--x), var(--y));
+  transition:
+    transform 700ms var(--spring),
+    width 700ms var(--spring);
 }
 
 /* On a phone all tabs are in sight, in two rows. One that has to be looked for is never found. */
@@ -1829,7 +1906,7 @@ html[data-motion="off"] .finish::before {
 
   .tab {
     padding: 0 11px 2px;
-    font-size: 18px;
+    font-size: var(--size-small);
   }
 
 }
@@ -1837,7 +1914,7 @@ html[data-motion="off"] .finish::before {
 .map,
 .start {
   padding: 16px 0 40px;
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 27px;
 }
 
@@ -1951,7 +2028,7 @@ html[data-motion="off"] .finish::before {
 .screen-about {
   max-width: 34em;
   margin: 8px 0 28px;
-  font-size: 22px;
+  font-size: var(--size-lead);
   line-height: 30px;
 }
 
@@ -1974,7 +2051,7 @@ html[data-motion="off"] .finish::before {
 
 .start-exam h2 {
   margin-bottom: 12px;
-  font-size: 22px;
+  font-size: var(--size-lead);
   line-height: 28px;
   color: var(--pink);
 }
@@ -2050,7 +2127,7 @@ html[data-motion="off"] .finish::before {
 .exam-session {
   min-height: 52px;
   padding: 4px 18px 6px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   background: transparent;
   font-weight: 700;
   transition:
@@ -2067,7 +2144,7 @@ html[data-motion="off"] .finish::before {
 .exam-notice {
   margin: 20px 0 0;
   padding: 14px 18px 16px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
 }
 
 .exam-parts {
@@ -2084,7 +2161,7 @@ html[data-motion="off"] .finish::before {
 }
 
 .exam-parts h3 {
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 30px;
 }
 
@@ -2155,7 +2232,7 @@ html[data-motion="off"] .finish::before {
   gap: 0 16px;
   padding: 14px 0 16px;
   border-top: 1px solid rgb(255 176 208 / 0.35);
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 30px;
   font-weight: 700;
   color: var(--pink);
@@ -2164,7 +2241,7 @@ html[data-motion="off"] .finish::before {
 }
 
 .exam-task span {
-  font-size: 17px;
+  font-size: var(--size-small);
   font-weight: 400;
   color: var(--mint);
 }
@@ -2172,7 +2249,7 @@ html[data-motion="off"] .finish::before {
 .exam-text {
   max-width: 34em;
   margin-top: 24px;
-  font-size: 20px;
+  font-size: var(--size-text);
   line-height: 30px;
 }
 
@@ -2208,7 +2285,7 @@ html[data-motion="off"] .finish::before {
 .exam-questions legend {
   padding: 0;
   margin-bottom: 10px;
-  font-size: 20px;
+  font-size: var(--size-text);
   line-height: 28px;
   font-weight: 700;
 }
@@ -2220,7 +2297,7 @@ html[data-motion="off"] .finish::before {
   min-height: 60px;
   margin-top: 12px;
   padding: 12px 18px 14px;
-  border: 3px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(255 176 208 / 0.65);
   cursor: pointer;
   transition:
     background-color var(--time-control),
@@ -2267,7 +2344,7 @@ fieldset:disabled .exam-option {
 .prompt-task {
   max-width: 34em;
   margin-top: 20px;
-  font-size: 22px;
+  font-size: var(--size-lead);
   line-height: 32px;
   font-weight: 700;
 }
@@ -2309,12 +2386,11 @@ fieldset:disabled .exam-option {
   max-width: 34em;
   min-height: 320px;
   padding: 14px 16px;
-  border: 3px solid var(--pink);
-  border-radius: 0;
+  border: 2px solid var(--pink);
   background: white;
   color: var(--green);
   font: inherit;
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 29px;
   resize: vertical;
 }
@@ -2349,7 +2425,7 @@ fieldset:disabled .exam-option {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-size: 24px;
+  font-size: var(--size-name);
   font-weight: 700;
   color: var(--pink);
   text-decoration: underline;
@@ -2363,12 +2439,11 @@ fieldset:disabled .exam-option {
   max-width: 420px;
   min-height: 56px;
   padding: 8px 16px 10px;
-  border: 3px solid var(--pink);
-  border-radius: 0;
+  border: 2px solid var(--pink);
   background: white;
   color: var(--green);
   font: inherit;
-  font-size: 22px;
+  font-size: var(--size-lead);
   font-weight: 700;
 }
 
@@ -2445,7 +2520,7 @@ fieldset:disabled .exam-option {
 }
 
 .test-part-title {
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 30px;
   font-weight: 700;
   color: white;
@@ -2511,7 +2586,7 @@ fieldset:disabled .exam-option {
 }
 
 .exam-group h3 {
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 30px;
 }
 
@@ -2624,9 +2699,9 @@ fieldset:disabled .exam-option {
   width: 100%;
   min-height: 76px;
   padding: 8px 20px 10px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   background: transparent;
-  font-size: 21px;
+  font-size: var(--size-lead);
   line-height: 26px;
   font-weight: 700;
   text-align: left;
@@ -2662,7 +2737,7 @@ fieldset:disabled .exam-option {
   flex-wrap: wrap;
   align-items: center;
   gap: 12px 24px;
-  font-size: 22px;
+  font-size: var(--size-lead);
 }
 
 /* The roadmap: levels one under another, and a line through the steps of a level. */
@@ -2680,7 +2755,7 @@ fieldset:disabled .exam-option {
   padding: 0;
   border: 0;
   background: none;
-  font-size: 17px;
+  font-size: var(--size-small);
   color: var(--mint);
   text-decoration: underline;
   text-underline-offset: 4px;
@@ -2709,7 +2784,7 @@ fieldset:disabled .exam-option {
   align-content: start;
   min-height: 124px;
   padding: 8px 10px 16px;
-  border: 3px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(255 176 208 / 0.65);
   background: none;
   text-align: left;
   transition:
@@ -2732,13 +2807,13 @@ fieldset:disabled .exam-option {
 }
 
 .level-count {
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 20px;
   color: var(--mint);
 }
 
 .level-mine {
-  font-size: 16px;
+  font-size: var(--size-small);
   line-height: 18px;
   font-weight: 700;
 }
@@ -2796,7 +2871,7 @@ fieldset:disabled .exam-option {
 
 .level-title {
   margin: 0 0 4px;
-  font-size: 26px;
+  font-size: var(--size-name);
   line-height: 32px;
 }
 
@@ -2806,7 +2881,7 @@ fieldset:disabled .exam-option {
 
 /* The exam page counts its topics as well. */
 .level-progress {
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 24px;
   color: var(--mint);
 }
@@ -2850,7 +2925,7 @@ li:not(:last-child) > .step::before {
   width: 20px;
   height: 20px;
   margin-top: 5px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   transition: transform var(--time-control) var(--bounce);
 }
 
@@ -2867,7 +2942,7 @@ li:not(:last-child) > .step::before {
 }
 
 .step-name {
-  font-size: 22px;
+  font-size: var(--size-lead);
   line-height: 28px;
   font-weight: 700;
 }
@@ -2911,7 +2986,7 @@ li:not(:last-child) > .step::before {
 
 .part-title {
   align-self: end;
-  font-size: 22px;
+  font-size: var(--size-lead);
   line-height: 28px;
   font-weight: 700;
 }
@@ -2931,7 +3006,7 @@ li:not(:last-child) > .step::before {
 .level-chip {
   padding: 0 7px 2px;
   border: 2px solid var(--pink);
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 22px;
   font-weight: 700;
   color: var(--pink);
@@ -2969,22 +3044,19 @@ li:not(:last-child) > .step::before {
 
 .sheet-numbers {
   display: flex;
+  gap: 8px;
 }
 
 .sheet-numbers button {
   min-height: 60px;
   padding: 0 14px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   background: none;
-  font-size: 18px;
+  font-size: var(--size-small);
   font-weight: 700;
   transition:
     background-color var(--time-control),
     color var(--time-control);
-}
-
-.sheet-numbers button + button {
-  border-left: 0;
 }
 
 .sheet-numbers button[aria-pressed="true"] {
@@ -3007,7 +3079,7 @@ li:not(:last-child) > .step::before {
   padding: 8px 6px 8px 0;
   vertical-align: bottom;
   background: var(--green);
-  font-size: 16px;
+  font-size: var(--size-small);
   line-height: 19px;
   color: var(--mint);
 }
@@ -3018,7 +3090,7 @@ li:not(:last-child) > .step::before {
 
 .sheet-table tbody th {
   padding: 12px 0 4px;
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 24px;
   font-weight: 400;
   color: var(--mint);
@@ -3028,7 +3100,7 @@ li:not(:last-child) > .step::before {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-size: 22px;
+  font-size: var(--size-lead);
   font-weight: 700;
   color: white;
 }
@@ -3085,7 +3157,7 @@ li:not(:last-child) > .step::before {
 .sheet-table .sheet-notes {
   height: auto;
   padding: 2px 0 16px;
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 24px;
   color: var(--mint);
 }
@@ -3102,13 +3174,13 @@ li:not(:last-child) > .step::before {
 }
 
 .compare-title {
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 30px;
 }
 
 .compare-about {
   color: var(--mint);
-  font-size: 16px;
+  font-size: var(--size-small);
 }
 
 .compare-words {
@@ -3121,7 +3193,7 @@ li:not(:last-child) > .step::before {
 .compare-words button,
 .compare-topics button {
   min-height: 44px;
-  border: 3px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(255 176 208 / 0.65);
   background: transparent;
   color: white;
   text-align: left;
@@ -3134,7 +3206,7 @@ li:not(:last-child) > .step::before {
 
 .compare-words button {
   padding: 4px 14px 7px;
-  font-size: 18px;
+  font-size: var(--size-small);
   font-weight: 700;
 }
 
@@ -3182,7 +3254,7 @@ li:not(:last-child) > .step::before {
 
 .compare-sentence {
   margin-top: 14px;
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 30px;
 }
 
@@ -3219,12 +3291,12 @@ li:not(:last-child) > .step::before {
 }
 
 .compare-topics button > :first-child {
-  font-size: 18px;
+  font-size: var(--size-small);
   font-weight: 700;
 }
 
 .compare-topics button > :last-child {
-  font-size: 16px;
+  font-size: var(--size-small);
 }
 
 .compare-topics > :last-child:nth-child(odd) {
@@ -3276,7 +3348,7 @@ li:not(:last-child) > .step::before {
 .tense-choice button,
 .tense,
 .tense-persons button {
-  border: 3px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(255 176 208 / 0.65);
   background: transparent;
   color: white;
   text-align: left;
@@ -3290,7 +3362,7 @@ li:not(:last-child) > .step::before {
 .tense-choice button {
   min-height: 44px;
   padding: 4px 14px 7px;
-  font-size: 18px;
+  font-size: var(--size-small);
   font-weight: 700;
 }
 
@@ -3382,12 +3454,12 @@ li:not(:last-child) > .step::before {
 
 /* It never happened: the stop is empty. */
 .tense-stop[data-place="would"]::before {
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   background: var(--green);
 }
 
 .tense-stop h2 {
-  font-size: 20px;
+  font-size: var(--size-text);
   line-height: 26px;
 }
 
@@ -3402,13 +3474,13 @@ li:not(:last-child) > .step::before {
 }
 
 .tense-title {
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 22px;
 }
 
 .tense-name {
   color: var(--mint);
-  font-size: 16px;
+  font-size: var(--size-small);
   line-height: 20px;
 }
 
@@ -3459,7 +3531,7 @@ li:not(:last-child) > .step::before {
 
 .tense-details h2 {
   margin-bottom: 8px;
-  font-size: 26px;
+  font-size: var(--size-name);
   line-height: 32px;
 }
 
@@ -3532,13 +3604,13 @@ li:not(:last-child) > .step::before {
 }
 
 .tense-person > :first-child {
-  font-size: 18px;
+  font-size: var(--size-small);
   font-weight: 700;
 }
 
 .tense-person > :last-child {
   color: var(--mint);
-  font-size: 16px;
+  font-size: var(--size-small);
 }
 
 .tenses button[aria-pressed="true"] .tense-person > :last-child {
@@ -3546,7 +3618,7 @@ li:not(:last-child) > .step::before {
 }
 
 .tense-persons .tense-forms {
-  font-size: 28px;
+  font-size: var(--size-head);
   line-height: 34px;
   text-align: right;
 }
@@ -3605,7 +3677,7 @@ li:not(:last-child) > .step::before {
 
 /* Stories: a conversation that grows downwards. */
 .story-title {
-  font-size: 26px;
+  font-size: var(--size-name);
   line-height: 32px;
   font-weight: 700;
   color: var(--pink);
@@ -3655,7 +3727,7 @@ li:not(:last-child) > .step::before {
 
 .story-line[data-by="other"] {
   padding: 10px 16px 14px;
-  border: 3px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(255 176 208 / 0.65);
 }
 
 .story-line[data-by="me"] {
@@ -3666,7 +3738,7 @@ li:not(:last-child) > .step::before {
 }
 
 .story-speaker {
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 23px;
   font-weight: 700;
   color: var(--pink);
@@ -3680,13 +3752,13 @@ li:not(:last-child) > .step::before {
 .story-text {
   min-width: 0;
   overflow-wrap: anywhere;
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 32px;
   font-weight: 700;
 }
 
 .story-translation {
-  font-size: 18px;
+  font-size: var(--size-small);
   line-height: 25px;
   color: var(--mint);
 }
@@ -3709,12 +3781,12 @@ li:not(:last-child) > .step::before {
 
 .story-line[data-now="true"] .story-translation {
   margin-top: 10px;
-  font-size: 21px;
+  font-size: var(--size-lead);
   line-height: 29px;
 }
 
 .story-line[data-now="true"] .story-speaker {
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 26px;
 }
 
@@ -3762,7 +3834,7 @@ li:not(:last-child) > .step::before {
 .story-options button {
   min-height: 64px;
   padding: 0 10px 6px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   background: transparent;
   color: var(--pink);
   font-family: var(--display);
@@ -3807,7 +3879,7 @@ li:not(:last-child) > .step::before {
   flex-direction: column;
   gap: 56px;
   padding: 16px 0 40px;
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 27px;
 }
 
@@ -3825,7 +3897,7 @@ li:not(:last-child) > .step::before {
 
 .today p {
   margin: 8px 0 20px;
-  font-size: 22px;
+  font-size: var(--size-lead);
   line-height: 30px;
 }
 
@@ -3870,7 +3942,7 @@ li:not(:last-child) > .step::before {
 }
 
 .home h2 {
-  font-size: 30px;
+  font-size: var(--size-head);
   line-height: 36px;
   color: var(--pink);
 }
@@ -3899,13 +3971,13 @@ li:not(:last-child) > .step::before {
 }
 
 .topic-name {
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 30px;
   font-weight: 700;
 }
 
 .topic-state {
-  font-size: 17px;
+  font-size: var(--size-small);
   color: var(--mint);
 }
 
@@ -3956,19 +4028,19 @@ li:not(:last-child) > .step::before {
   gap: 48px;
   max-width: 1180px;
   padding: 16px 0 32px;
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 27px;
 }
 
 .rule h2 {
   margin-bottom: 16px;
-  font-size: 26px;
+  font-size: var(--size-name);
   line-height: 32px;
   color: var(--pink);
 }
 
 .rule-idea p:first-child {
-  font-size: 22px;
+  font-size: var(--size-lead);
   line-height: 30px;
 }
 
@@ -3986,7 +4058,7 @@ li:not(:last-child) > .step::before {
 .rule-title {
   display: block;
   margin: 4px 0 20px;
-  font-size: 19px;
+  font-size: var(--size-text);
   font-weight: 500;
   color: var(--mint);
 }
@@ -4006,7 +4078,7 @@ li:not(:last-child) > .step::before {
 }
 
 .signal {
-  font-size: 24px;
+  font-size: var(--size-name);
   font-weight: 700;
   color: white;
 }
@@ -4044,7 +4116,7 @@ li:not(:last-child) > .step::before {
 
 .word-about {
   max-width: 34em;
-  font-size: 22px;
+  font-size: var(--size-lead);
   line-height: 30px;
 }
 
@@ -4058,12 +4130,12 @@ li:not(:last-child) > .step::before {
 
 .rule .words h2 {
   margin: 0;
-  font-size: 19px;
+  font-size: var(--size-text);
   font-weight: 400;
 }
 
 .words .signal {
-  font-size: 30px;
+  font-size: var(--size-head);
 }
 
 .words li {
@@ -4080,14 +4152,10 @@ li:not(:last-child) > .step::before {
 }
 
 /* The word is heard next to where it is read, and no text runs under the button. */
-.words li:has(.listen) > :not(.word-listen) {
-  padding-right: 76px;
-}
 
 .word-listen {
-  position: absolute;
-  top: 0;
-  right: 0;
+  float: right;
+  margin: 0 0 8px 16px;
 }
 
 .story-line > .listen {
@@ -4151,7 +4219,7 @@ li:not(:last-child) > .step::before {
 
 .letter-sound {
   margin-top: 4px;
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 26px;
 }
 
@@ -4175,7 +4243,7 @@ li:not(:last-child) > .step::before {
 
 .word-gender,
 .word-note {
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 23px;
   color: var(--mint);
 }
@@ -4211,7 +4279,7 @@ li:not(:last-child) > .step::before {
 }
 
 .endings-table caption [lang] {
-  font-size: 24px;
+  font-size: var(--size-name);
   line-height: 30px;
   font-weight: 700;
   color: var(--pink);
@@ -4240,7 +4308,7 @@ li:not(:last-child) > .step::before {
 /* One under another on a phone, side by side on a wide screen. */
 .report {
   margin: -10px 0 -8px;
-  font-size: 17px;
+  font-size: var(--size-small);
   color: var(--mint);
 }
 
@@ -4252,7 +4320,7 @@ li:not(:last-child) > .step::before {
 .report-dialog {
   width: min(520px, 100vw - 32px);
   padding: 24px;
-  border: 3px solid var(--pink);
+  border: 2px solid var(--pink);
   background: var(--green);
   color: white;
 }
@@ -4264,15 +4332,14 @@ li:not(:last-child) > .step::before {
 .report-dialog label {
   display: grid;
   gap: 10px;
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 26px;
 }
 
 .report-dialog textarea {
   width: 100%;
   padding: 12px 14px;
-  border: 3px solid var(--mint);
-  border-radius: 0;
+  border: 2px solid var(--mint);
   background: white;
   color: var(--green);
   font: inherit;
@@ -4316,12 +4383,12 @@ li:not(:last-child) > .step::before {
   display: flex;
   flex-wrap: wrap;
   white-space: normal;
-  font-size: 32px;
+  font-size: var(--size-head);
 }
 
 .row-note {
   display: block;
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 23px;
   font-weight: 400;
   color: var(--mint);
@@ -4570,7 +4637,10 @@ html:has(.rule-dialog[open]) {
     display: grid;
     grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr);
     align-items: end;
-    gap: clamp(32px, 6vw, 96px);
+    gap: clamp(32px, 5vw, 64px);
+    /* The eyes go from the phrase to the answers many times, so they stay close to each other. */
+    width: 100%;
+    max-width: 1160px;
     padding-bottom: 24px;
   }
 
@@ -4699,7 +4769,7 @@ main[data-from="left"] > :is(.map, .home) {
 }
 
 .form-error {
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 26px;
   font-weight: 700;
   color: var(--pink);
@@ -4718,14 +4788,14 @@ main[data-from="left"] > :is(.map, .home) {
 .field label {
   display: block;
   margin-bottom: 6px;
-  font-size: 19px;
+  font-size: var(--size-text);
   line-height: 26px;
   font-weight: 700;
 }
 
 .field-row {
   display: flex;
-  border: 3px solid var(--mint);
+  border: 2px solid var(--mint);
   background: white;
   color: var(--green);
   transition: border-color var(--time-control);
@@ -4751,12 +4821,11 @@ main[data-from="left"] > :is(.map, .home) {
   min-height: 54px;
   padding: 4px 14px 6px;
   border: 0;
-  border-radius: 0;
   outline: none;
   background: transparent;
   color: inherit;
   font: inherit;
-  font-size: 20px;
+  font-size: var(--size-text);
 }
 
 .field-show {
@@ -4764,7 +4833,7 @@ main[data-from="left"] > :is(.map, .home) {
   padding: 0 14px;
   border: 0;
   background: transparent;
-  font-size: 17px;
+  font-size: var(--size-small);
   font-weight: 700;
 }
 
@@ -4776,7 +4845,7 @@ main[data-from="left"] > :is(.map, .home) {
 .field-hint,
 .field-error {
   margin-top: 6px;
-  font-size: 17px;
+  font-size: var(--size-small);
   line-height: 24px;
   color: var(--mint);
 }
@@ -4794,7 +4863,7 @@ main[data-from="left"] > :is(.map, .home) {
   height: 32px;
   background: var(--pink);
   color: var(--green);
-  font-size: 19px;
+  font-size: var(--size-text);
   font-weight: 700;
 }
 
@@ -4834,7 +4903,7 @@ main[data-from="left"] > :is(.map, .home) {
   grid-template-columns: minmax(0, 1fr);
   gap: 44px;
   padding: 36px 0 48px;
-  font-size: 20px;
+  font-size: var(--size-text);
   line-height: 28px;
 }
 
@@ -4845,14 +4914,14 @@ main[data-from="left"] > :is(.map, .home) {
 
 .account-page h2 {
   margin-bottom: 14px;
-  font-size: 30px;
+  font-size: var(--size-head);
   line-height: 36px;
   color: var(--pink);
 }
 
 .account-page h3 {
   margin: 0;
-  font-size: 20px;
+  font-size: var(--size-text);
 }
 
 .account-page section > p + .form,
