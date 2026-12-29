@@ -1,3 +1,5 @@
+import { useSyncExternalStore } from "react";
+
 /**
  * The switch for all motion. It belongs to the device and not to the user, because it is about the
  * battery: the same person may want motion on a laptop and none on an old phone.
@@ -29,6 +31,15 @@ function apply(setting: MotionSetting) {
 }
 
 export const isMotionOn = () => document.documentElement.dataset.motion === "on";
+
+/** For a component that shows something else without motion. */
+export function useMotion() {
+  return useSyncExternalStore((onChange) => {
+    const observer = new MutationObserver(onChange);
+    observer.observe(document.documentElement, { attributeFilter: ["data-motion"] });
+    return () => observer.disconnect();
+  }, isMotionOn);
+}
 
 export function setMotion(setting: MotionSetting) {
   try {
@@ -270,4 +281,51 @@ export async function openWithCurtain(row: Element, name: string, lang: string |
   } finally {
     curtain.remove();
   }
+}
+
+const partsOf = (box: Element) => [...box.querySelectorAll<HTMLElement>("h2, form > *, form ~ *, .entry-about")];
+const nameOf = (part: HTMLElement) =>
+  part.querySelector("input")?.name ?? (part.className || part.tagName);
+
+/**
+ * Remembers where the parts of a form are. The returned function is called after the form has
+ * changed: old parts glide to their new places, new ones appear, and gone ones fade where they were.
+ */
+export function flowFrom(box: HTMLElement): (() => void) | null {
+  if (!isMotionOn()) return null;
+  const before = new Map(
+    partsOf(box).map((part) => [
+      nameOf(part),
+      { rect: part.getBoundingClientRect(), text: part.textContent, copy: part.cloneNode(true) as HTMLElement },
+    ]),
+  );
+  return () => {
+    const easing = "cubic-bezier(0.3, 0, 0.1, 1)";
+    const frame = box.getBoundingClientRect();
+    for (const part of partsOf(box)) {
+      const old = before.get(nameOf(part));
+      before.delete(nameOf(part));
+      const shift = old ? old.rect.top - part.getBoundingClientRect().top : -10;
+      // What says something else now comes back from half light, so the form is never empty.
+      const light = !old ? 0 : old.text === part.textContent ? 1 : 0.4;
+      part.animate(
+        [{ transform: `translateY(${shift}px)`, opacity: light }, { transform: "none", opacity: 1 }],
+        { duration: 460, easing, fill: "backwards" },
+      );
+    }
+    for (const { rect, copy } of before.values()) {
+      copy.setAttribute("aria-hidden", "true");
+      copy.inert = true;
+      for (const named of copy.querySelectorAll("[id], [name]")) {
+        named.removeAttribute("id");
+        named.removeAttribute("name");
+      }
+      copy.style.cssText = `position:absolute;margin:0;top:${rect.top - frame.top}px;left:${rect.left - frame.left}px;width:${rect.width}px`;
+      // Beside the form and not in it: React does not know the copy.
+      box.append(copy);
+      void copy
+        .animate([{ opacity: 1 }, { opacity: 0, transform: "translateY(-10px)" }], { duration: 200, easing, fill: "both" })
+        .finished.finally(() => copy.remove());
+    }
+  };
 }

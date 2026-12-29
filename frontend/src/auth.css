@@ -1,0 +1,353 @@
+/* The first screen: letters in the air on the left, a quiet light sheet with the form on the right. */
+.auth {
+  --edge: clamp(20px, 4vw, 48px);
+  --ink: #12382c;
+  --ink-soft: #4b6a5f;
+  --sheet: #f6faf7;
+  --line: #c3d3ca;
+  position: relative;
+  /* Under the open list of languages in the header. */
+  z-index: 0;
+  flex: 1;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  margin: 0 calc(-1 * var(--edge)) -24px;
+}
+
+.auth-scene {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--edge) 20px;
+}
+
+/* The letters fly behind the header too. */
+.letter-cloud {
+  position: absolute;
+  z-index: -1;
+  inset: -88px 0 0;
+  width: 100%;
+  height: calc(100% + 88px);
+}
+
+.auth-scene h1 {
+  max-width: 12em;
+  margin-top: 12px;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 28px;
+  text-wrap: balance;
+}
+
+.auth-stage {
+  height: clamp(168px, 27vh, 240px);
+  margin: 12px 0;
+}
+
+.auth-languages {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Pink is chosen. An outline can be pressed. */
+.auth-plate {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-radius: 12px;
+  background: var(--pink);
+  transition:
+    transform 700ms cubic-bezier(0.6, 0, 0.15, 1),
+    width 700ms cubic-bezier(0.6, 0, 0.15, 1);
+}
+
+[data-motion="off"] .auth-plate {
+  transition: none;
+}
+
+.auth-languages button {
+  position: relative;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid rgb(207 229 220 / 0.4);
+  border-radius: 12px;
+  background: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  transition:
+    color 200ms 260ms,
+    border-color var(--time-control),
+    background-color var(--time-control);
+}
+
+.auth-languages button[aria-pressed="true"] {
+  border-color: transparent;
+  color: var(--green);
+}
+
+/* Stands apart from the languages, so nobody takes it for one of them. */
+.auth-motion {
+  display: flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 4px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--mint);
+  font-size: 16px;
+}
+
+/* Nothing moves: the button is the way to start it. */
+[data-motion="off"] .auth-motion {
+  color: var(--pink);
+  font-weight: 600;
+}
+
+.entry {
+  position: relative;
+  padding: 32px var(--edge) 40px;
+  border-radius: 24px 24px 0 0;
+  background: var(--sheet);
+  color: var(--ink);
+}
+
+.entry h2 {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 36px;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.entry-about {
+  margin-top: 8px;
+  font-size: 17px;
+  line-height: 24px;
+  color: var(--ink-soft);
+}
+
+.entry .form {
+  gap: 20px;
+  max-width: none;
+  margin-top: 28px;
+}
+
+.entry :focus-visible {
+  outline-color: var(--ink);
+}
+
+.entry .field label {
+  margin: 0 0 8px;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.entry .field-row {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: white;
+  color: var(--ink);
+  transition:
+    border-color var(--time-control),
+    box-shadow var(--time-control);
+}
+
+.entry .field-row input {
+  min-height: 52px;
+  padding: 0 16px;
+  border-radius: inherit;
+  font-size: 18px;
+  font-weight: 500;
+  caret-color: var(--ink);
+}
+
+.entry .field-row:hover {
+  border-color: #8fa99c;
+}
+
+.entry .field-row:has(input:focus-visible) {
+  border-color: var(--ink);
+  outline: none;
+  box-shadow: 0 0 0 1px var(--ink);
+}
+
+.entry .field-row:has([aria-invalid="true"]) {
+  border-color: #b3204d;
+  box-shadow: 0 0 0 1px #b3204d;
+}
+
+.entry input:autofill {
+  -webkit-text-fill-color: var(--ink);
+  box-shadow: inset 0 0 0 100px white;
+}
+
+.entry .field-show {
+  min-height: 44px;
+  margin-right: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+
+.entry :is(.field-hint, .field-error, .form-error) {
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+
+.entry :is(.field-error, .form-error) {
+  font-weight: 500;
+  color: #b3204d;
+}
+
+.entry .form-error:empty {
+  display: none;
+}
+
+.entry-send {
+  min-height: 56px;
+  margin-top: 4px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--green);
+  color: white;
+  font-size: 19px;
+  font-weight: 600;
+  transition:
+    background-color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.entry-send:active {
+  transform: scale(0.985);
+}
+
+.entry-send[aria-disabled="true"] {
+  opacity: 0.7;
+}
+
+.entry-other {
+  font-size: 17px;
+  line-height: 24px;
+  color: var(--ink-soft);
+}
+
+.entry-other .quiet {
+  font-size: inherit;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.page:has(.auth) > header .select-button {
+  border-radius: 12px;
+}
+
+.page:has(.auth) > header .select-list {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+@media (min-width: 1000px) {
+  .auth {
+    grid-template: minmax(0, 1fr) / minmax(0, 1fr) clamp(440px, 36vw, 600px);
+  }
+
+  .auth-scene {
+    padding-bottom: 32px;
+  }
+
+  .auth-scene h1 {
+    margin-top: 20px;
+    font-size: 28px;
+    line-height: 34px;
+  }
+
+  .auth-stage {
+    flex: 1;
+    height: auto;
+    min-height: 260px;
+    max-height: 520px;
+    margin: auto 0;
+  }
+
+  /* The sheet has the whole height. The header lies over it. */
+  .entry {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: -88px;
+    padding: 88px clamp(40px, 5vw, 88px) 32px;
+    border-radius: 0;
+  }
+
+  .page:has(.auth) > header {
+    position: relative;
+    z-index: 1;
+  }
+
+  .page:has(.auth) > header .select-button {
+    color: #12382c;
+  }
+
+  .page:has(.auth) > header .select-button:is(:hover, [aria-expanded="true"]) {
+    background: #e3ede7;
+  }
+
+  .entry h2 {
+    font-size: 40px;
+    line-height: 44px;
+  }
+}
+
+/* A low laptop screen: the whole form without scrolling. */
+@media (min-width: 1000px) and (max-height: 780px) {
+  .entry .form {
+    gap: 14px;
+    margin-top: 18px;
+  }
+
+  .entry .field-row input {
+    min-height: 46px;
+  }
+
+  .entry .field label {
+    margin-bottom: 4px;
+  }
+
+  .entry-send {
+    min-height: 50px;
+  }
+}
+
+@media (hover: hover) {
+  .auth-languages button:not([aria-pressed="true"]):hover {
+    border-color: white;
+    background: rgb(207 229 220 / 0.14);
+  }
+
+  .auth-motion:hover {
+    color: white;
+  }
+
+  .entry-send:hover {
+    background: #17654c;
+  }
+
+  .entry-other .quiet:hover {
+    color: var(--green);
+  }
+}

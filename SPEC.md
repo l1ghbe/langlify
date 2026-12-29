@@ -675,7 +675,7 @@ Under the header there is one row of tabs, the same on every main screen:
 says hello in its own words. Later the choice is in the account menu ("Learning: Polish") and in the
 settings, at `/learn`. The level, the goal, the roadmap, the mistakes and the stories belong to a language: another
 one starts from its own first question, and everything is in its place after coming back. The list comes
-from the content, so a new language needs no code. The sign-in screen names the languages too, and its street gets a house for each of them: a drawn one, or a plain one from the name and the greeting (`components/Street.tsx`).
+from the content, so a new language needs no code. The sign-in screen names the languages too, and greets in each of them (`components/LetterCloud.tsx`).
 
 **Today**, at the top of the home screen: how many phrases are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
@@ -864,8 +864,13 @@ Polish, articles in German, verb endings in Spanish), and a dictionary that can 
 ### Accounts
 
 **Nothing can be done before signing in.** Without an account every address opens the sign-in screen,
-and after signing in the user gets to the address they wanted. The screen is an evening
-street: every language has a house, and the form is a house too. A typed name is greeted in all languages. With more than three the street can be walked along. On a device where
+and after signing in the user gets to the address they wanted. Next to the form
+letters of many alphabets drift in the air and gather into a greeting (`letters.ts`), by name once the name is
+typed. Every three seconds the letters flow into
+the greeting of the next language of the server, round and round. The languages are buttons under the word:
+pink is the chosen one, and a pressed one stays longer. The parts of the form glide between sign-in and
+sign-up. Where the
+system asks for less motion the word stands still, and a button on the screen starts it. On a device where
 nobody has signed in yet the form offers to sign up, later it offers to sign in. The question "where do you start?"
 comes right after sign-up.
 

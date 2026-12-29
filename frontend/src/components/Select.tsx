@@ -141,6 +141,11 @@ export function Select<Value extends string>({ label, value, options, onChange }
             onClick={() => choose(index)}
           >
             {option.name}
+            {index === selected && (
+              <svg viewBox="0 0 16 12" width="16" height="12" aria-hidden="true">
+                <path d="M1.5 6.5 5.5 10.5 14.5 1.5" fill="none" stroke="currentColor" strokeWidth="2.2" />
+              </svg>
+            )}
           </li>
         ))}
       </ul>
