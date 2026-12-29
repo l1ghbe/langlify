@@ -1,0 +1,684 @@
+{
+  "skill": "pl.case.instrumental",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Narz%C4%99dnik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/instrumental/forms",
+    "https://elon.io/grammar/polish/cases/instrumental/summary",
+    "https://elon.io/grammar/polish/cases/instrumental/with-verbs"
+  ],
+  "exercises": [
+    {
+      "id": "pl-ins-101",
+      "kind": "word",
+      "before": "Jem makaron ",
+      "after": ".",
+      "options": [
+        "widelcem",
+        "widelec",
+        "widelca"
+      ],
+      "accepted": [
+        "widelcem"
+      ],
+      "translation": {
+        "ru": "Я ем макароны вилкой.",
+        "en": "I am eating pasta with a fork."
+      },
+      "reason": {
+        "ru": "Чем ешь? Widelec теряет e: widelcem.",
+        "en": "The tool takes -em and needs no z. The e drops out: widelcem."
+      },
+      "mistakes": {
+        "widelec": {
+          "ru": "Widelec это слово как в словаре: to jest widelec.",
+          "en": "Widelec is the dictionary form: to jest widelec."
+        },
+        "widelca": {
+          "ru": "Widelca нет на столе: nie ma widelca.",
+          "en": "Widelca goes with “there is no”: nie ma widelca."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-102",
+      "kind": "word",
+      "before": "Po obiedzie idę na spacer z ",
+      "after": ".",
+      "options": [
+        "wujka",
+        "wujkowi",
+        "wujkiem"
+      ],
+      "accepted": [
+        "wujkiem"
+      ],
+      "translation": {
+        "ru": "После обеда я иду гулять с дядей.",
+        "en": "After lunch I am going for a walk with my uncle."
+      },
+      "reason": {
+        "ru": "С кем? После k пишут -iem: wujkiem.",
+        "en": "With whom? After k Polish writes -iem: wujkiem."
+      },
+      "mistakes": {
+        "wujka": {
+          "ru": "Wujka ждут: czekam na wujka.",
+          "en": "Wujka is for waiting for him: czekam na wujka."
+        },
+        "wujkowi": {
+          "ru": "Wujkowi помогают: pomagam wujkowi.",
+          "en": "Wujkowi is for helping him: pomagam wujkowi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-103",
+      "kind": "word",
+      "before": "Ewa jest świetną ",
+      "after": ".",
+      "options": [
+        "tłumaczka",
+        "tłumaczką",
+        "tłumaczkę"
+      ],
+      "accepted": [
+        "tłumaczką"
+      ],
+      "translation": {
+        "ru": "Эва отличная переводчица.",
+        "en": "Ewa is a great translator."
+      },
+      "reason": {
+        "ru": "Jest кем? Оба слова берут -ą: świetną tłumaczką.",
+        "en": "After jest both words take -ą: świetną tłumaczką."
+      },
+      "mistakes": {
+        "tłumaczka": {
+          "ru": "Tłumaczka подходит после «это»: to świetna tłumaczka.",
+          "en": "Tłumaczka goes with “this is”: to świetna tłumaczka."
+        },
+        "tłumaczkę": {
+          "ru": "Tłumaczkę знают: znam tłumaczkę. Разница только в ą и ę.",
+          "en": "Tłumaczkę is for someone you know: znam tłumaczkę. Only ą and ę differ."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-104",
+      "kind": "word",
+      "before": "Poproszę naleśniki z ",
+      "after": ".",
+      "options": [
+        "dżem",
+        "dżemem",
+        "dżemowi"
+      ],
+      "accepted": [
+        "dżemem"
+      ],
+      "translation": {
+        "ru": "Блинчики с джемом, пожалуйста.",
+        "en": "Pancakes with jam, please."
+      },
+      "reason": {
+        "ru": "С чем? Джем-ом, dżem-em.",
+        "en": "“With” takes -em for masculine words: z dżemem."
+      },
+      "mistakes": {
+        "dżem": {
+          "ru": "Dżem покупают: kupuję dżem.",
+          "en": "Dżem is what you buy: kupuję dżem."
+        },
+        "dżemowi": {
+          "ru": "Dżemowi отвечает на «чему?». После z «с чем?»: dżemem.",
+          "en": "Dżemowi means “to the jam”. With z it is dżemem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-105",
+      "kind": "word",
+      "before": "Teraz samolot jest nad ",
+      "after": ".",
+      "options": [
+        "miastem",
+        "miasto",
+        "miasta"
+      ],
+      "accepted": [
+        "miastem"
+      ],
+      "translation": {
+        "ru": "Сейчас самолёт над городом.",
+        "en": "Now the plane is above the city."
+      },
+      "reason": {
+        "ru": "Над чем? Miast-em, как «город-ом».",
+        "en": "Nad, “above”, takes -em for neuter words: miastem."
+      },
+      "mistakes": {
+        "miasto": {
+          "ru": "Miasto подходит, когда самолёт только летит туда: leci nad miasto.",
+          "en": "Miasto is for flying there, not for being there: leci nad miasto."
+        },
+        "miasta": {
+          "ru": "Miasta бывает после do: do miasta.",
+          "en": "Miasta follows do: do miasta."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-106",
+      "kind": "word",
+      "before": "Kiosk jest między bankiem a ",
+      "after": ".",
+      "options": [
+        "pocztę",
+        "poczty",
+        "pocztą"
+      ],
+      "accepted": [
+        "pocztą"
+      ],
+      "translation": {
+        "ru": "Киоск между банком и почтой.",
+        "en": "The kiosk is between the bank and the post office."
+      },
+      "reason": {
+        "ru": "Между чем? Оба слова в этом падеже: bankiem a pocztą.",
+        "en": "Both places after między change: bankiem a pocztą."
+      },
+      "mistakes": {
+        "pocztę": {
+          "ru": "Na pocztę идут: idę na pocztę.",
+          "en": "Pocztę is for going there: idę na pocztę."
+        },
+        "poczty": {
+          "ru": "Poczty бывает после «напротив»: naprzeciwko poczty.",
+          "en": "Poczty follows “opposite”: naprzeciwko poczty."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-107",
+      "kind": "word",
+      "before": "Wieczorem długo rozmawiam z ",
+      "after": ".",
+      "options": [
+        "męża",
+        "mężowi",
+        "mężem"
+      ],
+      "accepted": [
+        "mężem"
+      ],
+      "translation": {
+        "ru": "Вечером я долго разговариваю с мужем.",
+        "en": "In the evening I talk with my husband for a long time."
+      },
+      "reason": {
+        "ru": "С кем? Mąż, mężem: ą становится ę.",
+        "en": "With whom? Ą turns into ę: mąż, mężem."
+      },
+      "mistakes": {
+        "męża": {
+          "ru": "Męża ждут: czekam na męża.",
+          "en": "Męża is for waiting for him: czekam na męża."
+        },
+        "mężowi": {
+          "ru": "Mężowi помогают: pomagam mężowi.",
+          "en": "Mężowi is for helping him: pomagam mężowi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-108",
+      "kind": "word",
+      "before": "Twój szalik wisi za ",
+      "after": ".",
+      "options": [
+        "drzwi",
+        "drzwiami",
+        "drzwiach"
+      ],
+      "accepted": [
+        "drzwiami"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Твой шарф висит за дверью.",
+        "en": "Your scarf is hanging behind the door."
+      },
+      "reason": {
+        "ru": "За чем? Drzwi всегда во множественном числе, поэтому -ami.",
+        "en": "Behind what? A door is plural in Polish, so it takes -ami."
+      },
+      "mistakes": {
+        "drzwi": {
+          "ru": "Drzwi закрывают: zamykam drzwi.",
+          "en": "Drzwi is what you close: zamykam drzwi."
+        },
+        "drzwiach": {
+          "ru": "Drzwiach бывает после «в»: w drzwiach.",
+          "en": "Drzwiach follows w: w drzwiach."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-109",
+      "kind": "word",
+      "before": "Mój ojciec interesuje się starymi ",
+      "after": ".",
+      "options": [
+        "samochodami",
+        "samochodom",
+        "samochodach"
+      ],
+      "accepted": [
+        "samochodami"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Мой отец интересуется старыми машинами.",
+        "en": "My father is interested in old cars."
+      },
+      "reason": {
+        "ru": "Интересуется чем? Машин-ами, samochod-ami.",
+        "en": "Interesuje się needs no preposition, and every plural takes -ami."
+      },
+      "mistakes": {
+        "samochodom": {
+          "ru": "Samochodom отвечает на «чему?»: przyglądam się samochodom.",
+          "en": "Samochodom means “to the cars”: przyglądam się samochodom."
+        },
+        "samochodach": {
+          "ru": "O samochodach говорят: rozmawiamy o samochodach.",
+          "en": "Samochodach is for talking about them: rozmawiamy o samochodach."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-110",
+      "kind": "word",
+      "before": "Nadal mieszkam z ",
+      "after": ".",
+      "options": [
+        "rodzicami",
+        "rodziców",
+        "rodzicom"
+      ],
+      "accepted": [
+        "rodzicami"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Я до сих пор живу с родителями.",
+        "en": "I still live with my parents."
+      },
+      "reason": {
+        "ru": "С кем? Rodzic-ami.",
+        "en": "With whom? The plural is -ami: rodzicami."
+      },
+      "mistakes": {
+        "rodziców": {
+          "ru": "Rodziców любят: kocham rodziców.",
+          "en": "Rodziców is for loving them: kocham rodziców."
+        },
+        "rodzicom": {
+          "ru": "Rodzicom помогают: pomagam rodzicom.",
+          "en": "Rodzicom is for helping them: pomagam rodzicom."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-111",
+      "kind": "word",
+      "before": "Na urodziny idziemy do kina z ",
+      "after": ".",
+      "options": [
+        "przyjaciele",
+        "przyjaciół",
+        "przyjaciółmi"
+      ],
+      "accepted": [
+        "przyjaciółmi"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "На день рождения мы идём в кино с друзьями.",
+        "en": "For my birthday we are going to the cinema with friends."
+      },
+      "reason": {
+        "ru": "Исключение с коротким -mi: przyjaciółmi. Так же ludźmi, dziećmi.",
+        "en": "An odd one with the short -mi, like ludźmi and dziećmi: przyjaciółmi."
+      },
+      "mistakes": {
+        "przyjaciele": {
+          "ru": "Przyjaciele это «кто»: to moi przyjaciele.",
+          "en": "Przyjaciele names them: to moi przyjaciele."
+        },
+        "przyjaciół": {
+          "ru": "Przyjaciół имеют: mam dobrych przyjaciół.",
+          "en": "Przyjaciół is for friends you have: mam dobrych przyjaciół."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-112",
+      "kind": "word",
+      "before": "Jan jest znanym ",
+      "after": ".",
+      "options": [
+        "artystem",
+        "artystą",
+        "artystę"
+      ],
+      "accepted": [
+        "artystą"
+      ],
+      "translation": {
+        "ru": "Ян известный художник.",
+        "en": "Jan is a well-known artist."
+      },
+      "reason": {
+        "ru": "Artysta это мужчина на -a. Окончание как у mama: artystą, а znanym как у мужчин.",
+        "en": "Artysta is a man in -a. The noun takes -ą, but the describing word stays masculine: znanym artystą."
+      },
+      "mistakes": {
+        "artystem": {
+          "ru": "По-русски «артист-ом», но слово на -a берёт -ą: artystą.",
+          "en": "The ending -em is for words in a consonant: aktorem. Artysta ends in -a."
+        },
+        "artystę": {
+          "ru": "Artystę знают: znam tego artystę.",
+          "en": "Artystę is for an artist you know: znam tego artystę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-113",
+      "kind": "word",
+      "before": "Przed ",
+      "after": " w sklepach jest dużo ludzi.",
+      "options": [
+        "święta",
+        "świętami",
+        "świętach"
+      ],
+      "accepted": [
+        "świętami"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Перед праздниками в магазинах много людей.",
+        "en": "Before the holidays there are a lot of people in the shops."
+      },
+      "reason": {
+        "ru": "Перед чем? Święt-ami. Перед о времени работает так же, как о месте.",
+        "en": "Przed also means “before” in time, and the ending is the same: świętami."
+      },
+      "mistakes": {
+        "święta": {
+          "ru": "Święta любят: lubię święta.",
+          "en": "Święta is for holidays you like: lubię święta."
+        },
+        "świętach": {
+          "ru": "Po świętach это «после праздников».",
+          "en": "Świętach follows po: po świętach, “after the holidays”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-114",
+      "kind": "order",
+      "accepted": [
+        "Do szkoły jeżdżę rowerem.",
+        "Jeżdżę do szkoły rowerem.",
+        "Rowerem jeżdżę do szkoły.",
+        "Jeżdżę rowerem do szkoły.",
+        "Do szkoły rowerem jeżdżę."
+      ],
+      "extra": [
+        "rower",
+        "na"
+      ],
+      "translation": {
+        "ru": "В школу я езжу на велосипеде.",
+        "en": "I go to school by bike."
+      },
+      "reason": {
+        "ru": "По-русски «на велосипеде», а по-польски просто «чем?»: rowerem.",
+        "en": "“By bike” is just rowerem, without a preposition."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-115",
+      "kind": "order",
+      "accepted": [
+        "Kanada jest bardzo dużym krajem.",
+        "Bardzo dużym krajem jest Kanada."
+      ],
+      "extra": [
+        "duży",
+        "kraj"
+      ],
+      "translation": {
+        "ru": "Канада очень большая страна.",
+        "en": "Canada is a very big country."
+      },
+      "reason": {
+        "ru": "Jest чем? Меняются оба слова: dużym krajem.",
+        "en": "After jest both words change: dużym krajem."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-116",
+      "kind": "correct",
+      "accepted": [
+        "Wracam z pracy o szóstej."
+      ],
+      "wrong": "Wracam z pracą o szóstej.",
+      "translation": {
+        "ru": "Я возвращаюсь с работы в шесть.",
+        "en": "I come back from work at six."
+      },
+      "reason": {
+        "ru": "Здесь z значит «откуда», а не «с чем»: z pracy.",
+        "en": "Here z means “from”, not “with”, so it is z pracy."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-117",
+      "kind": "correct",
+      "accepted": [
+        "Lubię herbatę z miodem."
+      ],
+      "wrong": "Lubię herbatę z miód.",
+      "translation": {
+        "ru": "Я люблю чай с мёдом.",
+        "en": "I like tea with honey."
+      },
+      "reason": {
+        "ru": "С чем? Miód, miodem: ó становится o.",
+        "en": "With what? Ó turns into o: miód, miodem."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-118",
+      "kind": "correct",
+      "accepted": [
+        "Mój syn interesuje się historią."
+      ],
+      "wrong": "Mój syn interesuje się historię.",
+      "translation": {
+        "ru": "Мой сын интересуется историей.",
+        "en": "My son is interested in history."
+      },
+      "reason": {
+        "ru": "Интересуется чем? Historią. Форма historię нужна для «знаю, люблю».",
+        "en": "Interesuje się asks for -ą: historią. Historię goes with “I like” or “I know”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-119",
+      "kind": "translate",
+      "accepted": [
+        "Mój tata jest inżynierem.",
+        "Mój ojciec jest inżynierem.",
+        "Inżynierem jest mój tata.",
+        "Inżynierem jest mój ojciec.",
+        "Tata jest inżynierem."
+      ],
+      "hint": "mój, tata, być, inżynier",
+      "translation": {
+        "ru": "Мой папа инженер.",
+        "en": "My dad is an engineer."
+      },
+      "reason": {
+        "ru": "Jest не пропускают, а после него «кем?»: inżynierem.",
+        "en": "After jest a job takes the ending -em: inżynierem."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ins-120",
+      "kind": "translate",
+      "accepted": [
+        "Rozmawiam z sąsiadką.",
+        "Ja rozmawiam z sąsiadką.",
+        "Z sąsiadką rozmawiam.",
+        "Rozmawiam z moją sąsiadką.",
+        "Rozmawiam ze swoją sąsiadką."
+      ],
+      "hint": "rozmawiać, z, sąsiadka",
+      "translation": {
+        "ru": "Я разговариваю с соседкой.",
+        "en": "I am talking to my neighbour. (A woman.)"
+      },
+      "reason": {
+        "ru": "С кем? Sąsiadk-ą, как «сосед-кой».",
+        "en": "You talk “with” someone in Polish: z sąsiadką."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
