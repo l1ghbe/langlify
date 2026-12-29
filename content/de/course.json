@@ -34,6 +34,7 @@
             "en": "Letters and sounds"
           },
           "parts": [
+            "de.sounds.alphabet",
             "de.sounds.marks",
             "de.sounds.pairs"
           ]
@@ -46,6 +47,7 @@
           "parts": [
             "de.words.start",
             "de.words.first",
+            "de.words.numbers.a0",
             "de.words.signs"
           ]
         },
@@ -85,6 +87,7 @@
           "parts": [
             "de.words.about",
             "de.words.numbers",
+            "de.words.countries",
             "de.verb.present",
             "de.words.ask",
             "de.sentence.order"
@@ -98,6 +101,7 @@
           "parts": [
             "de.words.family",
             "de.article.definite",
+            "de.article.plural",
             "de.article.possessive",
             "de.sentence.negation",
             "de.words.home",
@@ -124,7 +128,8 @@
           "parts": [
             "de.words.time",
             "de.words.town",
-            "de.case.dative"
+            "de.case.dative",
+            "de.sentence.pronouns"
           ]
         },
         {
@@ -194,7 +199,8 @@
           "parts": [
             "de.verb.movement",
             "de.verb.was",
-            "de.words.travel"
+            "de.words.travel",
+            "de.case.direction"
           ]
         },
         {
@@ -205,6 +211,7 @@
           "parts": [
             "de.words.invite",
             "de.sentence.because",
+            "de.sentence.whether",
             "de.verb.reflexive"
           ]
         },
@@ -237,6 +244,7 @@
           },
           "parts": [
             "de.case.place",
+            "de.case.giving",
             "de.words.services",
             "de.words.school"
           ]
@@ -274,6 +282,7 @@
           },
           "parts": [
             "de.words.feelings",
+            "de.verb.prepositions",
             "de.sentence.which"
           ]
         },
@@ -284,7 +293,8 @@
           },
           "parts": [
             "de.verb.preterite",
-            "de.sentence.after"
+            "de.sentence.after",
+            "de.verb.future"
           ]
         },
         {
@@ -294,6 +304,7 @@
           },
           "parts": [
             "de.words.career",
+            "de.case.weak",
             "de.verb.conditional",
             "de.sentence.infinitive",
             "de.words.education"
@@ -306,6 +317,7 @@
           },
           "parts": [
             "de.words.renting",
+            "de.verb.lassen",
             "de.words.insurance"
           ]
         },
@@ -317,6 +329,7 @@
           "parts": [
             "de.words.opinion",
             "de.sentence.although",
+            "de.sentence.connectors",
             "de.words.media",
             "de.words.traditions"
           ]
@@ -356,6 +369,27 @@
         "en": "From zero: what each letter sounds like."
       },
       "topics": [
+        {
+          "code": "de.sounds.alphabet",
+          "name": "A, B, C",
+          "title": {
+            "ru": "Алфавит и имя по буквам",
+            "en": "The alphabet and spelling"
+          },
+          "example": {
+            "text": "[A]nna",
+            "translation": {
+              "ru": "Анна",
+              "en": "Anna"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sounds.alphabet",
+              "level": "A0"
+            }
+          ]
+        },
         {
           "code": "de.sounds.marks",
           "name": "ä, ö, ü, ß",
@@ -445,6 +479,27 @@
           ]
         },
         {
+          "code": "de.article.plural",
+          "name": "ein Kind, zwei Kinder",
+          "title": {
+            "ru": "Один и много",
+            "en": "One and many"
+          },
+          "example": {
+            "text": "Sie hat zwei [Kinder].",
+            "translation": {
+              "ru": "У неё двое детей.",
+              "en": "She has two children."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.article.plural",
+              "level": "A1"
+            }
+          ]
+        },
+        {
           "code": "de.case.accusative",
           "name": "Akkusativ",
           "title": {
@@ -529,6 +584,48 @@
           ]
         },
         {
+          "code": "de.case.direction",
+          "name": "nach, zu, in, bei",
+          "title": {
+            "ru": "Домой, к врачу, в Италию",
+            "en": "Home, to the doctor, to Italy"
+          },
+          "example": {
+            "text": "Wir fahren [nach] Italien.",
+            "translation": {
+              "ru": "Мы едем в Италию.",
+              "en": "We are going to Italy."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.case.direction",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.case.giving",
+          "name": "Ich schenke dir ein Buch",
+          "title": {
+            "ru": "Кому и что",
+            "en": "To whom and what"
+          },
+          "example": {
+            "text": "Ich schenke [dir] [ein Buch].",
+            "translation": {
+              "ru": "Я дарю тебе книгу.",
+              "en": "I am giving you a book."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.case.giving",
+              "level": "A2"
+            }
+          ]
+        },
+        {
           "code": "de.article.adjectives",
           "name": "ein neuer Tisch",
           "title": {
@@ -566,6 +663,27 @@
           "parts": [
             {
               "code": "de.case.genitive",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.case.weak",
+          "name": "der Kollege, den Kollegen",
+          "title": {
+            "ru": "Коллега, коллегу, коллеге",
+            "en": "Weak nouns: der Kollege, den Kollegen"
+          },
+          "example": {
+            "text": "Kennst du meinen [Kollegen]?",
+            "translation": {
+              "ru": "Ты знаешь моего коллегу?",
+              "en": "Do you know my colleague?"
+            }
+          },
+          "parts": [
+            {
+              "code": "de.case.weak",
               "level": "B1"
             }
           ]
@@ -773,6 +891,69 @@
           ]
         },
         {
+          "code": "de.verb.future",
+          "name": "Futur I: werden",
+          "title": {
+            "ru": "Будет, станет, наверное",
+            "en": "Will, become, probably"
+          },
+          "example": {
+            "text": "Ich [werde] dir [helfen].",
+            "translation": {
+              "ru": "Я тебе помогу.",
+              "en": "I will help you."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.future",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.verb.prepositions",
+          "name": "warten auf, darauf, worauf",
+          "title": {
+            "ru": "Ждать «на», думать «о»",
+            "en": "To wait for, to think of"
+          },
+          "example": {
+            "text": "Ich warte [auf] den Bus.",
+            "translation": {
+              "ru": "Я жду автобус.",
+              "en": "I am waiting for the bus."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.prepositions",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.verb.lassen",
+          "name": "lassen",
+          "title": {
+            "ru": "Отдать в ремонт, разрешить, оставить",
+            "en": "To have it done, to let, to leave"
+          },
+          "example": {
+            "text": "Ich [lasse] mein Auto [reparieren].",
+            "translation": {
+              "ru": "Я отдаю машину в ремонт.",
+              "en": "I am having my car repaired."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.verb.lassen",
+              "level": "B1"
+            }
+          ]
+        },
+        {
           "code": "de.verb.passive",
           "name": "Passiv: wird gemacht",
           "title": {
@@ -891,6 +1072,27 @@
           ]
         },
         {
+          "code": "de.sentence.pronouns",
+          "name": "ich, mich, mir",
+          "title": {
+            "ru": "Я, меня, мне",
+            "en": "I, me, to me"
+          },
+          "example": {
+            "text": "Er hilft [mir].",
+            "translation": {
+              "ru": "Он помогает мне.",
+              "en": "He helps me."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.pronouns",
+              "level": "A1"
+            }
+          ]
+        },
+        {
           "code": "de.sentence.negation",
           "name": "nicht, kein",
           "title": {
@@ -928,6 +1130,27 @@
           "parts": [
             {
               "code": "de.sentence.because",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "de.sentence.whether",
+          "name": "ob, wann, wo",
+          "title": {
+            "ru": "Не знаю, придёт ли он",
+            "en": "I do not know if he is coming"
+          },
+          "example": {
+            "text": "Ich weiß nicht, [ob] er kommt.",
+            "translation": {
+              "ru": "Я не знаю, придёт ли он.",
+              "en": "I do not know if he is coming."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.whether",
               "level": "A2"
             }
           ]
@@ -1012,6 +1235,27 @@
           "parts": [
             {
               "code": "de.sentence.although",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "de.sentence.connectors",
+          "name": "entweder … oder, weder … noch",
+          "title": {
+            "ru": "И то и другое, ни то ни другое",
+            "en": "Both, neither, either"
+          },
+          "example": {
+            "text": "Er hat [weder] Zeit [noch] Geld.",
+            "translation": {
+              "ru": "У него нет ни времени, ни денег.",
+              "en": "He has neither time nor money."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.sentence.connectors",
               "level": "B1"
             }
           ]
@@ -1212,8 +1456,20 @@
           },
           "parts": [
             {
+              "code": "de.words.numbers.a0",
+              "level": "A0",
+              "title": {
+                "ru": "От нуля до двенадцати",
+                "en": "From zero to twelve"
+              }
+            },
+            {
               "code": "de.words.numbers",
-              "level": "A1"
+              "level": "A1",
+              "title": {
+                "ru": "Большие числа",
+                "en": "Bigger numbers"
+              }
             }
           ]
         },
@@ -1234,6 +1490,27 @@
           "parts": [
             {
               "code": "de.words.about",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "de.words.countries",
+          "name": "Länder und Sprachen",
+          "title": {
+            "ru": "Страны, люди, языки",
+            "en": "Countries, people, languages"
+          },
+          "example": {
+            "text": "Ich komme aus der [Ukraine].",
+            "translation": {
+              "ru": "Я из Украины.",
+              "en": "I am from Ukraine."
+            }
+          },
+          "parts": [
+            {
+              "code": "de.words.countries",
               "level": "A1"
             }
           ]

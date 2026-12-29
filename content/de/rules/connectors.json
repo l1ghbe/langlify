@@ -1,0 +1,182 @@
+{
+  "skill": "de.sentence.connectors",
+  "name": "entweder … oder, weder … noch",
+  "title": {
+    "ru": "И то и другое, ни то ни другое",
+    "en": "Both, neither, either"
+  },
+  "idea": {
+    "text": {
+      "ru": "Эти слова ходят парами, как русские «или … или» и «ни … ни». Услышав первое, жди второе.",
+      "en": "These words come in pairs, like “either … or” and “neither … nor”. When you hear the first, wait for the second."
+    },
+    "example": {
+      "text": "Wir fahren [entweder] ans Meer [oder] in die Berge.",
+      "translation": {
+        "ru": "Мы поедем или на море, или в горы.",
+        "en": "We are going either to the sea or to the mountains."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Sowohl … als auch: и то и другое.",
+        "en": "Sowohl … als auch: both."
+      },
+      "example": {
+        "text": "Sie spricht [sowohl] Deutsch [als auch] Polnisch.",
+        "translation": {
+          "ru": "Она говорит и по-немецки, и по-польски.",
+          "en": "She speaks both German and Polish."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Nicht nur … sondern auch: не только, но и.",
+        "en": "Nicht nur … sondern auch: not only, but also."
+      },
+      "example": {
+        "text": "Das Zimmer ist [nicht nur] billig, [sondern auch] hell.",
+        "translation": {
+          "ru": "Комната не только дешёвая, но и светлая.",
+          "en": "The room is not only cheap but also bright."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Je … desto: чем, тем. После je глагол в конце, после desto сразу.",
+        "en": "Je … desto: the more, the more. After je the verb is at the end. After desto and its word it comes at once."
+      },
+      "example": {
+        "text": "[Je] mehr ich lese, [desto] besser verstehe ich.",
+        "translation": {
+          "ru": "Чем больше я читаю, тем лучше понимаю.",
+          "en": "The more I read, the better I understand."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Пары",
+        "en": "The pairs"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "или то, или другое",
+            "en": "one of the two"
+          },
+          "base": "entweder",
+          "form": "entweder … [oder]"
+        },
+        {
+          "who": {
+            "ru": "ни то, ни другое",
+            "en": "none of the two"
+          },
+          "base": "weder",
+          "form": "weder … [noch]"
+        },
+        {
+          "who": {
+            "ru": "и то, и другое",
+            "en": "both"
+          },
+          "base": "sowohl",
+          "form": "sowohl … [als auch]"
+        },
+        {
+          "who": {
+            "ru": "не только, но и",
+            "en": "both, and the second is a surprise"
+          },
+          "base": "nicht nur",
+          "form": "nicht nur … [sondern auch]",
+          "note": {
+            "ru": "Перед sondern запятая.",
+            "en": "There is a comma before sondern."
+          }
+        },
+        {
+          "who": {
+            "ru": "с одной стороны, с другой",
+            "en": "two sides of a question"
+          },
+          "base": "einerseits",
+          "form": "einerseits … [andererseits]"
+        },
+        {
+          "who": {
+            "ru": "чем, тем",
+            "en": "the more, the more"
+          },
+          "base": "je",
+          "form": "je … [desto]",
+          "note": {
+            "ru": "Оба слова в сравнении: je älter, desto besser.",
+            "en": "Both take a comparison: je älter, desto besser."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "В weder … noch отрицание уже есть. Nicht или kein не добавляют, хотя по-русски «не» нужно.",
+        "en": "Weder … noch is already negative, so there is no nicht and no kein."
+      },
+      "example": {
+        "text": "Er hat [weder] Zeit [noch] Geld.",
+        "translation": {
+          "ru": "У него нет ни времени, ни денег.",
+          "en": "He has neither time nor money."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Обычное «но» это aber. Sondern говорят только после nicht или kein, когда исправляют.",
+        "en": "The usual “but” is aber. Sondern comes only after nicht or kein, when you correct something."
+      },
+      "example": {
+        "text": "Ich trinke keinen Kaffee, [sondern] Tee.",
+        "translation": {
+          "ru": "Я пью не кофе, а чай.",
+          "en": "I do not drink coffee but tea."
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Entweder … oder!",
+      "translation": {
+        "ru": "Одно из двух!",
+        "en": "One or the other!"
+      }
+    },
+    {
+      "text": "Je früher, desto besser.",
+      "translation": {
+        "ru": "Чем раньше, тем лучше.",
+        "en": "The earlier the better."
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/conjunctions/two-part-correlative",
+    "https://elon.io/grammar/german/complex/ellipsis-and-coordination-advanced"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

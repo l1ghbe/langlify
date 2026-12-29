@@ -1,0 +1,223 @@
+{
+  "skill": "de.case.weak",
+  "name": "der Kollege, den Kollegen",
+  "title": {
+    "ru": "Коллега, коллегу, коллеге",
+    "en": "Weak nouns: der Kollege, den Kollegen"
+  },
+  "idea": {
+    "text": {
+      "ru": "Обычно меняется только артикль. Но у группы слов на der меняется и само слово: везде, кроме «кто», оно берёт -n или -en. Почти все они о людях.",
+      "en": "Usually only the article changes. But a group of der words changes too: they take -n or -en everywhere except as the one who does something. Almost all of them are people."
+    },
+    "example": {
+      "text": "Mein Kollege ist nett. Kennst du meinen [Kollegen]?",
+      "translation": {
+        "ru": "Мой коллега милый. Ты знаешь моего коллегу?",
+        "en": "My colleague is nice. Do you know him?"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Слова на -e о мужчинах: Kollege, Kunde, Junge, Neffe.",
+        "en": "Words in -e for men and boys: Kollege, Kunde, Junge, Neffe."
+      },
+      "example": {
+        "text": "Ich frage den [Kunden].",
+        "translation": {
+          "ru": "Я спрашиваю клиента.",
+          "en": "I am asking the customer."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Чужие слова на -ent, -ant, -ist, -oge: Student, Polizist, Biologe.",
+        "en": "Borrowed words in -ent, -ant, -ist, -oge: Student, Polizist, Biologe."
+      },
+      "example": {
+        "text": "Wir helfen dem [Studenten].",
+        "translation": {
+          "ru": "Мы помогаем студенту.",
+          "en": "We are helping the student."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Несколько коротких: Herr, Mensch, Nachbar, Bauer.",
+        "en": "A few short ones: Herr, Mensch, Nachbar, Bauer."
+      },
+      "example": {
+        "text": "Ich habe mit [Herrn] Klein gesprochen.",
+        "translation": {
+          "ru": "Я говорил с господином Кляйном.",
+          "en": "I spoke to Mr Klein."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Одно слово во всех ролях",
+        "en": "One word in every job"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "кто",
+            "en": "who"
+          },
+          "base": "der Kollege",
+          "form": "der Kollege",
+          "note": {
+            "ru": "Только здесь без -n.",
+            "en": "Only here there is no -n."
+          }
+        },
+        {
+          "who": {
+            "ru": "кого",
+            "en": "whom"
+          },
+          "base": "den",
+          "form": "den Kollege[n]"
+        },
+        {
+          "who": {
+            "ru": "кому",
+            "en": "to whom"
+          },
+          "base": "dem",
+          "form": "dem Kollege[n]"
+        },
+        {
+          "who": {
+            "ru": "чей",
+            "en": "whose"
+          },
+          "base": "des",
+          "form": "des Kollege[n]",
+          "note": {
+            "ru": "Без -s.",
+            "en": "No -s."
+          }
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "many"
+          },
+          "base": "die",
+          "form": "die Kollege[n]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Господин",
+        "en": "Mr, gentleman"
+      },
+      "note": {
+        "ru": "В письмах и на конвертах это видно каждый день.",
+        "en": "You see it every day in letters and on envelopes."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "кто",
+            "en": "who"
+          },
+          "form": "Herr Braun"
+        },
+        {
+          "who": {
+            "ru": "кого, кому, для кого",
+            "en": "whom, to whom, for whom"
+          },
+          "form": "Herr[n] Braun",
+          "note": {
+            "ru": "An Herrn Braun: для господина Брауна.",
+            "en": "An Herrn Braun: to Mr Braun."
+          }
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "many"
+          },
+          "form": "die Herr[en]",
+          "note": {
+            "ru": "Meine Damen und Herren.",
+            "en": "Meine Damen und Herren."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Не каждое слово о человеке такое. Lehrer, Arzt, Freund, Mann ничего не берут.",
+        "en": "Not every word for a person works like this. Lehrer, Arzt, Freund and Mann stay the same."
+      },
+      "example": {
+        "text": "Ich kenne den [Lehrer].",
+        "translation": {
+          "ru": "Я знаю учителя.",
+          "en": "I know the teacher."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Der Name тоже берёт -n, хотя это не человек. А «чей» у него с -s: des Namens.",
+        "en": "Der Name takes -n as well, although it is not a person. Its genitive has an -s: des Namens."
+      },
+      "example": {
+        "text": "Ich habe seinen [Namen] vergessen.",
+        "translation": {
+          "ru": "Я забыл его имя.",
+          "en": "I have forgotten his name."
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Sehr geehrter Herr Braun,",
+      "translation": {
+        "ru": "Уважаемый господин Браун!",
+        "en": "Dear Mr Braun,"
+      },
+      "note": {
+        "ru": "Здесь Herr без -n: к нему обращаются.",
+        "en": "No -n here: you are speaking to him."
+      }
+    },
+    {
+      "text": "Können Sie mich mit Herrn Weber verbinden?",
+      "translation": {
+        "ru": "Вы можете соединить меня с господином Вебером?",
+        "en": "Can you put me through to Mr Weber?"
+      },
+      "note": {
+        "ru": "По телефону.",
+        "en": "On the phone."
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/nouns/n-declension",
+    "https://en.wikipedia.org/wiki/Weak_noun"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
