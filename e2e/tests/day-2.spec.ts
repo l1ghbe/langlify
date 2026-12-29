@@ -28,13 +28,15 @@ test("the mistake comes back, in any language", async ({ page }) => {
   // The large phrase never runs over the explanation, on a screen of any width.
   for (const width of [900, 1280, 1680, 2400]) {
     await page.setViewportSize({ width, height: 900 });
-    const space = await page.evaluate(() => {
-      const phrase = document.createRange();
-      phrase.selectNodeContents(document.querySelector(".phrase")!);
-      const right = Math.max(...[...phrase.getClientRects()].map((box) => box.right));
-      return document.querySelector(".feedback")!.getBoundingClientRect().left - right;
-    });
-    expect(space, `${width} px wide`).toBeGreaterThan(0);
+    const space = () =>
+      page.evaluate(() => {
+        const phrase = document.createRange();
+        phrase.selectNodeContents(document.querySelector(".phrase")!);
+        const right = Math.max(...[...phrase.getClientRects()].map((box) => box.right));
+        return document.querySelector(".feedback")!.getBoundingClientRect().left - right;
+      });
+    // The ending flies from its button into the word first, over the empty space between them.
+    await expect.poll(space, { message: `${width} px wide` }).toBeGreaterThan(0);
   }
   await page.getByRole("button", { name: "Закончить" }).click();
   await expect(page.getByText("Повторение закончено", { exact: true })).toBeVisible();
