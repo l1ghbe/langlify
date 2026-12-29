@@ -64,7 +64,7 @@ def _page_kind(page: Rule | None) -> PageKind:
 
 
 def list_practice(
-    session: Session, user: User, skill_code: str, now: datetime
+    session: Session, user: User, skill_code: str, now: datetime, *, is_extra: bool = False
 ) -> tuple[Skill, Topic, list[PracticeItem]]:
     skill = session.get(Skill, skill_code)
     topic = skill.topic if skill else None
@@ -72,7 +72,11 @@ def list_practice(
         raise NotFoundError(skill_code)
     exercises = session.scalars(
         select(Exercise)
-        .where(Exercise.skill_code == skill_code, Exercise.is_active)
+        .where(
+            Exercise.skill_code == skill_code,
+            Exercise.is_active,
+            Exercise.is_extra == is_extra,
+        )
         .order_by(Exercise.position)
     ).all()
     cards = {

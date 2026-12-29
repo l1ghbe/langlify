@@ -379,6 +379,19 @@ choices, then four sentences.
 - An answer that is right but missing from the list is a mistake in the content, not of the user.
 - Word topics have no such sentences: there a word that comes back is typed.
 
+### More practice
+
+Fourteen phrases are enough to understand a topic and not enough to remember it. So a topic has a second,
+optional set behind the button "More practice":
+
+- in a word topic it is every word of the list, each in its own phrase. The app makes these exercises from the
+  list, so a new word needs no extra work, in any language. The wrong options are words of the same list, the
+  ones that look most alike first;
+- in a grammar topic it is a file in `content/<language>/more/`, written as the other exercises are;
+- ten phrases at a time, and after them ten more. When all are known, any ten;
+- a topic is finished without them, and the progress does not count them. What was answered comes back for
+  repetition like everything else.
+
 ### The first steps
 
 A0 is for somebody who cannot read a single word of the language. The test for it is a language that you

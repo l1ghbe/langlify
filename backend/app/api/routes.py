@@ -241,6 +241,8 @@ def read_home_screen(
             total=item.total,
             answered=item.answered,
             due=item.due,
+            more=item.more,
+            more_answered=item.more_answered,
         )
 
     def topic(item: Topic, parts: list[PartProgress]) -> TopicOut:
@@ -500,9 +502,14 @@ def read_due(
 
 @router.get("/skills/{code}")
 def read_skill(
-    code: str, session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
+    code: str,
+    session: SessionDep,
+    user: UserDep,
+    language: BaseLanguageDep,
+    now: NowDep,
+    is_extra: Annotated[bool, Query(alias="more")] = False,
 ) -> SkillOut:
-    skill, topic, items = list_practice(session, user, code, now)
+    skill, topic, items = list_practice(session, user, code, now, is_extra=is_extra)
     return SkillOut(
         code=skill.code,
         level=skill.level,

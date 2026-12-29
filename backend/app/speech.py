@@ -41,7 +41,7 @@ def _samples(language: str, prompts: list[ExamPrompt]) -> Iterator[Line]:
 
 def spoken_lines(content: Content) -> Iterator[Line]:
     """Everything that has a button to listen to."""
-    for file in content.skills:
+    for file in [*content.skills, *content.more]:
         language = file.skill.split(".")[0]
         for exercise in file.exercises:
             yield Line(language, exercise.solution)

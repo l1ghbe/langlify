@@ -491,3 +491,35 @@ test("with nothing to repeat, the next topic is one press away", async () => {
   const next = await screen.findByRole("link", { name: "Дальше: О себе über mich" });
   expect(next.getAttribute("href")).toBe("/de/words/about");
 });
+
+test("optional phrases come ten at a time", async () => {
+  const user = userEvent.setup();
+  const phrases = Array.from({ length: 12 }, (_, i) => exercise(`p${i}`, "new"));
+  const known = new Set<string>();
+  vi.spyOn(api, "moreOf").mockImplementation(async () => ({
+    code: "x",
+    level: "A1",
+    title: "Тема",
+    exercises: phrases.map((item) => ({ ...item, state: known.has(item.id) ? "waiting" : "new" })),
+  }));
+  vi.spyOn(api, "answer").mockImplementation(async (id) => {
+    known.add(id);
+    return { verdict: "correct", accepted: "ę", solution: "Poproszę kawę.", reason: "", returns_in_days: 7 };
+  });
+  render(
+    <QueryClientProvider client={new QueryClient()}>
+      <I18nContext value={createTranslator("ru")}>
+        <TargetLanguageContext value="pl">
+          <Practice skillCode="x" isMore />
+        </TargetLanguageContext>
+      </I18nContext>
+    </QueryClientProvider>,
+  );
+  for (let i = 0; i < 10; i++) {
+    await user.click(await screen.findByRole("button", { name: /ę$/ }));
+    await user.click(await screen.findByRole("button", { name: /Дальше|Закончить|Готово/ }));
+  }
+  await user.click(await screen.findByRole("button", { name: "Ещё десять" }));
+  await screen.findByRole("button", { name: /ę$/ });
+  expect(known.size).toBe(10);
+});

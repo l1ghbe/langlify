@@ -12,6 +12,8 @@ const part = (code: string, level = "A1", total = 10, answered = 0) => ({
   total,
   answered,
   due: 0,
+  more: 12,
+  more_answered: 0,
 });
 
 const topic = (code: string, name: string, parts = [part(code)]) => ({

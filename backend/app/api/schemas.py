@@ -274,6 +274,9 @@ class PartOut(BaseModel):
     total: int
     answered: int
     due: int
+    # Optional phrases.
+    more: int
+    more_answered: int
 
 
 class TopicOut(BaseModel):

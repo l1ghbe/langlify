@@ -110,6 +110,9 @@ export interface Part {
   total: number;
   answered: number;
   due: number;
+  /** Optional phrases: the topic is finished without them. */
+  more: number;
+  more_answered: number;
 }
 
 export interface Topic {
@@ -676,6 +679,7 @@ export const api = {
   plan: () => request<Plan>(`/plan?offset=${new Date().getTimezoneOffset()}`),
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
+  moreOf: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}?more=true`),
   rule: (code: string) => request<Rule | WordList | LetterPage>(`/skills/${encodeURIComponent(code)}/rule`),
   report: (exercise_id: string, comment: string) =>
     request<void>("/reports", "POST", { exercise_id, comment }),
