@@ -1,0 +1,683 @@
+{
+  "skill": "pl.case.dative",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Celownik",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://elon.io/grammar/polish/cases/dative/forms",
+    "https://elon.io/grammar/polish/cases/dative/summary",
+    "https://elon.io/grammar/polish/cases/dative/after-prepositions"
+  ],
+  "exercises": [
+    {
+      "id": "pl-dat-101",
+      "kind": "word",
+      "before": "Pomagam ",
+      "after": " nosić ciężkie zakupy.",
+      "options": [
+        "sąsiadowi",
+        "sąsiada",
+        "sąsiadem"
+      ],
+      "accepted": [
+        "sąsiadowi"
+      ],
+      "translation": {
+        "ru": "Я помогаю соседу носить тяжёлые покупки.",
+        "en": "I help my neighbour carry heavy shopping."
+      },
+      "reason": {
+        "ru": "Помогаю кому? Большинство мужских слов берёт -owi: sąsiadowi.",
+        "en": "The one you help takes -owi, like most masculine words."
+      },
+      "mistakes": {
+        "sąsiada": {
+          "ru": "Sąsiada знают: znam sąsiada.",
+          "en": "Sąsiada is for a neighbour you know: znam sąsiada."
+        },
+        "sąsiadem": {
+          "ru": "Sąsiadem это «с соседом»: z sąsiadem.",
+          "en": "Sąsiadem means “with my neighbour”: z sąsiadem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-102",
+      "kind": "word",
+      "before": "Kupuję ",
+      "after": " nowe buty.",
+      "options": [
+        "córkę",
+        "córki",
+        "córce"
+      ],
+      "accepted": [
+        "córce"
+      ],
+      "translation": {
+        "ru": "Я покупаю дочке новую обувь.",
+        "en": "I am buying my daughter new shoes."
+      },
+      "reason": {
+        "ru": "Покупаю кому? Перед -e буква k становится c: córka, córce.",
+        "en": "She gets the shoes. Before -e the k turns into c: córce."
+      },
+      "mistakes": {
+        "córkę": {
+          "ru": "Córkę любят или ждут: czekam na córkę.",
+          "en": "Córkę is for a daughter you wait for: czekam na córkę."
+        },
+        "córki": {
+          "ru": "Córki это «чьи?» или «для кого?»: buty córki.",
+          "en": "Córki means “my daughter’s”: buty córki."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-103",
+      "kind": "word",
+      "before": "Nauczycielka pomaga ",
+      "after": ".",
+      "options": [
+        "uczniów",
+        "uczniom",
+        "uczniami"
+      ],
+      "accepted": [
+        "uczniom"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Учительница помогает ученикам.",
+        "en": "The teacher helps the pupils."
+      },
+      "reason": {
+        "ru": "Во множественном числе у всех слов -om: uczniom.",
+        "en": "In the plural every word takes -om: uczniom."
+      },
+      "mistakes": {
+        "uczniów": {
+          "ru": "Uczniów знают или считают: dziesięciu uczniów.",
+          "en": "Uczniów is for pupils you count: dziesięciu uczniów."
+        },
+        "uczniami": {
+          "ru": "Uczniami это «с учениками»: z uczniami.",
+          "en": "Uczniami means “with the pupils”: z uczniami."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-104",
+      "kind": "word",
+      "before": "Muszę podziękować ",
+      "after": " za prezent.",
+      "options": [
+        "ciocię",
+        "cioci",
+        "ciocią"
+      ],
+      "accepted": [
+        "cioci"
+      ],
+      "translation": {
+        "ru": "Мне нужно поблагодарить тётю за подарок.",
+        "en": "I have to thank my aunt for the present."
+      },
+      "reason": {
+        "ru": "По-русски «кого», а по-польски «кому»: cioci. После мягкого звука только -i.",
+        "en": "In Polish you say thanks “to” someone. After a soft sound it is just -i: cioci."
+      },
+      "mistakes": {
+        "ciocię": {
+          "ru": "«Поблагодарить тётю» так и подсказывает ciocię, но dziękować просит «кому?».",
+          "en": "Ciocię is for an aunt you see: widzę ciocię."
+        },
+        "ciocią": {
+          "ru": "Ciocią это «с тётей»: z ciocią.",
+          "en": "Ciocią means “with my aunt”: z ciocią."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-105",
+      "kind": "word",
+      "before": "Podaj temu ",
+      "after": " wodę.",
+      "options": [
+        "chłopcu",
+        "chłopca",
+        "chłopcem"
+      ],
+      "accepted": [
+        "chłopcu"
+      ],
+      "translation": {
+        "ru": "Передай этому мальчику воду.",
+        "en": "Pass this boy the water."
+      },
+      "reason": {
+        "ru": "Chłopiec берёт короткое -u, как ojciec: chłopcu.",
+        "en": "Chłopiec takes the short -u, like ojciec, ojcu."
+      },
+      "mistakes": {
+        "chłopca": {
+          "ru": "Chłopca видят: widzę chłopca.",
+          "en": "Chłopca is for a boy you see: widzę chłopca."
+        },
+        "chłopcem": {
+          "ru": "Chłopcem это «с мальчиком»: z chłopcem.",
+          "en": "Chłopcem means “with the boy”: z chłopcem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-106",
+      "kind": "word",
+      "before": "Mojej ",
+      "after": " podoba się ten film.",
+      "options": [
+        "dziewczynę",
+        "dziewczyny",
+        "dziewczynie"
+      ],
+      "accepted": [
+        "dziewczynie"
+      ],
+      "translation": {
+        "ru": "Моей девушке нравится этот фильм.",
+        "en": "My girlfriend likes this film."
+      },
+      "reason": {
+        "ru": "Кому нравится? Dziewczynie: перед -e стоит мягкое ni.",
+        "en": "The film is pleasing “to” her: dziewczynie."
+      },
+      "mistakes": {
+        "dziewczynę": {
+          "ru": "Dziewczynę любят: kocham moją dziewczynę.",
+          "en": "Dziewczynę is for a girlfriend you love: kocham moją dziewczynę."
+        },
+        "dziewczyny": {
+          "ru": "Dziewczyny это «чей?»: telefon dziewczyny.",
+          "en": "Dziewczyny means “my girlfriend’s”: telefon dziewczyny."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-107",
+      "kind": "word",
+      "before": "Nie wierz ",
+      "after": ", on żartuje.",
+      "options": [
+        "Marka",
+        "Markiem",
+        "Markowi"
+      ],
+      "accepted": [
+        "Markowi"
+      ],
+      "translation": {
+        "ru": "Не верь Мареку, он шутит.",
+        "en": "Do not believe Marek, he is joking."
+      },
+      "reason": {
+        "ru": "Верить кому? Marek теряет e: Mark-owi.",
+        "en": "You believe “to” someone. Marek loses its e: Markowi."
+      },
+      "mistakes": {
+        "Marka": {
+          "ru": "Marka видят или ждут: czekam na Marka.",
+          "en": "Marka is for waiting for him: czekam na Marka."
+        },
+        "Markiem": {
+          "ru": "Markiem это «с Мареком»: z Markiem.",
+          "en": "Markiem means “with Marek”: z Markiem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-108",
+      "kind": "word",
+      "before": "",
+      "after": " jest gorąco, otwórz okno.",
+      "options": [
+        "Olgę",
+        "Oldze",
+        "Olgi"
+      ],
+      "accepted": [
+        "Oldze"
+      ],
+      "translation": {
+        "ru": "Ольге жарко, открой окно.",
+        "en": "Olga is hot, open the window."
+      },
+      "reason": {
+        "ru": "Кому жарко? Перед -e буква g становится dz: Olga, Oldze.",
+        "en": "Polish says “it is hot to Olga”. Before -e the g turns into dz: Oldze."
+      },
+      "mistakes": {
+        "Olgę": {
+          "ru": "Olgę видят: widzę Olgę.",
+          "en": "Olgę is for seeing her: widzę Olgę."
+        },
+        "Olgi": {
+          "ru": "Olgi нет дома: nie ma Olgi.",
+          "en": "Olgi goes with “is not here”: nie ma Olgi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-109",
+      "kind": "word",
+      "before": "Gratulujemy ",
+      "after": " nowej pracy!",
+      "options": [
+        "Marcie",
+        "Martę",
+        "Marty"
+      ],
+      "accepted": [
+        "Marcie"
+      ],
+      "translation": {
+        "ru": "Поздравляем Марту с новой работой!",
+        "en": "We congratulate Marta on her new job!"
+      },
+      "reason": {
+        "ru": "По-русски «кого», по-польски «кому»: gratulujemy Marcie. Буква t стала ci.",
+        "en": "You congratulate “to” someone. Before -e the t turns into ci: Marcie."
+      },
+      "mistakes": {
+        "Martę": {
+          "ru": "По-русски «Марту», но gratulować просит «кому?»: Marcie.",
+          "en": "Martę is for seeing her: widzę Martę."
+        },
+        "Marty": {
+          "ru": "Marty это «без Марты»: bez Marty.",
+          "en": "Marty goes with “without”: bez Marty."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-110",
+      "kind": "word",
+      "before": "Szef powiedział ",
+      "after": " o nowym planie.",
+      "options": [
+        "pracownikom",
+        "pracowników",
+        "pracownikami"
+      ],
+      "accepted": [
+        "pracownikom"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Начальник рассказал сотрудникам о новом плане.",
+        "en": "The boss told the employees about the new plan."
+      },
+      "reason": {
+        "ru": "Сказал кому? Pracownikom, как «сотрудник-ам».",
+        "en": "He said it “to” them: pracownikom."
+      },
+      "mistakes": {
+        "pracowników": {
+          "ru": "Pracowników ищут: szukamy pracowników.",
+          "en": "Pracowników is for people you look for: szukamy pracowników."
+        },
+        "pracownikami": {
+          "ru": "Pracownikami это «с сотрудниками»: rozmawiam z pracownikami.",
+          "en": "Pracownikami means “with the employees”: rozmawiam z pracownikami."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-111",
+      "kind": "word",
+      "before": "Ten lekarz pomógł wielu ",
+      "after": ".",
+      "options": [
+        "ludzi",
+        "ludźmi",
+        "ludziom"
+      ],
+      "accepted": [
+        "ludziom"
+      ],
+      "number": "pl",
+      "translation": {
+        "ru": "Этот врач помог многим людям.",
+        "en": "This doctor has helped many people."
+      },
+      "reason": {
+        "ru": "Помог кому? Ludziom, как «люд-ям».",
+        "en": "He gave help “to” them: ludziom."
+      },
+      "mistakes": {
+        "ludzi": {
+          "ru": "Ludzi видят или считают: dużo ludzi.",
+          "en": "Ludzi is for people you see or count: dużo ludzi."
+        },
+        "ludźmi": {
+          "ru": "Ludźmi это «с людьми»: z ludźmi.",
+          "en": "Ludźmi means “with people”: z ludźmi."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-112",
+      "kind": "word",
+      "before": "Dzięki dobrej ",
+      "after": " byliśmy cały dzień na plaży.",
+      "options": [
+        "pogodę",
+        "pogodzie",
+        "pogody"
+      ],
+      "accepted": [
+        "pogodzie"
+      ],
+      "translation": {
+        "ru": "Благодаря хорошей погоде мы весь день провели на пляже.",
+        "en": "Thanks to the good weather we were on the beach all day."
+      },
+      "reason": {
+        "ru": "Благодаря чему? Pogodzie: d перед -e становится dzi.",
+        "en": "After dzięki you need this case, and d turns into dzi: pogodzie."
+      },
+      "mistakes": {
+        "pogodę": {
+          "ru": "Pogodę любят или проверяют: sprawdzam pogodę.",
+          "en": "Pogodę is for weather you check: sprawdzam pogodę."
+        },
+        "pogody": {
+          "ru": "Pogody говорят, когда её нет: nie ma pogody.",
+          "en": "Pogody goes with “there is no”: nie ma pogody."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-113",
+      "kind": "word",
+      "before": "Nie ufam temu ",
+      "after": ".",
+      "options": [
+        "mężczyznę",
+        "mężczyźnie",
+        "mężczyzny"
+      ],
+      "accepted": [
+        "mężczyźnie"
+      ],
+      "translation": {
+        "ru": "Я не доверяю этому мужчине.",
+        "en": "I do not trust this man."
+      },
+      "reason": {
+        "ru": "Слово на -a, поэтому как женские: mężczyźnie. Перед ni буква z стала ź.",
+        "en": "A man in -a follows the feminine pattern, and z softens to ź: mężczyźnie."
+      },
+      "mistakes": {
+        "mężczyznę": {
+          "ru": "Mężczyznę видят: widzę tego mężczyznę.",
+          "en": "Mężczyznę is for a man you see: widzę tego mężczyznę."
+        },
+        "mężczyzny": {
+          "ru": "Mężczyzny это «чей?» или «нет кого?»: nie ma tego mężczyzny.",
+          "en": "Mężczyzny means “of the man”: głos mężczyzny."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-114",
+      "kind": "order",
+      "accepted": [
+        "Pokaż policjantowi dokumenty.",
+        "Pokaż dokumenty policjantowi.",
+        "Policjantowi pokaż dokumenty.",
+        "Dokumenty pokaż policjantowi."
+      ],
+      "extra": [
+        "policjanta"
+      ],
+      "translation": {
+        "ru": "Покажи полицейскому документы.",
+        "en": "Show the police officer the documents."
+      },
+      "reason": {
+        "ru": "Показать кому? Policjantowi. Порядок слов свободный.",
+        "en": "You show them “to” him: policjantowi."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-115",
+      "kind": "order",
+      "accepted": [
+        "Naszym gościom smakuje obiad.",
+        "Obiad smakuje naszym gościom.",
+        "Naszym gościom obiad smakuje.",
+        "Smakuje naszym gościom obiad."
+      ],
+      "extra": [
+        "naszych",
+        "gości"
+      ],
+      "translation": {
+        "ru": "Нашим гостям нравится обед.",
+        "en": "Our guests like the lunch."
+      },
+      "reason": {
+        "ru": "О еде говорят smakuje, и нравится она «кому?»: naszym gościom.",
+        "en": "For food Polish uses smakuje: it tastes good “to” someone, naszym gościom."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-116",
+      "kind": "correct",
+      "accepted": [
+        "Dom dziadków jest za miastem."
+      ],
+      "wrong": "Dom dziadkom jest za miastem.",
+      "translation": {
+        "ru": "Дом бабушки и дедушки за городом.",
+        "en": "My grandparents’ house is outside the city."
+      },
+      "reason": {
+        "ru": "Тут не «кому?», а «чей дом?»: dziadków.",
+        "en": "Nobody gets anything here. Whose house? Dziadków."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-117",
+      "kind": "correct",
+      "accepted": [
+        "Dziękuję lekarce za radę."
+      ],
+      "wrong": "Dziękuję lekarkę za radę.",
+      "translation": {
+        "ru": "Я благодарю врача за совет. (Врач женщина.)",
+        "en": "I am thanking the doctor for the advice. (The doctor is a woman.)"
+      },
+      "reason": {
+        "ru": "Dziękuję кому? Lekarce: k стало c.",
+        "en": "You say thanks “to” her, and k turns into c: lekarce."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-118",
+      "kind": "correct",
+      "accepted": [
+        "Pożycz Tomkowi parasol."
+      ],
+      "wrong": "Pożycz Tomka parasol.",
+      "translation": {
+        "ru": "Одолжи Томеку зонт.",
+        "en": "Lend Tomek an umbrella."
+      },
+      "reason": {
+        "ru": "Одолжить кому? Tomkowi.",
+        "en": "He gets the umbrella: Tomkowi."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-119",
+      "kind": "translate",
+      "accepted": [
+        "Dziadkowi podoba się ten film.",
+        "Ten film podoba się dziadkowi.",
+        "Dziadkowi ten film się podoba.",
+        "Ten film się podoba dziadkowi.",
+        "Dziadkowi się podoba ten film.",
+        "Podoba się dziadkowi ten film."
+      ],
+      "hint": "dziadek, podobać się, ten, film",
+      "translation": {
+        "ru": "Дедушке нравится этот фильм.",
+        "en": "Grandpa likes this film."
+      },
+      "reason": {
+        "ru": "Кому нравится? Dziadek теряет e: dziadkowi.",
+        "en": "The film is pleasing “to” him. Dziadek loses its e: dziadkowi."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-dat-120",
+      "kind": "translate",
+      "accepted": [
+        "Adamowi jest zimno.",
+        "Adamowi zimno.",
+        "Zimno jest Adamowi.",
+        "Jest Adamowi zimno.",
+        "Zimno Adamowi."
+      ],
+      "hint": "Adam, być, zimno",
+      "translation": {
+        "ru": "Адаму холодно.",
+        "en": "Adam is cold."
+      },
+      "reason": {
+        "ru": "Кому холодно? Adamowi.",
+        "en": "Polish says “it is cold to Adam”: Adamowi."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
