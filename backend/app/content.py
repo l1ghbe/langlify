@@ -1487,4 +1487,8 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    # Started as a script, this file is "__main__", and the drills import "app.content": two copies
+    # of every class. The work is done by the copy that the drills know.
+    from app.content import main as load
+
+    load()
