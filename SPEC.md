@@ -292,6 +292,16 @@ pronouns, and other frequent verbs that change in the same way. Part 3 is left o
 depend on another word.
 A page does not try to list every word: it gives models and the most frequent words.
 
+The headings lead the eye, and the examples under them are quieter: only the example of the idea is large.
+The idea, the situations, the first two tables and the traps are always open. Signal words and the third
+table on are for looking up: they are folded, and the closed line still names every word inside. In the
+rule that opens after a mistake nothing is folded.
+
+**A word in a phrase can be pressed** to see what it means and its dictionary form. The meanings stand in
+`content/<language>/glossary.json`, one for every form that the phrases use, and a test finds a form
+without one. German has it first. The words are not buttons: with a keyboard one phrase takes the focus,
+and the arrow keys walk over its words. Answers to choose and tests have no such help.
+
 A topic always opens with this page, also when it is finished: the same press never leads to two
 different screens. The button to the phrases stays at the bottom of the screen, so whoever wants only
 the quiz is one press away from it. "Continue" on the home screen goes straight to the phrases. They
@@ -749,6 +759,7 @@ language of motion, not a set of fades:
 - The setting is "like the system", on or off. It is kept on the device, not in the account: it is
   about the battery. `/?motion=on` and `/?motion=off` change it too.
 - No library: the browser's own animations and one variable font are enough.
+- Every left edge stands on one line: the logo, the tabs, titles, texts and buttons. An open tab has a line under it on a wide screen and a plate only in the bar of a phone.
 - One look for all screens: five text sizes, 12 px corners for what is pressed, 4 px for a marked piece of a word, and 2 px lines. They are variables at the top of `styles.css`.
 
 ### Sound

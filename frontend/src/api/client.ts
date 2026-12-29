@@ -419,9 +419,17 @@ export interface LanguageKey {
   found: FoundKey | null;
 }
 
+/** What a form in a phrase means: "ging", "went", from "gehen". */
+export interface WordMeaning {
+  meaning: string;
+  base: string | null;
+}
+
 export interface HomeData {
   language: string;
   letters: string;
+  /** Every word in a phrase can be pressed to see what it means. */
+  has_glossary: boolean;
   due: number;
   /** How many of them one repetition has. */
   due_now: number;
@@ -662,6 +670,8 @@ export const api = {
     isLeaving = false,
   ) => request<ExamTest>(`/exams/${code}/tests/${test}/parts/${part}/answers`, "PUT", sent, isLeaving),
   dropTest: (code: string, test: string) => request<ExamTest>(`/exams/${code}/tests/${test}`, "DELETE"),
+  words: (language: string) =>
+    request<Record<string, WordMeaning>>(`/languages/${encodeURIComponent(language)}/words`),
   home: () => request<HomeData>("/home"),
   plan: () => request<Plan>(`/plan?offset=${new Date().getTimezoneOffset()}`),
   due: () => request<Exercise[]>("/reviews/due"),

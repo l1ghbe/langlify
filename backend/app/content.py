@@ -1410,6 +1410,30 @@ def letters_of(language: str) -> str:
     return Course.model_validate_json(path.read_text(encoding="utf-8")).letters
 
 
+class GlossaryWord(LocalizedText):
+    """What one form means. The meaning fits every phrase of the course where the form stands."""
+
+    # What stands in a dictionary: "gehen" for "ging", "der Abend" for "Abend".
+    base: str | None = Field(default=None, min_length=1)
+
+
+class Glossary(StrictModel):
+    language: str
+    # They mean nothing: "Berlin", "Anna".
+    names: list[str]
+    # In small letters, as they stand in phrases: "ging" and not "gehen".
+    words: dict[str, GlossaryWord]
+
+
+@lru_cache
+def glossary_of(language: str) -> Glossary | None:
+    """Read from the file, as the letters are: it is the same for everybody and never searched."""
+    path = get_settings().content_dir / language / "glossary.json"
+    if not path.is_file():
+        return None
+    return Glossary.model_validate_json(path.read_text(encoding="utf-8"))
+
+
 def main() -> None:
     with Session(get_engine()) as session, session.begin():
         load_content(session, read_content(get_settings().content_dir))

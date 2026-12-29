@@ -4,10 +4,12 @@ import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
 import { useOptionKeys } from "../optionKeys";
 import { useTargetLanguage } from "../targetLanguage";
+import { useWordHelp } from "../words";
 import { Feedback, NextActions } from "./Answered";
 import { ListenButton } from "./ListenButton";
 import { Translation } from "./Translation";
 import { TypedInput } from "./TypedInput";
+import { WordTip } from "./WordTip";
 
 interface Props {
   exercise: Exercise;
@@ -21,6 +23,7 @@ interface Props {
 export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOpenRule }: Props) {
   const { t } = useI18n();
   const language = useTargetLanguage();
+  const help = useWordHelp();
   const slot = useRef<HTMLSpanElement>(null);
   const endings = useRef<HTMLDivElement>(null);
   const [typed, setTyped] = useState("");
@@ -75,7 +78,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
     <section className="exercise">
       <div className="phrase-side">
         <Translation exercise={exercise} isAnswered={Boolean(result)} />
-        <h1 className="phrase" lang={language} style={{ "--letters": letters } as CSSProperties}>
+        <h1 {...help} className="phrase" lang={language} style={{ "--letters": letters } as CSSProperties}>
           <span className="line line-start">{exercise.before.slice(0, split)}</span>
           <span className="line">
             {exercise.before.slice(split)}
@@ -89,6 +92,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
             {exercise.after !== "." && exercise.after}
           </span>
         </h1>
+        <WordTip />
         {/* After the answer the same button stands next to "Next". */}
         {exercise.say && !result && <ListenButton text={exercise.say} />}
       </div>

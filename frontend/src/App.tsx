@@ -13,6 +13,7 @@ import {
 import { rememberAccount } from "./device";
 import { AccountMenu } from "./components/AccountMenu";
 import { AuthScreen } from "./components/AuthScreen";
+import { Brand } from "./components/Brand";
 import { ComparisonScreen } from "./components/ComparisonScreen";
 import { ExamPractice } from "./components/ExamPractice";
 import { ExamScreen } from "./components/ExamScreen";
@@ -41,6 +42,8 @@ import { findScreen, nextStory, partPath, placesByCode, type Screen, storiesPath
 import { useIsPhone } from "./phone";
 import { codePath, HOME, Link, navigate, usePath } from "./router";
 import { LettersContext, TargetLanguageContext } from "./targetLanguage";
+import { GlossaryContext } from "./words";
+import { WordHelp } from "./components/WordHelp";
 
 /** Where a topic was opened: the list of its parts, or its section. */
 function backFrom(home: HomeData, topic: Topic) {
@@ -304,10 +307,11 @@ function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
   return (
     <TargetLanguageContext value={home.data?.language}>
       <LettersContext value={home.data?.letters ?? ""}>
+      <GlossaryContext value={home.data?.has_glossary ?? false}>
       <div className="page">
         <header>
           <Link className="brand" href={HOME}>
-            {productName}
+            <Brand name={productName} />
           </Link>
           <AccountMenu
             name={me.name}
@@ -322,6 +326,7 @@ function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
         )}
         {hasTabs && <Tabs key={String(isPhone)} tabs={tabs} current={tab} isBar={isPhone} />}
         {home.isLoading && me.level !== null && mayHaveTabs(path) && <TabsSkeleton />}
+        {home.data?.has_glossary && <WordHelp language={home.data.language} />}
         <main ref={main} tabIndex={-1} data-from={direction}>
           {me.target_language === null ? (
             <LanguageChoice current={null} onChosen={onLearn} />
@@ -349,6 +354,7 @@ function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
           )}
         </main>
       </div>
+      </GlossaryContext>
       </LettersContext>
     </TargetLanguageContext>
   );
@@ -370,7 +376,9 @@ function SignedOut({ language, onLanguage, onSignedIn }: SignedOutProps) {
   return (
     <div className="page">
       <header>
-        <span className="brand">{productName}</span>
+        <span className="brand">
+          <Brand name={productName} />
+        </span>
         <Select
           label={t("languageLabel")}
           value={language}

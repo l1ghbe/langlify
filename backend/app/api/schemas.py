@@ -663,9 +663,16 @@ class HookOut(BaseModel):
     code: str
 
 
+class GlossaryWordOut(BaseModel):
+    meaning: str
+    base: str | None
+
+
 class HomeOut(BaseModel):
     language: str
     letters: str
+    # Every word in a phrase can be pressed to see what it means.
+    has_glossary: bool
     due: int
     # How many of them one repetition has.
     due_now: int
