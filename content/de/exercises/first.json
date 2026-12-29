@@ -9,7 +9,7 @@
       "id": "de-fst-001",
       "kind": "word",
       "before": "",
-      "after": " ist Kaffee.",
+      "after": " ist mein Bus.",
       "options": [
         "Wer",
         "Wo",
@@ -19,12 +19,12 @@
         "Das"
       ],
       "translation": {
-        "ru": "Это кофе.",
-        "en": "This is coffee."
+        "ru": "Это мой автобус.",
+        "en": "This is my bus."
       },
       "reason": {
-        "ru": "Показываешь на предмет: das ist.",
-        "en": "You point at a thing: das ist."
+        "ru": "Das ist: «это».",
+        "en": "Das ist: “this is”."
       },
       "mistakes": {
         "Wer": {
@@ -123,7 +123,7 @@
       "id": "de-fst-004",
       "kind": "word",
       "before": "",
-      "after": " ist die Toilette? – Hier.",
+      "after": " ist Peter? – Er ist hier.",
       "options": [
         "Wer",
         "Was",
@@ -133,17 +133,17 @@
         "Wo"
       ],
       "translation": {
-        "ru": "Где туалет? – Здесь.",
-        "en": "Where is the toilet? – Here."
+        "ru": "Где Петер? – Он здесь.",
+        "en": "Where is Peter? – He is here."
       },
       "reason": {
-        "ru": "О месте спрашивают wo.",
-        "en": "Ask wo about a place."
+        "ru": "Wo спрашивает о месте. Не путай с английским who.",
+        "en": "Wo asks about a place. It is not “who”."
       },
       "mistakes": {
         "Wer": {
-          "ru": "Wer это «кто», хотя похоже на английское where.",
-          "en": "Wer is “who”, although it looks like “where”."
+          "ru": "Wer спросил бы, кто такой Петер.",
+          "en": "Wer would ask who Peter is."
         },
         "Was": {
           "ru": "Was это «что».",
@@ -199,7 +199,7 @@
       "id": "de-fst-006",
       "kind": "word",
       "before": "Ich ",
-      "after": " eine Frage.",
+      "after": " Wasser und Milch.",
       "options": [
         "habe",
         "bin",
@@ -209,21 +209,21 @@
         "habe"
       ],
       "translation": {
-        "ru": "У меня есть вопрос.",
-        "en": "I have a question."
+        "ru": "У меня есть вода и молоко.",
+        "en": "I have water and milk."
       },
       "reason": {
-        "ru": "Дословно «я имею вопрос».",
-        "en": "habe is “have”."
+        "ru": "Ich habe: «у меня есть».",
+        "en": "Ich habe: I have."
       },
       "mistakes": {
         "bin": {
-          "ru": "Bin это «я есть»: ich bin Anna.",
-          "en": "Bin is “am”: ich bin Anna."
+          "ru": "Ich bin это «я есть»: ich bin Anna.",
+          "en": "Ich bin is “I am”."
         },
         "heiße": {
-          "ru": "Heiße говорят об имени: ich heiße Anna.",
-          "en": "Heiße is for a name: ich heiße Anna."
+          "ru": "Ich heiße это «меня зовут».",
+          "en": "Ich heiße is “my name is”."
         }
       },
       "checks": [
@@ -391,30 +391,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Das ist Peter.",
-        "Das ist Tee.",
-        "Ich bin hier."
+        "Das ist Wasser.",
+        "Das ist Frau Braun.",
+        "Sie ist hier."
       ],
       "accepted": [
-        "Das ist Tee."
+        "Das ist Frau Braun."
       ],
-      "say": "Was ist das?",
+      "say": "Wer ist das?",
       "translation": {
-        "ru": "Что это?",
-        "en": "What is this?"
+        "ru": "Кто это?",
+        "en": "Who is this?"
       },
       "reason": {
-        "ru": "«Это чай.» Was спрашивает о предмете.",
-        "en": "“This is tea.” Was asks about a thing."
+        "ru": "«Это госпожа Браун.» Wer спрашивает о человеке.",
+        "en": "“This is Mrs Braun.” Wer asks about a person."
       },
       "mistakes": {
-        "Das ist Peter.": {
-          "ru": "Это «Это Петер». Was спрашивает о предмете.",
-          "en": "This says “This is Peter”. Was asks about a thing."
+        "Das ist Wasser.": {
+          "ru": "Это «Это вода». Wer спрашивает о человеке.",
+          "en": "This says “This is water”. Wer asks about a person."
         },
-        "Ich bin hier.": {
-          "ru": "Это «Я здесь». Was спрашивает о предмете.",
-          "en": "This says “I am here”. Was asks about a thing."
+        "Sie ist hier.": {
+          "ru": "Это «Она здесь». Так отвечают на wo.",
+          "en": "This says “She is here”. That answers wo."
         }
       },
       "checks": [
@@ -430,30 +430,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Sie ist hier.",
-        "Sie ist sehr nett.",
-        "Ich heiße Anna."
+        "Er ist sehr gut.",
+        "Er ist hier.",
+        "Ich habe Tee."
       ],
       "accepted": [
-        "Sie ist hier."
+        "Er ist sehr gut."
       ],
-      "say": "Wo ist Anna?",
+      "say": "Wie ist der Tee?",
       "translation": {
-        "ru": "Где Анна?",
-        "en": "Where is Anna?"
+        "ru": "Как чай?",
+        "en": "How is the tea?"
       },
       "reason": {
-        "ru": "«Она здесь.» Wo спрашивает о месте.",
-        "en": "“She is here.” Wo asks about a place."
+        "ru": "«Он очень хороший.» Wie спрашивает «какой, как».",
+        "en": "“It is very good.” Wie asks “how”."
       },
       "mistakes": {
-        "Sie ist sehr nett.": {
-          "ru": "Это «Она очень милая». Wo спрашивает о месте.",
-          "en": "This says “She is very nice”. Wo asks about a place."
+        "Er ist hier.": {
+          "ru": "Это «Он здесь». Так отвечают на wo.",
+          "en": "This says “It is here”. That answers wo."
         },
-        "Ich heiße Anna.": {
-          "ru": "Это «Меня зовут Анна». Wo спрашивает о месте.",
-          "en": "This says “My name is Anna”. Wo asks about a place."
+        "Ich habe Tee.": {
+          "ru": "Это «У меня есть чай». А спросили, какой он.",
+          "en": "This says “I have tea”. The question is how it is."
         }
       },
       "checks": [
@@ -467,19 +467,19 @@
       "id": "de-fst-013",
       "kind": "listen",
       "accepted": [
-        "Wer ist das?"
+        "Wo ist mein Kaffee?"
       ],
       "extra": [
-        "was",
-        "wo"
+        "wer",
+        "was"
       ],
       "translation": {
-        "ru": "Кто это?",
-        "en": "Who is this?"
+        "ru": "Где мой кофе?",
+        "en": "Where is my coffee?"
       },
       "reason": {
-        "ru": "Wer это «кто».",
-        "en": "Wer is “who”."
+        "ru": "Wo это «где», wer «кто».",
+        "en": "Wo is “where”, wer is “who”."
       },
       "checks": [
         "dictionary",
@@ -492,19 +492,19 @@
       "id": "de-fst-014",
       "kind": "listen",
       "accepted": [
-        "Ich verstehe nicht."
+        "Ich habe Tee und Milch."
       ],
       "extra": [
-        "habe",
-        "und"
+        "bin",
+        "nicht"
       ],
       "translation": {
-        "ru": "Я не понимаю.",
-        "en": "I do not understand."
+        "ru": "У меня есть чай и молоко.",
+        "en": "I have tea and milk."
       },
       "reason": {
-        "ru": "Сначала глагол, потом nicht.",
-        "en": "The verb first, then nicht."
+        "ru": "Und это «и».",
+        "en": "Und is “and”."
       },
       "checks": [
         "dictionary",

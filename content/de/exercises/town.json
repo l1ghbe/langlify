@@ -7,7 +7,7 @@
     {
       "id": "de-twn-001",
       "kind": "word",
-      "before": "Der Zug steht am ",
+      "before": "Der Zug steht im ",
       "after": ".",
       "options": [
         "Supermarkt",
@@ -390,30 +390,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Um zehn Uhr.",
-        "Ja, ein Ticket, bitte.",
-        "Gehen Sie immer geradeaus."
+        "Ja, der Bus ist neu.",
+        "Nein, es ist nicht weit.",
+        "Dort am Automaten."
       ],
       "accepted": [
-        "Gehen Sie immer geradeaus."
+        "Dort am Automaten."
       ],
-      "say": "Entschuldigung, wo ist der Bahnhof?",
+      "say": "Wo kann ich Tickets kaufen?",
       "translation": {
-        "ru": "Извините, где вокзал?",
-        "en": "Excuse me, where is the station?"
+        "ru": "Где можно купить билеты?",
+        "en": "Where can I buy tickets?"
       },
       "reason": {
-        "ru": "«Идите всё время прямо.» Wo это где, значит в ответе дорога.",
-        "en": "“Keep going straight on.” Wo is where, so the answer is the way."
+        "ru": "«Там, в автомате.» Wo спрашивает о месте.",
+        "en": "“Over there, at the machine.” Wo asks about a place."
       },
       "mistakes": {
-        "Um zehn Uhr.": {
-          "ru": "Это «В десять часов.» Wo это где, значит в ответе дорога.",
-          "en": "This says “At ten o'clock.” Wo is where, so the answer is the way."
+        "Ja, der Bus ist neu.": {
+          "ru": "Это «Да, автобус новый». Спросили о билетах.",
+          "en": "This says “Yes, the bus is new”. The question is about tickets."
         },
-        "Ja, ein Ticket, bitte.": {
-          "ru": "Это «Да, один билет, пожалуйста.» Wo это где, значит в ответе дорога.",
-          "en": "This says “Yes, one ticket, please.” Wo is where, so the answer is the way."
+        "Nein, es ist nicht weit.": {
+          "ru": "Это «Нет, это недалеко». На wo так не отвечают.",
+          "en": "This says “No, it is not far”. That does not answer wo."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "de-twn-013",
       "kind": "listen",
       "accepted": [
-        "Wo ist hier eine Apotheke?"
+        "Das Krankenhaus ist gleich rechts."
       ],
       "extra": [
-        "brauche",
-        "rechts"
+        "links",
+        "krank"
       ],
       "translation": {
-        "ru": "Где здесь аптека?",
-        "en": "Where is there a pharmacy here?"
+        "ru": "Больница сразу справа.",
+        "en": "The hospital is just on the right."
       },
       "reason": {
-        "ru": "die Apotheke: аптека.",
-        "en": "die Apotheke: pharmacy."
+        "ru": "Rechts это «справа», как английское right.",
+        "en": "Rechts and right are relatives."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "de-twn-014",
       "kind": "listen",
       "accepted": [
-        "Das Hotel ist nicht weit."
+        "Der Supermarkt ist neben der Apotheke."
       ],
       "extra": [
-        "arbeitet",
-        "links"
+        "nach",
+        "dem"
       ],
       "translation": {
-        "ru": "Отель недалеко.",
-        "en": "The hotel is not far."
+        "ru": "Супермаркет рядом с аптекой.",
+        "en": "The supermarket is next to the pharmacy."
       },
       "reason": {
-        "ru": "weit: далеко.",
-        "en": "weit: far."
+        "ru": "Neben: рядом с.",
+        "en": "Neben: next to."
       },
       "checks": [
         "dictionary",

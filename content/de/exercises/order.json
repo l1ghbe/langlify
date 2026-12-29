@@ -8,32 +8,32 @@
     {
       "id": "de-ord-001",
       "kind": "word",
-      "before": "Heute ",
-      "after": " Deutsch.",
+      "before": "Jeden Morgen ",
+      "after": " einen Tee.",
       "options": [
-        "ich lerne",
-        "lernen ich",
-        "lerne ich"
+        "ich trinke",
+        "trinken ich",
+        "trinke ich"
       ],
       "accepted": [
-        "lerne ich"
+        "trinke ich"
       ],
       "translation": {
-        "ru": "Сегодня я учу немецкий.",
-        "en": "Today I am learning German."
+        "ru": "Каждое утро я пью чай.",
+        "en": "Every morning I drink a tea."
       },
       "reason": {
-        "ru": "Heute первое, глагол второй, «я» за ним.",
-        "en": "Heute is first, the verb is second, “I” follows."
+        "ru": "Jeden Morgen на первом месте, глагол на втором.",
+        "en": "Jeden Morgen is first, the verb is second."
       },
       "mistakes": {
-        "ich lerne": {
-          "ru": "Первое место уже заняло heute, поэтому дальше глагол.",
-          "en": "Heute has taken the first place, so the verb is next."
+        "ich trinke": {
+          "ru": "Первое место занято, поэтому глагол идёт раньше ich.",
+          "en": "The first place is taken, so the verb comes before ich."
         },
-        "lernen ich": {
-          "ru": "Порядок верный, но с ich глагол на -e: lerne.",
-          "en": "The order is right, but with ich the verb ends in -e: lerne."
+        "trinken ich": {
+          "ru": "Trinken говорят о «мы»: trinken wir.",
+          "en": "Trinken goes with wir: trinken wir."
         }
       },
       "checks": [
@@ -46,32 +46,32 @@
     {
       "id": "de-ord-002",
       "kind": "word",
-      "before": "Morgen ",
-      "after": " nach Berlin.",
+      "before": "Nächste Woche ",
+      "after": " nach Rom.",
       "options": [
-        "wir fahren",
-        "fahren wir",
-        "fahre wir"
+        "wir fliegen",
+        "fliegen wir",
+        "fliege wir"
       ],
       "accepted": [
-        "fahren wir"
+        "fliegen wir"
       ],
       "translation": {
-        "ru": "Завтра мы едем в Берлин.",
-        "en": "Tomorrow we are going to Berlin."
+        "ru": "На следующей неделе мы летим в Рим.",
+        "en": "Next week we are flying to Rome."
       },
       "reason": {
-        "ru": "После morgen сразу глагол.",
-        "en": "After morgen the verb comes at once."
+        "ru": "Nächste Woche это одно место. Потом глагол и wir.",
+        "en": "Nächste Woche is one place. Then the verb and wir."
       },
       "mistakes": {
-        "wir fahren": {
-          "ru": "Так глагол стал бы третьим.",
-          "en": "The verb would be third."
+        "wir fliegen": {
+          "ru": "Nächste Woche уже первое, дальше глагол.",
+          "en": "Nächste Woche is already first, so the verb is next."
         },
-        "fahre wir": {
-          "ru": "С wir глагол на -en: fahren.",
-          "en": "With wir the verb ends in -en: fahren."
+        "fliege wir": {
+          "ru": "Fliege говорят с ich.",
+          "en": "Fliege goes with ich."
         }
       },
       "checks": [
@@ -84,32 +84,32 @@
     {
       "id": "de-ord-003",
       "kind": "word",
-      "before": "Wo ",
-      "after": "?",
+      "before": "Wann ",
+      "after": " nach Hause?",
       "options": [
-        "wohnst du",
-        "du wohnst",
-        "wohnt du"
+        "kommt ihr",
+        "ihr kommt",
+        "kommst ihr"
       ],
       "accepted": [
-        "wohnst du"
+        "kommt ihr"
       ],
       "translation": {
-        "ru": "Где ты живёшь?",
-        "en": "Where do you live?"
+        "ru": "Когда вы придёте домой? (нескольким друзьям)",
+        "en": "When are you coming home? (to several friends)"
       },
       "reason": {
-        "ru": "Wo на первом месте, глагол на втором.",
-        "en": "Wo is first, the verb is second."
+        "ru": "Вопросительное слово, глагол, ihr.",
+        "en": "The question word, the verb, ihr."
       },
       "mistakes": {
-        "du wohnst": {
-          "ru": "Вопросительное слово первое, дальше глагол.",
-          "en": "The question word is first, then the verb."
+        "ihr kommt": {
+          "ru": "После wann сразу глагол.",
+          "en": "After wann the verb comes at once."
         },
-        "wohnt du": {
-          "ru": "С du глагол на -st: wohnst.",
-          "en": "With du the verb ends in -st: wohnst."
+        "kommst ihr": {
+          "ru": "Kommst говорят с du.",
+          "en": "Kommst goes with du."
         }
       },
       "checks": [
@@ -198,32 +198,32 @@
     {
       "id": "de-ord-006",
       "kind": "word",
-      "before": "Ich bin müde und ",
-      "after": " nach Hause.",
+      "before": "Mein Chef ist krank, aber ",
+      "after": ".",
       "options": [
-        "ich gehe",
-        "gehe ich",
-        "ich gehst"
+        "er arbeitet",
+        "arbeitet er",
+        "er arbeiten"
       ],
       "accepted": [
-        "ich gehe"
+        "er arbeitet"
       ],
       "translation": {
-        "ru": "Я устал и иду домой.",
-        "en": "I am tired and I am going home."
+        "ru": "Мой начальник болен, но он работает.",
+        "en": "My boss is ill, but he is working."
       },
       "reason": {
-        "ru": "После und всё начинается заново: ich, потом глагол.",
-        "en": "After und you start again: ich, then the verb."
+        "ru": "Und и aber просто соединяют: дальше er и глагол.",
+        "en": "Und and aber only connect: next come er and the verb."
       },
       "mistakes": {
-        "gehe ich": {
-          "ru": "Und места не занимает, поэтому порядок обычный.",
-          "en": "Und takes no place, so the order is the usual one."
+        "arbeitet er": {
+          "ru": "Aber места не занимает, порядок обычный.",
+          "en": "Aber takes no place, so the order is the normal one."
         },
-        "ich gehst": {
-          "ru": "-st это окончание для du.",
-          "en": "-st is for du."
+        "er arbeiten": {
+          "ru": "Er arbeitet, с -t.",
+          "en": "Er arbeitet, with -t."
         }
       },
       "checks": [
@@ -350,32 +350,32 @@
     {
       "id": "de-ord-010",
       "kind": "word",
-      "before": "Mein Bruder ",
-      "after": " Köln.",
+      "before": "Der Kurs ",
+      "after": " acht Uhr.",
       "options": [
-        "in wohnt",
-        "wohnen in",
-        "wohnt in"
+        "um beginnt",
+        "beginnen um",
+        "beginnt um"
       ],
       "accepted": [
-        "wohnt in"
+        "beginnt um"
       ],
       "translation": {
-        "ru": "Мой брат живёт в Кёльне.",
-        "en": "My brother lives in Cologne."
+        "ru": "Курс начинается в восемь часов.",
+        "en": "The course starts at eight o’clock."
       },
       "reason": {
-        "ru": "«Mein Bruder» это одно место, глагол второй.",
-        "en": "“Mein Bruder” is one place, so the verb is second."
+        "ru": "Der Kurs это одно место, хотя слова два.",
+        "en": "Der Kurs is one place, although it is two words."
       },
       "mistakes": {
-        "in wohnt": {
-          "ru": "Глагол должен стоять раньше места.",
-          "en": "The verb has to stand before the place."
+        "um beginnt": {
+          "ru": "Глагол второй: Der Kurs beginnt.",
+          "en": "The verb is second: Der Kurs beginnt."
         },
-        "wohnen in": {
-          "ru": "Брат один, поэтому wohnt.",
-          "en": "There is one brother, so wohnt."
+        "beginnen um": {
+          "ru": "Beginnen говорят о многих, а курс один.",
+          "en": "Beginnen is for more than one, and there is one course."
         }
       },
       "checks": [

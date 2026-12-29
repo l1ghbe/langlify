@@ -10,32 +10,32 @@
     {
       "id": "de-prf-001",
       "kind": "word",
-      "before": "Ich habe Brot ",
+      "before": "Meine Mutter hat Suppe ",
       "after": ".",
       "options": [
-        "kaufen",
-        "gekaufen",
-        "gekauft"
+        "kochen",
+        "gekochen",
+        "gekocht"
       ],
       "accepted": [
-        "gekauft"
+        "gekocht"
       ],
       "translation": {
-        "ru": "Я купил хлеб.",
-        "en": "I bought bread."
+        "ru": "Моя мама сварила суп.",
+        "en": "My mother made soup."
       },
       "reason": {
-        "ru": "Kaufen: ge- + kauf + -t.",
-        "en": "Kaufen: ge- + kauf + -t."
+        "ru": "Kochen: ge-koch-t.",
+        "en": "Kochen: ge-koch-t."
       },
       "mistakes": {
-        "kaufen": {
-          "ru": "Нужна форма для прошлого, с ge-.",
-          "en": "You need the form for the past, with ge-."
+        "kochen": {
+          "ru": "После hat нужна форма прошедшего.",
+          "en": "After hat you need the past form."
         },
-        "gekaufen": {
-          "ru": "Kaufen правильный глагол, в конце -t.",
-          "en": "Kaufen is regular and ends in -t."
+        "gekochen": {
+          "ru": "Kochen правильный глагол: на конце -t.",
+          "en": "Kochen is regular: it ends in -t."
         }
       },
       "checks": [
@@ -48,32 +48,32 @@
     {
       "id": "de-prf-002",
       "kind": "word",
-      "before": "Was ",
-      "after": " du gestern gemacht?",
+      "before": "",
+      "after": " ihr die Tür zugemacht?",
       "options": [
-        "habe",
-        "hast",
-        "bist"
+        "Habe",
+        "Habt",
+        "Seid"
       ],
       "accepted": [
-        "hast"
+        "Habt"
       ],
       "translation": {
-        "ru": "Что ты делал вчера?",
-        "en": "What did you do yesterday?"
+        "ru": "Вы закрыли дверь? (друзьям)",
+        "en": "Did you close the door? (to friends)"
       },
       "reason": {
-        "ru": "Du hast ... gemacht.",
-        "en": "Du hast ... gemacht."
+        "ru": "Ihr habt, и в вопросе оно первое.",
+        "en": "Ihr habt, and in a question it comes first."
       },
       "mistakes": {
-        "habe": {
-          "ru": "Habe говорит ich.",
+        "Habe": {
+          "ru": "Habe говорят с ich.",
           "en": "Habe goes with ich."
         },
-        "bist": {
-          "ru": "Machen идёт с haben.",
-          "en": "Machen goes with haben."
+        "Seid": {
+          "ru": "Seid нужно с движением. А закрыть дверь это haben.",
+          "en": "Seid is for going somewhere. Closing a door takes haben."
         }
       },
       "checks": [
@@ -162,32 +162,32 @@
     {
       "id": "de-prf-005",
       "kind": "word",
-      "before": "Ich habe gestern lange ",
+      "before": "Wir haben eine Stunde auf den Bus ",
       "after": ".",
       "options": [
-        "gearbeit",
-        "gearbeitet",
-        "arbeitet"
+        "gewart",
+        "gewartet",
+        "wartet"
       ],
       "accepted": [
-        "gearbeitet"
+        "gewartet"
       ],
       "translation": {
-        "ru": "Я вчера долго работал.",
-        "en": "I worked long yesterday."
+        "ru": "Мы час ждали автобус.",
+        "en": "We waited an hour for the bus."
       },
       "reason": {
-        "ru": "Arbeiten: ge- + arbeit + -et.",
-        "en": "Arbeiten: ge- + arbeit + -et."
+        "ru": "Warten: ge-wart-et, как gearbeitet.",
+        "en": "Warten: ge-wart-et, like gearbeitet."
       },
       "mistakes": {
-        "gearbeit": {
-          "ru": "После t нужно ещё -et.",
-          "en": "After t you need -et."
+        "gewart": {
+          "ru": "После t нужно -et, иначе не выговорить.",
+          "en": "After t you need -et, or you could not say it."
         },
-        "arbeitet": {
-          "ru": "Не хватает ge-.",
-          "en": "The ge- is missing."
+        "wartet": {
+          "ru": "Не хватает ge- в начале.",
+          "en": "The ge- at the front is missing."
         }
       },
       "checks": [
@@ -276,32 +276,32 @@
     {
       "id": "de-prf-008",
       "kind": "word",
-      "before": "Ich habe das nicht ",
+      "before": "Er hat meinen Namen ",
       "after": ".",
       "options": [
-        "geverstanden",
-        "verstanden",
-        "verstehen"
+        "gevergessen",
+        "vergessen",
+        "vergesst"
       ],
       "accepted": [
-        "verstanden"
+        "vergessen"
       ],
       "translation": {
-        "ru": "Я этого не понял.",
-        "en": "I did not understand that."
+        "ru": "Он забыл моё имя.",
+        "en": "He has forgotten my name."
       },
       "reason": {
-        "ru": "Verstehen, verstanden. Похоже на understand, understood.",
-        "en": "Verstehen, verstanden. Compare understand, understood."
+        "ru": "Vergessen, vergessen: без ge-.",
+        "en": "Vergessen, vergessen: no ge-."
       },
       "mistakes": {
-        "geverstanden": {
-          "ru": "После ver- нет ge-.",
-          "en": "There is no ge- with ver-."
+        "gevergessen": {
+          "ru": "После ver- не бывает ge-.",
+          "en": "After ver- there is no ge-."
         },
-        "verstehen": {
-          "ru": "Это форма из словаря.",
-          "en": "This is the dictionary form."
+        "vergesst": {
+          "ru": "Vergessen оканчивается на -en: сравни forgotten.",
+          "en": "It ends in -en, like forgotten."
         }
       },
       "checks": [
@@ -466,7 +466,7 @@
       ],
       "hint": "schreiben, eine E-Mail",
       "translation": {
-        "ru": "Я написал письмо по электронной почте.",
+        "ru": "Я написал имейл.",
         "en": "I wrote an email."
       },
       "reason": {

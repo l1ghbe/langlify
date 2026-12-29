@@ -11,7 +11,7 @@
       "id": "de-questions-001",
       "kind": "word",
       "before": "",
-      "after": " ist das? – Das ist Anna.",
+      "after": " sind Sie? – Ich bin Frau Klein.",
       "options": [
         "Was",
         "Wo",
@@ -21,21 +21,21 @@
         "Wer"
       ],
       "translation": {
-        "ru": "Кто это? – Это Анна.",
-        "en": "Who is this? – This is Anna."
+        "ru": "Кто вы? – Я госпожа Кляйн.",
+        "en": "Who are you? – I am Mrs Klein."
       },
       "reason": {
-        "ru": "В ответе человек: wer.",
-        "en": "The answer is a person: wer."
+        "ru": "В ответе имя, значит wer.",
+        "en": "The answer is a name, so it is wer."
       },
       "mistakes": {
         "Was": {
-          "ru": "Was спрашивает о вещи, а Анна человек.",
-          "en": "Was asks about a thing, and Anna is a person."
+          "ru": "Was спрашивает о вещи: «что».",
+          "en": "Was asks about a thing: “what”."
         },
         "Wo": {
-          "ru": "Wo это «где», хоть и похоже на who.",
-          "en": "Wo is “where”, even if it looks like “who”."
+          "ru": "Wo это «где», хотя похоже на who.",
+          "en": "Wo is “where”, although it looks like “who”."
         }
       },
       "checks": [
@@ -49,7 +49,7 @@
       "id": "de-questions-002",
       "kind": "word",
       "before": "",
-      "after": " ist das? – Das ist Tee.",
+      "after": " trinkst du? – Kaffee.",
       "options": [
         "Wer",
         "Was",
@@ -59,17 +59,55 @@
         "Was"
       ],
       "translation": {
-        "ru": "Что это? – Это чай.",
-        "en": "What is this? – This is tea."
+        "ru": "Что ты пьёшь? – Кофе.",
+        "en": "What are you drinking? – Coffee."
       },
       "reason": {
-        "ru": "В ответе вещь: was, как what.",
-        "en": "The answer is a thing: was, like “what”."
+        "ru": "В ответе вещь, значит was.",
+        "en": "The answer is a thing, so it is was."
       },
       "mistakes": {
         "Wer": {
-          "ru": "Wer спрашивает о человеке.",
-          "en": "Wer asks about a person."
+          "ru": "Wer это «кто».",
+          "en": "Wer is “who”."
+        },
+        "Wann": {
+          "ru": "Wann это «когда», а в ответе не время.",
+          "en": "Wann is “when”, but the answer is not a time."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-questions-003",
+      "kind": "word",
+      "before": "",
+      "after": " ist mein Buch? – Es ist dort.",
+      "options": [
+        "Wo",
+        "Wer",
+        "Wann"
+      ],
+      "accepted": [
+        "Wo"
+      ],
+      "translation": {
+        "ru": "Где моя книга? – Она там.",
+        "en": "Where is my book? – It is there."
+      },
+      "reason": {
+        "ru": "В ответе место, значит wo.",
+        "en": "The answer is a place, so it is wo."
+      },
+      "mistakes": {
+        "Wer": {
+          "ru": "Wer это «кто». Легко спутать!",
+          "en": "Wer is “who”. Easy to mix up!"
         },
         "Wann": {
           "ru": "Wann это «когда».",
@@ -84,48 +122,10 @@
       "human_reviewed": false
     },
     {
-      "id": "de-questions-003",
-      "kind": "word",
-      "before": "",
-      "after": " bist du? – Hier.",
-      "options": [
-        "Wo",
-        "Wer",
-        "Wann"
-      ],
-      "accepted": [
-        "Wo"
-      ],
-      "translation": {
-        "ru": "Где ты? – Здесь.",
-        "en": "Where are you? – Here."
-      },
-      "reason": {
-        "ru": "Hier это место, значит wo.",
-        "en": "Hier is a place, so wo."
-      },
-      "mistakes": {
-        "Wer": {
-          "ru": "Wer это «кто», хоть и похоже на where.",
-          "en": "Wer is “who”, even if it looks like “where”."
-        },
-        "Wann": {
-          "ru": "Wann это «когда», а в ответе место.",
-          "en": "Wann is “when”, and the answer is a place."
-        }
-      },
-      "checks": [
-        "dictionary",
-        "sources",
-        "second_reading"
-      ],
-      "human_reviewed": false
-    },
-    {
       "id": "de-questions-004",
       "kind": "word",
       "before": "",
-      "after": " kommst du? – Aus Wien.",
+      "after": " ist Maria? – Sie ist aus Spanien.",
       "options": [
         "Wohin",
         "Wann",
@@ -135,17 +135,17 @@
         "Woher"
       ],
       "translation": {
-        "ru": "Откуда ты? – Из Вены.",
-        "en": "Where are you from? – From Vienna."
+        "ru": "Откуда Мария? – Она из Испании.",
+        "en": "Where is Maria from? – She is from Spain."
       },
       "reason": {
-        "ru": "Aus это «из», значит woher.",
-        "en": "Aus is “from”, so woher."
+        "ru": "В ответе aus, значит woher.",
+        "en": "The answer has aus, so it is woher."
       },
       "mistakes": {
         "Wohin": {
-          "ru": "Wohin это «куда», а в ответе «из Вены».",
-          "en": "Wohin is “where to”, and the answer is “from Vienna”."
+          "ru": "Wohin спрашивает «куда».",
+          "en": "Wohin asks “where to”."
         },
         "Wann": {
           "ru": "Wann это «когда».",
@@ -163,7 +163,7 @@
       "id": "de-questions-005",
       "kind": "word",
       "before": "",
-      "after": " gehst du? – Nach Hause.",
+      "after": " fährt der Bus? – Nach Köln.",
       "options": [
         "Woher",
         "Wohin",
@@ -173,17 +173,17 @@
         "Wohin"
       ],
       "translation": {
-        "ru": "Куда ты идёшь? – Домой.",
-        "en": "Where are you going? – Home."
+        "ru": "Куда едет автобус? – В Кёльн.",
+        "en": "Where is the bus going? – To Cologne."
       },
       "reason": {
-        "ru": "Движение туда: wohin.",
-        "en": "Going somewhere: wohin."
+        "ru": "Hin: туда. Wohin: куда.",
+        "en": "Hin is “to there”, so wohin is “where to”."
       },
       "mistakes": {
         "Woher": {
-          "ru": "Woher это «откуда», а в ответе «домой».",
-          "en": "Woher is “where from”, and the answer is “home”."
+          "ru": "Woher это «откуда». В ответе было бы aus.",
+          "en": "Woher is “where from”. The answer would have aus."
         },
         "Wer": {
           "ru": "Wer это «кто».",
@@ -201,7 +201,7 @@
       "id": "de-questions-006",
       "kind": "word",
       "before": "",
-      "after": " kommst du? – Morgen.",
+      "after": " ist der Deutschkurs? – Am Montag.",
       "options": [
         "Wann",
         "Wo",
@@ -211,21 +211,21 @@
         "Wann"
       ],
       "translation": {
-        "ru": "Когда ты придёшь? – Завтра.",
-        "en": "When are you coming? – Tomorrow."
+        "ru": "Когда курс немецкого? – В понедельник.",
+        "en": "When is the German course? – On Monday."
       },
       "reason": {
-        "ru": "Morgen это время: wann, как when.",
-        "en": "Morgen is a time: wann, like “when”."
+        "ru": "В ответе день, значит wann.",
+        "en": "The answer is a day, so it is wann."
       },
       "mistakes": {
         "Wo": {
-          "ru": "Wo это «где», а в ответе время.",
-          "en": "Wo is “where”, and the answer is a time."
+          "ru": "Wo спросило бы о месте.",
+          "en": "Wo would ask about the place."
         },
         "Woher": {
-          "ru": "Woher это «откуда», а «завтра» это время.",
-          "en": "Woher is “where from”, and “tomorrow” is a time."
+          "ru": "Woher это «откуда».",
+          "en": "Woher is “where from”."
         }
       },
       "checks": [
@@ -239,7 +239,7 @@
       "id": "de-questions-007",
       "kind": "word",
       "before": "",
-      "after": " heißt du? – Anna.",
+      "after": " ist der Kaffee? – Sehr gut.",
       "options": [
         "Was",
         "Wo",
@@ -249,21 +249,21 @@
         "Wie"
       ],
       "translation": {
-        "ru": "Как тебя зовут? – Анна.",
-        "en": "What is your name? – Anna."
+        "ru": "Как кофе? – Очень хороший.",
+        "en": "How is the coffee? – Very good."
       },
       "reason": {
-        "ru": "Имя спрашивают словом wie.",
-        "en": "Ask for a name with wie."
+        "ru": "Wie: «как, какой».",
+        "en": "Wie: how."
       },
       "mistakes": {
         "Was": {
-          "ru": "По-русски тоже «как зовут», а не «что».",
-          "en": "English says “what”, German says “how are you called”."
+          "ru": "Was спросило бы, что это такое.",
+          "en": "Was would ask what it is."
         },
         "Wo": {
-          "ru": "Wo это «где».",
-          "en": "Wo is “where”."
+          "ru": "Wo спросило бы, где он.",
+          "en": "Wo would ask where it is."
         }
       },
       "checks": [
@@ -277,7 +277,7 @@
       "id": "de-questions-008",
       "kind": "word",
       "before": "",
-      "after": " bist du hier? – Ich arbeite hier.",
+      "after": " kommst du nicht? – Ich bin krank.",
       "options": [
         "Wann",
         "Warum",
@@ -287,17 +287,17 @@
         "Warum"
       ],
       "translation": {
-        "ru": "Почему ты здесь? – Я здесь работаю.",
-        "en": "Why are you here? – I work here."
+        "ru": "Почему ты не придёшь? – Я болею.",
+        "en": "Why are you not coming? – I am ill."
       },
       "reason": {
-        "ru": "В ответе причина: warum.",
-        "en": "The answer is a reason: warum."
+        "ru": "В ответе причина, значит warum.",
+        "en": "The answer is a reason, so it is warum."
       },
       "mistakes": {
         "Wann": {
-          "ru": "Wann это «когда», а в ответе причина.",
-          "en": "Wann is “when”, and the answer is a reason."
+          "ru": "Wann это «когда».",
+          "en": "Wann is “when”."
         },
         "Wer": {
           "ru": "Wer это «кто».",
@@ -315,7 +315,7 @@
       "id": "de-questions-009",
       "kind": "word",
       "before": "",
-      "after": " kostet das? – Zwei Euro.",
+      "after": " Wasser trinkst du? – Zwei Liter.",
       "options": [
         "Wie viel",
         "Wann",
@@ -325,17 +325,17 @@
         "Wie viel"
       ],
       "translation": {
-        "ru": "Сколько это стоит? – Два евро.",
-        "en": "How much is this? – Two euros."
+        "ru": "Сколько воды ты пьёшь? – Два литра.",
+        "en": "How much water do you drink? – Two litres."
       },
       "reason": {
-        "ru": "О цене: wie viel, «как много».",
-        "en": "About a price: wie viel, “how much”."
+        "ru": "В ответе количество, значит wie viel.",
+        "en": "The answer is an amount, so it is wie viel."
       },
       "mistakes": {
         "Wann": {
-          "ru": "Wann это «когда», а в ответе цена.",
-          "en": "Wann is “when”, and the answer is a price."
+          "ru": "Wann это «когда».",
+          "en": "Wann is “when”."
         },
         "Wo": {
           "ru": "Wo это «где».",
@@ -416,19 +416,19 @@
       "id": "de-questions-012",
       "kind": "order",
       "accepted": [
-        "Woher kommst du?"
+        "Wohin fahren wir heute?"
       ],
       "extra": [
-        "wohin",
-        "komme"
+        "woher",
+        "fährt"
       ],
       "translation": {
-        "ru": "Откуда ты?",
-        "en": "Where are you from?"
+        "ru": "Куда мы сегодня едем?",
+        "en": "Where are we going today?"
       },
       "reason": {
-        "ru": "Откуда: woher. С du глагол кончается на -st.",
-        "en": "Where from: woher. With du the verb ends in -st."
+        "ru": "Wohin, глагол, потом wir.",
+        "en": "Wohin, the verb, then wir."
       },
       "checks": [
         "dictionary",
@@ -463,16 +463,16 @@
       "id": "de-questions-014",
       "kind": "translate",
       "accepted": [
-        "Wo bist du?"
+        "Wo wohnen Sie?"
       ],
-      "hint": "wo, sein, du",
+      "hint": "wo, wohnen, Sie",
       "translation": {
-        "ru": "Где ты?",
-        "en": "Where are you? (to a friend)"
+        "ru": "Где вы живёте? (вежливо, одному человеку)",
+        "en": "Where do you live? (polite)"
       },
       "reason": {
-        "ru": "Где: wo. С du только bist.",
-        "en": "Where: wo. Du goes with bist."
+        "ru": "Wo, глагол, Sie с большой буквы.",
+        "en": "Wo, the verb, and Sie with a capital letter."
       },
       "checks": [
         "dictionary",

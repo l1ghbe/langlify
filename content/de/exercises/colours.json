@@ -18,7 +18,7 @@
     {
       "id": "de-clr-001",
       "kind": "word",
-      "before": "Die Tomate ist ",
+      "before": "Halt! Die Ampel ist ",
       "after": ".",
       "options": [
         "blau",
@@ -29,20 +29,20 @@
         "rot"
       ],
       "translation": {
-        "ru": "Помидор красный.",
-        "en": "The tomato is red."
+        "ru": "Стой! Светофор красный.",
+        "en": "Stop! The traffic light is red."
       },
       "reason": {
-        "ru": "Rot это красный, как red.",
-        "en": "Rot is red."
+        "ru": "Rot и английское red родственники.",
+        "en": "Rot and red are relatives."
       },
       "mistakes": {
         "blau": {
-          "ru": "Blau это синий.",
-          "en": "Blau is blue."
+          "ru": "Blau это «синий». Такого света у светофора нет.",
+          "en": "Blau is blue. Traffic lights are never blue."
         },
         "grau": {
-          "ru": "Grau это серый.",
+          "ru": "Grau это «серый».",
           "en": "Grau is grey."
         }
       },
@@ -56,8 +56,8 @@
     {
       "id": "de-clr-002",
       "kind": "word",
-      "before": "Die Banane ist ",
-      "after": ".",
+      "before": "Zitronen sind ",
+      "after": " und sauer.",
       "options": [
         "braun",
         "gelb",
@@ -67,20 +67,20 @@
         "gelb"
       ],
       "translation": {
-        "ru": "Банан жёлтый.",
-        "en": "The banana is yellow."
+        "ru": "Лимоны жёлтые и кислые.",
+        "en": "Lemons are yellow and sour."
       },
       "reason": {
-        "ru": "Gelb это жёлтый, как yellow.",
-        "en": "Gelb is yellow."
+        "ru": "Gelb: жёлтый.",
+        "en": "Gelb: yellow."
       },
       "mistakes": {
         "braun": {
-          "ru": "Braun это коричневый.",
+          "ru": "Braun это «коричневый».",
           "en": "Braun is brown."
         },
         "weiß": {
-          "ru": "Weiß это белый.",
+          "ru": "Weiß это «белый».",
           "en": "Weiß is white."
         }
       },
@@ -132,7 +132,7 @@
     {
       "id": "de-clr-004",
       "kind": "word",
-      "before": "Der Salat ist ",
+      "before": "Im Frühling wird der Park wieder ",
       "after": ".",
       "options": [
         "rosa",
@@ -143,20 +143,20 @@
         "grün"
       ],
       "translation": {
-        "ru": "Салат зелёный.",
-        "en": "The salad is green."
+        "ru": "Весной парк снова становится зелёным.",
+        "en": "In spring the park turns green again."
       },
       "reason": {
-        "ru": "Grün это зелёный, как green.",
-        "en": "Grün is green."
+        "ru": "Grün, как английское green.",
+        "en": "Grün is close to green."
       },
       "mistakes": {
         "rosa": {
-          "ru": "Rosa это розовый.",
+          "ru": "Rosa это «розовый».",
           "en": "Rosa is pink."
         },
         "blau": {
-          "ru": "Blau это синий.",
+          "ru": "Blau это «синий, голубой».",
           "en": "Blau is blue."
         }
       },
@@ -246,7 +246,7 @@
     {
       "id": "de-clr-007",
       "kind": "word",
-      "before": "Schokolade ist ",
+      "before": "Der Bär ist groß und ",
       "after": ".",
       "options": [
         "grün",
@@ -257,20 +257,20 @@
         "braun"
       ],
       "translation": {
-        "ru": "Шоколад коричневый.",
-        "en": "Chocolate is brown."
+        "ru": "Медведь большой и коричневый.",
+        "en": "The bear is big and brown."
       },
       "reason": {
-        "ru": "Braun это коричневый, как brown.",
-        "en": "Braun is brown."
+        "ru": "Braun, как английское brown.",
+        "en": "Braun sounds just like brown."
       },
       "mistakes": {
         "grün": {
-          "ru": "Grün это зелёный.",
+          "ru": "Grün это «зелёный».",
           "en": "Grün is green."
         },
         "blau": {
-          "ru": "Blau это синий.",
+          "ru": "Blau это «синий».",
           "en": "Blau is blue."
         }
       },
@@ -284,7 +284,7 @@
     {
       "id": "de-clr-008",
       "kind": "word",
-      "before": "Schwarz und Weiß ist zusammen ",
+      "before": "Schwarz und Weiß gemischt ist ",
       "after": ".",
       "options": [
         "rosa",
@@ -401,30 +401,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Es ist neu.",
-        "Es ist rot.",
-        "Es ist dort."
+        "Ja, es ist neu.",
+        "Blau, bitte.",
+        "Zwei, bitte."
       ],
       "accepted": [
-        "Es ist rot."
+        "Blau, bitte."
       ],
-      "say": "Welche Farbe hat das Auto?",
+      "say": "Welche Farbe möchten Sie?",
       "translation": {
-        "ru": "Какого цвета машина?",
-        "en": "What colour is the car?"
+        "ru": "Какой цвет вы хотите?",
+        "en": "Which colour would you like?"
       },
       "reason": {
-        "ru": "«Красная». По-немецки машина «имеет» цвет: hat.",
-        "en": "“It is red.” In German a car “has” a colour."
+        "ru": "«Синий, пожалуйста.» Die Farbe это цвет.",
+        "en": "“Blue, please.” Die Farbe is colour."
       },
       "mistakes": {
-        "Es ist neu.": {
-          "ru": "Это «Она новая». Спросили о цвете.",
-          "en": "This says “It is new.” The question is about the colour."
+        "Ja, es ist neu.": {
+          "ru": "Это «Да, это новое». А спросили о цвете.",
+          "en": "This says “Yes, it is new”. The question is about the colour."
         },
-        "Es ist dort.": {
-          "ru": "Это «Она там». Спросили о цвете.",
-          "en": "This says “It is over there.” The question is about the colour."
+        "Zwei, bitte.": {
+          "ru": "Это «Два, пожалуйста». Это количество, а не цвет.",
+          "en": "This says “Two, please”. That is a number, not a colour."
         }
       },
       "checks": [
@@ -477,19 +477,19 @@
       "id": "de-clr-013",
       "kind": "listen",
       "accepted": [
-        "Der Himmel ist grau."
+        "Meine neue Jacke ist schwarz."
       ],
       "extra": [
-        "grün",
+        "weiß",
         "blau"
       ],
       "translation": {
-        "ru": "Небо серое.",
-        "en": "The sky is grey."
+        "ru": "Моя новая куртка чёрная.",
+        "en": "My new jacket is black."
       },
       "reason": {
-        "ru": "grau: серый.",
-        "en": "grau: grey."
+        "ru": "Schwarz это «чёрный», weiß «белый».",
+        "en": "Schwarz is black, weiß is white."
       },
       "checks": [
         "dictionary",

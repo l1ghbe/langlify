@@ -121,8 +121,8 @@
     {
       "id": "de-shp-004",
       "kind": "word",
-      "before": "Ein ",
-      "after": " Kartoffeln, bitte.",
+      "before": "Drei ",
+      "after": " Äpfel kosten sechs Euro.",
       "options": [
         "Preis",
         "Geld",
@@ -132,20 +132,20 @@
         "Kilo"
       ],
       "translation": {
-        "ru": "Килограмм картошки, пожалуйста.",
-        "en": "A kilo of potatoes, please."
+        "ru": "Три кило яблок стоят шесть евро.",
+        "en": "Three kilos of apples cost six euros."
       },
       "reason": {
-        "ru": "Ein Kilo Kartoffeln, без «из».",
-        "en": "Ein Kilo Kartoffeln, with no “of”."
+        "ru": "Kilo после числа не меняется: drei Kilo.",
+        "en": "Kilo does not change after a number: drei Kilo."
       },
       "mistakes": {
         "Preis": {
-          "ru": "Preis это цена.",
+          "ru": "Preis это «цена».",
           "en": "Preis is a price."
         },
         "Geld": {
-          "ru": "Geld это деньги.",
+          "ru": "Geld это «деньги».",
           "en": "Geld is money."
         }
       },
@@ -311,7 +311,7 @@
     {
       "id": "de-shp-009",
       "kind": "word",
-      "before": "Kann ich mit Karte ",
+      "before": "Wo kann ich den Kaffee ",
       "after": "?",
       "options": [
         "bezahlen",
@@ -322,21 +322,21 @@
         "bezahlen"
       ],
       "translation": {
-        "ru": "Можно заплатить картой?",
-        "en": "Can I pay by card?"
+        "ru": "Где я могу оплатить кофе?",
+        "en": "Where can I pay for the coffee?"
       },
       "reason": {
-        "ru": "Bezahlen это платить.",
-        "en": "Bezahlen is to pay."
+        "ru": "Bezahlen: оплатить что-то, без предлога.",
+        "en": "Bezahlen is to pay for something. German needs no “for”."
       },
       "mistakes": {
         "einkaufen": {
-          "ru": "Einkaufen это ходить за покупками, а картой платят.",
-          "en": "Einkaufen is to do the shopping. With a card you pay."
+          "ru": "Einkaufen это «ходить за покупками».",
+          "en": "Einkaufen is “to do the shopping”."
         },
         "kosten": {
-          "ru": "Kosten говорят о цене вещи.",
-          "en": "Kosten is about the price of a thing."
+          "ru": "Kosten это «стоить»: сам кофе kostet.",
+          "en": "Kosten is “to cost”: the coffee itself kostet."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "de-shp-013",
       "kind": "listen",
       "accepted": [
-        "Die Kasse ist dort hinten."
+        "Haben Sie auch eine große Tüte?"
       ],
       "extra": [
-        "bis",
-        "habe"
+        "Tür",
+        "hat"
       ],
       "translation": {
-        "ru": "Касса там, в глубине.",
-        "en": "The checkout is over there at the back."
+        "ru": "У вас есть и большой пакет?",
+        "en": "Do you have a big bag too?"
       },
       "reason": {
-        "ru": "die Kasse: касса.",
-        "en": "die Kasse: checkout."
+        "ru": "Die Tüte это пакет, а die Tür дверь.",
+        "en": "Die Tüte is a bag, die Tür is a door."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "de-shp-014",
       "kind": "listen",
       "accepted": [
-        "Die Butter ist im Angebot."
+        "Das Handy ist mir zu teuer."
       ],
       "extra": [
-        "hinten",
-        "alles"
+        "mich",
+        "billig"
       ],
       "translation": {
-        "ru": "Масло сегодня по акции.",
-        "en": "Butter is on offer."
+        "ru": "Этот телефон для меня слишком дорогой.",
+        "en": "The phone is too expensive for me."
       },
       "reason": {
-        "ru": "das Angebot: акция, предложение.",
-        "en": "das Angebot: offer."
+        "ru": "Zu teuer: слишком дорого. Mir: для меня.",
+        "en": "Zu teuer is too expensive, mir is for me."
       },
       "checks": [
         "dictionary",
