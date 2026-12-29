@@ -1,0 +1,196 @@
+{
+  "skill": "es.sentence.link",
+  "name": "primero, luego, así que",
+  "title": {
+    "ru": "Связать фразы в рассказ",
+    "en": "Turn sentences into a story"
+  },
+  "idea": {
+    "text": {
+      "ru": "Фразы по одной звучат как список. Несколько маленьких слов делают из них рассказ: сначала, потом, поэтому, в конце.",
+      "en": "One sentence after another sounds like a list. A few small words turn them into a story: first, then, so, in the end."
+    },
+    "example": {
+      "text": "[Primero] comimos y [luego] dimos un paseo.",
+      "translation": {
+        "ru": "Сначала мы поели, а потом погуляли.",
+        "en": "First we ate and then we went for a walk."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "По порядку: primero, luego, después, al final.",
+        "en": "In order: primero, luego, después, al final."
+      },
+      "example": {
+        "text": "[Al final] encontramos el hotel.",
+        "translation": {
+          "ru": "В конце концов мы нашли отель.",
+          "en": "In the end we found the hotel."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Причина: porque в середине, como в начале.",
+        "en": "A reason: porque in the middle, como at the start."
+      },
+      "example": {
+        "text": "[Como] era tarde, cogimos un taxi.",
+        "translation": {
+          "ru": "Так как было поздно, мы взяли такси.",
+          "en": "As it was late, we took a taxi."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Результат: así que, por eso.",
+        "en": "The result: así que, por eso."
+      },
+      "example": {
+        "text": "Hacía frío, [así que] volvimos a casa.",
+        "translation": {
+          "ru": "Было холодно, поэтому мы вернулись домой.",
+          "en": "It was cold, so we went back home."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Добавить: además, también. Возразить: pero.",
+        "en": "To add: además, también. To object: pero."
+      },
+      "example": {
+        "text": "El piso es caro y, [además], pequeño.",
+        "translation": {
+          "ru": "Квартира дорогая и к тому же маленькая.",
+          "en": "The flat is expensive and small as well."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что я хочу сказать",
+        "en": "What you want to say"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сначала",
+            "en": "first"
+          },
+          "base": null,
+          "form": "[primero]"
+        },
+        {
+          "who": {
+            "ru": "потом",
+            "en": "then"
+          },
+          "base": null,
+          "form": "[luego], [después]"
+        },
+        {
+          "who": {
+            "ru": "в конце концов",
+            "en": "in the end"
+          },
+          "base": null,
+          "form": "[al final]"
+        },
+        {
+          "who": {
+            "ru": "потому что",
+            "en": "because"
+          },
+          "base": null,
+          "form": "[porque]"
+        },
+        {
+          "who": {
+            "ru": "так как, в начале фразы",
+            "en": "as, at the start"
+          },
+          "base": null,
+          "form": "[como]"
+        },
+        {
+          "who": {
+            "ru": "поэтому, так что",
+            "en": "so, that is why"
+          },
+          "base": null,
+          "form": "[así que], [por eso]"
+        },
+        {
+          "who": {
+            "ru": "к тому же",
+            "en": "besides"
+          },
+          "base": null,
+          "form": "[además]"
+        },
+        {
+          "who": {
+            "ru": "пока, в то время как",
+            "en": "while"
+          },
+          "base": null,
+          "form": "[mientras]"
+        },
+        {
+          "who": {
+            "ru": "вдруг",
+            "en": "suddenly"
+          },
+          "base": null,
+          "form": "[de repente]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Después перед словом просит de: después de comer, después del trabajo.",
+        "en": "Después needs de before a word: después de comer, después del trabajo."
+      },
+      "example": {
+        "text": "[Después de] cenar vimos una película.",
+        "translation": {
+          "ru": "После ужина мы посмотрели фильм.",
+          "en": "After dinner we watched a film."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Porque не ставят в начало рассказа о причине. Начинаешь с причины: como.",
+        "en": "Do not open a sentence with porque. If the reason comes first, use como."
+      },
+      "example": {
+        "text": "[Como] no tenía dinero, pagó Ana.",
+        "translation": {
+          "ru": "Так как у меня не было денег, заплатила Ана.",
+          "en": "As I had no money, Ana paid."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/conjunctions/discourse-connectors",
+    "https://elon.io/grammar/spanish-spain/conjunctions/temporal",
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

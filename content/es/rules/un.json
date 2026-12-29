@@ -1,0 +1,142 @@
+{
+  "skill": "es.article.un",
+  "name": "un, una",
+  "title": {
+    "ru": "Какой-то один",
+    "en": "A, an, one"
+  },
+  "idea": {
+    "text": {
+      "ru": "Un и una это «один» и «какой-то»: un для «он», una для «она». По-русски их часто пропускают, а в испанском они нужны почти всегда.",
+      "en": "Un and una are “a” and “one”: un with “he” words, una with “she” words. English has one “a”, Spanish has two."
+    },
+    "example": {
+      "text": "Quiero [un] café y [una] pizza.",
+      "translation": {
+        "ru": "Я хочу кофе и пиццу.",
+        "en": "I want a coffee and a pizza."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "О чём-то говорят в первый раз: un, una.",
+        "en": "You mention something for the first time: un, una."
+      },
+      "example": {
+        "text": "Tengo [un] gato.",
+        "translation": {
+          "ru": "У меня есть кот.",
+          "en": "I have a cat."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Просишь одну штуку: un té, una mesa.",
+        "en": "You ask for one of something: un té, una mesa."
+      },
+      "example": {
+        "text": "[Una] mesa, por favor.",
+        "translation": {
+          "ru": "Столик, пожалуйста.",
+          "en": "A table, please."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Все знают, о чём речь: тогда el и la.",
+        "en": "Everybody knows which one: then el and la."
+      },
+      "example": {
+        "text": "Es [una] farmacia. [La] farmacia está abierta.",
+        "translation": {
+          "ru": "Это аптека. Аптека открыта.",
+          "en": "It is a pharmacy. The pharmacy is open."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Известный или какой-то",
+        "en": "“The” or “a”"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он",
+            "en": "he"
+          },
+          "base": "el libro",
+          "form": "[un] libro"
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "she"
+          },
+          "base": "la casa",
+          "form": "[una] casa"
+        },
+        {
+          "who": {
+            "ru": "он, конец -e",
+            "en": "he, ends in -e"
+          },
+          "base": "el coche",
+          "form": "[un] coche"
+        },
+        {
+          "who": {
+            "ru": "она, обманщик",
+            "en": "she, a tricky one"
+          },
+          "base": "la foto",
+          "form": "[una] foto"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Uno говорят, только когда слова рядом нет: ¿Cafés? Uno. Перед словом un: un café.",
+        "en": "Say uno only when no noun follows: ¿Cafés? Uno. Before a noun it is un: un café."
+      },
+      "example": {
+        "text": "[Un] billete, por favor.",
+        "translation": {
+          "ru": "Один билет, пожалуйста.",
+          "en": "One ticket, please."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Профессию говорят без un и una: soy médico.",
+        "en": "Jobs go without un and una: soy médico, not “I am a doctor”."
+      },
+      "example": {
+        "text": "Soy [estudiante].",
+        "translation": {
+          "ru": "Я студент.",
+          "en": "I am a student."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/articles/indefinite-articles",
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,484 @@
+{
+  "skill": "es.sentence.link",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/conjunctions/discourse-connectors",
+    "https://elon.io/grammar/spanish-spain/conjunctions/temporal",
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm"
+  ],
+  "exercises": [
+    {
+      "id": "es-lnk-001",
+      "kind": "word",
+      "before": "",
+      "after": " me ducho y después desayuno.",
+      "options": [
+        "Al final",
+        "Primero",
+        "Además"
+      ],
+      "accepted": [
+        "Primero"
+      ],
+      "translation": {
+        "ru": "Сначала я принимаю душ, а потом завтракаю.",
+        "en": "First I have a shower and then I have breakfast."
+      },
+      "reason": {
+        "ru": "Начало цепочки: primero.",
+        "en": "The start of the chain: primero."
+      },
+      "mistakes": {
+        "Al final": {
+          "ru": "Al final это «в конце», а завтрак ещё впереди.",
+          "en": "Al final is “in the end”, but breakfast is still to come."
+        },
+        "Además": {
+          "ru": "Además это «к тому же», оно добавляет, а не считает по порядку.",
+          "en": "Además adds something. It does not put things in order."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-002",
+      "kind": "word",
+      "before": "No había autobuses, ",
+      "after": " fuimos a pie.",
+      "options": [
+        "porque",
+        "mientras",
+        "así que"
+      ],
+      "accepted": [
+        "así que"
+      ],
+      "translation": {
+        "ru": "Автобусов не было, поэтому мы пошли пешком.",
+        "en": "There were no buses, so we walked."
+      },
+      "reason": {
+        "ru": "Дальше идёт результат: así que.",
+        "en": "The result follows: así que."
+      },
+      "mistakes": {
+        "porque": {
+          "ru": "Porque вводит причину, а «пошли пешком» это результат.",
+          "en": "Porque brings the reason, but walking is the result."
+        },
+        "mientras": {
+          "ru": "Mientras это «пока, в то время как».",
+          "en": "Mientras is “while”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-003",
+      "kind": "word",
+      "before": "",
+      "after": " mañana es fiesta, no trabajamos.",
+      "options": [
+        "Como",
+        "Porque",
+        "Por eso"
+      ],
+      "accepted": [
+        "Como"
+      ],
+      "translation": {
+        "ru": "Так как завтра праздник, мы не работаем.",
+        "en": "As tomorrow is a holiday, we are not working."
+      },
+      "reason": {
+        "ru": "Причина стоит первой: como.",
+        "en": "The reason comes first: como."
+      },
+      "mistakes": {
+        "Porque": {
+          "ru": "Porque стоит в середине: no trabajamos porque mañana es fiesta.",
+          "en": "Porque goes in the middle: no trabajamos porque mañana es fiesta."
+        },
+        "Por eso": {
+          "ru": "Por eso это «поэтому», после него результат.",
+          "en": "Por eso is “that is why”, and the result follows it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-004",
+      "kind": "word",
+      "before": "Estaba en la ducha y, ",
+      "after": ", se fue la luz.",
+      "options": [
+        "primero",
+        "de repente",
+        "como"
+      ],
+      "accepted": [
+        "de repente"
+      ],
+      "translation": {
+        "ru": "Я был в душе, и вдруг погас свет.",
+        "en": "I was in the shower and suddenly the lights went out."
+      },
+      "reason": {
+        "ru": "Неожиданность: de repente.",
+        "en": "A surprise: de repente."
+      },
+      "mistakes": {
+        "primero": {
+          "ru": "Primero это «сначала», а здесь неожиданность.",
+          "en": "Primero is “first”, but this is a surprise."
+        },
+        "como": {
+          "ru": "Como вводит причину.",
+          "en": "Como brings a reason."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-005",
+      "kind": "word",
+      "before": "El restaurante es bueno y, ",
+      "after": ", barato.",
+      "options": [
+        "además",
+        "pero",
+        "al final"
+      ],
+      "accepted": [
+        "además"
+      ],
+      "translation": {
+        "ru": "Ресторан хороший и к тому же дешёвый.",
+        "en": "The restaurant is good and cheap as well."
+      },
+      "reason": {
+        "ru": "Ещё один плюс: además.",
+        "en": "One more good thing: además."
+      },
+      "mistakes": {
+        "pero": {
+          "ru": "Pero это «но», а дешёвый это тоже плюс.",
+          "en": "Pero is “but”, and cheap is another good thing."
+        },
+        "al final": {
+          "ru": "Al final это «в конце концов».",
+          "en": "Al final is “in the end”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-006",
+      "kind": "word",
+      "before": "Buscamos las llaves una hora y ",
+      "after": " estaban en la puerta.",
+      "options": [
+        "primero",
+        "como",
+        "al final"
+      ],
+      "accepted": [
+        "al final"
+      ],
+      "translation": {
+        "ru": "Мы час искали ключи, а в итоге они были в двери.",
+        "en": "We looked for the keys for an hour and in the end they were in the door."
+      },
+      "reason": {
+        "ru": "Чем всё кончилось: al final.",
+        "en": "How it ended: al final."
+      },
+      "mistakes": {
+        "primero": {
+          "ru": "Primero это начало, а здесь развязка.",
+          "en": "Primero is the start, but this is the end of the story."
+        },
+        "como": {
+          "ru": "Como вводит причину.",
+          "en": "Como brings a reason."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-007",
+      "kind": "word",
+      "before": "Yo pongo la mesa ",
+      "after": " tú haces la ensalada.",
+      "options": [
+        "mientras",
+        "después",
+        "así que"
+      ],
+      "accepted": [
+        "mientras"
+      ],
+      "translation": {
+        "ru": "Я накрываю на стол, пока ты делаешь салат.",
+        "en": "I lay the table while you make the salad."
+      },
+      "reason": {
+        "ru": "Два дела сразу: mientras.",
+        "en": "Two things at once: mientras."
+      },
+      "mistakes": {
+        "después": {
+          "ru": "Después это «потом», а дела идут вместе.",
+          "en": "Después is “afterwards”, but these happen together."
+        },
+        "así que": {
+          "ru": "Así que вводит результат, а здесь два дела сразу.",
+          "en": "Así que brings a result. These two things happen together."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-008",
+      "kind": "word",
+      "before": "",
+      "after": " trabajar, voy a nadar.",
+      "options": [
+        "Después",
+        "Mientras",
+        "Después de"
+      ],
+      "accepted": [
+        "Después de"
+      ],
+      "translation": {
+        "ru": "После работы я хожу плавать.",
+        "en": "After work I go swimming."
+      },
+      "reason": {
+        "ru": "Перед глаголом нужно de: después de trabajar.",
+        "en": "Before a verb you need de: después de trabajar."
+      },
+      "mistakes": {
+        "Después": {
+          "ru": "Потерялось de.",
+          "en": "The de is missing."
+        },
+        "Mientras": {
+          "ru": "После mientras глагол с лицом: mientras trabajo.",
+          "en": "Mientras needs a verb with a person: mientras trabajo."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-009",
+      "kind": "word",
+      "before": "Ayer me dormí tarde y ",
+      "after": " hoy tengo sueño.",
+      "options": [
+        "porque",
+        "por eso",
+        "como"
+      ],
+      "accepted": [
+        "por eso"
+      ],
+      "translation": {
+        "ru": "Вчера я поздно уснул и поэтому сегодня хочу спать.",
+        "en": "I fell asleep late yesterday, and that is why I am sleepy today."
+      },
+      "reason": {
+        "ru": "Результат: por eso.",
+        "en": "The result: por eso."
+      },
+      "mistakes": {
+        "porque": {
+          "ru": "Porque вводит причину, а сон сегодня это результат.",
+          "en": "Porque brings the reason, but being sleepy is the result."
+        },
+        "como": {
+          "ru": "Como вводит причину.",
+          "en": "Como brings the reason."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-010",
+      "kind": "word",
+      "before": "No compré el abrigo ",
+      "after": " era demasiado caro.",
+      "options": [
+        "porque",
+        "por eso",
+        "así que"
+      ],
+      "accepted": [
+        "porque"
+      ],
+      "translation": {
+        "ru": "Я не купил пальто, потому что оно было слишком дорогое.",
+        "en": "I did not buy the coat because it was too expensive."
+      },
+      "reason": {
+        "ru": "Причина в середине: porque.",
+        "en": "The reason in the middle: porque."
+      },
+      "mistakes": {
+        "por eso": {
+          "ru": "Por eso это «поэтому», а цена это причина.",
+          "en": "Por eso is “that is why”, but the price is the reason."
+        },
+        "así que": {
+          "ru": "Así que вводит результат, а цена это причина.",
+          "en": "Así que brings a result, but the price is the reason."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-011",
+      "kind": "order",
+      "accepted": [
+        "Primero vimos el museo y luego comimos en el puerto."
+      ],
+      "extra": [
+        "porque"
+      ],
+      "translation": {
+        "ru": "Сначала мы посмотрели музей, а потом пообедали в порту.",
+        "en": "First we saw the museum and then we had lunch at the harbour."
+      },
+      "reason": {
+        "ru": "Primero, luego: по порядку.",
+        "en": "Primero, luego: in order."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-012",
+      "kind": "order",
+      "accepted": [
+        "Como llueve, nos quedamos en casa."
+      ],
+      "extra": [
+        "porque",
+        "por"
+      ],
+      "translation": {
+        "ru": "Так как идёт дождь, мы останемся дома.",
+        "en": "As it is raining, we are staying at home."
+      },
+      "reason": {
+        "ru": "Причина впереди: como.",
+        "en": "The reason comes first: como."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-013",
+      "kind": "correct",
+      "accepted": [
+        "Estoy cansado, así que me voy a casa."
+      ],
+      "wrong": "Estoy cansado, porque que me voy a casa.",
+      "translation": {
+        "ru": "Я устал, так что иду домой.",
+        "en": "I am tired, so I am going home."
+      },
+      "reason": {
+        "ru": "Результат: así que.",
+        "en": "The result: así que."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-lnk-014",
+      "kind": "translate",
+      "accepted": [
+        "Después de comer duermo un poco.",
+        "Duermo un poco después de comer."
+      ],
+      "hint": "después, comer, dormir, un poco",
+      "translation": {
+        "ru": "После обеда я немного сплю.",
+        "en": "After lunch I sleep a little."
+      },
+      "reason": {
+        "ru": "Después de + глагол из словаря.",
+        "en": "Después de + the dictionary form."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

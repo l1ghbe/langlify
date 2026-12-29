@@ -1,0 +1,177 @@
+{
+  "skill": "es.sentence.se",
+  "name": "se habla, se venden",
+  "title": {
+    "ru": "Говорят, продают, можно",
+    "en": "People say, for sale, one can"
+  },
+  "idea": {
+    "text": {
+      "ru": "Когда неважно, кто это делает, испанцы ставят se: se habla español, «говорят по-испански». Русское «-ся» часто работает так же: «продаётся», «готовится».",
+      "en": "When it does not matter who does it, Spanish uses se: se habla español, “Spanish is spoken”. English says “people”, “you” or “is done”."
+    },
+    "example": {
+      "text": "Aquí [se] [habla] español.",
+      "translation": {
+        "ru": "Здесь говорят по-испански.",
+        "en": "Spanish is spoken here."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Вообще, все люди: se + форма «он».",
+        "en": "People in general: se + the “he” form."
+      },
+      "example": {
+        "text": "En España [se] [cena] tarde.",
+        "translation": {
+          "ru": "В Испании ужинают поздно.",
+          "en": "In Spain people have dinner late."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С предметом глагол смотрит на него: один предмет se vende, много se venden.",
+        "en": "With a thing the verb agrees with it: one thing se vende, many things se venden."
+      },
+      "example": {
+        "text": "[Se] [venden] bicicletas.",
+        "translation": {
+          "ru": "Продаются велосипеды.",
+          "en": "Bicycles for sale."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Как что-то делают: рецепт, инструкция, правило.",
+        "en": "How something is done: a recipe, instructions, a rule."
+      },
+      "example": {
+        "text": "La tortilla [se] [hace] con huevos y patatas.",
+        "translation": {
+          "ru": "Тортилью делают из яиц и картошки.",
+          "en": "A tortilla is made with eggs and potatoes."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Разрешено или нет: se puede, no se puede.",
+        "en": "Allowed or not: se puede, no se puede."
+      },
+      "example": {
+        "text": "No [se] [puede] aparcar aquí.",
+        "translation": {
+          "ru": "Здесь нельзя парковаться.",
+          "en": "You cannot park here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Что-то случилось само, ты не нарочно: se me ha caído.",
+        "en": "Something happened by accident: se me ha caído."
+      },
+      "example": {
+        "text": "[Se me] ha caído el móvil.",
+        "translation": {
+          "ru": "У меня упал телефон.",
+          "en": "I dropped my phone."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Один предмет, много предметов",
+        "en": "One thing, many things"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "один",
+            "en": "one"
+          },
+          "base": "el piso",
+          "form": "[se vende] un piso"
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "many"
+          },
+          "base": "los pisos",
+          "form": "[se venden] pisos"
+        },
+        {
+          "who": {
+            "ru": "глагол без предмета",
+            "en": "no thing at all"
+          },
+          "base": "vivir",
+          "form": "[se vive] bien"
+        },
+        {
+          "who": {
+            "ru": "о человеке, с a",
+            "en": "about a person, with a"
+          },
+          "base": "a Ana",
+          "form": "[se busca] a Ana"
+        },
+        {
+          "who": {
+            "ru": "в прошлом",
+            "en": "in the past"
+          },
+          "base": "construir",
+          "form": "[se construyó] en 1900"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Людей ищут с a, и глагол остаётся в форме «он»: se busca a dos testigos.",
+        "en": "People take a, and then the verb stays in the “he” form: se busca a dos testigos."
+      },
+      "example": {
+        "text": "[Se] [ayuda] a los vecinos mayores.",
+        "translation": {
+          "ru": "Помогают пожилым соседям.",
+          "en": "Elderly neighbours get help."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если глагол и так с se, скажи uno: uno se levanta pronto, «встаёшь рано».",
+        "en": "If the verb already has se, use uno: uno se levanta pronto, “one gets up early”."
+      },
+      "example": {
+        "text": "En el campo [uno] se acuesta pronto.",
+        "translation": {
+          "ru": "В деревне ложишься рано.",
+          "en": "In the country you go to bed early."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/passive-impersonal/impersonal-se",
+    "https://elon.io/grammar/spanish-spain/verbs/passive-impersonal/passive-se",
+    "https://elon.io/grammar/spanish-spain/pronouns/uses-of-se"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

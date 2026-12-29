@@ -35,7 +35,8 @@
           },
           "parts": [
             "es.sounds.marks",
-            "es.sounds.pairs"
+            "es.sounds.pairs",
+            "es.sounds.spelling"
           ]
         },
         {
@@ -46,7 +47,8 @@
           "parts": [
             "es.words.start",
             "es.words.first",
-            "es.words.signs"
+            "es.words.signs",
+            "es.words.numbers.a0"
           ]
         },
         {
@@ -57,7 +59,8 @@
           "parts": [
             "es.sentence.who",
             "es.sentence.questions.a0",
-            "es.article.gender.a0"
+            "es.article.gender.a0",
+            "es.article.un"
           ]
         }
       ]
@@ -84,6 +87,7 @@
           },
           "parts": [
             "es.words.about",
+            "es.words.nations",
             "es.verb.present",
             "es.verb.ser",
             "es.words.ask",
@@ -114,7 +118,9 @@
           "parts": [
             "es.words.food",
             "es.verb.stem",
+            "es.verb.pedir",
             "es.words.numbers",
+            "es.words.prices",
             "es.article.plural",
             "es.words.shopping",
             "es.article.this"
@@ -129,7 +135,9 @@
             "es.words.time",
             "es.words.dates",
             "es.verb.irregular",
+            "es.verb.know",
             "es.words.town",
+            "es.words.places",
             "es.sentence.prepositions",
             "es.verb.plans"
           ]
@@ -202,9 +210,21 @@
           },
           "parts": [
             "es.verb.preterite",
+            "es.verb.strong",
             "es.words.travel",
+            "es.verb.today"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Вспомнить и рассказать по порядку",
+            "en": "Remember and tell it in order"
+          },
+          "parts": [
             "es.verb.imperfect",
-            "es.words.nature"
+            "es.words.nature",
+            "es.sentence.link",
+            "es.sentence.nobody"
           ]
         },
         {
@@ -215,6 +235,7 @@
           "parts": [
             "es.words.services",
             "es.verb.must",
+            "es.sentence.porpara",
             "es.sentence.object",
             "es.words.restaurant"
           ]
@@ -228,6 +249,7 @@
             "es.verb.imperative",
             "es.words.invite",
             "es.words.clothes",
+            "es.sentence.very",
             "es.article.comparison"
           ]
         },
@@ -291,7 +313,9 @@
           "parts": [
             "es.verb.wish",
             "es.verb.dont",
+            "es.sentence.selo",
             "es.sentence.until",
+            "es.verb.haya",
             "es.words.money"
           ]
         },
@@ -303,6 +327,7 @@
           "parts": [
             "es.words.opinion",
             "es.words.news",
+            "es.sentence.se",
             "es.sentence.if",
             "es.words.planet",
             "es.sentence.said"
@@ -373,6 +398,27 @@
               "level": "A0"
             }
           ]
+        },
+        {
+          "code": "es.sounds.spelling",
+          "name": "a, be, ce",
+          "title": {
+            "ru": "Имя по буквам",
+            "en": "Spell your name"
+          },
+          "example": {
+            "text": "¿Con [be] o con [uve]?",
+            "translation": {
+              "ru": "С b или с v?",
+              "en": "With b or with v?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sounds.spelling",
+              "level": "A0"
+            }
+          ]
         }
       ]
     },
@@ -417,6 +463,27 @@
                 "ru": "Un, una и обманщики",
                 "en": "Un, una and the tricky ones"
               }
+            }
+          ]
+        },
+        {
+          "code": "es.article.un",
+          "name": "un, una",
+          "title": {
+            "ru": "Какой-то один",
+            "en": "A, an, one"
+          },
+          "example": {
+            "text": "Quiero [un] café y [una] pizza.",
+            "translation": {
+              "ru": "Я хочу кофе и пиццу.",
+              "en": "I want a coffee and a pizza."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.article.un",
+              "level": "A0"
             }
           ]
         },
@@ -623,6 +690,27 @@
           ]
         },
         {
+          "code": "es.verb.know",
+          "name": "saber, conocer",
+          "title": {
+            "ru": "Знать и быть знакомым",
+            "en": "Two kinds of “know”"
+          },
+          "example": {
+            "text": "¿[Sabes] dónde está Leo?",
+            "translation": {
+              "ru": "Ты знаешь, где Лео?",
+              "en": "Do you know where Leo is?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.know",
+              "level": "A1"
+            }
+          ]
+        },
+        {
           "code": "es.verb.stem",
           "name": "quiero, puedo",
           "title": {
@@ -639,6 +727,27 @@
           "parts": [
             {
               "code": "es.verb.stem",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.verb.pedir",
+          "name": "pido, sirvo",
+          "title": {
+            "ru": "Просить и заказывать",
+            "en": "Ask for things and order"
+          },
+          "example": {
+            "text": "P[i]do un café y la cuenta.",
+            "translation": {
+              "ru": "Я прошу кофе и счёт.",
+              "en": "I ask for a coffee and the bill."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.pedir",
               "level": "A1"
             }
           ]
@@ -744,6 +853,48 @@
           "parts": [
             {
               "code": "es.verb.preterite",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "es.verb.strong",
+          "name": "pude, vine, dije",
+          "title": {
+            "ru": "Упрямцы в прошлом",
+            "en": "Rebels in the past"
+          },
+          "example": {
+            "text": "No [pud]e dormir.",
+            "translation": {
+              "ru": "Я не смог уснуть.",
+              "en": "I could not sleep."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.strong",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "es.verb.today",
+          "name": "he comido, comí",
+          "title": {
+            "ru": "Сегодня или вчера?",
+            "en": "Today or yesterday?"
+          },
+          "example": {
+            "text": "Hoy [he comido] pescado y ayer [comí] carne.",
+            "translation": {
+              "ru": "Сегодня я ел рыбу, а вчера мясо.",
+              "en": "Today I have had fish and yesterday I had meat."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.today",
               "level": "A2"
             }
           ]
@@ -938,6 +1089,27 @@
           ]
         },
         {
+          "code": "es.verb.haya",
+          "name": "haya llegado",
+          "title": {
+            "ru": "Надеюсь, ты доехал",
+            "en": "I hope you have arrived"
+          },
+          "example": {
+            "text": "Espero que [hayas] [llegado] bien.",
+            "translation": {
+              "ru": "Надеюсь, ты хорошо доехал.",
+              "en": "I hope you have arrived safely."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.verb.haya",
+              "level": "B1"
+            }
+          ]
+        },
+        {
           "code": "es.verb.dont",
           "name": "no hagas",
           "title": {
@@ -1047,6 +1219,48 @@
           ]
         },
         {
+          "code": "es.sentence.nobody",
+          "name": "algo, alguien, nadie",
+          "title": {
+            "ru": "Кто-то, никто, что-то, ничего",
+            "en": "Somebody, nobody, something, nothing"
+          },
+          "example": {
+            "text": "No hay [nadie] en casa.",
+            "translation": {
+              "ru": "Дома никого нет.",
+              "en": "There is nobody at home."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sentence.nobody",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "es.sentence.very",
+          "name": "muy, mucho",
+          "title": {
+            "ru": "Очень и много",
+            "en": "Very and a lot"
+          },
+          "example": {
+            "text": "Trabaja [mucho] y está [muy] cansada.",
+            "translation": {
+              "ru": "Она много работает и очень устала.",
+              "en": "She works a lot and is very tired."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sentence.very",
+              "level": "A2"
+            }
+          ]
+        },
+        {
           "code": "es.sentence.prepositions",
           "name": "a, de, en, con",
           "title": {
@@ -1068,6 +1282,48 @@
           ]
         },
         {
+          "code": "es.sentence.porpara",
+          "name": "por, para",
+          "title": {
+            "ru": "По какой причине и для чего",
+            "en": "Because of and in order to"
+          },
+          "example": {
+            "text": "Llamo [para] preguntar el precio.",
+            "translation": {
+              "ru": "Я звоню, чтобы узнать цену.",
+              "en": "I am calling to ask the price."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sentence.porpara",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "es.sentence.link",
+          "name": "primero, luego, así que",
+          "title": {
+            "ru": "Связать фразы в рассказ",
+            "en": "Turn sentences into a story"
+          },
+          "example": {
+            "text": "[Primero] comimos y [luego] dimos un paseo.",
+            "translation": {
+              "ru": "Сначала мы поели, а потом погуляли.",
+              "en": "First we ate and then we went for a walk."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sentence.link",
+              "level": "A2"
+            }
+          ]
+        },
+        {
           "code": "es.sentence.object",
           "name": "lo, la, le",
           "title": {
@@ -1085,6 +1341,48 @@
             {
               "code": "es.sentence.object",
               "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "es.sentence.selo",
+          "name": "me lo, se lo",
+          "title": {
+            "ru": "Дай мне это, скажи ему это",
+            "en": "Give it to me, tell him that"
+          },
+          "example": {
+            "text": "¿[Me] [lo] dejas?",
+            "translation": {
+              "ru": "Одолжишь мне его?",
+              "en": "Can you lend it to me?"
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sentence.selo",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "es.sentence.se",
+          "name": "se habla, se venden",
+          "title": {
+            "ru": "Говорят, продают, можно",
+            "en": "People say, for sale, one can"
+          },
+          "example": {
+            "text": "Aquí [se] [habla] español.",
+            "translation": {
+              "ru": "Здесь говорят по-испански.",
+              "en": "Spanish is spoken here."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.sentence.se",
+              "level": "B1"
             }
           ]
         },
@@ -1311,6 +1609,27 @@
           ]
         },
         {
+          "code": "es.words.nations",
+          "name": "español, alemana",
+          "title": {
+            "ru": "Кто откуда: страны и люди",
+            "en": "Where people are from"
+          },
+          "example": {
+            "text": "Mi profesor es [español].",
+            "translation": {
+              "ru": "Мой учитель испанец.",
+              "en": "My teacher is Spanish."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.nations",
+              "level": "A1"
+            }
+          ]
+        },
+        {
           "code": "es.words.ask",
           "name": "¿cómo se dice?",
           "title": {
@@ -1452,7 +1771,40 @@
           },
           "parts": [
             {
+              "code": "es.words.numbers.a0",
+              "level": "A0",
+              "title": {
+                "ru": "От нуля до десяти",
+                "en": "From zero to ten"
+              }
+            },
+            {
               "code": "es.words.numbers",
+              "level": "A1",
+              "title": {
+                "ru": "До тридцати и круглые числа",
+                "en": "Up to thirty and round numbers"
+              }
+            }
+          ]
+        },
+        {
+          "code": "es.words.prices",
+          "name": "cuarenta, cien, mil",
+          "title": {
+            "ru": "Большие числа и цены",
+            "en": "Big numbers and prices"
+          },
+          "example": {
+            "text": "La habitación cuesta [ochenta] euros.",
+            "translation": {
+              "ru": "Комната стоит восемьдесят евро.",
+              "en": "The room costs eighty euros."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.prices",
               "level": "A1"
             }
           ]
@@ -1537,6 +1889,27 @@
           "parts": [
             {
               "code": "es.words.town",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "es.words.places",
+          "name": "la biblioteca, el ayuntamiento",
+          "title": {
+            "ru": "Места в городе",
+            "en": "Places in a town"
+          },
+          "example": {
+            "text": "El [supermercado] cierra a las nueve.",
+            "translation": {
+              "ru": "Супермаркет закрывается в девять.",
+              "en": "The supermarket closes at nine."
+            }
+          },
+          "parts": [
+            {
+              "code": "es.words.places",
               "level": "A1"
             }
           ]

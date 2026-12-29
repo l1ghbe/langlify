@@ -1,0 +1,173 @@
+{
+  "skill": "es.sentence.nobody",
+  "name": "algo, alguien, nadie",
+  "title": {
+    "ru": "Кто-то, никто, что-то, ничего",
+    "en": "Somebody, nobody, something, nothing"
+  },
+  "idea": {
+    "text": {
+      "ru": "Четыре пары: algo и nada о вещах, alguien и nadie о людях. С «нет» всё как в русском: no veo nada, «не вижу ничего», два отрицания рядом.",
+      "en": "Pairs: algo and nada for things, alguien and nadie for people. Unlike English, Spanish likes two negatives together: no veo nada."
+    },
+    "example": {
+      "text": "No hay [nadie] en casa.",
+      "translation": {
+        "ru": "Дома никого нет.",
+        "en": "There is nobody at home."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Вещь, неважно какая: algo. Ни одной: nada.",
+        "en": "A thing, no matter which: algo. None at all: nada."
+      },
+      "example": {
+        "text": "¿Quieres [algo] de beber?",
+        "translation": {
+          "ru": "Хочешь чего-нибудь попить?",
+          "en": "Would you like something to drink?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Человек: alguien. Ни одного: nadie. После глагола нужно a: veo a alguien.",
+        "en": "A person: alguien. Not one: nadie. After most verbs add a: veo a alguien."
+      },
+      "example": {
+        "text": "[Alguien] llama a la puerta.",
+        "translation": {
+          "ru": "Кто-то стучит в дверь.",
+          "en": "Somebody is knocking at the door."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Один из многих: algún libro, alguna idea. Ни одного: ningún libro, ninguna idea.",
+        "en": "One of many: algún libro, alguna idea. Not one: ningún libro, ninguna idea."
+      },
+      "example": {
+        "text": "¿Tienes [alguna] pregunta?",
+        "translation": {
+          "ru": "У тебя есть вопросы?",
+          "en": "Do you have any questions?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Nunca «никогда» и tampoco «тоже нет» живут по тем же правилам.",
+        "en": "Nunca “never” and tampoco “not either” follow the same rules."
+      },
+      "example": {
+        "text": "No como [nunca] en el trabajo.",
+        "translation": {
+          "ru": "Я никогда не ем на работе.",
+          "en": "I never eat at work."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Да и нет",
+        "en": "Yes and no"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "вещь",
+            "en": "a thing"
+          },
+          "base": "algo",
+          "form": "[nada]"
+        },
+        {
+          "who": {
+            "ru": "человек",
+            "en": "a person"
+          },
+          "base": "alguien",
+          "form": "[nadie]"
+        },
+        {
+          "who": {
+            "ru": "какой-то, перед «он»",
+            "en": "some, before a “he” word"
+          },
+          "base": "algún plan",
+          "form": "[ningún] plan"
+        },
+        {
+          "who": {
+            "ru": "какая-то, перед «она»",
+            "en": "some, before a “she” word"
+          },
+          "base": "alguna idea",
+          "form": "[ninguna] idea"
+        },
+        {
+          "who": {
+            "ru": "всегда и никогда",
+            "en": "always and never"
+          },
+          "base": "siempre",
+          "form": "[nunca]"
+        },
+        {
+          "who": {
+            "ru": "тоже",
+            "en": "too, neither"
+          },
+          "base": "también",
+          "form": "[tampoco]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Если nada, nadie или nunca стоят впереди, no уже не нужно: nadie viene.",
+        "en": "If nada, nadie or nunca comes first, no goes away: nadie viene."
+      },
+      "example": {
+        "text": "[Nadie] sabe la respuesta.",
+        "translation": {
+          "ru": "Никто не знает ответа.",
+          "en": "Nobody knows the answer."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ningún почти всегда в единственном числе: no tengo ningún problema, «нет проблем».",
+        "en": "Ningún is almost always singular: no tengo ningún problema, “no problems”."
+      },
+      "example": {
+        "text": "No tengo [ningún] libro en inglés.",
+        "translation": {
+          "ru": "У меня нет ни одной книги на английском.",
+          "en": "I have no books in English."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/determiners/alguno-ninguno",
+    "https://elon.io/grammar/spanish-spain/negation/double-negation",
+    "https://elon.io/grammar/spanish-spain/negation/ninguno",
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

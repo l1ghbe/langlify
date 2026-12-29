@@ -1,0 +1,200 @@
+{
+  "skill": "es.sentence.selo",
+  "name": "me lo, se lo",
+  "title": {
+    "ru": "Дай мне это, скажи ему это",
+    "en": "Give it to me, tell him that"
+  },
+  "idea": {
+    "text": {
+      "ru": "Два коротких слова рядом: сначала кому, потом что. Me lo das, «мне это даёшь». Порядок как в русском «дай мне его».",
+      "en": "Two short words together: first to whom, then what. Me lo das is word for word “to-me it you-give”."
+    },
+    "example": {
+      "text": "¿[Me] [lo] dejas?",
+      "translation": {
+        "ru": "Одолжишь мне его?",
+        "en": "Can you lend it to me?"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Me, te, nos, os стоят первыми, за ними lo, la, los, las.",
+        "en": "Me, te, nos, os come first, then lo, la, los, las."
+      },
+      "example": {
+        "text": "La foto es bonita. ¿[Me] [la] mandas?",
+        "translation": {
+          "ru": "Красивая фотография. Пришлёшь мне её?",
+          "en": "It is a nice photo. Can you send it to me?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Le и les перед lo, la превращаются в se: не le lo doy, а se lo doy.",
+        "en": "Le and les turn into se before lo and la: not le lo doy but se lo doy."
+      },
+      "example": {
+        "text": "El libro es de Ana. [Se] [lo] doy mañana.",
+        "translation": {
+          "ru": "Это книга Аны. Отдам ей завтра.",
+          "en": "The book is Ana's. I will give it to her tomorrow."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С просьбой, с глаголом из словаря и с -ndo они приклеены к концу: dámelo, dártelo.",
+        "en": "With a request, the dictionary form or -ndo they stick to the end: dámelo, dártelo."
+      },
+      "example": {
+        "text": "Quiero contár[telo] todo.",
+        "translation": {
+          "ru": "Хочу тебе всё это рассказать.",
+          "en": "I want to tell you all about it."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Кому и что",
+        "en": "To whom and what"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мне",
+            "en": "to me"
+          },
+          "base": "el libro",
+          "form": "[me lo] da"
+        },
+        {
+          "who": {
+            "ru": "тебе",
+            "en": "to you"
+          },
+          "base": "la llave",
+          "form": "[te la] da"
+        },
+        {
+          "who": {
+            "ru": "ему, ей, вам",
+            "en": "to him, to her, to you"
+          },
+          "base": "los libros",
+          "form": "[se los] da"
+        },
+        {
+          "who": {
+            "ru": "нам",
+            "en": "to us"
+          },
+          "base": "las llaves",
+          "form": "[nos las] da"
+        },
+        {
+          "who": {
+            "ru": "вам, друзья",
+            "en": "to you, friends"
+          },
+          "base": "el libro",
+          "form": "[os lo] da"
+        },
+        {
+          "who": {
+            "ru": "им, вам",
+            "en": "to them, to you"
+          },
+          "base": "la llave",
+          "form": "[se la] da"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Впереди или в конце",
+        "en": "In front or at the end"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "обычный глагол",
+            "en": "a normal verb"
+          },
+          "base": "da",
+          "form": "[me lo] da"
+        },
+        {
+          "who": {
+            "ru": "просьба",
+            "en": "a request"
+          },
+          "base": "da",
+          "form": "dá[melo]"
+        },
+        {
+          "who": {
+            "ru": "запрет",
+            "en": "do not"
+          },
+          "base": "no des",
+          "form": "no [me lo] des"
+        },
+        {
+          "who": {
+            "ru": "два глагола",
+            "en": "two verbs"
+          },
+          "base": "quiere dar",
+          "form": "[me lo] quiere dar, quiere dár[melo]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Se может быть «ему», «ей», «им», «вам». Непонятно кому? Добавь a Ana, a ellos.",
+        "en": "Se can be him, her, them or polite you. If it is not clear, add a Ana, a ellos."
+      },
+      "example": {
+        "text": "[Se] [lo] he dicho a tus padres.",
+        "translation": {
+          "ru": "Я сказал это твоим родителям.",
+          "en": "I have told your parents."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Приклеились два слова, и над ударной гласной появляется знак: da, но dámelo.",
+        "en": "When two words stick to the end, the stressed vowel gets an accent: da, but dámelo."
+      },
+      "example": {
+        "text": "¡D[í][selo] ya!",
+        "translation": {
+          "ru": "Скажи ему это уже!",
+          "en": "Tell him already!"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/pronouns/combined-order",
+    "https://elon.io/grammar/spanish-spain/pronouns/le-to-se",
+    "https://elon.io/grammar/spanish-spain/pronouns/combined-with-commands",
+    "https://elon.io/grammar/spanish-spain/pronouns/combined-with-infinitives"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

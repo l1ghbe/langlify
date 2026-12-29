@@ -1,0 +1,386 @@
+{
+  "skill": "es.verb.past",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/preterite-vs-imperfect/overview",
+    "https://elon.io/grammar/spanish-spain/verbs/preterite-vs-imperfect/narration",
+    "https://elon.io/grammar/spanish-spain/verbs/preterite-vs-imperfect/interrupted",
+    "https://elon.io/grammar/spanish-spain/verbs/preterite-vs-imperfect/time-markers"
+  ],
+  "exercises": [
+    {
+      "id": "es-mpst-001",
+      "kind": "word",
+      "before": "",
+      "after": " mucho calor, así que abrimos todas las ventanas.",
+      "options": [
+        "Hizo",
+        "Hacía",
+        "Hace"
+      ],
+      "accepted": [
+        "Hacía"
+      ],
+      "translation": {
+        "ru": "Было очень жарко, и мы открыли все окна.",
+        "en": "It was very hot, so we opened all the windows."
+      },
+      "reason": {
+        "ru": "Жара это фон, открыли это событие.",
+        "en": "The heat is scenery, opening the windows is the event."
+      },
+      "mistakes": {
+        "Hizo": {
+          "ru": "Жара уже стояла, когда мы открыли окна: фон, hacía.",
+          "en": "It was already hot when you opened them: scenery, hacía."
+        },
+        "Hace": {
+          "ru": "Hace это «сейчас», а рассказ в прошлом.",
+          "en": "Hace is “now”, and the story is in the past."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mpst-002",
+      "kind": "word",
+      "before": "Ayer Lola ",
+      "after": " de casa, compró el pan y volvió en diez minutos.",
+      "options": [
+        "salía",
+        "sale",
+        "salió"
+      ],
+      "accepted": [
+        "salió"
+      ],
+      "translation": {
+        "ru": "Вчера Лола вышла из дома, купила хлеб и вернулась через десять минут.",
+        "en": "Yesterday Lola left home, bought bread and was back in ten minutes."
+      },
+      "reason": {
+        "ru": "Цепочка событий: salió, compró, volvió.",
+        "en": "A chain of events: salió, compró, volvió."
+      },
+      "mistakes": {
+        "salía": {
+          "ru": "Это первый шаг цепочки, а не фон.",
+          "en": "It is the first step of the chain, not scenery."
+        },
+        "sale": {
+          "ru": "Sale это «выходит сейчас».",
+          "en": "Sale is “leaves now”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mpst-003",
+      "kind": "word",
+      "before": "La chica que me atendió ",
+      "after": " gafas rojas aquel día.",
+      "options": [
+        "llevaba",
+        "llevó",
+        "lleva"
+      ],
+      "accepted": [
+        "llevaba"
+      ],
+      "translation": {
+        "ru": "На девушке, которая меня обслуживала, в тот день были красные очки.",
+        "en": "The girl who served me was wearing red glasses that day."
+      },
+      "reason": {
+        "ru": "Как человек выглядел: llevaba.",
+        "en": "What somebody looked like: llevaba."
+      },
+      "mistakes": {
+        "llevó": {
+          "ru": "Llevó это «отнёс, отвёз» один раз.",
+          "en": "Llevó is “took something somewhere”, once."
+        },
+        "lleva": {
+          "ru": "Aquel día это прошлое.",
+          "en": "Aquel día is the past."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mpst-004",
+      "kind": "word",
+      "before": "",
+      "after": " acostarme cuando llamaron a la puerta.",
+      "options": [
+        "Fui a",
+        "Iba a",
+        "Voy a"
+      ],
+      "accepted": [
+        "Iba a"
+      ],
+      "translation": {
+        "ru": "Я собирался лечь, когда в дверь постучали.",
+        "en": "I was about to go to bed when there was a knock at the door."
+      },
+      "reason": {
+        "ru": "Собирался, но помешали: iba a.",
+        "en": "You were about to, but something stopped you: iba a."
+      },
+      "mistakes": {
+        "Fui a": {
+          "ru": "Fui a acostarme это «пошёл и лёг», а тут помешали.",
+          "en": "Fui a acostarme is “I went to bed”, but here you were stopped."
+        },
+        "Voy a": {
+          "ru": "Voy a это план на сейчас.",
+          "en": "Voy a is a plan for now."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mpst-005",
+      "kind": "word",
+      "before": "El año pasado ",
+      "after": " una semana en Menorca.",
+      "options": [
+        "estuvimos",
+        "estábamos",
+        "estamos"
+      ],
+      "accepted": [
+        "estuvimos"
+      ],
+      "translation": {
+        "ru": "В прошлом году мы неделю провели на Менорке.",
+        "en": "Last year we spent a week in Menorca."
+      },
+      "reason": {
+        "ru": "Срок известен и закончен: estuvimos.",
+        "en": "The length is known and it is over: estuvimos."
+      },
+      "mistakes": {
+        "estábamos": {
+          "ru": "Una semana это закрытый срок: estuvimos.",
+          "en": "Una semana is a closed period: estuvimos."
+        },
+        "estamos": {
+          "ru": "El año pasado это прошлое.",
+          "en": "El año pasado is the past."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mpst-006",
+      "kind": "word",
+      "before": "De pequeño ",
+      "after": " dormir con la luz encendida.",
+      "options": [
+        "me gustó",
+        "me gusta",
+        "me gustaba"
+      ],
+      "accepted": [
+        "me gustaba"
+      ],
+      "translation": {
+        "ru": "В детстве мне нравилось спать со светом.",
+        "en": "As a child I liked sleeping with the light on."
+      },
+      "reason": {
+        "ru": "Так было долго: me gustaba.",
+        "en": "It went on for years: me gustaba."
+      },
+      "mistakes": {
+        "me gustó": {
+          "ru": "Me gustó это один раз: фильм, ужин.",
+          "en": "Me gustó is for one time: a film, a dinner."
+        },
+        "me gusta": {
+          "ru": "De pequeño это прошлое.",
+          "en": "De pequeño is the past."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mpst-007",
+      "kind": "word",
+      "before": "No compré nada porque no ",
+      "after": " la cartera.",
+      "options": [
+        "tenía",
+        "tuve",
+        "tengo"
+      ],
+      "accepted": [
+        "tenía"
+      ],
+      "translation": {
+        "ru": "Я ничего не купил, потому что у меня не было с собой кошелька.",
+        "en": "I bought nothing because I did not have my wallet."
+      },
+      "reason": {
+        "ru": "Причина это фон: tenía.",
+        "en": "The reason is scenery: tenía."
+      },
+      "mistakes": {
+        "tuve": {
+          "ru": "Причина уже была до покупки: tenía.",
+          "en": "The reason was already there before: tenía."
+        },
+        "tengo": {
+          "ru": "Рассказ о прошлом.",
+          "en": "The story is in the past."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mpst-008",
+      "kind": "word",
+      "before": "Estaba leyendo cuando de repente ",
+      "after": " un ruido.",
+      "options": [
+        "oía",
+        "oigo",
+        "oí"
+      ],
+      "accepted": [
+        "oí"
+      ],
+      "translation": {
+        "ru": "Я читал, когда вдруг услышал шум.",
+        "en": "I was reading when suddenly I heard a noise."
+      },
+      "reason": {
+        "ru": "De repente и событие: oí.",
+        "en": "De repente and an event: oí."
+      },
+      "mistakes": {
+        "oía": {
+          "ru": "«Вдруг» не бывает фоном.",
+          "en": "“Suddenly” is never scenery."
+        },
+        "oigo": {
+          "ru": "Oigo это «слышу сейчас».",
+          "en": "Oigo is “I hear now”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mpst-009",
+      "kind": "order",
+      "accepted": [
+        "Mientras esperaba el tren, me encontré con Raúl.",
+        "Me encontré con Raúl mientras esperaba el tren."
+      ],
+      "extra": [
+        "esperé"
+      ],
+      "translation": {
+        "ru": "Пока я ждал поезд, я встретил Рауля.",
+        "en": "While I was waiting for the train, I ran into Raúl."
+      },
+      "reason": {
+        "ru": "Ждал это фон, встретил это событие.",
+        "en": "Waiting is scenery, meeting is the event."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mpst-010",
+      "kind": "correct",
+      "accepted": [
+        "Cuando fui niño, iba mucho al dentista."
+      ],
+      "wrong": "Cuando era niño, iba mucho al dentista.",
+      "translation": {
+        "ru": "В детстве я часто ходил к зубному.",
+        "en": "When I was a child, I went to the dentist a lot."
+      },
+      "reason": {
+        "ru": "Детство долгое, это фон: era.",
+        "en": "Childhood is long, it is scenery: era."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mpst-011",
+      "kind": "translate",
+      "accepted": [
+        "Eran las tres cuando me llamó.",
+        "Cuando me llamó, eran las tres.",
+        "Eran las tres cuando él me llamó."
+      ],
+      "hint": "ser, las tres, cuando, él, llamar, yo",
+      "translation": {
+        "ru": "Было три часа, когда он мне позвонил.",
+        "en": "It was three o'clock when he called me."
+      },
+      "reason": {
+        "ru": "Час в прошлом: eran. Звонок это событие: llamó.",
+        "en": "Clock time in the past: eran. The call is an event: llamó."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
