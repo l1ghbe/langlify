@@ -1,0 +1,344 @@
+{
+  "skill": "de.sentence.because",
+  "sources": [
+    "https://elon.io/grammar/german/conjunctions/causal-weil-da-denn",
+    "https://elon.io/grammar/german/choosing/wenn-vs-ob"
+  ],
+  "exercises": [
+    {
+      "id": "de-xbe-001",
+      "kind": "word",
+      "before": "Er fährt mit dem Rad, weil es schneller ",
+      "after": ".",
+      "options": [
+        "geht",
+        "gehen",
+        "ist geht"
+      ],
+      "accepted": [
+        "geht"
+      ],
+      "translation": {
+        "ru": "Он ездит на велосипеде, потому что так быстрее.",
+        "en": "He goes by bike because it is faster."
+      },
+      "reason": {
+        "ru": "Es geht: глагол для es, только в конце.",
+        "en": "Es geht: the form for es, only at the end."
+      },
+      "mistakes": {
+        "gehen": {
+          "ru": "Gehen это из словаря. С es: geht.",
+          "en": "Gehen is the dictionary form. With es it is geht."
+        },
+        "ist geht": {
+          "ru": "Двух таких глаголов подряд не бывает.",
+          "en": "Two verbs like this cannot stand together."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xbe-002",
+      "kind": "word",
+      "before": "Ich hoffe, dass du bald wieder da ",
+      "after": ".",
+      "options": [
+        "bin",
+        "bist",
+        "sein"
+      ],
+      "accepted": [
+        "bist"
+      ],
+      "translation": {
+        "ru": "Надеюсь, ты скоро вернёшься.",
+        "en": "I hope you will be back soon."
+      },
+      "reason": {
+        "ru": "После dass глагол последний, одно bist.",
+        "en": "After dass the verb is last, just bist."
+      },
+      "mistakes": {
+        "bin": {
+          "ru": "Bin говорят с ich.",
+          "en": "Bin goes with ich."
+        },
+        "sein": {
+          "ru": "Sein это из словаря. С du: bist.",
+          "en": "Sein is the dictionary form. With du it is bist."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xbe-003",
+      "kind": "word",
+      "before": "",
+      "after": " du Hilfe brauchst, ruf mich an!",
+      "options": [
+        "Dass",
+        "Wenn",
+        "Denn"
+      ],
+      "accepted": [
+        "Wenn"
+      ],
+      "translation": {
+        "ru": "Если нужна помощь, позвони мне!",
+        "en": "If you need help, call me!"
+      },
+      "reason": {
+        "ru": "Условие: «если», wenn.",
+        "en": "A condition: “if”, wenn."
+      },
+      "mistakes": {
+        "Dass": {
+          "ru": "Dass это «что», оно не ставит условий.",
+          "en": "Dass is “that”, not a condition."
+        },
+        "Denn": {
+          "ru": "Denn это «потому что», и глагол после него не в конце.",
+          "en": "Denn is “because”, and the verb would not be last."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xbe-004",
+      "kind": "word",
+      "before": "Wir gehen nicht schwimmen, ",
+      "after": " das Wasser ist zu kalt.",
+      "options": [
+        "weil",
+        "dass",
+        "denn"
+      ],
+      "accepted": [
+        "denn"
+      ],
+      "translation": {
+        "ru": "Мы не пойдём купаться, потому что вода слишком холодная.",
+        "en": "We are not going swimming, because the water is too cold."
+      },
+      "reason": {
+        "ru": "Ist стоит вторым, значит denn: оно порядок не меняет.",
+        "en": "Ist is second, so it is denn: it does not change the order."
+      },
+      "mistakes": {
+        "weil": {
+          "ru": "После weil глагол ушёл бы в конец: weil das Wasser zu kalt ist.",
+          "en": "After weil the verb would be last: weil das Wasser zu kalt ist."
+        },
+        "dass": {
+          "ru": "Dass это «что», а здесь причина.",
+          "en": "Dass is “that”. Here we need a reason."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xbe-005",
+      "kind": "word",
+      "before": "Sie sagt, dass sie heute länger ",
+      "after": ".",
+      "options": [
+        "arbeiten muss",
+        "muss arbeiten",
+        "arbeiten"
+      ],
+      "accepted": [
+        "arbeiten muss"
+      ],
+      "translation": {
+        "ru": "Она говорит, что сегодня ей надо работать дольше.",
+        "en": "She says that she has to work longer today."
+      },
+      "reason": {
+        "ru": "Два глагола: сначала arbeiten, последним muss.",
+        "en": "Two verbs: arbeiten first, and muss last."
+      },
+      "mistakes": {
+        "muss arbeiten": {
+          "ru": "В части с dass последним стоит muss.",
+          "en": "In the part with dass, muss comes last."
+        },
+        "arbeiten": {
+          "ru": "Без muss непонятно, что она должна.",
+          "en": "Without muss the “has to” is missing."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xbe-006",
+      "kind": "word",
+      "before": "Weil der Bus nicht gekommen ist, ",
+      "after": " zu Fuß gegangen.",
+      "options": [
+        "ich bin",
+        "bin ich",
+        "ich"
+      ],
+      "accepted": [
+        "bin ich"
+      ],
+      "translation": {
+        "ru": "Автобус не пришёл, поэтому я пошёл пешком.",
+        "en": "Because the bus did not come, I walked."
+      },
+      "reason": {
+        "ru": "Часть с weil заняла первое место, дальше сразу глагол: bin ich.",
+        "en": "The part with weil takes the first place, so the verb comes next: bin ich."
+      },
+      "mistakes": {
+        "ich bin": {
+          "ru": "Первое место уже занято, глагол идёт вторым.",
+          "en": "The first place is taken, so the verb must be second."
+        },
+        "ich": {
+          "ru": "Без bin прошедшего не получится.",
+          "en": "There is no past without bin."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xbe-007",
+      "kind": "word",
+      "before": "Ich glaube, ",
+      "after": " der Laden schon zu ist.",
+      "options": [
+        "das",
+        "wenn",
+        "dass"
+      ],
+      "accepted": [
+        "dass"
+      ],
+      "translation": {
+        "ru": "Я думаю, что магазин уже закрыт.",
+        "en": "I think that the shop is already closed."
+      },
+      "reason": {
+        "ru": "«Думаю, что»: dass, с двумя s.",
+        "en": "“I think that”: dass, with double s."
+      },
+      "mistakes": {
+        "das": {
+          "ru": "Das с одной s это артикль или «это».",
+          "en": "Das with one s is “the” or “this”."
+        },
+        "wenn": {
+          "ru": "Wenn это «если» или «когда».",
+          "en": "Wenn is “if” or “when”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xbe-008",
+      "kind": "order",
+      "accepted": [
+        "Wenn du fertig bist, essen wir.",
+        "Wir essen, wenn du fertig bist."
+      ],
+      "extra": [
+        "ist"
+      ],
+      "translation": {
+        "ru": "Когда ты закончишь, будем есть.",
+        "en": "When you are ready, we will eat."
+      },
+      "reason": {
+        "ru": "После wenn глагол в конце, дальше сразу essen wir.",
+        "en": "After wenn the verb is last, and then comes essen wir."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xbe-009",
+      "kind": "correct",
+      "accepted": [
+        "Er kommt später, weil er arbeiten muss."
+      ],
+      "wrong": "Er kommt später, dass er arbeiten muss.",
+      "translation": {
+        "ru": "Он придёт позже, потому что ему надо работать.",
+        "en": "He is coming later because he has to work."
+      },
+      "reason": {
+        "ru": "Причина: weil.",
+        "en": "A reason: weil."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xbe-010",
+      "kind": "translate",
+      "accepted": [
+        "Ich glaube, dass sie Hunger hat."
+      ],
+      "hint": "glauben, dass, sie, Hunger haben",
+      "translation": {
+        "ru": "Я думаю, что она голодна.",
+        "en": "I think that she is hungry."
+      },
+      "reason": {
+        "ru": "После dass глагол последний: hat.",
+        "en": "After dass the verb is last: hat."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
