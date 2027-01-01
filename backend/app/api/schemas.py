@@ -43,6 +43,8 @@ from app.services.stories import ReadStory
 
 class AppOut(BaseModel):
     product_name: str
+    # Whether "Continue with Google" is set up here.
+    has_google: bool
 
 
 Name = Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=60)]
@@ -76,6 +78,13 @@ class PasswordIn(BaseModel):
 
 
 class DeleteIn(BaseModel):
+    """The password, or the email if the account has no password."""
+
+    password: OldPassword = ""
+    email: Annotated[str, StringConstraints(strip_whitespace=True, to_lower=True)] = ""
+
+
+class JoinIn(BaseModel):
     password: OldPassword
 
 
@@ -91,6 +100,8 @@ class MeOut(BaseModel):
     exam_date: date | None
     name: str
     email: str | None
+    # False: signs in only through Google.
+    has_password: bool
     created_at: datetime
 
     @classmethod
@@ -105,6 +116,7 @@ class MeOut(BaseModel):
             exam_date=user.exam_date,
             name=user.display_name,
             email=user.email,
+            has_password=user.password_hash is not None,
             created_at=user.created_at,
         )
 

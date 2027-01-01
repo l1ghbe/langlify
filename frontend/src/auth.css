@@ -135,10 +135,69 @@
   color: var(--ink-soft);
 }
 
+.entry-google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 56px;
+  margin-top: 24px;
+  padding: 0 24px;
+  border: 1px solid #8fa99c;
+  border-radius: 12px;
+  background: white;
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    border-color var(--time-control),
+    background-color var(--time-control),
+    transform var(--time-control) var(--ease);
+}
+
+.entry-google:hover {
+  border-color: var(--ink);
+  background: #eef5f0;
+}
+
+.entry-google:active {
+  transform: scale(0.985);
+}
+
+.entry-or {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 20px;
+  color: var(--ink-soft);
+}
+
+.entry-or::before,
+.entry-or::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--line);
+}
+
+.entry-answer {
+  margin-top: 16px;
+  font-size: 17px;
+  line-height: 24px;
+  font-weight: 500;
+  color: #b3204d;
+}
+
 .entry .form {
   gap: 20px;
   max-width: none;
   margin-top: 28px;
+}
+
+.entry .entry-or + .form {
+  margin-top: 16px;
 }
 
 .entry :focus-visible {

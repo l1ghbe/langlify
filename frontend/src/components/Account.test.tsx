@@ -15,6 +15,7 @@ const anna: Me = {
   exam_date: null,
   name: "Анна",
   email: "anna@example.com",
+  has_password: true,
   created_at: "2026-12-22T10:00:00Z",
 };
 const home: HomeData = {
@@ -43,7 +44,7 @@ beforeEach(() => {
   vi.spyOn(navigator, "language", "get").mockReturnValue("ru-RU");
   sent = [];
   server = {
-    "GET /app": [200, { product_name: "Langlify" }],
+    "GET /app": [200, { product_name: "Langlify", has_google: false }],
     "GET /home": [200, home],
     "GET /languages": [200, []],
   };
@@ -217,4 +218,61 @@ test("deleting the account needs the password", async () => {
   server["POST /auth/delete-account"] = [204];
   await userEvent.click(screen.getByRole("button", { name: "Удалить навсегда" }));
   await waitFor(() => expect(screen.getByRole("heading", { name: "С возвращением" })).toBeTruthy());
+});
+
+const withGoogle: Answer = [200, { product_name: "Langlify", has_google: true }];
+
+test("the Google button is shown only where it works, and returns to the wanted screen", async () => {
+  open("/settings");
+  await screen.findByRole("heading", { name: "С возвращением" });
+  await waitFor(() => expect(calls()).toContain("GET /app"));
+  expect(screen.queryByText("Продолжить с Google")).toBeNull();
+  cleanup();
+
+  server["GET /app"] = withGoogle;
+  open("/settings");
+  const button = await screen.findByRole("link", { name: "Продолжить с Google" });
+  expect(button.getAttribute("href")).toBe("/api/auth/google?language=ru&to=%2Fsettings");
+});
+
+test("a failed sign-in with Google is explained once", async () => {
+  server["GET /app"] = withGoogle;
+  open("/?google=cancelled");
+  expect((await screen.findByText(/Вход через Google отменён/)).getAttribute("role")).toBe("alert");
+  expect(window.location.search).toBe("");
+  await userEvent.click(screen.getByRole("button", { name: "Создать аккаунт" }));
+  expect(screen.queryByText(/Вход через Google отменён/)).toBeNull();
+});
+
+test("an old account asks for its password once to join Google", async () => {
+  server["GET /app"] = withGoogle;
+  server["POST /auth/google/join"] = [401, { detail: "wrong_password" }];
+  open("/?google=password");
+  await screen.findByRole("heading", { name: "Аккаунт уже есть" });
+  await userEvent.type(screen.getByLabelText("Пароль"), "a guess{Enter}");
+  await waitFor(() =>
+    expect(sent).toContainEqual({ call: "POST /auth/google/join", body: { password: "a guess" } }),
+  );
+  expect(screen.getByLabelText("Пароль").getAttribute("aria-invalid")).toBe("true");
+  server["POST /auth/google/join"] = [200, anna];
+  server["GET /me"] = [200, anna];
+  await userEvent.type(screen.getByLabelText("Пароль"), "!{Enter}");
+  await waitFor(() => expect(calls()).toContain("GET /home"));
+});
+
+test("an account without a password is deleted by typing its email", async () => {
+  server["GET /me"] = [200, { ...anna, has_password: false }];
+  server["POST /auth/delete-account"] = [204];
+  open("/settings");
+  await screen.findByText(/Ты входишь через Google/);
+  expect(screen.queryByLabelText("Новый пароль")).toBeNull();
+  await userEvent.click(screen.getByRole("button", { name: "Удалить аккаунт" }));
+  await userEvent.type(screen.getByLabelText(/напиши свою почту/), "anna@example.com");
+  await userEvent.click(screen.getByRole("button", { name: "Удалить навсегда" }));
+  await waitFor(() =>
+    expect(sent).toContainEqual({
+      call: "POST /auth/delete-account",
+      body: { email: "anna@example.com" },
+    }),
+  );
 });

@@ -5,6 +5,7 @@ import secrets
 from datetime import UTC, datetime, timedelta
 from functools import lru_cache
 from threading import BoundedSemaphore
+from typing import Any
 from uuid import UUID
 
 import jwt
@@ -68,5 +69,26 @@ def read_access_token(token: str, now: datetime, secret: str) -> tuple[UUID, UUI
         if datetime.fromtimestamp(claims["exp"], UTC) <= now:
             return None
         return UUID(claims["sub"]), UUID(claims["sid"])
+    except (jwt.InvalidTokenError, ValueError, TypeError):
+        return None
+
+
+def seal(purpose: str, data: dict[str, str], now: datetime, life: timedelta, secret: str) -> str:
+    """Signed data for a cookie. The browser keeps it and cannot change it."""
+    return jwt.encode({"for": purpose, "data": data, "exp": now + life}, secret, _ALGORITHM)
+
+
+def unseal(purpose: str, token: str, now: datetime, secret: str) -> dict[str, Any] | None:
+    """None: changed, old or sealed for something else."""
+    try:
+        claims = jwt.decode(
+            token,
+            secret,
+            algorithms=[_ALGORITHM],
+            options={"require": ["for", "data", "exp"], "verify_exp": False},
+        )
+        if claims["for"] != purpose or datetime.fromtimestamp(claims["exp"], UTC) <= now:
+            return None
+        return dict(claims["data"])
     except (jwt.InvalidTokenError, ValueError, TypeError):
         return None

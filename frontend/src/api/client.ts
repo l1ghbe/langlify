@@ -49,6 +49,8 @@ export interface Me {
   exam_date: string | null;
   name: string;
   email: string | null;
+  /** false: signs in only through Google. */
+  has_password: boolean;
   created_at: string;
 }
 
@@ -627,7 +629,7 @@ async function request<Result>(
 
 export const api = {
   /** The name of the app: the only thing to know before signing in. */
-  app: () => request<{ product_name: string }>("/app"),
+  app: () => request<{ product_name: string; has_google: boolean }>("/app"),
   languages: () => request<LearnedLanguage[]>("/languages"),
   language: (code: string) => request<LanguagePage>(`/languages/${encodeURIComponent(code)}`),
   /** Everything else follows the language, so it goes alone. */
@@ -642,10 +644,14 @@ export const api = {
     request<Me>("/auth/sign-up", "POST", sent),
   signIn: (sent: { email: string; password: string }) =>
     request<Me>("/auth/sign-in", "POST", sent),
+  /** The password of the account with the same email, once. Who it is the server knows from Google. */
+  joinGoogle: (password: string) => request<Me>("/auth/google/join", "POST", { password }),
   signOut: () => request<void>("/auth/sign-out", "POST"),
   changePassword: (current: string, next: string) =>
     request<void>("/auth/password", "POST", { current, new: next }),
-  deleteAccount: (password: string) => request<void>("/auth/delete-account", "POST", { password }),
+  /** The email instead of the password: this account opens only through Google. */
+  deleteAccount: (proof: { password: string } | { email: string }) =>
+    request<void>("/auth/delete-account", "POST", proof),
   setMe: (changes: MeChanges) => request<Me>("/me", "PATCH", changes),
   setStart: (start: Start) => request<Me>("/me", "PATCH", start),
   setGoal: (goal: ExamGoal) => request<Me>("/me", "PATCH", goal),
