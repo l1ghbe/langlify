@@ -9,6 +9,7 @@ export function explain(error: unknown, t: ReturnType<typeof createTranslator>["
   if (code === "wrong_password")
     return t(error instanceof ApiError && error.status === 401 ? "wrongPassword" : "wrongCurrent");
   if (code === "email_taken") return t("emailTaken");
+  if (code === "google_again") return t("googleAgain");
   if (code === "too_many_failures") return t("tooManyFailures");
   return t("loadFailed");
 }

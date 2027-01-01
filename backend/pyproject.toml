@@ -6,15 +6,16 @@ dependencies = [
   "alembic>=1.20",
   "argon2-cffi>=25.1",
   "fastapi>=0.168",
+  "httpx>=0.29",
   "psycopg[binary]>=3.3",
   "pydantic-settings>=2.16",
-  "pyjwt>=2.10",
+  "pyjwt[crypto]>=2.10",
   "sqlalchemy>=2.1",
   "uvicorn>=0.58",
 ]
 
 [dependency-groups]
-dev = ["httpx>=0.29", "mypy>=2.5", "pytest>=9.2", "ruff>=0.17"]
+dev = ["mypy>=2.5", "pytest>=9.2", "ruff>=0.17"]
 content = ["morfeusz2>=1.99"]
 
 [tool.uv]

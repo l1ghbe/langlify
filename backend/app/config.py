@@ -21,6 +21,12 @@ class Settings(BaseSettings):
     # Signs access tokens. Empty: a new one at every start, which is enough for one process, because
     # the browser then quietly gets a new access token. Several processes need the same secret.
     jwt_secret: str = ""
+    # Signing in with Google. Empty: the button is not shown.
+    google_client_id: str = ""
+    google_client_secret: str = ""
+    # The address that the browser sees. Google sends people back only to an address it knows, so
+    # it is set here and never taken from a request.
+    public_url: str = "http://localhost:8000"
     # Turn on wherever the app is opened over HTTPS.
     secure_cookies: bool = False
     # Moves "now" forward, so that returning mistakes can be tried without waiting.

@@ -1,13 +1,15 @@
-import { useMutation } from "@tanstack/react-query";
+import { useMutation, useQuery } from "@tanstack/react-query";
 import { type FormEvent, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { explain, MIN_PASSWORD } from "../account";
 import { api, ApiError, type Me } from "../api/client";
 import { hadAccount } from "../device";
+import { forgetGoogleAnswer, type GoogleAnswer, googleAnswer } from "../google";
 import { useI18n } from "../i18n";
 import { FIRST_LANGUAGES, firstName, helloTo } from "../greetings";
 import { flowFrom, openWithCurtain, setMotion, useMotion } from "../motion";
 import { HOME, navigate } from "../router";
 import { Field } from "./Field";
+import { GoogleButton, GoogleJoin } from "./GoogleEntry";
 import { useLanguages } from "./LanguageChoice";
 import { LanguageRow } from "./LanguageRow";
 import { LetterCloud } from "./LetterCloud";
@@ -15,6 +17,13 @@ import "../auth.css";
 
 const EMPTY = { name: "", email: "", password: "" };
 type Values = typeof EMPTY;
+
+const ANSWER_TEXTS = {
+  cancelled: "googleCancelled",
+  unconfirmed: "googleUnconfirmed",
+  taken: "googleTaken",
+  failed: "googleFailed",
+} as const satisfies Record<Exclude<GoogleAnswer, "password">, string>;
 
 /** Every greeting stays for so long. A pressed language stays longer, to be read in peace. */
 const READING = 3000;
@@ -34,6 +43,10 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
   const [isChecked, setIsChecked] = useState(false);
   /** A field is checked after the visitor has left it, not while it is being filled in. */
   const [left, setLeft] = useState<Partial<Record<keyof Values, boolean>>>({});
+
+  const hasGoogle = useQuery({ queryKey: ["app"], queryFn: api.app }).data?.has_google;
+  const [answer, setAnswer] = useState(googleAnswer);
+  useEffect(forgetGoogleAnswer, []);
 
   const send = useMutation({
     mutationFn: ({ name, email, password }: Values) =>
@@ -108,6 +121,7 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
   }, [isNew]);
 
   const change = (toNew: boolean) => {
+    setAnswer(null);
     if (entry.current) flow.current = flowFrom(entry.current);
     setIsNew(toNew);
     setIsChecked(false);
@@ -155,68 +169,80 @@ export function AuthScreen({ onSignedIn }: { onSignedIn: (me: Me) => void }) {
         </button>
       </section>
       <section className="entry" ref={entry} aria-labelledby="auth-question">
-        <h2 id="auth-question">{t(isNew ? "signUpTitle" : "signInTitle")}</h2>
-        <p className="entry-about">{t(isNew ? "welcomeAbout" : "welcomeBack")}</p>
-        <form
-          ref={form}
-          className="form"
-          noValidate
-          onSubmit={submit}
-          onBlur={({ target }) => {
-            const key = target.getAttribute("name") as keyof Values | null;
-            if (key && values[key]) setLeft({ ...left, [key]: true });
-          }}
-        >
-          {isNew && (
-            <Field
-              label={t("name")}
-              name="name"
-              autoComplete="name"
-              maxLength={60}
-              required
-              value={values.name}
-              error={isChecked || left.name ? errors.name : null}
-              onChange={set("name")}
-            />
-          )}
-          <Field
-            label={t("email")}
-            name="email"
-            type="email"
-            autoComplete={isNew ? "email" : "username"}
-            maxLength={254}
-            required
-            value={values.email}
-            error={isTaken ? t("emailTaken") : isChecked || left.email ? errors.email : null}
-            onChange={set("email")}
-          />
-          <Field
-            key={isNew ? "new" : "current"}
-            label={t("password")}
-            name="password"
-            type="password"
-            autoComplete={isNew ? "new-password" : "current-password"}
-            minLength={isNew ? MIN_PASSWORD : undefined}
-            maxLength={128}
-            required
-            value={values.password}
-            hint={isNew ? t("passwordHint", { count: MIN_PASSWORD }) : undefined}
-            error={isChecked || left.password ? errors.password : null}
-            onChange={set("password")}
-          />
-          <p className="form-error" role="alert">
-            {send.isError && !isTaken && explain(send.error, t)}
-          </p>
-          <button type="submit" className="entry-send" aria-disabled={send.isPending}>
-            {t(isNew ? "signUp" : "signIn")}
-          </button>
-          <p className="entry-other">
-            {t(isNew ? "haveAccount" : "noAccount")}{" "}
-            <button type="button" className="quiet" onClick={() => change(!isNew)}>
-              {t(isNew ? "signIn" : "signUp")}
-            </button>
-          </p>
-        </form>
+        {answer === "password" ? (
+          <GoogleJoin onSignedIn={onSignedIn} onBack={() => setAnswer(null)} />
+        ) : (
+          <>
+            <h2 id="auth-question">{t(isNew ? "signUpTitle" : "signInTitle")}</h2>
+            <p className="entry-about">{t(isNew ? "welcomeAbout" : "welcomeBack")}</p>
+            {answer && (
+              <p className="entry-answer" role="alert">
+                {t(ANSWER_TEXTS[answer])}
+              </p>
+            )}
+            {hasGoogle && <GoogleButton />}
+            <form
+              ref={form}
+              className="form"
+              noValidate
+              onSubmit={submit}
+              onBlur={({ target }) => {
+                const key = target.getAttribute("name") as keyof Values | null;
+                if (key && values[key]) setLeft({ ...left, [key]: true });
+              }}
+            >
+              {isNew && (
+                <Field
+                  label={t("name")}
+                  name="name"
+                  autoComplete="name"
+                  maxLength={60}
+                  required
+                  value={values.name}
+                  error={isChecked || left.name ? errors.name : null}
+                  onChange={set("name")}
+                />
+              )}
+              <Field
+                label={t("email")}
+                name="email"
+                type="email"
+                autoComplete={isNew ? "email" : "username"}
+                maxLength={254}
+                required
+                value={values.email}
+                error={isTaken ? t("emailTaken") : isChecked || left.email ? errors.email : null}
+                onChange={set("email")}
+              />
+              <Field
+                key={isNew ? "new" : "current"}
+                label={t("password")}
+                name="password"
+                type="password"
+                autoComplete={isNew ? "new-password" : "current-password"}
+                minLength={isNew ? MIN_PASSWORD : undefined}
+                maxLength={128}
+                required
+                value={values.password}
+                hint={isNew ? t("passwordHint", { count: MIN_PASSWORD }) : undefined}
+                error={isChecked || left.password ? errors.password : null}
+                onChange={set("password")}
+              />
+              <p className="form-error" role="alert">
+                {send.isError && !isTaken && explain(send.error, t)}
+              </p>
+              <button type="submit" className="entry-send" aria-disabled={send.isPending}>
+                {t(isNew ? "signUp" : "signIn")}
+              </button>
+              <p className="entry-other">
+                {t(isNew ? "haveAccount" : "noAccount")}{" "}
+                <button type="button" className="quiet" onClick={() => change(!isNew)}>
+                  {t(isNew ? "signIn" : "signUp")}
+                </button>
+              </p>
+            </form>
+          </>
+        )}
       </section>
     </div>
   );

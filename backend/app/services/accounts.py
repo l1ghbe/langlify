@@ -9,7 +9,8 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from app.content import BaseLanguage
-from app.db.models import FailedSignIn, RefreshToken, User
+from app.db.models import FailedSignIn, OAuthAccount, RefreshToken, User
+from app.google import GoogleIdentity
 from app.security import hash_password, hash_token, is_password_right, new_refresh_token
 
 REFRESH_LIFETIME = timedelta(days=30)
@@ -29,6 +30,17 @@ class WrongPasswordError(Exception):
 
 class TooManyFailuresError(Exception):
     pass
+
+
+class UnconfirmedEmailError(Exception):
+    """Google does not promise that the address belongs to this person."""
+
+
+class PasswordNeededError(Exception):
+    """The email already has an account here. Its password proves that it is the same person."""
+
+
+GOOGLE = "google"
 
 
 @dataclass(frozen=True, slots=True)
@@ -52,10 +64,14 @@ def _issue(session: Session, user: User, session_id: UUID, now: datetime) -> Ope
     return OpenSession(user, session_id, token)
 
 
-def sign_up(
-    session: Session, name: str, email: str, password: str, language: BaseLanguage, now: datetime
-) -> OpenSession:
-    password_hash = hash_password(password)
+def _new_user(
+    session: Session,
+    name: str,
+    email: str,
+    password_hash: str | None,
+    language: BaseLanguage,
+    now: datetime,
+) -> User:
     # Progress made before accounts belongs to a user without an email. The first account takes it.
     user = session.scalar(select(User).where(User.email.is_(None)).limit(1).with_for_update())
     if user is None:
@@ -72,7 +88,54 @@ def sign_up(
             session.flush()
     except IntegrityError as error:
         raise EmailTakenError from error
+    return user
+
+
+def sign_up(
+    session: Session, name: str, email: str, password: str, language: BaseLanguage, now: datetime
+) -> OpenSession:
+    user = _new_user(session, name, email, hash_password(password), language, now)
     return _issue(session, user, uuid4(), now)
+
+
+def _join_google(session: Session, user: User, subject: str, now: datetime) -> None:
+    """The first Google account stays. A second one for the same user is refused."""
+    try:
+        with session.begin_nested():
+            session.add(
+                OAuthAccount(provider=GOOGLE, subject=subject, user_id=user.id, created_at=now)
+            )
+            session.flush()
+    except IntegrityError as error:
+        raise EmailTakenError from error
+
+
+def sign_in_with_google(
+    session: Session, identity: GoogleIdentity, language: BaseLanguage, now: datetime
+) -> OpenSession:
+    joined = session.get(OAuthAccount, (GOOGLE, identity.subject))
+    if joined:
+        return _issue(session, session.get_one(User, joined.user_id), uuid4(), now)
+    if not identity.is_email_verified:
+        raise UnconfirmedEmailError
+    same_email = session.scalar(select(User).where(User.email == identity.email))
+    if same_email is not None:
+        # Nobody has checked the email of that account. Without the password somebody could make
+        # an account with a stranger's email and wait until the stranger comes through Google.
+        raise PasswordNeededError if same_email.password_hash else EmailTakenError
+    with session.begin_nested():
+        user = _new_user(session, identity.name, identity.email, None, language, now)
+        _join_google(session, user, identity.subject, now)
+    return _issue(session, user, uuid4(), now)
+
+
+def join_google(
+    session: Session, email: str, subject: str, password: str, now: datetime
+) -> OpenSession:
+    """The password is asked for once. After that Google is enough."""
+    opened = sign_in(session, email, password, now)
+    _join_google(session, opened.user, subject, now)
+    return opened
 
 
 def sign_in(session: Session, email: str, password: str, now: datetime) -> OpenSession:
@@ -136,8 +199,13 @@ def open_session(session: Session, user: User, now: datetime) -> OpenSession:
     return _issue(session, user, uuid4(), now)
 
 
-def delete_account(session: Session, user: User, password: str) -> None:
-    """The progress goes with it: every personal row belongs to the user."""
-    if not is_password_right(password, user.password_hash):
+def delete_account(session: Session, user: User, password: str, email: str) -> None:
+    """The progress goes with it: every personal row belongs to the user. Whoever has no password
+    types their email: nothing is deleted by one wrong press."""
+    if user.password_hash is None:
+        is_sure = email == user.email
+    else:
+        is_sure = is_password_right(password, user.password_hash)
+    if not is_sure:
         raise WrongPasswordError
     session.delete(user)

@@ -6,7 +6,7 @@ test.use({ viewport: { width: 390, height: 844 } });
 
 test("from the first question to a mistake", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Как тебя зовут?" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Создай аккаунт" })).toBeVisible();
   await page.getByLabel("Имя").fill(ANNA.name);
   await page.getByLabel("Почта").fill(ANNA.email);
   await page.getByLabel("Пароль", { exact: true }).fill(ANNA.password);

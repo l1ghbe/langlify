@@ -26,7 +26,7 @@ The MVP runs on a laptop, costs nothing and needs no external service.
 
 ### Not in the MVP
 
-Signing in with Google, AI features, voice recording, cloud deployment, payments, ads, native apps.
+AI features, voice recording, cloud deployment, payments, ads, native apps.
 Section 10 says how each of them can be added later.
 
 ## 2. What the user can do
@@ -846,7 +846,7 @@ The MVP is done when Ivan can:
 
 | Step | What it adds | Why the MVP does not block it |
 | --- | --- | --- |
-| Accounts | Sign-up, sign-in, profile, settings, sign-out: see "Accounts" below. Email and password are done, Google is next | Data already belongs to a user, and one function knows who it is |
+| Accounts | Sign-up, sign-in, profile, settings, sign-out: see "Accounts" below. Email and password and Google are done | Data already belongs to a user, and one function knows who it is |
 | AI | Free text feedback, open dialogue, retrieval, evals | Services call checking through one interface |
 | More levels | B2, C1, C2, and more parts of every topic | A level is a field of a part |
 | Placement test | Finds the level to start from | The roadmap already opens at a chosen level |
@@ -926,16 +926,22 @@ Two steps, each with its own pull requests:
      Requests that change something also check `Origin`.
    - Signing out deletes the refresh token on the server, not only the cookie.
    - Passwords are hashed with Argon2id. Sign-in attempts are limited.
-2. **OAuth 2.0: "Continue with Google"**, through OpenID Connect with PKCE. After it the app gives the
-   same two tokens. An account with the same email is joined only if Google has confirmed the email
-   and the user has entered the password once.
+2. **OAuth 2.0: "Continue with Google"**, through OpenID Connect with PKCE. Done. The button is shown
+   only where the keys are set. After it the app gives the same two tokens.
+   - `state`, `nonce` and the PKCE verifier wait in a signed cookie for 10 minutes and work once.
+   - The ID token is checked: signature, issuer, app, time, `nonce`. The person is known by `sub`, not
+     by the email, because an email can change.
+   - An account with the same email is joined only if Google has confirmed the email and the user has
+     entered the password once.
+   - An account without a password is deleted after typing its email.
+   - How it works and how to get the keys: [docs/google-sign-in.md](docs/google-sign-in.md).
 
 | Table | Key fields | Purpose |
 | --- | --- | --- |
 | `users` | + email (unique, kept in lower case), password_hash (empty for Google only), created_at | The account |
 | `refresh_tokens` | token_hash, session_id, user_id, expires_at, used_at | Open sessions. Tokens of one session share `session_id` |
 | `failed_sign_ins` | email, created_at | Five failures in 15 minutes stop attempts for that email |
-| `oauth_accounts` | provider, subject, user_id | Step 2 |
+| `oauth_accounts` | provider, subject, user_id, created_at | The Google account that opens this one |
 
 - `get_user` in `backend/app/api/deps.py` is the only code that has to learn who the user is.
 - Progress made before accounts belongs to the local user. The first account on that computer takes it.
@@ -959,7 +965,7 @@ Two steps, each with its own pull requests:
 9. Numbers and time: how many, what time, which one, dates and years. Every language gets this
    section, with its own traps: French counts 97 as 4 × 20 + 17. Done for Polish.
 10. Phone, desktop and motion polish, full run-through, fixes.
-11. Accounts with email and password. Done. Google comes later.
+11. Accounts with email and password. Done. Then Google. Done.
 12. B1 grammar beyond cases and verbs, in its own section "Sentences", and the first four B1 themes.
     Done. Then the other themes, one pull request for two or three of them.
 13. The missing A1, A2 and B1 topics. Done.

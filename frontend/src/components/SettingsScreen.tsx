@@ -112,10 +112,10 @@ function PasswordForm({ email }: { email: string }) {
   );
 }
 
-function DeleteForm({ onDeleted }: Pick<Props, "onDeleted">) {
+function DeleteForm({ me, onDeleted }: Pick<Props, "me" | "onDeleted">) {
   const { t } = useI18n();
   const [isOpen, setIsOpen] = useState(false);
-  const [password, setPassword] = useState("");
+  const [proof, setProof] = useState("");
   const remove = useMutation({ mutationFn: api.deleteAccount, onSuccess: onDeleted });
   if (!isOpen)
     return (
@@ -125,22 +125,29 @@ function DeleteForm({ onDeleted }: Pick<Props, "onDeleted">) {
     );
   const submit = (event: FormEvent) => {
     event.preventDefault();
-    if (password && !remove.isPending) remove.mutate(password);
+    if (proof && !remove.isPending)
+      remove.mutate(me.has_password ? { password: proof } : { email: proof });
   };
   return (
     <form className="form" noValidate onSubmit={submit}>
       <p>{t("deleteAbout")}</p>
       <Field
-        label={t("password")}
-        name="password"
-        type="password"
-        autoComplete="current-password"
+        label={t(me.has_password ? "password" : "deleteEmail")}
+        name={me.has_password ? "password" : "email"}
+        type={me.has_password ? "password" : "email"}
+        autoComplete={me.has_password ? "current-password" : "off"}
         autoFocus
-        maxLength={128}
-        value={password}
-        error={remove.isError ? explain(remove.error, t) : null}
+        maxLength={me.has_password ? 128 : 254}
+        value={proof}
+        error={
+          remove.isError
+            ? me.has_password
+              ? explain(remove.error, t)
+              : t("deleteEmailWrong")
+            : null
+        }
         onChange={(value) => {
-          setPassword(value);
+          setProof(value);
           remove.reset();
         }}
       />
@@ -148,7 +155,7 @@ function DeleteForm({ onDeleted }: Pick<Props, "onDeleted">) {
         <button type="button" className="primary" onClick={() => setIsOpen(false)}>
           {t("keepAccount")}
         </button>
-        <button type="submit" className="secondary" disabled={!password}>
+        <button type="submit" className="secondary" disabled={!proof}>
           {t("deleteForever")}
         </button>
       </div>
@@ -263,13 +270,13 @@ export function SettingsScreen({ me, onChange, onDeleted }: Props) {
 
       <section aria-labelledby="settings-password">
         <h2 id="settings-password">{t("password")}</h2>
-        <p>{t("passwordAbout")}</p>
-        <PasswordForm email={me.email ?? ""} />
+        <p>{t(me.has_password ? "passwordAbout" : "googleOnly")}</p>
+        {me.has_password && <PasswordForm email={me.email ?? ""} />}
       </section>
 
       <section aria-labelledby="settings-delete">
         <h2 id="settings-delete">{t("deleteTitle")}</h2>
-        <DeleteForm onDeleted={onDeleted} />
+        <DeleteForm me={me} onDeleted={onDeleted} />
       </section>
     </div>
   );

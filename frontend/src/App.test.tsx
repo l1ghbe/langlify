@@ -84,6 +84,7 @@ const me = {
   exam_date: null as string | null,
   name: "Аня",
   email: "anna@example.com",
+  has_password: true,
   created_at: "2026-12-22T10:00:00Z",
 };
 

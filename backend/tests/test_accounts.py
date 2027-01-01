@@ -34,7 +34,7 @@ def sign_in(client: TestClient, password: str = ANNA["password"]) -> int:
 
 
 def test_nothing_works_before_signing_in(visitor: TestClient) -> None:
-    assert visitor.get("/api/app").json() == {"product_name": "Langlify"}
+    assert visitor.get("/api/app").json()["product_name"] == "Langlify"
     for url in (
         "me",
         "home",

@@ -8,6 +8,9 @@ services:
       DATABASE_URL: postgresql+psycopg://app:${DB_PASSWORD:-app}@db:5432/app
       DEV_CLOCK_OFFSET_DAYS: ${DEV_CLOCK_OFFSET_DAYS:-0}
       JWT_SECRET: ${JWT_SECRET:-}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+      PUBLIC_URL: ${PUBLIC_URL:-http://localhost:${APP_PORT:-8000}}
       SECURE_COOKIES: ${SECURE_COOKIES:-false}
     depends_on:
       db:

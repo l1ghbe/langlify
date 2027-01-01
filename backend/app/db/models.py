@@ -71,6 +71,21 @@ class LearnedLanguage(Base):
     page: Mapped[dict[str, Any]]
 
 
+class OAuthAccount(Base):
+    """An account of another service, for now Google, that opens an account here."""
+
+    __tablename__ = "oauth_accounts"
+    __table_args__ = (
+        UniqueConstraint("user_id", "provider", name="uq_oauth_accounts_user_provider"),
+    )
+
+    provider: Mapped[str] = mapped_column(primary_key=True)
+    # The id of the person there. Not the email: that can change.
+    subject: Mapped[str] = mapped_column(primary_key=True)
+    user_id: Mapped[UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
+    created_at: Mapped[datetime]
+
+
 class RefreshToken(Base):
     """Keeps a session open. Every use replaces it with a new one of the same session."""
 

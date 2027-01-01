@@ -128,7 +128,7 @@ tests.
 
 ## What is next
 
-- Next: native speakers read the texts, more practice in every topic, and signing in with Google.
+- Next: native speakers read the texts, more practice in every topic, and a public version in the cloud.
 - No new language starts until one is complete.
 
 The full plan is in [SPEC.md](SPEC.md).
