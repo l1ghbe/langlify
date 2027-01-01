@@ -1,6 +1,7 @@
 import { useMutation } from "@tanstack/react-query";
 import { type CSSProperties, type FormEvent, useLayoutEffect, useRef, useState } from "react";
 import { api, type Exercise } from "../api/client";
+import { useMeasured, widthOf } from "../fit";
 import { useI18n } from "../i18n";
 import { useOptionKeys } from "../optionKeys";
 import { useTargetLanguage } from "../targetLanguage";
@@ -10,6 +11,11 @@ import { ListenButton } from "./ListenButton";
 import { Translation } from "./Translation";
 import { TypedInput } from "./TypedInput";
 import { WordTip } from "./WordTip";
+
+/** An average letter of the phrase, in font sizes. */
+const LETTER = 0.46;
+/** The space around the letters on the block, and the narrowest block: .slot in styles.css. */
+const slotWidth = (letters: number) => 0.04 + Math.max(0.52, letters + 0.1);
 
 interface Props {
   exercise: Exercise;
@@ -62,23 +68,30 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
 
   // The word that changes gets its own line; the rest of the phrase stays above it.
   const split = exercise.before.lastIndexOf(" ") + 1;
-  // The longest line that cannot be broken decides how large the letters may be.
-  const ending = Math.max(...exercise.options.map((option) => option.length));
+  const longest = Math.max(...exercise.options.map((option) => option.length));
   // Letters stand in a row, whole words one under another.
-  const isStacked = isWord || (isSound && ending > 3);
+  const isStacked = isWord || (isSound && longest > 3);
   // A long start takes two lines, and whole words as answers take three. The letters are smaller
   // then, and everything stays on the screen.
   const startLetters = isStacked ? (split > 14 ? 12 : 10) : split > 9 ? 10 : 0;
-  const words = exercise.before.slice(0, split).split(" ").map((word) => word.length);
-  // A full stop is not shown, but the rest of a word is.
-  const lastLine = exercise.before.length - split + ending + exercise.after.length - (isSound ? -1 : 1);
-  const letters = Math.max(lastLine, startLetters, ...words);
+  // A question or a call looks like one. A full stop would only take space.
+  const after = exercise.after === "." ? "" : exercise.after;
+  // The longest line that cannot be broken decides how large the letters may be. Every option is
+  // measured, so the size is the same before and after the answer.
+  const option = useMeasured(() => Math.max(...exercise.options.map(widthOf)));
+  const width = useMeasured(() =>
+    Math.max(
+      widthOf(exercise.before.slice(split)) + slotWidth(option) + widthOf(after),
+      startLetters * LETTER,
+      ...exercise.before.slice(0, split).split(" ").map(widthOf),
+    ),
+  );
 
   return (
     <section className="exercise">
       <div className="phrase-side">
         <Translation exercise={exercise} isAnswered={Boolean(result)} />
-        <h1 {...help} className="phrase" lang={language} style={{ "--letters": letters } as CSSProperties}>
+        <h1 {...help} className="phrase" lang={language} style={{ "--width": width } as CSSProperties}>
           <span className="line line-start">{exercise.before.slice(0, split)}</span>
           <span className="line">
             {exercise.before.slice(split)}
@@ -88,8 +101,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
             >
               {shown ?? <span aria-label={t(isWord ? "emptyWord" : "emptyEnding")}>?</span>}
             </span>
-            {/* A question or a call looks like one. A full stop would only take space. */}
-            {exercise.after !== "." && exercise.after}
+            {after}
           </span>
         </h1>
         <WordTip />
@@ -132,7 +144,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
           </form>
         )}
 
-        {isChoosing && <div className={isStacked ? "endings endings-words" : "endings"} ref={endings} style={{ "--letters": ending } as CSSProperties}>
+        {isChoosing && <div className={isStacked ? "endings endings-words" : "endings"} ref={endings} style={{ "--width": option } as CSSProperties}>
           {exercise.options.map((ending, index) => (
             <button
               key={ending}

@@ -1,0 +1,497 @@
+{
+  "skill": "pl.sentence.when",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Zdanie_podrz%C4%99dnie_z%C5%82o%C5%BCone",
+    "https://en.wiktionary.org/wiki/zanim",
+    "https://en.wiktionary.org/wiki/dopóki",
+    "https://en.wiktionary.org/wiki/odkąd",
+    "https://en.wiktionary.org/wiki/aż"
+  ],
+  "exercises": [
+    {
+      "id": "pl-tmc-001",
+      "kind": "word",
+      "before": "",
+      "after": " kupisz mieszkanie, sprawdź dokumenty.",
+      "options": [
+        "Odkąd",
+        "Dopóki",
+        "Zanim"
+      ],
+      "accepted": [
+        "Zanim"
+      ],
+      "translation": {
+        "ru": "Прежде чем купить квартиру, проверь документы.",
+        "en": "Before you buy a flat, check the documents."
+      },
+      "reason": {
+        "ru": "Сначала документы, потом покупка: zanim.",
+        "en": "First the documents, then the purchase: zanim."
+      },
+      "mistakes": {
+        "Odkąd": {
+          "ru": "Odkąd это «с тех пор как». Проверяют раньше покупки: zanim.",
+          "en": "Odkąd is “since”. You check before you buy: zanim."
+        },
+        "Dopóki": {
+          "ru": "Dopóki это «всё время, пока». Проверяют раньше покупки: zanim.",
+          "en": "Dopóki is “as long as”. You check before you buy: zanim."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-002",
+      "kind": "word",
+      "before": "",
+      "after": " zmieniłam pracę, lepiej śpię.",
+      "options": [
+        "Zanim",
+        "Odkąd",
+        "Aż"
+      ],
+      "accepted": [
+        "Odkąd"
+      ],
+      "translation": {
+        "ru": "С тех пор как я сменила работу, я лучше сплю. (Говорит женщина.)",
+        "en": "Since I changed my job, I have been sleeping better. (A woman says this.)"
+      },
+      "reason": {
+        "ru": "Началось тогда и длится сейчас: odkąd.",
+        "en": "It started then and goes on now: odkąd."
+      },
+      "mistakes": {
+        "Zanim": {
+          "ru": "Zanim это «прежде чем». А спит она лучше после: odkąd.",
+          "en": "Zanim is “before”. She sleeps better after it: odkąd."
+        },
+        "Aż": {
+          "ru": "Aż это «пока не». Здесь «с тех пор как»: odkąd.",
+          "en": "Aż is “until”. Here it is “since”: odkąd."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-003",
+      "kind": "word",
+      "before": "Zadzwonię do ciebie, ",
+      "after": " wyląduję.",
+      "options": [
+        "jak tylko",
+        "dopóki",
+        "odkąd"
+      ],
+      "accepted": [
+        "jak tylko"
+      ],
+      "translation": {
+        "ru": "Я позвоню тебе, как только приземлюсь.",
+        "en": "I will call you as soon as I land."
+      },
+      "reason": {
+        "ru": "Сразу после: jak tylko, почти «как только».",
+        "en": "Right after: jak tylko."
+      },
+      "mistakes": {
+        "dopóki": {
+          "ru": "Dopóki это «всё время, пока». Звонок сразу после посадки: jak tylko.",
+          "en": "Dopóki is “as long as”. The call comes right after landing: jak tylko."
+        },
+        "odkąd": {
+          "ru": "Odkąd это «с тех пор как». Звонок сразу после посадки: jak tylko.",
+          "en": "Odkąd is “since”. The call comes right after landing: jak tylko."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-004",
+      "kind": "word",
+      "before": "Siedzieliśmy w kawiarni, ",
+      "after": " przestało padać.",
+      "options": [
+        "zanim",
+        "odkąd",
+        "aż"
+      ],
+      "accepted": [
+        "aż"
+      ],
+      "translation": {
+        "ru": "Мы сидели в кафе, пока не перестал дождь.",
+        "en": "We sat in the café until it stopped raining."
+      },
+      "reason": {
+        "ru": "До нужного момента и без nie: aż.",
+        "en": "Up to a moment, and without nie: aż."
+      },
+      "mistakes": {
+        "zanim": {
+          "ru": "Zanim это «прежде чем». Сидели до самого конца дождя: aż.",
+          "en": "Zanim is “before”. They stayed right up to the end of the rain: aż."
+        },
+        "odkąd": {
+          "ru": "Odkąd это «с тех пор как». Сидели до конца дождя: aż.",
+          "en": "Odkąd is “since”. They stayed up to the end of the rain: aż."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-005",
+      "kind": "word",
+      "before": "Nie wychodź z domu, dopóki ",
+      "after": " zadzwonię.",
+      "options": [
+        "już",
+        "nie",
+        "tylko"
+      ],
+      "accepted": [
+        "nie"
+      ],
+      "translation": {
+        "ru": "Не выходи из дома, пока я не позвоню.",
+        "en": "Do not leave the house until I call."
+      },
+      "reason": {
+        "ru": "Как в русском «пока не»: dopóki nie.",
+        "en": "Polish adds a nie here: dopóki nie."
+      },
+      "mistakes": {
+        "już": {
+          "ru": "Już это «уже». «Пока не позвоню» это dopóki nie.",
+          "en": "Już is “already”. “Until I call” is dopóki nie."
+        },
+        "tylko": {
+          "ru": "Tylko это «только». «Пока не позвоню» это dopóki nie.",
+          "en": "Tylko is “only”. “Until I call” is dopóki nie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-006",
+      "kind": "word",
+      "before": "",
+      "after": " byłem studentem, mieszkałem w akademiku.",
+      "options": [
+        "Dopóki",
+        "Zanim",
+        "Aż"
+      ],
+      "accepted": [
+        "Dopóki"
+      ],
+      "translation": {
+        "ru": "Пока я был студентом, я жил в общежитии. (Говорит мужчина.)",
+        "en": "As long as I was a student, I lived in a dormitory. (A man says this.)"
+      },
+      "reason": {
+        "ru": "Два долгих дела одновременно: dopóki.",
+        "en": "Two long things at the same time: dopóki."
+      },
+      "mistakes": {
+        "Zanim": {
+          "ru": "Zanim это «прежде чем». Жил всё это время: dopóki.",
+          "en": "Zanim is “before”. He lived there all that time: dopóki."
+        },
+        "Aż": {
+          "ru": "Aż это «пока не». Жил всё это время: dopóki.",
+          "en": "Aż is “until”. He lived there all that time: dopóki."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-007",
+      "kind": "word",
+      "before": "On kocha góry, ",
+      "after": " ona woli morze.",
+      "options": [
+        "zanim",
+        "jak tylko",
+        "podczas gdy"
+      ],
+      "accepted": [
+        "podczas gdy"
+      ],
+      "translation": {
+        "ru": "Он обожает горы, в то время как она предпочитает море.",
+        "en": "He loves the mountains, whereas she prefers the sea."
+      },
+      "reason": {
+        "ru": "Противопоставить двоих: podczas gdy, «в то время как».",
+        "en": "To set two people against each other: podczas gdy."
+      },
+      "mistakes": {
+        "zanim": {
+          "ru": "Zanim это «прежде чем». Здесь двух людей сравнивают: podczas gdy.",
+          "en": "Zanim is “before”. Here two people are compared: podczas gdy."
+        },
+        "jak tylko": {
+          "ru": "Jak tylko это «как только». Здесь двух людей сравнивают: podczas gdy.",
+          "en": "Jak tylko is “as soon as”. Here two people are compared: podczas gdy."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-008",
+      "kind": "word",
+      "before": "Umyj ręce, zanim ",
+      "after": " do stołu.",
+      "options": [
+        "usiąść",
+        "usiądziesz",
+        "usiadłeś"
+      ],
+      "accepted": [
+        "usiądziesz"
+      ],
+      "translation": {
+        "ru": "Помой руки, прежде чем сесть за стол.",
+        "en": "Wash your hands before you sit down at the table."
+      },
+      "reason": {
+        "ru": "После zanim будущее время с лицом: usiądziesz.",
+        "en": "After zanim, the future with a person: usiądziesz."
+      },
+      "mistakes": {
+        "usiąść": {
+          "ru": "По-русски «прежде чем сесть», а в польском после zanim нужно лицо: usiądziesz.",
+          "en": "Zanim needs a person, not the “to do” form: usiądziesz."
+        },
+        "usiadłeś": {
+          "ru": "Usiadłeś это прошлое. Совет о будущем: usiądziesz.",
+          "en": "Usiadłeś is the past. The advice is about the future: usiądziesz."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-009",
+      "kind": "word",
+      "before": "Jak tylko ",
+      "after": " pensję, oddam ci dług.",
+      "options": [
+        "dostanę",
+        "dostałam",
+        "dostaję"
+      ],
+      "accepted": [
+        "dostanę"
+      ],
+      "translation": {
+        "ru": "Как только получу зарплату, верну тебе долг.",
+        "en": "As soon as I get my salary, I will pay you back."
+      },
+      "reason": {
+        "ru": "Обе части о будущем: dostanę, oddam.",
+        "en": "Both parts are in the future: dostanę, oddam."
+      },
+      "mistakes": {
+        "dostałam": {
+          "ru": "Dostałam это «я получила». А денег ещё нет: dostanę.",
+          "en": "Dostałam is “I got”. The money is not here yet: dostanę."
+        },
+        "dostaję": {
+          "ru": "Dostaję это «получаю», обычно. Один раз в будущем: dostanę.",
+          "en": "Dostaję is “I usually get”. Once in the future: dostanę."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-010",
+      "kind": "word",
+      "before": "Mieszkamy tu, odkąd ",
+      "after": " się nasza córka.",
+      "options": [
+        "urodzi",
+        "urodzić",
+        "urodziła"
+      ],
+      "accepted": [
+        "urodziła"
+      ],
+      "translation": {
+        "ru": "Мы живём здесь с тех пор, как родилась наша дочь.",
+        "en": "We have lived here since our daughter was born."
+      },
+      "reason": {
+        "ru": "Начало лежит в прошлом: odkąd się urodziła.",
+        "en": "The start is in the past: odkąd się urodziła."
+      },
+      "mistakes": {
+        "urodzi": {
+          "ru": "Urodzi się это «родится». Odkąd смотрит назад: urodziła się.",
+          "en": "Urodzi się is “will be born”. Odkąd looks back: urodziła się."
+        },
+        "urodzić": {
+          "ru": "Urodzić się это «родиться». Нужно «родилась»: urodziła się.",
+          "en": "Urodzić się is “to be born”. Here it is “was born”: urodziła się."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-011",
+      "kind": "order",
+      "accepted": [
+        "Poczekaj, aż woda się zagotuje.",
+        "Poczekaj, aż zagotuje się woda.",
+        "Poczekaj, aż się woda zagotuje.",
+        "Poczekaj, aż się zagotuje woda."
+      ],
+      "extra": [
+        "odkąd"
+      ],
+      "translation": {
+        "ru": "Подожди, пока вода закипит.",
+        "en": "Wait until the water boils."
+      },
+      "reason": {
+        "ru": "До нужного момента: aż.",
+        "en": "Up to a moment: aż."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-012",
+      "kind": "order",
+      "accepted": [
+        "Zanim odpowiesz, dobrze się zastanów.",
+        "Dobrze się zastanów, zanim odpowiesz.",
+        "Zanim odpowiesz, zastanów się dobrze.",
+        "Zastanów się dobrze, zanim odpowiesz."
+      ],
+      "extra": [
+        "dopóki"
+      ],
+      "translation": {
+        "ru": "Прежде чем ответить, хорошо подумай.",
+        "en": "Think carefully before you answer."
+      },
+      "reason": {
+        "ru": "Сначала думают, потом отвечают: zanim.",
+        "en": "First think, then answer: zanim."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-013",
+      "kind": "correct",
+      "accepted": [
+        "Zostanę tu, aż wyzdrowiejesz."
+      ],
+      "wrong": "Zostanę tu, odkąd wyzdrowiejesz.",
+      "translation": {
+        "ru": "Я останусь здесь, пока ты не поправишься.",
+        "en": "I will stay here until you get well."
+      },
+      "reason": {
+        "ru": "«Пока не» это aż. Odkąd значит «с тех пор как».",
+        "en": "“Until” is aż. Odkąd means “since”."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-tmc-014",
+      "kind": "translate",
+      "accepted": [
+        "Jak tylko przyjadę, zadzwonię.",
+        "Gdy tylko przyjadę, zadzwonię.",
+        "Zadzwonię, jak tylko przyjadę.",
+        "Zadzwonię, gdy tylko przyjadę.",
+        "Kiedy tylko przyjadę, zadzwonię.",
+        "Zadzwonię, kiedy tylko przyjadę.",
+        "Jak tylko dojadę, zadzwonię.",
+        "Zadzwonię, jak tylko dojadę."
+      ],
+      "hint": "przyjechać, zadzwonić",
+      "translation": {
+        "ru": "Как только приеду, позвоню.",
+        "en": "As soon as I arrive, I will call."
+      },
+      "reason": {
+        "ru": "Как только: jak tylko, и в обеих частях будущее.",
+        "en": "As soon as: jak tylko, with the future in both parts."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

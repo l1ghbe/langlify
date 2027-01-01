@@ -160,6 +160,16 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted, onLea
           following={following(home, screen.part.code)}
         />
       );
+    case "more":
+      return (
+        <Practice
+          key={`${screen.part.code}-more`}
+          skillCode={screen.part.code}
+          isMore
+          back={{ href: partPath(screen.topic, screen.part), title: t("rule") }}
+          following={following(home, screen.part.code)}
+        />
+      );
     case "profile":
       return <ProfileScreen me={me} home={home} onStart={onStart} />;
     case "settings":

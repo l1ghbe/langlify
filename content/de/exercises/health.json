@@ -45,7 +45,7 @@
     {
       "id": "de-hea-002",
       "kind": "word",
-      "before": "Mein Zahn tut ",
+      "before": "Meine Füße tun heute ",
       "after": ".",
       "options": [
         "krank",
@@ -56,20 +56,20 @@
         "weh"
       ],
       "translation": {
-        "ru": "У меня болит зуб.",
-        "en": "My tooth hurts."
+        "ru": "У меня сегодня болят ноги.",
+        "en": "My feet hurt today."
       },
       "reason": {
-        "ru": "Wehtun: tut ... weh.",
-        "en": "Wehtun: tut ... weh."
+        "ru": "Wehtun: одна нога tut weh, две tun weh.",
+        "en": "Wehtun: one foot tut weh, two feet tun weh."
       },
       "mistakes": {
         "krank": {
-          "ru": "Krank бывает человек. Зуб «делает больно».",
-          "en": "A person is krank. A tooth “does pain”."
+          "ru": "Krank это «больной», о человеке.",
+          "en": "Krank is “ill”, about a person."
         },
         "Fieber": {
-          "ru": "Fieber это температура.",
+          "ru": "Fieber это «температура».",
           "en": "Fieber is a fever."
         }
       },
@@ -429,30 +429,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Seit gestern.",
-        "Um neun Uhr beim Arzt.",
-        "Nein, nur Husten."
+        "Ja, um elf Uhr.",
+        "Ja, seit gestern.",
+        "Ja, zwei Tabletten."
       ],
       "accepted": [
-        "Seit gestern."
+        "Ja, um elf Uhr."
       ],
-      "say": "Seit wann haben Sie Fieber?",
+      "say": "Haben Sie morgen einen Termin frei?",
       "translation": {
-        "ru": "С каких пор у вас температура?",
-        "en": "How long have you had a fever?"
+        "ru": "У вас есть завтра свободное время для приёма?",
+        "en": "Do you have a free appointment tomorrow?"
       },
       "reason": {
-        "ru": "«Со вчерашнего дня.» Seit wann это «с каких пор».",
-        "en": "“Since yesterday.” Seit wann means “since when”."
+        "ru": "«Да, в одиннадцать.» Der Termin это запись на приём.",
+        "en": "“Yes, at eleven.” Der Termin is an appointment."
       },
       "mistakes": {
-        "Um neun Uhr beim Arzt.": {
-          "ru": "Это «В девять у врача.» Seit wann это «с каких пор».",
-          "en": "This says “At nine at the doctor's.” Seit wann means “since when”."
+        "Ja, seit gestern.": {
+          "ru": "Это «Да, со вчерашнего дня». А спросили про завтра.",
+          "en": "This says “Yes, since yesterday”. The question is about tomorrow."
         },
-        "Nein, nur Husten.": {
-          "ru": "Это «Нет, только кашель.» Seit wann это «с каких пор».",
-          "en": "This says “No, only a cough.” Seit wann means “since when”."
+        "Ja, zwei Tabletten.": {
+          "ru": "Это «Да, две таблетки». А спросили, когда можно прийти.",
+          "en": "This says “Yes, two tablets”. The question is when you can come."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "de-hea-013",
       "kind": "listen",
       "accepted": [
-        "Der Zahn tut sehr weh."
+        "Mein Sohn hat Husten und Fieber."
       ],
       "extra": [
-        "gesund",
-        "rot"
+        "haben",
+        "Hunger"
       ],
       "translation": {
-        "ru": "Зуб очень болит.",
-        "en": "The tooth hurts a lot."
+        "ru": "У моего сына кашель и температура.",
+        "en": "My son has a cough and a fever."
       },
       "reason": {
-        "ru": "der Zahn: зуб.",
-        "en": "der Zahn: tooth."
+        "ru": "Der Husten это кашель, das Fieber температура.",
+        "en": "Der Husten is a cough, das Fieber is a fever."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "de-hea-014",
       "kind": "listen",
       "accepted": [
-        "Obst und Gemüse sind gesund."
+        "Der Arzt ist heute nicht da."
       ],
       "extra": [
-        "gehe",
-        "hat"
+        "Ärztin",
+        "das"
       ],
       "translation": {
-        "ru": "Фрукты и овощи полезны.",
-        "en": "Fruit and vegetables are healthy."
+        "ru": "Врача сегодня нет.",
+        "en": "The doctor is not in today."
       },
       "reason": {
-        "ru": "gesund: здоровый.",
-        "en": "gesund: healthy."
+        "ru": "Der Arzt врач, die Ärztin врач, если это женщина.",
+        "en": "Der Arzt is a man, die Ärztin is a woman."
       },
       "checks": [
         "dictionary",

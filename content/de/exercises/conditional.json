@@ -49,31 +49,31 @@
       "id": "de-cnd-002",
       "kind": "word",
       "before": "",
-      "after": " Sie mir bitte helfen?",
+      "after": " du mir bitte das Wasser geben?",
       "options": [
-        "Konnten",
-        "Könnten",
-        "Könnte"
-      ],
-      "accepted": [
+        "Konntest",
+        "Könntest",
         "Könnten"
       ],
+      "accepted": [
+        "Könntest"
+      ],
       "translation": {
-        "ru": "Не могли бы вы мне помочь?",
-        "en": "Could you help me, please?"
+        "ru": "Ты можешь передать мне воду, пожалуйста?",
+        "en": "Could you pass me the water, please?"
       },
       "reason": {
-        "ru": "Können, könnten: вежливая просьба.",
-        "en": "Können, könnten: a polite request."
+        "ru": "Du könntest: на «ты» и вежливо.",
+        "en": "Du könntest: friendly and polite."
       },
       "mistakes": {
-        "Konnten": {
-          "ru": "Без точек это прошлое: «могли».",
-          "en": "With no dots it is the past."
+        "Konntest": {
+          "ru": "Без точек это прошлое: «ты мог».",
+          "en": "Without the dots it is the past: “you were able to”."
         },
-        "Könnte": {
-          "ru": "С Sie нужно -n.",
-          "en": "With Sie you need -n."
+        "Könnten": {
+          "ru": "Könnten говорят на «вы»: könnten Sie.",
+          "en": "Könnten goes with the polite Sie."
         }
       },
       "checks": [
@@ -441,16 +441,16 @@
       "id": "de-cnd-013",
       "kind": "correct",
       "accepted": [
-        "Wenn ich Zeit hätte, würde ich kommen."
+        "Wenn das Wetter besser wäre, würden wir grillen."
       ],
-      "wrong": "Wenn ich Zeit hatte, würde ich kommen.",
+      "wrong": "Wenn das Wetter besser war, würden wir grillen.",
       "translation": {
-        "ru": "Если бы у меня было время, я бы пришёл.",
-        "en": "If I had time, I would come."
+        "ru": "Если бы погода была лучше, мы бы устроили барбекю.",
+        "en": "If the weather were better, we would have a barbecue."
       },
       "reason": {
-        "ru": "Мечте нужны точки: hätte.",
-        "en": "A dream needs the dots: hätte."
+        "ru": "Погода сейчас плохая, это мечта: wäre. War это прошлое.",
+        "en": "The weather is bad, so this is a dream: wäre. War is the past."
       },
       "checks": [
         "dictionary",

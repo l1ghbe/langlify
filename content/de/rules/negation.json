@@ -70,6 +70,19 @@
           "en": "No, thank you."
         }
       }
+    },
+    {
+      "text": {
+        "ru": "Doch: «нет, наоборот!», когда в вопросе уже есть «не».",
+        "en": "Doch: a “yes” against a “not”. English has no such word."
+      },
+      "example": {
+        "text": "Hast du keine Zeit? – [Doch]!",
+        "translation": {
+          "ru": "У тебя нет времени? – Есть!",
+          "en": "Do you have no time? – Yes, I do!"
+        }
+      }
     }
   ],
   "tables": [
@@ -120,6 +133,54 @@
           "form": "Ich schlafe [nicht]."
         }
       ]
+    },
+    {
+      "title": {
+        "ru": "Ничего, никогда, ещё не",
+        "en": "Nothing, never, not yet"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "ничего",
+            "en": "nothing"
+          },
+          "base": "nichts",
+          "form": "Ich sehe [nichts]."
+        },
+        {
+          "who": {
+            "ru": "никогда",
+            "en": "never"
+          },
+          "base": "nie",
+          "form": "Er kommt [nie]."
+        },
+        {
+          "who": {
+            "ru": "никто",
+            "en": "nobody"
+          },
+          "base": "niemand",
+          "form": "[Niemand] weiß das."
+        },
+        {
+          "who": {
+            "ru": "ещё не",
+            "en": "not yet"
+          },
+          "base": "noch nicht",
+          "form": "Ich bin [noch nicht] fertig."
+        },
+        {
+          "who": {
+            "ru": "больше не",
+            "en": "not any more"
+          },
+          "base": "nicht mehr",
+          "form": "Er raucht [nicht mehr]."
+        }
+      ]
     }
   ],
   "traps": [
@@ -146,6 +207,19 @@
         "translation": {
           "ru": "У меня нет собаки.",
           "en": "I do not have a dog."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Отрицание в немецком одно. «Никого нет» это Niemand ist hier, без nicht.",
+        "en": "One negative is enough, as in standard English."
+      },
+      "example": {
+        "text": "[Niemand] ist hier.",
+        "translation": {
+          "ru": "Здесь никого нет.",
+          "en": "Nobody is here."
         }
       }
     }

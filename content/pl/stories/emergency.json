@@ -1,0 +1,236 @@
+{
+  "story": "pl.story.emergency",
+  "level": "A2",
+  "position": 11,
+  "title": {
+    "ru": "112",
+    "en": "112"
+  },
+  "about": {
+    "ru": "Сосед упал с лестницы. Звонишь на номер экстренной помощи.",
+    "en": "Your neighbour has fallen down the stairs. You call the emergency number."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Słyszysz hałas na schodach. Sąsiad leży na podłodze.",
+      "translation": {
+        "ru": "Ты слышишь шум на лестнице. Сосед лежит на полу.",
+        "en": "You hear a noise on the stairs. Your neighbour is lying on the floor."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dyspozytorka",
+      "text": "Numer alarmowy, słucham.",
+      "translation": {
+        "ru": "Служба экстренной помощи, слушаю.",
+        "en": "Emergency services, go ahead."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что нужна помощь",
+        "en": "Say that you need help"
+      },
+      "before": "Proszę o ",
+      "after": "! Mój sąsiad spadł ze schodów.",
+      "options": [
+        "pomoc",
+        "pomocy",
+        "pomocą"
+      ],
+      "accepted": [
+        "pomoc"
+      ],
+      "translation": {
+        "ru": "Прошу о помощи! Мой сосед упал с лестницы.",
+        "en": "I need help! My neighbour has fallen down the stairs."
+      },
+      "why": {
+        "ru": "Proszę o что: pomoc. А крикнуть можно Pomocy!",
+        "en": "Proszę o: pomoc. To shout it, say Pomocy!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dyspozytorka",
+      "text": "Jaki jest adres?",
+      "translation": {
+        "ru": "Какой адрес?",
+        "en": "What is the address?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Назови улицу. Слово: ulica",
+        "en": "Give the street. Word: ulica"
+      },
+      "before": "Jesteśmy przy ",
+      "after": " Lipowej pięć.",
+      "options": [],
+      "accepted": [
+        "ulicy"
+      ],
+      "translation": {
+        "ru": "Мы на улице Липовой, пять.",
+        "en": "We are at 5 Lipowa Street."
+      },
+      "why": {
+        "ru": "Przy чём? Ulicy.",
+        "en": "After przy: ulicy."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dyspozytorka",
+      "text": "Czy sąsiad jest przytomny?",
+      "translation": {
+        "ru": "Сосед в сознании?",
+        "en": "Is your neighbour conscious?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Да, но у него болит нога. Слово: noga",
+        "en": "Yes, but his leg hurts. Word: noga"
+      },
+      "before": "Tak, ale bardzo boli go ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "noga"
+      ],
+      "translation": {
+        "ru": "Да, но у него сильно болит нога.",
+        "en": "Yes, but his leg hurts a lot."
+      },
+      "why": {
+        "ru": "Болит «кто»: noga, как в словаре.",
+        "en": "The leg is what hurts: noga, the basic form."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dyspozytorka",
+      "text": "Czy widać krew?",
+      "translation": {
+        "ru": "Видна кровь?",
+        "en": "Can you see any blood?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь, что крови нет",
+        "en": "Answer that there is none"
+      },
+      "before": "Nie, nie widzę ",
+      "after": ".",
+      "options": [
+        "krew",
+        "krwi",
+        "krwią"
+      ],
+      "accepted": [
+        "krwi"
+      ],
+      "translation": {
+        "ru": "Нет, крови я не вижу.",
+        "en": "No, I do not see any blood."
+      },
+      "why": {
+        "ru": "После «не вижу»: krwi.",
+        "en": "After “I do not see”: krwi."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dyspozytorka",
+      "text": "Karetka już jedzie. Proszę go nie ruszać.",
+      "translation": {
+        "ru": "Скорая уже едет. Не двигайте его.",
+        "en": "An ambulance is on its way. Please do not move him."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, через сколько минут она приедет",
+        "en": "Ask how many minutes it will take"
+      },
+      "before": "Za ile minut ",
+      "after": "?",
+      "options": [
+        "przyjedzie",
+        "przyjechała",
+        "jeździ"
+      ],
+      "accepted": [
+        "przyjedzie"
+      ],
+      "translation": {
+        "ru": "Через сколько минут она приедет?",
+        "en": "How many minutes will it take?"
+      },
+      "why": {
+        "ru": "Будущее, один раз: przyjedzie.",
+        "en": "The future, once: przyjedzie."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Dyspozytorka",
+      "text": "Za około dziesięć. Proszę zostać z sąsiadem.",
+      "translation": {
+        "ru": "Примерно через десять. Оставайтесь с соседом.",
+        "en": "About ten. Please stay with your neighbour."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Пообещай остаться",
+        "en": "Promise to stay"
+      },
+      "before": "Dobrze, ",
+      "after": " z nim.",
+      "options": [
+        "zostanę",
+        "zostałem",
+        "zostaję się"
+      ],
+      "accepted": [
+        "zostanę"
+      ],
+      "translation": {
+        "ru": "Хорошо, я останусь с ним.",
+        "en": "All right, I will stay with him."
+      },
+      "why": {
+        "ru": "Обещание о будущем: zostanę.",
+        "en": "A promise: zostanę."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Karetka przyjeżdża po ośmiu minutach. Lekarz mówi, że wszystko będzie dobrze.",
+      "translation": {
+        "ru": "Скорая приезжает через восемь минут. Врач говорит, что всё будет хорошо.",
+        "en": "The ambulance arrives eight minutes later. The doctor says that everything will be fine."
+      }
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

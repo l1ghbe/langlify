@@ -1,0 +1,351 @@
+{
+  "skill": "es.sentence.object",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/pronouns/direct-object",
+    "https://elon.io/grammar/spanish-spain/pronouns/direct-object-placement",
+    "https://elon.io/grammar/spanish-spain/pronouns/indirect-object",
+    "https://elon.io/grammar/spanish-spain/pronouns/indirect-object-placement",
+    "https://elon.io/grammar/spanish-spain/pronouns/combined-order"
+  ],
+  "exercises": [
+    {
+      "id": "es-mobj-001",
+      "kind": "word",
+      "before": "¿Conoces a mis hermanas? – No, no ",
+      "after": " conozco.",
+      "options": [
+        "les",
+        "las",
+        "la"
+      ],
+      "accepted": [
+        "las"
+      ],
+      "translation": {
+        "ru": "Ты знаком с моими сёстрами? – Нет, я их не знаю.",
+        "en": "Do you know my sisters? – No, I do not know them."
+      },
+      "reason": {
+        "ru": "Их, сестёр: las.",
+        "en": "Them, the sisters: las."
+      },
+      "mistakes": {
+        "les": {
+          "ru": "Les это «им», а ты знаешь «их».",
+          "en": "Les is “to them”."
+        },
+        "la": {
+          "ru": "Сестёр несколько.",
+          "en": "There are several sisters."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mobj-002",
+      "kind": "word",
+      "before": "A los niños ",
+      "after": " leo un cuento cada noche.",
+      "options": [
+        "los",
+        "le",
+        "les"
+      ],
+      "accepted": [
+        "les"
+      ],
+      "translation": {
+        "ru": "Я каждый вечер читаю детям сказку.",
+        "en": "I read the children a story every night."
+      },
+      "reason": {
+        "ru": "Читаю им: les.",
+        "en": "I read to them: les."
+      },
+      "mistakes": {
+        "los": {
+          "ru": "«Им», а не «их»: les.",
+          "en": "“To them”: les."
+        },
+        "le": {
+          "ru": "Детей несколько.",
+          "en": "There are several children."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mobj-003",
+      "kind": "word",
+      "before": "¿Vas a comprar la moto? – Sí, voy a ",
+      "after": ".",
+      "options": [
+        "comprarla",
+        "la comprar",
+        "comprarle"
+      ],
+      "accepted": [
+        "comprarla"
+      ],
+      "translation": {
+        "ru": "Ты купишь мотоцикл? – Да, куплю.",
+        "en": "Are you going to buy the motorbike? – Yes, I am."
+      },
+      "reason": {
+        "ru": "La приклеивается к глаголу из словаря: comprarla.",
+        "en": "La sticks to the dictionary form: comprarla."
+      },
+      "mistakes": {
+        "la comprar": {
+          "ru": "Впереди la стоит перед voy: la voy a comprar.",
+          "en": "In front it goes before voy: la voy a comprar."
+        },
+        "comprarle": {
+          "ru": "La moto это «что», поэтому la.",
+          "en": "La moto is the thing you buy, so la."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mobj-004",
+      "kind": "word",
+      "before": "El jefe ",
+      "after": " ha llamado esta mañana, chicos. (a vosotros)",
+      "options": [
+        "vosotros",
+        "os",
+        "les"
+      ],
+      "accepted": [
+        "os"
+      ],
+      "translation": {
+        "ru": "Начальник звонил вам сегодня утром, ребята.",
+        "en": "The boss called you this morning, guys."
+      },
+      "reason": {
+        "ru": "Вас, друзей: os.",
+        "en": "You, friends: os."
+      },
+      "mistakes": {
+        "vosotros": {
+          "ru": "Vosotros это «вы», а здесь «вас».",
+          "en": "Vosotros is the “you” who acts."
+        },
+        "les": {
+          "ru": "Les говорят вежливо или о «них».",
+          "en": "Les is for “them” or the polite “you”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mobj-005",
+      "kind": "word",
+      "before": "¿La tele? Estoy ",
+      "after": ".",
+      "options": [
+        "arreglándola",
+        "la arreglando",
+        "arreglándolo"
+      ],
+      "accepted": [
+        "arreglándola"
+      ],
+      "translation": {
+        "ru": "Телевизор? Я его чиню.",
+        "en": "The TV? I am fixing it."
+      },
+      "reason": {
+        "ru": "После -ndo la пишут слитно, и появляется знак.",
+        "en": "After -ndo you add la, and an accent appears."
+      },
+      "mistakes": {
+        "la arreglando": {
+          "ru": "Впереди la стоит перед estoy: la estoy arreglando.",
+          "en": "In front it goes before estoy: la estoy arreglando."
+        },
+        "arreglándolo": {
+          "ru": "La tele женского рода.",
+          "en": "La tele is feminine."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mobj-006",
+      "kind": "word",
+      "before": "¿Y las gafas? No ",
+      "after": " encuentro.",
+      "options": [
+        "los",
+        "la",
+        "las"
+      ],
+      "accepted": [
+        "las"
+      ],
+      "translation": {
+        "ru": "А где очки? Я их не нахожу.",
+        "en": "Where are the glasses? I cannot find them."
+      },
+      "reason": {
+        "ru": "Las gafas: las.",
+        "en": "Las gafas: las."
+      },
+      "mistakes": {
+        "los": {
+          "ru": "Gafas женского рода.",
+          "en": "Gafas is feminine."
+        },
+        "la": {
+          "ru": "Gafas всегда во множественном числе.",
+          "en": "Gafas is always plural."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mobj-007",
+      "kind": "word",
+      "before": "A Eva ",
+      "after": " duele la rodilla.",
+      "options": [
+        "le",
+        "la",
+        "se"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "translation": {
+        "ru": "У Эвы болит колено.",
+        "en": "Eva's knee hurts."
+      },
+      "reason": {
+        "ru": "Кому больно: le.",
+        "en": "To whom it hurts: le."
+      },
+      "mistakes": {
+        "la": {
+          "ru": "Больно «ей»: le.",
+          "en": "It hurts “to her”: le."
+        },
+        "se": {
+          "ru": "С doler нужно le.",
+          "en": "Doler goes with le."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mobj-008",
+      "kind": "order",
+      "accepted": [
+        "¿Me traes un vaso de agua, por favor?",
+        "Por favor, ¿me traes un vaso de agua?"
+      ],
+      "extra": [
+        "yo"
+      ],
+      "translation": {
+        "ru": "Принесёшь мне стакан воды, пожалуйста?",
+        "en": "Can you bring me a glass of water, please?"
+      },
+      "reason": {
+        "ru": "Me стоит перед глаголом с лицом.",
+        "en": "Me goes before a verb with a person."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mobj-009",
+      "kind": "correct",
+      "accepted": [
+        "A mis primos lo veo en Navidad."
+      ],
+      "wrong": "A mis primos los veo en Navidad.",
+      "translation": {
+        "ru": "Двоюродных братьев я вижу на Рождество.",
+        "en": "I see my cousins at Christmas."
+      },
+      "reason": {
+        "ru": "Братьев несколько: los.",
+        "en": "There are several cousins: los."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-mobj-010",
+      "kind": "translate",
+      "accepted": [
+        "Te llamo esta noche.",
+        "Esta noche te llamo.",
+        "Yo te llamo esta noche.",
+        "Te llamaré esta noche.",
+        "Esta noche te llamaré."
+      ],
+      "hint": "llamar, tú, esta noche (yo)",
+      "translation": {
+        "ru": "Позвоню тебе сегодня вечером.",
+        "en": "I will call you tonight."
+      },
+      "reason": {
+        "ru": "Тебе: te, перед глаголом.",
+        "en": "You: te, before the verb."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

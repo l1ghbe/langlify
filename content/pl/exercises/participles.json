@@ -1,0 +1,492 @@
+{
+  "skill": "pl.verb.participles",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Imies%C5%82%C3%B3w",
+    "https://pl.wikipedia.org/wiki/Rzeczownik_odczasownikowy",
+    "https://en.wikipedia.org/wiki/Polish_verbs",
+    "https://en.wiktionary.org/wiki/czytanie"
+  ],
+  "exercises": [
+    {
+      "id": "pl-ptc-001",
+      "kind": "ending",
+      "before": "Wracaj",
+      "after": " z pracy, spotkałam koleżankę.",
+      "options": [
+        "ący",
+        "ą",
+        "ąc"
+      ],
+      "accepted": [
+        "ąc"
+      ],
+      "translation": {
+        "ru": "Возвращаясь с работы, я встретила подругу.",
+        "en": "Coming back from work, I met a friend."
+      },
+      "reason": {
+        "ru": "Одна женщина, два дела: wracając.",
+        "en": "One woman, two things at once: wracając."
+      },
+      "mistakes": {
+        "ący": {
+          "ru": "Wracający это «возвращающийся», о ком-то. Два дела сразу: wracając.",
+          "en": "Wracający describes somebody. Two things at once: wracając."
+        },
+        "ą": {
+          "ru": "Wracają это «они возвращаются». Два дела сразу: wracając.",
+          "en": "Wracają is “they are coming back”. Two things at once: wracając."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-002",
+      "kind": "ending",
+      "before": "Zatrudnimy kelnerkę mówi",
+      "after": " po włosku.",
+      "options": [
+        "ąc",
+        "ącą",
+        "ąca"
+      ],
+      "accepted": [
+        "ącą"
+      ],
+      "translation": {
+        "ru": "Возьмём на работу официантку, говорящую по-итальянски.",
+        "en": "We will hire a waitress who speaks Italian."
+      },
+      "reason": {
+        "ru": "Kelnerkę какую? Mówiącą, как nową.",
+        "en": "Which kelnerkę? Mówiącą, like nową."
+      },
+      "mistakes": {
+        "ąc": {
+          "ru": "Mówiąc это «говоря». Какую официантку: mówiącą.",
+          "en": "Mówiąc is “while speaking”. Which waitress: mówiącą."
+        },
+        "ąca": {
+          "ru": "Mówiąca это «кто». Ищут «кого»: mówiącą.",
+          "en": "Mówiąca answers “who”. They are looking for “whom”: mówiącą."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-003",
+      "kind": "ending",
+      "before": "Biega",
+      "after": " rano daje mi energię.",
+      "options": [
+        "nie",
+        "ć",
+        "jąc"
+      ],
+      "accepted": [
+        "nie"
+      ],
+      "translation": {
+        "ru": "Бег по утрам даёт мне энергию.",
+        "en": "Running in the morning gives me energy."
+      },
+      "reason": {
+        "ru": "Дело как предмет: bieganie.",
+        "en": "The activity as a thing: bieganie."
+      },
+      "mistakes": {
+        "ć": {
+          "ru": "Biegać это «бегать». Что даёт энергию? Дело: bieganie.",
+          "en": "Biegać is “to run”. What gives energy? The activity: bieganie."
+        },
+        "jąc": {
+          "ru": "Biegając это «бегая». Что даёт энергию? Дело: bieganie.",
+          "en": "Biegając is “while running”. What gives energy? The activity: bieganie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-004",
+      "kind": "ending",
+      "before": "Nie wiedz",
+      "after": ", co powiedzieć, milczałem.",
+      "options": [
+        "ą",
+        "ieć",
+        "ąc"
+      ],
+      "accepted": [
+        "ąc"
+      ],
+      "translation": {
+        "ru": "Не зная, что сказать, я молчал. (Говорит мужчина.)",
+        "en": "Not knowing what to say, I kept silent. (A man says this.)"
+      },
+      "reason": {
+        "ru": "От «они»: wiedzą, wiedząc.",
+        "en": "From “they”: wiedzą, wiedząc."
+      },
+      "mistakes": {
+        "ą": {
+          "ru": "Wiedzą это «они знают». «Не зная»: nie wiedząc.",
+          "en": "Wiedzą is “they know”. “Not knowing” is nie wiedząc."
+        },
+        "ieć": {
+          "ru": "Wiedzieć это «знать». «Не зная»: nie wiedząc.",
+          "en": "Wiedzieć is “to know”. “Not knowing” is nie wiedząc."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-005",
+      "kind": "word",
+      "before": "Proszę o ",
+      "after": " tego dokumentu.",
+      "options": [
+        "podpisać",
+        "podpisanie",
+        "podpisując"
+      ],
+      "accepted": [
+        "podpisanie"
+      ],
+      "translation": {
+        "ru": "Прошу подписать этот документ.",
+        "en": "Please sign this document."
+      },
+      "reason": {
+        "ru": "После предлога слово на -nie: o podpisanie.",
+        "en": "After a preposition, a word in -nie: o podpisanie."
+      },
+      "mistakes": {
+        "podpisać": {
+          "ru": "После предлога o глагол не ставят, нужно дело: podpisanie.",
+          "en": "A plain verb cannot follow o. Name the activity: podpisanie."
+        },
+        "podpisując": {
+          "ru": "Podpisując это «подписывая». После o нужно дело: podpisanie.",
+          "en": "Podpisując is “while signing”. After o name the activity: podpisanie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-006",
+      "kind": "ending",
+      "before": "Na schodach siedziało płacz",
+      "after": " dziecko.",
+      "options": [
+        "ące",
+        "ąc",
+        "ąca"
+      ],
+      "accepted": [
+        "ące"
+      ],
+      "translation": {
+        "ru": "На лестнице сидел плачущий ребёнок.",
+        "en": "A crying child was sitting on the stairs."
+      },
+      "reason": {
+        "ru": "Dziecko это «оно»: płaczące, как małe.",
+        "en": "Dziecko is an “it”: płaczące, like małe."
+      },
+      "mistakes": {
+        "ąc": {
+          "ru": "Płacząc это «плача», оно не описывает. Какое dziecko: płaczące.",
+          "en": "Płacząc is “while crying”. Which dziecko: płaczące."
+        },
+        "ąca": {
+          "ru": "Płacząca подходит к ta. Dziecko это «оно»: płaczące.",
+          "en": "Płacząca goes with ta. Dziecko is an “it”: płaczące."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-007",
+      "kind": "word",
+      "before": "Przed ",
+      "after": " umyj ręce.",
+      "options": [
+        "jeść",
+        "jedząc",
+        "jedzeniem"
+      ],
+      "accepted": [
+        "jedzeniem"
+      ],
+      "translation": {
+        "ru": "Перед едой помой руки.",
+        "en": "Wash your hands before eating."
+      },
+      "reason": {
+        "ru": "Jeść, jedzenie, и после przed окончание -em.",
+        "en": "Jeść gives jedzenie, and after przed it ends in -em."
+      },
+      "mistakes": {
+        "jeść": {
+          "ru": "После przed глагол не ставят: przed jedzeniem.",
+          "en": "A plain verb cannot follow przed: przed jedzeniem."
+        },
+        "jedząc": {
+          "ru": "Jedząc это «во время еды». А мыть надо раньше: przed jedzeniem.",
+          "en": "Jedząc is “while eating”. You wash them before: przed jedzeniem."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-008",
+      "kind": "ending",
+      "before": "Obok mnie siedzieli dwaj rozmawiaj",
+      "after": " studenci.",
+      "options": [
+        "ące",
+        "ący",
+        "ąc"
+      ],
+      "accepted": [
+        "ący"
+      ],
+      "translation": {
+        "ru": "Рядом со мной сидели два разговаривающих студента.",
+        "en": "Two students were sitting next to me, talking."
+      },
+      "reason": {
+        "ru": "Мужчины во множественном: rozmawiający.",
+        "en": "Several men: rozmawiający."
+      },
+      "mistakes": {
+        "ące": {
+          "ru": "Rozmawiające о женщинах и вещах. Студенты мужчины: rozmawiający.",
+          "en": "Rozmawiające is for women and things. The students are men: rozmawiający."
+        },
+        "ąc": {
+          "ru": "Rozmawiając это «разговаривая». Какие студенты: rozmawiający.",
+          "en": "Rozmawiając is “while talking”. Which students: rozmawiający."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-009",
+      "kind": "word",
+      "before": "",
+      "after": " dobrą mapę, nie zgubisz się.",
+      "options": [
+        "Mając",
+        "Mający",
+        "Mieć"
+      ],
+      "accepted": [
+        "Mając"
+      ],
+      "translation": {
+        "ru": "Имея хорошую карту, ты не заблудишься.",
+        "en": "With a good map you will not get lost."
+      },
+      "reason": {
+        "ru": "От «они»: mają, mając.",
+        "en": "From “they”: mają, mając."
+      },
+      "mistakes": {
+        "Mający": {
+          "ru": "Mający это «имеющий», о ком-то. «Имея»: mając.",
+          "en": "Mający describes somebody. “Having” is mając."
+        },
+        "Mieć": {
+          "ru": "Mieć это «иметь». «Имея»: mając.",
+          "en": "Mieć is “to have”. “Having” is mając."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-010",
+      "kind": "word",
+      "before": "Mam dziś dużo rzeczy do ",
+      "after": ".",
+      "options": [
+        "kupić",
+        "kupując",
+        "kupienia"
+      ],
+      "accepted": [
+        "kupienia"
+      ],
+      "translation": {
+        "ru": "Сегодня мне нужно много чего купить.",
+        "en": "I have a lot of things to buy today."
+      },
+      "reason": {
+        "ru": "Kupić, kupienie, и после do окончание -a.",
+        "en": "Kupić gives kupienie, and after do it ends in -a."
+      },
+      "mistakes": {
+        "kupić": {
+          "ru": "После do глагол не ставят: do kupienia.",
+          "en": "A plain verb cannot follow do: do kupienia."
+        },
+        "kupując": {
+          "ru": "Kupując это «покупая». После do: kupienia.",
+          "en": "Kupując is “while buying”. After do: kupienia."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-011",
+      "kind": "order",
+      "accepted": [
+        "Ucząc się polskiego, czytam krótkie teksty.",
+        "Czytam krótkie teksty, ucząc się polskiego.",
+        "Ucząc się polskiego, krótkie teksty czytam."
+      ],
+      "extra": [
+        "uczący"
+      ],
+      "translation": {
+        "ru": "Изучая польский, я читаю короткие тексты.",
+        "en": "While learning Polish, I read short texts."
+      },
+      "reason": {
+        "ru": "Два дела одного человека: ucząc się.",
+        "en": "Two things done by one person: ucząc się."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-012",
+      "kind": "order",
+      "accepted": [
+        "Pływanie w morzu bardzo mnie relaksuje.",
+        "Bardzo mnie relaksuje pływanie w morzu.",
+        "Pływanie w morzu relaksuje mnie bardzo.",
+        "Mnie bardzo relaksuje pływanie w morzu."
+      ],
+      "extra": [
+        "pływając"
+      ],
+      "translation": {
+        "ru": "Плавание в море меня очень расслабляет.",
+        "en": "Swimming in the sea relaxes me a lot."
+      },
+      "reason": {
+        "ru": "Что расслабляет? Дело: pływanie.",
+        "en": "What relaxes? The activity: pływanie."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-013",
+      "kind": "correct",
+      "accepted": [
+        "Jadąc autobusem, czytam książkę."
+      ],
+      "wrong": "Jadący autobusem, czytam książkę.",
+      "translation": {
+        "ru": "Когда я еду в автобусе, я читаю книгу.",
+        "en": "I read a book while going by bus."
+      },
+      "reason": {
+        "ru": "Два дела сразу: jadąc, и оно не меняется.",
+        "en": "Two things at once: jadąc, and it never changes."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-ptc-014",
+      "kind": "translate",
+      "accepted": [
+        "Dziękuję za zaproszenie.",
+        "Dziękuję bardzo za zaproszenie.",
+        "Dzięki za zaproszenie.",
+        "Dziękujemy za zaproszenie.",
+        "Za zaproszenie dziękuję."
+      ],
+      "hint": "dziękować, zaprosić",
+      "translation": {
+        "ru": "Спасибо за приглашение.",
+        "en": "Thank you for the invitation."
+      },
+      "reason": {
+        "ru": "Zaprosić, zaproszenie: дело стало предметом.",
+        "en": "Zaprosić gives zaproszenie: the activity becomes a thing."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

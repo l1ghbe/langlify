@@ -17,30 +17,30 @@
       "id": "es-fst-001",
       "kind": "word",
       "before": "¿",
-      "after": " es esto?",
+      "after": " quieres? – Un café.",
       "options": [
         "Dónde",
-        "Quién",
-        "Qué"
+        "Qué",
+        "Quién"
       ],
       "accepted": [
         "Qué"
       ],
       "translation": {
-        "ru": "Что это?",
-        "en": "What is this?"
+        "ru": "Что ты хочешь? – Кофе.",
+        "en": "What do you want? – A coffee."
       },
       "reason": {
-        "ru": "Qué спрашивает о предмете.",
-        "en": "Qué asks about a thing."
+        "ru": "Qué это «что»: ответ называет вещь.",
+        "en": "Qué is “what”: the answer is a thing."
       },
       "mistakes": {
         "Dónde": {
-          "ru": "Dónde значит «где».",
-          "en": "Dónde is “where”."
+          "ru": "Dónde это «где», а отвечают «кофе».",
+          "en": "Dónde is “where”, and the answer is “a coffee”."
         },
         "Quién": {
-          "ru": "Quién значит «кто».",
+          "ru": "Quién это «кто».",
           "en": "Quién is “who”."
         }
       },
@@ -93,30 +93,30 @@
       "id": "es-fst-003",
       "kind": "word",
       "before": "¿",
-      "after": " está el baño?",
+      "after": " está Luis? – En casa.",
       "options": [
-        "Dónde",
         "Quién",
-        "Qué"
+        "Qué",
+        "Dónde"
       ],
       "accepted": [
         "Dónde"
       ],
       "translation": {
-        "ru": "Где туалет?",
-        "en": "Where is the toilet?"
+        "ru": "Где Луис? – Дома.",
+        "en": "Where is Luis? – At home."
       },
       "reason": {
-        "ru": "Dónde спрашивает о месте.",
-        "en": "Dónde asks about a place."
+        "ru": "В ответе место: dónde.",
+        "en": "The answer is a place: dónde."
       },
       "mistakes": {
         "Quién": {
-          "ru": "Quién значит «кто».",
-          "en": "Quién is “who”."
+          "ru": "Quién это «кто», а отвечают «дома».",
+          "en": "Quién is “who”, and the answer is “at home”."
         },
         "Qué": {
-          "ru": "Qué значит «что».",
+          "ru": "Qué это «что».",
           "en": "Qué is “what”."
         }
       },
@@ -131,31 +131,31 @@
       "id": "es-fst-004",
       "kind": "word",
       "before": "¿",
-      "after": " te llamas?",
+      "after": " estás? – Bien, ¿y tú?",
       "options": [
+        "Cómo",
         "Dónde",
-        "Quién",
-        "Cómo"
+        "Quién"
       ],
       "accepted": [
         "Cómo"
       ],
       "translation": {
-        "ru": "Как тебя зовут?",
-        "en": "What is your name?"
+        "ru": "Как ты? – Хорошо, а ты?",
+        "en": "How are you? – Fine, and you?"
       },
       "reason": {
-        "ru": "Дословно «как ты себя зовёшь».",
-        "en": "Word for word “how do you call yourself”."
+        "ru": "В ответе «хорошо»: cómo, «как».",
+        "en": "The answer is “fine”: cómo, “how”."
       },
       "mistakes": {
         "Dónde": {
-          "ru": "Dónde значит «где».",
-          "en": "Dónde is “where”."
+          "ru": "¿Dónde estás? это «Где ты?». На это не отвечают «хорошо».",
+          "en": "¿Dónde estás? is “Where are you?”. “Fine” does not answer that."
         },
         "Quién": {
-          "ru": "По-испански спрашивают «как», а не «кто».",
-          "en": "Spanish asks “how do you call yourself”."
+          "ru": "Quién это «кто».",
+          "en": "Quién is “who”."
         }
       },
       "checks": [
@@ -168,32 +168,32 @@
     {
       "id": "es-fst-005",
       "kind": "word",
-      "before": "",
-      "after": " una pregunta.",
+      "before": "No quiero una casa. ",
+      "after": " una casa en Madrid.",
       "options": [
-        "Entiendo",
+        "Quiero",
         "Tengo",
-        "Está"
+        "Es"
       ],
       "accepted": [
         "Tengo"
       ],
       "translation": {
-        "ru": "У меня есть вопрос.",
-        "en": "I have a question."
+        "ru": "Я не хочу дом. У меня есть дом в Мадриде.",
+        "en": "I do not want a house. I have a house in Madrid."
       },
       "reason": {
-        "ru": "Tengo это «у меня есть».",
+        "ru": "Tengo это «у меня есть», дословно «имею».",
         "en": "Tengo is “I have”."
       },
       "mistakes": {
-        "Entiendo": {
-          "ru": "Entiendo значит «я понимаю».",
-          "en": "Entiendo is “I understand”."
+        "Quiero": {
+          "ru": "Quiero это «хочу», а дом уже есть.",
+          "en": "Quiero is “I want”, but you already have it."
         },
-        "Está": {
-          "ru": "Está значит «находится».",
-          "en": "Está is “is”, about a place."
+        "Es": {
+          "ru": "Es это «это есть, является»: Es una casa, «Это дом».",
+          "en": "Es is “it is”: Es una casa, “It is a house”."
         }
       },
       "checks": [
@@ -244,32 +244,32 @@
     {
       "id": "es-fst-007",
       "kind": "word",
-      "before": "Perdón, no ",
-      "after": ".",
+      "before": "No ",
+      "after": " esto. ¿Qué es?",
       "options": [
         "tengo",
-        "bien",
+        "quiero",
         "entiendo"
       ],
       "accepted": [
         "entiendo"
       ],
       "translation": {
-        "ru": "Извините, я не понимаю.",
-        "en": "Sorry, I do not understand."
+        "ru": "Я этого не понимаю. Что это?",
+        "en": "I do not understand this. What is it?"
       },
       "reason": {
-        "ru": "Самая полезная фраза в поездке.",
-        "en": "The most useful sentence on a trip."
+        "ru": "Entiendo это «понимаю».",
+        "en": "Entiendo is “I understand”."
       },
       "mistakes": {
         "tengo": {
-          "ru": "Tengo значит «у меня есть».",
-          "en": "Tengo is “I have”."
+          "ru": "No tengo это «у меня нет».",
+          "en": "No tengo is “I do not have”."
         },
-        "bien": {
-          "ru": "Bien значит «хорошо».",
-          "en": "Bien is “well”."
+        "quiero": {
+          "ru": "No quiero это «не хочу».",
+          "en": "No quiero is “I do not want”."
         }
       },
       "checks": [
@@ -320,32 +320,32 @@
     {
       "id": "es-fst-009",
       "kind": "word",
-      "before": "El libro está ",
-      "after": ".",
+      "before": "Ana no está ",
+      "after": ". Está en casa.",
       "options": [
+        "muy",
         "aquí",
-        "qué",
-        "muy"
+        "qué"
       ],
       "accepted": [
         "aquí"
       ],
       "translation": {
-        "ru": "Книга здесь.",
-        "en": "The book is here."
+        "ru": "Аны здесь нет. Она дома.",
+        "en": "Ana is not here. She is at home."
       },
       "reason": {
         "ru": "Aquí это «здесь».",
         "en": "Aquí is “here”."
       },
       "mistakes": {
-        "qué": {
-          "ru": "Qué значит «что».",
-          "en": "Qué is “what”."
-        },
         "muy": {
-          "ru": "Muy значит «очень».",
-          "en": "Muy is “very”."
+          "ru": "Muy это «очень», после него нужно слово: muy bien.",
+          "en": "Muy is “very” and needs a word after it: muy bien."
+        },
+        "qué": {
+          "ru": "Qué это «что».",
+          "en": "Qué is “what”."
         }
       },
       "checks": [
@@ -358,32 +358,32 @@
     {
       "id": "es-fst-010",
       "kind": "word",
-      "before": "",
-      "after": " bien, gracias.",
+      "before": "Madrid es ",
+      "after": " grande.",
       "options": [
-        "Aquí",
-        "Cómo",
-        "Muy"
+        "muy",
+        "aquí",
+        "cómo"
       ],
       "accepted": [
-        "Muy"
+        "muy"
       ],
       "translation": {
-        "ru": "Очень хорошо, спасибо.",
-        "en": "Very well, thank you."
+        "ru": "Мадрид очень большой.",
+        "en": "Madrid is very big."
       },
       "reason": {
-        "ru": "Muy bien: «очень хорошо».",
-        "en": "Muy bien: “very well”."
+        "ru": "Muy это «очень», оно стоит перед словом: muy grande.",
+        "en": "Muy is “very”, and it goes in front: muy grande."
       },
       "mistakes": {
-        "Aquí": {
-          "ru": "Aquí значит «здесь».",
+        "aquí": {
+          "ru": "Aquí это «здесь».",
           "en": "Aquí is “here”."
         },
-        "Cómo": {
-          "ru": "Cómo значит «как».",
-          "en": "Cómo is “how”."
+        "cómo": {
+          "ru": "Cómo это «как» в вопросе.",
+          "en": "Cómo is “how” in a question."
         }
       },
       "checks": [
@@ -399,30 +399,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Es Ana.",
-        "Es café.",
-        "Está aquí."
+        "Está aquí.",
+        "Es Luis.",
+        "Quiero agua, por favor."
       ],
       "accepted": [
-        "Es café."
+        "Quiero agua, por favor."
       ],
-      "say": "¿Qué es esto?",
+      "say": "¿Qué quieres, Ana?",
       "translation": {
-        "ru": "Что это?",
-        "en": "What is this?"
+        "ru": "Что ты хочешь, Ана?",
+        "en": "What do you want, Ana?"
       },
       "reason": {
-        "ru": "«Это кофе». Esto в ответе можно не повторять.",
-        "en": "“It is coffee.” You need not repeat esto."
+        "ru": "«Я хочу воды, пожалуйста». Quieres в вопросе, quiero в ответе.",
+        "en": "“I want water, please.” Quieres in the question, quiero in the answer."
       },
       "mistakes": {
-        "Es Ana.": {
-          "ru": "Это «Это Ана». Qué спрашивает о предмете.",
-          "en": "This says “It is Ana.” Qué asks about a thing."
-        },
         "Está aquí.": {
-          "ru": "Это «Он здесь». Qué спрашивает о предмете.",
-          "en": "This says “It is here.” Qué asks about a thing."
+          "ru": "Это «Он здесь». Так отвечают на dónde.",
+          "en": "This says “He is here.” That answers dónde."
+        },
+        "Es Luis.": {
+          "ru": "Это «Это Луис». Так отвечают на quién.",
+          "en": "This says “It is Luis.” That answers quién."
         }
       },
       "checks": [
@@ -438,30 +438,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Está aquí.",
-        "Es Pablo.",
+        "En Madrid.",
+        "Ana y Pablo.",
         "Muy bien."
       ],
       "accepted": [
-        "Está aquí."
+        "Ana y Pablo."
       ],
-      "say": "¿Dónde está Pablo?",
+      "say": "¿Quién está en casa?",
       "translation": {
-        "ru": "Где Пабло?",
-        "en": "Where is Pablo?"
+        "ru": "Кто дома?",
+        "en": "Who is at home?"
       },
       "reason": {
-        "ru": "«Он здесь». Ответ повторяет está.",
-        "en": "“He is here.” The answer repeats está."
+        "ru": "«Ана и Пабло». Quién спрашивает о людях.",
+        "en": "“Ana and Pablo.” Quién asks about people."
       },
       "mistakes": {
-        "Es Pablo.": {
-          "ru": "Это «Это Пабло». Dónde спрашивает о месте.",
-          "en": "This says “It is Pablo.” Dónde asks about a place."
+        "En Madrid.": {
+          "ru": "Это «В Мадриде». Так отвечают на dónde.",
+          "en": "This says “In Madrid.” That answers dónde."
         },
         "Muy bien.": {
-          "ru": "Это «Очень хорошо». Dónde спрашивает о месте.",
-          "en": "This says “Very well.” Dónde asks about a place."
+          "ru": "Это «Очень хорошо». Так отвечают на cómo.",
+          "en": "This says “Very well.” That answers cómo."
         }
       },
       "checks": [
@@ -475,19 +475,19 @@
       "id": "es-fst-013",
       "kind": "listen",
       "accepted": [
-        "¿Dónde está el libro?"
+        "¿Cómo está tu café?"
       ],
       "extra": [
-        "qué",
-        "aquí"
+        "dónde",
+        "es"
       ],
       "translation": {
-        "ru": "Где книга?",
-        "en": "Where is the book?"
+        "ru": "Как твой кофе?",
+        "en": "How is your coffee?"
       },
       "reason": {
-        "ru": "dónde: где.",
-        "en": "dónde: where."
+        "ru": "cómo: как.",
+        "en": "cómo: how."
       },
       "checks": [
         "dictionary",
@@ -500,19 +500,19 @@
       "id": "es-fst-014",
       "kind": "listen",
       "accepted": [
-        "Perdón, no entiendo."
+        "Tengo agua y café."
       ],
       "extra": [
-        "tengo",
-        "muy"
+        "quiero",
+        "es"
       ],
       "translation": {
-        "ru": "Извините, я не понимаю.",
-        "en": "Sorry, I do not understand."
+        "ru": "У меня есть вода и кофе.",
+        "en": "I have water and coffee."
       },
       "reason": {
-        "ru": "no entiendo: я не понимаю.",
-        "en": "no entiendo: I do not understand."
+        "ru": "tengo: у меня есть.",
+        "en": "tengo: I have."
       },
       "checks": [
         "dictionary",

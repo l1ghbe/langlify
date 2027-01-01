@@ -1,0 +1,178 @@
+{
+  "skill": "de.sentence.whether",
+  "name": "ob, wann, wo",
+  "title": {
+    "ru": "Не знаю, придёт ли он",
+    "en": "I do not know if he is coming"
+  },
+  "idea": {
+    "text": {
+      "ru": "Ob это наше «ли». Вопрос прячется внутрь фразы, и глагол уходит в самый конец, как после dass.",
+      "en": "Ob means “whether”. The question hides inside another sentence, and the verb goes to the very end, as after dass."
+    },
+    "example": {
+      "text": "Ich weiß nicht, [ob] er heute [kommt].",
+      "translation": {
+        "ru": "Я не знаю, придёт ли он сегодня.",
+        "en": "I do not know if he is coming today."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Ob, если на вопрос отвечают «да» или «нет».",
+        "en": "Ob, if the question has the answer yes or no."
+      },
+      "example": {
+        "text": "Frag sie bitte, [ob] sie Hunger [hat].",
+        "translation": {
+          "ru": "Спроси её, пожалуйста, голодна ли она.",
+          "en": "Please ask her if she is hungry."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если есть «где, когда, почему», ob не нужно: wo, wann, warum сами начинают вторую часть.",
+        "en": "If there is a “where, when, why”, you need no ob: wo, wann, warum start the second part."
+      },
+      "example": {
+        "text": "Wissen Sie, [wann] der Zug [fährt]?",
+        "translation": {
+          "ru": "Вы знаете, когда отходит поезд?",
+          "en": "Do you know when the train leaves?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Так спрашивают вежливее: Können Sie mir sagen …",
+        "en": "This is a more polite way to ask: Können Sie mir sagen …"
+      },
+      "example": {
+        "text": "Können Sie mir sagen, [wo] der Bahnhof [ist]?",
+        "translation": {
+          "ru": "Вы не скажете, где вокзал?",
+          "en": "Can you tell me where the station is?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Был вопрос, стала часть фразы",
+        "en": "From a question to a part of a sentence"
+      },
+      "note": {
+        "ru": "Слева прямой вопрос, справа он же внутри фразы.",
+        "en": "On the left the direct question, on the right the same one inside a sentence."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "да или нет",
+            "en": "yes or no"
+          },
+          "base": "Kommt er?",
+          "form": "…, [ob] er [kommt]"
+        },
+        {
+          "who": {
+            "ru": "где",
+            "en": "where"
+          },
+          "base": "Wo wohnt sie?",
+          "form": "…, [wo] sie [wohnt]"
+        },
+        {
+          "who": {
+            "ru": "с двумя глаголами",
+            "en": "with two verbs"
+          },
+          "base": "Kann er schwimmen?",
+          "form": "…, [ob] er schwimmen [kann]",
+          "note": {
+            "ru": "Меняющийся глагол последний.",
+            "en": "The verb that changes comes last."
+          }
+        },
+        {
+          "who": {
+            "ru": "прошедшее",
+            "en": "past"
+          },
+          "base": "Hat sie angerufen?",
+          "form": "…, [ob] sie angerufen [hat]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Ob и wenn легко спутать. Если по-русски «ли», это ob. Если «если» или «когда», это wenn.",
+        "en": "English “if” is two words. If you can say “whether”, use ob. If you cannot, use wenn."
+      },
+      "example": {
+        "text": "[Wenn] es regnet, bleibe ich hier. Ich weiß aber nicht, [ob] es regnet.",
+        "translation": {
+          "ru": "Если пойдёт дождь, я останусь здесь. Но я не знаю, будет ли дождь.",
+          "en": "If it rains, I will stay here. But I do not know if it will rain."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Внутри фразы глагол не стоит вторым: не «wo ist der Bahnhof», а «wo der Bahnhof ist».",
+        "en": "As in English, the word order changes: not “where is the station” but “where the station is”."
+      },
+      "example": {
+        "text": "Ich habe vergessen, wo mein Auto [steht].",
+        "translation": {
+          "ru": "Я забыл, где стоит моя машина.",
+          "en": "I have forgotten where my car is."
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Darf ich fragen, wie alt Sie sind?",
+      "translation": {
+        "ru": "Можно спросить, сколько вам лет?",
+        "en": "May I ask how old you are?"
+      }
+    },
+    {
+      "text": "Ich weiß noch nicht, ob ich Zeit habe.",
+      "translation": {
+        "ru": "Я ещё не знаю, будет ли у меня время.",
+        "en": "I do not know yet if I have time."
+      }
+    },
+    {
+      "text": "Mal sehen, ob es klappt.",
+      "translation": {
+        "ru": "Посмотрим, получится ли.",
+        "en": "Let's see if it works out."
+      },
+      "note": {
+        "ru": "Разговорная фраза на каждый день.",
+        "en": "An everyday spoken phrase."
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/conjunctions/ob-and-indirect-questions",
+    "https://elon.io/grammar/german/questions/indirect-questions",
+    "https://elon.io/grammar/german/choosing/wenn-vs-ob"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

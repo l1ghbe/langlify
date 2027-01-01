@@ -288,12 +288,20 @@ main {
   line-height: 30px;
 }
 
+.phrase-side {
+  container-type: inline-size;
+}
+
+/* --width is measured in fit.ts: the longest piece that cannot be broken, in font sizes. The place
+   for it is .phrase-side, whatever the size of the screen, so nothing runs over the answers. */
+.phrase-side > * {
+  --fit: calc(99cqi / var(--width, 1));
+}
+
 .phrase {
   margin-top: 12px;
   font-family: var(--display);
   font-weight: 900;
-  /* --letters is set in EndingExercise.tsx. A letter is about 0.46 of the font size wide. */
-  --fit: calc((100vw - 48px) / (var(--letters, 1) * 0.46));
   font-size: min(clamp(84px, 30vw, 150px), var(--fit));
   line-height: 0.92;
   letter-spacing: var(--tracking);
@@ -370,8 +378,8 @@ main {
   color: var(--pink);
   font-family: var(--display);
   font-weight: 900;
-  /* Three buttons in a row on a phone: an ending of four letters has to fit too. */
-  font-size: min(72px, calc(235px / var(--letters, 1)));
+  /* Three buttons in a row on a phone: the widest ending has to fit too. --width is measured in fit.ts. */
+  font-size: min(72px, calc(88px / var(--width, 1)));
   line-height: 1;
   transition:
     background-color var(--time-control),
@@ -1289,16 +1297,20 @@ html:has(.day-panel[open]) {
     align-items: start;
   }
 }
+/* Equal while the signs fit. On a phone "-mente" takes some of the place of its neighbours. */
 .key-shelf {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 8px;
   max-width: 620px;
   margin-top: 24px;
 }
 .key-shelf button {
+  flex: 1 1 0;
+  min-width: max-content;
+  max-width: 97px;
   min-height: 60px;
-  padding: 0 2px 5px;
+  padding: 0 4px 5px;
   border: 2px solid rgb(255 176 208 / 0.65);
   background: transparent;
   color: var(--pink);
@@ -1496,7 +1508,7 @@ html:has(.day-panel[open]) {
 .sentence-task {
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(46px, 11vw, 92px);
+  font-size: min(clamp(46px, 11vw, 92px), var(--fit));
   line-height: 0.98;
   letter-spacing: var(--tracking);
   color: var(--pink);
@@ -1514,7 +1526,7 @@ h1.sentence-task {
   margin-top: 12px;
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(46px, 11vw, 92px);
+  font-size: min(clamp(46px, 11vw, 92px), var(--fit));
   line-height: 0.98;
   color: var(--pink);
 }
@@ -1615,8 +1627,9 @@ h1.sentence-task {
 }
 
 /* The word has moved up. Its place stays, so the others do not move under the finger. */
-.tile:disabled {
+.tile[aria-disabled="true"] {
   opacity: 0.25;
+  cursor: default;
 }
 
 .hint {
@@ -1634,7 +1647,7 @@ h1.sentence-task {
 .reply-said {
   font-family: var(--display);
   font-weight: 900;
-  font-size: clamp(44px, 12vw, 76px);
+  font-size: min(clamp(44px, 12vw, 76px), var(--fit));
   line-height: 1.02;
   letter-spacing: var(--tracking);
   color: var(--pink);
@@ -4403,6 +4416,7 @@ li:not(:last-child) > .step::before {
 }
 
 .report > p {
+  outline: none;
   min-height: 44px;
   align-content: center;
 }
@@ -4504,7 +4518,13 @@ li:not(:last-child) > .step::before {
 
 .rule-start {
   bottom: 0;
+  gap: 12px;
   padding: 12px 0;
+}
+
+.rule-start .secondary {
+  display: flex;
+  align-items: center;
 }
 
 .rule-start .primary {
@@ -4749,7 +4769,6 @@ html:has(.rule-dialog[open]) {
   }
 
   .phrase {
-    --fit: calc(50vw / (var(--letters, 1) * 0.46));
     font-size: min(clamp(150px, 17vw, 270px), var(--fit));
   }
 
@@ -4844,7 +4863,7 @@ main[data-from="left"] > :is(.map, .home) {
 .tenses button:active,
 .story-options button:active:not(:disabled),
 .primary:active,
-.tile:active:not(:disabled),
+.tile:active:not([aria-disabled="true"]),
 .secondary:active {
   transform: scale(0.96);
 }
@@ -5134,7 +5153,7 @@ main[data-from="left"] > :is(.map, .home) {
     background: rgb(255 176 208 / 0.14);
   }
 
-  .tiles .tile:hover:not(:disabled, [aria-pressed="true"]) {
+  .tiles .tile:hover:not([aria-disabled="true"], [aria-pressed="true"]) {
     background: rgb(255 176 208 / 0.14);
   }
 

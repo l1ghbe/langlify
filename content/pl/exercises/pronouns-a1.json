@@ -10,32 +10,32 @@
     {
       "id": "pl-pra-001",
       "kind": "word",
-      "before": "To jest ",
-      "after": " mama.",
+      "before": "",
+      "after": " herbata jest jeszcze gorąca.",
       "options": [
-        "mój",
-        "moje",
-        "moja"
+        "Mój",
+        "Moja",
+        "Moje"
       ],
       "accepted": [
-        "moja"
+        "Moja"
       ],
       "translation": {
-        "ru": "Это моя мама.",
-        "en": "This is my mum."
+        "ru": "Мой чай ещё горячий.",
+        "en": "My tea is still hot."
       },
       "reason": {
-        "ru": "Mama это «она»: moja.",
-        "en": "Mama is a she: moja."
+        "ru": "Русский подсказывает «мой», но herbata это «она»: moja.",
+        "en": "Herbata is a she: moja."
       },
       "mistakes": {
-        "mój": {
-          "ru": "Mój говорят о слове «он»: mój tata.",
-          "en": "Mój is for a he word: mój tata."
+        "Mój": {
+          "ru": "Mój говорят о слове «он»: mój sok.",
+          "en": "Mój is for a he word: mój sok."
         },
-        "moje": {
-          "ru": "Moje говорят о слове «оно»: moje dziecko.",
-          "en": "Moje is for an it word: moje dziecko."
+        "Moje": {
+          "ru": "Moje говорят о слове «оно»: moje mleko.",
+          "en": "Moje is for an it word: moje mleko."
         }
       },
       "checks": [
@@ -48,28 +48,28 @@
     {
       "id": "pl-pra-002",
       "kind": "word",
-      "before": "Gdzie jest ",
-      "after": " telefon?",
+      "before": "Czy to jest ",
+      "after": " pies?",
       "options": [
         "twoja",
-        "twój",
-        "twoje"
+        "twoje",
+        "twój"
       ],
       "accepted": [
         "twój"
       ],
       "translation": {
-        "ru": "Где твой телефон?",
-        "en": "Where is your phone?"
+        "ru": "Это твоя собака?",
+        "en": "Is this your dog?"
       },
       "reason": {
-        "ru": "Telefon это «он»: twój.",
-        "en": "Telefon is a he: twój."
+        "ru": "Русский подсказывает «твоя», но pies это «он»: twój.",
+        "en": "Pies is a he: twój."
       },
       "mistakes": {
         "twoja": {
-          "ru": "Twoja говорят о слове «она»: twoja torba.",
-          "en": "Twoja is for a she word: twoja torba."
+          "ru": "Twoja говорят о слове «она»: twoja kawa.",
+          "en": "Twoja is for a she word: twoja kawa."
         },
         "twoje": {
           "ru": "Twoje говорят о слове «оно»: twoje okno.",
@@ -391,18 +391,18 @@
       "id": "pl-pra-011",
       "kind": "order",
       "accepted": [
-        "To jest moja siostra."
+        "To jest nasz nowy samochód."
       ],
       "extra": [
-        "mój"
+        "nasza"
       ],
       "translation": {
-        "ru": "Это моя сестра.",
-        "en": "This is my sister."
+        "ru": "Это наша новая машина.",
+        "en": "This is our new car."
       },
       "reason": {
-        "ru": "Siostra это «она»: moja.",
-        "en": "Siostra is a she: moja."
+        "ru": "Samochód это «он»: nasz, а не nasza.",
+        "en": "Samochód is a he: nasz, nowy."
       },
       "checks": [
         "dictionary",
@@ -439,16 +439,16 @@
       "id": "pl-pra-013",
       "kind": "correct",
       "accepted": [
-        "Gdzie jest moja torba?"
+        "Gdzie jest moja książka?"
       ],
-      "wrong": "Gdzie jest mój torba?",
+      "wrong": "Gdzie jest mój książka?",
       "translation": {
-        "ru": "Где моя сумка?",
-        "en": "Where is my bag?"
+        "ru": "Где моя книга?",
+        "en": "Where is my book?"
       },
       "reason": {
-        "ru": "Torba это «она»: moja.",
-        "en": "Torba is a she: moja."
+        "ru": "Książka это «она»: moja.",
+        "en": "Książka is a she: moja."
       },
       "checks": [
         "dictionary",

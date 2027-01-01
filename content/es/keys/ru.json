@@ -104,7 +104,7 @@
         "answer": "структура"
       },
       "rule": "Испанцу трудно начать слово с st или sp, и он ставит впереди e. Убери её, и слово станет знакомым.",
-      "limit": "Не каждое es- лишнее: в коротких словах это часть корня.",
+      "limit": "Иногда e убрали, а знакомого слова всё равно не видно.",
       "opens": [
         {
           "word": "[es]trés",
@@ -174,7 +174,7 @@
         "answer": "гиппопотам"
       },
       "rule": "Греческие и латинские слова начинались с h. Русский услышал там «г», а испанец звук потерял, но букву оставил.",
-      "limit": "Работает для «учёных» слов. В простых испанских словах h стоит просто так.",
+      "limit": "Работает не всегда. Во многих простых словах h осталась от старой f: hijo был filius, hacer был facere.",
       "opens": [
         {
           "word": "[h]ectárea",
@@ -231,7 +231,7 @@
         }
       ],
       "guess": {
-        "word": "p[ianista]",
+        "word": "pian[ista]",
         "options": [
           "пианист",
           "пиано",
@@ -243,20 +243,20 @@
       "limit": "Профессия может называться иначе, чем ты ждёшь.",
       "opens": [
         {
-          "word": "opt[imista]",
-          "meaning": "опт[имист]"
+          "word": "optim[ista]",
+          "meaning": "оптим[ист]"
         },
         {
           "word": "especial[ista]",
           "meaning": "специал[ист]"
         },
         {
-          "word": "fut[bolista]",
-          "meaning": "фут[болист]"
+          "word": "futbol[ista]",
+          "meaning": "футбол[ист]"
         },
         {
-          "word": "gu[itarrista]",
-          "meaning": "г[итарист]"
+          "word": "guitarr[ista]",
+          "meaning": "гитар[ист]"
         }
       ],
       "exceptions": [
@@ -266,11 +266,189 @@
         },
         {
           "word": "dent[ista]",
-          "meaning": "зубной врач"
+          "meaning": "дантист, но чаще говорят «зубной врач»"
         },
         {
           "word": "l[ista]",
           "meaning": "список"
+        }
+      ]
+    },
+    {
+      "code": "es.key.ru.logia",
+      "sign": "-logía",
+      "title": "Где по-русски «-логия», там -logía",
+      "pairs": [
+        {
+          "word": "bio[logía]",
+          "meaning": "био[логия]"
+        },
+        {
+          "word": "psico[logía]",
+          "meaning": "психо[логия]"
+        },
+        {
+          "word": "tecno[logía]",
+          "meaning": "техно[логия]"
+        }
+      ],
+      "guess": {
+        "word": "eco[logía]",
+        "options": [
+          "экономия",
+          "экология",
+          "эхо"
+        ],
+        "answer": "экология"
+      },
+      "rule": "Слова пришли из греческого через латынь в оба языка. По-испански ударение на í, и слово всегда женского рода: la biología.",
+      "limit": "Буква g здесь звучит как «х», поэтому на слух слово узнать труднее.",
+      "opens": [
+        {
+          "word": "geo[logía]",
+          "meaning": "гео[логия]"
+        },
+        {
+          "word": "mito[logía]",
+          "meaning": "мифо[логия]"
+        },
+        {
+          "word": "cardio[logía]",
+          "meaning": "кардио[логия]"
+        },
+        {
+          "word": "meteoro[logía]",
+          "meaning": "метеоро[логия]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "ener[gía]",
+          "meaning": "энергия"
+        },
+        {
+          "word": "ma[gia]",
+          "meaning": "магия, ударение на первом слоге"
+        }
+      ]
+    },
+    {
+      "code": "es.key.ru.ismo",
+      "sign": "-ismo",
+      "title": "Где по-русски «-изм», там -ismo",
+      "pairs": [
+        {
+          "word": "tur[ismo]",
+          "meaning": "тур[изм]"
+        },
+        {
+          "word": "optim[ismo]",
+          "meaning": "оптим[изм]"
+        },
+        {
+          "word": "real[ismo]",
+          "meaning": "реал[изм]"
+        }
+      ],
+      "guess": {
+        "word": "organ[ismo]",
+        "options": [
+          "организация",
+          "организм",
+          "органайзер"
+        ],
+        "answer": "организм"
+      },
+      "rule": "Конец один на все слова, и род всегда мужской: el turismo.",
+      "limit": "Несколько самых частых слов кончаются так же, но никакого «изма» в них нет.",
+      "opens": [
+        {
+          "word": "ego[ísmo]",
+          "meaning": "эго[изм]"
+        },
+        {
+          "word": "pesim[ismo]",
+          "meaning": "пессим[изм]"
+        },
+        {
+          "word": "capital[ismo]",
+          "meaning": "капитал[изм]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "m[ismo]",
+          "meaning": "тот же, сам"
+        },
+        {
+          "word": "ab[ismo]",
+          "meaning": "пропасть"
+        },
+        {
+          "word": "period[ismo]",
+          "meaning": "журналистика"
+        }
+      ]
+    },
+    {
+      "code": "es.key.ru.ico",
+      "sign": "-ico",
+      "title": "Где по-русски «-ический» или «-ичный», там -ico",
+      "pairs": [
+        {
+          "word": "histór[ico]",
+          "meaning": "истор[ический]"
+        },
+        {
+          "word": "eléctr[ico]",
+          "meaning": "электр[ический]"
+        },
+        {
+          "word": "clás[ico]",
+          "meaning": "класс[ический]"
+        }
+      ],
+      "guess": {
+        "word": "típ[ico]",
+        "options": [
+          "типичный",
+          "типография",
+          "тип"
+        ],
+        "answer": "типичный"
+      },
+      "rule": "Ударение стоит за слог до -ico, и над ним чёрточка: histórico. У женских слов конец -ica.",
+      "limit": "Человек и наука иногда называются тем же словом: el músico, la física.",
+      "opens": [
+        {
+          "word": "turíst[ico]",
+          "meaning": "турист[ический]"
+        },
+        {
+          "word": "románt[ico]",
+          "meaning": "романт[ический]"
+        },
+        {
+          "word": "económ[ico]",
+          "meaning": "эконом[ический]"
+        },
+        {
+          "word": "automát[ico]",
+          "meaning": "автомат[ический]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "méd[ico]",
+          "meaning": "врач"
+        },
+        {
+          "word": "r[ico]",
+          "meaning": "богатый, вкусный"
+        },
+        {
+          "word": "ch[ico]",
+          "meaning": "парень"
         }
       ]
     }

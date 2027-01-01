@@ -7,28 +7,28 @@
     {
       "id": "es-sta-001",
       "kind": "word",
-      "before": "",
-      "after": ", soy Ana.",
+      "before": "¡",
+      "after": ", Marta! ¿Qué tal?",
       "options": [
         "Adiós",
-        "Gracias",
-        "Hola"
+        "Hola",
+        "Gracias"
       ],
       "accepted": [
         "Hola"
       ],
       "translation": {
-        "ru": "Привет, я Ана.",
-        "en": "Hello, I am Ana."
+        "ru": "Привет, Марта! Как дела?",
+        "en": "Hi, Marta! How are you?"
       },
       "reason": {
-        "ru": "Hola говорят при встрече.",
-        "en": "Hola opens a conversation."
+        "ru": "Hola это «привет».",
+        "en": "Hola is “hello”."
       },
       "mistakes": {
         "Adiós": {
-          "ru": "Adiós говорят, когда уходят.",
-          "en": "You say adiós when you leave."
+          "ru": "Adiós это «до свидания», а разговор только начался.",
+          "en": "Adiós is “goodbye”, but the talk has just begun."
         },
         "Gracias": {
           "ru": "Gracias это «спасибо».",
@@ -45,32 +45,32 @@
     {
       "id": "es-sta-002",
       "kind": "word",
-      "before": "Un café, ",
-      "after": ".",
+      "before": "Un agua, ",
+      "after": ". ¡Gracias!",
       "options": [
+        "perdón",
         "de nada",
-        "por favor",
-        "perdón"
+        "por favor"
       ],
       "accepted": [
         "por favor"
       ],
       "translation": {
-        "ru": "Кофе, пожалуйста.",
-        "en": "A coffee, please."
+        "ru": "Воду, пожалуйста. Спасибо!",
+        "en": "A water, please. Thank you!"
       },
       "reason": {
-        "ru": "Просьба: por favor.",
-        "en": "A request takes por favor."
+        "ru": "Когда просишь: por favor.",
+        "en": "When you ask for something: por favor."
       },
       "mistakes": {
-        "de nada": {
-          "ru": "De nada отвечают на «спасибо».",
-          "en": "De nada answers a thank-you."
-        },
         "perdón": {
           "ru": "Perdón это «извините».",
           "en": "Perdón is “sorry”."
+        },
+        "de nada": {
+          "ru": "De nada это «не за что», ответ на спасибо.",
+          "en": "De nada is “you are welcome”, the answer to thanks."
         }
       },
       "checks": [
@@ -83,22 +83,22 @@
     {
       "id": "es-sta-003",
       "kind": "word",
-      "before": "– Muchas gracias. – ",
+      "before": "– ¡Gracias por el café! – ",
       "after": ".",
       "options": [
-        "De nada",
         "Por favor",
+        "De nada",
         "Hola"
       ],
       "accepted": [
         "De nada"
       ],
       "translation": {
-        "ru": "– Большое спасибо. – Пожалуйста.",
-        "en": "– Thank you very much. – You are welcome."
+        "ru": "– Спасибо за кофе! – Пожалуйста.",
+        "en": "– Thank you for the coffee! – You are welcome."
       },
       "reason": {
-        "ru": "Два разных «пожалуйста»: por favor и de nada.",
+        "ru": "Два разных «пожалуйста»: por favor, когда просят, и de nada в ответ на спасибо.",
         "en": "De nada: “it is nothing”."
       },
       "mistakes": {
@@ -159,28 +159,28 @@
     {
       "id": "es-sta-005",
       "kind": "word",
-      "before": "Me ",
-      "after": " Pablo.",
+      "before": "Buenas tardes, me ",
+      "after": " Elena Ruiz.",
       "options": [
-        "soy",
         "llamo",
+        "soy",
         "hola"
       ],
       "accepted": [
         "llamo"
       ],
       "translation": {
-        "ru": "Меня зовут Пабло.",
-        "en": "My name is Pablo."
+        "ru": "Добрый день, меня зовут Елена Руис.",
+        "en": "Good afternoon, my name is Elena Ruiz."
       },
       "reason": {
-        "ru": "Me llamo это «меня зовут».",
-        "en": "Me llamo is “my name is”."
+        "ru": "Me llamo: «меня зовут».",
+        "en": "Me llamo: “my name is”."
       },
       "mistakes": {
         "soy": {
-          "ru": "Говорят soy Pablo, без me.",
-          "en": "You say soy Pablo, without me."
+          "ru": "Soy это «я есть», без me: soy Elena.",
+          "en": "Soy is “I am”, with no me: soy Elena."
         },
         "hola": {
           "ru": "Hola это «привет».",
@@ -198,31 +198,31 @@
       "id": "es-sta-006",
       "kind": "word",
       "before": "",
-      "after": ", ¿dónde está el baño?",
+      "after": ", ¿usted es Ana López?",
       "options": [
-        "Perdón",
+        "De nada",
         "Adiós",
-        "De nada"
+        "Perdón"
       ],
       "accepted": [
         "Perdón"
       ],
       "translation": {
-        "ru": "Извините, где туалет?",
-        "en": "Excuse me, where is the toilet?"
+        "ru": "Извините, вы Ана Лопес?",
+        "en": "Excuse me, are you Ana López?"
       },
       "reason": {
-        "ru": "С perdón обращаются к незнакомым.",
-        "en": "Perdón gets a stranger's attention."
+        "ru": "Perdón: так обращаются к незнакомому.",
+        "en": "Perdón: how you stop a stranger politely."
       },
       "mistakes": {
-        "Adiós": {
-          "ru": "Так прощаются.",
-          "en": "This is a goodbye."
-        },
         "De nada": {
-          "ru": "Так отвечают на «спасибо».",
-          "en": "This answers a thank-you."
+          "ru": "De nada это «не за что».",
+          "en": "De nada is “you are welcome”."
+        },
+        "Adiós": {
+          "ru": "Adiós это «до свидания».",
+          "en": "Adiós is “goodbye”."
         }
       },
       "checks": [
@@ -311,32 +311,32 @@
     {
       "id": "es-sta-009",
       "kind": "word",
-      "before": "",
-      "after": ", hasta mañana.",
+      "before": "– ¡",
+      "after": ", papá! – ¡Hasta luego!",
       "options": [
-        "Adiós",
         "Hola",
+        "Adiós",
         "Por favor"
       ],
       "accepted": [
         "Adiós"
       ],
       "translation": {
-        "ru": "До свидания, до завтра.",
-        "en": "Goodbye, see you tomorrow."
+        "ru": "– Пока, папа! – До скорого!",
+        "en": "– Bye, Dad! – See you later!"
       },
       "reason": {
-        "ru": "Hasta mañana это «до завтра».",
-        "en": "Hasta mañana is “until tomorrow”."
+        "ru": "Adiós это «пока, до свидания».",
+        "en": "Adiós is “goodbye”."
       },
       "mistakes": {
         "Hola": {
-          "ru": "Hola говорят при встрече.",
-          "en": "Hola is for meeting."
+          "ru": "Hola это «привет», а здесь прощаются.",
+          "en": "Hola is “hello”, but here they say goodbye."
         },
         "Por favor": {
-          "ru": "Так просят, а не прощаются.",
-          "en": "This is for asking, not for leaving."
+          "ru": "Por favor это «пожалуйста», когда просят.",
+          "en": "Por favor is “please”."
         }
       },
       "checks": [
@@ -390,30 +390,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Muy bien, gracias.",
         "De nada.",
-        "Me llamo Irina."
+        "Sí, por favor.",
+        "Buenas noches."
       ],
       "accepted": [
-        "Me llamo Irina."
+        "Sí, por favor."
       ],
-      "say": "¿Cómo te llamas?",
+      "say": "¿Un té?",
       "translation": {
-        "ru": "Как тебя зовут?",
-        "en": "What is your name?"
+        "ru": "Чаю?",
+        "en": "Some tea?"
       },
       "reason": {
-        "ru": "«Меня зовут Ирина.» Ответ повторяет слово вопроса: llamas, llamo.",
-        "en": "“My name is Irina.” The answer repeats the word of the question: llamas, llamo."
+        "ru": "«Да, пожалуйста». Соглашаются так: sí, por favor.",
+        "en": "“Yes, please.” You accept with sí, por favor."
       },
       "mistakes": {
-        "Muy bien, gracias.": {
-          "ru": "Это «Очень хорошо, спасибо.» Ответ повторяет слово вопроса: llamas, llamo.",
-          "en": "This says “Very well, thank you.” The answer repeats the word of the question: llamas, llamo."
-        },
         "De nada.": {
-          "ru": "Это «Не за что.» Ответ повторяет слово вопроса: llamas, llamo.",
-          "en": "This says “You are welcome.” The answer repeats the word of the question: llamas, llamo."
+          "ru": "Это «Не за что». Так отвечают на спасибо.",
+          "en": "This says “You are welcome.” That answers a thank-you."
+        },
+        "Buenas noches.": {
+          "ru": "Это «Добрый вечер» или «Спокойной ночи».",
+          "en": "This says “Good evening” or “Good night.”"
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "es-sta-013",
       "kind": "listen",
       "accepted": [
-        "Perdón, ¿dónde está el metro?"
+        "Buenas noches, señora Ruiz."
       ],
       "extra": [
-        "una",
-        "señora"
+        "buenos",
+        "días"
       ],
       "translation": {
-        "ru": "Извините, где метро?",
-        "en": "Excuse me, where is the metro?"
+        "ru": "Добрый вечер, сеньора Руис.",
+        "en": "Good evening, Mrs Ruiz."
       },
       "reason": {
-        "ru": "perdón: извините.",
-        "en": "perdón: excuse me, sorry."
+        "ru": "buenas noches: добрый вечер, спокойной ночи.",
+        "en": "buenas noches: good evening, good night."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "es-sta-014",
       "kind": "listen",
       "accepted": [
-        "Buenas tardes, tengo una reserva."
+        "Buenos días, un té, por favor."
       ],
       "extra": [
-        "mañana",
-        "favor"
+        "buenas",
+        "perdón"
       ],
       "translation": {
-        "ru": "Добрый день, у меня бронь.",
-        "en": "Good afternoon, I have a booking."
+        "ru": "Доброе утро, чай, пожалуйста.",
+        "en": "Good morning, a tea, please."
       },
       "reason": {
-        "ru": "buenas tardes: добрый день.",
-        "en": "buenas tardes: good afternoon."
+        "ru": "buenos días: доброе утро, добрый день.",
+        "en": "buenos días: good morning."
       },
       "checks": [
         "dictionary",

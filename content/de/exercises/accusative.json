@@ -9,8 +9,8 @@
     {
       "id": "de-acc-001",
       "kind": "word",
-      "before": "Ich möchte ",
-      "after": " Kaffee.",
+      "before": "Hast du ",
+      "after": " Stift?",
       "options": [
         "ein",
         "eine",
@@ -20,21 +20,21 @@
         "einen"
       ],
       "translation": {
-        "ru": "Я хочу кофе.",
-        "en": "I would like a coffee."
+        "ru": "У тебя есть ручка?",
+        "en": "Do you have a pen?"
       },
       "reason": {
-        "ru": "Der Kaffee мужского рода, поэтому einen.",
-        "en": "Der Kaffee is masculine, so einen."
+        "ru": "Haben кого, что? Der Stift, einen Stift.",
+        "en": "Haben takes Akkusativ: der Stift, einen Stift."
       },
       "mistakes": {
         "ein": {
-          "ru": "Ein остаётся после sein, а здесь ты чего-то хочешь.",
-          "en": "Ein stays after sein. Here you want something."
+          "ru": "Der Stift мужского рода: ein меняется.",
+          "en": "Der Stift is masculine, so ein changes."
         },
         "eine": {
-          "ru": "Eine для женского рода, а Kaffee мужского.",
-          "en": "Eine is for feminine words. Kaffee is masculine."
+          "ru": "Ручка по-русски «она», а der Stift это «он».",
+          "en": "Eine is for feminine words: eine Lampe."
         }
       },
       "checks": [
@@ -123,8 +123,8 @@
     {
       "id": "de-acc-004",
       "kind": "word",
-      "before": "Ich sehe ",
-      "after": " Mann.",
+      "before": "Wir nehmen ",
+      "after": " Zug um zehn.",
       "options": [
         "der",
         "die",
@@ -134,21 +134,21 @@
         "den"
       ],
       "translation": {
-        "ru": "Я вижу мужчину.",
-        "en": "I can see the man."
+        "ru": "Мы поедем на поезде в десять.",
+        "en": "We are taking the train at ten."
       },
       "reason": {
-        "ru": "Der Mann становится den Mann.",
-        "en": "Der Mann turns into den Mann, like he into him."
+        "ru": "Берём что? Der Zug, den Zug.",
+        "en": "We take what? Der Zug, den Zug."
       },
       "mistakes": {
         "der": {
-          "ru": "Der это тот, кто делает сам. А здесь его видят.",
-          "en": "Der is the one who acts. Here somebody sees him."
+          "ru": "Der Zug только тогда, когда он сам что-то делает.",
+          "en": "Der Zug only works when the train does something itself."
         },
         "die": {
-          "ru": "Die для женского рода.",
-          "en": "Die is for feminine words."
+          "ru": "Zug мужского рода, а не женского.",
+          "en": "Zug is masculine, not feminine."
         }
       },
       "checks": [
@@ -237,8 +237,8 @@
     {
       "id": "de-acc-007",
       "kind": "word",
-      "before": "Das ist ",
-      "after": " Tisch.",
+      "before": "Hier ist noch ",
+      "after": " Platz frei.",
       "options": [
         "einen",
         "eine",
@@ -248,21 +248,21 @@
         "ein"
       ],
       "translation": {
-        "ru": "Это стол.",
-        "en": "This is a table."
+        "ru": "Здесь есть ещё одно свободное место.",
+        "en": "There is still one seat free here."
       },
       "reason": {
-        "ru": "После sein артикль как в словаре: ein Tisch.",
-        "en": "After sein the article is the basic one: ein Tisch."
+        "ru": "После ist ничего не меняется: ein Platz.",
+        "en": "After ist nothing changes: ein Platz."
       },
       "mistakes": {
         "einen": {
-          "ru": "После ist предмет только называют, ничего не меняется.",
-          "en": "After ist you only name the thing, so nothing changes."
+          "ru": "Einen было бы после «ищу» или «вижу». А тут место само «есть».",
+          "en": "Einen would follow “I am looking for”. Here the seat simply is there."
         },
         "eine": {
-          "ru": "Eine для женского рода, а Tisch мужского.",
-          "en": "Eine is for feminine words. Tisch is masculine."
+          "ru": "Der Platz мужского рода.",
+          "en": "Der Platz is masculine."
         }
       },
       "checks": [
@@ -313,32 +313,32 @@
     {
       "id": "de-acc-009",
       "kind": "word",
-      "before": "Das Geschenk ist für ",
-      "after": " Vater.",
+      "before": "Die Blumen sind für ",
+      "after": " Lehrerin.",
       "options": [
+        "die",
         "den",
-        "der",
-        "die"
+        "der"
       ],
       "accepted": [
-        "den"
+        "die"
       ],
       "translation": {
-        "ru": "Подарок для папы.",
-        "en": "The present is for the father."
+        "ru": "Цветы для учительницы.",
+        "en": "The flowers are for the teacher."
       },
       "reason": {
-        "ru": "После für всегда Akkusativ: für den Vater.",
-        "en": "Für always takes the Akkusativ: für den Vater."
+        "ru": "Für всегда с Akkusativ. Женский род в нём не меняется.",
+        "en": "Für always takes Akkusativ. Feminine words do not change there."
       },
       "mistakes": {
-        "der": {
-          "ru": "После für артикль der меняется.",
-          "en": "After für the article der changes."
+        "den": {
+          "ru": "Den для мужского рода: für den Lehrer.",
+          "en": "Den is masculine: für den Lehrer."
         },
-        "die": {
-          "ru": "Die для женского рода: für die Mutter.",
-          "en": "Die is for feminine words: für die Mutter."
+        "der": {
+          "ru": "После für нужен Akkusativ, а в нём die остаётся die.",
+          "en": "Für takes Akkusativ, and there die stays die."
         }
       },
       "checks": [

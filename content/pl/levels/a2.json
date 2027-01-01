@@ -70,6 +70,16 @@
             "pl.words.feelings",
             "pl.sentence.comparison"
           ]
+        },
+        {
+          "text": {
+            "ru": "решить дело в учреждении",
+            "en": "get things done at an office"
+          },
+          "example": "Chciałbym złożyć wniosek.",
+          "topics": [
+            "pl.words.office"
+          ]
         }
       ]
     },
@@ -97,7 +107,9 @@
           "example": "Tu nie wolno palić.",
           "topics": [
             "pl.words.signs",
-            "pl.verb.imperative"
+            "pl.verb.imperative",
+            "pl.verb.modals",
+            "pl.words.office"
           ]
         }
       ]
@@ -117,6 +129,26 @@
           "topics": [
             "pl.case.dative",
             "pl.case.vocative"
+          ]
+        },
+        {
+          "text": {
+            "ru": "можно, нужно, следует",
+            "en": "can, must, should"
+          },
+          "example": "Trzeba zadzwonić. Nie wolno parkować.",
+          "topics": [
+            "pl.verb.modals"
+          ]
+        },
+        {
+          "text": {
+            "ru": "идти и ехать: сейчас и обычно",
+            "en": "going: now and usually"
+          },
+          "example": "Idę do pracy. Chodzę do szkoły.",
+          "topics": [
+            "pl.verb.going"
           ]
         },
         {
@@ -341,7 +373,7 @@
             },
             {
               "speaker": "Właścicielka",
-              "text": "Dwa tysiące pięćset złotych miesięcznie i prąd."
+              "text": "Dwa tysiące pięćset złotych miesięcznie plus prąd."
             },
             {
               "speaker": "Klient",
@@ -471,6 +503,74 @@
               "topic": "pl.words.travel"
             }
           ]
+        },
+        {
+          "id": "announcements",
+          "title": {
+            "ru": "Объявления",
+            "en": "Announcements"
+          },
+          "lines": [
+            {
+              "speaker": "Dworzec",
+              "text": "Uwaga, autobus do Lublina odjedzie dziś za piętnaście szósta ze stanowiska czwartego."
+            },
+            {
+              "speaker": "Sklep",
+              "text": "Drodzy klienci, za kwadrans zamykamy sklep. Prosimy podejść do kasy."
+            },
+            {
+              "speaker": "Poczta głosowa",
+              "text": "Tu numer dwieście osiem, trzysta czternaście, dziewięćdziesiąt. Proszę zostawić wiadomość."
+            }
+          ],
+          "questions": [
+            {
+              "id": "1",
+              "text": "O której odjedzie autobus?",
+              "options": [
+                "O 5:45",
+                "O 6:15",
+                "O 5:15"
+              ],
+              "answer": "O 5:45",
+              "why": {
+                "ru": "za piętnaście szósta: без пятнадцати шесть.",
+                "en": "za piętnaście szósta is a quarter to six."
+              },
+              "topic": "pl.number.time"
+            },
+            {
+              "id": "2",
+              "text": "Co mają zrobić klienci?",
+              "options": [
+                "Wrócić jutro",
+                "Zapłacić za zakupy",
+                "Czekać kwadrans"
+              ],
+              "answer": "Zapłacić za zakupy",
+              "why": {
+                "ru": "Просят подойти к кассе: магазин закроется через пятнадцать минут.",
+                "en": "They are asked to go to the till: the shop closes in fifteen minutes."
+              },
+              "topic": "pl.words.services"
+            },
+            {
+              "id": "3",
+              "text": "Jaki to numer?",
+              "options": [
+                "208 304 90",
+                "280 314 19",
+                "208 314 90"
+              ],
+              "answer": "208 314 90",
+              "why": {
+                "ru": "czternaście это 14, а cztery 4. dziewięćdziesiąt это 90, dziewiętnaście 19.",
+                "en": "czternaście is 14, cztery is 4. dziewięćdziesiąt is 90, dziewiętnaście is 19."
+              },
+              "topic": "pl.number.count"
+            }
+          ]
         }
       ]
     },
@@ -491,7 +591,7 @@
           "lines": [
             {
               "speaker": null,
-              "text": "Dzień dobry, Pani Nowak!"
+              "text": "Szanowna Pani!"
             },
             {
               "speaker": null,

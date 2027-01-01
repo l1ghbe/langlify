@@ -18,8 +18,8 @@
     {
       "id": "pl-ntr-001",
       "kind": "word",
-      "before": "Latem jedziemy nad ",
-      "after": ".",
+      "before": "W lipcu ",
+      "after": " jest dość ciepłe.",
       "options": [
         "drzewo",
         "niebo",
@@ -29,12 +29,12 @@
         "morze"
       ],
       "translation": {
-        "ru": "Летом мы едем на море.",
-        "en": "In summer we go to the seaside."
+        "ru": "В июле море довольно тёплое.",
+        "en": "In July the sea is quite warm."
       },
       "reason": {
-        "ru": "«На море» по-польски nad morze, «над море».",
-        "en": "To the seaside is nad morze."
+        "ru": "Morze это море.",
+        "en": "Morze means sea."
       },
       "mistakes": {
         "drzewo": {
@@ -43,7 +43,7 @@
         },
         "niebo": {
           "ru": "Niebo это небо.",
-          "en": "Niebo means: the sky."
+          "en": "Niebo means: sky."
         }
       },
       "checks": [
@@ -56,7 +56,7 @@
     {
       "id": "pl-ntr-002",
       "kind": "word",
-      "before": "Zbieramy grzyby w ",
+      "before": "Zgubiliśmy się w ",
       "after": ".",
       "options": [
         "koniu",
@@ -67,21 +67,21 @@
         "lesie"
       ],
       "translation": {
-        "ru": "Мы собираем грибы в лесу.",
-        "en": "We pick mushrooms in the forest."
+        "ru": "Мы заблудились в лесу.",
+        "en": "We got lost in the forest."
       },
       "reason": {
-        "ru": "Las, но w lesie: a меняется на e.",
-        "en": "Las, but w lesie: a turns into e."
+        "ru": "Las это лес, а «в лесу» w lesie.",
+        "en": "Las means forest. “In the forest” is w lesie."
       },
       "mistakes": {
         "koniu": {
-          "ru": "Koniu от слова koń: лошадь.",
-          "en": "Koniu comes from koń: horse."
+          "ru": "Koń это лошадь.",
+          "en": "Koń means: horse."
         },
         "śniegu": {
-          "ru": "Śniegu от слова śnieg: снег.",
-          "en": "Śniegu comes from śnieg: snow."
+          "ru": "Śnieg это снег.",
+          "en": "Śnieg means: snow."
         }
       },
       "checks": [
@@ -401,30 +401,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Nad morze.",
-        "W lesie.",
-        "Na dwa tygodnie."
+        "Niedźwiedzi i wilków.",
+        "Nad jeziorem.",
+        "Od środy do piątku."
       ],
       "accepted": [
-        "Nad morze."
+        "Niedźwiedzi i wilków."
       ],
-      "say": "Dokąd jedziecie latem?",
+      "say": "Czego się boisz w górach?",
       "translation": {
-        "ru": "Куда вы едете летом?",
-        "en": "Where are you going in summer?"
+        "ru": "Чего ты боишься в горах?",
+        "en": "What are you afraid of in the mountains?"
       },
       "reason": {
-        "ru": "«На море.» Dokąd это «куда». W lesie отвечает на «где».",
-        "en": "“To the seaside.” Dokąd is “where to”. W lesie says where somebody is."
+        "ru": "«Медведей и волков.» Спрашивают, чего ты боишься.",
+        "en": "“Bears and wolves.” The question is what you are afraid of."
       },
       "mistakes": {
-        "W lesie.": {
-          "ru": "Это «В лесу.» Dokąd это «куда». W lesie отвечает на «где».",
-          "en": "This says “In the forest.” Dokąd is “where to”. W lesie says where somebody is."
+        "Nad jeziorem.": {
+          "ru": "Это «У озера.» Так отвечают на «где?».",
+          "en": "This says “By the lake.” It answers “where?”."
         },
-        "Na dwa tygodnie.": {
-          "ru": "Это «На две недели.» Dokąd это «куда». W lesie отвечает на «где».",
-          "en": "This says “For two weeks.” Dokąd is “where to”. W lesie says where somebody is."
+        "Od środy do piątku.": {
+          "ru": "Это «Со среды до пятницы.» Так отвечают на «когда?».",
+          "en": "This says “From Wednesday to Friday.” It answers “when?”."
         }
       },
       "checks": [
@@ -477,19 +477,19 @@
       "id": "pl-ntr-013",
       "kind": "listen",
       "accepted": [
-        "Dzieci bawią się na plaży."
+        "Krowy jedzą trawę nad rzeką."
       ],
       "extra": [
-        "koniu",
-        "jedziemy"
+        "krowa",
+        "trawa"
       ],
       "translation": {
-        "ru": "Дети играют на пляже.",
-        "en": "The children are playing on the beach."
+        "ru": "Коровы едят траву у реки.",
+        "en": "The cows are eating grass by the river."
       },
       "reason": {
-        "ru": "plaża: пляж.",
-        "en": "plaża: beach."
+        "ru": "krowy: коровы.",
+        "en": "krowy: cows."
       },
       "checks": [
         "dictionary",
@@ -502,19 +502,19 @@
       "id": "pl-ntr-014",
       "kind": "listen",
       "accepted": [
-        "Pod domem stoi stare drzewo."
+        "W nocy księżyc świeci nad jeziorem."
       ],
       "extra": [
-        "jeździć",
-        "duży"
+        "miesiąc",
+        "jezioro"
       ],
       "translation": {
-        "ru": "Возле дома стоит старое дерево.",
-        "en": "There is an old tree by the house."
+        "ru": "Ночью луна светит над озером.",
+        "en": "At night the moon shines over the lake."
       },
       "reason": {
-        "ru": "drzewo: дерево.",
-        "en": "drzewo: tree."
+        "ru": "księżyc: луна. А miesiąc это месяц в календаре.",
+        "en": "księżyc: moon. Miesiąc is a month."
       },
       "checks": [
         "dictionary",

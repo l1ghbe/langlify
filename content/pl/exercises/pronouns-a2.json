@@ -8,8 +8,8 @@
     {
       "id": "pl-prb-001",
       "kind": "word",
-      "before": "Znam ",
-      "after": " od roku.",
+      "before": "Gdzie jest Tomek? Nie widzę ",
+      "after": ".",
       "options": [
         "mu",
         "on",
@@ -19,21 +19,21 @@
         "go"
       ],
       "translation": {
-        "ru": "Я знаю его год.",
-        "en": "I have known him for a year."
+        "ru": "Где Томек? Я его не вижу.",
+        "en": "Where is Tomek? I cannot see him."
       },
       "reason": {
-        "ru": "Знаю кого? Его: go.",
-        "en": "I know whom? Him: go."
+        "ru": "Вижу кого? Go, «его».",
+        "en": "The person you see is go, “him”."
       },
       "mistakes": {
         "mu": {
           "ru": "Mu это «ему»: daję mu.",
-          "en": "Mu is “to him”: daję mu."
+          "en": "Mu means “to him”: daję mu."
         },
         "on": {
-          "ru": "On это «он»: on pracuje.",
-          "en": "On is “he”: on pracuje."
+          "ru": "On это «он».",
+          "en": "On means “he”."
         }
       },
       "checks": [
@@ -84,8 +84,8 @@
     {
       "id": "pl-prb-003",
       "kind": "word",
-      "before": "Pomagam ",
-      "after": " w domu.",
+      "before": "Kasia ma urodziny, kupię ",
+      "after": " kwiaty.",
       "options": [
         "jej",
         "ją",
@@ -95,12 +95,12 @@
         "jej"
       ],
       "translation": {
-        "ru": "Я помогаю ей дома.",
-        "en": "I help her at home."
+        "ru": "У Каси день рождения, я куплю ей цветы.",
+        "en": "It is Kasia’s birthday, I will buy her flowers."
       },
       "reason": {
-        "ru": "Помогаю кому? Ей: jej.",
-        "en": "Pomagam asks “to whom”: jej."
+        "ru": "Куплю кому? Jej, «ей».",
+        "en": "You buy something “to her”: jej."
       },
       "mistakes": {
         "ją": {
@@ -108,8 +108,8 @@
           "en": "Ją is for “I see her”: widzę ją."
         },
         "ona": {
-          "ru": "Ona это «она»: ona śpi.",
-          "en": "Ona is “she”: ona śpi."
+          "ru": "Ona это «она».",
+          "en": "Ona means “she”."
         }
       },
       "checks": [
@@ -160,7 +160,7 @@
     {
       "id": "pl-prb-005",
       "kind": "word",
-      "before": "Pójdziesz ze ",
+      "before": "Kto chce zatańczyć ze ",
       "after": "?",
       "options": [
         "mnie",
@@ -171,12 +171,12 @@
         "mną"
       ],
       "translation": {
-        "ru": "Пойдёшь со мной?",
-        "en": "Will you come with me?"
+        "ru": "Кто хочет потанцевать со мной?",
+        "en": "Who wants to dance with me?"
       },
       "reason": {
-        "ru": "С кем? Со мной: ze mną.",
-        "en": "With whom? Ze mną."
+        "ru": "С кем? Ze mną, «со мной».",
+        "en": "“With me” is ze mną."
       },
       "mistakes": {
         "mnie": {
@@ -185,7 +185,7 @@
         },
         "mi": {
           "ru": "Mi это «мне»: daj mi.",
-          "en": "Mi is “to me”: daj mi."
+          "en": "Mi means “to me”: daj mi."
         }
       },
       "checks": [
@@ -350,8 +350,8 @@
     {
       "id": "pl-prb-010",
       "kind": "word",
-      "before": "Dziękuję ",
-      "after": " za pomoc!",
+      "before": "Czy smakuje ",
+      "after": " zupa?",
       "options": [
         "pan",
         "pana",
@@ -361,21 +361,21 @@
         "panu"
       ],
       "translation": {
-        "ru": "Спасибо вам за помощь! (Мужчине.)",
-        "en": "Thank you for your help! (To a man.)"
+        "ru": "Вам нравится суп? (Мужчине.)",
+        "en": "Do you like the soup? (To a man.)"
       },
       "reason": {
-        "ru": "Спасибо кому? Panu.",
-        "en": "Thanks to whom? Panu."
+        "ru": "Нравится кому? Panu, «вам».",
+        "en": "Polish says “does it taste good to you”: panu."
       },
       "mistakes": {
         "pan": {
-          "ru": "Pan только называет: pan mówi.",
-          "en": "Pan is for the man who acts: pan mówi."
+          "ru": "Pan это «вы» как тот, кто делает: Pan je zupę.",
+          "en": "Pan is for the one who does something: pan je zupę."
         },
         "pana": {
-          "ru": "Pana это «вас»: znam pana.",
-          "en": "Pana is for “I know you”: znam pana."
+          "ru": "Pana это «вас»: widzę pana.",
+          "en": "Pana is for “I see you”: widzę pana."
         }
       },
       "checks": [
@@ -393,7 +393,10 @@
         "Mama mi kupiła kurtkę.",
         "Kurtkę kupiła mi mama.",
         "Kurtkę mama mi kupiła.",
-        "Kupiła mi mama kurtkę."
+        "Kupiła mi mama kurtkę.",
+        "Kurtkę mi kupiła mama.",
+        "Kupiła mi kurtkę mama.",
+        "Mama kurtkę mi kupiła."
       ],
       "extra": [
         "mnie"
@@ -445,16 +448,17 @@
       "id": "pl-prb-013",
       "kind": "correct",
       "accepted": [
-        "Widzę ją codziennie."
+        "Zaprosiłem ją na kolację.",
+        "Zaprosiłam ją na kolację."
       ],
-      "wrong": "Widzę jej codziennie.",
+      "wrong": "Zaprosiłem jej na kolację.",
       "translation": {
-        "ru": "Я вижу её каждый день.",
-        "en": "I see her every day."
+        "ru": "Я пригласил её на ужин.",
+        "en": "I invited her to dinner."
       },
       "reason": {
-        "ru": "Вижу кого? Её: ją.",
-        "en": "I see whom? Her: ją."
+        "ru": "Пригласил кого? Ją, «её». А jej это «ей».",
+        "en": "The person you invite is ją. Jej is “to her”."
       },
       "checks": [
         "dictionary",

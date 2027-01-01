@@ -195,6 +195,7 @@
             "pl.sentence.pronouns.a2",
             "pl.words.invite",
             "pl.words.phone",
+            "pl.verb.modals",
             "pl.verb.conditional"
           ]
         },
@@ -220,6 +221,7 @@
             "pl.verb.aspect",
             "pl.words.home",
             "pl.words.services",
+            "pl.words.office",
             "pl.number.order",
             "pl.number.date"
           ]
@@ -244,6 +246,7 @@
           },
           "parts": [
             "pl.case.genitive.a2",
+            "pl.verb.going",
             "pl.words.travel",
             "pl.words.sights",
             "pl.words.nature"
@@ -307,6 +310,7 @@
             "pl.verb.motion",
             "pl.verb.aspect.b1",
             "pl.words.story",
+            "pl.sentence.when",
             "pl.sentence.reported",
             "pl.words.relations"
           ]
@@ -318,6 +322,7 @@
           },
           "parts": [
             "pl.case.genitive.b1",
+            "pl.verb.government",
             "pl.words.money",
             "pl.sentence.conditions",
             "pl.words.repair"
@@ -331,7 +336,9 @@
           "parts": [
             "pl.sentence.which",
             "pl.words.letter",
-            "pl.number.people"
+            "pl.verb.passive",
+            "pl.number.people",
+            "pl.number.cases"
           ]
         },
         {
@@ -341,6 +348,7 @@
           },
           "parts": [
             "pl.words.culture",
+            "pl.verb.participles",
             "pl.words.environment",
             "pl.words.society",
             "pl.words.colours.b1"
@@ -725,6 +733,27 @@
           ]
         },
         {
+          "code": "pl.verb.modals",
+          "name": "muszę, mogę, trzeba",
+          "title": {
+            "ru": "Надо, можно и нельзя",
+            "en": "Must, may and should"
+          },
+          "example": {
+            "text": "Muszę kupi[ć] mleko.",
+            "translation": {
+              "ru": "Мне надо купить молоко.",
+              "en": "I have to buy milk."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.verb.modals",
+              "level": "A2"
+            }
+          ]
+        },
+        {
           "code": "pl.verb.aspect",
           "name": "aspekt",
           "title": {
@@ -800,6 +829,27 @@
           ]
         },
         {
+          "code": "pl.verb.going",
+          "name": "idę i chodzę",
+          "title": {
+            "ru": "Идти и ехать",
+            "en": "On foot and by transport"
+          },
+          "example": {
+            "text": "Id[ę] do piekarni.",
+            "translation": {
+              "ru": "Я иду в булочную.",
+              "en": "I am going to the bakery."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.verb.going",
+              "level": "A2"
+            }
+          ]
+        },
+        {
           "code": "pl.verb.motion",
           "name": "wyjść, przyjść, wejść",
           "title": {
@@ -816,6 +866,69 @@
           "parts": [
             {
               "code": "pl.verb.motion",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.verb.government",
+          "name": "czekać na, zależeć od",
+          "title": {
+            "ru": "Глагол и его предлог",
+            "en": "Verbs and their prepositions"
+          },
+          "example": {
+            "text": "Czekam [na] windę.",
+            "translation": {
+              "ru": "Я жду лифт.",
+              "en": "I am waiting for the lift."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.verb.government",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.verb.passive",
+          "name": "zbudowany, zamknięto",
+          "title": {
+            "ru": "Построен, закрыто",
+            "en": "Built, closed"
+          },
+          "example": {
+            "text": "Ten most został zbudowa[ny] w 1970 roku.",
+            "translation": {
+              "ru": "Этот мост был построен в 1970 году.",
+              "en": "This bridge was built in 1970."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.verb.passive",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.verb.participles",
+          "name": "czytając, czytanie",
+          "title": {
+            "ru": "Читая, читающий, чтение",
+            "en": "Reading, in three ways"
+          },
+          "example": {
+            "text": "Idą[c] do domu, myślę o kolacji.",
+            "translation": {
+              "ru": "Идя домой, я думаю об ужине.",
+              "en": "Walking home, I think about supper."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.verb.participles",
               "level": "B1"
             }
           ]
@@ -1358,6 +1471,27 @@
           ]
         },
         {
+          "code": "pl.words.office",
+          "name": "w urzędzie",
+          "title": {
+            "ru": "В учреждении",
+            "en": "At the office"
+          },
+          "example": {
+            "text": "Gdzie są [wnioski]?",
+            "translation": {
+              "ru": "Где бланки заявлений?",
+              "en": "Where are the application forms?"
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.words.office",
+              "level": "A2"
+            }
+          ]
+        },
+        {
           "code": "pl.words.sights",
           "name": "zwiedzanie",
           "title": {
@@ -1888,6 +2022,27 @@
               "level": "B1"
             }
           ]
+        },
+        {
+          "code": "pl.number.cases",
+          "name": "z dwoma, o trzech",
+          "title": {
+            "ru": "Числа в падежах",
+            "en": "Numbers in other cases"
+          },
+          "example": {
+            "text": "Mieszkam z dw[oma] kolegami.",
+            "translation": {
+              "ru": "Я живу с двумя приятелями.",
+              "en": "I live with two friends."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.number.cases",
+              "level": "B1"
+            }
+          ]
         }
       ]
     },
@@ -2139,6 +2294,27 @@
           "parts": [
             {
               "code": "pl.sentence.which",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "pl.sentence.when",
+          "name": "zanim, dopóki, aż",
+          "title": {
+            "ru": "Прежде чем, пока, как только",
+            "en": "Before, while, until"
+          },
+          "example": {
+            "text": "[Zanim] wyjdziesz, zgaś światło.",
+            "translation": {
+              "ru": "Прежде чем уйти, погаси свет.",
+              "en": "Before you leave, turn off the light."
+            }
+          },
+          "parts": [
+            {
+              "code": "pl.sentence.when",
               "level": "B1"
             }
           ]

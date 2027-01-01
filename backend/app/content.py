@@ -1,6 +1,7 @@
 """Course content: reads JSON files, validates them and copies them into the database."""
 
 import re
+from collections.abc import Sequence
 from datetime import date
 from functools import lru_cache
 from hashlib import sha256
@@ -311,6 +312,15 @@ class RuleTable(StrictModel):
     rows: list[TableRow] = Field(min_length=2)
 
 
+class PagePhrase(StrictModel):
+    """Something to say in life, ready to use. It shows the topic at work after the page is read."""
+
+    text: str = Field(min_length=1)
+    translation: LocalizedText
+    # What else to know about it: when it is said, or what a word in it means.
+    note: LocalizedText | None = None
+
+
 class RulePage(StrictModel):
     """When do I need this, and what do I change? The parts are described in SPEC, "Rule pages"."""
 
@@ -329,14 +339,17 @@ class RulePage(StrictModel):
     # For topics that are neither nouns by gender nor verbs by person.
     tables: list[RuleTable] = []
     traps: list[RulePoint] = Field(min_length=1)
+    phrases: list[PagePhrase] = []
     sources: list[str] = Field(min_length=1)
     checks: list[Check] = []
     human_reviewed: bool = False
 
     @model_validator(mode="after")
-    def has_one_kind_of_table(self) -> Self:
-        kinds = [self.endings is not None, bool(self.conjugations), bool(self.tables)]
-        if sum(kinds) != 1:
+    def has_tables(self) -> Self:
+        """Other tables may stand next to either: "tę nową kawę" next to "kawę"."""
+        if self.endings and self.conjugations:
+            raise ValueError(f"{self.skill}: endings of nouns and of verbs need two topics")
+        if not (self.endings or self.conjugations or self.tables):
             raise ValueError(f"{self.skill}: a rule needs endings, conjugations or tables")
         return self
 
@@ -381,6 +394,7 @@ class WordPage(StrictModel):
     title: LocalizedText
     about: LocalizedText
     words: list[Word] = Field(min_length=1)
+    phrases: list[PagePhrase] = []
     sources: list[str] = Field(min_length=1)
     checks: list[Check] = []
     human_reviewed: bool = False
@@ -411,6 +425,7 @@ class LetterPage(StrictModel):
     title: LocalizedText
     about: LocalizedText
     groups: list[LetterGroup] = Field(min_length=1)
+    phrases: list[PagePhrase] = []
     sources: list[str] = Field(min_length=1)
     checks: list[Check] = []
     human_reviewed: bool = False
@@ -1123,6 +1138,8 @@ class Course(StrictModel):
 class Content(NamedTuple):
     courses: list[Course]
     skills: list[SkillFile]
+    # More phrases for the same topics. They are optional.
+    more: list[SkillFile]
     rules: list[RulePage]
     words: list[WordPage]
     letters: list[LetterPage]
@@ -1148,6 +1165,7 @@ def read_content(content_dir: Path, language: str = "*") -> Content:
     """Every folder is a language. Nothing here depends on which one."""
     courses = _read(content_dir, f"{language}/course.json", Course)
     skills = _read(content_dir, f"{language}/exercises/*.json", SkillFile)
+    more = _read(content_dir, f"{language}/more/*.json", SkillFile)
     rules = _read(content_dir, f"{language}/rules/*.json", RulePage)
     words = _read(content_dir, f"{language}/words/*.json", WordPage)
     letters = _read(content_dir, f"{language}/letters/*.json", LetterPage)
@@ -1178,6 +1196,7 @@ def read_content(content_dir: Path, language: str = "*") -> Content:
     content = Content(
         courses,
         skills,
+        more,
         rules,
         words,
         letters,
@@ -1197,11 +1216,14 @@ def read_content(content_dir: Path, language: str = "*") -> Content:
     topics = [topic.code for course in courses for topic in course.topics]
     if _has_repeats(topics) or _has_repeats(parts):
         raise ValueError("codes of topics and of their parts must be unique")
-    if _has_repeats([exercise.id for file in skills for exercise in file.exercises]):
+    if _has_repeats([exercise.id for file in [*skills, *more] for exercise in file.exercises]):
         raise ValueError("exercise ids must be unique")
     written = sorted(file.skill for file in skills)
     if sorted(page.skill for page in content.pages) != written or _has_repeats(written):
         raise ValueError("every topic with exercises needs exactly one page to read")
+    extended = [file.skill for file in more]
+    if set(extended) - set(written) or _has_repeats(extended):
+        raise ValueError("more practice needs a topic with exercises, and only one file for each")
     if unknown := set(written) - set(parts):
         raise ValueError(f"topics missing from course.json: {sorted(unknown)}")
     if sorted(page.exam for page in exams) != sorted(
@@ -1255,6 +1277,9 @@ def read_content(content_dir: Path, language: str = "*") -> Content:
 
 def load_content(session: Session, content: Content) -> None:
     """Safe to run again: changed items are updated, removed ones are hidden."""
+    # Drills are made of this module's models, so it cannot import them at the top.
+    from app.drills import word_drill
+
     session.execute(update(Exercise).values(is_active=False))
     session.execute(update(Skill).values(topic_code=None))
     session.execute(delete(Rule))
@@ -1275,18 +1300,11 @@ def load_content(session: Session, content: Content) -> None:
         page = next(item for item in content.languages if item.language == course.language)
         _load_course(session, course, page, exam_pages, level_pages, comparisons, tenses)
     for file in content.skills:
-        for position, exercise in enumerate(file.exercises):
-            row = {
-                "id": exercise.id,
-                "skill_code": file.skill,
-                "position": position,
-                "kind": exercise.kind,
-                "payload": exercise.model_dump(),
-                "is_active": True,
-            }
-            session.execute(
-                insert(Exercise).values(row).on_conflict_do_update(index_elements=["id"], set_=row)
-            )
+        _load_exercises(session, file.skill, file.exercises, is_extra=False)
+    for file in content.more:
+        _load_exercises(session, file.skill, file.exercises, is_extra=True)
+    for words in content.words:
+        _load_exercises(session, words.skill, word_drill(words), is_extra=True)
     session.add_all(
         Story(
             code=story.story,
@@ -1309,6 +1327,35 @@ def load_content(session: Session, content: Content) -> None:
     )
     session.add_all(
         Rule(skill_code=page.skill, payload=page.model_dump()) for page in content.pages
+    )
+
+
+def _load_exercises(
+    session: Session,
+    skill: str,
+    exercises: Sequence[ChoiceExercise | SentenceExercise],
+    *,
+    is_extra: bool,
+) -> None:
+    rows = [
+        {
+            "id": exercise.id,
+            "skill_code": skill,
+            "position": position,
+            "kind": exercise.kind,
+            "payload": exercise.model_dump(),
+            "is_active": True,
+            "is_extra": is_extra,
+        }
+        for position, exercise in enumerate(exercises)
+    ]
+    if not rows:
+        return
+    new = insert(Exercise).values(rows)
+    session.execute(
+        new.on_conflict_do_update(
+            index_elements=["id"], set_={name: new.excluded[name] for name in rows[0]}
+        )
     )
 
 
@@ -1440,4 +1487,8 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    # Started as a script, this file is "__main__", and the drills import "app.content": two copies
+    # of every class. The work is done by the copy that the drills know.
+    from app.content import main as load
+
+    load()

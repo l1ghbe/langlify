@@ -7,32 +7,32 @@
     {
       "id": "es-msg-001",
       "kind": "word",
-      "before": "Hola, Luis: ¿",
-      "after": " tal?",
+      "before": "¡",
+      "after": " luego, chicos! Tengo que ir a casa.",
       "options": [
-        "cómo",
-        "quién",
-        "qué"
+        "Hola",
+        "Desde",
+        "Hasta"
       ],
       "accepted": [
-        "qué"
+        "Hasta"
       ],
       "translation": {
-        "ru": "Привет, Луис! Как дела?",
-        "en": "Hi Luis, how are you?"
+        "ru": "Пока, ребята! Мне пора домой.",
+        "en": "See you later, guys! I have to go home."
       },
       "reason": {
-        "ru": "¿Qué tal? короче, чем ¿cómo estás?",
-        "en": "¿Qué tal? is shorter than ¿cómo estás?"
+        "ru": "Hasta luego: дословно «до потом».",
+        "en": "Hasta luego: word for word “until later”."
       },
       "mistakes": {
-        "cómo": {
-          "ru": "Готовая фраза: ¿qué tal?",
-          "en": "A fixed phrase: ¿qué tal?"
+        "Hola": {
+          "ru": "Hola это «привет», а ты уходишь.",
+          "en": "Hola is “hello”, but you are leaving."
         },
-        "quién": {
-          "ru": "Готовая фраза: ¿qué tal?",
-          "en": "A fixed phrase: ¿qué tal?"
+        "Desde": {
+          "ru": "Desde это «начиная с».",
+          "en": "Desde is “since”."
         }
       },
       "checks": [
@@ -121,32 +121,32 @@
     {
       "id": "es-msg-004",
       "kind": "word",
-      "before": "Fecha de ",
-      "after": ": 4/7/1998.",
+      "before": "En el formulario piden el nombre y el lugar de ",
+      "after": ".",
       "options": [
+        "nacimiento",
         "nacionalidad",
-        "mensaje",
-        "nacimiento"
+        "mensaje"
       ],
       "accepted": [
         "nacimiento"
       ],
       "translation": {
-        "ru": "Дата рождения: 4.07.1998.",
-        "en": "Date of birth: 4/7/1998."
+        "ru": "В анкете просят имя и место рождения.",
+        "en": "The form asks for your name and place of birth."
       },
       "reason": {
-        "ru": "Сначала день, потом месяц, как в русском.",
-        "en": "The day comes first: 4/7 is the fourth of July."
+        "ru": "Nacimiento это «рождение», от nacer, «родиться».",
+        "en": "Nacimiento is “birth”, from nacer, to be born."
       },
       "mistakes": {
         "nacionalidad": {
-          "ru": "Nacionalidad это гражданство.",
-          "en": "Nacionalidad is nationality."
+          "ru": "Nacionalidad это «гражданство».",
+          "en": "Nacionalidad is “nationality”."
         },
         "mensaje": {
-          "ru": "Mensaje это сообщение.",
-          "en": "Mensaje is a message."
+          "ru": "Mensaje это «сообщение».",
+          "en": "Mensaje is “message”."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "es-msg-013",
       "kind": "listen",
       "accepted": [
-        "Tiene que rellenar este formulario."
+        "Firme aquí y escriba la fecha."
       ],
       "extra": [
-        "fecha",
-        "pasaporte"
+        "firma",
+        "fiesta"
       ],
       "translation": {
-        "ru": "Вам нужно заполнить этот бланк.",
-        "en": "You have to fill in this form."
+        "ru": "Подпишите здесь и напишите дату.",
+        "en": "Sign here and write the date."
       },
       "reason": {
-        "ru": "rellenar: заполнять.",
-        "en": "rellenar: fill in."
+        "ru": "firmar: подписывать.",
+        "en": "firmar: to sign."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "es-msg-014",
       "kind": "listen",
       "accepted": [
-        "Falta la fecha de nacimiento."
+        "¿Me das tu correo, por favor?"
       ],
       "extra": [
-        "calle",
-        "pasaporte"
+        "su",
+        "dar"
       ],
       "translation": {
-        "ru": "Не хватает даты рождения.",
-        "en": "The date of birth is missing."
+        "ru": "Дашь мне свою почту, пожалуйста?",
+        "en": "Can you give me your email, please?"
       },
       "reason": {
-        "ru": "la fecha de nacimiento: дата рождения.",
-        "en": "la fecha de nacimiento: date of birth."
+        "ru": "el correo: почта, электронный адрес.",
+        "en": "el correo: email."
       },
       "checks": [
         "dictionary",

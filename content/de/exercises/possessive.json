@@ -9,8 +9,8 @@
     {
       "id": "de-pos-001",
       "kind": "word",
-      "before": "Das ist ",
-      "after": " Schwester.",
+      "before": "Ich liebe ",
+      "after": " Arbeit.",
       "options": [
         "mein",
         "meinen",
@@ -20,21 +20,21 @@
         "meine"
       ],
       "translation": {
-        "ru": "Это моя сестра.",
-        "en": "This is my sister."
+        "ru": "Я люблю свою работу.",
+        "en": "I love my job."
       },
       "reason": {
-        "ru": "Eine Schwester, значит meine Schwester.",
-        "en": "Eine Schwester, so meine Schwester."
+        "ru": "Die Arbeit, meine Arbeit. Отдельного слова «свой» нет.",
+        "en": "Die Arbeit, meine Arbeit."
       },
       "mistakes": {
         "mein": {
-          "ru": "Die Schwester, поэтому нужно -e.",
-          "en": "Die Schwester needs -e."
+          "ru": "Die Arbeit женского рода: нужна -e.",
+          "en": "Die Arbeit is feminine: you need -e."
         },
         "meinen": {
-          "ru": "Meinen для мужского рода в Akkusativ.",
-          "en": "Meinen is for masculine words in Akkusativ."
+          "ru": "Meinen для мужского рода: meinen Beruf.",
+          "en": "Meinen is masculine: meinen Beruf."
         }
       },
       "checks": [
@@ -161,8 +161,8 @@
     {
       "id": "de-pos-005",
       "kind": "word",
-      "before": "Ich suche ",
-      "after": " Pass.",
+      "before": "Kennst du ",
+      "after": " Mann?",
       "options": [
         "mein",
         "meinen",
@@ -172,21 +172,21 @@
         "meinen"
       ],
       "translation": {
-        "ru": "Я ищу свой паспорт.",
-        "en": "I am looking for my passport."
+        "ru": "Ты знаешь моего мужа?",
+        "en": "Do you know my husband?"
       },
       "reason": {
-        "ru": "Einen Pass, значит meinen Pass.",
-        "en": "Einen Pass, so meinen Pass."
+        "ru": "Den Mann, meinen Mann.",
+        "en": "Den Mann, meinen Mann."
       },
       "mistakes": {
         "mein": {
-          "ru": "Pass мужского рода, а после «ищу» mein превращается в meinen.",
-          "en": "Pass is masculine, and after “look for” mein becomes meinen."
+          "ru": "Знать кого? Мужской род меняется: meinen.",
+          "en": "“Know” whom? The masculine changes: meinen."
         },
         "meine": {
-          "ru": "Meine для женского рода и для «много».",
-          "en": "Meine is for feminine words and for more than one."
+          "ru": "Der Mann мужского рода.",
+          "en": "Der Mann is masculine."
         }
       },
       "checks": [
@@ -439,16 +439,16 @@
       "id": "de-pos-013",
       "kind": "correct",
       "accepted": [
-        "Das ist meine Wohnung."
+        "Wo ist deine Jacke?"
       ],
-      "wrong": "Das ist mein Wohnung.",
+      "wrong": "Wo ist dein Jacke?",
       "translation": {
-        "ru": "Это моя квартира.",
-        "en": "This is my flat."
+        "ru": "Где твоя куртка?",
+        "en": "Where is your jacket?"
       },
       "reason": {
-        "ru": "Die Wohnung, поэтому meine.",
-        "en": "Die Wohnung, so meine."
+        "ru": "Die Jacke женского рода: deine.",
+        "en": "Die Jacke is feminine: deine."
       },
       "checks": [
         "dictionary",

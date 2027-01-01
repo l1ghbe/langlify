@@ -10,32 +10,32 @@
     {
       "id": "es-gnd-001",
       "kind": "word",
-      "before": "Tengo ",
-      "after": " hermano.",
+      "before": "Necesito ",
+      "after": " taxi, por favor.",
       "options": [
-        "una",
         "la",
+        "una",
         "un"
       ],
       "accepted": [
         "un"
       ],
       "translation": {
-        "ru": "У меня есть брат.",
-        "en": "I have a brother."
+        "ru": "Мне нужно такси, пожалуйста.",
+        "en": "I need a taxi, please."
       },
       "reason": {
-        "ru": "Hermano кончается на -o, значит un.",
-        "en": "Hermano ends in -o, so it is un."
+        "ru": "Taxi мужского рода, а машина любая: un taxi.",
+        "en": "Taxi is masculine, and any taxi will do: un taxi."
       },
       "mistakes": {
-        "una": {
-          "ru": "Una говорят перед женским родом: una hermana.",
-          "en": "Una goes with a feminine word: una hermana."
-        },
         "la": {
-          "ru": "La женского рода, а hermano это брат.",
-          "en": "La is feminine, and hermano is a brother."
+          "ru": "La это женский род, а taxi мужского.",
+          "en": "La is feminine, and taxi is masculine."
+        },
+        "una": {
+          "ru": "Taxi мужского рода: un taxi.",
+          "en": "Taxi is masculine: un taxi."
         }
       },
       "checks": [
@@ -49,7 +49,7 @@
       "id": "es-gnd-002",
       "kind": "word",
       "before": "",
-      "after": " casa es bonita.",
+      "after": " leche está en la mesa.",
       "options": [
         "El",
         "La",
@@ -59,21 +59,21 @@
         "La"
       ],
       "translation": {
-        "ru": "Дом красивый.",
-        "en": "The house is pretty."
+        "ru": "Молоко на столе.",
+        "en": "The milk is on the table."
       },
       "reason": {
-        "ru": "Casa кончается на -a: la casa.",
-        "en": "Casa ends in -a: la casa."
+        "ru": "По -e род не видно, учи слово сразу с la: la leche.",
+        "en": "The ending -e does not show the gender. Learn it with la: la leche."
       },
       "mistakes": {
         "El": {
-          "ru": "El говорят перед мужским родом.",
-          "en": "El goes with a masculine word."
+          "ru": "Leche женского рода: la leche.",
+          "en": "Leche is feminine: la leche."
         },
         "Un": {
-          "ru": "Un мужского рода, а casa женского.",
-          "en": "Un is masculine, but casa is feminine."
+          "ru": "Leche женского рода, а un мужской.",
+          "en": "Leche is feminine, and un is masculine."
         }
       },
       "checks": [
@@ -87,31 +87,31 @@
       "id": "es-gnd-003",
       "kind": "word",
       "before": "Es ",
-      "after": " problema.",
+      "after": " programa de música.",
       "options": [
-        "un",
         "una",
-        "la"
+        "la",
+        "un"
       ],
       "accepted": [
         "un"
       ],
       "translation": {
-        "ru": "Это проблема.",
-        "en": "It is a problem."
+        "ru": "Это программа о музыке.",
+        "en": "It is a programme about music."
       },
       "reason": {
-        "ru": "Слова на -ma часто мужского рода: el problema, el programa.",
-        "en": "Words in -ma are often masculine: el problema, el programa."
+        "ru": "Слова на -ma часто мужские: un programa, как un problema.",
+        "en": "Words in -ma are often masculine: un programa, like un problema."
       },
       "mistakes": {
         "una": {
-          "ru": "Problema на -a, но это мужской род.",
-          "en": "Problema ends in -a, but it is masculine."
+          "ru": "Конец на -a обманывает: programa мужского рода.",
+          "en": "The -a is a trap: programa is masculine."
         },
         "la": {
-          "ru": "Problema мужского рода, хотя кончается на -a.",
-          "en": "Problema is masculine, although it ends in -a."
+          "ru": "Programa мужского рода, la не подходит.",
+          "en": "Programa is masculine, so la does not fit."
         }
       },
       "checks": [
@@ -464,17 +464,17 @@
       "id": "es-gnd-014",
       "kind": "translate",
       "accepted": [
-        "Tengo un perro.",
-        "Yo tengo un perro."
+        "Necesito una mesa.",
+        "Yo necesito una mesa."
       ],
-      "hint": "tener, perro",
+      "hint": "necesitar, mesa (yo)",
       "translation": {
-        "ru": "У меня есть собака.",
-        "en": "I have a dog."
+        "ru": "Мне нужен стол.",
+        "en": "I need a table."
       },
       "reason": {
-        "ru": "Un perro: одна собака, говорим о ней впервые.",
-        "en": "Un perro: one dog, mentioned for the first time."
+        "ru": "Стол по-испански «она»: una mesa.",
+        "en": "Mesa is feminine: una mesa."
       },
       "checks": [
         "dictionary",

@@ -243,6 +243,32 @@
           "en": "Where are you from?"
         }
       }
+    },
+    {
+      "text": {
+        "ru": "Глаголы на s, ß, z с du берут только -t.",
+        "en": "Verbs in s, ß or z take only -t with du."
+      },
+      "example": {
+        "text": "Du tanz[t] gut.",
+        "translation": {
+          "ru": "Ты хорошо танцуешь.",
+          "en": "You dance well."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Знать факт это wissen, знать человека или город это kennen.",
+        "en": "To know a fact is wissen. To know a person or a place is kennen."
+      },
+      "example": {
+        "text": "Ich [weiß] es nicht, aber ich [kenne] Anna.",
+        "translation": {
+          "ru": "Я этого не знаю, но я знаю Анну.",
+          "en": "I do not know it, but I know Anna."
+        }
+      }
     }
   ],
   "sources": [
@@ -256,5 +282,95 @@
     "sources",
     "second_reading"
   ],
-  "human_reviewed": false
+  "human_reviewed": false,
+  "tables": [
+    {
+      "title": {
+        "ru": "Гласный меняется",
+        "en": "The vowel changes"
+      },
+      "note": {
+        "ru": "Только с du и er, sie, es. У остальных лиц всё как обычно.",
+        "en": "Only with du and er, sie, es. The other persons stay regular."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "e на i",
+            "en": "e to i"
+          },
+          "base": "essen, geben",
+          "form": "du [i]sst, er g[i]bt"
+        },
+        {
+          "who": {
+            "ru": "e на i",
+            "en": "e to i"
+          },
+          "base": "nehmen, sprechen",
+          "form": "du n[i]mmst, er spr[i]cht"
+        },
+        {
+          "who": {
+            "ru": "e на ie",
+            "en": "e to ie"
+          },
+          "base": "lesen, sehen",
+          "form": "du l[ie]st, er s[ie]ht"
+        },
+        {
+          "who": {
+            "ru": "a на ä",
+            "en": "a to ä"
+          },
+          "base": "fahren, schlafen",
+          "form": "du f[ä]hrst, er schl[ä]ft"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Wissen, особый",
+        "en": "Wissen, a special one"
+      },
+      "note": {
+        "ru": "Как у английского he can: у «он» нет -t.",
+        "en": "Like he can in English: no ending with er."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я, он, она",
+            "en": "I, he, she"
+          },
+          "base": "ich, er, sie",
+          "form": "[weiß]"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "base": "du",
+          "form": "[weißt]"
+        },
+        {
+          "who": {
+            "ru": "мы, они, вы",
+            "en": "we, they, you"
+          },
+          "base": "wir, sie, Sie",
+          "form": "[wissen]"
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, several friends"
+          },
+          "base": "ihr",
+          "form": "[wisst]"
+        }
+      ]
+    }
+  ]
 }

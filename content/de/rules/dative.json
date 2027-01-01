@@ -21,8 +21,8 @@
   "when": [
     {
       "text": {
-        "ru": "После mit (с), bei (у), von (от), zu (к), aus (из), nach (после).",
-        "en": "After mit (with), bei (at), von (from), zu (to), aus (out of), nach (after)."
+        "ru": "После mit (с), bei (у), von (от), zu (к), aus (из), nach (после), seit (с какого-то времени).",
+        "en": "After mit (with), bei (at), von (from), zu (to), aus (out of), nach (after), seit (since)."
       },
       "example": {
         "text": "Er spielt mit [dem] Kind.",
@@ -189,6 +189,30 @@
           },
           "base": "Sie",
           "form": "[Ihnen]"
+        },
+        {
+          "who": {
+            "ru": "нам",
+            "en": "to us"
+          },
+          "base": "wir",
+          "form": "[uns]"
+        },
+        {
+          "who": {
+            "ru": "вам, друзья",
+            "en": "to you, several friends"
+          },
+          "base": "ihr",
+          "form": "[euch]"
+        },
+        {
+          "who": {
+            "ru": "им",
+            "en": "to them"
+          },
+          "base": "sie",
+          "form": "[ihnen]"
         }
       ]
     }
@@ -217,6 +241,19 @@
         "translation": {
           "ru": "Ребёнок в школе.",
           "en": "The child is at school."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ещё четыре слияния: zu dem это zum, zu der это zur, bei dem это beim, von dem это vom.",
+        "en": "Four more short forms: zu dem is zum, zu der is zur, bei dem is beim, von dem is vom."
+      },
+      "example": {
+        "text": "Sie ist [beim] Arzt.",
+        "translation": {
+          "ru": "Она у врача.",
+          "en": "She is at the doctor's."
         }
       }
     }

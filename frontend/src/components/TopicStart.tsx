@@ -1,6 +1,6 @@
 import type { Part, Topic } from "../api/client";
 import { useI18n } from "../i18n";
-import { practicePath } from "../map";
+import { morePath, practicePath } from "../map";
 import { Link } from "../router";
 import { BackLink } from "./BackLink";
 import { isDone } from "./Progress";
@@ -32,6 +32,11 @@ export function TopicStart({ topic, part, back }: Props) {
               ? plural("goOn", part.total - part.answered)
               : t("startPractice")}
         </Link>
+        {part.more > 0 && (
+          <Link className="secondary" href={morePath(topic, part)}>
+            {t("more")}
+          </Link>
+        )}
       </div>
     </>
   );

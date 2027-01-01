@@ -1,0 +1,206 @@
+{
+  "skill": "de.case.giving",
+  "name": "Ich schenke dir ein Buch",
+  "title": {
+    "ru": "Кому и что",
+    "en": "To whom and what"
+  },
+  "idea": {
+    "text": {
+      "ru": "У таких глаголов два соседа: человек («кому», Dativ) и вещь («что», Akkusativ). Сначала человек, потом вещь, как в «дарю маме цветы».",
+      "en": "These verbs have two partners: a person (Dativ) and a thing (Akkusativ). The person comes first, as in “I give my mother flowers”."
+    },
+    "example": {
+      "text": "Ich schenke [meiner Mutter] [Blumen].",
+      "translation": {
+        "ru": "Я дарю маме цветы.",
+        "en": "I am giving my mother flowers."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Глаголы «дать кому-то что-то»: geben, schenken, zeigen, bringen, schicken, leihen, erklären.",
+        "en": "Verbs of giving and telling: geben, schenken, zeigen, bringen, schicken, leihen, erklären."
+      },
+      "example": {
+        "text": "Er zeigt [seinem Freund] [die Stadt].",
+        "translation": {
+          "ru": "Он показывает другу город.",
+          "en": "He is showing his friend the town."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вещь стала коротким словом (es, ihn, sie)? Тогда она идёт первой.",
+        "en": "Has the thing become a short word (es, ihn, sie)? Then it goes first."
+      },
+      "example": {
+        "text": "Das Foto ist schön. Zeigst du [es] [mir]?",
+        "translation": {
+          "ru": "Красивое фото. Покажешь мне его?",
+          "en": "That is a nice photo. Will you show it to me?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Короткое слово вообще любит место сразу за глаголом.",
+        "en": "Short words like to stand right behind the verb."
+      },
+      "example": {
+        "text": "Ich gebe [dir] [den Schlüssel] morgen.",
+        "translation": {
+          "ru": "Я дам тебе ключ завтра.",
+          "en": "I will give you the key tomorrow."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Кто первый",
+        "en": "What comes first"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "человек и вещь",
+            "en": "a person and a thing"
+          },
+          "base": "Dativ, Akkusativ",
+          "form": "Ich gebe [dem Kind] [den Ball]."
+        },
+        {
+          "who": {
+            "ru": "«ему» и вещь",
+            "en": "“him” and a thing"
+          },
+          "base": "Dativ, Akkusativ",
+          "form": "Ich gebe [ihm] [den Ball]."
+        },
+        {
+          "who": {
+            "ru": "«его» и человек",
+            "en": "“it” and a person"
+          },
+          "base": "Akkusativ, Dativ",
+          "form": "Ich gebe [ihn] [dem Kind]."
+        },
+        {
+          "who": {
+            "ru": "«его» и «ему»",
+            "en": "“it” and “him”"
+          },
+          "base": "Akkusativ, Dativ",
+          "form": "Ich gebe [ihn] [ihm]."
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Артикли рядом",
+        "en": "The articles side by side"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "der: кому, что",
+            "en": "der: to whom, what"
+          },
+          "base": "der",
+          "form": "[dem], [den]"
+        },
+        {
+          "who": {
+            "ru": "die: кому, что",
+            "en": "die: to whom, what"
+          },
+          "base": "die",
+          "form": "[der], [die]"
+        },
+        {
+          "who": {
+            "ru": "das: кому, что",
+            "en": "das: to whom, what"
+          },
+          "base": "das",
+          "form": "[dem], [das]"
+        },
+        {
+          "who": {
+            "ru": "много: кому, что",
+            "en": "many: to whom, what"
+          },
+          "base": "die",
+          "form": "[den] Kinder[n], [die] Kinder"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Для человека не нужен zu, хотя что-то ведь «передают к нему». Хватает Dativ.",
+        "en": "English can say “to my brother”. In German there is no zu: the Dativ does the work."
+      },
+      "example": {
+        "text": "Ich leihe [meinem Bruder] mein Fahrrad.",
+        "translation": {
+          "ru": "Я одолжу брату велосипед.",
+          "en": "I am lending my bike to my brother."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Fragen берёт «кого», Akkusativ, а sagen и erklären берут Dativ.",
+        "en": "Careful with asking and telling: fragen takes the Akkusativ, but sagen and erklären take the Dativ."
+      },
+      "example": {
+        "text": "Ich frage [ihn], und er erklärt [mir] alles.",
+        "translation": {
+          "ru": "Я спрашиваю его, и он всё мне объясняет.",
+          "en": "I ask him, and he explains everything to me."
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Können Sie mir das bitte erklären?",
+      "translation": {
+        "ru": "Вы можете мне это объяснить?",
+        "en": "Can you explain this to me, please?"
+      }
+    },
+    {
+      "text": "Ich schicke es Ihnen per E-Mail.",
+      "translation": {
+        "ru": "Я пришлю вам это по почте.",
+        "en": "I will send it to you by email."
+      }
+    },
+    {
+      "text": "Kannst du mir zwanzig Euro leihen?",
+      "translation": {
+        "ru": "Можешь одолжить мне двадцать евро?",
+        "en": "Can you lend me twenty euros?"
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/pronouns/personal/word-order-of-objects",
+    "https://elon.io/grammar/german/pronouns/personal/pronoun-vs-noun-order",
+    "https://elon.io/grammar/german/cases/overview"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

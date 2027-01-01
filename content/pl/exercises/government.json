@@ -1,0 +1,491 @@
+{
+  "skill": "pl.verb.government",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Zwi%C4%85zek_rz%C4%85du",
+    "https://en.wikipedia.org/wiki/Polish_grammar",
+    "https://en.wiktionary.org/wiki/zależeć",
+    "https://en.wiktionary.org/wiki/tęsknić",
+    "https://en.wiktionary.org/wiki/dbać",
+    "https://en.wiktionary.org/wiki/martwić_się"
+  ],
+  "exercises": [
+    {
+      "id": "pl-gov-001",
+      "kind": "word",
+      "before": "Nie martw się ",
+      "after": " mnie, dam sobie radę.",
+      "options": [
+        "na",
+        "za",
+        "o"
+      ],
+      "accepted": [
+        "o"
+      ],
+      "translation": {
+        "ru": "Не беспокойся обо мне, я справлюсь.",
+        "en": "Do not worry about me, I will manage."
+      },
+      "reason": {
+        "ru": "Martwić się о ком: o, как в русском «обо мне».",
+        "en": "Martwić się takes o."
+      },
+      "mistakes": {
+        "na": {
+          "ru": "Na идёт с czekać. Беспокоятся o kogo: o mnie.",
+          "en": "Na goes with czekać. You worry o kogo: o mnie."
+        },
+        "za": {
+          "ru": "Za идёт с tęsknić. Беспокоятся o kogo: o mnie.",
+          "en": "Za goes with tęsknić. You worry o kogo: o mnie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-002",
+      "kind": "word",
+      "before": "Cena pokoju zależy ",
+      "after": " sezonu.",
+      "options": [
+        "na",
+        "od",
+        "z"
+      ],
+      "accepted": [
+        "od"
+      ],
+      "translation": {
+        "ru": "Цена номера зависит от сезона.",
+        "en": "The price of a room depends on the season."
+      },
+      "reason": {
+        "ru": "Как в русском «зависит от»: zależy od.",
+        "en": "“Depends on” is literally “depends from”: od."
+      },
+      "mistakes": {
+        "na": {
+          "ru": "Zależy mi na это «мне важно». «Зависит» это zależy od.",
+          "en": "Zależy mi na is “it matters to me”. “Depends on” is zależy od."
+        },
+        "z": {
+          "ru": "Z идёт с cieszyć się. «Зависит» это zależy od.",
+          "en": "Z goes with cieszyć się. “Depends on” is zależy od."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-003",
+      "kind": "word",
+      "before": "Po przeprowadzce bardzo tęsknię ",
+      "after": " przyjaciółmi.",
+      "options": [
+        "za",
+        "o",
+        "do"
+      ],
+      "accepted": [
+        "za"
+      ],
+      "translation": {
+        "ru": "После переезда я очень скучаю по друзьям.",
+        "en": "Since I moved, I have missed my friends a lot."
+      },
+      "reason": {
+        "ru": "Tęsknić всегда за: будто глядишь за горизонт.",
+        "en": "Tęsknić always takes za, as if you looked beyond the horizon."
+      },
+      "mistakes": {
+        "o": {
+          "ru": "По-русски «скучаю по», а здесь за: tęsknię za. O идёт с marzyć.",
+          "en": "O goes with marzyć. You miss somebody with za."
+        },
+        "do": {
+          "ru": "Do идёт с przyzwyczaić się. Скучают za kim: za przyjaciółmi.",
+          "en": "Do goes with przyzwyczaić się. You miss somebody with za."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-004",
+      "kind": "word",
+      "before": "Ta sałatka składa się ",
+      "after": " pomidorów i sera.",
+      "options": [
+        "na",
+        "od",
+        "z"
+      ],
+      "accepted": [
+        "z"
+      ],
+      "translation": {
+        "ru": "Этот салат состоит из помидоров и сыра.",
+        "en": "This salad is made of tomatoes and cheese."
+      },
+      "reason": {
+        "ru": "«Состоит из»: składa się z.",
+        "en": "“Consists of”: składa się z."
+      },
+      "mistakes": {
+        "na": {
+          "ru": "Na идёт с czekać. Состоят z czego: z pomidorów.",
+          "en": "Na goes with czekać. Things consist z czego: z pomidorów."
+        },
+        "od": {
+          "ru": "Od идёт с zależeć. Состоят z czego: z pomidorów.",
+          "en": "Od goes with zależeć. Things consist z czego: z pomidorów."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-005",
+      "kind": "word",
+      "before": "Moja siostra zakochała się ",
+      "after": " swoim lekarzu.",
+      "options": [
+        "z",
+        "w",
+        "na"
+      ],
+      "accepted": [
+        "w"
+      ],
+      "translation": {
+        "ru": "Моя сестра влюбилась в своего врача.",
+        "en": "My sister fell in love with her doctor."
+      },
+      "reason": {
+        "ru": "Предлог как в русском, w, но падеж другой: w lekarzu.",
+        "en": "“In love in somebody”: w lekarzu."
+      },
+      "mistakes": {
+        "z": {
+          "ru": "Z идёт с kłócić się. Влюбляются w kim: w lekarzu.",
+          "en": "Z goes with kłócić się. You fall in love w kim: w lekarzu."
+        },
+        "na": {
+          "ru": "Na идёт с polegać. Влюбляются w kim: w lekarzu.",
+          "en": "Na goes with polegać. You fall in love w kim: w lekarzu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-006",
+      "kind": "ending",
+      "before": "Nikt nie odpowiedział na moje pytani",
+      "after": ".",
+      "options": [
+        "e",
+        "a",
+        "u"
+      ],
+      "accepted": [
+        "e"
+      ],
+      "translation": {
+        "ru": "Никто не ответил на мой вопрос.",
+        "en": "Nobody answered my question."
+      },
+      "reason": {
+        "ru": "Odpowiadać na и biernik, а средний род не меняется: pytanie.",
+        "en": "Odpowiadać na takes the accusative, and neuter words stay the same: pytanie."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Pytania это «чего нет» или «вопросы». Отвечают na co: na pytanie.",
+          "en": "Pytania is “of a question” or “questions”. You answer na co: na pytanie."
+        },
+        "u": {
+          "ru": "Pytaniu отвечает на «чему». Здесь na co: na pytanie.",
+          "en": "Pytaniu is for “to what”. Here it is na co: na pytanie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-007",
+      "kind": "ending",
+      "before": "Trudno przyzwyczaić się do hałas",
+      "after": ".",
+      "options": [
+        "em",
+        "ie",
+        "u"
+      ],
+      "accepted": [
+        "u"
+      ],
+      "translation": {
+        "ru": "Трудно привыкнуть к шуму.",
+        "en": "It is hard to get used to noise."
+      },
+      "reason": {
+        "ru": "По-русски «к чему», а по-польски do czego: do hałasu.",
+        "en": "“Used to” is do with the genitive: do hałasu."
+      },
+      "mistakes": {
+        "em": {
+          "ru": "Hałasem отвечает на «чем». После do: hałasu.",
+          "en": "Hałasem is “with noise”. After do: hałasu."
+        },
+        "ie": {
+          "ru": "Hałasie стоит после o или w. После do: hałasu.",
+          "en": "Hałasie comes after o or w. After do: hałasu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-008",
+      "kind": "ending",
+      "before": "Od dziecka marzę o własnym dom",
+      "after": ".",
+      "options": [
+        "em",
+        "u",
+        "owi"
+      ],
+      "accepted": [
+        "u"
+      ],
+      "translation": {
+        "ru": "С детства я мечтаю о собственном доме.",
+        "en": "I have dreamt of a house of my own since childhood."
+      },
+      "reason": {
+        "ru": "Marzyć o и miejscownik: o domu.",
+        "en": "Marzyć o takes the locative: o domu."
+      },
+      "mistakes": {
+        "em": {
+          "ru": "Domem отвечает на «чем». О чём: o domu.",
+          "en": "Domem is “with a house”. After this o: o domu."
+        },
+        "owi": {
+          "ru": "Domowi отвечает на «чему». О чём: o domu.",
+          "en": "Domowi is “to a house”. After this o: o domu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-009",
+      "kind": "word",
+      "before": "Boję się ",
+      "after": ", a mój brat uwielbia latać.",
+      "options": [
+        "samolotów",
+        "samoloty",
+        "samolotami"
+      ],
+      "accepted": [
+        "samolotów"
+      ],
+      "translation": {
+        "ru": "Я боюсь самолётов, а мой брат обожает летать.",
+        "en": "I am afraid of planes, and my brother loves flying."
+      },
+      "reason": {
+        "ru": "Как в русском, «бояться чего», без предлога: samolotów.",
+        "en": "Bać się takes the genitive without a preposition: samolotów."
+      },
+      "mistakes": {
+        "samoloty": {
+          "ru": "Samoloty видят или любят: lubię samoloty. А боятся чего: samolotów.",
+          "en": "Samoloty is for planes you see or like: lubię samoloty. After boję się it is samolotów."
+        },
+        "samolotami": {
+          "ru": "Samolotami отвечает на «чем». Боятся чего: samolotów.",
+          "en": "Samolotami is “with planes”. You are afraid of: samolotów."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-010",
+      "kind": "word",
+      "before": "Nie patrz ",
+      "after": " telefon, kiedy rozmawiamy.",
+      "options": [
+        "w",
+        "do",
+        "na"
+      ],
+      "accepted": [
+        "na"
+      ],
+      "translation": {
+        "ru": "Не смотри в телефон, когда мы разговариваем.",
+        "en": "Do not look at your phone when we are talking."
+      },
+      "reason": {
+        "ru": "Patrzeć всегда na, даже в телефон.",
+        "en": "Patrzeć always takes na."
+      },
+      "mistakes": {
+        "w": {
+          "ru": "По-русски «смотреть в телефон», а по-польски na telefon.",
+          "en": "W is “in, into”. You look na co: na telefon."
+        },
+        "do": {
+          "ru": "Do это «к, до». Смотрят na co: na telefon.",
+          "en": "Do is “to”. You look na co: na telefon."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-011",
+      "kind": "order",
+      "accepted": [
+        "Rodzice bardzo dbają o swój ogród.",
+        "Rodzice dbają bardzo o swój ogród.",
+        "O swój ogród rodzice bardzo dbają.",
+        "Bardzo dbają rodzice o swój ogród."
+      ],
+      "extra": [
+        "swojego"
+      ],
+      "translation": {
+        "ru": "Родители очень заботятся о своём саде.",
+        "en": "My parents take great care of their garden."
+      },
+      "reason": {
+        "ru": "Dbać o и biernik: o swój ogród.",
+        "en": "Dbać o takes the accusative: o swój ogród."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-012",
+      "kind": "order",
+      "accepted": [
+        "Od czego zależy wysokość pensji?",
+        "Wysokość pensji od czego zależy?"
+      ],
+      "extra": [
+        "czym"
+      ],
+      "translation": {
+        "ru": "От чего зависит размер зарплаты?",
+        "en": "What does the salary depend on?"
+      },
+      "reason": {
+        "ru": "Вопрос начинают с предлога: od czego.",
+        "en": "The preposition opens the question: od czego."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-013",
+      "kind": "correct",
+      "accepted": [
+        "Mój syn boi się psów."
+      ],
+      "wrong": "Mój syn boi się psy.",
+      "translation": {
+        "ru": "Мой сын боится собак.",
+        "en": "My son is afraid of dogs."
+      },
+      "reason": {
+        "ru": "Bać się кого: psów.",
+        "en": "Bać się takes the genitive: psów."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-gov-014",
+      "kind": "translate",
+      "accepted": [
+        "Czekamy na odpowiedź.",
+        "My czekamy na odpowiedź.",
+        "Na odpowiedź czekamy."
+      ],
+      "hint": "czekać, odpowiedź",
+      "translation": {
+        "ru": "Мы ждём ответа.",
+        "en": "We are waiting for an answer."
+      },
+      "reason": {
+        "ru": "По-русски «ждать чего», а по-польски czekać na co: na odpowiedź.",
+        "en": "Wait for: czekać na, and odpowiedź does not change."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -27,7 +27,7 @@
       "example": {
         "text": "[Jestem] Anna, a ty [jesteś] Ewa.",
         "translation": {
-          "ru": "Я Анна, а ты Ева.",
+          "ru": "Я Анна, а ты Эва.",
           "en": "I am Anna and you are Ewa."
         }
       }
@@ -156,13 +156,13 @@
   "traps": [
     {
       "text": {
-        "ru": "«Они» это два слова: oni, если есть хоть один мужчина, и one, если только женщины, дети или вещи.",
-        "en": "“They” is two words: oni if there is at least one man, one for women, children or things only."
+        "ru": "«Они» это два слова: oni, если есть хоть один мужчина, и one, если мужчин и мальчиков нет: женщины, вещи, а ещё слово dzieci, «дети».",
+        "en": "“They” is two words: oni if there is at least one man, one if there are no men or boys: women, things, and also the word dzieci, “children”."
       },
       "example": {
         "text": "Anna i Ewa? [One] są tutaj.",
         "translation": {
-          "ru": "Анна и Ева? Они здесь.",
+          "ru": "Анна и Эва? Они здесь.",
           "en": "Anna and Ewa? They are here."
         }
       }
@@ -178,6 +178,62 @@
           "ru": "Вы здесь? (К мужчине.)",
           "en": "Are you here? (To a man.)"
         }
+      }
+    },
+    {
+      "text": {
+        "ru": "Паре или группе незнакомых говорят państwo, а глагол ставят как для «они».",
+        "en": "To a couple or a group you do not know say państwo, with the verb for “they”."
+      },
+      "example": {
+        "text": "Czy państwo m[ają] rezerwację?",
+        "translation": {
+          "ru": "У вас есть бронь? (Паре.)",
+          "en": "Do you have a booking? (To a couple.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Nie стоит прямо перед глаголом.",
+        "en": "Nie goes right before the verb."
+      },
+      "example": {
+        "text": "On [nie] ma auta.",
+        "translation": {
+          "ru": "У него нет машины.",
+          "en": "He does not have a car."
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Czy państwo są z Polski?",
+      "translation": {
+        "ru": "Вы из Польши? (К нескольким людям.)",
+        "en": "Are you from Poland? (To several people.)"
+      }
+    },
+    {
+      "text": "Czy państwo mają rezerwację?",
+      "translation": {
+        "ru": "У вас есть бронь?",
+        "en": "Do you have a reservation?"
+      }
+    },
+    {
+      "text": "Nie jestem z Polski.",
+      "translation": {
+        "ru": "Я не из Польши.",
+        "en": "I am not from Poland."
+      }
+    },
+    {
+      "text": "Ona nie jest Polką.",
+      "translation": {
+        "ru": "Она не полька.",
+        "en": "She is not Polish."
       }
     }
   ],

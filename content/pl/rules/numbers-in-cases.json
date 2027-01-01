@@ -1,0 +1,278 @@
+{
+  "skill": "pl.number.cases",
+  "name": "z dwoma, o trzech",
+  "title": {
+    "ru": "Числа в падежах",
+    "en": "Numbers in other cases"
+  },
+  "idea": {
+    "text": {
+      "ru": "Число меняется вместе со словом: «с двумя», «о трёх». С пяти стоит запомнить почти одну форму, на -u.",
+      "en": "Numbers change with the noun after them. From five up one form does almost all the work: the one in -u."
+    },
+    "example": {
+      "text": "Mieszkam z dw[oma] kolegami.",
+      "translation": {
+        "ru": "Я живу с двумя приятелями.",
+        "en": "I live with two friends."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Для кого, без чего, с какого времени: dopełniacz.",
+        "en": "For whom, without what, since when: the genitive."
+      },
+      "example": {
+        "text": "Poproszę stolik dla trz[ech] osób.",
+        "translation": {
+          "ru": "Столик на троих, пожалуйста.",
+          "en": "A table for three, please."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С кем и с чем: narzędnik.",
+        "en": "With whom or what: the instrumental."
+      },
+      "example": {
+        "text": "Przyszedł z trz[ema] kolegami.",
+        "translation": {
+          "ru": "Он пришёл с тремя приятелями.",
+          "en": "He came with three friends."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После чего и о чём: miejscownik.",
+        "en": "After what, about what: the locative."
+      },
+      "example": {
+        "text": "Po dziesięci[u] minutach wstał.",
+        "translation": {
+          "ru": "Через десять минут он встал.",
+          "en": "After ten minutes he got up."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Детей и пары «он и она» считают как «двое, трое»: dwoje, troje.",
+        "en": "Children, and men and women together, have their own numbers: dwoje, troje."
+      },
+      "example": {
+        "text": "Mamy dwo[je] dzieci.",
+        "translation": {
+          "ru": "У нас двое детей.",
+          "en": "We have two children."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Два, три, четыре",
+        "en": "Two, three, four"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "для, от, без, о, после",
+            "en": "for, from, without, about, after"
+          },
+          "form": "dw[óch], trz[ech], czter[ech]"
+        },
+        {
+          "who": {
+            "ru": "с, перед",
+            "en": "with, before"
+          },
+          "form": "dw[oma], trz[ema], czter[ema]"
+        },
+        {
+          "who": {
+            "ru": "с, женский род",
+            "en": "with, feminine"
+          },
+          "form": "dw[iema]"
+        },
+        {
+          "who": {
+            "ru": "помогаю кому",
+            "en": "helping whom"
+          },
+          "form": "dw[óm], trz[em], czter[em]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Пять и больше",
+        "en": "Five and more"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "почти везде",
+            "en": "almost everywhere"
+          },
+          "form": "pięci[u], dziesięci[u], dwudziest[u]"
+        },
+        {
+          "who": {
+            "ru": "сотни",
+            "en": "hundreds"
+          },
+          "form": "st[u], dwust[u], pięci[u]set"
+        },
+        {
+          "who": {
+            "ru": "с, можно и так",
+            "en": "with, also"
+          },
+          "form": "pięci[oma], dziesięci[oma]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Оба и полтора",
+        "en": "Both, one and a half"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "оба брата",
+            "en": "both brothers"
+          },
+          "form": "ob[aj] bracia"
+        },
+        {
+          "who": {
+            "ru": "обе сестры",
+            "en": "both sisters"
+          },
+          "form": "ob[ie] siostry"
+        },
+        {
+          "who": {
+            "ru": "оба: он и она",
+            "en": "both: he and she"
+          },
+          "form": "ob[oje] rodzice"
+        },
+        {
+          "who": {
+            "ru": "полтора года",
+            "en": "a year and a half"
+          },
+          "form": "półtor[a] roku"
+        },
+        {
+          "who": {
+            "ru": "полтора часа",
+            "en": "an hour and a half"
+          },
+          "form": "półtor[ej] godziny"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "С женским родом dwiema: «с двумя подругами». Dwoma тоже поймут.",
+        "en": "With feminine words say dwiema. Dwoma is understood too."
+      },
+      "example": {
+        "text": "Rozmawiam z dw[iema] sąsiadkami.",
+        "translation": {
+          "ru": "Я разговариваю с двумя соседками.",
+          "en": "I am talking to two neighbours. (women)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Через два часа» о прошлом это po dwóch godzinach, о будущем za dwie godziny.",
+        "en": "“Two hours later” is po dwóch godzinach, “in two hours” is za dwie godziny."
+      },
+      "example": {
+        "text": "Wrócę za dw[ie] godziny.",
+        "translation": {
+          "ru": "Я вернусь через два часа.",
+          "en": "I will be back in two hours."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В составном числе меняются обе части.",
+        "en": "In a longer number both parts change."
+      },
+      "example": {
+        "text": "Mam klientów z dwudziest[u] trz[ech] krajów.",
+        "translation": {
+          "ru": "У меня клиенты из двадцати трёх стран.",
+          "en": "I have clients from twenty-three countries."
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Mieszkam tu od czterech lat.",
+      "translation": {
+        "ru": "Я живу здесь четыре года.",
+        "en": "I have lived here for four years."
+      }
+    },
+    {
+      "text": "Myślę o pięciu sprawach naraz.",
+      "translation": {
+        "ru": "Я думаю о пяти делах сразу.",
+        "en": "I am thinking about five things at once."
+      }
+    },
+    {
+      "text": "Troje dzieci bawi się w parku.",
+      "translation": {
+        "ru": "В парке играют трое детей.",
+        "en": "Three children are playing in the park."
+      }
+    },
+    {
+      "text": "Sklep jest czynny od ósmej do dwudziestej.",
+      "translation": {
+        "ru": "Магазин работает с восьми до двадцати.",
+        "en": "The shop is open from eight to eight."
+      }
+    },
+    {
+      "text": "Spotkajmy się w sześć osób.",
+      "translation": {
+        "ru": "Давайте встретимся вшестером.",
+        "en": "Let us meet, the six of us."
+      }
+    }
+  ],
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Liczebnik",
+    "https://en.wikipedia.org/wiki/Polish_numerals",
+    "https://en.wiktionary.org/wiki/dwa",
+    "https://en.wiktionary.org/wiki/trzy",
+    "https://en.wiktionary.org/wiki/pięć",
+    "https://en.wiktionary.org/wiki/półtora"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

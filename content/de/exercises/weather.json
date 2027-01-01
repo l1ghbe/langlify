@@ -45,7 +45,7 @@
     {
       "id": "de-wea-002",
       "kind": "word",
-      "before": "Heute scheint die ",
+      "before": "Im Winter sitze ich gern in der ",
       "after": ".",
       "options": [
         "Regen",
@@ -56,21 +56,21 @@
         "Sonne"
       ],
       "translation": {
-        "ru": "Сегодня светит солнце.",
-        "en": "The sun is shining today."
+        "ru": "Зимой я люблю сидеть на солнце.",
+        "en": "In winter I like sitting in the sun."
       },
       "reason": {
-        "ru": "Die Sonne scheint, как the sun shines.",
-        "en": "Die Sonne scheint, like the sun shines."
+        "ru": "Die Sonne женского рода: in der Sonne.",
+        "en": "Die Sonne is feminine: in der Sonne."
       },
       "mistakes": {
         "Regen": {
-          "ru": "Дождь не светит.",
-          "en": "Rain does not shine."
+          "ru": "Der Regen мужского рода, было бы im Regen.",
+          "en": "Der Regen is masculine, so it would be im Regen."
         },
         "Wind": {
-          "ru": "Ветер не светит.",
-          "en": "The wind does not shine."
+          "ru": "Der Wind мужского рода, было бы im Wind.",
+          "en": "Der Wind is masculine, so it would be im Wind."
         }
       },
       "checks": [
@@ -390,30 +390,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Nein, die Sonne scheint.",
-        "Ja, es ist heiß.",
-        "Im März."
+        "Es ist kalt und windig.",
+        "Ja, sehr gern.",
+        "Im Sommer."
       ],
       "accepted": [
-        "Nein, die Sonne scheint."
+        "Es ist kalt und windig."
       ],
-      "say": "Regnet es noch?",
+      "say": "Wie ist das Wetter in Hamburg?",
       "translation": {
-        "ru": "Дождь ещё идёт?",
-        "en": "Is it still raining?"
+        "ru": "Какая погода в Гамбурге?",
+        "en": "What is the weather like in Hamburg?"
       },
       "reason": {
-        "ru": "«Нет, светит солнце.» Noch значит «ещё».",
-        "en": "“No, the sun is shining.” Noch means “still”."
+        "ru": "«Холодно и ветрено.» Der Wind: windig.",
+        "en": "“It is cold and windy.” Der Wind: windig."
       },
       "mistakes": {
-        "Ja, es ist heiß.": {
-          "ru": "Это «Да, жарко.» Noch значит «ещё».",
-          "en": "This says “Yes, it is hot.” Noch means “still”."
+        "Ja, sehr gern.": {
+          "ru": "Это «Да, с удовольствием». А спросили, какая погода.",
+          "en": "This says “Yes, with pleasure”. The question is about the weather."
         },
-        "Im März.": {
-          "ru": "Это «В марте.» Noch значит «ещё».",
-          "en": "This says “In March.” Noch means “still”."
+        "Im Sommer.": {
+          "ru": "Это «Летом». Так отвечают на wann.",
+          "en": "This says “In summer”. That answers wann."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "de-wea-013",
       "kind": "listen",
       "accepted": [
-        "Im Herbst regnet es oft."
+        "Morgen kommt viel Schnee."
       ],
       "extra": [
         "schön",
-        "hier"
+        "warm"
       ],
       "translation": {
-        "ru": "Осенью часто идёт дождь.",
-        "en": "It often rains in autumn."
+        "ru": "Завтра будет много снега.",
+        "en": "A lot of snow is coming tomorrow."
       },
       "reason": {
-        "ru": "der Herbst: осень.",
-        "en": "der Herbst: autumn."
+        "ru": "Der Schnee это снег.",
+        "en": "Der Schnee is snow."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "de-wea-014",
       "kind": "listen",
       "accepted": [
-        "Der Winter ist hier lang."
+        "Im Frühling ist es noch kalt."
       ],
       "extra": [
-        "viel",
-        "warm"
+        "Winter",
+        "alt"
       ],
       "translation": {
-        "ru": "Зима здесь длинная.",
-        "en": "The winter is long here."
+        "ru": "Весной ещё холодно.",
+        "en": "In spring it is still cold."
       },
       "reason": {
-        "ru": "der Winter: зима.",
-        "en": "der Winter: winter."
+        "ru": "Der Frühling это весна.",
+        "en": "Der Frühling is spring."
       },
       "checks": [
         "dictionary",

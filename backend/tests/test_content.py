@@ -142,7 +142,7 @@ def test_a_verb_without_a_form_for_every_person_is_rejected(tmp_path: Path) -> N
         read_content(content)
 
 
-def test_a_rule_has_one_kind_of_table(tmp_path: Path) -> None:
+def test_a_rule_has_a_table(tmp_path: Path) -> None:
     content = shutil.copytree(CONTENT, tmp_path / "content")
     path = content / "pl/rules/time.json"
     rule = json.loads(path.read_text(encoding="utf-8"))

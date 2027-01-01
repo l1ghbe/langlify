@@ -429,30 +429,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Sí, soy muy rico.",
         "Sí, una mesa para dos.",
-        "Sí, está muy rico."
+        "Muy rica, gracias.",
+        "De segundo, pollo."
       ],
       "accepted": [
-        "Sí, está muy rico."
+        "Muy rica, gracias."
       ],
-      "say": "¿Está todo bien?",
+      "say": "¿Qué tal la paella?",
       "translation": {
-        "ru": "Всё хорошо?",
-        "en": "Is everything all right?"
+        "ru": "Как паэлья?",
+        "en": "How is the paella?"
       },
       "reason": {
-        "ru": "«Да, очень вкусно.» Está rico о еде, soy rico о деньгах.",
-        "en": "“Yes, it is very tasty.” Está rico is about food, soy rico is about money."
+        "ru": "«Очень вкусная, спасибо». La paella, поэтому rica.",
+        "en": "“Very tasty, thank you.” La paella, so rica."
       },
       "mistakes": {
-        "Sí, soy muy rico.": {
-          "ru": "Это «Да, я очень богат.» Está rico о еде, soy rico о деньгах.",
-          "en": "This says “Yes, I am very rich.” Está rico is about food, soy rico is about money."
-        },
         "Sí, una mesa para dos.": {
-          "ru": "Это «Да, столик на двоих.» Está rico о еде, soy rico о деньгах.",
-          "en": "This says “Yes, a table for two.” Está rico is about food, soy rico is about money."
+          "ru": "Это «Да, столик на двоих».",
+          "en": "This says “Yes, a table for two.”"
+        },
+        "De segundo, pollo.": {
+          "ru": "Это «На второе курица». А спросили, вкусно ли.",
+          "en": "This says “For the main course, chicken.” But they asked if it is good."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "es-rst-013",
       "kind": "listen",
       "accepted": [
-        "El arroz está muy rico."
+        "¿Me trae otro tenedor, por favor?"
       ],
       "extra": [
-        "reserva",
-        "cuesta"
+        "otra",
+        "traer"
       ],
       "translation": {
-        "ru": "Рис очень вкусный.",
-        "en": "The rice is very tasty."
+        "ru": "Принесёте мне другую вилку, пожалуйста?",
+        "en": "Could you bring me another fork, please?"
       },
       "reason": {
-        "ru": "rico: вкусный.",
-        "en": "rico: tasty."
+        "ru": "el tenedor: вилка.",
+        "en": "el tenedor: fork."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "es-rst-014",
       "kind": "listen",
       "accepted": [
-        "Dejamos dos euros de propina."
+        "El postre está incluido en el menú."
       ],
       "extra": [
-        "reserva",
-        "come"
+        "primero",
+        "es"
       ],
       "translation": {
-        "ru": "Мы оставили два евро чаевых.",
-        "en": "We left a two-euro tip."
+        "ru": "Десерт входит в меню.",
+        "en": "Dessert is included in the menu."
       },
       "reason": {
-        "ru": "la propina: чаевые.",
-        "en": "la propina: tip."
+        "ru": "el postre: десерт.",
+        "en": "el postre: dessert."
       },
       "checks": [
         "dictionary",

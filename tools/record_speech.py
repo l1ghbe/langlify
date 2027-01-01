@@ -39,7 +39,7 @@ VOICES = {
 # The names of men in the texts of each language. A new language needs its own line.
 MEN = {
     "pl": {
-        "On", "Robert", "Kelner", "Marek", "Klient", "Gość", "Pan przy oknie", "Sprzedawca", "B", "D",
+        "On", "Robert", "Kasjer", "Kelner", "Marek", "Klient", "Gość", "Pan przy oknie", "Sprzedawca", "B", "D",
         "Janek", "Kuba", "Kurier", "Olek", "Pan Nowak", "Paweł", "Pudełko", "Sąsiad", "Tomek",
         "Weterynarz", "Wujek", "Zawiadowca",
     },

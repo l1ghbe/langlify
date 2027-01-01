@@ -1,0 +1,213 @@
+{
+  "story": "pl.story.refund",
+  "level": "B1",
+  "position": 12,
+  "title": {
+    "ru": "Без чека",
+    "en": "No receipt"
+  },
+  "about": {
+    "ru": "Чайник сломался через месяц, а чека нет. Магазин отказывает, но у тебя есть права.",
+    "en": "The kettle broke after a month and the receipt is gone. The shop says no, but you have rights."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Czajnik zepsuł się po miesiącu. Idziesz do sklepu.",
+      "translation": {
+        "ru": "Чайник сломался через месяц. Ты идёшь в магазин.",
+        "en": "The kettle broke after a month. You go to the shop."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sprzedawca",
+      "text": "Dzień dobry, w czym mogę pomóc?",
+      "translation": {
+        "ru": "Здравствуйте, чем могу помочь?",
+        "en": "Hello, how can I help you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Объясни: чайник, который перестал работать",
+        "en": "Explain: a kettle that stopped working"
+      },
+      "before": "Kupiony u państwa czajnik przestał ",
+      "after": ".",
+      "options": [
+        "działać",
+        "działa",
+        "działał"
+      ],
+      "accepted": [
+        "działać"
+      ],
+      "translation": {
+        "ru": "Купленный у вас чайник перестал работать.",
+        "en": "The kettle bought here has stopped working."
+      },
+      "why": {
+        "ru": "После przestał глагол «делать»: działać.",
+        "en": "After przestał the “to do” form: działać."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sprzedawca",
+      "text": "Czy jest paragon?",
+      "translation": {
+        "ru": "Чек есть?",
+        "en": "Do you have the receipt?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Чека нет, но есть подтверждение перевода из банка",
+        "en": "No receipt, but there is a bank confirmation"
+      },
+      "before": "Nie, ale mam ",
+      "after": " z banku.",
+      "options": [],
+      "accepted": [
+        "potwierdzenie",
+        "potwierdzenie płatności",
+        "potwierdzenie przelewu"
+      ],
+      "translation": {
+        "ru": "Нет, но у меня есть подтверждение из банка.",
+        "en": "No, but I have a confirmation from the bank."
+      },
+      "why": {
+        "ru": "Potwierdzenie: подтверждение.",
+        "en": "Potwierdzenie: a confirmation."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sprzedawca",
+      "text": "Bez paragonu nic nie mogę zrobić.",
+      "translation": {
+        "ru": "Без чека я ничего не могу сделать.",
+        "en": "Without a receipt I cannot do anything."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Вежливо настаивай: оно тоже доказывает покупку",
+        "en": "Politely insist: it is also a proof of purchase"
+      },
+      "before": "Potwierdzenie płatności też jest dowodem ",
+      "after": ".",
+      "options": [
+        "zakup",
+        "zakupu",
+        "zakupem"
+      ],
+      "accepted": [
+        "zakupu"
+      ],
+      "translation": {
+        "ru": "Подтверждение оплаты тоже доказывает покупку.",
+        "en": "A proof of payment is also a proof of purchase."
+      },
+      "why": {
+        "ru": "Доказательство чего? Zakupu.",
+        "en": "A proof of what? Zakupu."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sprzedawca",
+      "text": "Rzeczywiście, to wystarczy. Naprawa czy wymiana?",
+      "translation": {
+        "ru": "Действительно, этого достаточно. Ремонт или замена?",
+        "en": "Indeed, that is enough. A repair or a replacement?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Выбери замену. Слово: wymiana",
+        "en": "Choose a replacement. Word: wymiana"
+      },
+      "before": "Proszę o ",
+      "after": " na nowy.",
+      "options": [],
+      "accepted": [
+        "wymianę"
+      ],
+      "translation": {
+        "ru": "Прошу заменить на новый.",
+        "en": "I would like a new one, please."
+      },
+      "why": {
+        "ru": "Proszę o что: wymianę.",
+        "en": "Proszę o: wymianę."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sprzedawca",
+      "text": "Odpowiemy w ciągu czternastu dni.",
+      "translation": {
+        "ru": "Мы ответим в течение четырнадцати дней.",
+        "en": "We will answer within fourteen days."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси дать это в письменном виде",
+        "en": "Ask for it in writing"
+      },
+      "before": "Czy mogę to dostać na ",
+      "after": "?",
+      "options": [
+        "pismo",
+        "piśmie",
+        "pisma"
+      ],
+      "accepted": [
+        "piśmie"
+      ],
+      "translation": {
+        "ru": "Можно мне получить это в письменном виде?",
+        "en": "Can I have that in writing?"
+      },
+      "why": {
+        "ru": "Готовое выражение: na piśmie.",
+        "en": "A set phrase: na piśmie, “in writing”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Sprzedawca",
+      "text": "Oczywiście, już drukuję.",
+      "translation": {
+        "ru": "Конечно, уже печатаю.",
+        "en": "Of course, I am printing it now."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Po tygodniu dzwoni sklep: nowy czajnik już czeka.",
+      "translation": {
+        "ru": "Через неделю звонят из магазина: новый чайник уже ждёт.",
+        "en": "A week later the shop calls: a new kettle is waiting."
+      }
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

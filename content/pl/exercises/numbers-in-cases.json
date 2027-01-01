@@ -1,0 +1,497 @@
+{
+  "skill": "pl.number.cases",
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Liczebnik",
+    "https://en.wikipedia.org/wiki/Polish_numerals",
+    "https://en.wiktionary.org/wiki/dwa",
+    "https://en.wiktionary.org/wiki/trzy",
+    "https://en.wiktionary.org/wiki/pięć",
+    "https://en.wiktionary.org/wiki/półtora"
+  ],
+  "exercises": [
+    {
+      "id": "pl-nca-001",
+      "kind": "ending",
+      "before": "Czekam na ciebie już od dw",
+      "after": " godzin.",
+      "options": [
+        "ie",
+        "iema",
+        "óch"
+      ],
+      "accepted": [
+        "óch"
+      ],
+      "translation": {
+        "ru": "Я жду тебя уже два часа.",
+        "en": "I have been waiting for you for two hours."
+      },
+      "reason": {
+        "ru": "Od и dopełniacz: od dwóch, как «от двух».",
+        "en": "Od takes the genitive: od dwóch."
+      },
+      "mistakes": {
+        "ie": {
+          "ru": "Dwie godziny это просто «два часа». После od: dwóch.",
+          "en": "Dwie godziny is plain “two hours”. After od: dwóch."
+        },
+        "iema": {
+          "ru": "Dwiema отвечает на «с двумя». После od: dwóch.",
+          "en": "Dwiema is for “with two”. After od: dwóch."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-002",
+      "kind": "ending",
+      "before": "Przyjechała do nas z czter",
+      "after": " walizkami.",
+      "options": [
+        "ech",
+        "ema",
+        "y"
+      ],
+      "accepted": [
+        "ema"
+      ],
+      "translation": {
+        "ru": "Она приехала к нам с четырьмя чемоданами.",
+        "en": "She came to us with four suitcases."
+      },
+      "reason": {
+        "ru": "С чем? Czterema, почти «четырьмя».",
+        "en": "With what? Czterema."
+      },
+      "mistakes": {
+        "ech": {
+          "ru": "Czterech стоит после «для, о». С чем: czterema.",
+          "en": "Czterech comes after “for” or “about”. With what: czterema."
+        },
+        "y": {
+          "ru": "Cztery это форма из словаря. С чем: czterema.",
+          "en": "Cztery is the dictionary form. With what: czterema."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-003",
+      "kind": "word",
+      "before": "Rezerwacja jest dla ",
+      "after": " osób.",
+      "options": [
+        "pięciu",
+        "pięć",
+        "pięcioro"
+      ],
+      "accepted": [
+        "pięciu"
+      ],
+      "translation": {
+        "ru": "Бронь на пять человек.",
+        "en": "The booking is for five people."
+      },
+      "reason": {
+        "ru": "С пяти и почти везде -u: pięciu.",
+        "en": "From five up, almost everywhere -u: pięciu."
+      },
+      "mistakes": {
+        "pięć": {
+          "ru": "Pięć это форма из словаря. После dla: pięciu.",
+          "en": "Pięć is the dictionary form. After dla: pięciu."
+        },
+        "pięcioro": {
+          "ru": "Pięcioro считает детей и пары. С osób после dla: pięciu.",
+          "en": "Pięcioro is for children and mixed groups. With osób after dla: pięciu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-004",
+      "kind": "ending",
+      "before": "Po trz",
+      "after": " miesiącach znalazł pracę.",
+      "options": [
+        "y",
+        "ema",
+        "ech"
+      ],
+      "accepted": [
+        "ech"
+      ],
+      "translation": {
+        "ru": "Через три месяца он нашёл работу.",
+        "en": "After three months he found a job."
+      },
+      "reason": {
+        "ru": "Po и miejscownik: po trzech miesiącach.",
+        "en": "Po takes the locative: po trzech miesiącach."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Trzy miesiące это просто «три месяца». После po: trzech.",
+          "en": "Trzy miesiące is plain “three months”. After po: trzech."
+        },
+        "ema": {
+          "ru": "Trzema отвечает на «с тремя». После po: trzech.",
+          "en": "Trzema is for “with three”. After po: trzech."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-005",
+      "kind": "word",
+      "before": "Idę do kina z ",
+      "after": " koleżankami.",
+      "options": [
+        "dwóch",
+        "dwiema",
+        "dwie"
+      ],
+      "accepted": [
+        "dwiema"
+      ],
+      "translation": {
+        "ru": "Я иду в кино с двумя подругами.",
+        "en": "I am going to the cinema with two friends. (women)"
+      },
+      "reason": {
+        "ru": "С кем, и подруги «они» женского рода: dwiema.",
+        "en": "With whom, and both are women: dwiema."
+      },
+      "mistakes": {
+        "dwóch": {
+          "ru": "Dwóch стоит после «для, о». С кем: dwiema.",
+          "en": "Dwóch comes after “for” or “about”. With whom: dwiema."
+        },
+        "dwie": {
+          "ru": "Dwie это форма из словаря. С кем: dwiema.",
+          "en": "Dwie is the dictionary form. With whom: dwiema."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-006",
+      "kind": "word",
+      "before": "Nasi sąsiedzi mają ",
+      "after": " dzieci.",
+      "options": [
+        "troje",
+        "trzy",
+        "trzech"
+      ],
+      "accepted": [
+        "troje"
+      ],
+      "translation": {
+        "ru": "У наших соседей трое детей.",
+        "en": "Our neighbours have three children."
+      },
+      "reason": {
+        "ru": "Как русское «трое детей»: troje.",
+        "en": "Children are counted dwoje, troje, czworo."
+      },
+      "mistakes": {
+        "trzy": {
+          "ru": "Trzy koty, но детей считают иначе: troje.",
+          "en": "Trzy koty, but children have a number of their own: troje."
+        },
+        "trzech": {
+          "ru": "Trzech synów, но с dzieci: troje.",
+          "en": "Trzech synów, but with dzieci: troje."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-007",
+      "kind": "word",
+      "before": "",
+      "after": " rodzice pracują w szpitalu.",
+      "options": [
+        "Obaj",
+        "Obie",
+        "Oboje"
+      ],
+      "accepted": [
+        "Oboje"
+      ],
+      "translation": {
+        "ru": "Оба родителя работают в больнице.",
+        "en": "Both parents work at a hospital."
+      },
+      "reason": {
+        "ru": "Он и она вместе: oboje.",
+        "en": "He and she together: oboje."
+      },
+      "mistakes": {
+        "Obaj": {
+          "ru": "Obaj это двое мужчин. Мама и папа: oboje.",
+          "en": "Obaj is for two men. A mother and a father: oboje."
+        },
+        "Obie": {
+          "ru": "Obie это две женщины. Мама и папа: oboje.",
+          "en": "Obie is for two women. A mother and a father: oboje."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-008",
+      "kind": "word",
+      "before": "Film trwał ",
+      "after": " godziny.",
+      "options": [
+        "półtora",
+        "półtorej",
+        "pół"
+      ],
+      "accepted": [
+        "półtorej"
+      ],
+      "translation": {
+        "ru": "Фильм шёл полтора часа.",
+        "en": "The film lasted an hour and a half."
+      },
+      "reason": {
+        "ru": "Godzina «она»: półtorej godziny.",
+        "en": "Godzina is a “she”: półtorej godziny."
+      },
+      "mistakes": {
+        "półtora": {
+          "ru": "Półtora стоит с мужским и средним родом: półtora roku. Godzina это «она»: półtorej.",
+          "en": "Półtora goes with “he” and “it” words: półtora roku. Godzina is a “she”: półtorej."
+        },
+        "pół": {
+          "ru": "Pół godziny это полчаса. Полтора: półtorej.",
+          "en": "Pół godziny is half an hour. One and a half: półtorej."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-009",
+      "kind": "ending",
+      "before": "W hotelu jest około st",
+      "after": " pokoi.",
+      "options": [
+        "u",
+        "o",
+        "oma"
+      ],
+      "accepted": [
+        "u"
+      ],
+      "translation": {
+        "ru": "В гостинице около ста номеров.",
+        "en": "There are about a hundred rooms in the hotel."
+      },
+      "reason": {
+        "ru": "Около чего? Stu.",
+        "en": "About how many? Stu."
+      },
+      "mistakes": {
+        "o": {
+          "ru": "Sto это форма из словаря. После około: stu.",
+          "en": "Sto is the dictionary form. After około: stu."
+        },
+        "oma": {
+          "ru": "Stoma отвечает на «со ста». После około: stu.",
+          "en": "Stoma is for “with a hundred”. After około: stu."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-010",
+      "kind": "word",
+      "before": "Opowiedz mi o swoich ",
+      "after": " braciach.",
+      "options": [
+        "dwoma",
+        "dwaj",
+        "dwóch"
+      ],
+      "accepted": [
+        "dwóch"
+      ],
+      "translation": {
+        "ru": "Расскажи мне о своих двух братьях.",
+        "en": "Tell me about your two brothers."
+      },
+      "reason": {
+        "ru": "О ком? O dwóch braciach.",
+        "en": "About whom? O dwóch braciach."
+      },
+      "mistakes": {
+        "dwoma": {
+          "ru": "Dwoma отвечает на «с двумя». О ком: dwóch.",
+          "en": "Dwoma is for “with two”. About whom: dwóch."
+        },
+        "dwaj": {
+          "ru": "Dwaj bracia это «кто». О ком: dwóch.",
+          "en": "Dwaj bracia answers “who”. About whom: dwóch."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-011",
+      "kind": "order",
+      "accepted": [
+        "Mieszkamy tu od siedmiu lat.",
+        "Od siedmiu lat tu mieszkamy.",
+        "Tu mieszkamy od siedmiu lat.",
+        "Od siedmiu lat mieszkamy tu."
+      ],
+      "extra": [
+        "siedem"
+      ],
+      "translation": {
+        "ru": "Мы живём здесь семь лет.",
+        "en": "We have lived here for seven years."
+      },
+      "reason": {
+        "ru": "После od число на -u: od siedmiu lat.",
+        "en": "After od the number ends in -u: od siedmiu lat."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-012",
+      "kind": "order",
+      "accepted": [
+        "Szef rozmawiał wczoraj z trzema kandydatami.",
+        "Wczoraj szef rozmawiał z trzema kandydatami.",
+        "Szef wczoraj rozmawiał z trzema kandydatami.",
+        "Z trzema kandydatami szef rozmawiał wczoraj.",
+        "Z trzema kandydatami rozmawiał wczoraj szef."
+      ],
+      "extra": [
+        "trzech"
+      ],
+      "translation": {
+        "ru": "Вчера начальник разговаривал с тремя кандидатами.",
+        "en": "The boss talked to three candidates yesterday."
+      },
+      "reason": {
+        "ru": "С кем? Z trzema.",
+        "en": "With whom? Z trzema."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-013",
+      "kind": "correct",
+      "accepted": [
+        "Wróciła po dwóch tygodniach."
+      ],
+      "wrong": "Wróciła po dwa tygodniach.",
+      "translation": {
+        "ru": "Она вернулась через две недели.",
+        "en": "She came back after two weeks."
+      },
+      "reason": {
+        "ru": "После po меняются оба слова: dwóch tygodniach.",
+        "en": "After po both words change: dwóch tygodniach."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "pl-nca-014",
+      "kind": "translate",
+      "accepted": [
+        "Poproszę stolik dla czterech osób.",
+        "Stolik dla czterech osób, proszę.",
+        "Stolik dla czterech osób, poproszę.",
+        "Proszę stolik dla czterech osób.",
+        "Poproszę o stolik dla czterech osób.",
+        "Proszę o stolik dla czterech osób."
+      ],
+      "hint": "stolik, cztery, osoba",
+      "translation": {
+        "ru": "Столик на четверых, пожалуйста.",
+        "en": "A table for four, please."
+      },
+      "reason": {
+        "ru": "Для скольких? Dla czterech osób.",
+        "en": "For how many? Dla czterech osób."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -57,27 +57,38 @@ export function learnedFrom(exercise: Exercise, solution: string): Learned | nul
   return { text: `${before}[${right}]${after}`, translation, others: options };
 }
 
+/** How many optional phrases come at once: thirty words in a row are too many. */
+export const MORE_SIZE = 10;
+
+/** The next phrases in their order. When all of them are known, any ten. */
+function pick(ids: string[], isMixed: boolean) {
+  const start = isMixed ? Math.floor(Math.random() * ids.length) : 0;
+  return [...ids.slice(start), ...ids.slice(0, start)].slice(0, MORE_SIZE);
+}
+
 interface Props {
   /** null: what is due, from all topics. */
   skillCode: string | null;
   /** Only a few phrases: what is due, and new ones. */
   isShort?: boolean;
+  /** The optional phrases of the topic, a few at a time. */
+  isMore?: boolean;
   back?: { href: string; title: string } | undefined;
   following?: { href: string; title: string; name: string } | undefined;
   /** A story to read afterwards. */
   story?: { href: string; title: string } | undefined;
 }
 
-export function Practice({ skillCode, isShort = false, back, following, story }: Props) {
+export function Practice({ skillCode, isShort = false, isMore = false, back, following, story }: Props) {
   const { t, plural, language } = useI18n();
   const targetLanguage = useTargetLanguage();
   const queryClient = useQueryClient();
   useEffect(warmUpVoices, []);
   const practice = useQuery({
-    queryKey: ["practice", skillCode, isShort, language],
+    queryKey: ["practice", skillCode, isShort, isMore, language],
     queryFn: async () =>
       skillCode
-        ? api.skill(skillCode)
+        ? (isMore ? api.moreOf : api.skill)(skillCode)
         : { title: null, exercises: await (isShort ? fetchMinute() : api.due()) },
     // When the language changes, the old texts stay until the new ones arrive.
     placeholderData: keepPreviousData,
@@ -104,7 +115,7 @@ export function Practice({ skillCode, isShort = false, back, following, story }:
     const queue = buildQueue(exercises);
     // Somebody opens a finished topic to go through it once more.
     const all = skillCode && queue.length === 0 ? exercises.map((exercise) => exercise.id) : queue;
-    setStarted({ queue: all, index: 0, exercises });
+    setStarted({ queue: isMore ? pick(all, !queue.length) : all, index: 0, exercises });
   }
 
   if (practice.isPending || (practice.data && !started)) return <Skeleton />;
@@ -154,7 +165,7 @@ export function Practice({ skillCode, isShort = false, back, following, story }:
           mistakes={mistakes}
         >
           {following && <TopicButton {...following} action={t("nextTopic")} />}
-          {skillCode && (
+          {skillCode && !isMore && (
             <>
               <button
                 type="button"
@@ -171,10 +182,10 @@ export function Practice({ skillCode, isShort = false, back, following, story }:
               </button>
             </>
           )}
-          {isShort && (
+          {(isShort || isMore) && (
             <button
               type="button"
-              className="primary"
+              className={isMore && following ? "secondary" : "primary"}
               // The next phrases are here already: they were asked for after the last answer.
               disabled={practice.isFetching}
               onClick={() => {
@@ -182,7 +193,7 @@ export function Practice({ skillCode, isShort = false, back, following, story }:
                 setStarted(null);
               }}
             >
-              {t("minuteMore")}
+              {t(isMore ? "moreTen" : "minuteMore")}
             </button>
           )}
           {story && (
@@ -191,7 +202,7 @@ export function Practice({ skillCode, isShort = false, back, following, story }:
             </Link>
           )}
           {/* Whatever comes next, there is always a way out. */}
-          {toHome(following || isShort ? "quiet" : "primary")}
+          {toHome(following || isShort || isMore ? "quiet" : "primary")}
         </Finish>
         {ruleDialog}
       </>

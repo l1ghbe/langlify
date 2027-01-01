@@ -10,8 +10,8 @@
     {
       "id": "de-dat-001",
       "kind": "word",
-      "before": "Ich fahre mit ",
-      "after": " Bus.",
+      "before": "Wir fahren mit ",
+      "after": " Taxi nach Hause.",
       "options": [
         "den",
         "der",
@@ -21,12 +21,12 @@
         "dem"
       ],
       "translation": {
-        "ru": "Я еду на автобусе.",
-        "en": "I go by bus."
+        "ru": "Мы едем домой на такси.",
+        "en": "We are going home by taxi."
       },
       "reason": {
-        "ru": "Mit требует Dativ: der Bus, mit dem Bus.",
-        "en": "Mit takes Dativ: der Bus, mit dem Bus."
+        "ru": "Das Taxi, mit dem Taxi.",
+        "en": "Das Taxi, mit dem Taxi."
       },
       "mistakes": {
         "den": {
@@ -34,8 +34,8 @@
           "en": "Den is Akkusativ. After mit it is always Dativ."
         },
         "der": {
-          "ru": "После mit артикль der меняется.",
-          "en": "After mit the article der changes."
+          "ru": "Der в Dativ для женского рода, а das Taxi среднего.",
+          "en": "In Dativ der is feminine, and das Taxi is neuter."
         }
       },
       "checks": [
@@ -86,8 +86,8 @@
     {
       "id": "de-dat-003",
       "kind": "word",
-      "before": "Das Buch liegt auf ",
-      "after": " Tisch.",
+      "before": "Dein Handy liegt unter ",
+      "after": " Stuhl.",
       "options": [
         "dem",
         "den",
@@ -97,21 +97,21 @@
         "dem"
       ],
       "translation": {
-        "ru": "Книга лежит на столе.",
-        "en": "The book is on the table."
+        "ru": "Твой телефон лежит под стулом.",
+        "en": "Your phone is under the chair."
       },
       "reason": {
-        "ru": "Лежит, не движется: auf dem Tisch.",
-        "en": "It lies there and does not move: auf dem Tisch."
+        "ru": "Где лежит? Dativ: der Stuhl, unter dem Stuhl.",
+        "en": "Where is it? Dativ: der Stuhl, unter dem Stuhl."
       },
       "mistakes": {
         "den": {
-          "ru": "Auf den Tisch это «на стол», куда.",
-          "en": "Auf den Tisch means onto the table, a movement."
+          "ru": "Den ответило бы на «куда». А телефон уже лежит.",
+          "en": "Den would answer “where to”. The phone is already there."
         },
         "der": {
-          "ru": "После auf артикль der меняется.",
-          "en": "After auf the article der changes."
+          "ru": "Der Stuhl в Dativ меняется.",
+          "en": "Der Stuhl changes in Dativ."
         }
       },
       "checks": [
@@ -124,8 +124,8 @@
     {
       "id": "de-dat-004",
       "kind": "word",
-      "before": "Ich helfe ",
-      "after": " Mutter.",
+      "before": "Ich schreibe ",
+      "after": " Lehrerin eine E-Mail.",
       "options": [
         "die",
         "dem",
@@ -135,21 +135,21 @@
         "der"
       ],
       "translation": {
-        "ru": "Я помогаю маме.",
-        "en": "I am helping my mother."
+        "ru": "Я пишу учительнице имейл.",
+        "en": "I am writing the teacher an email."
       },
       "reason": {
-        "ru": "Помогаю кому? Die Mutter становится der Mutter.",
-        "en": "Helfen takes Dativ: die Mutter turns into der Mutter."
+        "ru": "Кому? Die Lehrerin, der Lehrerin.",
+        "en": "To whom? Die Lehrerin, der Lehrerin."
       },
       "mistakes": {
         "die": {
-          "ru": "Помогают кому? Нужен Dativ.",
-          "en": "Helfen takes Dativ, not the form for an object."
+          "ru": "Die это «кто» или «кого», а здесь «кому».",
+          "en": "Die is “who” or “whom”, but here it is “to whom”."
         },
         "dem": {
-          "ru": "Dem для мужского и среднего рода.",
-          "en": "Dem is for masculine and neuter words."
+          "ru": "Dem для мужского и среднего рода: dem Lehrer.",
+          "en": "Dem is masculine and neuter: dem Lehrer."
         }
       },
       "checks": [
@@ -276,32 +276,32 @@
     {
       "id": "de-dat-008",
       "kind": "word",
-      "before": "Er spielt mit ",
-      "after": " Kind.",
+      "before": "Oma spielt mit ",
+      "after": " Kindern im Park.",
       "options": [
-        "das",
-        "dem",
-        "der"
-      ],
-      "accepted": [
+        "die",
+        "den",
         "dem"
       ],
+      "accepted": [
+        "den"
+      ],
       "translation": {
-        "ru": "Он играет с ребёнком.",
-        "en": "He is playing with the child."
+        "ru": "Бабушка играет с детьми в парке.",
+        "en": "Grandma is playing with the children in the park."
       },
       "reason": {
-        "ru": "Das Kind, mit dem Kind.",
-        "en": "Das Kind, mit dem Kind."
+        "ru": "Много детей: mit den Kindern. И у слова появляется -n.",
+        "en": "More than one: mit den Kindern. The word gets an -n too."
       },
       "mistakes": {
-        "das": {
-          "ru": "После mit артикль das меняется.",
-          "en": "After mit the article das changes."
+        "die": {
+          "ru": "После mit нужен Dativ, а die это не он.",
+          "en": "After mit you need Dativ, and die is not it."
         },
-        "der": {
-          "ru": "Der в Dativ это женский род.",
-          "en": "In Dativ, der is feminine."
+        "dem": {
+          "ru": "Dem было бы с одним ребёнком: mit dem Kind.",
+          "en": "Dem would be one child: mit dem Kind."
         }
       },
       "checks": [
@@ -391,19 +391,19 @@
       "id": "de-dat-011",
       "kind": "order",
       "accepted": [
-        "Das Kind ist in der Schule.",
-        "In der Schule ist das Kind."
+        "Der Schlüssel liegt auf dem Schrank.",
+        "Auf dem Schrank liegt der Schlüssel."
       ],
       "extra": [
-        "die"
+        "den"
       ],
       "translation": {
-        "ru": "Ребёнок в школе.",
-        "en": "The child is at school."
+        "ru": "Ключ лежит на шкафу.",
+        "en": "The key is on top of the wardrobe."
       },
       "reason": {
-        "ru": "Где? In der Schule.",
-        "en": "Where? In der Schule."
+        "ru": "Где? Der Schrank, auf dem Schrank.",
+        "en": "Where? Der Schrank, auf dem Schrank."
       },
       "checks": [
         "dictionary",
@@ -465,16 +465,17 @@
       "id": "de-dat-014",
       "kind": "translate",
       "accepted": [
-        "Ich fahre mit dem Bus."
+        "Ich komme mit einer Freundin.",
+        "Mit einer Freundin komme ich."
       ],
-      "hint": "fahren, mit, Bus",
+      "hint": "kommen, mit, eine Freundin",
       "translation": {
-        "ru": "Я еду на автобусе.",
-        "en": "I go by bus."
+        "ru": "Я приду с подругой.",
+        "en": "I am coming with a friend. (a woman)"
       },
       "reason": {
-        "ru": "Der Bus, mit dem Bus.",
-        "en": "Der Bus, mit dem Bus."
+        "ru": "Eine Freundin, mit einer Freundin.",
+        "en": "Eine Freundin, mit einer Freundin."
       },
       "checks": [
         "dictionary",

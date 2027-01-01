@@ -1,0 +1,484 @@
+{
+  "skill": "de.case.weak",
+  "sources": [
+    "https://elon.io/grammar/german/nouns/n-declension",
+    "https://en.wikipedia.org/wiki/Weak_noun"
+  ],
+  "exercises": [
+    {
+      "id": "de-wek-001",
+      "kind": "word",
+      "before": "Guten Tag, ich habe einen Termin bei ",
+      "after": " Schulz.",
+      "options": [
+        "Herr",
+        "Herren",
+        "Herrn"
+      ],
+      "accepted": [
+        "Herrn"
+      ],
+      "translation": {
+        "ru": "Добрый день, у меня назначена встреча с господином Шульцем.",
+        "en": "Hello, I have an appointment with Mr Schulz."
+      },
+      "reason": {
+        "ru": "После bei: Herrn, с -n.",
+        "en": "After bei: Herrn, with -n."
+      },
+      "mistakes": {
+        "Herr": {
+          "ru": "Herr это «кто». После bei слово меняется.",
+          "en": "Herr is for the one who does something. After bei it changes."
+        },
+        "Herren": {
+          "ru": "Herren это несколько господ.",
+          "en": "Herren are several gentlemen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-002",
+      "kind": "word",
+      "before": "Unser ",
+      "after": " hat einen großen Garten.",
+      "options": [
+        "Nachbar",
+        "Nachbarn",
+        "Nachbars"
+      ],
+      "accepted": [
+        "Nachbar"
+      ],
+      "translation": {
+        "ru": "У нашего соседа большой сад.",
+        "en": "Our neighbour has a big garden."
+      },
+      "reason": {
+        "ru": "Кто имеет сад? Nachbar, без -n.",
+        "en": "Who has the garden? Nachbar, with no -n."
+      },
+      "mistakes": {
+        "Nachbarn": {
+          "ru": "-n нужно везде, кроме «кто». А здесь как раз «кто».",
+          "en": "-n is for every job except “who”. Here it is “who”."
+        },
+        "Nachbars": {
+          "ru": "Nachbars здесь не подходит: это не «чей».",
+          "en": "Nachbars does not fit: this is not “whose”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-003",
+      "kind": "word",
+      "before": "Hast du unseren neuen ",
+      "after": " schon gesehen?",
+      "options": [
+        "Student",
+        "Studenten",
+        "Students"
+      ],
+      "accepted": [
+        "Studenten"
+      ],
+      "translation": {
+        "ru": "Ты уже видел нашего нового студента?",
+        "en": "Have you seen our new student yet?"
+      },
+      "reason": {
+        "ru": "Видел кого? Studenten: слова на -ent берут -en.",
+        "en": "Seen whom? Studenten: words in -ent take -en."
+      },
+      "mistakes": {
+        "Student": {
+          "ru": "Student это «кто», а здесь «кого».",
+          "en": "Student is “who”. Here it is “whom”."
+        },
+        "Students": {
+          "ru": "-s это английское «много».",
+          "en": "That -s is the English plural."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-004",
+      "kind": "word",
+      "before": "Die Polizistin hilft dem ",
+      "after": ", der seine Eltern sucht.",
+      "options": [
+        "Junge",
+        "Jungem",
+        "Jungen"
+      ],
+      "accepted": [
+        "Jungen"
+      ],
+      "translation": {
+        "ru": "Полицейская помогает мальчику, который ищет родителей.",
+        "en": "The police officer is helping the boy who is looking for his parents."
+      },
+      "reason": {
+        "ru": "Помогает кому? Dem Jungen.",
+        "en": "Helfen takes the Dativ: dem Jungen."
+      },
+      "mistakes": {
+        "Junge": {
+          "ru": "Junge это «кто», а здесь «кому».",
+          "en": "Junge is “who”. After dem it needs -n."
+        },
+        "Jungem": {
+          "ru": "-m бывает у артикля: dem. У слова просто -n.",
+          "en": "-m is for the article: dem. The noun just takes -n."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-005",
+      "kind": "word",
+      "before": "Wir müssen jeden ",
+      "after": " freundlich begrüßen.",
+      "options": [
+        "Kunden",
+        "Kunde",
+        "Kundens"
+      ],
+      "accepted": [
+        "Kunden"
+      ],
+      "translation": {
+        "ru": "Мы должны приветливо встречать каждого клиента.",
+        "en": "We have to greet every customer in a friendly way."
+      },
+      "reason": {
+        "ru": "Встречать кого? Jeden Kunden.",
+        "en": "Greet whom? Jeden Kunden."
+      },
+      "mistakes": {
+        "Kunde": {
+          "ru": "Kunde это «кто». С jeden слово берёт -n.",
+          "en": "Kunde is “who”. With jeden it takes -n."
+        },
+        "Kundens": {
+          "ru": "У этих слов -s не бывает.",
+          "en": "These words take no -s."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-006",
+      "kind": "word",
+      "before": "Können Sie bitte Ihren ",
+      "after": " buchstabieren?",
+      "options": [
+        "Name",
+        "Namens",
+        "Namen"
+      ],
+      "accepted": [
+        "Namen"
+      ],
+      "translation": {
+        "ru": "Вы можете назвать своё имя по буквам?",
+        "en": "Can you spell your name, please?"
+      },
+      "reason": {
+        "ru": "Der Name, но назвать что? Ihren Namen.",
+        "en": "Der Name, but spell what? Ihren Namen."
+      },
+      "mistakes": {
+        "Name": {
+          "ru": "Name стоит там, где «кто» или «что» действует: Mein Name ist Berg.",
+          "en": "Name is for the subject: Mein Name ist Berg."
+        },
+        "Namens": {
+          "ru": "Namens это «чей», Genitiv.",
+          "en": "Namens is the genitive."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-007",
+      "kind": "word",
+      "before": "Ich habe gestern mit meinem ",
+      "after": " telefoniert.",
+      "options": [
+        "Arzten",
+        "Arzt",
+        "Arztn"
+      ],
+      "accepted": [
+        "Arzt"
+      ],
+      "translation": {
+        "ru": "Вчера я звонил своему врачу.",
+        "en": "I talked to my doctor on the phone yesterday."
+      },
+      "reason": {
+        "ru": "Arzt обычное слово, меняется только артикль: meinem Arzt.",
+        "en": "Arzt is an ordinary word. Only the article changes: meinem Arzt."
+      },
+      "mistakes": {
+        "Arzten": {
+          "ru": "Arzt не из этой группы, -en не нужно.",
+          "en": "Arzt is not in this group, so no -en."
+        },
+        "Arztn": {
+          "ru": "Arzt не из этой группы, -n не нужно.",
+          "en": "Arzt is not in this group, so no -n."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-008",
+      "kind": "word",
+      "before": "Das ist das Büro meines ",
+      "after": ".",
+      "options": [
+        "Kollege",
+        "Kollegen",
+        "Kolleges"
+      ],
+      "accepted": [
+        "Kollegen"
+      ],
+      "translation": {
+        "ru": "Это кабинет моего коллеги.",
+        "en": "This is my colleague's office."
+      },
+      "reason": {
+        "ru": "Чей? Meines Kollegen. Обычного -s здесь нет.",
+        "en": "Whose? Meines Kollegen, without the usual -s."
+      },
+      "mistakes": {
+        "Kollege": {
+          "ru": "Kollege это «кто», а здесь «чей».",
+          "en": "Kollege is “who”. Here it is “whose”."
+        },
+        "Kolleges": {
+          "ru": "Слова этой группы берут -n, а не -s.",
+          "en": "Words of this group take -n, not -s."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-009",
+      "kind": "word",
+      "before": "",
+      "after": " Neumann, haben Sie einen Moment Zeit?",
+      "options": [
+        "Herrn",
+        "Herren",
+        "Herr"
+      ],
+      "accepted": [
+        "Herr"
+      ],
+      "translation": {
+        "ru": "Господин Нойман, у вас есть минутка?",
+        "en": "Mr Neumann, do you have a moment?"
+      },
+      "reason": {
+        "ru": "К человеку обращаются без -n: Herr Neumann.",
+        "en": "When you speak to him there is no -n: Herr Neumann."
+      },
+      "mistakes": {
+        "Herrn": {
+          "ru": "Herrn стоит после bei, mit, für или в адресе.",
+          "en": "Herrn comes after bei, mit, für or in an address."
+        },
+        "Herren": {
+          "ru": "Herren это несколько господ.",
+          "en": "Herren are several gentlemen."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-010",
+      "kind": "word",
+      "before": "Auf der Straße standen viele ",
+      "after": ".",
+      "options": [
+        "Mensch",
+        "Menschen",
+        "Menscher"
+      ],
+      "accepted": [
+        "Menschen"
+      ],
+      "translation": {
+        "ru": "На улице стояло много людей.",
+        "en": "There were many people standing in the street."
+      },
+      "reason": {
+        "ru": "Der Mensch, die Menschen: на «много» тоже -en.",
+        "en": "Der Mensch, die Menschen: the plural has -en too."
+      },
+      "mistakes": {
+        "Mensch": {
+          "ru": "Это один человек, а здесь viele.",
+          "en": "That is one person, and viele means many."
+        },
+        "Menscher": {
+          "ru": "-er берут слова вроде Kind. Mensch берёт -en.",
+          "en": "-er is for words like Kind. Mensch takes -en."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-011",
+      "kind": "order",
+      "accepted": [
+        "Das Paket ist für Herrn Fischer."
+      ],
+      "extra": [
+        "Herr"
+      ],
+      "translation": {
+        "ru": "Посылка для господина Фишера.",
+        "en": "The parcel is for Mr Fischer."
+      },
+      "reason": {
+        "ru": "После für: Herrn.",
+        "en": "After für: Herrn."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-012",
+      "kind": "order",
+      "accepted": [
+        "Ich habe den Polizisten nach dem Weg gefragt.",
+        "Den Polizisten habe ich nach dem Weg gefragt.",
+        "Nach dem Weg habe ich den Polizisten gefragt."
+      ],
+      "extra": [
+        "Polizist"
+      ],
+      "translation": {
+        "ru": "Я спросил у полицейского дорогу.",
+        "en": "I asked the police officer the way."
+      },
+      "reason": {
+        "ru": "Fragen берёт Akkusativ: den Polizisten.",
+        "en": "Fragen takes the Akkusativ: den Polizisten."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-013",
+      "kind": "correct",
+      "accepted": [
+        "Sie heiratet einen Studenten aus Prag."
+      ],
+      "wrong": "Sie heiratet einen Student aus Prag.",
+      "translation": {
+        "ru": "Она выходит замуж за студента из Праги.",
+        "en": "She is marrying a student from Prague."
+      },
+      "reason": {
+        "ru": "После einen слова на -ent берут -en.",
+        "en": "After einen, words in -ent take -en."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-wek-014",
+      "kind": "translate",
+      "accepted": [
+        "Ich habe meinen Nachbarn gefragt.",
+        "Meinen Nachbarn habe ich gefragt."
+      ],
+      "hint": "fragen (Perfekt), mein Nachbar",
+      "translation": {
+        "ru": "Я спросил своего соседа.",
+        "en": "I asked my neighbour."
+      },
+      "reason": {
+        "ru": "Спросил кого? Meinen Nachbarn.",
+        "en": "Asked whom? Meinen Nachbarn."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

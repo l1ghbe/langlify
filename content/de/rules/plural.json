@@ -1,0 +1,189 @@
+{
+  "skill": "de.article.plural",
+  "name": "ein Kind, zwei Kinder",
+  "title": {
+    "ru": "Один и много",
+    "en": "One and many"
+  },
+  "idea": {
+    "text": {
+      "ru": "Одного окончания для «много» нет, но способов всего пять. Учи слово сразу парой: der Tisch, die Tische. А артикль у всех «много» один: die.",
+      "en": "English mostly adds -s. German has five ways, so learn each word as a pair: der Tisch, die Tische. The article is easy: for many it is always die."
+    },
+    "example": {
+      "text": "Ich habe ein Kind. Sie hat zwei [Kinder].",
+      "translation": {
+        "ru": "У меня один ребёнок. У неё двое детей.",
+        "en": "I have one child. She has two children."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Ein и eine это «один» и «какой-то». Ein для der и das, eine для die.",
+        "en": "Ein and eine mean “a” or “one”. Ein goes with der and das, eine with die."
+      },
+      "example": {
+        "text": "Das ist [ein] Stuhl, und das ist [eine] Lampe.",
+        "translation": {
+          "ru": "Это стул, а это лампа.",
+          "en": "This is a chair and this is a lamp."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Когда предметов много, ein просто исчезает. По-русски так же: «это стулья».",
+        "en": "For many things there is no ein at all, just as in English: these are chairs."
+      },
+      "example": {
+        "text": "Das sind [Stühle].",
+        "translation": {
+          "ru": "Это стулья.",
+          "en": "These are chairs."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Kein и mein на «много» меняются: keine, meine.",
+        "en": "Kein and mein still work for many things: keine, meine."
+      },
+      "example": {
+        "text": "Ich habe [keine Stühle].",
+        "translation": {
+          "ru": "У меня нет стульев.",
+          "en": "I have no chairs."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Пять способов",
+        "en": "Five ways"
+      },
+      "note": {
+        "ru": "Это подсказки, а не закон. Но почти все слова на -e и -ung берут -n или -en.",
+        "en": "These are clues, not laws. But almost all words in -e and -ung take -n or -en."
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "-e, часто с точками",
+            "en": "-e, often with dots"
+          },
+          "base": "der Tisch, der Stuhl",
+          "form": "die Tisch[e], die St[ü]hl[e]",
+          "note": {
+            "ru": "Короткие слова на der.",
+            "en": "Short words with der."
+          }
+        },
+        {
+          "who": {
+            "ru": "-n, -en",
+            "en": "-n, -en"
+          },
+          "base": "die Lampe, die Wohnung",
+          "form": "die Lampe[n], die Wohnung[en]",
+          "note": {
+            "ru": "Почти все слова на die.",
+            "en": "Almost all words with die."
+          }
+        },
+        {
+          "who": {
+            "ru": "-er, часто с точками",
+            "en": "-er, often with dots"
+          },
+          "base": "das Kind, das Buch",
+          "form": "die Kind[er], die B[ü]ch[er]",
+          "note": {
+            "ru": "Короткие слова на das.",
+            "en": "Short words with das."
+          }
+        },
+        {
+          "who": {
+            "ru": "ничего, иногда точки",
+            "en": "nothing, sometimes dots"
+          },
+          "base": "der Lehrer, der Apfel",
+          "form": "die Lehrer, die [Ä]pfel",
+          "note": {
+            "ru": "Слова на der и das с концом -er, -el, -en.",
+            "en": "Words with der or das in -er, -el, -en."
+          }
+        },
+        {
+          "who": {
+            "ru": "-s",
+            "en": "-s"
+          },
+          "base": "das Auto, das Hotel",
+          "form": "die Auto[s], die Hotel[s]",
+          "note": {
+            "ru": "Чужие слова и слова на -o, -a, -i.",
+            "en": "Borrowed words and words in -o, -a, -i."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Женщины по профессии: -in, а много -innen, с двойной n.",
+        "en": "Women in a job end in -in. For many it is -innen, with a double n."
+      },
+      "example": {
+        "text": "Anna und Eva sind [Lehrerinnen].",
+        "translation": {
+          "ru": "Анна и Ева учительницы.",
+          "en": "Anna and Eva are teachers."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После числа слово всё равно меняется. Но Euro, Kilo и Grad остаются как есть.",
+        "en": "After a number the word still changes. But Euro, Kilo and Grad stay the same."
+      },
+      "example": {
+        "text": "Zwei [Brote] kosten sechs [Euro].",
+        "translation": {
+          "ru": "Два хлеба стоят шесть евро.",
+          "en": "Two loaves cost six euros."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "-s на «много» просится само, но в немецком это самый редкий способ.",
+        "en": "The -s feels natural, but in German it is the rarest way."
+      },
+      "example": {
+        "text": "Hier sind drei [Lampen].",
+        "translation": {
+          "ru": "Здесь три лампы.",
+          "en": "Here are three lamps."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/nouns/plural/overview",
+    "https://elon.io/grammar/german/nouns/plural/en-plural",
+    "https://elon.io/grammar/german/nouns/plural/er-plural",
+    "https://elon.io/grammar/german/articles/indefinite-articles"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

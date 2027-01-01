@@ -54,7 +54,7 @@
         "en": "platform"
       },
       "example": {
-        "text": "Der Zug fährt von [Gleis] sieben.",
+        "text": "Der Zug fährt von [Gleis] sieben ab.",
         "translation": {
           "ru": "Поезд отправляется с седьмого пути.",
           "en": "The train leaves from platform seven."
@@ -214,6 +214,57 @@
           "en": "Please show your ID."
         }
       }
+    },
+    {
+      "word": "einsteigen",
+      "meaning": {
+        "ru": "садиться (в поезд, автобус)",
+        "en": "get on"
+      },
+      "example": {
+        "text": "Bitte schnell [einsteigen]!",
+        "translation": {
+          "ru": "Садитесь скорее!",
+          "en": "Please get on quickly!"
+        }
+      }
+    },
+    {
+      "word": "aussteigen",
+      "meaning": {
+        "ru": "выходить (из поезда, автобуса)",
+        "en": "get off"
+      },
+      "example": {
+        "text": "Ich muss hier [aussteigen].",
+        "translation": {
+          "ru": "Мне здесь выходить.",
+          "en": "I have to get off here."
+        }
+      },
+      "note": {
+        "ru": "Одна семья: ein- это «внутрь», aus- это «наружу», um- это «пересесть».",
+        "en": "One family: ein- is in, aus- is out, um- is change."
+      }
+    },
+    {
+      "word": "das Doppelzimmer",
+      "gender": "n",
+      "meaning": {
+        "ru": "номер на двоих",
+        "en": "double room"
+      },
+      "example": {
+        "text": "Wir nehmen ein [Doppelzimmer] mit Frühstück.",
+        "translation": {
+          "ru": "Мы возьмём номер на двоих с завтраком.",
+          "en": "We will take a double room with breakfast."
+        }
+      },
+      "note": {
+        "ru": "На одного: das Einzelzimmer.",
+        "en": "For one person: das Einzelzimmer."
+      }
     }
   ],
   "sources": [
@@ -224,5 +275,32 @@
     "sources",
     "second_reading"
   ],
-  "human_reviewed": false
+  "human_reviewed": false,
+  "phrases": [
+    {
+      "text": "Der Zug fällt heute aus.",
+      "translation": {
+        "ru": "Сегодня поезд отменён.",
+        "en": "The train is cancelled today."
+      },
+      "note": {
+        "ru": "Ausfallen это «не состояться».",
+        "en": "Ausfallen means “not to take place”."
+      }
+    },
+    {
+      "text": "Haben Sie noch ein Zimmer frei?",
+      "translation": {
+        "ru": "У вас есть свободный номер?",
+        "en": "Do you still have a free room?"
+      }
+    },
+    {
+      "text": "Ich habe meinen Anschluss verpasst.",
+      "translation": {
+        "ru": "Я опоздал на пересадку.",
+        "en": "I have missed my connection."
+      }
+    }
+  ]
 }

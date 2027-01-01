@@ -1,0 +1,165 @@
+{
+  "skill": "es.verb.today",
+  "name": "he comido, comí",
+  "title": {
+    "ru": "Сегодня или вчера?",
+    "en": "Today or yesterday?"
+  },
+  "idea": {
+    "text": {
+      "ru": "В Испании смотрят на время. День, неделя, год ещё идут: he comido. Уже закончились: comí. Само действие одно и то же.",
+      "en": "In Spain it depends on the clock. The day, week or year is still going on: he comido. It is over: comí. The action is the same."
+    },
+    "example": {
+      "text": "Hoy [he comido] pescado y ayer [comí] carne.",
+      "translation": {
+        "ru": "Сегодня я ел рыбу, а вчера мясо.",
+        "en": "Today I have had fish and yesterday I had meat."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Hoy, esta mañana, esta semana, este año: he hecho.",
+        "en": "Hoy, esta mañana, esta semana, este año: he hecho."
+      },
+      "example": {
+        "text": "Esta mañana [he perdido] el autobús.",
+        "translation": {
+          "ru": "Сегодня утром я опоздал на автобус.",
+          "en": "I missed the bus this morning."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ayer, el martes, en mayo, hace un mes: hice.",
+        "en": "Ayer, el martes, en mayo, hace un mes: hice."
+      },
+      "example": {
+        "text": "El martes [perdí] el autobús.",
+        "translation": {
+          "ru": "Во вторник я опоздал на автобус.",
+          "en": "I missed the bus on Tuesday."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "За всю жизнь, без даты: ¿has estado alguna vez…?, nunca he…",
+        "en": "In your life, with no date: ¿has estado alguna vez…?, nunca he…"
+      },
+      "example": {
+        "text": "¿[Has montado] alguna vez en globo?",
+        "translation": {
+          "ru": "Ты когда-нибудь летал на воздушном шаре?",
+          "en": "Have you ever been in a balloon?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Появилась дата, и форма меняется: sí, fui en 2019.",
+        "en": "Once there is a date, the form changes: sí, fui en 2019."
+      },
+      "example": {
+        "text": "Sí, [monté] en globo el año pasado.",
+        "translation": {
+          "ru": "Да, летал в прошлом году.",
+          "en": "Yes, I went up in a balloon last year."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Слово о времени решает",
+        "en": "The time word decides"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сегодня, вчера",
+            "en": "today, yesterday"
+          },
+          "base": "hoy: he salido",
+          "form": "ayer: [salí]"
+        },
+        {
+          "who": {
+            "ru": "эта и прошлая неделя",
+            "en": "this week, last week"
+          },
+          "base": "esta semana: he salido",
+          "form": "la semana pasada: [salí]"
+        },
+        {
+          "who": {
+            "ru": "этот и прошлый год",
+            "en": "this year, last year"
+          },
+          "base": "este año: he salido",
+          "form": "el año pasado: [salí]"
+        },
+        {
+          "who": {
+            "ru": "уже и тогда",
+            "en": "already, then"
+          },
+          "base": "ya: he salido",
+          "form": "entonces: [salí]"
+        },
+        {
+          "who": {
+            "ru": "никогда и три года назад",
+            "en": "never, three years ago"
+          },
+          "base": "nunca: he salido",
+          "form": "hace tres años: [salí]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Esta mañana ещё «сегодня», поэтому he desayunado. А anoche уже «вчера»: cené.",
+        "en": "Esta mañana is still today: he desayunado. Anoche already belongs to yesterday: cené."
+      },
+      "example": {
+        "text": "[Anoche] cené tarde y [hoy] no he desayunado.",
+        "translation": {
+          "ru": "Вчера я поздно ужинал и сегодня не завтракал.",
+          "en": "I had dinner late last night and have not had breakfast today."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В Латинской Америке и на севере Испании часто скажут hoy comí. Это не ошибка, но в Мадриде говорят hoy he comido.",
+        "en": "In Latin America and in the north of Spain you will hear hoy comí. It is not wrong, but in Madrid people say hoy he comido."
+      },
+      "example": {
+        "text": "Hoy [he visto] a tu hermana.",
+        "translation": {
+          "ru": "Сегодня я видел твою сестру.",
+          "en": "I saw your sister today."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/choosing/preterite-vs-present-perfect",
+    "https://elon.io/grammar/spanish-spain/verbs/present-perfect/vs-preterite",
+    "https://elon.io/grammar/spanish-spain/verbs/present-perfect/peninsular-hodiernal-use",
+    "https://elon.io/grammar/spanish-spain/verbs/preterite/usage-time-expressions"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

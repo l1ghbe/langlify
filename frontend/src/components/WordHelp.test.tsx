@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { act, cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen } from "@testing-library/react";
 import { afterEach, expect, test, vi } from "vitest";
 import { api } from "../api/client";
 import { GlossaryContext, placesOf, rangeOf } from "../words";
@@ -12,11 +12,14 @@ afterEach(() => {
 });
 
 const show = async () => {
-  vi.spyOn(api, "words").mockResolvedValue({
+  const words = {
     ich: { meaning: "I", base: null },
     wohne: { meaning: "live", base: "wohnen" },
-  });
+  };
+  const answer = vi.spyOn(api, "words").mockResolvedValue(words);
   const client = new QueryClient();
+  // Nothing on the screen says that the words are here, so they are loaded before it opens.
+  await client.prefetchQuery({ queryKey: ["words", "de", "ru"], queryFn: () => api.words("de") });
   render(
     <QueryClientProvider client={client}>
       <GlossaryContext value={true}>
@@ -25,11 +28,8 @@ const show = async () => {
       </GlossaryContext>
     </QueryClientProvider>,
   );
-  await waitFor(() => expect(client.getQueriesData({ queryKey: ["words"] })[0]?.[1]).toBeDefined());
-  // The answer is here, and one moment later it is on the page.
-  await waitForWords();
+  expect(answer).toHaveBeenCalledOnce();
 };
-const waitForWords = () => act(async () => void (await new Promise((done) => setTimeout(done, 0))));
 const phrase = () => document.querySelector<HTMLElement>("[data-words]")!;
 
 test("a word cut by a mark is still one word", async () => {

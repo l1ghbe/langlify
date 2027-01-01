@@ -1,0 +1,277 @@
+{
+  "skill": "pl.sentence.when",
+  "name": "zanim, dopóki, aż",
+  "title": {
+    "ru": "Прежде чем, пока, как только",
+    "en": "Before, while, until"
+  },
+  "idea": {
+    "text": {
+      "ru": "Эти слова показывают порядок: что раньше, что одновременно и до какого момента. С ними короткие фразы становятся рассказом.",
+      "en": "These words show the order: what comes first, what goes on at the same time and until when. They turn short sentences into a story."
+    },
+    "example": {
+      "text": "[Zanim] wyjdziesz, zgaś światło.",
+      "translation": {
+        "ru": "Прежде чем уйти, погаси свет.",
+        "en": "Before you leave, turn off the light."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Одно раньше другого: zanim.",
+        "en": "One thing before another: zanim."
+      },
+      "example": {
+        "text": "Zapukaj, [zanim] otworzysz drzwi.",
+        "translation": {
+          "ru": "Постучи, прежде чем открыть дверь.",
+          "en": "Knock before you open the door."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сразу после: jak tylko.",
+        "en": "Right after: jak tylko."
+      },
+      "example": {
+        "text": "[Jak tylko] skończę, przyjdę.",
+        "translation": {
+          "ru": "Как только закончу, приду.",
+          "en": "As soon as I finish, I will come."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Всё время, пока длится другое: dopóki.",
+        "en": "All the time that something lasts: dopóki."
+      },
+      "example": {
+        "text": "[Dopóki] pada, zostajemy w domu.",
+        "translation": {
+          "ru": "Пока идёт дождь, мы остаёмся дома.",
+          "en": "As long as it rains, we stay at home."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "До нужного момента: aż или dopóki nie.",
+        "en": "Up to a moment: aż, or dopóki with nie."
+      },
+      "example": {
+        "text": "Poczekam, [aż] się ubierzesz.",
+        "translation": {
+          "ru": "Я подожду, пока ты оденешься.",
+          "en": "I will wait until you get dressed."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С какого-то момента и до сих пор: odkąd.",
+        "en": "From a moment until now: odkąd."
+      },
+      "example": {
+        "text": "[Odkąd] mam psa, więcej chodzę.",
+        "translation": {
+          "ru": "С тех пор как у меня есть собака, я больше хожу.",
+          "en": "Since I got a dog, I have been walking more."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Какое слово выбрать",
+        "en": "Which word to choose"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "прежде чем",
+            "en": "before"
+          },
+          "form": "zanim"
+        },
+        {
+          "who": {
+            "ru": "как только",
+            "en": "as soon as"
+          },
+          "form": "jak tylko, gdy tylko"
+        },
+        {
+          "who": {
+            "ru": "пока, всё это время",
+            "en": "as long as"
+          },
+          "form": "dopóki"
+        },
+        {
+          "who": {
+            "ru": "пока не",
+            "en": "until"
+          },
+          "form": "aż, dopóki nie"
+        },
+        {
+          "who": {
+            "ru": "с тех пор как",
+            "en": "since"
+          },
+          "form": "odkąd"
+        },
+        {
+          "who": {
+            "ru": "в то время как",
+            "en": "while, whereas"
+          },
+          "form": "podczas gdy"
+        },
+        {
+          "who": {
+            "ru": "после того как",
+            "en": "after"
+          },
+          "form": "po tym, jak"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Какое время глагола",
+        "en": "Which tense"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "совет или план",
+            "en": "advice or a plan"
+          },
+          "form": "zanim wyjdzi[esz]",
+          "note": {
+            "ru": "будущее, результат",
+            "en": "the future, a result"
+          }
+        },
+        {
+          "who": {
+            "ru": "рассказ",
+            "en": "a story"
+          },
+          "form": "zanim wysz[edł]",
+          "note": {
+            "ru": "прошлое, результат",
+            "en": "the past, a result"
+          }
+        },
+        {
+          "who": {
+            "ru": "долгое действие",
+            "en": "something long"
+          },
+          "form": "dopóki mieszka[m]",
+          "note": {
+            "ru": "процесс",
+            "en": "a process"
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Русское «пока не» это dopóki nie, с отрицанием. А с aż никакого nie.",
+        "en": "“Until” is aż, or dopóki nie. Only dopóki needs the nie."
+      },
+      "example": {
+        "text": "Nie wstawaj, dopóki [nie] pozwolę.",
+        "translation": {
+          "ru": "Не вставай, пока я не разрешу.",
+          "en": "Do not get up until I let you."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После zanim глагол стоит в будущем, а не в форме «сделать».",
+        "en": "After zanim the verb is in the future or the past, never a plain “to do” form."
+      },
+      "example": {
+        "text": "Zjedz coś, zanim [pójdziesz].",
+        "translation": {
+          "ru": "Поешь что-нибудь, прежде чем идти.",
+          "en": "Eat something before you go."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Перед этими словами всегда запятая.",
+        "en": "There is always a comma between the two parts."
+      },
+      "example": {
+        "text": "Śpiewała[,] podczas gdy my gotowaliśmy.",
+        "translation": {
+          "ru": "Она пела, в то время как мы готовили.",
+          "en": "She was singing while we were cooking."
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Zostanę, dopóki mnie potrzebujesz.",
+      "translation": {
+        "ru": "Я останусь, пока я тебе нужен.",
+        "en": "I will stay as long as you need me."
+      }
+    },
+    {
+      "text": "Czekaj, aż wrócę!",
+      "translation": {
+        "ru": "Жди, пока я не вернусь!",
+        "en": "Wait until I come back!"
+      }
+    },
+    {
+      "text": "Odkąd pamiętam, zawsze tu był ten sklep.",
+      "translation": {
+        "ru": "Сколько себя помню, этот магазин всегда был здесь.",
+        "en": "As long as I can remember, this shop has been here."
+      }
+    },
+    {
+      "text": "Dopóki piłka w grze, wszystko jest możliwe.",
+      "translation": {
+        "ru": "Пока мяч в игре, всё возможно.",
+        "en": "It is not over until it is over."
+      },
+      "note": {
+        "ru": "Так говорят, когда рано сдаваться.",
+        "en": "People say this when it is too early to give up."
+      }
+    }
+  ],
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Zdanie_podrz%C4%99dnie_z%C5%82o%C5%BCone",
+    "https://en.wiktionary.org/wiki/zanim",
+    "https://en.wiktionary.org/wiki/dopóki",
+    "https://en.wiktionary.org/wiki/odkąd",
+    "https://en.wiktionary.org/wiki/aż"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

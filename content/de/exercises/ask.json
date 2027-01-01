@@ -122,7 +122,7 @@
       "id": "de-ask-004",
       "kind": "word",
       "before": "",
-      "after": " kostet das Brot?",
+      "after": " Zucker möchten Sie?",
       "options": [
         "Wer",
         "Wann",
@@ -132,21 +132,21 @@
         "Wie viel"
       ],
       "translation": {
-        "ru": "Сколько стоит хлеб?",
-        "en": "How much is the bread?"
+        "ru": "Сколько вам сахара?",
+        "en": "How much sugar would you like?"
       },
       "reason": {
-        "ru": "Цена: wie viel.",
-        "en": "A price: wie viel."
+        "ru": "Wie viel спрашивает о количестве.",
+        "en": "Wie viel asks about an amount."
       },
       "mistakes": {
         "Wer": {
           "ru": "Wer это «кто».",
-          "en": "Wer means “who”."
+          "en": "Wer is “who”."
         },
         "Wann": {
           "ru": "Wann это «когда».",
-          "en": "Wann means “when”."
+          "en": "Wann is “when”."
         }
       },
       "checks": [
@@ -197,8 +197,8 @@
     {
       "id": "de-ask-006",
       "kind": "word",
-      "before": "Bitte noch ",
-      "after": ".",
+      "before": "Können Sie das noch ",
+      "after": " sagen?",
       "options": [
         "einmal",
         "langsam",
@@ -208,21 +208,21 @@
         "einmal"
       ],
       "translation": {
-        "ru": "Ещё раз, пожалуйста.",
-        "en": "Once more, please."
+        "ru": "Можете сказать это ещё раз?",
+        "en": "Can you say that once more?"
       },
       "reason": {
-        "ru": "Noch einmal это «ещё раз».",
-        "en": "Noch einmal means “once more”."
+        "ru": "Noch einmal: «ещё раз».",
+        "en": "Noch einmal: once more."
       },
       "mistakes": {
         "langsam": {
-          "ru": "Langsam это «медленно».",
-          "en": "Langsam means “slowly”."
+          "ru": "Langsam это «медленно», а noch с ним здесь не стоит.",
+          "en": "Langsam is “slowly”, and it does not go with noch here."
         },
         "helfen": {
           "ru": "Helfen это «помогать».",
-          "en": "Helfen means “to help”."
+          "en": "Helfen is “to help”."
         }
       },
       "checks": [
@@ -273,8 +273,8 @@
     {
       "id": "de-ask-008",
       "kind": "word",
-      "before": "Sprechen Sie bitte ",
-      "after": ".",
+      "before": "Der Lehrer spricht ",
+      "after": ", ich verstehe alles.",
       "options": [
         "schnell",
         "langsam",
@@ -284,21 +284,21 @@
         "langsam"
       ],
       "translation": {
-        "ru": "Говорите, пожалуйста, медленно.",
-        "en": "Please speak slowly."
+        "ru": "Учитель говорит медленно, я всё понимаю.",
+        "en": "The teacher speaks slowly, I understand everything."
       },
       "reason": {
-        "ru": "Langsam это «медленно».",
-        "en": "Langsam means “slowly”."
+        "ru": "Langsam: медленно.",
+        "en": "Langsam: slowly."
       },
       "mistakes": {
         "schnell": {
           "ru": "Schnell это «быстро».",
-          "en": "Schnell means “fast”."
+          "en": "Schnell is “fast”."
         },
         "viel": {
           "ru": "Viel это «много».",
-          "en": "Viel means “a lot”."
+          "en": "Viel is “a lot”."
         }
       },
       "checks": [
@@ -312,7 +312,7 @@
       "id": "de-ask-009",
       "kind": "word",
       "before": "Was ",
-      "after": " das Wort?",
+      "after": " „Feierabend“?",
       "options": [
         "bedeutet",
         "versteht",
@@ -322,21 +322,21 @@
         "bedeutet"
       ],
       "translation": {
-        "ru": "Что значит это слово?",
-        "en": "What does the word mean?"
+        "ru": "Что значит «Feierabend»?",
+        "en": "What does “Feierabend” mean?"
       },
       "reason": {
-        "ru": "Bedeuten это «значить».",
-        "en": "Bedeuten means “to mean”."
+        "ru": "Bedeuten: «значить». А Feierabend это время после работы.",
+        "en": "Bedeuten is “to mean”. And Feierabend is the time after work."
       },
       "mistakes": {
         "versteht": {
-          "ru": "Verstehen это «понимать».",
-          "en": "Verstehen means “to understand”."
+          "ru": "Verstehen это «понимать», а слово само не понимает.",
+          "en": "Verstehen is “to understand”. A word cannot do that."
         },
         "hilft": {
           "ru": "Helfen это «помогать».",
-          "en": "Helfen means “to help”."
+          "en": "Helfen is “to help”."
         }
       },
       "checks": [
@@ -390,30 +390,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Nein, bitte noch einmal.",
-        "Nein, aus Bonn.",
-        "Ja, um acht."
+        "Ja, natürlich.",
+        "Ja, um zwei Uhr.",
+        "Ich heiße Paul."
       ],
       "accepted": [
-        "Nein, bitte noch einmal."
+        "Ja, natürlich."
       ],
-      "say": "Verstehen Sie mich?",
+      "say": "Können Sie mir helfen?",
       "translation": {
-        "ru": "Вы меня понимаете?",
-        "en": "Do you understand me?"
+        "ru": "Вы можете мне помочь?",
+        "en": "Can you help me?"
       },
       "reason": {
-        "ru": "«Нет, ещё раз, пожалуйста.» Verstehen это понимать.",
-        "en": "“No, once more, please.” Verstehen is to understand."
+        "ru": "«Да, конечно.» Helfen это «помогать».",
+        "en": "“Yes, of course.” Helfen is “to help”."
       },
       "mistakes": {
-        "Nein, aus Bonn.": {
-          "ru": "Это «Нет, из Бонна.» Verstehen это понимать.",
-          "en": "This says “No, from Bonn.” Verstehen is to understand."
+        "Ja, um zwei Uhr.": {
+          "ru": "Это «Да, в два часа». Время никто не спрашивал.",
+          "en": "This says “Yes, at two o’clock”. Nobody asked for the time."
         },
-        "Ja, um acht.": {
-          "ru": "Это «Да, в восемь.» Verstehen это понимать.",
-          "en": "This says “Yes, at eight.” Verstehen is to understand."
+        "Ich heiße Paul.": {
+          "ru": "Это «Меня зовут Пауль». Просили помочь.",
+          "en": "This says “My name is Paul”. You were asked for help."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "de-ask-013",
       "kind": "listen",
       "accepted": [
-        "Entschuldigung, wo ist die Toilette?"
+        "Wann kommst du nach Hause?"
       ],
       "extra": [
-        "bedeutet",
-        "dieses"
+        "warum",
+        "wo"
       ],
       "translation": {
-        "ru": "Извините, где туалет?",
-        "en": "Excuse me, where is the toilet?"
+        "ru": "Когда ты придёшь домой?",
+        "en": "When are you coming home?"
       },
       "reason": {
-        "ru": "Entschuldigung: извините.",
-        "en": "Entschuldigung: excuse me."
+        "ru": "Wann это «когда», а warum «почему».",
+        "en": "Wann is “when”, warum is “why”."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "de-ask-014",
       "kind": "listen",
       "accepted": [
-        "Warum lernst du Deutsch?"
+        "Was bedeutet das auf Deutsch?"
       ],
       "extra": [
-        "dieses",
-        "ist"
+        "wer",
+        "dieses"
       ],
       "translation": {
-        "ru": "Почему ты учишь немецкий?",
-        "en": "Why are you learning German?"
+        "ru": "Что это значит по-немецки?",
+        "en": "What does that mean in German?"
       },
       "reason": {
-        "ru": "warum: почему.",
-        "en": "warum: why."
+        "ru": "Bedeuten: «значить».",
+        "en": "Bedeuten is “to mean”."
       },
       "checks": [
         "dictionary",

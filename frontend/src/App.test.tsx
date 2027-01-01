@@ -12,6 +12,8 @@ const part = (code: string, level = "A1", total = 10, answered = 0) => ({
   total,
   answered,
   due: 0,
+  more: 12,
+  more_answered: 0,
 });
 
 const topic = (code: string, name: string, parts = [part(code)]) => ({
@@ -111,6 +113,7 @@ beforeEach(() => {
     name: `Правило ${code}`,
     title: "",
     about: "",
+    phrases: [],
     words: [],
   }));
   vi.spyOn(api, "skill").mockImplementation(async (code) => ({
@@ -456,7 +459,7 @@ test("a day of the week tells what comes back and why", async () => {
   await userEvent.click(screen.getByRole("button", { name: "Завтра: Повторить 25 фраз" }));
   const tomorrow = screen.getByRole("dialog", { name: "Завтра" });
   expect(tomorrow.textContent).toContain("29 декабря");
-  expect(tomorrow.textContent).toContain("Они были верными");
+  expect(tomorrow.textContent).toContain("Здесь всё было верно");
   expect(within(tomorrow).getAllByRole("listitem").map((item) => item.textContent)).toEqual([
     "biernik",
     "dom",

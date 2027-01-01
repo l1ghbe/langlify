@@ -1,0 +1,211 @@
+{
+  "story": "pl.story.bakery",
+  "level": "A0",
+  "position": 1,
+  "title": {
+    "ru": "В булочной",
+    "en": "At the bakery"
+  },
+  "about": {
+    "ru": "Надпись на двери, хлеб и пирог. Спроси, что это, и купи.",
+    "en": "A sign on the door, bread and cake. Ask what it is and buy it."
+  },
+  "is_natural": false,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Na drzwiach jest napis: Otwarte.",
+      "translation": {
+        "ru": "На двери надпись: «Открыто».",
+        "en": "There is a sign on the door: Open."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pani",
+      "text": "Dzień dobry!",
+      "translation": {
+        "ru": "Добрый день!",
+        "en": "Good morning!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздоровайся",
+        "en": "Say hello"
+      },
+      "before": "Dzień ",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "dobry"
+      ],
+      "translation": {
+        "ru": "Добрый день!",
+        "en": "Good morning!"
+      },
+      "why": {
+        "ru": "Dzień dobry: так здороваются в магазине весь день.",
+        "en": "Dzień dobry works in a shop all day long."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Jest chleb. Jest ciasto. A co jest tam?",
+      "translation": {
+        "ru": "Есть хлеб. Есть пирог. А что там?",
+        "en": "There is bread. There is cake. And what is that over there?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси вежливо, что это",
+        "en": "Ask politely what it is"
+      },
+      "before": "Przepraszam, ",
+      "after": " to jest?",
+      "options": [
+        "kto",
+        "co",
+        "gdzie"
+      ],
+      "accepted": [
+        "co"
+      ],
+      "translation": {
+        "ru": "Извините, что это?",
+        "en": "Excuse me, what is this?"
+      },
+      "why": {
+        "ru": "О вещи спрашивают co, о человеке kto.",
+        "en": "Co asks about a thing, kto about a person."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pani",
+      "text": "To jest sernik. Jest bardzo dobry!",
+      "translation": {
+        "ru": "Это чизкейк. Он очень вкусный!",
+        "en": "This is cheesecake. It is very good!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи: «да, пожалуйста»",
+        "en": "Say: “yes, please”"
+      },
+      "before": "Tak, ",
+      "after": ".",
+      "options": [
+        "proszę",
+        "przepraszam",
+        "dobranoc"
+      ],
+      "accepted": [
+        "proszę"
+      ],
+      "translation": {
+        "ru": "Да, пожалуйста.",
+        "en": "Yes, please."
+      },
+      "why": {
+        "ru": "Proszę это «пожалуйста»: и когда просят, и когда дают.",
+        "en": "Proszę is “please”, and also “here you are”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pani",
+      "text": "Proszę!",
+      "translation": {
+        "ru": "Пожалуйста!",
+        "en": "Here you are!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Płacisz kartą.",
+      "translation": {
+        "ru": "Ты платишь картой.",
+        "en": "You pay by card."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поблагодари",
+        "en": "Say thank you"
+      },
+      "before": "",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "Dziękuję"
+      ],
+      "translation": {
+        "ru": "Спасибо!",
+        "en": "Thank you!"
+      },
+      "why": {
+        "ru": "За покупку благодарят: dziękuję.",
+        "en": "Say thank you for it: dziękuję."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Pani",
+      "text": "Dziękuję, do widzenia!",
+      "translation": {
+        "ru": "Спасибо, до свидания!",
+        "en": "Thank you, goodbye!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попрощайся",
+        "en": "Say goodbye"
+      },
+      "before": "Do ",
+      "after": "!",
+      "options": [
+        "dobry",
+        "jutra",
+        "widzenia"
+      ],
+      "accepted": [
+        "widzenia"
+      ],
+      "translation": {
+        "ru": "До свидания!",
+        "en": "Goodbye!"
+      },
+      "why": {
+        "ru": "Do widzenia: «до свидания». Do jutra это «до завтра».",
+        "en": "Do widzenia is “goodbye”. Do jutra is “see you tomorrow”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Wyjście jest tam.",
+      "translation": {
+        "ru": "Выход там.",
+        "en": "The exit is over there."
+      }
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

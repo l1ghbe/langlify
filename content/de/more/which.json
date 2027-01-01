@@ -1,0 +1,343 @@
+{
+  "skill": "de.sentence.which",
+  "sources": [
+    "https://elon.io/grammar/german/pronouns/relative/der-die-das",
+    "https://elon.io/grammar/german/pronouns/relative/prepositional-relatives"
+  ],
+  "exercises": [
+    {
+      "id": "de-xwh-001",
+      "kind": "word",
+      "before": "Das ist der Arzt, ",
+      "after": " mich gestern untersucht hat.",
+      "options": [
+        "den",
+        "dem",
+        "der"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Это врач, который вчера меня осматривал.",
+        "en": "This is the doctor who examined me yesterday."
+      },
+      "reason": {
+        "ru": "Он сам осматривал: der.",
+        "en": "He did the examining himself: der."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "Den это «которого». Но осматривали меня: mich.",
+          "en": "Den is “whom”. But I was the one examined: mich."
+        },
+        "dem": {
+          "ru": "Dem это «которому»: ему помогают.",
+          "en": "Dem is “to whom”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xwh-002",
+      "kind": "word",
+      "before": "Der Rucksack, ",
+      "after": " ich gestern gekauft habe, ist schon kaputt.",
+      "options": [
+        "der",
+        "den",
+        "dem"
+      ],
+      "accepted": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Рюкзак, который я вчера купил, уже порвался.",
+        "en": "The backpack I bought yesterday is already broken."
+      },
+      "reason": {
+        "ru": "Купил что? Den.",
+        "en": "Bought what? Den."
+      },
+      "mistakes": {
+        "der": {
+          "ru": "Der подошло бы, если бы рюкзак сам что-то делал. Покупаю я.",
+          "en": "Der is for a backpack that does something. Here I bought it."
+        },
+        "dem": {
+          "ru": "Dem это «которому», а kaufen спрашивает «что».",
+          "en": "Dem is Dativ. The thing you buy is Akkusativ."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xwh-003",
+      "kind": "word",
+      "before": "Kennst du die Leute, ",
+      "after": " im Erdgeschoss wohnen?",
+      "options": [
+        "die",
+        "den",
+        "denen"
+      ],
+      "accepted": [
+        "die"
+      ],
+      "translation": {
+        "ru": "Ты знаешь людей, которые живут на первом этаже?",
+        "en": "Do you know the people who live on the ground floor?"
+      },
+      "reason": {
+        "ru": "Они сами живут: die.",
+        "en": "They live there themselves: die."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "Den это «которого», об одном мужчине.",
+          "en": "Den is “whom” about one man."
+        },
+        "denen": {
+          "ru": "Denen это «которым».",
+          "en": "Denen is “to whom”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xwh-004",
+      "kind": "word",
+      "before": "Die Kollegin, ",
+      "after": " ich das Büro teile, ist krank.",
+      "options": [
+        "der",
+        "die",
+        "mit der"
+      ],
+      "accepted": [
+        "mit der"
+      ],
+      "translation": {
+        "ru": "Коллега, с которой мы делим кабинет, болеет.",
+        "en": "The colleague I share the office with is ill."
+      },
+      "reason": {
+        "ru": "Делить с кем-то: mit der.",
+        "en": "To share with somebody: mit der."
+      },
+      "mistakes": {
+        "der": {
+          "ru": "Не хватает предлога: делят mit, «с».",
+          "en": "The preposition is missing: you share mit somebody."
+        },
+        "die": {
+          "ru": "Коллегу не делят, делят с ней: mit der.",
+          "en": "You do not share the colleague. You share with her: mit der."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xwh-005",
+      "kind": "word",
+      "before": "Das Hotel, ",
+      "after": " wir geschlafen haben, war sehr laut.",
+      "options": [
+        "das",
+        "in dem",
+        "in das"
+      ],
+      "accepted": [
+        "in dem"
+      ],
+      "translation": {
+        "ru": "Гостиница, в которой мы ночевали, была очень шумной.",
+        "en": "The hotel we slept in was very noisy."
+      },
+      "reason": {
+        "ru": "Ночевали где? In dem.",
+        "en": "Slept where? In dem."
+      },
+      "mistakes": {
+        "das": {
+          "ru": "Нужен предлог: спят в гостинице, in.",
+          "en": "You need the preposition: you sleep in a hotel."
+        },
+        "in das": {
+          "ru": "In das это «в которую», куда. А спали «где».",
+          "en": "In das is “into which”. Sleeping is “where”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xwh-006",
+      "kind": "word",
+      "before": "Der Freund, ",
+      "after": " ich mein Auto geliehen habe, ruft nicht zurück.",
+      "options": [
+        "dem",
+        "den",
+        "der"
+      ],
+      "accepted": [
+        "dem"
+      ],
+      "translation": {
+        "ru": "Друг, которому я одолжил машину, не перезванивает.",
+        "en": "The friend I lent my car to is not calling back."
+      },
+      "reason": {
+        "ru": "Одолжил кому? Dem.",
+        "en": "Lent to whom? Dem."
+      },
+      "mistakes": {
+        "den": {
+          "ru": "Den это «которого», а одалживают «кому».",
+          "en": "Den is Akkusativ. You lend something to a person: Dativ."
+        },
+        "der": {
+          "ru": "Der подошло бы, если бы одолжил он сам.",
+          "en": "Der would fit if he had lent it himself."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xwh-007",
+      "kind": "word",
+      "before": "Das ist die Nachbarin, ",
+      "after": " Hund immer bellt.",
+      "options": [
+        "die",
+        "der",
+        "deren"
+      ],
+      "accepted": [
+        "deren"
+      ],
+      "translation": {
+        "ru": "Это соседка, чья собака всё время лает.",
+        "en": "This is the neighbour whose dog is always barking."
+      },
+      "reason": {
+        "ru": "Чья собака? Её: deren.",
+        "en": "Whose dog? Hers: deren."
+      },
+      "mistakes": {
+        "die": {
+          "ru": "Die это «которая», а здесь «чья».",
+          "en": "Die is “who”. Here it is “whose”."
+        },
+        "der": {
+          "ru": "Der это «которой»: ей помогают.",
+          "en": "Der is “to whom”."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xwh-008",
+      "kind": "order",
+      "accepted": [
+        "Die Stadt, in der ich geboren bin, liegt am Meer."
+      ],
+      "extra": [
+        "die"
+      ],
+      "translation": {
+        "ru": "Город, в котором я родился, стоит у моря.",
+        "en": "The town I was born in is by the sea."
+      },
+      "reason": {
+        "ru": "Родился где? In der.",
+        "en": "Born where? In der."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xwh-009",
+      "kind": "correct",
+      "accepted": [
+        "Der Kuchen, den du gebacken hast, schmeckt toll."
+      ],
+      "wrong": "Der Kuchen, der du gebacken hast, schmeckt toll.",
+      "translation": {
+        "ru": "Пирог, который ты испёк, очень вкусный.",
+        "en": "The cake you baked tastes great."
+      },
+      "reason": {
+        "ru": "Испёк что? Den.",
+        "en": "Baked what? Den."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-xwh-010",
+      "kind": "translate",
+      "accepted": [
+        "Das ist das Buch, das ich suche."
+      ],
+      "hint": "das Buch, suchen",
+      "translation": {
+        "ru": "Это книга, которую я ищу.",
+        "en": "This is the book I am looking for."
+      },
+      "reason": {
+        "ru": "Das Buch, das: средний род не меняется.",
+        "en": "Das Buch, das: das stays the same."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

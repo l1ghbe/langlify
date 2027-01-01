@@ -1,0 +1,484 @@
+{
+  "skill": "es.article.un",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/articles/indefinite-articles",
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm"
+  ],
+  "exercises": [
+    {
+      "id": "es-una-001",
+      "kind": "word",
+      "before": "Hay ",
+      "after": " hotel aquí.",
+      "options": [
+        "una",
+        "un",
+        "el"
+      ],
+      "accepted": [
+        "un"
+      ],
+      "translation": {
+        "ru": "Здесь есть отель.",
+        "en": "There is a hotel here."
+      },
+      "reason": {
+        "ru": "El hotel, значит un hotel.",
+        "en": "El hotel, so un hotel."
+      },
+      "mistakes": {
+        "una": {
+          "ru": "Hotel это «он»: el hotel.",
+          "en": "Hotel is a “he” word: el hotel."
+        },
+        "el": {
+          "ru": "Об отеле говорят впервые, поэтому не el, а un.",
+          "en": "The hotel is mentioned for the first time, so un, not el."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-002",
+      "kind": "word",
+      "before": "Tengo ",
+      "after": " casa en Sevilla.",
+      "options": [
+        "un",
+        "uno",
+        "una"
+      ],
+      "accepted": [
+        "una"
+      ],
+      "translation": {
+        "ru": "У меня дом в Севилье.",
+        "en": "I have a house in Seville."
+      },
+      "reason": {
+        "ru": "La casa, значит una casa.",
+        "en": "La casa, so una casa."
+      },
+      "mistakes": {
+        "un": {
+          "ru": "Casa это «она», конец -a.",
+          "en": "Casa is a “she” word: it ends in -a."
+        },
+        "uno": {
+          "ru": "Uno стоит одно, без слова рядом.",
+          "en": "Uno stands alone, with no noun after it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-003",
+      "kind": "word",
+      "before": "¿Tienes ",
+      "after": " libro para mí?",
+      "options": [
+        "un",
+        "uno",
+        "una"
+      ],
+      "accepted": [
+        "un"
+      ],
+      "translation": {
+        "ru": "У тебя есть для меня книга?",
+        "en": "Do you have a book for me?"
+      },
+      "reason": {
+        "ru": "El libro, значит un libro.",
+        "en": "El libro, so un libro."
+      },
+      "mistakes": {
+        "uno": {
+          "ru": "Перед словом uno становится короче: un.",
+          "en": "Before a noun uno gets shorter: un."
+        },
+        "una": {
+          "ru": "Libro это «он», хотя книга по-русски «она».",
+          "en": "Libro is a “he” word: it ends in -o."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-004",
+      "kind": "word",
+      "before": "Perdón, tengo ",
+      "after": " pregunta.",
+      "options": [
+        "un",
+        "una",
+        "la"
+      ],
+      "accepted": [
+        "una"
+      ],
+      "translation": {
+        "ru": "Извините, у меня вопрос.",
+        "en": "Excuse me, I have a question."
+      },
+      "reason": {
+        "ru": "Какой вопрос, никто ещё не знает: una pregunta.",
+        "en": "Nobody knows the question yet: una pregunta."
+      },
+      "mistakes": {
+        "un": {
+          "ru": "Pregunta это «она», конец -a.",
+          "en": "Pregunta is a “she” word: it ends in -a."
+        },
+        "la": {
+          "ru": "La говорят о том, что уже известно.",
+          "en": "La is for something already known."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-005",
+      "kind": "word",
+      "before": "– ¿Cuántos tés? – ",
+      "after": ", gracias.",
+      "options": [
+        "Uno",
+        "Un",
+        "Una"
+      ],
+      "accepted": [
+        "Uno"
+      ],
+      "translation": {
+        "ru": "– Сколько чая? – Один, спасибо.",
+        "en": "– How many teas? – One, thanks."
+      },
+      "reason": {
+        "ru": "Слова té рядом нет, поэтому полное uno.",
+        "en": "There is no noun after it, so the full form: uno."
+      },
+      "mistakes": {
+        "Un": {
+          "ru": "Un живёт только перед словом: un té.",
+          "en": "Un needs a noun after it: un té."
+        },
+        "Una": {
+          "ru": "El té это «он».",
+          "en": "El té is a “he” word."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-006",
+      "kind": "word",
+      "before": "Es ",
+      "after": " foto de Madrid.",
+      "options": [
+        "un",
+        "uno",
+        "una"
+      ],
+      "accepted": [
+        "una"
+      ],
+      "translation": {
+        "ru": "Это фотография Мадрида.",
+        "en": "It is a photo of Madrid."
+      },
+      "reason": {
+        "ru": "Foto это «она», хотя конец -o: la foto, una foto.",
+        "en": "Foto is a “she” word, although it ends in -o: la foto, una foto."
+      },
+      "mistakes": {
+        "un": {
+          "ru": "Foto из тех, кто обманывает: la foto.",
+          "en": "Foto is one of the tricky words: la foto."
+        },
+        "uno": {
+          "ru": "Uno стоит одно, без слова рядом.",
+          "en": "Uno stands alone, with no noun after it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-007",
+      "kind": "word",
+      "before": "Hola, soy Leo. Soy ",
+      "after": ".",
+      "options": [
+        "médico",
+        "un médico",
+        "el médico"
+      ],
+      "accepted": [
+        "médico"
+      ],
+      "translation": {
+        "ru": "Привет, я Лео. Я врач.",
+        "en": "Hi, I am Leo. I am a doctor."
+      },
+      "reason": {
+        "ru": "Профессию говорят без un: soy médico.",
+        "en": "A job goes without un: soy médico."
+      },
+      "mistakes": {
+        "un médico": {
+          "ru": "Как в русском: просто «я врач», без un.",
+          "en": "English says “a doctor”, Spanish drops the “a”."
+        },
+        "el médico": {
+          "ru": "El médico это «тот самый врач». Лео только знакомится.",
+          "en": "El médico is “the doctor”, the one we know. Leo is only introducing himself."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-008",
+      "kind": "word",
+      "before": "Es un museo. ",
+      "after": " museo está cerrado.",
+      "options": [
+        "Un",
+        "La",
+        "El"
+      ],
+      "accepted": [
+        "El"
+      ],
+      "translation": {
+        "ru": "Это музей. Музей закрыт.",
+        "en": "It is a museum. The museum is closed."
+      },
+      "reason": {
+        "ru": "Второй раз музей уже знаком: el museo.",
+        "en": "The second time we know the museum: el museo."
+      },
+      "mistakes": {
+        "Un": {
+          "ru": "Un было в первый раз. Теперь ясно, о каком музее речь.",
+          "en": "Un was for the first time. Now we know which museum."
+        },
+        "La": {
+          "ru": "Museo это «он».",
+          "en": "Museo is a “he” word."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-009",
+      "kind": "word",
+      "before": "Ana está en ",
+      "after": " playa muy bonita.",
+      "options": [
+        "un",
+        "una",
+        "uno"
+      ],
+      "accepted": [
+        "una"
+      ],
+      "translation": {
+        "ru": "Ана на очень красивом пляже.",
+        "en": "Ana is on a very beautiful beach."
+      },
+      "reason": {
+        "ru": "La playa, значит una playa.",
+        "en": "La playa, so una playa."
+      },
+      "mistakes": {
+        "un": {
+          "ru": "Playa это «она», хотя пляж по-русски «он».",
+          "en": "Playa is a “she” word: it ends in -a."
+        },
+        "uno": {
+          "ru": "Uno стоит одно, без слова рядом.",
+          "en": "Uno stands alone, with no noun after it."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-010",
+      "kind": "word",
+      "before": "Buenos días. ",
+      "after": " bocadillo de queso, por favor.",
+      "options": [
+        "Un",
+        "Uno",
+        "Una"
+      ],
+      "accepted": [
+        "Un"
+      ],
+      "translation": {
+        "ru": "Добрый день. Один бутерброд с сыром, пожалуйста.",
+        "en": "Good morning. One cheese sandwich, please."
+      },
+      "reason": {
+        "ru": "El bocadillo, значит un bocadillo.",
+        "en": "El bocadillo, so un bocadillo."
+      },
+      "mistakes": {
+        "Uno": {
+          "ru": "Перед словом uno становится короче: un.",
+          "en": "Before a noun uno gets shorter: un."
+        },
+        "Una": {
+          "ru": "Bocadillo это «он», конец -o.",
+          "en": "Bocadillo is a “he” word: it ends in -o."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-011",
+      "kind": "order",
+      "accepted": [
+        "Quiero un té y una pizza.",
+        "Quiero una pizza y un té."
+      ],
+      "extra": [
+        "uno"
+      ],
+      "translation": {
+        "ru": "Я хочу чай и пиццу.",
+        "en": "I want a tea and a pizza."
+      },
+      "reason": {
+        "ru": "El té, un té. La pizza, una pizza.",
+        "en": "El té, un té. La pizza, una pizza."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-012",
+      "kind": "order",
+      "accepted": [
+        "¿Tienes un mapa?"
+      ],
+      "extra": [
+        "una",
+        "el"
+      ],
+      "translation": {
+        "ru": "У тебя есть карта?",
+        "en": "Do you have a map?"
+      },
+      "reason": {
+        "ru": "El mapa это «он», хотя конец -a: un mapa.",
+        "en": "El mapa is a “he” word, although it ends in -a: un mapa."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-013",
+      "kind": "correct",
+      "accepted": [
+        "Hay un café en la plaza."
+      ],
+      "wrong": "Hay uno café en la plaza.",
+      "translation": {
+        "ru": "На площади есть кафе.",
+        "en": "There is a café in the square."
+      },
+      "reason": {
+        "ru": "Перед словом говорят un, а не uno.",
+        "en": "Before a noun it is un, not uno."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-una-014",
+      "kind": "translate",
+      "accepted": [
+        "Es una mesa.",
+        "Esto es una mesa."
+      ],
+      "hint": "ser, mesa",
+      "translation": {
+        "ru": "Это стол.",
+        "en": "It is a table."
+      },
+      "reason": {
+        "ru": "La mesa, una mesa.",
+        "en": "La mesa, una mesa."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

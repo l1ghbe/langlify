@@ -10,7 +10,7 @@
       "id": "pl-fst-001",
       "kind": "word",
       "before": "",
-      "after": " jest kawa.",
+      "after": " jest mój telefon.",
       "options": [
         "Kto",
         "Gdzie",
@@ -20,8 +20,8 @@
         "To"
       ],
       "translation": {
-        "ru": "Это кофе.",
-        "en": "This is coffee."
+        "ru": "Это мой телефон.",
+        "en": "This is my phone."
       },
       "reason": {
         "ru": "To jest значит «это».",
@@ -29,12 +29,12 @@
       },
       "mistakes": {
         "Kto": {
-          "ru": "Kto значит «кто».",
-          "en": "Kto is “who”."
+          "ru": "Kto значит «кто», а телефон это вещь.",
+          "en": "Kto is “who”, and a phone is a thing."
         },
         "Gdzie": {
-          "ru": "Gdzie значит «где».",
-          "en": "Gdzie is “where”."
+          "ru": "Gdzie спросило бы: «Где мой телефон?»",
+          "en": "Gdzie would ask “Where is my phone?”"
         }
       },
       "checks": [
@@ -48,18 +48,18 @@
       "id": "pl-fst-002",
       "kind": "word",
       "before": "",
-      "after": " to jest?",
+      "after": " tam jest?",
       "options": [
-        "Kto",
         "Co",
+        "Kto",
         "Gdzie"
       ],
       "accepted": [
         "Co"
       ],
       "translation": {
-        "ru": "Что это?",
-        "en": "What is this?"
+        "ru": "Что там?",
+        "en": "What is over there?"
       },
       "reason": {
         "ru": "О вещах спрашивают co.",
@@ -67,8 +67,8 @@
       },
       "mistakes": {
         "Kto": {
-          "ru": "Kto спрашивает о человеке.",
-          "en": "Kto asks about a person."
+          "ru": "Kto спрашивает о человеке: «Кто там?»",
+          "en": "Kto asks about a person: “Who is there?”"
         },
         "Gdzie": {
           "ru": "Gdzie значит «где».",
@@ -86,27 +86,27 @@
       "id": "pl-fst-003",
       "kind": "word",
       "before": "",
-      "after": " to jest?",
+      "after": " mówi po polsku?",
       "options": [
-        "Kto",
         "Co",
+        "Kto",
         "Gdzie"
       ],
       "accepted": [
         "Kto"
       ],
       "translation": {
-        "ru": "Кто это?",
-        "en": "Who is this?"
+        "ru": "Кто говорит по-польски?",
+        "en": "Who speaks Polish?"
       },
       "reason": {
-        "ru": "О людях спрашивают kto.",
-        "en": "For people you ask kto."
+        "ru": "Говорит человек, поэтому kto.",
+        "en": "A person speaks, so kto."
       },
       "mistakes": {
         "Co": {
-          "ru": "Co спрашивает о вещи.",
-          "en": "Co asks about a thing."
+          "ru": "Co спрашивает о вещи: «что».",
+          "en": "Co asks about a thing: “what”."
         },
         "Gdzie": {
           "ru": "Gdzie значит «где».",
@@ -124,7 +124,7 @@
       "id": "pl-fst-004",
       "kind": "word",
       "before": "",
-      "after": " jest toaleta?",
+      "after": " jest Marek?",
       "options": [
         "Kto",
         "To",
@@ -134,8 +134,8 @@
         "Gdzie"
       ],
       "translation": {
-        "ru": "Где туалет?",
-        "en": "Where is the toilet?"
+        "ru": "Где Марек?",
+        "en": "Where is Marek?"
       },
       "reason": {
         "ru": "Место спрашивают словом gdzie.",
@@ -143,12 +143,12 @@
       },
       "mistakes": {
         "Kto": {
-          "ru": "Kto значит «кто».",
-          "en": "Kto is “who”."
+          "ru": "Kto значит «кто», а здесь спрашивают о месте.",
+          "en": "Kto is “who”, and here you ask about a place."
         },
         "To": {
-          "ru": "To jest toaleta значит «это туалет».",
-          "en": "To jest toaleta means “this is a toilet”."
+          "ru": "To jest Marek значит «это Марек».",
+          "en": "To jest Marek means “this is Marek”."
         }
       },
       "checks": [
@@ -161,32 +161,32 @@
     {
       "id": "pl-fst-005",
       "kind": "word",
-      "before": "",
+      "before": "Nie ",
       "after": " Anna.",
       "options": [
-        "Mam",
-        "Jestem",
-        "Pan"
+        "mam",
+        "jestem",
+        "pan"
       ],
       "accepted": [
-        "Jestem"
+        "jestem"
       ],
       "translation": {
-        "ru": "Я Анна.",
-        "en": "I am Anna."
+        "ru": "Я не Анна.",
+        "en": "I am not Anna."
       },
       "reason": {
-        "ru": "О себе говорят jestem: одно слово и для «я», и для «есть».",
-        "en": "Jestem is “I am” in one word."
+        "ru": "О себе говорят jestem, даже там, где по-русски глагола нет.",
+        "en": "Jestem is “I am” in one word, so nie jestem is “I am not”."
       },
       "mistakes": {
-        "Mam": {
-          "ru": "Mam значит «у меня есть».",
-          "en": "Mam is “I have”."
+        "mam": {
+          "ru": "Nie mam значит «у меня нет».",
+          "en": "Nie mam is “I do not have”."
         },
-        "Pan": {
-          "ru": "Pan говорят мужчине.",
-          "en": "Pan is what you call a man."
+        "pan": {
+          "ru": "Pan говорят мужчине, а здесь ты о себе.",
+          "en": "Pan is what you call a man, and here you talk about yourself."
         }
       },
       "checks": [
@@ -200,18 +200,18 @@
       "id": "pl-fst-006",
       "kind": "word",
       "before": "",
-      "after": " pytanie.",
+      "after": " bilet i mapę.",
       "options": [
-        "Mam",
         "Jestem",
+        "Mam",
         "Rozumiem"
       ],
       "accepted": [
         "Mam"
       ],
       "translation": {
-        "ru": "У меня есть вопрос.",
-        "en": "I have a question."
+        "ru": "У меня есть билет и карта.",
+        "en": "I have a ticket and a map."
       },
       "reason": {
         "ru": "Mam значит «у меня есть».",
@@ -219,7 +219,7 @@
       },
       "mistakes": {
         "Jestem": {
-          "ru": "Jestem значит «я есть».",
+          "ru": "Jestem значит «я есть»: так говорят, кто ты или где ты.",
           "en": "Jestem is “I am”."
         },
         "Rozumiem": {
@@ -237,32 +237,32 @@
     {
       "id": "pl-fst-007",
       "kind": "word",
-      "before": "Nie ",
+      "before": "Dziękuję, teraz ",
       "after": ".",
       "options": [
-        "mam",
+        "rozumiem",
         "jestem",
-        "rozumiem"
+        "mam"
       ],
       "accepted": [
         "rozumiem"
       ],
       "translation": {
-        "ru": "Я не понимаю.",
-        "en": "I do not understand."
+        "ru": "Спасибо, теперь я понимаю.",
+        "en": "Thank you, now I understand."
       },
       "reason": {
-        "ru": "Nie ставят перед глаголом, как и по-русски.",
-        "en": "To say “not”, put nie before the verb."
+        "ru": "Rozumiem значит «я понимаю». Ja можно не говорить.",
+        "en": "Rozumiem means “I understand”. There is no need for ja."
       },
       "mistakes": {
-        "mam": {
-          "ru": "Nie mam значит «у меня нет».",
-          "en": "Nie mam is “I do not have”."
-        },
         "jestem": {
-          "ru": "Nie jestem значит «я не…».",
-          "en": "Nie jestem is “I am not”."
+          "ru": "Jestem значит «я есть».",
+          "en": "Jestem is “I am”."
+        },
+        "mam": {
+          "ru": "Mam значит «у меня есть».",
+          "en": "Mam is “I have”."
         }
       },
       "checks": [
@@ -275,8 +275,8 @@
     {
       "id": "pl-fst-008",
       "kind": "word",
-      "before": "Czy ",
-      "after": " mówi po angielsku?",
+      "before": "Przepraszam, czy ",
+      "after": " jest z Warszawy?",
       "options": [
         "pani",
         "pan",
@@ -286,12 +286,12 @@
         "pan"
       ],
       "translation": {
-        "ru": "Вы говорите по-английски? (К мужчине.)",
-        "en": "Do you speak English? (To a man.)"
+        "ru": "Извините, вы из Варшавы? (К мужчине.)",
+        "en": "Excuse me, are you from Warsaw? (To a man.)"
       },
       "reason": {
-        "ru": "Незнакомому мужчине говорят pan.",
-        "en": "A man you do not know is pan."
+        "ru": "Незнакомому мужчине говорят pan, а глагол ставят как для «он».",
+        "en": "A man you do not know is pan, and the verb is the same as for “he”."
       },
       "mistakes": {
         "pani": {
@@ -299,8 +299,8 @@
           "en": "Pani is for a woman."
         },
         "ja": {
-          "ru": "Ja это «я».",
-          "en": "Ja is “I”."
+          "ru": "Ja это «я», и тогда было бы jestem.",
+          "en": "Ja is “I”, and then the verb would be jestem."
         }
       },
       "checks": [
@@ -314,31 +314,31 @@
       "id": "pl-fst-009",
       "kind": "word",
       "before": "Czy ",
-      "after": " rozumie?",
+      "after": " ma bilet?",
       "options": [
-        "pani",
+        "ja",
         "pan",
-        "ja"
+        "pani"
       ],
       "accepted": [
         "pani"
       ],
       "translation": {
-        "ru": "Вы понимаете? (К женщине.)",
-        "en": "Do you understand? (To a woman.)"
+        "ru": "У вас есть билет? (К женщине.)",
+        "en": "Do you have a ticket? (To a woman.)"
       },
       "reason": {
         "ru": "Незнакомой женщине говорят pani.",
         "en": "A woman you do not know is pani."
       },
       "mistakes": {
+        "ja": {
+          "ru": "Ja это «я», и тогда было бы mam.",
+          "en": "Ja is “I”, and then the verb would be mam."
+        },
         "pan": {
           "ru": "Pan говорят мужчине.",
           "en": "Pan is for a man."
-        },
-        "ja": {
-          "ru": "Ja это «я».",
-          "en": "Ja is “I”."
         }
       },
       "checks": [
@@ -351,32 +351,32 @@
     {
       "id": "pl-fst-010",
       "kind": "word",
-      "before": "Kawa ",
-      "after": " woda.",
+      "before": "Marek ",
+      "after": " Ewa są w kinie.",
       "options": [
-        "to",
         "nie",
-        "i"
+        "i",
+        "to"
       ],
       "accepted": [
         "i"
       ],
       "translation": {
-        "ru": "Кофе и вода.",
-        "en": "Coffee and water."
+        "ru": "Марек и Эва в кино.",
+        "en": "Marek and Ewa are at the cinema."
       },
       "reason": {
         "ru": "i значит «и», и звучит так же.",
         "en": "i means “and”. It sounds like “ee”."
       },
       "mistakes": {
-        "to": {
-          "ru": "To значит «это».",
-          "en": "To is “this”."
-        },
         "nie": {
           "ru": "Nie значит «не».",
           "en": "Nie is “not”."
+        },
+        "to": {
+          "ru": "To значит «это».",
+          "en": "To is “this”."
         }
       },
       "checks": [
@@ -392,30 +392,30 @@
       "before": "",
       "after": "",
       "options": [
-        "To jest kawa.",
-        "To jest pani Nowak.",
+        "To jest herbata.",
+        "To jest pan Kowalski.",
         "Tu jestem."
       ],
       "accepted": [
-        "To jest kawa."
+        "To jest pan Kowalski."
       ],
-      "say": "Co to jest?",
+      "say": "Kto to jest?",
       "translation": {
-        "ru": "Что это?",
-        "en": "What is this?"
+        "ru": "Кто это?",
+        "en": "Who is this?"
       },
       "reason": {
-        "ru": "«Это кофе.» Co спрашивает о вещи, а не о человеке.",
-        "en": "“This is coffee.” Co asks about a thing, not about a person."
+        "ru": "«Это пан Ковальский.» Kto спрашивает о человеке, а не о вещи.",
+        "en": "“This is Mr Kowalski.” Kto asks about a person, not about a thing."
       },
       "mistakes": {
-        "To jest pani Nowak.": {
-          "ru": "Это «Это пани Новак.» Co спрашивает о вещи, а не о человеке.",
-          "en": "This says “This is Mrs Nowak.” Co asks about a thing, not about a person."
+        "To jest herbata.": {
+          "ru": "Это «Это чай.» Так отвечают на co, «что».",
+          "en": "This says “This is tea.” That answers co, “what”."
         },
         "Tu jestem.": {
-          "ru": "Это «Я здесь.» Co спрашивает о вещи, а не о человеке.",
-          "en": "This says “Here I am.” Co asks about a thing, not about a person."
+          "ru": "Это «Я здесь.» Так отвечают на gdzie, «где».",
+          "en": "This says “Here I am.” That answers gdzie, “where”."
         }
       },
       "checks": [
@@ -468,15 +468,15 @@
       "id": "pl-fst-013",
       "kind": "listen",
       "accepted": [
-        "Ja jestem Anna, a ty?"
+        "Ja mam czas, a ty?"
       ],
       "extra": [
-        "miejsce",
-        "toaleta"
+        "masz",
+        "tu"
       ],
       "translation": {
-        "ru": "Я Анна, а ты?",
-        "en": "I am Anna, and you?"
+        "ru": "У меня есть время, а у тебя?",
+        "en": "I have time, and you?"
       },
       "reason": {
         "ru": "ja: я.",
@@ -493,19 +493,19 @@
       "id": "pl-fst-014",
       "kind": "listen",
       "accepted": [
-        "Tu jest wolne miejsce."
+        "Tu jest bardzo dobra kawa."
       ],
       "extra": [
-        "angielsku",
-        "pani"
+        "to",
+        "dobry"
       ],
       "translation": {
-        "ru": "Здесь есть свободное место.",
-        "en": "There is a free seat here."
+        "ru": "Здесь очень хороший кофе.",
+        "en": "The coffee here is very good."
       },
       "reason": {
-        "ru": "tu: здесь.",
-        "en": "tu: here."
+        "ru": "tu: здесь. Не путай с to, «это».",
+        "en": "tu: here. Do not mix it up with to, “this”."
       },
       "checks": [
         "dictionary",

@@ -1,0 +1,290 @@
+{
+  "skill": "pl.verb.participles",
+  "name": "czytając, czytanie",
+  "title": {
+    "ru": "Читая, читающий, чтение",
+    "en": "Reading, in three ways"
+  },
+  "idea": {
+    "text": {
+      "ru": "Из глагола можно сделать ещё три слова: «читая», «читающий» и «чтение». По-русски так же, другие только окончания.",
+      "en": "English uses one -ing for three things: “while reading”, “a reading child” and “I like reading”. Polish has a form for each."
+    },
+    "example": {
+      "text": "Idą[c] do domu, myślę o kolacji.",
+      "translation": {
+        "ru": "Идя домой, я думаю об ужине.",
+        "en": "Walking home, I think about supper."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Один человек делает два дела сразу: форма на -ąc.",
+        "en": "One person does two things at once: the form in -ąc."
+      },
+      "example": {
+        "text": "Gotują[c], słucham radia.",
+        "translation": {
+          "ru": "Готовя, я слушаю радио.",
+          "en": "I listen to the radio while cooking."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Какой человек или предмет: форма на -ący, меняется как прилагательное.",
+        "en": "Which person or thing: the form in -ący. It changes like an adjective."
+      },
+      "example": {
+        "text": "Nie budź śpią[cego] psa.",
+        "translation": {
+          "ru": "Не буди спящую собаку.",
+          "en": "Do not wake a sleeping dog."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Само дело как предмет: -nie или -cie, всегда «оно».",
+        "en": "The activity as a thing: -nie or -cie, always an “it”."
+      },
+      "example": {
+        "text": "Pale[nie] szkodzi zdrowiu.",
+        "translation": {
+          "ru": "Курение вредит здоровью.",
+          "en": "Smoking is bad for your health."
+        }
+      }
+    }
+  ],
+  "signals": [],
+  "tables": [
+    {
+      "title": {
+        "ru": "Читая и читающий: от «они»",
+        "en": "While reading, a reading one: start from “they”"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "читать",
+            "en": "to read"
+          },
+          "base": "czytają",
+          "form": "czytają[c], czytają[cy]"
+        },
+        {
+          "who": {
+            "ru": "говорить",
+            "en": "to speak"
+          },
+          "base": "mówią",
+          "form": "mówią[c], mówią[cy]"
+        },
+        {
+          "who": {
+            "ru": "идти",
+            "en": "to go"
+          },
+          "base": "idą",
+          "form": "idą[c], idą[cy]"
+        },
+        {
+          "who": {
+            "ru": "иметь",
+            "en": "to have"
+          },
+          "base": "mają",
+          "form": "mają[c], mają[cy]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Чтение: дело как предмет",
+        "en": "The activity as a thing"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "чтение",
+            "en": "reading"
+          },
+          "base": "czytać",
+          "form": "czyta[nie]"
+        },
+        {
+          "who": {
+            "ru": "готовка",
+            "en": "cooking"
+          },
+          "base": "gotować",
+          "form": "gotowa[nie]"
+        },
+        {
+          "who": {
+            "ru": "курение",
+            "en": "smoking"
+          },
+          "base": "palić",
+          "form": "pale[nie]"
+        },
+        {
+          "who": {
+            "ru": "мытьё",
+            "en": "washing"
+          },
+          "base": "myć",
+          "form": "my[cie]"
+        },
+        {
+          "who": {
+            "ru": "выход",
+            "en": "going out"
+          },
+          "base": "wyjść",
+          "form": "wyj[ście]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Спящий, спящая",
+        "en": "A sleeping one"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "ten",
+            "en": "ten"
+          },
+          "form": "śpiąc[y] kot"
+        },
+        {
+          "who": {
+            "ru": "ta",
+            "en": "ta"
+          },
+          "form": "śpiąc[a] córka"
+        },
+        {
+          "who": {
+            "ru": "to",
+            "en": "to"
+          },
+          "form": "śpiąc[e] dziecko"
+        },
+        {
+          "who": {
+            "ru": "много, без мужчин",
+            "en": "many, no men"
+          },
+          "form": "śpiąc[e] koty"
+        },
+        {
+          "who": {
+            "ru": "мужчины",
+            "en": "men"
+          },
+          "form": "śpiąc[y] chłopcy"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "В форме на -ąc оба дела делает один человек. Если людей двое, нужно kiedy.",
+        "en": "With -ąc the same person does both things. For two people use kiedy."
+      },
+      "example": {
+        "text": "[Kiedy] gotowałam, on czytał.",
+        "translation": {
+          "ru": "Когда я готовила, он читал. (Говорит женщина.)",
+          "en": "While I was cooking, he was reading. (A woman says this.)"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Форма на -ąc не меняется никогда, а форма на -ący меняется всегда.",
+        "en": "The form in -ąc never changes, the form in -ący always does."
+      },
+      "example": {
+        "text": "Znam tę śpiewają[cą] panią.",
+        "translation": {
+          "ru": "Я знаю эту поющую женщину.",
+          "en": "I know that woman who is singing."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После предлога глагол не поставишь, нужно слово на -nie или -cie.",
+        "en": "A plain verb cannot follow a preposition. Use the word in -nie or -cie."
+      },
+      "example": {
+        "text": "Zadzwoń przed wyj[ściem].",
+        "translation": {
+          "ru": "Позвони перед выходом.",
+          "en": "Call me before you leave."
+        }
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "text": "Mówiąc szczerze, nie podoba mi się to.",
+      "translation": {
+        "ru": "Честно говоря, мне это не нравится.",
+        "en": "To be honest, I do not like it."
+      }
+    },
+    {
+      "text": "Mam coś do zrobienia.",
+      "translation": {
+        "ru": "Мне нужно кое-что сделать.",
+        "en": "I have something to do."
+      }
+    },
+    {
+      "text": "Palenie wzbronione.",
+      "translation": {
+        "ru": "Курить запрещено.",
+        "en": "No smoking."
+      }
+    },
+    {
+      "text": "Miło było cię poznać. Do zobaczenia!",
+      "translation": {
+        "ru": "Приятно было познакомиться. До встречи!",
+        "en": "It was nice to meet you. See you!"
+      },
+      "note": {
+        "ru": "Zobaczenie сделано из zobaczyć, «увидеть».",
+        "en": "Zobaczenie is made from zobaczyć, “to see”."
+      }
+    },
+    {
+      "text": "Szukam osoby mówiącej po ukraińsku.",
+      "translation": {
+        "ru": "Я ищу человека, говорящего по-украински.",
+        "en": "I am looking for somebody who speaks Ukrainian."
+      }
+    }
+  ],
+  "sources": [
+    "https://pl.wikipedia.org/wiki/Imies%C5%82%C3%B3w",
+    "https://pl.wikipedia.org/wiki/Rzeczownik_odczasownikowy",
+    "https://en.wikipedia.org/wiki/Polish_verbs",
+    "https://en.wiktionary.org/wiki/czytanie"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

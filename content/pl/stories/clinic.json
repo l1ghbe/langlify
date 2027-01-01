@@ -1,7 +1,7 @@
 {
   "story": "pl.story.clinic",
   "level": "A2",
-  "position": 7,
+  "position": 10,
   "title": {
     "ru": "Болит спина",
     "en": "My back hurts"
@@ -83,6 +83,36 @@
       "why": {
         "ru": "Pasować: to mi pasuje. Глаголы на -ować с «он, оно» дают -uje.",
         "en": "Pasować: to mi pasuje. Verbs in -ować end in -uje with “it”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Rejestratorka",
+      "text": "Poproszę imię i nazwisko.",
+      "translation": {
+        "ru": "Ваше имя и фамилия, пожалуйста.",
+        "en": "Your first name and surname, please."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Назови себя и скажи, что продиктуешь фамилию по буквам",
+        "en": "Give your name and say that you will spell your surname"
+      },
+      "before": "Sasza Kowal. Przeliteruję ",
+      "after": ": K, O, W, A, L.",
+      "options": [],
+      "accepted": [
+        "nazwisko"
+      ],
+      "translation": {
+        "ru": "Саша Коваль. Продиктую фамилию по буквам: K, O, W, A, L.",
+        "en": "Sasza Kowal. I will spell my surname: K, O, W, A, L."
+      },
+      "why": {
+        "ru": "Nazwisko это фамилия, слово здесь не меняется. По телефону фамилию лучше сразу продиктовать.",
+        "en": "Nazwisko is a surname, and the word does not change here. On the phone, spell it at once."
       }
     },
     {

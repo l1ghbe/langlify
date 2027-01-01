@@ -1,0 +1,190 @@
+{
+  "skill": "es.verb.pedir",
+  "name": "pido, sirvo",
+  "title": {
+    "ru": "Просить и заказывать",
+    "en": "Ask for things and order"
+  },
+  "idea": {
+    "text": {
+      "ru": "Pedir это «просить» и «заказывать». Под ударением e превращается в i: pido, pides. У «мы» и «вы, друзья» всё спокойно: pedimos, pedís.",
+      "en": "Pedir is “to ask for” and “to order”. Under stress e turns into i: pido, pides. With “we” and “you, friends” nothing happens: pedimos, pedís."
+    },
+    "example": {
+      "text": "P[i]do un café y la cuenta.",
+      "translation": {
+        "ru": "Я прошу кофе и счёт.",
+        "en": "I ask for a coffee and the bill."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Попросить вещь или заказать еду: pedir, без предлога.",
+        "en": "You ask for a thing or order food: pedir, with no word for “for”."
+      },
+      "example": {
+        "text": "¿Qué p[i]des tú?",
+        "translation": {
+          "ru": "Что ты закажешь?",
+          "en": "What are you ordering?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Подавать и обслуживать: servir.",
+        "en": "To serve: servir."
+      },
+      "example": {
+        "text": "Aquí s[i]rven comida hasta las cuatro.",
+        "translation": {
+          "ru": "Здесь подают еду до четырёх.",
+          "en": "They serve food here until four."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ещё раз: repetir. Идти дальше: seguir.",
+        "en": "Say it again: repetir. Go on: seguir."
+      },
+      "example": {
+        "text": "S[i]gues todo recto.",
+        "translation": {
+          "ru": "Идёшь прямо, никуда не сворачивая.",
+          "en": "You go straight on."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Тот же «сапог», что у quiero",
+        "en": "The same “boot” as quiero"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "yo",
+          "form": "p[i]do, s[i]rvo"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "base": "tú",
+          "form": "p[i]des, s[i]rves"
+        },
+        {
+          "who": {
+            "ru": "он, она, вы",
+            "en": "he, she, polite you"
+          },
+          "base": "él, ella, usted",
+          "form": "p[i]de, s[i]rve"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "nosotros",
+          "form": "ped[imos], serv[imos]"
+        },
+        {
+          "who": {
+            "ru": "вы, друзья",
+            "en": "you, friends"
+          },
+          "base": "vosotros",
+          "form": "ped[ís], serv[ís]"
+        },
+        {
+          "who": {
+            "ru": "они, вы",
+            "en": "they, polite you"
+          },
+          "base": "ellos, ustedes",
+          "form": "p[i]den, s[i]rven"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Три похожих глагола",
+        "en": "Three verbs that people mix up"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "просить вещь",
+            "en": "ask for a thing"
+          },
+          "base": "pedir",
+          "form": "[pido] un vaso de agua"
+        },
+        {
+          "who": {
+            "ru": "задать вопрос",
+            "en": "ask a question"
+          },
+          "base": "preguntar",
+          "form": "[pregunto] el precio"
+        },
+        {
+          "who": {
+            "ru": "попросить повторить",
+            "en": "ask to say it again"
+          },
+          "base": "repetir",
+          "form": "¿me lo [repites]?"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Pedir это «попросить», preguntar это «спросить». По-английски оба ask, а по-русски разница та же, что у тебя.",
+        "en": "English has one “ask”, Spanish has two verbs: pedir for things, preguntar for questions."
+      },
+      "example": {
+        "text": "[Pregunto] dónde está el baño y [pido] la llave.",
+        "translation": {
+          "ru": "Я спрашиваю, где туалет, и прошу ключ.",
+          "en": "I ask where the toilet is and ask for the key."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Decir и vestirse меняются так же, а «я» у decir особое: digo, dices.",
+        "en": "Decir and vestirse change in the same way, but “I say” is special: digo, dices."
+      },
+      "example": {
+        "text": "Siempre d[i]ce la verdad.",
+        "translation": {
+          "ru": "Он всегда говорит правду.",
+          "en": "He always tells the truth."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/verbs/present-indicative/stem-change-e-i",
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

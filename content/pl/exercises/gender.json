@@ -9,31 +9,31 @@
       "id": "pl-tta-001",
       "kind": "word",
       "before": "",
-      "after": " dom jest nowy.",
+      "after": " hotel jest drogi.",
       "options": [
-        "Ta",
         "To",
-        "Ten"
+        "Ten",
+        "Ta"
       ],
       "accepted": [
         "Ten"
       ],
       "translation": {
-        "ru": "Этот дом новый.",
-        "en": "This house is new."
+        "ru": "Эта гостиница дорогая.",
+        "en": "This hotel is expensive."
       },
       "reason": {
-        "ru": "Dom кончается на согласную: ten.",
-        "en": "Dom ends in a consonant: ten."
+        "ru": "Hotel кончается на согласную: ten. Русская «гостиница» здесь не поможет.",
+        "en": "Hotel ends in a consonant: ten."
       },
       "mistakes": {
-        "Ta": {
-          "ru": "Ta для слов на -a: ta kawa.",
-          "en": "Ta is for words in -a: ta kawa."
-        },
         "To": {
           "ru": "To для слов на -o и -e: to mleko.",
           "en": "To is for words in -o and -e: to mleko."
+        },
+        "Ta": {
+          "ru": "Ta для слов на -a: ta kawa.",
+          "en": "Ta is for words in -a: ta kawa."
         }
       },
       "checks": [
@@ -47,26 +47,26 @@
       "id": "pl-tta-002",
       "kind": "word",
       "before": "",
-      "after": " kawa jest dobra.",
+      "after": " kolacja jest bardzo dobra.",
       "options": [
-        "Ten",
         "Ta",
+        "Ten",
         "To"
       ],
       "accepted": [
         "Ta"
       ],
       "translation": {
-        "ru": "Этот кофе хороший.",
-        "en": "This coffee is good."
+        "ru": "Этот ужин очень вкусный.",
+        "en": "This dinner is very good."
       },
       "reason": {
-        "ru": "Kawa на -a: ta.",
-        "en": "Kawa ends in -a: ta."
+        "ru": "Kolacja на -a: ta. По-русски ужин «он», а по-польски «она».",
+        "en": "Kolacja ends in -a: ta."
       },
       "mistakes": {
         "Ten": {
-          "ru": "По-русски кофе «он», а здесь слово на -a.",
+          "ru": "Ten для слов на согласную: ten dom. Ужин «он» только по-русски.",
           "en": "Ten is for words with a consonant at the end: ten dom."
         },
         "To": {
@@ -123,31 +123,31 @@
       "id": "pl-tta-004",
       "kind": "word",
       "before": "",
-      "after": " telefon jest nowy.",
+      "after": " problem jest mały.",
       "options": [
-        "To",
         "Ta",
+        "To",
         "Ten"
       ],
       "accepted": [
         "Ten"
       ],
       "translation": {
-        "ru": "Этот телефон новый.",
-        "en": "This phone is new."
+        "ru": "Эта проблема маленькая.",
+        "en": "This problem is small."
       },
       "reason": {
-        "ru": "Telefon кончается на согласную: ten.",
-        "en": "Telefon ends in a consonant: ten."
+        "ru": "Problem кончается на согласную: ten. По-русски «она», по-польски «он».",
+        "en": "Problem ends in a consonant: ten."
       },
       "mistakes": {
+        "Ta": {
+          "ru": "Ta для слов на -a: ta książka. У слова problem на конце нет -a.",
+          "en": "Ta is for words in -a: ta książka."
+        },
         "To": {
           "ru": "To для слов на -o и -e: to okno.",
           "en": "To is for words in -o and -e: to okno."
-        },
-        "Ta": {
-          "ru": "Ta для слов на -a: ta książka.",
-          "en": "Ta is for words in -a: ta książka."
         }
       },
       "checks": [
@@ -161,31 +161,31 @@
       "id": "pl-tta-005",
       "kind": "word",
       "before": "",
-      "after": " książka jest nowa.",
+      "after": " noc jest ciepła.",
       "options": [
-        "To",
+        "Ten",
         "Ta",
-        "Ten"
+        "To"
       ],
       "accepted": [
         "Ta"
       ],
       "translation": {
-        "ru": "Эта книга новая.",
-        "en": "This book is new."
+        "ru": "Эта ночь тёплая.",
+        "en": "This night is warm."
       },
       "reason": {
-        "ru": "Książka на -a: ta.",
-        "en": "Książka ends in -a: ta."
+        "ru": "Noc исключение: согласная на конце, но «она», как русская ночь.",
+        "en": "Noc is an exception: it ends in a consonant but goes with ta."
       },
       "mistakes": {
+        "Ten": {
+          "ru": "Ten обычно ставят с согласной на конце, но noc исключение: ta noc.",
+          "en": "Ten usually goes with a final consonant, but noc is an exception: ta noc."
+        },
         "To": {
           "ru": "To для слов на -o и -e: to okno.",
           "en": "To is for words in -o and -e: to okno."
-        },
-        "Ten": {
-          "ru": "Ten для слов на согласную: ten telefon.",
-          "en": "Ten is for words with a consonant at the end: ten telefon."
         }
       },
       "checks": [
@@ -199,26 +199,26 @@
       "id": "pl-tta-006",
       "kind": "word",
       "before": "",
-      "after": " okno jest duże.",
+      "after": " zdjęcie jest ładne.",
       "options": [
-        "To",
         "Ta",
-        "Ten"
+        "Ten",
+        "To"
       ],
       "accepted": [
         "To"
       ],
       "translation": {
-        "ru": "Это окно большое.",
-        "en": "This window is big."
+        "ru": "Эта фотография красивая.",
+        "en": "This photo is pretty."
       },
       "reason": {
-        "ru": "Okno на -o: to.",
-        "en": "Okno ends in -o: to."
+        "ru": "Zdjęcie на -e: to.",
+        "en": "Zdjęcie ends in -e: to."
       },
       "mistakes": {
         "Ta": {
-          "ru": "Ta для слов на -a: ta kawa.",
+          "ru": "Ta для слов на -a: ta kawa. Фотография «она» только по-русски.",
           "en": "Ta is for words in -a: ta kawa."
         },
         "Ten": {
@@ -256,12 +256,12 @@
       },
       "mistakes": {
         "On": {
-          "ru": "On заменяет ten.",
-          "en": "On stands for ten."
+          "ru": "On говорят о словах с ten: ten chleb.",
+          "en": "On is for words that go with ten: ten chleb."
         },
         "Ono": {
-          "ru": "Ono заменяет to.",
-          "en": "Ono stands for to."
+          "ru": "Ono говорят о словах с to: to mleko.",
+          "en": "Ono is for words that go with to: to mleko."
         }
       },
       "checks": [
@@ -294,8 +294,8 @@
       },
       "mistakes": {
         "Ona": {
-          "ru": "Ona заменяет ta.",
-          "en": "Ona stands for ta."
+          "ru": "Ona говорят о словах с ta: ta kawa.",
+          "en": "Ona is for words that go with ta: ta kawa."
         },
         "Ono": {
           "ru": "Ono заменяет to.",
@@ -465,18 +465,18 @@
       "id": "pl-tta-014",
       "kind": "translate",
       "accepted": [
-        "Ta kawa jest dobra.",
-        "Ta kawa dobra jest.",
-        "Dobra jest ta kawa."
+        "Ta zupa jest zimna.",
+        "Ta zupa zimna jest.",
+        "Zimna jest ta zupa."
       ],
-      "hint": "ten, kawa, być, dobry",
+      "hint": "ten, zupa, być, zimny",
       "translation": {
-        "ru": "Этот кофе хороший.",
-        "en": "This coffee is good."
+        "ru": "Этот суп холодный.",
+        "en": "This soup is cold."
       },
       "reason": {
-        "ru": "Kawa это «она», поэтому и ta, и dobra.",
-        "en": "Kawa is a “she”, so both ta and dobra."
+        "ru": "Zupa это «она», поэтому и ta, и zimna.",
+        "en": "Zupa is a “she”, so both ta and zimna."
       },
       "checks": [
         "dictionary",

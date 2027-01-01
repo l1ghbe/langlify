@@ -1,0 +1,180 @@
+{
+  "skill": "de.case.direction",
+  "name": "nach, zu, in, bei",
+  "title": {
+    "ru": "Домой, к врачу, в Италию",
+    "en": "Home, to the doctor, to Italy"
+  },
+  "idea": {
+    "text": {
+      "ru": "Наше «в» немцы делят на три. Nach это город и страна без артикля. In это то, куда заходишь внутрь. Zu это к человеку или просто к цели.",
+      "en": "English has one “to”, German has three. Nach is for towns and for countries without an article. In is for places you go into. Zu is for people, or for a place as a target."
+    },
+    "example": {
+      "text": "Wir fahren [nach] Italien.",
+      "translation": {
+        "ru": "Мы едем в Италию.",
+        "en": "We are going to Italy."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Nach: город, страна без артикля и ещё «домой».",
+        "en": "Nach: a town, a country without an article, and also “home”."
+      },
+      "example": {
+        "text": "Ich fahre am Freitag [nach Hause].",
+        "translation": {
+          "ru": "В пятницу я еду домой.",
+          "en": "I am going home on Friday."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "In + Akkusativ: страна с артиклем и здание, куда заходишь.",
+        "en": "In + Akkusativ: a country with an article, or a building you go into."
+      },
+      "example": {
+        "text": "Im Winter fahren wir [in die] Schweiz.",
+        "translation": {
+          "ru": "Зимой мы ездим в Швейцарию.",
+          "en": "In winter we go to Switzerland."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Zu + Dativ: к человеку, к врачу, к остановке.",
+        "en": "Zu + Dativ: to a person, to a doctor, to a stop."
+      },
+      "example": {
+        "text": "Ich muss [zum] Arzt und dann [zur] Post.",
+        "translation": {
+          "ru": "Мне надо к врачу, а потом на почту.",
+          "en": "I have to go to the doctor and then to the post office."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Bei + Dativ: ты уже у человека или на фирме.",
+        "en": "Bei + Dativ: you are already at someone's place or at a company."
+      },
+      "example": {
+        "text": "Heute schlafe ich [bei] Anna.",
+        "translation": {
+          "ru": "Сегодня я ночую у Анны.",
+          "en": "Tonight I am sleeping at Anna's."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Куда, где, откуда",
+        "en": "Where to, where, where from"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "город, страна",
+            "en": "a town, a country"
+          },
+          "base": "Italien",
+          "form": "[nach] Italien, [in] Italien, [aus] Italien"
+        },
+        {
+          "who": {
+            "ru": "страна с артиклем",
+            "en": "a country with an article"
+          },
+          "base": "die Schweiz",
+          "form": "[in die] Schweiz, [in der] Schweiz, [aus der] Schweiz"
+        },
+        {
+          "who": {
+            "ru": "здание",
+            "en": "a building"
+          },
+          "base": "das Kino",
+          "form": "[ins] Kino, [im] Kino, [aus dem] Kino"
+        },
+        {
+          "who": {
+            "ru": "человек",
+            "en": "a person"
+          },
+          "base": "der Arzt",
+          "form": "[zum] Arzt, [beim] Arzt, [vom] Arzt"
+        },
+        {
+          "who": {
+            "ru": "дом",
+            "en": "home"
+          },
+          "form": "[nach Hause], [zu Hause], [von zu Hause]",
+          "note": {
+            "ru": "Готовые выражения.",
+            "en": "Set phrases."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Nach Hause это «домой», а zu Hause это «дома». Zu здесь не про «куда».",
+        "en": "Nach Hause is “home” with a movement. Zu Hause is “at home”, although zu often means “to”."
+      },
+      "example": {
+        "text": "Ich gehe [nach Hause]. Um acht bin ich [zu Hause].",
+        "translation": {
+          "ru": "Я иду домой. В восемь я дома.",
+          "en": "I am going home. I will be at home at eight."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "К человеку никогда не говорят in или nach.",
+        "en": "To a person it is never in or nach."
+      },
+      "example": {
+        "text": "Komm doch [zu] mir!",
+        "translation": {
+          "ru": "Приходи ко мне!",
+          "en": "Come to my place!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Zum это zu dem, а zur это zu der. Так же beim, vom, ins, im.",
+        "en": "Zum is zu dem, and zur is zu der. Beim, vom, ins and im are made in the same way."
+      },
+      "example": {
+        "text": "Wie komme ich [zum] Bahnhof?",
+        "translation": {
+          "ru": "Как пройти к вокзалу?",
+          "en": "How do I get to the station?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/german/prepositions/nach-vs-zu",
+    "https://elon.io/grammar/german/choosing/wo-vs-wohin-vs-woher",
+    "https://elon.io/grammar/german/articles/with-countries-and-places"
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

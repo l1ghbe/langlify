@@ -1,0 +1,488 @@
+{
+  "skill": "es.sentence.nobody",
+  "sources": [
+    "https://elon.io/grammar/spanish-spain/determiners/alguno-ninguno",
+    "https://elon.io/grammar/spanish-spain/negation/double-negation",
+    "https://elon.io/grammar/spanish-spain/negation/ninguno",
+    "https://cvc.cervantes.es/ensenanza/biblioteca_ele/plan_curricular/niveles/02_gramatica_inventario_a1-a2.htm"
+  ],
+  "exercises": [
+    {
+      "id": "es-nob-001",
+      "kind": "word",
+      "before": "¿Hay ",
+      "after": " en el baño? La puerta está cerrada.",
+      "options": [
+        "algo",
+        "alguien",
+        "nadie"
+      ],
+      "accepted": [
+        "alguien"
+      ],
+      "translation": {
+        "ru": "В ванной кто-то есть? Дверь закрыта.",
+        "en": "Is there somebody in the bathroom? The door is locked."
+      },
+      "reason": {
+        "ru": "Человек: alguien.",
+        "en": "A person: alguien."
+      },
+      "mistakes": {
+        "algo": {
+          "ru": "Algo это «что-то», а в ванной человек.",
+          "en": "Algo is “something”. This is a person."
+        },
+        "nadie": {
+          "ru": "С nadie нужно no: ¿no hay nadie?",
+          "en": "Nadie would need no: ¿no hay nadie?"
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-002",
+      "kind": "word",
+      "before": "Tengo hambre. ¿Hay ",
+      "after": " en la nevera?",
+      "options": [
+        "alguien",
+        "algún",
+        "algo"
+      ],
+      "accepted": [
+        "algo"
+      ],
+      "translation": {
+        "ru": "Я хочу есть. В холодильнике что-нибудь есть?",
+        "en": "I am hungry. Is there anything in the fridge?"
+      },
+      "reason": {
+        "ru": "Вещь: algo.",
+        "en": "A thing: algo."
+      },
+      "mistakes": {
+        "alguien": {
+          "ru": "Alguien это человек.",
+          "en": "Alguien is a person."
+        },
+        "algún": {
+          "ru": "После algún нужно слово: algún yogur.",
+          "en": "Algún needs a noun: algún yogur."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-003",
+      "kind": "word",
+      "before": "Está muy oscuro. No veo ",
+      "after": ".",
+      "options": [
+        "nada",
+        "algo",
+        "nadie"
+      ],
+      "accepted": [
+        "nada"
+      ],
+      "translation": {
+        "ru": "Очень темно. Я ничего не вижу.",
+        "en": "It is very dark. I cannot see anything."
+      },
+      "reason": {
+        "ru": "После no «ничего»: nada.",
+        "en": "After no, “anything” is nada."
+      },
+      "mistakes": {
+        "algo": {
+          "ru": "Рядом с no говорят nada. По-английски anything, а здесь второе отрицание.",
+          "en": "After no you need a second negative: nada."
+        },
+        "nadie": {
+          "ru": "О человеке было бы no veo a nadie, с a.",
+          "en": "For a person it would be no veo a nadie, with a."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-004",
+      "kind": "word",
+      "before": "Soy nuevo aquí y no conozco a ",
+      "after": ".",
+      "options": [
+        "nada",
+        "nadie",
+        "alguien"
+      ],
+      "accepted": [
+        "nadie"
+      ],
+      "translation": {
+        "ru": "Я здесь недавно и никого не знаю.",
+        "en": "I am new here and do not know anybody."
+      },
+      "reason": {
+        "ru": "Человек и «нет»: nadie.",
+        "en": "A person with no: nadie."
+      },
+      "mistakes": {
+        "nada": {
+          "ru": "Nada о вещах, а знакомы с людьми.",
+          "en": "Nada is for things."
+        },
+        "alguien": {
+          "ru": "После no говорят nadie.",
+          "en": "After no you need nadie."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-005",
+      "kind": "word",
+      "before": "No hay ",
+      "after": " hotel barato en el centro.",
+      "options": [
+        "ningún",
+        "ninguno",
+        "algún"
+      ],
+      "accepted": [
+        "ningún"
+      ],
+      "translation": {
+        "ru": "В центре нет ни одного дешёвого отеля.",
+        "en": "There is no cheap hotel in the centre."
+      },
+      "reason": {
+        "ru": "Перед мужским словом коротко: ningún hotel.",
+        "en": "Before a masculine noun it is short: ningún hotel."
+      },
+      "mistakes": {
+        "ninguno": {
+          "ru": "Полная форма стоит без слова: no hay ninguno.",
+          "en": "The full form stands alone: no hay ninguno."
+        },
+        "algún": {
+          "ru": "После no говорят ningún.",
+          "en": "After no you need ningún."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-006",
+      "kind": "word",
+      "before": "¿Tienes ",
+      "after": " idea para la cena?",
+      "options": [
+        "algún",
+        "algo",
+        "alguna"
+      ],
+      "accepted": [
+        "alguna"
+      ],
+      "translation": {
+        "ru": "У тебя есть какая-нибудь идея на ужин?",
+        "en": "Do you have any idea for dinner?"
+      },
+      "reason": {
+        "ru": "La idea, значит alguna.",
+        "en": "La idea, so alguna."
+      },
+      "mistakes": {
+        "algún": {
+          "ru": "Idea женского рода.",
+          "en": "Idea is feminine."
+        },
+        "algo": {
+          "ru": "Algo стоит без слова, само по себе.",
+          "en": "Algo stands alone, with no noun."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-007",
+      "kind": "word",
+      "before": "",
+      "after": " ha llamado hoy. Qué día tan tranquilo.",
+      "options": [
+        "Nadie",
+        "No",
+        "Alguien"
+      ],
+      "accepted": [
+        "Nadie"
+      ],
+      "translation": {
+        "ru": "Сегодня никто не звонил. Какой спокойный день.",
+        "en": "Nobody has called today. What a quiet day."
+      },
+      "reason": {
+        "ru": "Nadie впереди, и no уже не нужно.",
+        "en": "Nadie comes first, so there is no no."
+      },
+      "mistakes": {
+        "No": {
+          "ru": "No ha llamado это «он не звонил». Кто «он»?",
+          "en": "No ha llamado is “he has not called”. Who is he?"
+        },
+        "Alguien": {
+          "ru": "Alguien это «кто-то», а день спокойный.",
+          "en": "Alguien is “somebody”, but the day is quiet."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-008",
+      "kind": "word",
+      "before": "– No como carne. – Yo ",
+      "after": ".",
+      "options": [
+        "también",
+        "nunca",
+        "tampoco"
+      ],
+      "accepted": [
+        "tampoco"
+      ],
+      "translation": {
+        "ru": "– Я не ем мясо. – Я тоже.",
+        "en": "– I do not eat meat. – Neither do I."
+      },
+      "reason": {
+        "ru": "На «нет» отвечают tampoco.",
+        "en": "To agree with a “no” say tampoco."
+      },
+      "mistakes": {
+        "también": {
+          "ru": "También соглашается с «да»: como carne, yo también.",
+          "en": "También agrees with a “yes”: como carne, yo también."
+        },
+        "nunca": {
+          "ru": "Nunca это «никогда». Согласиться: tampoco.",
+          "en": "Nunca is “never”. To agree say tampoco."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-009",
+      "kind": "word",
+      "before": "Mi hermano no cocina ",
+      "after": ": come en bares.",
+      "options": [
+        "siempre",
+        "nunca",
+        "algo"
+      ],
+      "accepted": [
+        "nunca"
+      ],
+      "translation": {
+        "ru": "Мой брат никогда не готовит: он ест в барах.",
+        "en": "My brother never cooks: he eats in bars."
+      },
+      "reason": {
+        "ru": "No… nunca: два отрицания рядом.",
+        "en": "No… nunca: two negatives together."
+      },
+      "mistakes": {
+        "siempre": {
+          "ru": "No cocina siempre это «готовит не всегда». Но он ест в барах.",
+          "en": "No cocina siempre is “does not always cook”. But he eats in bars."
+        },
+        "algo": {
+          "ru": "После no было бы nada.",
+          "en": "After no it would be nada."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-010",
+      "kind": "word",
+      "before": "– ¿Cuántas fotos has hecho? – ",
+      "after": ". El móvil no tenía batería.",
+      "options": [
+        "Ninguna",
+        "Ningún",
+        "Nada"
+      ],
+      "accepted": [
+        "Ninguna"
+      ],
+      "translation": {
+        "ru": "– Сколько фотографий ты сделал? – Ни одной. Телефон был разряжен.",
+        "en": "– How many photos have you taken? – None. My phone was dead."
+      },
+      "reason": {
+        "ru": "Ни одной фотографии: ninguna.",
+        "en": "Not one photo: ninguna."
+      },
+      "mistakes": {
+        "Ningún": {
+          "ru": "La foto женского рода, и слова рядом нет.",
+          "en": "La foto is feminine, and no noun follows."
+        },
+        "Nada": {
+          "ru": "Nada это «ничего», а считают фотографии: ни одной.",
+          "en": "Nada is “nothing”. The question counts photos."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-011",
+      "kind": "order",
+      "accepted": [
+        "No he comprado nada en el mercado.",
+        "En el mercado no he comprado nada."
+      ],
+      "extra": [
+        "algo"
+      ],
+      "translation": {
+        "ru": "Я ничего не купил на рынке.",
+        "en": "I have not bought anything at the market."
+      },
+      "reason": {
+        "ru": "No впереди, nada после глагола.",
+        "en": "No before the verb, nada after it."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-012",
+      "kind": "order",
+      "accepted": [
+        "¿Conoces a alguien en Sevilla?",
+        "¿En Sevilla conoces a alguien?"
+      ],
+      "extra": [
+        "algo",
+        "nadie"
+      ],
+      "translation": {
+        "ru": "Ты знаешь кого-нибудь в Севилье?",
+        "en": "Do you know anybody in Seville?"
+      },
+      "reason": {
+        "ru": "Человек: a alguien.",
+        "en": "A person: a alguien."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-013",
+      "kind": "correct",
+      "accepted": [
+        "No tengo ningún plan para mañana."
+      ],
+      "wrong": "No tengo ninguno plan para mañana.",
+      "translation": {
+        "ru": "У меня нет никаких планов на завтра.",
+        "en": "I have no plans for tomorrow."
+      },
+      "reason": {
+        "ru": "Перед мужским словом коротко: ningún plan.",
+        "en": "Before a masculine noun it is short: ningún plan."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "es-nob-014",
+      "kind": "translate",
+      "accepted": [
+        "No quiero nada, gracias.",
+        "No quiero nada. Gracias.",
+        "Gracias, no quiero nada."
+      ],
+      "hint": "no, querer, gracias",
+      "translation": {
+        "ru": "Я ничего не хочу, спасибо.",
+        "en": "I do not want anything, thank you."
+      },
+      "reason": {
+        "ru": "No… nada: два отрицания, как в русском.",
+        "en": "No… nada: two negatives, one meaning."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

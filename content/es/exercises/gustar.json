@@ -10,31 +10,31 @@
       "id": "es-gus-001",
       "kind": "word",
       "before": "Me ",
-      "after": " el chocolate.",
+      "after": " este barrio.",
       "options": [
-        "gusto",
         "gustan",
-        "gusta"
+        "gusta",
+        "gusto"
       ],
       "accepted": [
         "gusta"
       ],
       "translation": {
-        "ru": "Мне нравится шоколад.",
-        "en": "I like chocolate."
+        "ru": "Мне нравится этот район.",
+        "en": "I like this neighbourhood."
       },
       "reason": {
-        "ru": "Один предмет: gusta.",
-        "en": "One thing: gusta."
+        "ru": "Район один: gusta. Дословно «мне нравится».",
+        "en": "One neighbourhood: gusta. It works like “it pleases me”."
       },
       "mistakes": {
-        "gusto": {
-          "ru": "Нравится шоколад, а не «я нравлюсь».",
-          "en": "The chocolate is what pleases, not “I”."
-        },
         "gustan": {
-          "ru": "Шоколад один.",
-          "en": "Chocolate is one thing."
+          "ru": "Gustan говорят, когда предметов много.",
+          "en": "Gustan is for more than one thing."
+        },
+        "gusto": {
+          "ru": "Me gusto это «я нравлюсь себе».",
+          "en": "Me gusto is “I like myself”."
         }
       },
       "checks": [
@@ -199,32 +199,32 @@
     {
       "id": "es-gus-006",
       "kind": "word",
-      "before": "No me gusta ",
-      "after": " carne.",
+      "before": "¿Te gustan ",
+      "after": " gatos?",
       "options": [
-        "la",
-        "una",
-        "de la"
+        "unos",
+        "las",
+        "los"
       ],
       "accepted": [
-        "la"
+        "los"
       ],
       "translation": {
-        "ru": "Мне не нравится мясо.",
-        "en": "I do not like meat."
+        "ru": "Тебе нравятся кошки?",
+        "en": "Do you like cats?"
       },
       "reason": {
-        "ru": "С gustar артикль обязателен.",
-        "en": "With gustar the article is a must."
+        "ru": "Кошки вообще: с артиклем, los gatos.",
+        "en": "Cats in general take the article: los gatos."
       },
       "mistakes": {
-        "una": {
-          "ru": "Мясо вообще: la carne.",
-          "en": "Meat in general: la carne."
+        "unos": {
+          "ru": "Unos gatos это «какие-то кошки».",
+          "en": "Unos gatos is “some cats”."
         },
-        "de la": {
-          "ru": "De здесь лишнее.",
-          "en": "There is no de here."
+        "las": {
+          "ru": "Gatos мужского рода: los.",
+          "en": "Gatos is masculine: los."
         }
       },
       "checks": [
@@ -418,7 +418,8 @@
       "kind": "order",
       "accepted": [
         "No me gusta trabajar los domingos.",
-        "Los domingos no me gusta trabajar."
+        "Los domingos no me gusta trabajar.",
+        "Trabajar los domingos no me gusta."
       ],
       "extra": [
         "trabajo"
@@ -442,16 +443,16 @@
       "id": "es-gus-013",
       "kind": "correct",
       "accepted": [
-        "Me gustan los helados."
+        "Nos gustan las ciudades pequeñas."
       ],
-      "wrong": "Me gusta los helados.",
+      "wrong": "Nos gusta las ciudades pequeñas.",
       "translation": {
-        "ru": "Мне нравится мороженое.",
-        "en": "I like ice cream."
+        "ru": "Нам нравятся маленькие города.",
+        "en": "We like small towns."
       },
       "reason": {
-        "ru": "Los helados, много: gustan.",
-        "en": "Los helados is plural: gustan."
+        "ru": "Las ciudades, много: gustan.",
+        "en": "Las ciudades is plural: gustan."
       },
       "checks": [
         "dictionary",
@@ -464,17 +465,19 @@
       "id": "es-gus-014",
       "kind": "translate",
       "accepted": [
-        "Me gusta la música.",
-        "A mí me gusta la música."
+        "¿Te gusta España?",
+        "¿A ti te gusta España?",
+        "¿Te gusta a ti España?",
+        "¿España te gusta?"
       ],
-      "hint": "gustar, música (yo)",
+      "hint": "gustar, España (tú)",
       "translation": {
-        "ru": "Мне нравится музыка.",
-        "en": "I like music."
+        "ru": "Тебе нравится Испания?",
+        "en": "Do you like Spain? (to a friend)"
       },
       "reason": {
-        "ru": "Me gusta и артикль: la música.",
-        "en": "Me gusta and the article: la música."
+        "ru": "Тебе: te. Испания одна: gusta.",
+        "en": "To you: te. Spain is one: gusta."
       },
       "checks": [
         "dictionary",

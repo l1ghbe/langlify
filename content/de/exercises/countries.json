@@ -1,0 +1,517 @@
+{
+  "skill": "de.words.countries",
+  "sources": [
+    "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+    "https://elon.io/grammar/german/articles/with-countries-and-places"
+  ],
+  "exercises": [
+    {
+      "id": "de-cou-001",
+      "kind": "word",
+      "before": "Ich wohne in Berlin. Berlin ist in ",
+      "after": ".",
+      "options": [
+        "Österreich",
+        "Polen",
+        "Deutschland"
+      ],
+      "accepted": [
+        "Deutschland"
+      ],
+      "translation": {
+        "ru": "Я живу в Берлине. Берлин находится в Германии.",
+        "en": "I live in Berlin. Berlin is in Germany."
+      },
+      "reason": {
+        "ru": "Берлин это столица Германии, Deutschland.",
+        "en": "Berlin is the capital of Germany, Deutschland."
+      },
+      "mistakes": {
+        "Österreich": {
+          "ru": "Österreich это Австрия, её столица Вена.",
+          "en": "Österreich is Austria, and its capital is Vienna."
+        },
+        "Polen": {
+          "ru": "Polen это Польша, её столица Варшава.",
+          "en": "Polen is Poland, and its capital is Warsaw."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-002",
+      "kind": "word",
+      "before": "Wir kommen aus ",
+      "after": " Schweiz.",
+      "options": [
+        "der",
+        "dem",
+        "die"
+      ],
+      "accepted": [
+        "der"
+      ],
+      "translation": {
+        "ru": "Мы из Швейцарии.",
+        "en": "We are from Switzerland."
+      },
+      "reason": {
+        "ru": "Die Schweiz, а после aus die становится der.",
+        "en": "Die Schweiz, and after aus die becomes der."
+      },
+      "mistakes": {
+        "dem": {
+          "ru": "Dem бывает у der и das, а это die Schweiz.",
+          "en": "Dem comes from der or das. This is die Schweiz."
+        },
+        "die": {
+          "ru": "После aus артикль меняется: die становится der.",
+          "en": "After aus the article changes: die becomes der."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-003",
+      "kind": "word",
+      "before": "Peter kommt aus London. Er ist ",
+      "after": ".",
+      "options": [
+        "Englisch",
+        "Engländer",
+        "Engländerin"
+      ],
+      "accepted": [
+        "Engländer"
+      ],
+      "translation": {
+        "ru": "Петер из Лондона. Он англичанин.",
+        "en": "Peter is from London. He is English."
+      },
+      "reason": {
+        "ru": "О мужчине: Engländer.",
+        "en": "A man is Engländer."
+      },
+      "mistakes": {
+        "Englisch": {
+          "ru": "Englisch это язык.",
+          "en": "Englisch is the language. For a person German has another word."
+        },
+        "Engländerin": {
+          "ru": "-in это о женщине.",
+          "en": "-in is for a woman."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-004",
+      "kind": "word",
+      "before": "In Polen spricht man ",
+      "after": ".",
+      "options": [
+        "Polen",
+        "Pole",
+        "Polnisch"
+      ],
+      "accepted": [
+        "Polnisch"
+      ],
+      "translation": {
+        "ru": "В Польше говорят по-польски.",
+        "en": "In Poland people speak Polish."
+      },
+      "reason": {
+        "ru": "Язык кончается на -isch: Polnisch.",
+        "en": "The language ends in -isch: Polnisch."
+      },
+      "mistakes": {
+        "Polen": {
+          "ru": "Polen это страна.",
+          "en": "Polen is the country."
+        },
+        "Pole": {
+          "ru": "Pole это поляк.",
+          "en": "Pole is a Polish man."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-005",
+      "kind": "word",
+      "before": "Meine Freundin lebt in ",
+      "after": " USA.",
+      "options": [
+        "die",
+        "den",
+        "der"
+      ],
+      "accepted": [
+        "den"
+      ],
+      "translation": {
+        "ru": "Моя подруга живёт в США.",
+        "en": "My friend lives in the USA."
+      },
+      "reason": {
+        "ru": "USA это «штаты», их много. Где? In den USA.",
+        "en": "In German the USA is a plural. Where? In den USA."
+      },
+      "mistakes": {
+        "die": {
+          "ru": "In die USA это «куда?», а подруга там уже живёт.",
+          "en": "In die USA is “where to?”, but she lives there already."
+        },
+        "der": {
+          "ru": "Der подошло бы одной стране на die: in der Schweiz.",
+          "en": "Der is for one die country: in der Schweiz."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-006",
+      "kind": "word",
+      "before": "Oksana kommt aus Kyjiw. Sie ist ",
+      "after": ".",
+      "options": [
+        "Ukrainerin",
+        "Ukrainer",
+        "Ukrainisch"
+      ],
+      "accepted": [
+        "Ukrainerin"
+      ],
+      "translation": {
+        "ru": "Оксана из Киева. Она украинка.",
+        "en": "Oksana is from Kyiv. She is Ukrainian."
+      },
+      "reason": {
+        "ru": "О женщине: -in, Ukrainerin.",
+        "en": "A woman takes -in: Ukrainerin."
+      },
+      "mistakes": {
+        "Ukrainer": {
+          "ru": "Ukrainer это мужчина.",
+          "en": "Ukrainer is a man."
+        },
+        "Ukrainisch": {
+          "ru": "Ukrainisch это язык.",
+          "en": "Ukrainisch is the language."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-007",
+      "kind": "word",
+      "before": "Meine ",
+      "after": " ist Polnisch.",
+      "options": [
+        "Deutschland",
+        "Muttersprache",
+        "Ausländerin"
+      ],
+      "accepted": [
+        "Muttersprache"
+      ],
+      "translation": {
+        "ru": "Мой родной язык польский.",
+        "en": "My first language is Polish."
+      },
+      "reason": {
+        "ru": "Mutter и Sprache: родной язык.",
+        "en": "Mutter plus Sprache: your mother tongue."
+      },
+      "mistakes": {
+        "Deutschland": {
+          "ru": "Это страна, а польский это язык.",
+          "en": "This is a country, and Polish is a language."
+        },
+        "Ausländerin": {
+          "ru": "Это иностранка, а польский это язык.",
+          "en": "This is a foreign woman, and Polish is a language."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-008",
+      "kind": "word",
+      "before": "Mein Kollege kommt ",
+      "after": " Russland.",
+      "options": [
+        "in",
+        "von",
+        "aus"
+      ],
+      "accepted": [
+        "aus"
+      ],
+      "translation": {
+        "ru": "Мой коллега из России.",
+        "en": "My colleague is from Russia."
+      },
+      "reason": {
+        "ru": "Откуда родом: kommen aus.",
+        "en": "Where you are from: kommen aus."
+      },
+      "mistakes": {
+        "in": {
+          "ru": "In это «где», а здесь «откуда».",
+          "en": "In is “where”. Here it is “from where”."
+        },
+        "von": {
+          "ru": "Von говорят о человеке или месте, от которого идут. О стране, где ты родился, говорят aus.",
+          "en": "Von is “from a person or a place”. For your home country you say aus."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-009",
+      "kind": "word",
+      "before": "Sie lernt ",
+      "after": ".",
+      "options": [
+        "deutsche",
+        "Deutsch",
+        "Deutschland"
+      ],
+      "accepted": [
+        "Deutsch"
+      ],
+      "translation": {
+        "ru": "Она учит немецкий.",
+        "en": "She is learning German."
+      },
+      "reason": {
+        "ru": "Язык: Deutsch, с большой буквы и без окончания.",
+        "en": "The language is Deutsch, with a capital letter and no ending."
+      },
+      "mistakes": {
+        "deutsche": {
+          "ru": "Deutsche стоит перед предметом: deutsche Bücher.",
+          "en": "Deutsche goes before a thing: deutsche Bücher."
+        },
+        "Deutschland": {
+          "ru": "Это страна, а учат язык.",
+          "en": "This is the country, and she is learning the language."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-010",
+      "kind": "word",
+      "before": "In unserem Kurs sind zehn ",
+      "after": " aus fünf Ländern.",
+      "options": [
+        "Ausland",
+        "Ausländer",
+        "Länder"
+      ],
+      "accepted": [
+        "Ausländer"
+      ],
+      "translation": {
+        "ru": "В нашей группе десять иностранцев из пяти стран.",
+        "en": "There are ten foreigners from five countries in our course."
+      },
+      "reason": {
+        "ru": "Ausländer это иностранец. На «много» слово не меняется.",
+        "en": "Ausländer is a foreigner. For many the word stays the same."
+      },
+      "mistakes": {
+        "Ausland": {
+          "ru": "Ausland это «заграница», место, а не люди.",
+          "en": "Ausland is “abroad”, a place and not people."
+        },
+        "Länder": {
+          "ru": "Länder это страны, а на курс ходят люди.",
+          "en": "Länder are countries. A course has people."
+        }
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ich komme morgen.",
+        "Aus der Türkei.",
+        "Nach Berlin."
+      ],
+      "accepted": [
+        "Aus der Türkei."
+      ],
+      "translation": {
+        "ru": "Откуда вы?",
+        "en": "Where are you from?"
+      },
+      "reason": {
+        "ru": "На «откуда» отвечают с aus.",
+        "en": "You answer “from where” with aus."
+      },
+      "mistakes": {
+        "Ich komme morgen.": {
+          "ru": "Это ответ на «когда?».",
+          "en": "This answers “when?”."
+        },
+        "Nach Berlin.": {
+          "ru": "Nach это «куда».",
+          "en": "Nach is “where to”."
+        }
+      },
+      "say": "Woher kommen Sie?",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Russisch und Englisch.",
+        "Seit einem Jahr.",
+        "Ich bin Russe."
+      ],
+      "accepted": [
+        "Russisch und Englisch."
+      ],
+      "translation": {
+        "ru": "На каких языках вы говорите?",
+        "en": "What languages do you speak?"
+      },
+      "reason": {
+        "ru": "Называем языки: они кончаются на -isch.",
+        "en": "You name the languages: they end in -isch."
+      },
+      "mistakes": {
+        "Seit einem Jahr.": {
+          "ru": "Это ответ на «как давно?».",
+          "en": "This answers “how long?”."
+        },
+        "Ich bin Russe.": {
+          "ru": "Это о том, кто ты, а не о языке.",
+          "en": "This says who you are, not what you speak."
+        }
+      },
+      "say": "Welche Sprachen sprechen Sie?",
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-013",
+      "kind": "listen",
+      "accepted": [
+        "Anna kommt aus Österreich und wohnt in Köln."
+      ],
+      "extra": [
+        "Polen",
+        "in"
+      ],
+      "translation": {
+        "ru": "Анна из Австрии и живёт в Кёльне.",
+        "en": "Anna is from Austria and lives in Cologne."
+      },
+      "reason": {
+        "ru": "Österreich это Австрия.",
+        "en": "Österreich is Austria."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "de-cou-014",
+      "kind": "listen",
+      "accepted": [
+        "Er spricht gut Englisch und ein bisschen Polnisch."
+      ],
+      "extra": [
+        "Polen",
+        "Engländer"
+      ],
+      "translation": {
+        "ru": "Он хорошо говорит по-английски и немного по-польски.",
+        "en": "He speaks good English and a little Polish."
+      },
+      "reason": {
+        "ru": "Языки: Englisch, Polnisch.",
+        "en": "The languages: Englisch, Polnisch."
+      },
+      "checks": [
+        "dictionary",
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

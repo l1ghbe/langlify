@@ -23,5 +23,6 @@ test("a mistake in the content is described and sent once", async () => {
   fireEvent.change(screen.getByRole("textbox"), { target: { value: " Опечатка " } });
   fireEvent.click(send);
   expect(await screen.findByText("Спасибо, записали.")).toBeTruthy();
+  expect(document.activeElement).toBe(screen.getByRole("status"));
   expect(report).toHaveBeenCalledExactlyOnceWith("pl-acc-001", "Опечатка");
 });

@@ -8,32 +8,32 @@
     {
       "id": "pl-food-001",
       "kind": "word",
-      "before": "Jem ",
-      "after": ".",
+      "before": "Ten ",
+      "after": " jest jeszcze ciepły.",
       "options": [
         "ser",
         "chleb",
-        "masło"
+        "makaron"
       ],
       "accepted": [
         "chleb"
       ],
       "translation": {
-        "ru": "Я ем хлеб.",
-        "en": "I am eating bread."
+        "ru": "Этот хлеб ещё тёплый.",
+        "en": "This bread is still warm."
       },
       "reason": {
-        "ru": "Хлеб — chleb. Во фразе слово не меняется.",
-        "en": "Bread is chleb. Here the word stays as in the dictionary."
+        "ru": "Хлеб это chleb.",
+        "en": "Bread is chleb."
       },
       "mistakes": {
         "ser": {
-          "ru": "Ser — это сыр. Хлеб — chleb.",
+          "ru": "Ser это сыр. Хлеб: chleb.",
           "en": "Ser is cheese. Bread is chleb."
         },
-        "masło": {
-          "ru": "Masło — это масло. Хлеб — chleb.",
-          "en": "Masło is butter. Bread is chleb."
+        "makaron": {
+          "ru": "Makaron это макароны. Хлеб: chleb.",
+          "en": "Makaron is pasta. Bread is chleb."
         }
       },
       "checks": [
@@ -46,32 +46,32 @@
     {
       "id": "pl-food-002",
       "kind": "word",
-      "before": "Kanapka z ",
+      "before": "Poproszę makaron bez ",
       "after": ".",
       "options": [
-        "serem",
-        "jajkiem",
-        "masłem"
+        "masła",
+        "jajka",
+        "sera"
       ],
       "accepted": [
-        "serem"
+        "sera"
       ],
       "translation": {
-        "ru": "Бутерброд с сыром.",
-        "en": "A cheese sandwich."
+        "ru": "Макароны без сыра, пожалуйста.",
+        "en": "Pasta without cheese, please."
       },
       "reason": {
-        "ru": "Сыр — ser, а «с сыром» — z serem.",
-        "en": "Cheese is ser, and “with cheese” is z serem."
+        "ru": "Сыр это ser, а «без сыра»: bez sera.",
+        "en": "Cheese is ser, and “without cheese” is bez sera."
       },
       "mistakes": {
-        "jajkiem": {
-          "ru": "Jajko — это яйцо. Сыр — ser.",
-          "en": "Jajko is an egg. Cheese is ser."
-        },
-        "masłem": {
-          "ru": "Masło — это масло. Сыр — ser.",
+        "masła": {
+          "ru": "Masło это масло. Сыр: ser.",
           "en": "Masło is butter. Cheese is ser."
+        },
+        "jajka": {
+          "ru": "Jajko это яйцо. Сыр: ser.",
+          "en": "Jajko is an egg. Cheese is ser."
         }
       },
       "checks": [
@@ -84,32 +84,32 @@
     {
       "id": "pl-food-003",
       "kind": "word",
-      "before": "Poproszę ",
-      "after": ".",
+      "before": "Babcia gotuje ",
+      "after": " z ryżem.",
       "options": [
         "rybę",
-        "bułkę",
-        "zupę"
+        "zupę",
+        "kapustę"
       ],
       "accepted": [
         "zupę"
       ],
       "translation": {
-        "ru": "Суп, пожалуйста.",
-        "en": "The soup, please."
+        "ru": "Бабушка варит суп с рисом.",
+        "en": "Grandma is cooking soup with rice."
       },
       "reason": {
-        "ru": "Суп — zupa. Когда просишь, -a меняется на -ę.",
-        "en": "Soup is zupa. When you ask for it, -a turns into -ę."
+        "ru": "Суп это zupa. Когда её варят, -a меняется на -ę.",
+        "en": "Soup is zupa. When you cook it, -a turns into -ę."
       },
       "mistakes": {
         "rybę": {
-          "ru": "Ryba — это рыба. Суп — zupa.",
+          "ru": "Ryba это рыба. Суп: zupa.",
           "en": "Ryba is fish. Soup is zupa."
         },
-        "bułkę": {
-          "ru": "Bułka — это булочка. Суп — zupa.",
-          "en": "Bułka is a bread roll. Soup is zupa."
+        "kapustę": {
+          "ru": "Kapusta это капуста. Суп: zupa.",
+          "en": "Kapusta is cabbage. Soup is zupa."
         }
       },
       "checks": [
@@ -122,31 +122,31 @@
     {
       "id": "pl-food-004",
       "kind": "word",
-      "before": "Kilogram ",
+      "before": "Nie ma już ",
       "after": ".",
       "options": [
-        "ziemniaków",
-        "pomidorów",
-        "jabłek"
+        "ogórków",
+        "jabłek",
+        "ziemniaków"
       ],
       "accepted": [
         "ziemniaków"
       ],
       "translation": {
-        "ru": "Килограмм картофеля.",
-        "en": "A kilo of potatoes."
+        "ru": "Картошки больше нет.",
+        "en": "There are no more potatoes."
       },
       "reason": {
-        "ru": "Картофель — ziemniaki, а «килограмм чего?» — ziemniaków.",
-        "en": "Potatoes are ziemniaki, and “a kilo of potatoes” is kilogram ziemniaków."
+        "ru": "Картошка это ziemniaki, а «нет картошки»: nie ma ziemniaków.",
+        "en": "Potatoes are ziemniaki, and “there are no potatoes” is nie ma ziemniaków."
       },
       "mistakes": {
-        "pomidorów": {
-          "ru": "Pomidor — это помидор. Картофель — ziemniak.",
-          "en": "Pomidor is a tomato. A potato is ziemniak."
+        "ogórków": {
+          "ru": "Ogórek это огурец. Картофелина: ziemniak.",
+          "en": "Ogórek is a cucumber. A potato is ziemniak."
         },
         "jabłek": {
-          "ru": "Jabłko — это яблоко. Картофель — ziemniak.",
+          "ru": "Jabłko это яблоко. Картофелина: ziemniak.",
           "en": "Jabłko is an apple. A potato is ziemniak."
         }
       },
@@ -160,31 +160,31 @@
     {
       "id": "pl-food-005",
       "kind": "word",
-      "before": "Na śniadanie jem ",
-      "after": ".",
+      "before": "To ",
+      "after": " jest bardzo małe.",
       "options": [
+        "jajko",
         "jabłko",
-        "mięso",
-        "jajko"
+        "mięso"
       ],
       "accepted": [
         "jajko"
       ],
       "translation": {
-        "ru": "На завтрак я ем яйцо.",
-        "en": "I eat an egg for breakfast."
+        "ru": "Это яйцо очень маленькое.",
+        "en": "This egg is very small."
       },
       "reason": {
-        "ru": "Яйцо — jajko. Во фразе слово не меняется.",
-        "en": "An egg is jajko. Here the word stays as in the dictionary."
+        "ru": "Яйцо это jajko.",
+        "en": "An egg is jajko."
       },
       "mistakes": {
         "jabłko": {
-          "ru": "Jabłko — это яблоко. Яйцо — jajko.",
+          "ru": "Jabłko это яблоко. Яйцо: jajko.",
           "en": "Jabłko is an apple. An egg is jajko."
         },
         "mięso": {
-          "ru": "Mięso — это мясо. Яйцо — jajko.",
+          "ru": "Mięso это мясо. Яйцо: jajko.",
           "en": "Mięso is meat. An egg is jajko."
         }
       },
@@ -198,32 +198,32 @@
     {
       "id": "pl-food-006",
       "kind": "word",
-      "before": "Nie jem ",
-      "after": ".",
+      "before": "Ile kosztuje to ",
+      "after": "?",
       "options": [
-        "mięsa",
-        "sera",
-        "masła"
+        "masło",
+        "mięso",
+        "jajko"
       ],
       "accepted": [
-        "mięsa"
+        "mięso"
       ],
       "translation": {
-        "ru": "Я не ем мясо.",
-        "en": "I do not eat meat."
+        "ru": "Сколько стоит это мясо?",
+        "en": "How much is this meat?"
       },
       "reason": {
-        "ru": "Мясо — mięso, а после «не ем» — mięsa.",
-        "en": "Meat is mięso, and after “not” it is mięsa."
+        "ru": "Мясо это mięso. Как и в русском, оно «оно»: to mięso.",
+        "en": "Meat is mięso."
       },
       "mistakes": {
-        "sera": {
-          "ru": "Ser — это сыр. Мясо — mięso.",
-          "en": "Ser is cheese. Meat is mięso."
-        },
-        "masła": {
-          "ru": "Masło — это масло. Мясо — mięso.",
+        "masło": {
+          "ru": "Masło это масло. Мясо: mięso.",
           "en": "Masło is butter. Meat is mięso."
+        },
+        "jajko": {
+          "ru": "Jajko это яйцо. Мясо: mięso.",
+          "en": "Jajko is an egg. Meat is mięso."
         }
       },
       "checks": [
@@ -236,32 +236,32 @@
     {
       "id": "pl-food-007",
       "kind": "word",
-      "before": "Dzisiaj na obiad jest ",
+      "before": "Nasz kot je tylko ",
       "after": ".",
       "options": [
-        "zupa",
-        "ryba",
-        "bułka"
+        "szynkę",
+        "zupę",
+        "rybę"
       ],
       "accepted": [
-        "ryba"
+        "rybę"
       ],
       "translation": {
-        "ru": "Сегодня на обед рыба.",
-        "en": "There is fish for lunch today."
+        "ru": "Наш кот ест только рыбу.",
+        "en": "Our cat only eats fish."
       },
       "reason": {
-        "ru": "Рыба — ryba, почти как в русском.",
-        "en": "Fish is ryba. The word names what there is, so it does not change."
+        "ru": "Рыба это ryba, почти как в русском. Кот её ест: рыб-у, ryb-ę.",
+        "en": "Fish is ryba. When someone eats it, -a turns into -ę."
       },
       "mistakes": {
-        "zupa": {
-          "ru": "Zupa — это суп. Рыба — ryba.",
-          "en": "Zupa is soup. Fish is ryba."
+        "szynkę": {
+          "ru": "Szynka это ветчина. Рыба: ryba.",
+          "en": "Szynka is ham. Fish is ryba."
         },
-        "bułka": {
-          "ru": "Bułka — это булочка. Рыба — ryba.",
-          "en": "Bułka is a bread roll. Fish is ryba."
+        "zupę": {
+          "ru": "Zupa это суп. Рыба: ryba.",
+          "en": "Zupa is soup. Fish is ryba."
         }
       },
       "checks": [
@@ -350,32 +350,32 @@
     {
       "id": "pl-food-010",
       "kind": "word",
-      "before": "Codziennie jem ",
-      "after": ".",
+      "before": "Czy masz jeszcze jedno ",
+      "after": "?",
       "options": [
         "jajko",
         "jabłko",
-        "mięso"
+        "ciasto"
       ],
       "accepted": [
         "jabłko"
       ],
       "translation": {
-        "ru": "Каждый день я ем яблоко.",
-        "en": "I eat an apple every day."
+        "ru": "У тебя есть ещё одно яблоко?",
+        "en": "Do you have one more apple?"
       },
       "reason": {
-        "ru": "Яблоко — jabłko. Не путай с jajko: это яйцо.",
+        "ru": "Яблоко это jabłko. Не путай с jajko: это яйцо.",
         "en": "An apple is jabłko. It looks like jajko, but that is an egg."
       },
       "mistakes": {
         "jajko": {
-          "ru": "Jajko — это яйцо. Яблоко — jabłko.",
+          "ru": "Jajko это яйцо. Яблоко: jabłko.",
           "en": "Jajko is an egg. An apple is jabłko."
         },
-        "mięso": {
-          "ru": "Mięso — это мясо. Яблоко — jabłko.",
-          "en": "Mięso is meat. An apple is jabłko."
+        "ciasto": {
+          "ru": "Ciasto это пирог. Яблоко: jabłko.",
+          "en": "Ciasto is a cake. An apple is jabłko."
         }
       },
       "checks": [
@@ -391,30 +391,30 @@
       "before": "",
       "after": "",
       "options": [
-        "O ósmej rano.",
-        "W domu, z rodziną.",
-        "Chleb z serem."
+        "Ryba z ziemniakami.",
+        "O drugiej.",
+        "W kuchni, z tatą."
       ],
       "accepted": [
-        "Chleb z serem."
+        "Ryba z ziemniakami."
       ],
-      "say": "Co jesz na śniadanie?",
+      "say": "Co jest dzisiaj na obiad?",
       "translation": {
-        "ru": "Что ты ешь на завтрак?",
-        "en": "What do you eat for breakfast?"
+        "ru": "Что сегодня на обед?",
+        "en": "What is for lunch today?"
       },
       "reason": {
-        "ru": "«Хлеб с сыром.» Co спрашивает «что», а не «когда» и не «где».",
-        "en": "“Bread and cheese.” Co asks what, not when or where."
+        "ru": "«Рыба с картошкой.» Co спрашивает «что», а не «когда» и не «где».",
+        "en": "“Fish and potatoes.” Co asks what, not when or where."
       },
       "mistakes": {
-        "O ósmej rano.": {
-          "ru": "Это «В восемь утра.» Co спрашивает «что», а не «когда» и не «где».",
-          "en": "This says “At eight in the morning.” Co asks what, not when or where."
+        "O drugiej.": {
+          "ru": "Это «В два часа.» Так отвечают на вопрос «когда?».",
+          "en": "This says “At two o’clock.” That answers “when?”."
         },
-        "W domu, z rodziną.": {
-          "ru": "Это «Дома, с семьёй.» Co спрашивает «что», а не «когда» и не «где».",
-          "en": "This says “At home, with my family.” Co asks what, not when or where."
+        "W kuchni, z tatą.": {
+          "ru": "Это «На кухне, с папой.» Так отвечают на вопрос «где?».",
+          "en": "This says “In the kitchen, with Dad.” That answers “where?”."
         }
       },
       "checks": [
@@ -432,7 +432,7 @@
       "options": [
         "Tak, lubię ziemniaki.",
         "Dwa, proszę.",
-        "Zupa z pomidorów."
+        "Zupa pomidorowa."
       ],
       "accepted": [
         "Dwa, proszę."
@@ -451,7 +451,7 @@
           "ru": "Это «Да, я люблю картошку.» Ile ждёт число.",
           "en": "This says “Yes, I like potatoes.” Ile wants a number."
         },
-        "Zupa z pomidorów.": {
+        "Zupa pomidorowa.": {
           "ru": "Это «Томатный суп.» Ile ждёт число.",
           "en": "This says “Tomato soup.” Ile wants a number."
         }
@@ -467,18 +467,18 @@
       "id": "pl-food-013",
       "kind": "listen",
       "accepted": [
-        "Ryż z kurczakiem."
+        "Ten kurczak jest bardzo dobry."
       ],
       "extra": [
-        "masłem",
-        "chleb"
+        "ta",
+        "dobra"
       ],
       "translation": {
-        "ru": "Рис с курицей.",
-        "en": "Rice with chicken."
+        "ru": "Эта курица очень вкусная.",
+        "en": "This chicken is very good."
       },
       "reason": {
-        "ru": "kurczak: курица.",
+        "ru": "kurczak: курица. По-польски это «он»: ten.",
         "en": "kurczak: chicken."
       },
       "checks": [
@@ -492,15 +492,15 @@
       "id": "pl-food-014",
       "kind": "listen",
       "accepted": [
-        "Chleb z masłem."
+        "Masło jest na stole, obok chleba."
       ],
       "extra": [
-        "bułkę",
-        "jest"
+        "chleb",
+        "mięso"
       ],
       "translation": {
-        "ru": "Хлеб с маслом.",
-        "en": "Bread with butter."
+        "ru": "Масло на столе, рядом с хлебом.",
+        "en": "The butter is on the table, next to the bread."
       },
       "reason": {
         "ru": "masło: масло.",

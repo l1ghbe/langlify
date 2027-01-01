@@ -160,31 +160,31 @@
       "id": "es-tim-005",
       "kind": "word",
       "before": "",
-      "after": " la una. ¿Comemos?",
+      "after": " la una menos diez. Voy a comer.",
       "options": [
         "Son",
-        "Es",
-        "Está"
+        "Está",
+        "Es"
       ],
       "accepted": [
         "Es"
       ],
       "translation": {
-        "ru": "Час дня. Пообедаем?",
-        "en": "It is one o'clock. Shall we have lunch?"
+        "ru": "Без десяти час. Иду обедать.",
+        "en": "It is ten to one. I am going to have lunch."
       },
       "reason": {
-        "ru": "Только с «часом» говорят es.",
-        "en": "Es is only for one o'clock."
+        "ru": "Час один: es la una. С двух уже son: son las dos.",
+        "en": "One o'clock is singular: es la una. From two on it is son: son las dos."
       },
       "mistakes": {
         "Son": {
-          "ru": "Час один, поэтому es.",
-          "en": "One o'clock is singular: es."
+          "ru": "Son говорят с двух часов: son las dos.",
+          "en": "Son starts at two: son las dos."
         },
         "Está": {
-          "ru": "О времени говорят с ser.",
-          "en": "Time takes ser."
+          "ru": "Время говорят с ser, а не с estar.",
+          "en": "Time takes ser, not estar."
         }
       },
       "checks": [
@@ -235,32 +235,32 @@
     {
       "id": "es-tim-007",
       "kind": "word",
-      "before": "¿Quedamos ",
-      "after": " viernes?",
+      "before": "",
+      "after": " miércoles no puedo, tengo clase.",
       "options": [
-        "en",
-        "a",
-        "el"
+        "El",
+        "En",
+        "A"
       ],
       "accepted": [
-        "el"
+        "El"
       ],
       "translation": {
-        "ru": "Встретимся в пятницу?",
-        "en": "Shall we meet on Friday?"
+        "ru": "В среду я не могу, у меня занятие.",
+        "en": "I cannot on Wednesday, I have a class."
       },
       "reason": {
-        "ru": "El viernes это «в пятницу».",
-        "en": "El viernes is “on Friday”."
+        "ru": "Русское «в среду» это просто el miércoles.",
+        "en": "“On Wednesday” is simply el miércoles."
       },
       "mistakes": {
-        "en": {
-          "ru": "Перед днём недели en не говорят.",
-          "en": "There is no en before a weekday."
+        "En": {
+          "ru": "С днями недели en не нужно: el miércoles.",
+          "en": "Weekdays take no en: el miércoles."
         },
-        "a": {
-          "ru": "Перед днём недели говорят el.",
-          "en": "Before a weekday you say el."
+        "A": {
+          "ru": "A говорят с часом: a las dos.",
+          "en": "A goes with the hour: a las dos."
         }
       },
       "checks": [
@@ -466,19 +466,19 @@
       "id": "es-tim-013",
       "kind": "listen",
       "accepted": [
-        "Es la una y cuarto."
+        "¿A qué hora cenamos hoy?"
       ],
       "extra": [
-        "media",
-        "estoy"
+        "ahora",
+        "ceno"
       ],
       "translation": {
-        "ru": "Четверть второго.",
-        "en": "It is a quarter past one."
+        "ru": "Во сколько мы сегодня ужинаем?",
+        "en": "What time are we having dinner today?"
       },
       "reason": {
-        "ru": "y cuarto: четверть, пятнадцать минут.",
-        "en": "y cuarto: quarter past."
+        "ru": "la hora: час, время.",
+        "en": "la hora: hour, time."
       },
       "checks": [
         "dictionary",
@@ -491,19 +491,19 @@
       "id": "es-tim-014",
       "kind": "listen",
       "accepted": [
-        "Esta semana estoy en Roma."
+        "El jueves no hay clase."
       ],
       "extra": [
-        "empiezo",
-        "miércoles"
+        "hoy",
+        "lunes"
       ],
       "translation": {
-        "ru": "На этой неделе я в Риме.",
-        "en": "I am in Rome this week."
+        "ru": "В четверг занятий нет.",
+        "en": "There is no class on Thursday."
       },
       "reason": {
-        "ru": "la semana: неделя.",
-        "en": "la semana: week."
+        "ru": "el jueves: четверг.",
+        "en": "el jueves: Thursday."
       },
       "checks": [
         "dictionary",

@@ -9,32 +9,32 @@
     {
       "id": "es-dem-001",
       "kind": "word",
-      "before": "¿Qué es ",
-      "after": "?",
+      "before": "¿Cómo se dice ",
+      "after": " en español?",
       "options": [
         "este",
-        "esta",
-        "esto"
+        "esto",
+        "esta"
       ],
       "accepted": [
         "esto"
       ],
       "translation": {
-        "ru": "Что это?",
-        "en": "What is this?"
+        "ru": "Как это сказать по-испански?",
+        "en": "How do you say this in Spanish?"
       },
       "reason": {
-        "ru": "Не знаешь, что это: говори esto.",
-        "en": "You do not know what it is, so say esto."
+        "ru": "Название неизвестно, значит и род неизвестен: esto.",
+        "en": "You do not know the name, so you do not know the gender: esto."
       },
       "mistakes": {
         "este": {
-          "ru": "Este нужен предмет рядом: este libro.",
-          "en": "Este needs a noun: este libro."
+          "ru": "Este говорят, когда слово известно: este libro.",
+          "en": "Este is for a word you know: este libro."
         },
         "esta": {
-          "ru": "Esta нужен предмет рядом: esta mesa.",
-          "en": "Esta needs a noun: esta mesa."
+          "ru": "Esta говорят о слове женского рода: esta mesa.",
+          "en": "Esta is for a feminine word: esta mesa."
         }
       },
       "checks": [
@@ -124,7 +124,7 @@
       "id": "es-dem-004",
       "kind": "word",
       "before": "¿Ves ",
-      "after": " casa allí, lejos?",
+      "after": " casa de ahí, al lado del parque?",
       "options": [
         "esta",
         "ese",
@@ -134,8 +134,8 @@
         "esa"
       ],
       "translation": {
-        "ru": "Видишь тот дом там, вдалеке?",
-        "en": "Do you see that house over there?"
+        "ru": "Видишь тот дом, рядом с парком?",
+        "en": "Do you see that house, next to the park?"
       },
       "reason": {
         "ru": "Далеко и женский род: esa.",
@@ -415,19 +415,20 @@
       "id": "es-dem-012",
       "kind": "order",
       "accepted": [
-        "Esta tarde voy al médico.",
-        "Voy al médico esta tarde."
+        "Estas flores son para mi madre.",
+        "Para mi madre son estas flores.",
+        "Son para mi madre estas flores."
       ],
       "extra": [
-        "este"
+        "estos"
       ],
       "translation": {
-        "ru": "Сегодня днём я иду к врачу.",
-        "en": "I am going to the doctor this afternoon."
+        "ru": "Эти цветы для моей мамы.",
+        "en": "These flowers are for my mother."
       },
       "reason": {
-        "ru": "La tarde, поэтому esta tarde.",
-        "en": "La tarde, so esta tarde."
+        "ru": "La flor, поэтому estas flores. По-русски цветок «он», по-испански «она».",
+        "en": "La flor is feminine, so estas flores."
       },
       "checks": [
         "dictionary",
@@ -462,17 +463,17 @@
       "id": "es-dem-014",
       "kind": "translate",
       "accepted": [
-        "¿Qué es esto?",
-        "¿Esto qué es?"
+        "Este hotel es muy caro.",
+        "Es muy caro este hotel."
       ],
-      "hint": "qué, ser",
+      "hint": "hotel, ser, muy, caro",
       "translation": {
-        "ru": "Что это?",
-        "en": "What is this?"
+        "ru": "Этот отель очень дорогой.",
+        "en": "This hotel is very expensive."
       },
       "reason": {
-        "ru": "Предмет без названия: esto.",
-        "en": "A thing without a name: esto."
+        "ru": "El hotel, поэтому este hotel.",
+        "en": "El hotel, so este hotel."
       },
       "checks": [
         "dictionary",

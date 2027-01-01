@@ -9,8 +9,8 @@
     {
       "id": "de-mod-001",
       "kind": "word",
-      "before": "Ich ",
-      "after": " einen Tee, bitte.",
+      "before": "Meine Frau ",
+      "after": " einen Salat.",
       "options": [
         "möchten",
         "möchtest",
@@ -20,20 +20,20 @@
         "möchte"
       ],
       "translation": {
-        "ru": "Я бы хотел чай, пожалуйста.",
-        "en": "I would like a tea, please."
+        "ru": "Моя жена хочет салат.",
+        "en": "My wife would like a salad."
       },
       "reason": {
-        "ru": "Ich möchte: так вежливо заказывают.",
-        "en": "Ich möchte is the polite way to order."
+        "ru": "Ich möchte и sie möchte: одинаково, без -t.",
+        "en": "Ich möchte and sie möchte are the same, with no -t."
       },
       "mistakes": {
         "möchten": {
-          "ru": "Möchten говорят wir и Sie.",
+          "ru": "Möchten говорят с wir и Sie.",
           "en": "Möchten goes with wir and Sie."
         },
         "möchtest": {
-          "ru": "Möchtest это форма для du.",
+          "ru": "Möchtest говорят с du.",
           "en": "Möchtest goes with du."
         }
       },
@@ -47,8 +47,8 @@
     {
       "id": "de-mod-002",
       "kind": "word",
-      "before": "Er ",
-      "after": " gut schwimmen.",
+      "before": "Hier ",
+      "after": " man sehr gut essen.",
       "options": [
         "kannt",
         "kann",
@@ -58,21 +58,21 @@
         "kann"
       ],
       "translation": {
-        "ru": "Он хорошо плавает.",
-        "en": "He can swim well."
+        "ru": "Здесь можно очень вкусно поесть.",
+        "en": "You can eat very well here."
       },
       "reason": {
-        "ru": "Ich kann, er kann: одна форма.",
-        "en": "Ich kann, er kann: the same form."
+        "ru": "Man kann: «можно».",
+        "en": "Man kann: you can, people can."
       },
       "mistakes": {
         "kannt": {
-          "ru": "У «он» здесь нет окончания -t.",
-          "en": "There is no -t here."
+          "ru": "Такой формы нет: у kann не бывает -t.",
+          "en": "There is no such form: kann never takes -t."
         },
         "können": {
-          "ru": "Können это «мы» или «они».",
-          "en": "Können is for we or they."
+          "ru": "Man считается одним человеком.",
+          "en": "Man counts as one person."
         }
       },
       "checks": [
@@ -85,32 +85,32 @@
     {
       "id": "de-mod-003",
       "kind": "word",
-      "before": "Ich muss heute ",
+      "before": "Wir müssen noch Milch ",
       "after": ".",
       "options": [
-        "arbeiten",
-        "arbeite",
-        "arbeitet"
+        "kaufen",
+        "kauft",
+        "gekauft"
       ],
       "accepted": [
-        "arbeiten"
+        "kaufen"
       ],
       "translation": {
-        "ru": "Мне сегодня нужно работать.",
-        "en": "I have to work today."
+        "ru": "Нам ещё нужно купить молоко.",
+        "en": "We still have to buy milk."
       },
       "reason": {
-        "ru": "Действие стоит в конце и в форме из словаря.",
-        "en": "The action stands at the end in its dictionary form."
+        "ru": "Müssen, а kaufen в самом конце.",
+        "en": "Müssen, and kaufen at the very end."
       },
       "mistakes": {
-        "arbeite": {
-          "ru": "Изменился уже muss, второй глагол стоит как в словаре.",
-          "en": "Muss has changed already. The second verb stays as in a dictionary."
+        "kauft": {
+          "ru": "После müssen второй глагол как в словаре.",
+          "en": "After müssen the second verb is as in the dictionary."
         },
-        "arbeitet": {
-          "ru": "Второй глагол не меняется.",
-          "en": "The second verb does not change."
+        "gekauft": {
+          "ru": "Gekauft нужно в прошедшем: wir haben gekauft.",
+          "en": "Gekauft is for the past: wir haben gekauft."
         }
       },
       "checks": [
@@ -124,31 +124,31 @@
       "id": "de-mod-004",
       "kind": "word",
       "before": "",
-      "after": " du mir helfen?",
+      "after": " ihr mir bitte das Salz geben?",
       "options": [
         "Kann",
         "Können",
-        "Kannst"
+        "Könnt"
       ],
       "accepted": [
-        "Kannst"
+        "Könnt"
       ],
       "translation": {
-        "ru": "Ты можешь мне помочь?",
-        "en": "Can you help me?"
+        "ru": "Можете передать мне соль, пожалуйста? (друзьям)",
+        "en": "Can you pass me the salt, please? (to friends)"
       },
       "reason": {
-        "ru": "Du kannst, а в вопросе глагол первый.",
-        "en": "Du kannst, and in a question the verb is first."
+        "ru": "Ihr könnt: на -t.",
+        "en": "Ihr könnt ends in -t."
       },
       "mistakes": {
         "Kann": {
-          "ru": "Kann для ich и er, с du нужно -st.",
-          "en": "Kann is for ich and er. With du you need -st."
+          "ru": "Kann говорят с ich и er.",
+          "en": "Kann goes with ich and er."
         },
         "Können": {
-          "ru": "Können для wir и Sie.",
-          "en": "Können is for wir and Sie."
+          "ru": "Können говорят с wir и Sie.",
+          "en": "Können goes with wir and Sie."
         }
       },
       "checks": [
@@ -199,31 +199,31 @@
     {
       "id": "de-mod-006",
       "kind": "word",
-      "before": "Hier ",
-      "after": " man nicht rauchen.",
+      "before": "",
+      "after": " ich kurz telefonieren?",
       "options": [
-        "darf",
-        "dürfen",
-        "darfst"
+        "Darf",
+        "Dürfen",
+        "Darfst"
       ],
       "accepted": [
-        "darf"
+        "Darf"
       ],
       "translation": {
-        "ru": "Здесь нельзя курить.",
-        "en": "You may not smoke here."
+        "ru": "Можно мне быстро позвонить?",
+        "en": "May I make a quick phone call?"
       },
       "reason": {
-        "ru": "Man darf nicht это «нельзя».",
-        "en": "Man darf nicht means “it is not allowed”."
+        "ru": "Darf ich …? Так спрашивают разрешения.",
+        "en": "Darf ich …? This is how you ask for permission."
       },
       "mistakes": {
-        "dürfen": {
-          "ru": "Man это «кто угодно», один человек: darf.",
-          "en": "Man means “anybody” and counts as one person: darf."
+        "Dürfen": {
+          "ru": "Dürfen говорят с wir и Sie.",
+          "en": "Dürfen goes with wir and Sie."
         },
-        "darfst": {
-          "ru": "Darfst для du.",
+        "Darfst": {
+          "ru": "Darfst говорят с du.",
           "en": "Darfst goes with du."
         }
       },
@@ -351,8 +351,8 @@
     {
       "id": "de-mod-010",
       "kind": "word",
-      "before": "Du ",
-      "after": " nicht warten.",
+      "before": "Am Sonntag ",
+      "after": " du nicht früh aufstehen.",
       "options": [
         "muss",
         "müssen",
@@ -362,21 +362,21 @@
         "musst"
       ],
       "translation": {
-        "ru": "Тебе не обязательно ждать.",
-        "en": "You do not have to wait."
+        "ru": "В воскресенье тебе не нужно рано вставать.",
+        "en": "You do not have to get up early on Sunday."
       },
       "reason": {
-        "ru": "Du musst nicht это «не обязательно».",
-        "en": "Du musst nicht means “you do not have to”."
+        "ru": "Du musst nicht: «не обязательно», а не «нельзя».",
+        "en": "Du musst nicht is “you do not have to”, not “you must not”."
       },
       "mistakes": {
         "muss": {
-          "ru": "Muss для ich и er.",
-          "en": "Muss is for ich and er."
+          "ru": "Muss говорят с ich и er.",
+          "en": "Muss goes with ich and er."
         },
         "müssen": {
-          "ru": "Müssen для wir и Sie.",
-          "en": "Müssen is for wir and Sie."
+          "ru": "Müssen говорят с wir и Sie.",
+          "en": "Müssen goes with wir and Sie."
         }
       },
       "checks": [
@@ -415,19 +415,20 @@
       "id": "de-mod-012",
       "kind": "order",
       "accepted": [
-        "Heute muss ich lange arbeiten.",
-        "Ich muss heute lange arbeiten."
+        "Er will im Sommer Spanisch lernen.",
+        "Im Sommer will er Spanisch lernen.",
+        "Spanisch will er im Sommer lernen."
       ],
       "extra": [
-        "arbeite"
+        "lernt"
       ],
       "translation": {
-        "ru": "Сегодня мне нужно долго работать.",
-        "en": "I have to work long today."
+        "ru": "Летом он хочет учить испанский.",
+        "en": "He wants to learn Spanish in summer."
       },
       "reason": {
-        "ru": "Muss на втором месте, arbeiten в конце.",
-        "en": "Muss is second, arbeiten is at the end."
+        "ru": "Will второе, lernen в конце.",
+        "en": "Will is second, lernen is at the end."
       },
       "checks": [
         "dictionary",
@@ -440,16 +441,16 @@
       "id": "de-mod-013",
       "kind": "correct",
       "accepted": [
-        "Er kann gut kochen."
+        "Mein Sohn will nicht schlafen."
       ],
-      "wrong": "Er kannt gut kochen.",
+      "wrong": "Mein Sohn willt nicht schlafen.",
       "translation": {
-        "ru": "Он хорошо готовит.",
-        "en": "He can cook well."
+        "ru": "Мой сын не хочет спать.",
+        "en": "My son does not want to sleep."
       },
       "reason": {
-        "ru": "У er здесь нет -t: er kann, как he can.",
-        "en": "Er takes no -t here: er kann, like he can."
+        "ru": "Er will, без -t: как kann и muss.",
+        "en": "Er will has no -t, like kann and muss."
       },
       "checks": [
         "dictionary",

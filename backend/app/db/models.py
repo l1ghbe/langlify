@@ -183,6 +183,8 @@ class Exercise(Base):
     payload: Mapped[dict[str, Any]]
     # Exercises removed from the content are hidden, so that the history stays complete.
     is_active: Mapped[bool] = mapped_column(default=True)
+    # More practice: a topic is finished without it.
+    is_extra: Mapped[bool] = mapped_column(default=False)
 
 
 class Rule(Base):

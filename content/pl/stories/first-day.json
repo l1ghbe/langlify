@@ -1,0 +1,189 @@
+{
+  "story": "pl.story.first-day",
+  "level": "B1",
+  "position": 14,
+  "title": {
+    "ru": "Первый рабочий день",
+    "en": "The first day at work"
+  },
+  "about": {
+    "ru": "Новая работа, новые люди и вопросы, которые лучше задать сразу.",
+    "en": "A new job, new people and questions that are better asked at once."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": "Beata",
+      "text": "Witamy w zespole! Mów mi Beata.",
+      "translation": {
+        "ru": "Добро пожаловать в команду! Зови меня Беата.",
+        "en": "Welcome to the team! Call me Beata."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, можно ли всем говорить «ты»",
+        "en": "Ask if everybody is on first-name terms"
+      },
+      "before": "Bardzo mi miło. Wszyscy są tu na ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "ty"
+      ],
+      "translation": {
+        "ru": "Очень приятно. Здесь все на «ты»?",
+        "en": "Nice to meet you. Is everybody here on first-name terms?"
+      },
+      "why": {
+        "ru": "Быть «на ты»: być na ty.",
+        "en": "Być na ty: to use first names."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beata",
+      "text": "Tak, nawet z szefem. Chodź, pokażę ci biuro.",
+      "translation": {
+        "ru": "Да, даже с начальником. Пойдём, покажу тебе офис.",
+        "en": "Yes, even with the boss. Come, I will show you the office."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, к кому обращаться, если что-то непонятно",
+        "en": "Ask whom to turn to if something is not clear"
+      },
+      "before": "Do ",
+      "after": " mam się zwrócić, jeśli czegoś nie rozumiem?",
+      "options": [
+        "kto",
+        "kogo",
+        "kim"
+      ],
+      "accepted": [
+        "kogo"
+      ],
+      "translation": {
+        "ru": "К кому мне обратиться, если я чего-то не понимаю?",
+        "en": "Whom should I turn to if I do not understand something?"
+      },
+      "why": {
+        "ru": "Do и dopełniacz: do kogo.",
+        "en": "Do takes the genitive: do kogo."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beata",
+      "text": "Do mnie albo do Pawła. On siedzi przy oknie.",
+      "translation": {
+        "ru": "Ко мне или к Павлу. Он сидит у окна.",
+        "en": "To me or to Paweł. He sits by the window."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, что делать, если заболеешь",
+        "en": "Ask what to do if you fall ill"
+      },
+      "before": "A co mam zrobić, jeśli ",
+      "after": "?",
+      "options": [
+        "choruję",
+        "zachorować",
+        "zachoruję"
+      ],
+      "accepted": [
+        "zachoruję"
+      ],
+      "translation": {
+        "ru": "А что мне делать, если я заболею?",
+        "en": "And what should I do if I fall ill?"
+      },
+      "why": {
+        "ru": "Один раз в будущем: zachoruję.",
+        "en": "Once, in the future: zachoruję."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beata",
+      "text": "Zadzwoń przed ósmą. Lekarz wystawi ci zwolnienie.",
+      "translation": {
+        "ru": "Позвони до восьми. Врач оформит тебе больничный.",
+        "en": "Call before eight. A doctor will give you a sick note."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, за сколько дней сообщать об отпуске. Слово: urlop",
+        "en": "Ask how far ahead to report a holiday. Word: urlop"
+      },
+      "before": "Ile dni wcześniej trzeba zgłosić ",
+      "after": "?",
+      "options": [],
+      "accepted": [
+        "urlop"
+      ],
+      "translation": {
+        "ru": "За сколько дней нужно сообщить об отпуске?",
+        "en": "How many days ahead must a holiday be reported?"
+      },
+      "why": {
+        "ru": "Zgłosić что: urlop, слово не меняется.",
+        "en": "Zgłosić urlop: the word stays the same."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Beata",
+      "text": "Najlepiej dwa tygodnie. A o dwunastej idziemy na zupę. Idziesz z nami?",
+      "translation": {
+        "ru": "Лучше за две недели. А в двенадцать мы идём на суп. Идёшь с нами?",
+        "en": "Two weeks is best. And at twelve we are going for soup. Will you join us?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "С радостью согласись. Слово: przyjemność",
+        "en": "Accept gladly. Word: przyjemność"
+      },
+      "before": "Z ",
+      "after": "!",
+      "options": [],
+      "accepted": [
+        "przyjemnością"
+      ],
+      "translation": {
+        "ru": "С удовольствием!",
+        "en": "With pleasure!"
+      },
+      "why": {
+        "ru": "Z чем? Przyjemnością.",
+        "en": "With what? Przyjemnością."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Po obiedzie znasz już wszystkie imiona.",
+      "translation": {
+        "ru": "После обеда ты уже знаешь все имена.",
+        "en": "After lunch you already know all the names."
+      }
+    }
+  ],
+  "checks": [
+    "dictionary",
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

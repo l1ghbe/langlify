@@ -16,19 +16,19 @@
     {
       "id": "pl-sgn-001",
       "kind": "word",
-      "before": "Gdzie jest ",
-      "after": "?",
+      "before": "To nie jest ",
+      "after": ".",
       "options": [
         "wejście",
-        "przystanek",
-        "wyjście"
+        "wyjście",
+        "przystanek"
       ],
       "accepted": [
         "wyjście"
       ],
       "translation": {
-        "ru": "Где выход?",
-        "en": "Where is the exit?"
+        "ru": "Это не выход.",
+        "en": "This is not the exit."
       },
       "reason": {
         "ru": "wy- это наружу, как русское «вы-».",
@@ -55,18 +55,18 @@
       "id": "pl-sgn-002",
       "kind": "word",
       "before": "",
-      "after": " jest tutaj.",
+      "after": " do metra jest tam.",
       "options": [
-        "Wyjście",
         "Wejście",
+        "Wyjście",
         "Kasa"
       ],
       "accepted": [
         "Wejście"
       ],
       "translation": {
-        "ru": "Вход здесь.",
-        "en": "The entrance is here."
+        "ru": "Вход в метро там.",
+        "en": "The entrance to the metro is over there."
       },
       "reason": {
         "ru": "we- это внутрь.",
@@ -79,7 +79,7 @@
         },
         "Kasa": {
           "ru": "Kasa это касса.",
-          "en": "Kasa is a checkout."
+          "en": "Kasa is a checkout or a ticket office."
         }
       },
       "checks": [
@@ -92,23 +92,23 @@
     {
       "id": "pl-sgn-003",
       "kind": "word",
-      "before": "Dzisiaj ",
+      "before": "Kino jest dzisiaj ",
       "after": ".",
       "options": [
-        "zamknięte",
         "otwarte",
-        "wolne"
+        "wolne",
+        "zamknięte"
       ],
       "accepted": [
         "zamknięte"
       ],
       "translation": {
-        "ru": "Сегодня закрыто.",
-        "en": "Closed today."
+        "ru": "Кинотеатр сегодня закрыт.",
+        "en": "The cinema is closed today."
       },
       "reason": {
-        "ru": "Если видишь на двери zamknięte, приходи позже.",
-        "en": "If you see zamknięte on a door, come back later."
+        "ru": "Zamknięte значит «закрыто», почти как «замкнуто».",
+        "en": "Zamknięte means “closed”."
       },
       "mistakes": {
         "otwarte": {
@@ -130,19 +130,19 @@
     {
       "id": "pl-sgn-004",
       "kind": "word",
-      "before": "Muzeum jest ",
+      "before": "Biuro jest już ",
       "after": ".",
       "options": [
         "zamknięte",
-        "drogie",
-        "otwarte"
+        "otwarte",
+        "drogie"
       ],
       "accepted": [
         "otwarte"
       ],
       "translation": {
-        "ru": "Музей открыт.",
-        "en": "The museum is open."
+        "ru": "Офис уже открыт.",
+        "en": "The office is already open."
       },
       "reason": {
         "ru": "Otwarte значит «открыто».",
@@ -168,19 +168,19 @@
     {
       "id": "pl-sgn-005",
       "kind": "word",
-      "before": "Trzeba ",
+      "before": "Te drzwi trzeba ",
       "after": ".",
       "options": [
-        "ciągnąć",
         "pchać",
-        "czekać"
+        "ciągnąć",
+        "zamykać"
       ],
       "accepted": [
         "pchać"
       ],
       "translation": {
-        "ru": "Нужно толкать. (О двери.)",
-        "en": "You have to push. (A door.)"
+        "ru": "Эту дверь нужно толкать.",
+        "en": "You have to push this door."
       },
       "reason": {
         "ru": "Pchać значит «толкать», дверь идёт от себя.",
@@ -191,9 +191,9 @@
           "ru": "Ciągnąć значит «тянуть».",
           "en": "Ciągnąć is “pull”."
         },
-        "czekać": {
-          "ru": "Czekać значит «ждать».",
-          "en": "Czekać is “wait”."
+        "zamykać": {
+          "ru": "Zamykać значит «закрывать», родня слова zamknięte.",
+          "en": "Zamykać is “close”, a relative of zamknięte."
         }
       },
       "checks": [
@@ -206,32 +206,32 @@
     {
       "id": "pl-sgn-006",
       "kind": "word",
-      "before": "Trzeba ",
-      "after": ".",
+      "before": "Proszę ",
+      "after": ", nie pchać.",
       "options": [
-        "ciągnąć",
-        "pchać",
-        "czekać"
+        "czekać",
+        "otwierać",
+        "ciągnąć"
       ],
       "accepted": [
         "ciągnąć"
       ],
       "translation": {
-        "ru": "Нужно тянуть. (О двери.)",
-        "en": "You have to pull. (A door.)"
+        "ru": "Тяните, пожалуйста, а не толкайте.",
+        "en": "Please pull, do not push."
       },
       "reason": {
         "ru": "Ciągnąć значит «тянуть», дверь идёт на себя.",
         "en": "Ciągnąć means “pull”."
       },
       "mistakes": {
-        "pchać": {
-          "ru": "Pchać значит «толкать».",
-          "en": "Pchać is “push”."
-        },
         "czekać": {
           "ru": "Czekać значит «ждать».",
           "en": "Czekać is “wait”."
+        },
+        "otwierać": {
+          "ru": "Otwierać значит «открывать», родня слова otwarte.",
+          "en": "Otwierać is “open”, a relative of otwarte."
         }
       },
       "checks": [
@@ -244,32 +244,32 @@
     {
       "id": "pl-sgn-007",
       "kind": "word",
-      "before": "Gdzie jest ",
-      "after": "?",
+      "before": "Bilety? ",
+      "after": " jest tam.",
       "options": [
-        "toaleta",
-        "apteka",
-        "kasa"
+        "Apteka",
+        "Kasa",
+        "Toaleta"
       ],
       "accepted": [
-        "kasa"
+        "Kasa"
       ],
       "translation": {
-        "ru": "Где касса?",
-        "en": "Where is the ticket office?"
+        "ru": "Билеты? Касса там.",
+        "en": "Tickets? The ticket office is over there."
       },
       "reason": {
         "ru": "Kasa это и касса в магазине, и билетная касса.",
         "en": "Kasa is both a checkout and a ticket office."
       },
       "mistakes": {
-        "toaleta": {
-          "ru": "Toaleta это туалет.",
-          "en": "Toaleta is a toilet."
-        },
-        "apteka": {
+        "Apteka": {
           "ru": "Apteka это аптека.",
           "en": "Apteka is a pharmacy."
+        },
+        "Toaleta": {
+          "ru": "Toaleta это туалет.",
+          "en": "Toaleta is a toilet."
         }
       },
       "checks": [
@@ -282,30 +282,30 @@
     {
       "id": "pl-sgn-008",
       "kind": "word",
-      "before": "",
-      "after": " drugi.",
+      "before": "Który to ",
+      "after": "?",
       "options": [
-        "Przystanek",
-        "Peron",
-        "Pociąg"
+        "przystanek",
+        "pociąg",
+        "peron"
       ],
       "accepted": [
-        "Peron"
+        "peron"
       ],
       "translation": {
-        "ru": "Вторая платформа.",
-        "en": "Platform two."
+        "ru": "Какая это платформа?",
+        "en": "Which platform is this?"
       },
       "reason": {
         "ru": "На вокзале поезд приходит на peron.",
         "en": "At a station trains come to a peron."
       },
       "mistakes": {
-        "Przystanek": {
+        "przystanek": {
           "ru": "Przystanek это остановка автобуса или трамвая.",
           "en": "Przystanek is a bus or tram stop."
         },
-        "Pociąg": {
+        "pociąg": {
           "ru": "Pociąg это поезд.",
           "en": "Pociąg is a train."
         }
@@ -320,32 +320,32 @@
     {
       "id": "pl-sgn-009",
       "kind": "word",
-      "before": "To jest mój ",
-      "after": ".",
+      "before": "Gdzie jest ",
+      "after": " autobusowy?",
       "options": [
+        "bilet",
         "przystanek",
-        "peron",
-        "bilet"
+        "peron"
       ],
       "accepted": [
         "przystanek"
       ],
       "translation": {
-        "ru": "Это моя остановка.",
-        "en": "This is my stop."
+        "ru": "Где автобусная остановка?",
+        "en": "Where is the bus stop?"
       },
       "reason": {
         "ru": "Автобус и трамвай останавливаются на przystanek.",
         "en": "Buses and trams stop at a przystanek."
       },
       "mistakes": {
-        "peron": {
-          "ru": "Peron это платформа на вокзале.",
-          "en": "Peron is a station platform."
-        },
         "bilet": {
           "ru": "Bilet это билет.",
           "en": "Bilet is a ticket."
+        },
+        "peron": {
+          "ru": "Peron это платформа на вокзале.",
+          "en": "Peron is a station platform."
         }
       },
       "checks": [
@@ -359,22 +359,22 @@
       "id": "pl-sgn-010",
       "kind": "word",
       "before": "",
-      "after": ", pies!",
+      "after": ", pociąg!",
       "options": [
+        "Uwaga",
         "Dziękuję",
-        "Proszę",
-        "Uwaga"
+        "Proszę"
       ],
       "accepted": [
         "Uwaga"
       ],
       "translation": {
-        "ru": "Осторожно, собака!",
-        "en": "Beware of the dog!"
+        "ru": "Осторожно, поезд!",
+        "en": "Careful, a train!"
       },
       "reason": {
-        "ru": "Uwaga предупреждает. Её же говорят в метро и на вокзале.",
-        "en": "Uwaga is a warning. You also hear it at stations."
+        "ru": "Uwaga предупреждает: внимание, осторожно.",
+        "en": "Uwaga is a warning: attention, careful."
       },
       "mistakes": {
         "Dziękuję": {
@@ -438,30 +438,30 @@
       "before": "",
       "after": "",
       "options": [
-        "Nie, jest zamknięta.",
-        "Tam jest wyjście.",
-        "To jest peron drugi."
+        "Mam na imię Ewa.",
+        "Nie, dziękuję.",
+        "Nie, wejście jest tam."
       ],
       "accepted": [
-        "Nie, jest zamknięta."
+        "Nie, wejście jest tam."
       ],
-      "say": "Czy apteka jest otwarta?",
+      "say": "Czy to jest wejście?",
       "translation": {
-        "ru": "Аптека открыта?",
-        "en": "Is the pharmacy open?"
+        "ru": "Это вход?",
+        "en": "Is this the entrance?"
       },
       "reason": {
-        "ru": "«Нет, закрыта.» Вопрос с czy ждёт «да» или «нет».",
-        "en": "“No, it is closed.” A question with czy wants a yes or a no."
+        "ru": "«Нет, вход там.» На вопрос с czy отвечают «да» или «нет», а потом помогают.",
+        "en": "“No, the entrance is over there.” A question with czy wants a yes or a no."
       },
       "mistakes": {
-        "Tam jest wyjście.": {
-          "ru": "Это «Там выход.» Вопрос с czy ждёт «да» или «нет».",
-          "en": "This says “The exit is over there.” A question with czy wants a yes or a no."
+        "Mam na imię Ewa.": {
+          "ru": "Это «Меня зовут Эва.» Про вход здесь ничего нет.",
+          "en": "This says “My name is Ewa.” It says nothing about the entrance."
         },
-        "To jest peron drugi.": {
-          "ru": "Это «Это вторая платформа.» Вопрос с czy ждёт «да» или «нет».",
-          "en": "This says “This is platform two.” A question with czy wants a yes or a no."
+        "Nie, dziękuję.": {
+          "ru": "Это «Нет, спасибо.» Так отказываются от кофе, а не отвечают про вход.",
+          "en": "This says “No, thank you.” That turns down an offer, it does not answer about the entrance."
         }
       },
       "checks": [
@@ -475,15 +475,15 @@
       "id": "pl-sgn-013",
       "kind": "listen",
       "accepted": [
-        "Gdzie jest peron drugi?"
+        "Peron pierwszy jest tam."
       ],
       "extra": [
-        "otwarte",
-        "zamknięte"
+        "drugi",
+        "tu"
       ],
       "translation": {
-        "ru": "Где вторая платформа?",
-        "en": "Where is platform two?"
+        "ru": "Первая платформа там.",
+        "en": "Platform one is over there."
       },
       "reason": {
         "ru": "peron: платформа.",
@@ -500,15 +500,15 @@
       "id": "pl-sgn-014",
       "kind": "listen",
       "accepted": [
-        "Kasa jest zamknięta."
+        "Kasa biletowa jest tutaj."
       ],
       "extra": [
-        "mój",
-        "apteka"
+        "kawa",
+        "bilet"
       ],
       "translation": {
-        "ru": "Касса закрыта.",
-        "en": "The checkout is closed."
+        "ru": "Билетная касса здесь.",
+        "en": "The ticket office is here."
       },
       "reason": {
         "ru": "kasa: касса.",
