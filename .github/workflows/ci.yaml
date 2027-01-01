@@ -131,7 +131,7 @@ jobs:
           zricethezav/gitleaks:v8.28.0@sha256:cdbb7c955abce02001a9f6c9f602fb195b7fadc1e812065883f695d1eeaba854
           git /repo --no-banner --redact
 
-  # Delivery: an image for every commit in main. Nothing is deployed.
+  # Delivery: an image for every commit in main.
   publish:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: [backend, frontend, containers, secrets]
@@ -158,3 +158,85 @@ jobs:
           labels: |
             org.opencontainers.image.source=https://github.com/${{ github.repository }}
             org.opencontainers.image.revision=${{ github.sha }}
+
+  # Deployment: the image that was just published goes to Cloud Run. Without the variable
+  # GCP_PROJECT_ID there is nowhere to deploy, and the job is skipped. See docs/deploy.md.
+  deploy:
+    if: vars.GCP_PROJECT_ID != ''
+    needs: publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    # One at a time. A release that has started is never interrupted.
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    environment:
+      name: production
+      url: ${{ steps.address.outputs.url }}
+    permissions:
+      contents: read
+      packages: read
+      # A short token of GitHub, which Google exchanges for its own. No key is stored anywhere.
+      id-token: write
+    env:
+      PROJECT: ${{ vars.GCP_PROJECT_ID }}
+      NUMBER: ${{ vars.GCP_PROJECT_NUMBER }}
+      REGION: europe-west1
+    steps:
+      - id: address
+        name: Name the image and the address
+        run: |
+          echo "url=https://langlify-$NUMBER.$REGION.run.app" >> "$GITHUB_OUTPUT"
+          echo "host=langlify-$NUMBER.$REGION.run.app" >> "$GITHUB_OUTPUT"
+          echo "image=$REGION-docker.pkg.dev/$PROJECT/langlify/app:$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+      - uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
+        with:
+          workload_identity_provider: projects/${{ vars.GCP_PROJECT_NUMBER }}/locations/global/workloadIdentityPools/github/providers/langlify
+          service_account: langlify-deploy@${{ vars.GCP_PROJECT_ID }}.iam.gserviceaccount.com
+      - uses: google-github-actions/setup-gcloud@aa5489c8933f4cc7a4f7d45035b3b1440c9c10db # v3.0.1
+      - uses: docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069 # v4.4.1
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - name: Copy the image to where Cloud Run can read it
+        env:
+          IMAGE: ${{ steps.address.outputs.image }}
+        run: |
+          gcloud auth configure-docker "$REGION-docker.pkg.dev" --quiet
+          docker buildx imagetools create --tag "$IMAGE" "ghcr.io/$GITHUB_REPOSITORY:$GITHUB_SHA"
+      # Once per release and not at every start, so the app wakes up quickly.
+      - name: Prepare the database
+        env:
+          IMAGE: ${{ steps.address.outputs.image }}
+        run: >-
+          gcloud run jobs deploy langlify-prepare
+          --project "$PROJECT" --region "$REGION" --image "$IMAGE"
+          --service-account "langlify-app@$PROJECT.iam.gserviceaccount.com"
+          --command sh --args="-c,alembic upgrade head && python -m app.content"
+          --set-secrets DATABASE_URL=database-url:latest
+          --cpu 1 --memory 512Mi --max-retries 0 --task-timeout 5m
+          --execute-now --wait
+      - name: Start the new version
+        env:
+          IMAGE: ${{ steps.address.outputs.image }}
+          HOST: ${{ steps.address.outputs.host }}
+          CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
+        run: >-
+          gcloud run deploy langlify
+          --project "$PROJECT" --region "$REGION" --image "$IMAGE"
+          --service-account "langlify-app@$PROJECT.iam.gserviceaccount.com"
+          --command uvicorn
+          --args app.main:app,--host,0.0.0.0,--port,8080,--no-access-log
+          --port 8080
+          --set-env-vars "ALLOWED_HOSTS=[\"$HOST\"],PUBLIC_URL=https://$HOST,GOOGLE_CLIENT_ID=$CLIENT_ID,SECURE_COOKIES=true,BEHIND_PROXY=true"
+          --set-secrets DATABASE_URL=database-url:latest,JWT_SECRET=jwt-secret:latest,GOOGLE_CLIENT_SECRET=google-client-secret:latest
+          --min-instances 0 --max-instances 1 --concurrency 40
+          --cpu 1 --memory 512Mi --timeout 30 --cpu-boost
+      - name: The new version answers
+        env:
+          ADDRESS: ${{ steps.address.outputs.url }}
+        run: |
+          curl --fail --silent --show-error --retry 10 --retry-delay 3 --retry-all-errors "$ADDRESS/api/health"
+          curl --fail --silent --show-error "$ADDRESS/" | grep '<div id="root">'

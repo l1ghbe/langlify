@@ -3,8 +3,8 @@
 Читать минут десять, лучше рядом с `.github/workflows/ci.yaml`.
 
 **CI** (continuous integration) отвечает на вопрос «можно ли это вливать?».
-**CD** здесь означает continuous delivery: после merge готов образ, который можно запустить.
-Сам он никуда не разворачивается, поэтому continuous deployment у нас нет.
+**CD** здесь означает continuous deployment: после merge образ собирается и сам попадает в Cloud Run.
+Про облако отдельный урок: [deploy.md](deploy.md).
 
 ## Схема
 
@@ -16,6 +16,7 @@ flowchart TD
     merge --> again["Те же проверки на main"]
     again --> publish["publish: сборка образа"]
     publish --> ghcr["ghcr.io/l1ghbe/langlify:SHA"]
+    ghcr --> deploy["deploy: Cloud Run"]
     dependabot["Dependabot, по понедельникам"] --> branch
 ```
 
@@ -31,6 +32,7 @@ CodeQL запускается на каждом PR, но merge не блокир
 | `secrets` | gitleaks по всей истории | Ключ или пароль в публичном репозитории |
 | `codeql` | Ищет уязвимости в Python, TypeScript и самих workflow | Например, данные пользователя в SQL или HTML |
 | `publish` | Собирает образ и кладёт в GHCR | «Какой код сейчас запущен?»: тег равен коммиту |
+| `deploy` | Готовит базу и запускает новую версию в Cloud Run | «Влили, а в интернете старая версия» |
 | Dependabot | Открывает PR с обновлениями npm, uv, Docker и Actions | Старые зависимости с известными уязвимостями |
 
 ## Почему настроено так
@@ -101,7 +103,7 @@ PR есть отдельный вопрос про откат.
 
 **1. Чем continuous delivery отличается от continuous deployment?**
 При delivery каждая версия готова к выпуску, но решение принимает человек. При deployment она
-уходит в продакшен сама. Здесь delivery: образ опубликован, деплоя нет.
+уходит в продакшен сама. Здесь deployment: решение принимают один раз, при merge.
 
 **2. Почему actions закрепляют по SHA, а не по тегу?**
 Тег изменяемый, и чужой код выполняется с токеном нашего job. В 2025 году так взломали
