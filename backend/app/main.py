@@ -14,6 +14,7 @@ from app.api.auth import is_from_another_site
 from app.api.auth import router as auth_router
 from app.api.routes import router
 from app.config import get_settings
+from app.limits import Limiter, address_of, is_body_too_large, limits_of
 from app.services.practice import NotFoundError
 
 SECURITY_HEADERS = {
@@ -58,13 +59,28 @@ def create_app() -> FastAPI:
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=settings.allowed_hosts)
     app.add_middleware(GZipMiddleware, minimum_size=1000, compresslevel=6)
 
+    limiter = Limiter()
+
+    def refuse(request: Request) -> Response | None:
+        address = address_of(request, settings.behind_proxy)
+        seconds = limiter.wait(address, limits_of(request.method, request.url.path))
+        if seconds is not None:
+            return JSONResponse(
+                {"detail": "too_many_requests"},
+                status_code=429,
+                headers={"Retry-After": str(seconds)},
+            )
+        if is_body_too_large(request):
+            return JSONResponse({"detail": "Too large"}, status_code=413)
+        if is_from_another_site(request):
+            return JSONResponse({"detail": "Another site"}, status_code=403)
+        return None
+
     @app.middleware("http")
     async def add_security_headers(
         request: Request, call_next: Callable[[Request], Awaitable[Response]]
     ) -> Response:
-        if is_from_another_site(request):
-            return JSONResponse({"detail": "Another site"}, status_code=403)
-        response = await call_next(request)
+        response = refuse(request) or await call_next(request)
         response.headers.update(SECURITY_HEADERS)
         return response
 

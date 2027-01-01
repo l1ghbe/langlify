@@ -4,6 +4,7 @@ import secrets
 from functools import lru_cache
 from pathlib import Path
 
+from pydantic import field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -29,8 +30,19 @@ class Settings(BaseSettings):
     public_url: str = "http://localhost:8000"
     # Turn on wherever the app is opened over HTTPS.
     secure_cookies: bool = False
+    # Turn on behind the proxy of a cloud: it names the address of the visitor in a header.
+    behind_proxy: bool = False
     # Moves "now" forward, so that returning mistakes can be tried without waiting.
     dev_clock_offset_days: int = 0
+
+    @field_validator("database_url")
+    @classmethod
+    def name_the_driver(cls, url: str) -> str:
+        """Database services show the address without the name of the Python driver."""
+        for start in ("postgres://", "postgresql://"):
+            if url.startswith(start):
+                return "postgresql+psycopg://" + url.removeprefix(start)
+        return url
 
 
 @lru_cache

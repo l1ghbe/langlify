@@ -26,7 +26,7 @@ The MVP runs on a laptop, costs nothing and needs no external service.
 
 ### Not in the MVP
 
-AI features, voice recording, cloud deployment, payments, ads, native apps.
+AI features, voice recording, payments, ads, native apps.
 Section 10 says how each of them can be added later.
 
 ## 2. What the user can do
@@ -851,7 +851,7 @@ The MVP is done when Ivan can:
 | More levels | B2, C1, C2, and more parts of every topic | A level is a field of a part |
 | Placement test | Finds the level to start from | The roadmap already opens at a chosen level |
 | Voice | Recordings by real people, spoken answers | An exercise `kind` can be added |
-| Google Cloud | Public release | The app already runs in containers |
+| Google Cloud | Public release. Done: Cloud Run and Neon, see [docs/deploy.md](docs/deploy.md). A separate qa copy is next | The app already runs in containers |
 | Second target language | German A1: its own sections, rules, words and [keys](#keys-to-a-language) | A language is a content folder, and a test proves it |
 | More word topics | B1 parts of the themes that have only A1 or A2 ones | A topic is data, not code |
 | More base languages | Ukrainian, Belarusian and others | Reasons are stored per language |
