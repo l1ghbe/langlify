@@ -1,0 +1,167 @@
+{
+  "skill": "fr.sentence.dont",
+  "name": "dont, ce qui, ce que",
+  "title": {
+    "ru": "О котором, то что",
+    "en": "Whose, about which, what"
+  },
+  "idea": {
+    "text": {
+      "ru": "Dont прячет в себе de. Parler de, avoir besoin de, la fille de: везде, где было de, ставь dont.",
+      "en": "Dont hides a de. Parler de, avoir besoin de, la fille de: wherever there was a de, use dont."
+    },
+    "example": {
+      "text": "Le film [dont] je parle est vieux.",
+      "translation": {
+        "ru": "Фильм, о котором я говорю, старый.",
+        "en": "The film I am talking about is old."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "После глагола с de: parler, rêver, se souvenir, avoir besoin.",
+        "en": "After a verb with de: parler, rêver, se souvenir, avoir besoin."
+      },
+      "example": {
+        "text": "C'est l'outil [dont] j'ai besoin.",
+        "translation": {
+          "ru": "Это инструмент, который мне нужен.",
+          "en": "This is the tool I need."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Чей: dont.",
+        "en": "Whose: dont."
+      },
+      "example": {
+        "text": "Un ami [dont] le père est pilote.",
+        "translation": {
+          "ru": "Друг, чей отец лётчик.",
+          "en": "A friend whose father is a pilot."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«То, что» без предмета: ce qui, ce que, ce dont.",
+        "en": "“What”, with no noun before it: ce qui, ce que, ce dont."
+      },
+      "example": {
+        "text": "Dis-moi [ce que] tu veux.",
+        "translation": {
+          "ru": "Скажи, чего ты хочешь.",
+          "en": "Tell me what you want."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Какое слово",
+        "en": "Which word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "глагол",
+            "en": "a verb next"
+          },
+          "base": "le livre est là",
+          "form": "le livre [qui] est là, [ce qui] est là"
+        },
+        {
+          "who": {
+            "ru": "«кто»",
+            "en": "a “who” next"
+          },
+          "base": "je lis le livre",
+          "form": "le livre [que] je lis, [ce que] je lis"
+        },
+        {
+          "who": {
+            "ru": "de внутри",
+            "en": "a hidden de"
+          },
+          "base": "je parle du livre",
+          "form": "le livre [dont] je parle, [ce dont] je parle"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "С другими предлогами",
+        "en": "With other little words"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "с другом",
+            "en": "with a friend"
+          },
+          "base": "avec un ami",
+          "form": "l'ami avec [qui] je vis"
+        },
+        {
+          "who": {
+            "ru": "для чего",
+            "en": "for a thing"
+          },
+          "base": "pour une raison",
+          "form": "la raison pour [laquelle] je pars"
+        },
+        {
+          "who": {
+            "ru": "в чём",
+            "en": "in a thing"
+          },
+          "base": "dans un tiroir",
+          "form": "le tiroir dans [lequel] je range tout"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "После dont не повторяй son: un ami dont le père, а не «dont son père».",
+        "en": "After dont do not repeat son: un ami dont le père, never “dont son père”."
+      },
+      "example": {
+        "text": "Une femme [dont] le fils est connu.",
+        "translation": {
+          "ru": "Женщина, сын которой известен.",
+          "en": "A woman whose son is famous."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Tout ce que: «всё, что».",
+        "en": "Tout ce que: “everything that”."
+      },
+      "example": {
+        "text": "C'est tout [ce que] je sais.",
+        "translation": {
+          "ru": "Это всё, что я знаю.",
+          "en": "That is all I know."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/complex/relative-clauses",
+    "https://elon.io/grammar/french/pronouns/relative/dont",
+    "https://elon.io/grammar/french/pronouns/relative/lequel",
+    "https://elon.io/grammar/french/pronouns/relative/ce-qui-ce-que-ce-dont"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

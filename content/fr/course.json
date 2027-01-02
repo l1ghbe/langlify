@@ -270,6 +270,49 @@
           ]
         }
       ]
+    },
+    {
+      "code": "B1",
+      "title": {
+        "ru": "Свободный разговор",
+        "en": "Real conversation"
+      },
+      "about": {
+        "ru": "Расскажешь историю, объяснишь мнение, пожалуешься и скажешь, чего хочешь от других.",
+        "en": "Tell a story, explain an opinion, complain, and say what you want from others."
+      },
+      "start": {
+        "ru": "Справляюсь с делами на французском",
+        "en": "I can manage everyday things in French"
+      },
+      "stages": [
+        {
+          "title": {
+            "ru": "Рассказать историю",
+            "en": "Tell a story"
+          },
+          "parts": [
+            "fr.verb.past",
+            "fr.verb.before",
+            "fr.words.feelings",
+            "fr.sentence.which",
+            "fr.sentence.dont"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Работа и планы",
+            "en": "Work and plans"
+          },
+          "parts": [
+            "fr.words.career",
+            "fr.verb.conditional",
+            "fr.words.renting",
+            "fr.sentence.if",
+            "fr.words.doctor"
+          ]
+        }
+      ]
     }
   ],
   "sections": [
@@ -951,6 +994,69 @@
               "level": "A2"
             }
           ]
+        },
+        {
+          "code": "fr.verb.past",
+          "name": "je dormais quand il a appelé",
+          "title": {
+            "ru": "Что происходило и что случилось",
+            "en": "What was going on, and what happened"
+          },
+          "example": {
+            "text": "Je [dormais] quand il [a appelé].",
+            "translation": {
+              "ru": "Я спал, когда он позвонил.",
+              "en": "I was asleep when he called."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.past",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.before",
+          "name": "j'avais déjà mangé",
+          "title": {
+            "ru": "Ещё раньше",
+            "en": "Even earlier"
+          },
+          "example": {
+            "text": "Le train [était parti].",
+            "translation": {
+              "ru": "Поезд уже ушёл.",
+              "en": "The train had already left."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.before",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.conditional",
+          "name": "je voudrais, j'aimerais",
+          "title": {
+            "ru": "Хотел бы, мог бы, следовало бы",
+            "en": "Would, could, should"
+          },
+          "example": {
+            "text": "J'aimer[ais] vivre à la mer.",
+            "translation": {
+              "ru": "Я бы хотел жить у моря.",
+              "en": "I would like to live by the sea."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.conditional",
+              "level": "B1"
+            }
+          ]
         }
       ]
     },
@@ -1259,6 +1365,69 @@
             {
               "code": "fr.sentence.very",
               "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.which",
+          "name": "qui, que, où",
+          "title": {
+            "ru": "Который: qui, que, où",
+            "en": "Who, which, where"
+          },
+          "example": {
+            "text": "L'homme [qui] parle est mon père.",
+            "translation": {
+              "ru": "Мужчина, который говорит, мой отец.",
+              "en": "The man who is talking is my father."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.which",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.dont",
+          "name": "dont, ce qui, ce que",
+          "title": {
+            "ru": "О котором, то что",
+            "en": "Whose, about which, what"
+          },
+          "example": {
+            "text": "Le film [dont] je parle est vieux.",
+            "translation": {
+              "ru": "Фильм, о котором я говорю, старый.",
+              "en": "The film I am talking about is old."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.dont",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.if",
+          "name": "si j'avais, je ferais",
+          "title": {
+            "ru": "Если и если бы",
+            "en": "If I can, if I could"
+          },
+          "example": {
+            "text": "Si j'[avais] le temps, je lir[ais] plus.",
+            "translation": {
+              "ru": "Если бы у меня было время, я бы больше читал.",
+              "en": "If I had time, I would read more."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.if",
+              "level": "B1"
             }
           ]
         }
@@ -1956,6 +2125,90 @@
             {
               "code": "fr.words.clothes",
               "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.feelings",
+          "name": "les sentiments",
+          "title": {
+            "ru": "Чувства и отношения",
+            "en": "Feelings and relationships"
+          },
+          "example": {
+            "text": "Il est [amoureux] de sa voisine.",
+            "translation": {
+              "ru": "Он влюблён в соседку.",
+              "en": "He is in love with his neighbour."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.feelings",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.career",
+          "name": "le travail, l'entretien",
+          "title": {
+            "ru": "Карьера и собеседование",
+            "en": "Career and interviews"
+          },
+          "example": {
+            "text": "J'ai un [entretien] jeudi.",
+            "translation": {
+              "ru": "У меня в четверг собеседование.",
+              "en": "I have an interview on Thursday."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.career",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.renting",
+          "name": "louer un appartement",
+          "title": {
+            "ru": "Снять квартиру",
+            "en": "Renting a flat"
+          },
+          "example": {
+            "text": "Le [loyer] est de sept cents euros.",
+            "translation": {
+              "ru": "Аренда семьсот евро.",
+              "en": "The rent is seven hundred euros."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.renting",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.doctor",
+          "name": "chez le médecin",
+          "title": {
+            "ru": "У врача подробно",
+            "en": "At the doctor's, in detail"
+          },
+          "example": {
+            "text": "J'ai une [douleur] au genou.",
+            "translation": {
+              "ru": "У меня боль в колене.",
+              "en": "I have a pain in my knee."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.doctor",
+              "level": "B1"
             }
           ]
         }

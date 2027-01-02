@@ -1,0 +1,470 @@
+{
+  "skill": "fr.sentence.if",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/conditional/si-clauses",
+    "https://elon.io/grammar/french/complex/hypothetical-conditionals-three-types",
+    "https://elon.io/grammar/french/conjunctions/si-the-conditional-and-question"
+  ],
+  "exercises": [
+    {
+      "id": "fr-sif-001",
+      "kind": "word",
+      "before": "Si tu ",
+      "after": " faim, il y a du fromage au frigo.",
+      "options": [
+        "auras",
+        "aurais",
+        "as"
+      ],
+      "accepted": [
+        "as"
+      ],
+      "translation": {
+        "ru": "Если проголодаешься, в холодильнике есть сыр.",
+        "en": "If you are hungry, there is some cheese in the fridge."
+      },
+      "reason": {
+        "ru": "После si настоящее.",
+        "en": "After si, the present."
+      },
+      "mistakes": {
+        "auras": {
+          "ru": "После si не бывает будущего.",
+          "en": "There is no future after si."
+        },
+        "aurais": {
+          "ru": "После si не бывает -rais.",
+          "en": "There is no -rais after si."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-002",
+      "kind": "word",
+      "before": "Si je gagnais au loto, je ",
+      "after": " le tour du monde.",
+      "options": [
+        "fais",
+        "ferais",
+        "ferai"
+      ],
+      "accepted": [
+        "ferais"
+      ],
+      "translation": {
+        "ru": "Выиграй я в лотерею, объехал бы весь мир.",
+        "en": "If I won the lottery, I would travel round the world."
+      },
+      "reason": {
+        "ru": "Мечта: gagnais и ferais.",
+        "en": "A dream: gagnais and ferais."
+      },
+      "mistakes": {
+        "fais": {
+          "ru": "С gagnais нужно «бы».",
+          "en": "Gagnais needs “would”."
+        },
+        "ferai": {
+          "ru": "Ferai просит si je gagne.",
+          "en": "Ferai needs si je gagne."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-003",
+      "kind": "word",
+      "before": "S'il ne ",
+      "after": " pas demain, on fera un barbecue.",
+      "options": [
+        "pleut",
+        "pleuvra",
+        "pleuvrait"
+      ],
+      "accepted": [
+        "pleut"
+      ],
+      "translation": {
+        "ru": "Если завтра не будет дождя, сделаем барбекю.",
+        "en": "If it does not rain tomorrow, we will have a barbecue."
+      },
+      "reason": {
+        "ru": "Fera: после si настоящее.",
+        "en": "With fera, si takes the present."
+      },
+      "mistakes": {
+        "pleuvra": {
+          "ru": "После si не бывает будущего.",
+          "en": "There is no future after si."
+        },
+        "pleuvrait": {
+          "ru": "После si не бывает -rais.",
+          "en": "There is no -rais after si."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-004",
+      "kind": "word",
+      "before": "Si j'",
+      "after": " toi, j'accepterais ce travail.",
+      "options": [
+        "étais",
+        "serais",
+        "suis"
+      ],
+      "accepted": [
+        "étais"
+      ],
+      "translation": {
+        "ru": "На твоём месте я бы согласился на эту работу.",
+        "en": "If I were you, I would take that job."
+      },
+      "reason": {
+        "ru": "Accepterais: после si étais.",
+        "en": "With accepterais, si takes étais."
+      },
+      "mistakes": {
+        "serais": {
+          "ru": "После si не бывает -rais.",
+          "en": "There is no -rais after si."
+        },
+        "suis": {
+          "ru": "Suis просит accepterai.",
+          "en": "Suis would need accepterai."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-005",
+      "kind": "word",
+      "before": "Si vous aviez réservé, vous ",
+      "after": " une meilleure table.",
+      "options": [
+        "aurez",
+        "avez eu",
+        "auriez eu"
+      ],
+      "accepted": [
+        "auriez eu"
+      ],
+      "translation": {
+        "ru": "Если бы вы забронировали, вам достался бы столик получше.",
+        "en": "If you had booked, you would have had a better table."
+      },
+      "reason": {
+        "ru": "Уже поздно: auriez eu.",
+        "en": "Too late now: auriez eu."
+      },
+      "mistakes": {
+        "aurez": {
+          "ru": "Aurez просит si vous réservez.",
+          "en": "Aurez needs si vous réservez."
+        },
+        "avez eu": {
+          "ru": "Не хватает «бы».",
+          "en": "The “would” is missing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-006",
+      "kind": "word",
+      "before": "Je viendrai avec vous si je ",
+      "after": " tôt.",
+      "options": [
+        "finirai",
+        "finis",
+        "finirais"
+      ],
+      "accepted": [
+        "finis"
+      ],
+      "translation": {
+        "ru": "Я пойду с вами, если рано закончу.",
+        "en": "I will come with you if I finish early."
+      },
+      "reason": {
+        "ru": "После si настоящее.",
+        "en": "After si, the present."
+      },
+      "mistakes": {
+        "finirai": {
+          "ru": "После si не бывает будущего.",
+          "en": "There is no future after si."
+        },
+        "finirais": {
+          "ru": "После si не бывает -rais.",
+          "en": "There is no -rais after si."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-007",
+      "kind": "word",
+      "before": "Et si on ",
+      "after": " voir ta grand-mère ?",
+      "options": [
+        "ira",
+        "allait",
+        "irait"
+      ],
+      "accepted": [
+        "allait"
+      ],
+      "translation": {
+        "ru": "А может, съездим к твоей бабушке?",
+        "en": "How about going to see your grandmother?"
+      },
+      "reason": {
+        "ru": "Предложение: si on allait.",
+        "en": "A suggestion: si on allait."
+      },
+      "mistakes": {
+        "ira": {
+          "ru": "После si не бывает будущего.",
+          "en": "There is no future after si."
+        },
+        "irait": {
+          "ru": "После si не бывает -rais.",
+          "en": "There is no -rais after si."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-008",
+      "kind": "word",
+      "before": "Si les billets ",
+      "after": " moins chers, nous voyagerions plus souvent.",
+      "options": [
+        "étaient",
+        "seraient",
+        "seront"
+      ],
+      "accepted": [
+        "étaient"
+      ],
+      "translation": {
+        "ru": "Будь билеты дешевле, мы бы ездили чаще.",
+        "en": "If tickets were cheaper, we would travel more often."
+      },
+      "reason": {
+        "ru": "Voyagerions: после si étaient.",
+        "en": "With voyagerions, si takes étaient."
+      },
+      "mistakes": {
+        "seraient": {
+          "ru": "После si не бывает -rais.",
+          "en": "There is no -rais after si."
+        },
+        "seront": {
+          "ru": "После si не бывает будущего.",
+          "en": "There is no future after si."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-009",
+      "kind": "word",
+      "before": "",
+      "after": " téléphone, dis que je suis sorti.",
+      "options": [
+        "Si il",
+        "Si'l",
+        "S'il"
+      ],
+      "accepted": [
+        "S'il"
+      ],
+      "translation": {
+        "ru": "Если он позвонит, скажи, что я вышел.",
+        "en": "If he calls, say that I am out."
+      },
+      "reason": {
+        "ru": "Si + il = s'il.",
+        "en": "Si + il = s'il."
+      },
+      "mistakes": {
+        "Si il": {
+          "ru": "Перед il сокращают.",
+          "en": "Before il it shortens."
+        },
+        "Si'l": {
+          "ru": "Апостроф стоит сразу после s.",
+          "en": "The apostrophe comes right after the s."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-010",
+      "kind": "word",
+      "before": "Si tu m'avais écouté, tu n'",
+      "after": " pas eu ce problème.",
+      "options": [
+        "auras",
+        "as",
+        "aurais"
+      ],
+      "accepted": [
+        "aurais"
+      ],
+      "translation": {
+        "ru": "Послушал бы меня, не было бы этой проблемы.",
+        "en": "If you had listened to me, you would not have had this problem."
+      },
+      "reason": {
+        "ru": "Поздно: aurais eu.",
+        "en": "Too late: aurais eu."
+      },
+      "mistakes": {
+        "auras": {
+          "ru": "Auras о будущем.",
+          "en": "Auras is about the future."
+        },
+        "as": {
+          "ru": "Не хватает «бы».",
+          "en": "The “would” is missing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-011",
+      "kind": "order",
+      "accepted": [
+        "Si tu veux, je t'accompagne.",
+        "Je t'accompagne si tu veux."
+      ],
+      "extra": [
+        "voudras"
+      ],
+      "translation": {
+        "ru": "Если хочешь, я тебя провожу.",
+        "en": "If you like, I will go with you."
+      },
+      "reason": {
+        "ru": "После si настоящее.",
+        "en": "After si, the present."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-012",
+      "kind": "order",
+      "accepted": [
+        "Que ferais-tu si tu perdais ton travail ?"
+      ],
+      "extra": [
+        "perdrais"
+      ],
+      "translation": {
+        "ru": "Что бы ты делал, если бы потерял работу?",
+        "en": "What would you do if you lost your job?"
+      },
+      "reason": {
+        "ru": "После si: perdais.",
+        "en": "After si: perdais."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-013",
+      "kind": "correct",
+      "accepted": [
+        "Si j'avais su, je serais resté."
+      ],
+      "wrong": "Si j'aurais su, je serais resté.",
+      "translation": {
+        "ru": "Знал бы, остался бы.",
+        "en": "If I had known, I would have stayed."
+      },
+      "reason": {
+        "ru": "После si: avais.",
+        "en": "After si: avais."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sif-014",
+      "kind": "translate",
+      "accepted": [
+        "Si j'avais de l'argent, je voyagerais.",
+        "Je voyagerais si j'avais de l'argent."
+      ],
+      "hint": "avoir, argent, voyager",
+      "translation": {
+        "ru": "Будь у меня деньги, я бы путешествовал.",
+        "en": "If I had money, I would travel."
+      },
+      "reason": {
+        "ru": "После si: avais, потом voyagerais.",
+        "en": "After si: avais, then voyagerais."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
