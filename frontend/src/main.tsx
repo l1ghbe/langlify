@@ -11,6 +11,7 @@ import { startTheme } from "./theme";
 import "@fontsource-variable/sofia-sans/wght-italic.css";
 import "./styles.css";
 import "./phone.css";
+import "./phone-screens.css";
 
 const queryClient = new QueryClient({
   defaultOptions: {
