@@ -180,6 +180,96 @@
           ]
         }
       ]
+    },
+    {
+      "code": "A2",
+      "title": {
+        "ru": "Повседневная жизнь",
+        "en": "Everyday life"
+      },
+      "about": {
+        "ru": "Расскажешь, что было вчера и как жилось раньше, закажешь столик, купишь билет и вежливо откажешься.",
+        "en": "Say what happened yesterday and how life used to be, book a table, buy a ticket and politely say no."
+      },
+      "start": {
+        "ru": "Могу рассказать о себе",
+        "en": "I can talk about myself"
+      },
+      "stages": [
+        {
+          "title": {
+            "ru": "Рассказать, что ты сделал",
+            "en": "Say what you have done"
+          },
+          "parts": [
+            "fr.verb.perfect",
+            "fr.verb.odd",
+            "fr.words.study",
+            "fr.verb.gone",
+            "fr.words.culture"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Вспомнить и рассказать по порядку",
+            "en": "Remember and tell it in order"
+          },
+          "parts": [
+            "fr.verb.imperfect",
+            "fr.words.nature",
+            "fr.sentence.link",
+            "fr.sentence.nobody",
+            "fr.sentence.since"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Решить дела",
+            "en": "Get things done"
+          },
+          "parts": [
+            "fr.words.services",
+            "fr.verb.must",
+            "fr.sentence.object",
+            "fr.words.travel",
+            "fr.sentence.lui",
+            "fr.sentence.yen",
+            "fr.words.restaurant"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Попросить и позвать",
+            "en": "Ask and invite"
+          },
+          "parts": [
+            "fr.verb.imperative",
+            "fr.words.invite",
+            "fr.words.clothes",
+            "fr.sentence.very",
+            "fr.article.comparison"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Поговорить о будущем",
+            "en": "Talk about the future"
+          },
+          "parts": [
+            "fr.verb.just",
+            "fr.verb.future"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Собрать всё вместе",
+            "en": "Put it all together"
+          },
+          "parts": [
+            "fr.sentence.mix.a2"
+          ]
+        }
+      ]
     }
   ],
   "sections": [
@@ -470,6 +560,27 @@
               "level": "A1"
             }
           ]
+        },
+        {
+          "code": "fr.article.comparison",
+          "name": "plus que, moins que",
+          "title": {
+            "ru": "Больше, меньше, лучше всех",
+            "en": "More, less, the best"
+          },
+          "example": {
+            "text": "Il est [plus] grand [que] moi.",
+            "translation": {
+              "ru": "Он выше меня.",
+              "en": "He is taller than me."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.article.comparison",
+              "level": "A2"
+            }
+          ]
         }
       ]
     },
@@ -672,6 +783,174 @@
               "level": "A1"
             }
           ]
+        },
+        {
+          "code": "fr.verb.perfect",
+          "name": "j'ai mangé",
+          "title": {
+            "ru": "Что ты сделал",
+            "en": "What you have done"
+          },
+          "example": {
+            "text": "J'[ai] mang[é] une pizza.",
+            "translation": {
+              "ru": "Я съел пиццу.",
+              "en": "I ate a pizza."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.perfect",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.odd",
+          "name": "fait, vu, pris, mis",
+          "title": {
+            "ru": "Непослушные: fait, vu, pris",
+            "en": "The odd ones: fait, vu, pris"
+          },
+          "example": {
+            "text": "J'ai [vu] ce film.",
+            "translation": {
+              "ru": "Я видел этот фильм.",
+              "en": "I have seen this film."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.odd",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.gone",
+          "name": "je suis allé, elle est venue",
+          "title": {
+            "ru": "Пришёл, ушёл, родился",
+            "en": "Came, went, was born"
+          },
+          "example": {
+            "text": "Elle [est] arrivé[e].",
+            "translation": {
+              "ru": "Она приехала.",
+              "en": "She has arrived."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.gone",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.imperfect",
+          "name": "j'étais, je faisais",
+          "title": {
+            "ru": "Как было раньше",
+            "en": "How it used to be"
+          },
+          "example": {
+            "text": "Quand j'[étais] petit, je jou[ais] dehors.",
+            "translation": {
+              "ru": "В детстве я играл на улице.",
+              "en": "When I was little, I used to play outside."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.imperfect",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.must",
+          "name": "il faut, on doit, on peut",
+          "title": {
+            "ru": "Надо, нужно, можно",
+            "en": "Have to, need to, may"
+          },
+          "example": {
+            "text": "Il [faut] partir.",
+            "translation": {
+              "ru": "Надо идти.",
+              "en": "We have to go."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.must",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.imperative",
+          "name": "viens, entrez, allons-y",
+          "title": {
+            "ru": "Попросить и посоветовать",
+            "en": "Tell somebody to do it"
+          },
+          "example": {
+            "text": "[Entrez], je vous en prie.",
+            "translation": {
+              "ru": "Проходите, пожалуйста.",
+              "en": "Come in, please."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.imperative",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.just",
+          "name": "venir de, en train de",
+          "title": {
+            "ru": "Только что и прямо сейчас",
+            "en": "Just done, right now"
+          },
+          "example": {
+            "text": "Je [viens de] manger.",
+            "translation": {
+              "ru": "Я только что поел.",
+              "en": "I have just eaten."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.just",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.future",
+          "name": "je parlerai",
+          "title": {
+            "ru": "Будущее",
+            "en": "The future"
+          },
+          "example": {
+            "text": "Demain, il fer[a] beau.",
+            "translation": {
+              "ru": "Завтра будет хорошая погода.",
+              "en": "Tomorrow the weather will be nice."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.future",
+              "level": "A2"
+            }
+          ]
         }
       ]
     },
@@ -825,6 +1104,161 @@
                 "ru": "Глагол, артикль, «какой»",
                 "en": "The verb, the article, the describing word"
               }
+            },
+            {
+              "code": "fr.sentence.mix.a2",
+              "level": "A2",
+              "title": {
+                "ru": "Вчера, раньше, завтра",
+                "en": "Yesterday, before, tomorrow"
+              }
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.link",
+          "name": "d'abord, puis, parce que",
+          "title": {
+            "ru": "Рассказать по порядку",
+            "en": "Tell it in order"
+          },
+          "example": {
+            "text": "[D'abord] on mange, [puis] on part.",
+            "translation": {
+              "ru": "Сначала едим, потом едем.",
+              "en": "First we eat, then we go."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.link",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.nobody",
+          "name": "rien, personne, jamais",
+          "title": {
+            "ru": "Ничего, никто, никогда",
+            "en": "Nothing, nobody, never"
+          },
+          "example": {
+            "text": "Je ne vois [rien].",
+            "translation": {
+              "ru": "Я ничего не вижу.",
+              "en": "I cannot see anything."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.nobody",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.since",
+          "name": "depuis, pendant, il y a",
+          "title": {
+            "ru": "Сколько времени",
+            "en": "For how long"
+          },
+          "example": {
+            "text": "J'habite ici [depuis] un an.",
+            "translation": {
+              "ru": "Я живу здесь уже год.",
+              "en": "I have been living here for a year."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.since",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.object",
+          "name": "le, la, les",
+          "title": {
+            "ru": "Его, её, их",
+            "en": "Him, her, it, them"
+          },
+          "example": {
+            "text": "Tu vois Paul ? — Je [le] vois.",
+            "translation": {
+              "ru": "Ты видишь Поля? — Вижу.",
+              "en": "Can you see Paul? — I can see him."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.object",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.lui",
+          "name": "lui, leur, me, te",
+          "title": {
+            "ru": "Ему, ей, им",
+            "en": "To him, to her, to them"
+          },
+          "example": {
+            "text": "Je [lui] téléphone.",
+            "translation": {
+              "ru": "Я ему звоню.",
+              "en": "I am calling him."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.lui",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.yen",
+          "name": "y, en",
+          "title": {
+            "ru": "Туда и оттуда, об этом",
+            "en": "There, and some of it"
+          },
+          "example": {
+            "text": "Tu vas à Nice ? — J'[y] vais demain.",
+            "translation": {
+              "ru": "Ты едешь в Ниццу? — Еду завтра.",
+              "en": "Are you going to Nice? — I am going there tomorrow."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.yen",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.very",
+          "name": "très, trop, beaucoup",
+          "title": {
+            "ru": "Очень, слишком, много",
+            "en": "Very, too, a lot"
+          },
+          "example": {
+            "text": "C'est [très] bon.",
+            "translation": {
+              "ru": "Это очень вкусно.",
+              "en": "It is very good."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.very",
+              "level": "A2"
             }
           ]
         }
@@ -1354,6 +1788,174 @@
             {
               "code": "fr.words.messages",
               "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.study",
+          "name": "les études",
+          "title": {
+            "ru": "Учёба",
+            "en": "Studying"
+          },
+          "example": {
+            "text": "Tu as tes [notes] ?",
+            "translation": {
+              "ru": "У тебя уже есть оценки?",
+              "en": "Do you have your marks?"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.study",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.culture",
+          "name": "sortir en ville",
+          "title": {
+            "ru": "Куда сходить",
+            "en": "Going out"
+          },
+          "example": {
+            "text": "L'[exposition] est gratuite.",
+            "translation": {
+              "ru": "Выставка бесплатная.",
+              "en": "The exhibition is free."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.culture",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.nature",
+          "name": "la mer, la montagne",
+          "title": {
+            "ru": "Природа и поездка за город",
+            "en": "Nature and the countryside"
+          },
+          "example": {
+            "text": "On campe près d'un [lac].",
+            "translation": {
+              "ru": "Мы ставим палатку у озера.",
+              "en": "We are camping near a lake."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.nature",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.services",
+          "name": "à la banque, à la poste",
+          "title": {
+            "ru": "Дела: банк, почта, связь",
+            "en": "Errands: bank, post, phone"
+          },
+          "example": {
+            "text": "Il faut [signer] ici.",
+            "translation": {
+              "ru": "Нужно подписать здесь.",
+              "en": "You need to sign here."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.services",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.travel",
+          "name": "le voyage",
+          "title": {
+            "ru": "Путешествие",
+            "en": "Travel"
+          },
+          "example": {
+            "text": "Mon [vol] est à sept heures.",
+            "translation": {
+              "ru": "Мой рейс в семь.",
+              "en": "My flight is at seven."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.travel",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.restaurant",
+          "name": "au restaurant",
+          "title": {
+            "ru": "В ресторане",
+            "en": "At the restaurant"
+          },
+          "example": {
+            "text": "Une [table] pour deux, s'il vous plaît.",
+            "translation": {
+              "ru": "Столик на двоих, пожалуйста.",
+              "en": "A table for two, please."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.restaurant",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.invite",
+          "name": "inviter, accepter, refuser",
+          "title": {
+            "ru": "Пригласить и отказаться",
+            "en": "Invite and say no nicely"
+          },
+          "example": {
+            "text": "Ça te [dit] de venir ?",
+            "translation": {
+              "ru": "Хочешь прийти?",
+              "en": "Do you feel like coming?"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.invite",
+              "level": "A2"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.clothes",
+          "name": "les vêtements",
+          "title": {
+            "ru": "Одежда",
+            "en": "Clothes"
+          },
+          "example": {
+            "text": "Ce [manteau] est très chaud.",
+            "translation": {
+              "ru": "Это пальто очень тёплое.",
+              "en": "This coat is very warm."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.clothes",
+              "level": "A2"
             }
           ]
         }

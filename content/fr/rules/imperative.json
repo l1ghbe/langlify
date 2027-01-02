@@ -1,0 +1,211 @@
+{
+  "skill": "fr.verb.imperative",
+  "name": "viens, entrez, allons-y",
+  "title": {
+    "ru": "Попросить и посоветовать",
+    "en": "Tell somebody to do it"
+  },
+  "idea": {
+    "text": {
+      "ru": "Убери tu или vous, и получится просьба: tu viens, viens!",
+      "en": "Drop tu or vous and you have a command: tu viens, viens!"
+    },
+    "example": {
+      "text": "[Viens] ici.",
+      "translation": {
+        "ru": "Иди сюда.",
+        "en": "Come here."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Другу: форма tu. У -er пропадает s.",
+        "en": "To a friend: the tu form. Verbs in -er lose the s."
+      },
+      "example": {
+        "text": "[Mange] ta soupe.",
+        "translation": {
+          "ru": "Ешь суп.",
+          "en": "Eat your soup."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вежливо или нескольким: форма vous.",
+        "en": "Politely, or to several people: the vous form."
+      },
+      "example": {
+        "text": "[Entrez], je vous en prie.",
+        "translation": {
+          "ru": "Проходите, пожалуйста.",
+          "en": "Come in, please."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Давай вместе»: форма nous.",
+        "en": "“Let's”: the nous form."
+      },
+      "example": {
+        "text": "[Allons] au parc !",
+        "translation": {
+          "ru": "Пойдём в парк!",
+          "en": "Let's go to the park!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Не делай»: ne и pas вокруг.",
+        "en": "“Don't”: ne and pas around it."
+      },
+      "example": {
+        "text": "Ne [touche] pas ça.",
+        "translation": {
+          "ru": "Не трогай это.",
+          "en": "Don't touch that."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Три формы",
+        "en": "Three forms"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "-er",
+            "en": "-er"
+          },
+          "base": "parler",
+          "form": "[parle], [parlons], [parlez]"
+        },
+        {
+          "who": {
+            "ru": "-ir",
+            "en": "-ir"
+          },
+          "base": "finir",
+          "form": "[finis], [finissons], [finissez]"
+        },
+        {
+          "who": {
+            "ru": "-re",
+            "en": "-re"
+          },
+          "base": "attendre",
+          "form": "[attends], [attendons], [attendez]"
+        },
+        {
+          "who": {
+            "ru": "идти",
+            "en": "to go"
+          },
+          "base": "aller",
+          "form": "[va], [allons], [allez]"
+        },
+        {
+          "who": {
+            "ru": "быть",
+            "en": "to be"
+          },
+          "base": "être",
+          "form": "[sois], [soyons], [soyez]"
+        },
+        {
+          "who": {
+            "ru": "иметь",
+            "en": "to have"
+          },
+          "base": "avoir",
+          "form": "[aie], [ayons], [ayez]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Где стоят me, le, y",
+        "en": "Where me, le, y go"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "да",
+            "en": "yes"
+          },
+          "base": "tu me regardes",
+          "form": "regarde-[moi]"
+        },
+        {
+          "who": {
+            "ru": "нет",
+            "en": "no"
+          },
+          "base": "tu me regardes",
+          "form": "ne [me] regarde pas"
+        },
+        {
+          "who": {
+            "ru": "да",
+            "en": "yes"
+          },
+          "base": "tu te lèves",
+          "form": "lève-[toi]"
+        },
+        {
+          "who": {
+            "ru": "нет",
+            "en": "no"
+          },
+          "base": "tu te lèves",
+          "form": "ne [te] lève pas"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Va и mange берут s перед y и en, чтобы легче звучало: vas-y, manges-en.",
+        "en": "Va and mange take an s before y and en to sound smoother: vas-y, manges-en."
+      },
+      "example": {
+        "text": "[Vas]-y !",
+        "translation": {
+          "ru": "Давай!",
+          "en": "Go on!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Мягче: tu peux…, tu pourrais… и s'il te plaît.",
+        "en": "To be softer: tu peux…, tu pourrais… and s'il te plaît."
+      },
+      "example": {
+        "text": "[Ferme] la porte, s'il te plaît.",
+        "translation": {
+          "ru": "Закрой дверь, пожалуйста.",
+          "en": "Close the door, please."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/imperative/formation",
+    "https://elon.io/grammar/french/verbs/imperative/special-forms",
+    "https://elon.io/grammar/french/verbs/imperative/pronoun-position-affirmative"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,165 @@
+{
+  "skill": "fr.sentence.lui",
+  "name": "lui, leur, me, te",
+  "title": {
+    "ru": "Ему, ей, им",
+    "en": "To him, to her, to them"
+  },
+  "idea": {
+    "text": {
+      "ru": "«Ему» и «ей» во французском одно слово: lui. «Им»: leur. Тоже перед глаголом.",
+      "en": "“To him” and “to her” are one word: lui. “To them” is leur. They go before the verb too."
+    },
+    "example": {
+      "text": "Je [lui] téléphone.",
+      "translation": {
+        "ru": "Я ему звоню.",
+        "en": "I am calling him."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "После parler à, dire à, donner à, écrire à, répondre à.",
+        "en": "After parler à, dire à, donner à, écrire à, répondre à."
+      },
+      "example": {
+        "text": "Je [leur] ai écrit.",
+        "translation": {
+          "ru": "Я им написал.",
+          "en": "I wrote to them."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Мне, тебе, нам, вам: те же me, te, nous, vous.",
+        "en": "To me, to you, to us: the same me, te, nous, vous."
+      },
+      "example": {
+        "text": "Elle [me] parle.",
+        "translation": {
+          "ru": "Она говорит со мной.",
+          "en": "She is talking to me."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После предлога другие слова: avec moi, pour toi, chez lui.",
+        "en": "After a preposition use others: avec moi, pour toi, chez lui."
+      },
+      "example": {
+        "text": "Viens avec [moi].",
+        "translation": {
+          "ru": "Пойдём со мной.",
+          "en": "Come with me."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Кого, кому, с кем",
+        "en": "Who, to whom, with whom"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "il me voit",
+          "form": "il [me] parle, avec [moi]"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you"
+          },
+          "base": "il te voit",
+          "form": "il [te] parle, avec [toi]"
+        },
+        {
+          "who": {
+            "ru": "он",
+            "en": "he"
+          },
+          "base": "il le voit",
+          "form": "il [lui] parle, avec [lui]"
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "she"
+          },
+          "base": "il la voit",
+          "form": "il [lui] parle, avec [elle]"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "il nous voit",
+          "form": "il [nous] parle, avec [nous]"
+        },
+        {
+          "who": {
+            "ru": "вы",
+            "en": "you"
+          },
+          "base": "il vous voit",
+          "form": "il [vous] parle, avec [vous]"
+        },
+        {
+          "who": {
+            "ru": "они",
+            "en": "they"
+          },
+          "base": "il les voit",
+          "form": "il [leur] parle, avec [eux], [elles]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Téléphoner à и demander à, поэтому lui. А écouter и attendre берут le.",
+        "en": "Téléphoner à and demander à take lui. But écouter and attendre take le."
+      },
+      "example": {
+        "text": "Demande-[lui].",
+        "translation": {
+          "ru": "Спроси у него.",
+          "en": "Ask him."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Leur «им» никогда не берёт s. Leurs с s это «их» перед вещами.",
+        "en": "Leur, “to them”, never takes s. Leurs with s is “their” before things."
+      },
+      "example": {
+        "text": "Je [leur] donne leurs billets.",
+        "translation": {
+          "ru": "Я даю им их билеты.",
+          "en": "I am giving them their tickets."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/pronouns/indirect-object",
+    "https://elon.io/grammar/french/pronouns/disjunctive-pronouns"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

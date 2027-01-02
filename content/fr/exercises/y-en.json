@@ -1,0 +1,469 @@
+{
+  "skill": "fr.sentence.yen",
+  "sources": [
+    "https://elon.io/grammar/french/pronouns/y-and-en",
+    "https://elon.io/grammar/french/pronouns/clitic-y",
+    "https://elon.io/grammar/french/pronouns/clitic-en"
+  ],
+  "exercises": [
+    {
+      "id": "fr-yen-001",
+      "kind": "word",
+      "before": "Tu connais Bruges ? — Oui, j'",
+      "after": " suis allé l'an dernier.",
+      "options": [
+        "en",
+        "y",
+        "la"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "translation": {
+        "ru": "Ты знаешь Брюгге? — Да, был там в прошлом году.",
+        "en": "Do you know Bruges? — Yes, I went there last year."
+      },
+      "reason": {
+        "ru": "Туда: y.",
+        "en": "There: y."
+      },
+      "mistakes": {
+        "en": {
+          "ru": "En это «оттуда» или «сколько-то».",
+          "en": "En is “from there” or “some”."
+        },
+        "la": {
+          "ru": "La не заменяет место.",
+          "en": "La does not stand for a place."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-002",
+      "kind": "word",
+      "before": "Vous avez des enfants ? — Oui, j'",
+      "after": " ai trois.",
+      "options": [
+        "en",
+        "y",
+        "les"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "translation": {
+        "ru": "У вас есть дети? — Да, трое.",
+        "en": "Do you have children? — Yes, three."
+      },
+      "reason": {
+        "ru": "С числом: en.",
+        "en": "With a number: en."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Y это «там».",
+          "en": "Y is “there”."
+        },
+        "les": {
+          "ru": "С числом не les.",
+          "en": "Not les with a number."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-003",
+      "kind": "word",
+      "before": "Ce gâteau est bon, tu ",
+      "after": " veux un morceau ?",
+      "options": [
+        "y",
+        "le",
+        "en"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "translation": {
+        "ru": "Торт вкусный, хочешь кусочек?",
+        "en": "This cake is good, would you like a piece?"
+      },
+      "reason": {
+        "ru": "Кусочек от него: en.",
+        "en": "A piece of it: en."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Y это «там».",
+          "en": "Y is “there”."
+        },
+        "le": {
+          "ru": "Le значило бы весь торт, а тут un morceau.",
+          "en": "Le would be the whole cake, but here it is un morceau."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-004",
+      "kind": "word",
+      "before": "La banque est fermée, je n'",
+      "after": " vais pas aujourd'hui.",
+      "options": [
+        "en",
+        "le",
+        "y"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "translation": {
+        "ru": "Банк закрыт, сегодня я туда не иду.",
+        "en": "The bank is closed, I am not going there today."
+      },
+      "reason": {
+        "ru": "Туда: y.",
+        "en": "There: y."
+      },
+      "mistakes": {
+        "en": {
+          "ru": "En это «оттуда».",
+          "en": "En is “from there”."
+        },
+        "le": {
+          "ru": "Le не заменяет место.",
+          "en": "Le does not stand for a place."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-005",
+      "kind": "word",
+      "before": "Ton projet est intéressant, on ",
+      "after": " parle demain ?",
+      "options": [
+        "y",
+        "en",
+        "lui"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "translation": {
+        "ru": "Твой проект интересный, поговорим о нём завтра?",
+        "en": "Your project is interesting, shall we talk about it tomorrow?"
+      },
+      "reason": {
+        "ru": "Parler de: en.",
+        "en": "Parler de: en."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Y заменяет à, а здесь de.",
+          "en": "Y stands for à, and here it is de."
+        },
+        "lui": {
+          "ru": "Lui это «ему».",
+          "en": "Lui is “to him”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-006",
+      "kind": "word",
+      "before": "Du sucre ? Non merci, je n'",
+      "after": " prends jamais.",
+      "options": [
+        "en",
+        "y",
+        "le"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "translation": {
+        "ru": "Сахар? Нет, спасибо, никогда не кладу.",
+        "en": "Sugar? No, thank you, I never take any."
+      },
+      "reason": {
+        "ru": "Сколько-то: en.",
+        "en": "Some of it: en."
+      },
+      "mistakes": {
+        "y": {
+          "ru": "Y это «там».",
+          "en": "Y is “there”."
+        },
+        "le": {
+          "ru": "После du нужно en.",
+          "en": "After du you need en."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-007",
+      "kind": "word",
+      "before": "Ton rendez-vous est demain, tu ",
+      "after": " penses ?",
+      "options": [
+        "y",
+        "en",
+        "le"
+      ],
+      "accepted": [
+        "y"
+      ],
+      "translation": {
+        "ru": "У тебя завтра приём, ты помнишь?",
+        "en": "Your appointment is tomorrow, are you keeping it in mind?"
+      },
+      "reason": {
+        "ru": "Penser à: y.",
+        "en": "Penser à: y."
+      },
+      "mistakes": {
+        "en": {
+          "ru": "En заменяет de, а здесь à.",
+          "en": "En stands for de, and here it is à."
+        },
+        "le": {
+          "ru": "Penser à не берёт le.",
+          "en": "Penser à does not take le."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-008",
+      "kind": "word",
+      "before": "Il est tard. On ",
+      "after": " ?",
+      "options": [
+        "en va",
+        "va y",
+        "y va"
+      ],
+      "accepted": [
+        "y va"
+      ],
+      "translation": {
+        "ru": "Поздно. Пойдём?",
+        "en": "It is late. Shall we go?"
+      },
+      "reason": {
+        "ru": "On y va: «пошли».",
+        "en": "On y va: “let's go”."
+      },
+      "mistakes": {
+        "en va": {
+          "ru": "Говорят on y va или on s'en va.",
+          "en": "You say on y va or on s'en va."
+        },
+        "va y": {
+          "ru": "Y стоит перед глаголом.",
+          "en": "Y goes before the verb."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-009",
+      "kind": "word",
+      "before": "Prends mon stylo, je n'en ",
+      "after": ".",
+      "options": [
+        "suis pas besoin",
+        "ai pas besoin",
+        "ai besoin pas"
+      ],
+      "accepted": [
+        "ai pas besoin"
+      ],
+      "translation": {
+        "ru": "Возьми мою ручку, она мне не нужна.",
+        "en": "Take my pen, I do not need it."
+      },
+      "reason": {
+        "ru": "Avoir besoin de: en.",
+        "en": "Avoir besoin de: en."
+      },
+      "mistakes": {
+        "suis pas besoin": {
+          "ru": "Besoin идёт с avoir.",
+          "en": "Besoin goes with avoir."
+        },
+        "ai besoin pas": {
+          "ru": "Pas стоит сразу после ai.",
+          "en": "Pas comes right after ai."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-010",
+      "kind": "word",
+      "before": "Des tomates ? Mets-",
+      "after": " quatre, s'il te plaît.",
+      "options": [
+        "les",
+        "en",
+        "y"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "translation": {
+        "ru": "Помидоры? Положи четыре, пожалуйста.",
+        "en": "Tomatoes? Put in four, please."
+      },
+      "reason": {
+        "ru": "С числом: en.",
+        "en": "With a number: en."
+      },
+      "mistakes": {
+        "les": {
+          "ru": "С числом не les.",
+          "en": "Not les with a number."
+        },
+        "y": {
+          "ru": "С числом не y.",
+          "en": "Not y with a number."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-011",
+      "kind": "order",
+      "accepted": [
+        "Il y en a encore un peu."
+      ],
+      "extra": [
+        "du"
+      ],
+      "translation": {
+        "ru": "Ещё немного есть.",
+        "en": "There is still a little."
+      },
+      "reason": {
+        "ru": "Il y en a: en стоит перед a.",
+        "en": "Il y en a: en goes before a."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-012",
+      "kind": "order",
+      "accepted": [
+        "Nous y habitons depuis dix ans."
+      ],
+      "extra": [
+        "en"
+      ],
+      "translation": {
+        "ru": "Мы живём там десять лет.",
+        "en": "We have lived there for ten years."
+      },
+      "reason": {
+        "ru": "Там: y.",
+        "en": "There: y."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-013",
+      "kind": "correct",
+      "accepted": [
+        "J'en voudrais deux, s'il vous plaît."
+      ],
+      "wrong": "J'y voudrais deux, s'il vous plaît.",
+      "translation": {
+        "ru": "Мне две, пожалуйста.",
+        "en": "I would like two, please."
+      },
+      "reason": {
+        "ru": "С числом: en.",
+        "en": "With a number: en."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-yen-014",
+      "kind": "translate",
+      "accepted": [
+        "Nous y allons à pied.",
+        "On y va à pied."
+      ],
+      "hint": "nous, y, aller, à pied",
+      "translation": {
+        "ru": "Мы идём туда пешком.",
+        "en": "We are walking there."
+      },
+      "reason": {
+        "ru": "Y перед глаголом.",
+        "en": "Y goes before the verb."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

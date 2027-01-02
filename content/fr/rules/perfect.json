@@ -1,0 +1,208 @@
+{
+  "skill": "fr.verb.perfect",
+  "name": "j'ai mangé",
+  "title": {
+    "ru": "Что ты сделал",
+    "en": "What you have done"
+  },
+  "idea": {
+    "text": {
+      "ru": "Прошлое собирают из двух частей: avoir сейчас и форма на -é. «Я имею съеденным».",
+      "en": "The past has two parts: avoir in the present plus a form in -é. Like “I have eaten”, but it also means “I ate”."
+    },
+    "example": {
+      "text": "J'[ai] mang[é] une pizza.",
+      "translation": {
+        "ru": "Я съел пиццу.",
+        "en": "I ate a pizza."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Сделано, и точка: вчера, в прошлом году, только что.",
+        "en": "Done and finished: yesterday, last year, just now."
+      },
+      "example": {
+        "text": "Hier, on a regard[é] un film.",
+        "translation": {
+          "ru": "Вчера мы посмотрели фильм.",
+          "en": "Yesterday we watched a film."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Уже» и «ещё нет»: déjà и pas encore в середине.",
+        "en": "“Already” and “not yet”: déjà and pas encore in the middle."
+      },
+      "example": {
+        "text": "Tu as [déjà] mang[é] ?",
+        "translation": {
+          "ru": "Ты уже поел?",
+          "en": "Have you eaten already?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Не сделал»: ne и pas вокруг avoir.",
+        "en": "“Did not”: ne and pas around avoir."
+      },
+      "example": {
+        "text": "Je n'ai [pas] dorm[i].",
+        "translation": {
+          "ru": "Я не спал.",
+          "en": "I did not sleep."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Как сделать вторую часть",
+        "en": "How to make the second part"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "-er",
+            "en": "-er"
+          },
+          "base": "parler",
+          "form": "parl[é]",
+          "note": {
+            "ru": "самых много",
+            "en": "by far the most"
+          }
+        },
+        {
+          "who": {
+            "ru": "-ir",
+            "en": "-ir"
+          },
+          "base": "finir",
+          "form": "fin[i]"
+        },
+        {
+          "who": {
+            "ru": "-re",
+            "en": "-re"
+          },
+          "base": "attendre",
+          "form": "attend[u]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Кто сделал",
+        "en": "Who did it"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "travailler",
+          "form": "j'[ai] travaill[é]"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you"
+          },
+          "base": "travailler",
+          "form": "tu [as] travaill[é]"
+        },
+        {
+          "who": {
+            "ru": "он, она, мы (в речи)",
+            "en": "he, she, we (in speech)"
+          },
+          "base": "travailler",
+          "form": "il, elle, on [a] travaill[é]"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "travailler",
+          "form": "nous [avons] travaill[é]"
+        },
+        {
+          "who": {
+            "ru": "вы",
+            "en": "you"
+          },
+          "base": "travailler",
+          "form": "vous [avez] travaill[é]"
+        },
+        {
+          "who": {
+            "ru": "они",
+            "en": "they"
+          },
+          "base": "travailler",
+          "form": "ils, elles [ont] travaill[é]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Без avoir ничего не вышло: «je mangé» по-французски не фраза.",
+        "en": "You cannot drop avoir: “je mangé” is not a sentence."
+      },
+      "example": {
+        "text": "Nous [avons] gagn[é] !",
+        "translation": {
+          "ru": "Мы победили!",
+          "en": "We won!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С avoir форма на -é не меняется, кто бы ни сделал.",
+        "en": "With avoir the -é form stays the same whoever did it."
+      },
+      "example": {
+        "text": "Ma mère a téléphon[é].",
+        "translation": {
+          "ru": "Мама звонила.",
+          "en": "My mother called."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Parler и parlé звучат одинаково. После avoir всегда é.",
+        "en": "Parler and parlé sound the same. After avoir it is always é."
+      },
+      "example": {
+        "text": "J'ai parl[é] au directeur.",
+        "translation": {
+          "ru": "Я поговорил с директором.",
+          "en": "I spoke to the manager."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/passe-compose/overview",
+    "https://elon.io/grammar/french/verbs/passe-compose/formation-avoir-er",
+    "https://elon.io/grammar/french/verbs/passe-compose/negation",
+    "https://elon.io/grammar/french/verbs/past-participle/regular-formation"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

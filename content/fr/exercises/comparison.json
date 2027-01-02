@@ -1,0 +1,468 @@
+{
+  "skill": "fr.article.comparison",
+  "sources": [
+    "https://elon.io/grammar/french/adjectives/comparative",
+    "https://elon.io/grammar/french/adjectives/superlative",
+    "https://elon.io/grammar/french/adjectives/irregular-comparatives"
+  ],
+  "exercises": [
+    {
+      "id": "fr-cmp-001",
+      "kind": "word",
+      "before": "Ma valise est ",
+      "after": " lourde que la tienne : vingt kilos contre douze !",
+      "options": [
+        "plus",
+        "aussi",
+        "le plus"
+      ],
+      "accepted": [
+        "plus"
+      ],
+      "translation": {
+        "ru": "Мой чемодан тяжелее твоего: двадцать килограммов против двенадцати!",
+        "en": "My suitcase is heavier than yours: twenty kilos against twelve!"
+      },
+      "reason": {
+        "ru": "Двадцать больше двенадцати: plus.",
+        "en": "Twenty is more than twelve: plus."
+      },
+      "mistakes": {
+        "aussi": {
+          "ru": "Aussi это «так же», а вес разный.",
+          "en": "Aussi is “as”, and the weights differ."
+        },
+        "le plus": {
+          "ru": "Le plus это «самый».",
+          "en": "Le plus is “the most”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-002",
+      "kind": "word",
+      "before": "Paris est plus grand ",
+      "after": " Lyon.",
+      "options": [
+        "de",
+        "que",
+        "comme"
+      ],
+      "accepted": [
+        "que"
+      ],
+      "translation": {
+        "ru": "Париж больше Лиона.",
+        "en": "Paris is bigger than Lyon."
+      },
+      "reason": {
+        "ru": "Чем: que.",
+        "en": "Than: que."
+      },
+      "mistakes": {
+        "de": {
+          "ru": "De стоит перед числом.",
+          "en": "De goes before a number."
+        },
+        "comme": {
+          "ru": "Comme это «как», без plus.",
+          "en": "Comme is “like”, with no plus."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-003",
+      "kind": "word",
+      "before": "Ce vin est bon, mais l'autre est ",
+      "after": ".",
+      "options": [
+        "plus bon",
+        "mieux",
+        "meilleur"
+      ],
+      "accepted": [
+        "meilleur"
+      ],
+      "translation": {
+        "ru": "Это вино хорошее, но другое лучше.",
+        "en": "This wine is good, but the other one is better."
+      },
+      "reason": {
+        "ru": "Bon, meilleur.",
+        "en": "Bon, meilleur."
+      },
+      "mistakes": {
+        "plus bon": {
+          "ru": "Plus bon не говорят.",
+          "en": "You do not say plus bon."
+        },
+        "mieux": {
+          "ru": "Mieux отвечает на «как».",
+          "en": "Mieux says how something is done."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-004",
+      "kind": "word",
+      "before": "Il joue ",
+      "after": " que son frère.",
+      "options": [
+        "meilleur",
+        "mieux",
+        "plus bien"
+      ],
+      "accepted": [
+        "mieux"
+      ],
+      "translation": {
+        "ru": "Он играет лучше брата.",
+        "en": "He plays better than his brother."
+      },
+      "reason": {
+        "ru": "Как играет: mieux.",
+        "en": "How he plays: mieux."
+      },
+      "mistakes": {
+        "meilleur": {
+          "ru": "Meilleur отвечает на «какой».",
+          "en": "Meilleur says what a thing is like."
+        },
+        "plus bien": {
+          "ru": "Plus bien не говорят.",
+          "en": "You do not say plus bien."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-005",
+      "kind": "word",
+      "before": "Les jumeaux ont le même âge, mais Tom est un peu ",
+      "after": " grand que Léo : il fait deux centimètres de moins.",
+      "options": [
+        "aussi",
+        "autant",
+        "moins"
+      ],
+      "accepted": [
+        "moins"
+      ],
+      "translation": {
+        "ru": "Близнецы ровесники, но Том чуть ниже Лео: на два сантиметра.",
+        "en": "The twins are the same age, but Tom is a little shorter than Léo: two centimetres less."
+      },
+      "reason": {
+        "ru": "На два меньше: moins.",
+        "en": "Two less: moins."
+      },
+      "mistakes": {
+        "aussi": {
+          "ru": "Aussi значит одинаково.",
+          "en": "Aussi means equal."
+        },
+        "autant": {
+          "ru": "Autant стоит перед вещами: autant de.",
+          "en": "Autant goes with things: autant de."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-006",
+      "kind": "word",
+      "before": "C'est la ",
+      "after": " haute tour de la ville.",
+      "options": [
+        "plus",
+        "meilleure",
+        "mieux"
+      ],
+      "accepted": [
+        "plus"
+      ],
+      "translation": {
+        "ru": "Это самая высокая башня в городе.",
+        "en": "It is the tallest tower in the town."
+      },
+      "reason": {
+        "ru": "La plus haute: самая высокая.",
+        "en": "La plus haute: the tallest."
+      },
+      "mistakes": {
+        "meilleure": {
+          "ru": "Meilleure уже само «лучшая».",
+          "en": "Meilleure already means “best”."
+        },
+        "mieux": {
+          "ru": "Mieux отвечает на «как».",
+          "en": "Mieux says how."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-007",
+      "kind": "word",
+      "before": "J'ai ",
+      "after": " livres que toi : cent chacun.",
+      "options": [
+        "aussi",
+        "autant",
+        "autant de"
+      ],
+      "accepted": [
+        "autant de"
+      ],
+      "translation": {
+        "ru": "У меня столько же книг, сколько у тебя: по сто.",
+        "en": "I have as many books as you: a hundred each."
+      },
+      "reason": {
+        "ru": "Столько же вещей: autant de.",
+        "en": "As many things: autant de."
+      },
+      "mistakes": {
+        "aussi": {
+          "ru": "Aussi стоит перед «какой».",
+          "en": "Aussi goes before a describing word."
+        },
+        "autant": {
+          "ru": "Перед вещами нужно de.",
+          "en": "Before things you need de."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-008",
+      "kind": "word",
+      "before": "Il y avait plus ",
+      "after": " cent personnes à la fête.",
+      "options": [
+        "de",
+        "que",
+        "des"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "На празднике было больше ста человек.",
+        "en": "There were more than a hundred people at the party."
+      },
+      "reason": {
+        "ru": "Перед числом: plus de.",
+        "en": "Before a number: plus de."
+      },
+      "mistakes": {
+        "que": {
+          "ru": "Que сравнивает двоих.",
+          "en": "Que compares two things."
+        },
+        "des": {
+          "ru": "Перед числом просто de.",
+          "en": "Before a number it is just de."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-009",
+      "kind": "word",
+      "before": "C'est le ",
+      "after": " film de l'année, tout le monde est parti !",
+      "options": [
+        "plus mal",
+        "pire",
+        "moins bien"
+      ],
+      "accepted": [
+        "pire"
+      ],
+      "translation": {
+        "ru": "Это худший фильм года, все ушли!",
+        "en": "It is the worst film of the year, everybody left!"
+      },
+      "reason": {
+        "ru": "Худший: le pire.",
+        "en": "The worst: le pire."
+      },
+      "mistakes": {
+        "plus mal": {
+          "ru": "Mal отвечает на «как».",
+          "en": "Mal says how."
+        },
+        "moins bien": {
+          "ru": "Bien отвечает на «как».",
+          "en": "Bien says how."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-010",
+      "kind": "ending",
+      "before": "Juillet est aussi chaud ",
+      "after": "août ici.",
+      "options": [
+        "qu'",
+        "que ",
+        "comme "
+      ],
+      "accepted": [
+        "qu'"
+      ],
+      "translation": {
+        "ru": "Июль здесь такой же жаркий, как август.",
+        "en": "July is as hot as August here."
+      },
+      "reason": {
+        "ru": "Перед гласной: qu'.",
+        "en": "Before a vowel: qu'."
+      },
+      "mistakes": {
+        "que ": {
+          "ru": "E пропадает перед гласной.",
+          "en": "The e drops out before a vowel."
+        },
+        "comme ": {
+          "ru": "После aussi нужно que.",
+          "en": "After aussi you need que."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-011",
+      "kind": "order",
+      "accepted": [
+        "Le métro est plus rapide que la voiture."
+      ],
+      "extra": [
+        "de"
+      ],
+      "translation": {
+        "ru": "Метро быстрее машины.",
+        "en": "The metro is faster than the car."
+      },
+      "reason": {
+        "ru": "Чем: que.",
+        "en": "Than: que."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-012",
+      "kind": "order",
+      "accepted": [
+        "C'est le meilleur pain du quartier."
+      ],
+      "extra": [
+        "plus"
+      ],
+      "translation": {
+        "ru": "Это лучший хлеб в районе.",
+        "en": "It is the best bread in the area."
+      },
+      "reason": {
+        "ru": "После «самый» место с de: du quartier.",
+        "en": "After “the best” the place comes with de: du quartier."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-013",
+      "kind": "correct",
+      "accepted": [
+        "Mon fils est aussi grand que moi."
+      ],
+      "wrong": "Mon fils est aussi grand comme moi.",
+      "translation": {
+        "ru": "Мой сын такого же роста, как я.",
+        "en": "My son is as tall as I am."
+      },
+      "reason": {
+        "ru": "После aussi: que.",
+        "en": "After aussi: que."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cmp-014",
+      "kind": "translate",
+      "accepted": [
+        "Elle est plus jeune que moi."
+      ],
+      "hint": "plus, jeune",
+      "translation": {
+        "ru": "Она моложе меня.",
+        "en": "She is younger than me."
+      },
+      "reason": {
+        "ru": "Plus… que, а после que: moi.",
+        "en": "Plus… que, and after que: moi."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

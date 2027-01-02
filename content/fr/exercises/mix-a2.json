@@ -1,0 +1,468 @@
+{
+  "skill": "fr.sentence.mix.a2",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/past-tenses/passe-compose-vs-imparfait",
+    "https://elon.io/grammar/french/syntax/word-order-overview"
+  ],
+  "exercises": [
+    {
+      "id": "fr-mxa-001",
+      "kind": "word",
+      "before": "Hier soir, nous ",
+      "after": " chez Karim.",
+      "options": [
+        "mangeons",
+        "avons mangé",
+        "mangerons"
+      ],
+      "accepted": [
+        "avons mangé"
+      ],
+      "translation": {
+        "ru": "Вчера вечером мы ели у Карима.",
+        "en": "Last night we ate at Karim's."
+      },
+      "reason": {
+        "ru": "Hier: прошлое.",
+        "en": "Hier: the past."
+      },
+      "mistakes": {
+        "mangeons": {
+          "ru": "Это сейчас.",
+          "en": "That is now."
+        },
+        "mangerons": {
+          "ru": "Это завтра.",
+          "en": "That is tomorrow."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-002",
+      "kind": "word",
+      "before": "Quand ma mère était jeune, elle ",
+      "after": " tous les soirs.",
+      "options": [
+        "chantait",
+        "a chanté",
+        "chantera"
+      ],
+      "accepted": [
+        "chantait"
+      ],
+      "translation": {
+        "ru": "В молодости мама пела каждый вечер.",
+        "en": "When my mother was young she used to sing every evening."
+      },
+      "reason": {
+        "ru": "Привычка: chantait.",
+        "en": "A habit: chantait."
+      },
+      "mistakes": {
+        "a chanté": {
+          "ru": "Это об одном законченном разе.",
+          "en": "That is for something done once."
+        },
+        "chantera": {
+          "ru": "Это о будущем.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-003",
+      "kind": "word",
+      "before": "Je ",
+      "after": " né à la campagne.",
+      "options": [
+        "ai",
+        "vais",
+        "suis"
+      ],
+      "accepted": [
+        "suis"
+      ],
+      "translation": {
+        "ru": "Я родился в деревне.",
+        "en": "I was born in the country."
+      },
+      "reason": {
+        "ru": "Naître берёт être.",
+        "en": "Naître takes être."
+      },
+      "mistakes": {
+        "ai": {
+          "ru": "С avoir нельзя.",
+          "en": "Avoir does not work."
+        },
+        "vais": {
+          "ru": "После vais форма из словаря.",
+          "en": "After vais comes the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-004",
+      "kind": "word",
+      "before": "Ta mère a téléphoné, ",
+      "after": " vite.",
+      "options": [
+        "la rappelle",
+        "rappelle-lui",
+        "rappelle-la"
+      ],
+      "accepted": [
+        "rappelle-la"
+      ],
+      "translation": {
+        "ru": "Звонила твоя мама, перезвони ей скорее.",
+        "en": "Your mother called, call her back quickly."
+      },
+      "reason": {
+        "ru": "Rappeler берёт la, в приказе после глагола.",
+        "en": "Rappeler takes la, after the verb in a command."
+      },
+      "mistakes": {
+        "la rappelle": {
+          "ru": "В приказе слово стоит после.",
+          "en": "In a command it goes after the verb."
+        },
+        "rappelle-lui": {
+          "ru": "Rappeler берёт la, а не lui.",
+          "en": "Rappeler takes la, not lui."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-005",
+      "kind": "word",
+      "before": "Ce fromage est ",
+      "after": " que l'autre.",
+      "options": [
+        "mieux",
+        "meilleur",
+        "plus bon"
+      ],
+      "accepted": [
+        "meilleur"
+      ],
+      "translation": {
+        "ru": "Этот сыр лучше того.",
+        "en": "This cheese is better than the other."
+      },
+      "reason": {
+        "ru": "Bon, meilleur.",
+        "en": "Bon, meilleur."
+      },
+      "mistakes": {
+        "mieux": {
+          "ru": "Mieux отвечает на «как».",
+          "en": "Mieux says how."
+        },
+        "plus bon": {
+          "ru": "Plus bon не говорят.",
+          "en": "You do not say plus bon."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-006",
+      "kind": "word",
+      "before": "Nous vivons ici ",
+      "after": " 2019 et nous restons.",
+      "options": [
+        "depuis",
+        "pendant",
+        "il y a"
+      ],
+      "accepted": [
+        "depuis"
+      ],
+      "translation": {
+        "ru": "Мы живём здесь с 2019 года и остаёмся.",
+        "en": "We have lived here since 2019, and we are staying."
+      },
+      "reason": {
+        "ru": "До сих пор: depuis.",
+        "en": "Up to now: depuis."
+      },
+      "mistakes": {
+        "pendant": {
+          "ru": "Pendant не стоит перед годом.",
+          "en": "Pendant does not go before a year."
+        },
+        "il y a": {
+          "ru": "Il y a это «назад».",
+          "en": "Il y a is “ago”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-007",
+      "kind": "word",
+      "before": "Des pommes ? Il ",
+      "after": " trois.",
+      "options": [
+        "en reste",
+        "y reste",
+        "les reste"
+      ],
+      "accepted": [
+        "en reste"
+      ],
+      "translation": {
+        "ru": "Яблоки? Осталось три.",
+        "en": "Apples? There are three left."
+      },
+      "reason": {
+        "ru": "С числом: en.",
+        "en": "With a number: en."
+      },
+      "mistakes": {
+        "y reste": {
+          "ru": "Y это «там».",
+          "en": "Y is “there”."
+        },
+        "les reste": {
+          "ru": "С числом не les.",
+          "en": "Not les with a number."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-008",
+      "kind": "word",
+      "before": "Je n'ai ",
+      "after": ".",
+      "options": [
+        "personne rencontré",
+        "pas rencontré personne",
+        "rencontré personne"
+      ],
+      "accepted": [
+        "rencontré personne"
+      ],
+      "translation": {
+        "ru": "Я никого не встретил.",
+        "en": "I did not meet anybody."
+      },
+      "reason": {
+        "ru": "Personne в конце.",
+        "en": "Personne goes at the end."
+      },
+      "mistakes": {
+        "personne rencontré": {
+          "ru": "В середину ставят rien.",
+          "en": "Rien goes in the middle."
+        },
+        "pas rencontré personne": {
+          "ru": "Pas и personne вместе не ставят.",
+          "en": "Pas and personne do not go together."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-009",
+      "kind": "word",
+      "before": "Dans deux mois, ma sœur ",
+      "after": " un bébé.",
+      "options": [
+        "avait",
+        "aura",
+        "a eu"
+      ],
+      "accepted": [
+        "aura"
+      ],
+      "translation": {
+        "ru": "Через два месяца у моей сестры будет малыш.",
+        "en": "In two months my sister will have a baby."
+      },
+      "reason": {
+        "ru": "Dans: будущее.",
+        "en": "Dans: the future."
+      },
+      "mistakes": {
+        "avait": {
+          "ru": "Это о прошлом.",
+          "en": "That is the past."
+        },
+        "a eu": {
+          "ru": "Это о прошлом.",
+          "en": "That is the past."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-010",
+      "kind": "word",
+      "before": "Vous ",
+      "after": " de numéro, monsieur.",
+      "options": [
+        "vous avez trompé",
+        "vous êtes trompé",
+        "êtes trompé"
+      ],
+      "accepted": [
+        "vous êtes trompé"
+      ],
+      "translation": {
+        "ru": "Вы ошиблись номером.",
+        "en": "You have the wrong number, sir."
+      },
+      "reason": {
+        "ru": "С se всегда être.",
+        "en": "Se always takes être."
+      },
+      "mistakes": {
+        "vous avez trompé": {
+          "ru": "С se не avoir.",
+          "en": "Se does not take avoir."
+        },
+        "êtes trompé": {
+          "ru": "Не хватает второго vous.",
+          "en": "The second vous is missing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-011",
+      "kind": "order",
+      "accepted": [
+        "Elle y va deux fois par semaine.",
+        "Deux fois par semaine elle y va."
+      ],
+      "extra": [
+        "en"
+      ],
+      "translation": {
+        "ru": "Она ходит туда два раза в неделю.",
+        "en": "She goes there twice a week."
+      },
+      "reason": {
+        "ru": "Туда: y.",
+        "en": "There: y."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-012",
+      "kind": "order",
+      "accepted": [
+        "On vient de rater le dernier métro."
+      ],
+      "extra": [
+        "raté"
+      ],
+      "translation": {
+        "ru": "Мы только что опоздали на последнее метро.",
+        "en": "We have just missed the last metro."
+      },
+      "reason": {
+        "ru": "Venir de и форма из словаря.",
+        "en": "Venir de and the dictionary form."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-013",
+      "kind": "correct",
+      "accepted": [
+        "Ils sont descendus à Avignon."
+      ],
+      "wrong": "Ils ont descendus à Avignon.",
+      "translation": {
+        "ru": "Они вышли в Авиньоне.",
+        "en": "They got off at Avignon."
+      },
+      "reason": {
+        "ru": "Descendre без «что?»: être.",
+        "en": "Descendre without a “what”: être."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxa-014",
+      "kind": "translate",
+      "accepted": [
+        "Il faisait froid et il neigeait."
+      ],
+      "hint": "faire, froid, neiger",
+      "translation": {
+        "ru": "Было холодно, и шёл снег.",
+        "en": "It was cold and it was snowing."
+      },
+      "reason": {
+        "ru": "Картинка: -ait.",
+        "en": "A picture: -ait."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

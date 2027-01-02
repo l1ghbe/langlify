@@ -1,0 +1,172 @@
+{
+  "skill": "fr.sentence.link",
+  "name": "d'abord, puis, parce que",
+  "title": {
+    "ru": "Рассказать по порядку",
+    "en": "Tell it in order"
+  },
+  "idea": {
+    "text": {
+      "ru": "Чтобы фразы стали рассказом, нужны маленькие слова: сначала, потом, потому что, когда.",
+      "en": "To turn sentences into a story you need small words: first, then, because, when."
+    },
+    "example": {
+      "text": "[D'abord] on mange, [puis] on part.",
+      "translation": {
+        "ru": "Сначала едим, потом едем.",
+        "en": "First we eat, then we go."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "По порядку: d'abord, puis, ensuite, après, enfin.",
+        "en": "In order: d'abord, puis, ensuite, après, enfin."
+      },
+      "example": {
+        "text": "[Enfin], on est rentrés.",
+        "translation": {
+          "ru": "Наконец мы вернулись.",
+          "en": "In the end we went home."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Почему: parce que. Вывод: donc, alors.",
+        "en": "Why: parce que. So: donc, alors."
+      },
+      "example": {
+        "text": "Il est malade, [donc] il reste au lit.",
+        "translation": {
+          "ru": "Он болеет, поэтому лежит.",
+          "en": "He is ill, so he is staying in bed."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Но: mais. Или: ou. И: et.",
+        "en": "But: mais. Or: ou. And: et."
+      },
+      "example": {
+        "text": "C'est petit [mais] joli.",
+        "translation": {
+          "ru": "Маленько, но мило.",
+          "en": "It is small but pretty."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Когда и пока: quand, pendant que.",
+        "en": "When and while: quand, pendant que."
+      },
+      "example": {
+        "text": "[Quand] il pleut, je lis.",
+        "translation": {
+          "ru": "Когда идёт дождь, я читаю.",
+          "en": "When it rains, I read."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что куда",
+        "en": "What goes where"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сначала",
+            "en": "first"
+          },
+          "form": "[d'abord]"
+        },
+        {
+          "who": {
+            "ru": "потом",
+            "en": "then"
+          },
+          "form": "[puis, ensuite, après]"
+        },
+        {
+          "who": {
+            "ru": "наконец",
+            "en": "finally"
+          },
+          "form": "[enfin, à la fin]"
+        },
+        {
+          "who": {
+            "ru": "потому что",
+            "en": "because"
+          },
+          "form": "[parce que, car]"
+        },
+        {
+          "who": {
+            "ru": "поэтому",
+            "en": "so"
+          },
+          "form": "[donc, alors]"
+        },
+        {
+          "who": {
+            "ru": "когда",
+            "en": "when"
+          },
+          "form": "[quand]"
+        },
+        {
+          "who": {
+            "ru": "вдруг",
+            "en": "suddenly"
+          },
+          "form": "[tout à coup]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Parce que перед гласной: parce qu'.",
+        "en": "Parce que becomes parce qu' before a vowel."
+      },
+      "example": {
+        "text": "Je mange [parce qu']il est midi.",
+        "translation": {
+          "ru": "Я ем, потому что полдень.",
+          "en": "I am eating because it is noon."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ou «или», где «где» пишется с крышей: où.",
+        "en": "Ou is “or”; “where” has an accent: où."
+      },
+      "example": {
+        "text": "Thé [ou] café ?",
+        "translation": {
+          "ru": "Чай или кофе?",
+          "en": "Tea or coffee?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/discourse/d-abord-ensuite-enfin",
+    "https://elon.io/grammar/french/conjunctions/coordinating",
+    "https://elon.io/grammar/french/texts/short-narrative-a2"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

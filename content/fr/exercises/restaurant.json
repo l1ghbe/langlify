@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.restaurant",
+  "sources": [
+    "https://elon.io/grammar/french/expressions/restaurant-and-cafe",
+    "https://elon.io/grammar/french/pragmatics/service-encounters"
+  ],
+  "exercises": [
+    {
+      "id": "fr-res-001",
+      "kind": "word",
+      "before": "Le ",
+      "after": " nous a apporté les cartes.",
+      "options": [
+        "couteau",
+        "plat",
+        "serveur"
+      ],
+      "accepted": [
+        "serveur"
+      ],
+      "translation": {
+        "ru": "Официант принёс нам меню.",
+        "en": "The waiter brought us the menus."
+      },
+      "reason": {
+        "ru": "Меню приносит официант.",
+        "en": "The waiter brings the menus."
+      },
+      "mistakes": {
+        "couteau": {
+          "ru": "Couteau это нож.",
+          "en": "Un couteau is a knife."
+        },
+        "plat": {
+          "ru": "Plat это блюдо.",
+          "en": "Un plat is a dish."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-002",
+      "kind": "word",
+      "before": "Pour manger la soupe, il me faut une ",
+      "after": ".",
+      "options": [
+        "fourchette",
+        "cuillère",
+        "assiette"
+      ],
+      "accepted": [
+        "cuillère"
+      ],
+      "translation": {
+        "ru": "Чтобы есть суп, мне нужна ложка.",
+        "en": "To eat soup I need a spoon."
+      },
+      "reason": {
+        "ru": "Суп едят ложкой.",
+        "en": "You eat soup with a spoon."
+      },
+      "mistakes": {
+        "fourchette": {
+          "ru": "Fourchette это вилка.",
+          "en": "Une fourchette is a fork."
+        },
+        "assiette": {
+          "ru": "Тарелкой не едят.",
+          "en": "You do not eat with a plate."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-003",
+      "kind": "word",
+      "before": "Comme ",
+      "after": ", je prends la salade, et ensuite le poisson.",
+      "options": [
+        "entrée",
+        "serveur",
+        "pourboire"
+      ],
+      "accepted": [
+        "entrée"
+      ],
+      "translation": {
+        "ru": "На закуску я возьму салат, а потом рыбу.",
+        "en": "As a starter I will have the salad, and then the fish."
+      },
+      "reason": {
+        "ru": "Сначала закуска: entrée.",
+        "en": "First comes the starter: entrée."
+      },
+      "mistakes": {
+        "serveur": {
+          "ru": "Serveur это официант.",
+          "en": "Un serveur is a waiter."
+        },
+        "pourboire": {
+          "ru": "Pourboire это чаевые.",
+          "en": "Un pourboire is a tip."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-004",
+      "kind": "word",
+      "before": "Ce curry est trop ",
+      "after": ", j'ai la bouche en feu !",
+      "options": [
+        "épicé",
+        "sucré",
+        "froid"
+      ],
+      "accepted": [
+        "épicé"
+      ],
+      "translation": {
+        "ru": "Это карри слишком острое, во рту пожар!",
+        "en": "This curry is too spicy, my mouth is on fire!"
+      },
+      "reason": {
+        "ru": "Пожар во рту: épicé.",
+        "en": "A mouth on fire: épicé."
+      },
+      "mistakes": {
+        "sucré": {
+          "ru": "Sucré это «сладкий».",
+          "en": "Sucré is “sweet”."
+        },
+        "froid": {
+          "ru": "Froid это «холодный».",
+          "en": "Froid is “cold”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-005",
+      "kind": "word",
+      "before": "Vous avez choisi ? — Oui, on voudrait ",
+      "after": ".",
+      "options": [
+        "réserver",
+        "servir",
+        "commander"
+      ],
+      "accepted": [
+        "commander"
+      ],
+      "translation": {
+        "ru": "Вы выбрали? — Да, мы хотели бы заказать.",
+        "en": "Have you chosen? — Yes, we would like to order."
+      },
+      "reason": {
+        "ru": "Заказать еду: commander.",
+        "en": "To order food: commander."
+      },
+      "mistakes": {
+        "réserver": {
+          "ru": "Réserver это «бронировать столик».",
+          "en": "Réserver is “to book a table”."
+        },
+        "servir": {
+          "ru": "Servir это «обслуживать».",
+          "en": "Servir is “to serve”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-006",
+      "kind": "word",
+      "before": "Le service était parfait, laissons un bon ",
+      "after": ".",
+      "options": [
+        "couteau",
+        "pourboire",
+        "plat"
+      ],
+      "accepted": [
+        "pourboire"
+      ],
+      "translation": {
+        "ru": "Обслужили отлично, оставим хорошие чаевые.",
+        "en": "The service was perfect, let's leave a good tip."
+      },
+      "reason": {
+        "ru": "Pourboire это чаевые.",
+        "en": "Un pourboire is a tip."
+      },
+      "mistakes": {
+        "couteau": {
+          "ru": "Couteau это нож.",
+          "en": "Un couteau is a knife."
+        },
+        "plat": {
+          "ru": "Plat это блюдо.",
+          "en": "Un plat is a dish."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-007",
+      "kind": "word",
+      "before": "Je ne coupe pas ma viande : ce ",
+      "after": " est nul.",
+      "options": [
+        "verre",
+        "couteau",
+        "menu"
+      ],
+      "accepted": [
+        "couteau"
+      ],
+      "translation": {
+        "ru": "Не могу разрезать мясо: нож никакой.",
+        "en": "I cannot cut my meat: this knife is useless."
+      },
+      "reason": {
+        "ru": "Режут ножом.",
+        "en": "You cut with a knife."
+      },
+      "mistakes": {
+        "verre": {
+          "ru": "Verre это стакан.",
+          "en": "Un verre is a glass."
+        },
+        "menu": {
+          "ru": "Menu это набор блюд.",
+          "en": "Un menu is a set meal."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-008",
+      "kind": "word",
+      "before": "Attention, j'ai une ",
+      "after": " au lait.",
+      "options": [
+        "allergie",
+        "boisson",
+        "entrée"
+      ],
+      "accepted": [
+        "allergie"
+      ],
+      "translation": {
+        "ru": "Осторожно, у меня аллергия на молоко.",
+        "en": "Careful, I am allergic to milk."
+      },
+      "reason": {
+        "ru": "Allergie это аллергия.",
+        "en": "Une allergie is an allergy."
+      },
+      "mistakes": {
+        "boisson": {
+          "ru": "Boisson это напиток.",
+          "en": "Une boisson is a drink."
+        },
+        "entrée": {
+          "ru": "Entrée это закуска.",
+          "en": "Une entrée is a starter."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-009",
+      "kind": "word",
+      "before": "Le ",
+      "after": " du jour, c'est du poulet avec du riz.",
+      "options": [
+        "verre",
+        "dessert",
+        "plat"
+      ],
+      "accepted": [
+        "plat"
+      ],
+      "translation": {
+        "ru": "Блюдо дня курица с рисом.",
+        "en": "The dish of the day is chicken with rice."
+      },
+      "reason": {
+        "ru": "Plat du jour: блюдо дня.",
+        "en": "Plat du jour: dish of the day."
+      },
+      "mistakes": {
+        "verre": {
+          "ru": "Verre это стакан.",
+          "en": "Un verre is a glass."
+        },
+        "dessert": {
+          "ru": "Курица не десерт.",
+          "en": "Chicken is not a dessert."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-010",
+      "kind": "word",
+      "before": "Et comme ",
+      "after": " ? — Une bouteille d'eau, s'il vous plaît.",
+      "options": [
+        "assiette",
+        "fourchette",
+        "boisson"
+      ],
+      "accepted": [
+        "boisson"
+      ],
+      "translation": {
+        "ru": "А пить что будете? — Бутылку воды, пожалуйста.",
+        "en": "And to drink? — A bottle of water, please."
+      },
+      "reason": {
+        "ru": "Вода это напиток.",
+        "en": "Water is a drink."
+      },
+      "mistakes": {
+        "assiette": {
+          "ru": "Assiette это тарелка.",
+          "en": "Une assiette is a plate."
+        },
+        "fourchette": {
+          "ru": "Fourchette это вилка.",
+          "en": "Une fourchette is a fork."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Je me passe de soupe.",
+        "Excusez-moi, ma soupe est froide.",
+        "Ça passe par Lyon."
+      ],
+      "accepted": [
+        "Excusez-moi, ma soupe est froide."
+      ],
+      "say": "Tout se passe bien ?",
+      "translation": {
+        "ru": "Всё в порядке?",
+        "en": "Is everything all right?"
+      },
+      "reason": {
+        "ru": "«Извините, у меня холодный суп.» Так вежливо жалуются.",
+        "en": "“Excuse me, my soup is cold.” This is how to complain politely."
+      },
+      "mistakes": {
+        "Je me passe de soupe.": {
+          "ru": "Это «Я обхожусь без супа.»",
+          "en": "This says “I do without soup.”"
+        },
+        "Ça passe par Lyon.": {
+          "ru": "Это «Это идёт через Лион.»",
+          "en": "This says “It goes through Lyon.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oui, au nom de Morel, pour trois.",
+        "Oui, c'est très salé.",
+        "Non, sans sucre."
+      ],
+      "accepted": [
+        "Oui, au nom de Morel, pour trois."
+      ],
+      "say": "Vous avez une réservation ?",
+      "translation": {
+        "ru": "У вас забронировано?",
+        "en": "Do you have a booking?"
+      },
+      "reason": {
+        "ru": "«Да, на фамилию Морель, на троих.»",
+        "en": "“Yes, in the name of Morel, for three.”"
+      },
+      "mistakes": {
+        "Oui, c'est très salé.": {
+          "ru": "Это «Да, очень солоно.»",
+          "en": "This says “Yes, it is very salty.”"
+        },
+        "Non, sans sucre.": {
+          "ru": "Это «Нет, без сахара.»",
+          "en": "This says “No, without sugar.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-013",
+      "kind": "listen",
+      "accepted": [
+        "On peut avoir une carafe d'eau ?"
+      ],
+      "extra": [
+        "l'eau",
+        "peux"
+      ],
+      "translation": {
+        "ru": "Можно нам графин воды?",
+        "en": "Could we have a jug of water?"
+      },
+      "reason": {
+        "ru": "Une carafe d'eau бесплатна в любом ресторане.",
+        "en": "In France une carafe d'eau is free."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-res-014",
+      "kind": "listen",
+      "accepted": [
+        "Le dessert est compris dans le menu."
+      ],
+      "extra": [
+        "désert",
+        "prix"
+      ],
+      "translation": {
+        "ru": "Десерт входит в комплексный обед.",
+        "en": "Dessert is included in the set menu."
+      },
+      "reason": {
+        "ru": "Dessert с двумя s: «с». Désert это пустыня.",
+        "en": "Dessert with two s's. Désert is the desert."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

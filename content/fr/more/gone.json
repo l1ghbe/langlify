@@ -1,0 +1,335 @@
+{
+  "skill": "fr.verb.gone",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/passe-compose/formation-etre-maison",
+    "https://elon.io/grammar/french/verbs/passe-compose/agreement-with-etre",
+    "https://elon.io/grammar/french/verbs/reflexive/passe-compose-agreement",
+    "https://elon.io/grammar/french/verbs/passe-compose/auxiliary-choice-semantic"
+  ],
+  "exercises": [
+    {
+      "id": "fr-gon-m01",
+      "kind": "word",
+      "before": "Le train est ",
+      "after": " avec dix minutes de retard.",
+      "options": [
+        "arrivé",
+        "arrivée",
+        "arriver"
+      ],
+      "accepted": [
+        "arrivé"
+      ],
+      "translation": {
+        "ru": "Поезд пришёл с опозданием на десять минут.",
+        "en": "The train arrived ten minutes late."
+      },
+      "reason": {
+        "ru": "Train это «он»: arrivé.",
+        "en": "Train is a “he” word: arrivé."
+      },
+      "mistakes": {
+        "arrivée": {
+          "ru": "-ée для «она».",
+          "en": "-ée is for “she”."
+        },
+        "arriver": {
+          "ru": "После est не форма из словаря.",
+          "en": "After est it is not the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gon-m02",
+      "kind": "word",
+      "before": "Hier soir, on ",
+      "after": " sortis avec des collègues.",
+      "options": [
+        "a",
+        "sont",
+        "est"
+      ],
+      "accepted": [
+        "est"
+      ],
+      "translation": {
+        "ru": "Вчера вечером мы ходили с коллегами.",
+        "en": "Last night we went out with colleagues."
+      },
+      "reason": {
+        "ru": "Sortir без «что?»: être.",
+        "en": "Sortir without a “what”: être."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Avoir нужно, когда есть «что?».",
+          "en": "Avoir needs a “what”."
+        },
+        "sont": {
+          "ru": "С on глагол как с il.",
+          "en": "On takes the same verb as il."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gon-m03",
+      "kind": "word",
+      "before": "Elle ",
+      "after": " sorti la voiture du garage.",
+      "options": [
+        "est",
+        "a",
+        "s'est"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Она вывела машину из гаража.",
+        "en": "She took the car out of the garage."
+      },
+      "reason": {
+        "ru": "Есть «что?»: la voiture. Значит avoir.",
+        "en": "There is a “what”: la voiture. So avoir."
+      },
+      "mistakes": {
+        "est": {
+          "ru": "Être без «что?».",
+          "en": "Être has no “what”."
+        },
+        "s'est": {
+          "ru": "Se здесь не нужно.",
+          "en": "There is no se here."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gon-m04",
+      "kind": "word",
+      "before": "Nous nous ",
+      "after": " promenés dans la vieille ville.",
+      "options": [
+        "avons",
+        "sommes",
+        "sont"
+      ],
+      "accepted": [
+        "sommes"
+      ],
+      "translation": {
+        "ru": "Мы погуляли по старому городу.",
+        "en": "We walked around the old town."
+      },
+      "reason": {
+        "ru": "С se, me, nous: être.",
+        "en": "With se, me, nous: être."
+      },
+      "mistakes": {
+        "avons": {
+          "ru": "Avoir с такими глаголами не бывает.",
+          "en": "These verbs never take avoir."
+        },
+        "sont": {
+          "ru": "Sont говорят с ils.",
+          "en": "Sont goes with ils."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gon-m05",
+      "kind": "word",
+      "before": "Les clés sont ",
+      "after": " derrière le canapé.",
+      "options": [
+        "tombées",
+        "tombés",
+        "tombé"
+      ],
+      "accepted": [
+        "tombées"
+      ],
+      "translation": {
+        "ru": "Ключи упали за диван.",
+        "en": "The keys fell behind the sofa."
+      },
+      "reason": {
+        "ru": "Clé это «она», и много: -ées.",
+        "en": "Clé is a “she” word, several: -ées."
+      },
+      "mistakes": {
+        "tombés": {
+          "ru": "-és для «он».",
+          "en": "-és is for “he” words."
+        },
+        "tombé": {
+          "ru": "-é для одного «он».",
+          "en": "-é is for one “he” word."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gon-m06",
+      "kind": "word",
+      "before": "Tu ",
+      "after": " né où ?",
+      "options": [
+        "as",
+        "est",
+        "es"
+      ],
+      "accepted": [
+        "es"
+      ],
+      "translation": {
+        "ru": "Где ты родился?",
+        "en": "Where were you born?"
+      },
+      "reason": {
+        "ru": "Naître берёт être: tu es.",
+        "en": "Naître takes être: tu es."
+      },
+      "mistakes": {
+        "as": {
+          "ru": "С avoir нельзя.",
+          "en": "Avoir does not work."
+        },
+        "est": {
+          "ru": "Est говорят с il.",
+          "en": "Est goes with il."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gon-m07",
+      "kind": "word",
+      "before": "Ses grands-parents sont ",
+      "after": " pendant la guerre.",
+      "options": [
+        "mourus",
+        "morte",
+        "morts"
+      ],
+      "accepted": [
+        "morts"
+      ],
+      "translation": {
+        "ru": "Его дедушка и бабушка погибли на войне.",
+        "en": "His grandparents died during the war."
+      },
+      "reason": {
+        "ru": "Mourir: mort, и -s, потому что двое.",
+        "en": "Mourir: mort, plus -s for two people."
+      },
+      "mistakes": {
+        "mourus": {
+          "ru": "Формы mourus здесь нет.",
+          "en": "Mourus does not work here."
+        },
+        "morte": {
+          "ru": "Morte об одной.",
+          "en": "Morte is for one woman."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gon-m08",
+      "kind": "order",
+      "accepted": [
+        "Je suis monté au troisième étage."
+      ],
+      "extra": [
+        "ai"
+      ],
+      "translation": {
+        "ru": "Я поднялся на третий этаж.",
+        "en": "I went up to the third floor."
+      },
+      "reason": {
+        "ru": "Monter без «что?»: être.",
+        "en": "Monter without a “what”: être."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gon-m09",
+      "kind": "correct",
+      "accepted": [
+        "Léa est restée deux jours à Brest."
+      ],
+      "wrong": "Léa a restée deux jours à Brest.",
+      "translation": {
+        "ru": "Леа осталась на два дня в Бресте.",
+        "en": "Léa stayed in Brest for two days."
+      },
+      "reason": {
+        "ru": "Rester берёт être.",
+        "en": "Rester takes être."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gon-m10",
+      "kind": "translate",
+      "accepted": [
+        "Elle est entrée dans le magasin."
+      ],
+      "hint": "entrer, dans, magasin",
+      "translation": {
+        "ru": "Она вошла в магазин.",
+        "en": "She went into the shop."
+      },
+      "reason": {
+        "ru": "«Она»: entrée.",
+        "en": "“She”: entrée."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

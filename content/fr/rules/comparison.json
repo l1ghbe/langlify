@@ -1,0 +1,191 @@
+{
+  "skill": "fr.article.comparison",
+  "name": "plus que, moins que",
+  "title": {
+    "ru": "Больше, меньше, лучше всех",
+    "en": "More, less, the best"
+  },
+  "idea": {
+    "text": {
+      "ru": "«Больше, меньше, так же» это plus, moins, aussi. Чем: que. Концы слов не меняются, как в more expensive.",
+      "en": "“More, less, as” are plus, moins, aussi, and “than” is always que. No -er endings at all."
+    },
+    "example": {
+      "text": "Il est [plus] grand [que] moi.",
+      "translation": {
+        "ru": "Он выше меня.",
+        "en": "He is taller than me."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Больше: plus… que.",
+        "en": "More: plus… que."
+      },
+      "example": {
+        "text": "Le train est [plus] rapide [que] le bus.",
+        "translation": {
+          "ru": "Поезд быстрее автобуса.",
+          "en": "The train is faster than the bus."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Меньше: moins… que.",
+        "en": "Less: moins… que."
+      },
+      "example": {
+        "text": "C'est [moins] cher ici.",
+        "translation": {
+          "ru": "Здесь дешевле.",
+          "en": "It is cheaper here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Одинаково: aussi… que.",
+        "en": "The same: aussi… que."
+      },
+      "example": {
+        "text": "Elle est [aussi] grande [que] lui.",
+        "translation": {
+          "ru": "Она такая же высокая, как он.",
+          "en": "She is as tall as he is."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Самый: le plus, la plus, les plus.",
+        "en": "The most: le plus, la plus, les plus."
+      },
+      "example": {
+        "text": "C'est [le plus] vieux pont de Paris.",
+        "translation": {
+          "ru": "Это самый старый мост Парижа.",
+          "en": "It is the oldest bridge in Paris."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Два особых",
+        "en": "Two special ones"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "хороший",
+            "en": "good"
+          },
+          "base": "bon",
+          "form": "[meilleur], le [meilleur]"
+        },
+        {
+          "who": {
+            "ru": "хорошая",
+            "en": "good, “she”"
+          },
+          "base": "bonne",
+          "form": "[meilleure], la [meilleure]"
+        },
+        {
+          "who": {
+            "ru": "хорошо",
+            "en": "well"
+          },
+          "base": "bien",
+          "form": "[mieux], le [mieux]"
+        },
+        {
+          "who": {
+            "ru": "плохой",
+            "en": "bad"
+          },
+          "base": "mauvais",
+          "form": "[pire], le [pire]",
+          "note": {
+            "ru": "в речи и plus mauvais",
+            "en": "plus mauvais is fine too"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Сколько",
+        "en": "How many"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "больше",
+            "en": "more"
+          },
+          "base": "du travail",
+          "form": "[plus de] travail [que] toi"
+        },
+        {
+          "who": {
+            "ru": "меньше",
+            "en": "less"
+          },
+          "base": "du travail",
+          "form": "[moins de] travail [que] toi"
+        },
+        {
+          "who": {
+            "ru": "столько же",
+            "en": "as much"
+          },
+          "base": "du travail",
+          "form": "[autant de] travail [que] toi"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Чем» это que, а не de: plus grand que moi. Но перед числом de: plus de dix.",
+        "en": "“Than” is que. But before a number it is de: plus de dix."
+      },
+      "example": {
+        "text": "Il a [plus] de trente ans.",
+        "translation": {
+          "ru": "Ему больше тридцати.",
+          "en": "He is over thirty."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После «самый» место называют с de: la plus belle ville du monde.",
+        "en": "After “the most” the place comes with de: du monde."
+      },
+      "example": {
+        "text": "C'est la [plus] belle plage [de] l'île.",
+        "translation": {
+          "ru": "Это самый красивый пляж острова.",
+          "en": "It is the most beautiful beach on the island."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/adjectives/comparative",
+    "https://elon.io/grammar/french/adjectives/superlative",
+    "https://elon.io/grammar/french/adjectives/irregular-comparatives"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

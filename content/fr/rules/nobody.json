@@ -1,0 +1,198 @@
+{
+  "skill": "fr.sentence.nobody",
+  "name": "rien, personne, jamais",
+  "title": {
+    "ru": "Ничего, никто, никогда",
+    "en": "Nothing, nobody, never"
+  },
+  "idea": {
+    "text": {
+      "ru": "Ne остаётся, а вместо pas приходит другое слово: rien, personne, jamais, plus. Как по-русски: «ничего не вижу».",
+      "en": "Ne stays, and pas is replaced: rien, personne, jamais, plus."
+    },
+    "example": {
+      "text": "Je ne vois [rien].",
+      "translation": {
+        "ru": "Я ничего не вижу.",
+        "en": "I cannot see anything."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Ничего: rien.",
+        "en": "Nothing: rien."
+      },
+      "example": {
+        "text": "Il ne mange [rien] le matin.",
+        "translation": {
+          "ru": "Утром он ничего не ест.",
+          "en": "He eats nothing in the morning."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Никого, никто: personne.",
+        "en": "Nobody: personne."
+      },
+      "example": {
+        "text": "Je ne connais [personne] ici.",
+        "translation": {
+          "ru": "Я здесь никого не знаю.",
+          "en": "I do not know anybody here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Никогда: jamais.",
+        "en": "Never: jamais."
+      },
+      "example": {
+        "text": "Elle ne boit [jamais] de café.",
+        "translation": {
+          "ru": "Она никогда не пьёт кофе.",
+          "en": "She never drinks coffee."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Больше не: plus.",
+        "en": "No longer: plus."
+      },
+      "example": {
+        "text": "Je ne fume [plus].",
+        "translation": {
+          "ru": "Я больше не курю.",
+          "en": "I do not smoke any more."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Только: ne… que.",
+        "en": "Only: ne… que."
+      },
+      "example": {
+        "text": "Je n'ai [que] dix euros.",
+        "translation": {
+          "ru": "У меня только десять евро.",
+          "en": "I only have ten euros."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Где стоят в прошлом",
+        "en": "Where they go in the past"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "ничего",
+            "en": "nothing"
+          },
+          "base": "je ne dis rien",
+          "form": "je n'ai [rien] dit"
+        },
+        {
+          "who": {
+            "ru": "никогда",
+            "en": "never"
+          },
+          "base": "je ne fume jamais",
+          "form": "je n'ai [jamais] fumé"
+        },
+        {
+          "who": {
+            "ru": "больше не",
+            "en": "no longer"
+          },
+          "base": "je ne joue plus",
+          "form": "je n'ai [plus] joué"
+        },
+        {
+          "who": {
+            "ru": "никого",
+            "en": "nobody"
+          },
+          "base": "je n'entends personne",
+          "form": "je n'ai entendu [personne]",
+          "note": {
+            "ru": "после всего",
+            "en": "after everything"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Если с них начинается фраза",
+        "en": "When they start the sentence"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "никто",
+            "en": "nobody"
+          },
+          "base": "venir",
+          "form": "[Personne] ne vient."
+        },
+        {
+          "who": {
+            "ru": "ничего",
+            "en": "nothing"
+          },
+          "base": "marcher",
+          "form": "[Rien] ne marche."
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Pas с ними не ставят: «je ne vois pas rien» нельзя.",
+        "en": "Do not add pas: never “je ne vois pas rien”."
+      },
+      "example": {
+        "text": "Il ne dit [rien].",
+        "translation": {
+          "ru": "Он молчит.",
+          "en": "He says nothing."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Une personne это «человек», а ne… personne «никого».",
+        "en": "Une personne is “a person”, ne… personne is “nobody”."
+      },
+      "example": {
+        "text": "[Personne] ne répond.",
+        "translation": {
+          "ru": "Никто не отвечает.",
+          "en": "Nobody is answering."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/negation/ne-rien",
+    "https://elon.io/grammar/french/negation/ne-personne",
+    "https://elon.io/grammar/french/negation/ne-jamais",
+    "https://elon.io/grammar/french/negation/ne-plus",
+    "https://elon.io/grammar/french/negation/ne-que-restriction"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
