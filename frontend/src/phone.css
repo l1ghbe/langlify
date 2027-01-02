@@ -83,6 +83,15 @@
     color: #0c3427;
   }
 
+  /* The finish is pink in both themes, so a pink button is not seen on it. */
+  .page:has(.finish) {
+    --soft: #702544;
+    --go: #3a0b20;
+    --on-go: #ffffff;
+    --solid: #3a0b20;
+    --on-solid: #ffffff;
+  }
+
   /* --- What every screen has --- */
 
   .page {
