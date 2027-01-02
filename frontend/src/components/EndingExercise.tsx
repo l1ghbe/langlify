@@ -63,7 +63,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
   // The right ending flies into the word from its own button. The movement itself is in styles.css;
   // here we only measure where it starts.
   useLayoutEffect(() => {
-    if (!shown || !slot.current) return;
+    if (shown === undefined || !slot.current) return;
     const from = places.current[exercise.options.indexOf(shown)];
     if (!from) return;
     const to = slot.current.getBoundingClientRect();
@@ -116,7 +116,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
                 ref={slot}
                 className={result ? `slot slot-filled ${isCorrect ? "slot-right" : "slot-calm"}` : "slot"}
               >
-                {shown ?? <span aria-label={t(isWord ? "emptyWord" : "emptyEnding")}>?</span>}
+                {shown === "" ? "–" : shown ?? <span aria-label={t(isWord ? "emptyWord" : "emptyEnding")}>?</span>}
               </span>
               {tail}
             </span>
@@ -169,6 +169,8 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
               key={ending}
               type="button"
               lang={language}
+              // "–" alone says nothing to a screen reader.
+              aria-label={ending || t("storyNoEnding")}
               className="ending"
               data-key={index + 1}
               aria-keyshortcuts={String(index + 1)}
@@ -177,7 +179,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
               disabled={attempt.isPending || Boolean(result)}
               onClick={() => choose(ending)}
             >
-              {ending}
+              {ending || "–"}
             </button>
           ))}
         </div>}
