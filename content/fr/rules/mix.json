@@ -1,0 +1,154 @@
+{
+  "skill": "fr.sentence.mix",
+  "name": "tout A1",
+  "title": {
+    "ru": "Всё вместе",
+    "en": "All together"
+  },
+  "idea": {
+    "text": {
+      "ru": "Здесь задания вперемешку, как в жизни: сначала посмотри, что вокруг пропуска, потом выбирай.",
+      "en": "The tasks are mixed, as in life: look around the gap first, then choose."
+    },
+    "example": {
+      "text": "[Le] train part [à] huit heures.",
+      "translation": {
+        "ru": "Поезд отправляется в восемь.",
+        "en": "The train leaves at eight."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Перед словом: «он», «она», много?",
+        "en": "Before a thing: “he”, “she”, several?"
+      },
+      "example": {
+        "text": "J'ai [une] question.",
+        "translation": {
+          "ru": "У меня есть вопрос.",
+          "en": "I have a question."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Перед глаголом: кто это делает?",
+        "en": "Before a verb: who is doing it?"
+      },
+      "example": {
+        "text": "[Nous] cherchons la gare.",
+        "translation": {
+          "ru": "Мы ищем вокзал.",
+          "en": "We are looking for the station."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После «нет» и количества: de.",
+        "en": "After “not” and amounts: de."
+      },
+      "example": {
+        "text": "Il n'a pas [de] voiture.",
+        "translation": {
+          "ru": "У него нет машины.",
+          "en": "He has no car."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Второй глагол подряд: как в словаре.",
+        "en": "The second verb in a row: as in the dictionary."
+      },
+      "example": {
+        "text": "On peut [commencer] ?",
+        "translation": {
+          "ru": "Можно начинать?",
+          "en": "Can we start?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что проверить",
+        "en": "What to check"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "«он» или «она»",
+            "en": "“he” or “she”"
+          },
+          "base": "grand",
+          "form": "un [grand] parc, une [grande] ville"
+        },
+        {
+          "who": {
+            "ru": "один или много",
+            "en": "one or more"
+          },
+          "base": "ouvert",
+          "form": "la porte est [ouverte], les portes sont [ouvertes]"
+        },
+        {
+          "who": {
+            "ru": "гласная впереди",
+            "en": "a vowel next"
+          },
+          "base": "le, de, je",
+          "form": "[l']eau, [d']accord, [j']ai"
+        },
+        {
+          "who": {
+            "ru": "слипание",
+            "en": "joining"
+          },
+          "base": "à + le, de + le",
+          "form": "[au] marché, [du] marché"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Мне тридцать» это avoir: j'ai trente ans.",
+        "en": "Age takes avoir: j'ai trente ans."
+      },
+      "example": {
+        "text": "Il [a] trente ans.",
+        "translation": {
+          "ru": "Ему тридцать лет.",
+          "en": "He is thirty."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Мне холодно, я голоден» тоже avoir.",
+        "en": "Cold and hunger take avoir too."
+      },
+      "example": {
+        "text": "J'[ai] faim.",
+        "translation": {
+          "ru": "Я хочу есть.",
+          "en": "I am hungry."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/articles/complete-reference",
+    "https://elon.io/grammar/french/syntax/word-order-overview"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

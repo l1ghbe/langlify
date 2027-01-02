@@ -1,0 +1,179 @@
+{
+  "skill": "fr.verb.like",
+  "name": "j'aime nager",
+  "title": {
+    "ru": "Люблю, играю, занимаюсь",
+    "en": "I like, I play, I do"
+  },
+  "idea": {
+    "text": {
+      "ru": "После aimer стоит le, la, les или глагол из словаря. И всё.",
+      "en": "After aimer comes le, la, les or a dictionary form. That is all."
+    },
+    "example": {
+      "text": "J'aime [nager].",
+      "translation": {
+        "ru": "Я люблю плавать.",
+        "en": "I like swimming."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Шкала: adorer, aimer beaucoup, aimer bien, ne pas aimer, détester.",
+        "en": "From best to worst: adorer, aimer beaucoup, aimer bien, ne pas aimer, détester."
+      },
+      "example": {
+        "text": "J'aime [bien] ce film.",
+        "translation": {
+          "ru": "Мне нравится этот фильм.",
+          "en": "I quite like this film."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Игры и мяч: jouer à.",
+        "en": "Games and balls: jouer à."
+      },
+      "example": {
+        "text": "Il joue [au] football.",
+        "translation": {
+          "ru": "Он играет в футбол.",
+          "en": "He plays football."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Инструмент: jouer de.",
+        "en": "Instruments: jouer de."
+      },
+      "example": {
+        "text": "Elle joue [du] piano.",
+        "translation": {
+          "ru": "Она играет на пианино.",
+          "en": "She plays the piano."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Любое занятие: faire de.",
+        "en": "Any activity: faire de."
+      },
+      "example": {
+        "text": "Je fais [de la] danse.",
+        "translation": {
+          "ru": "Я занимаюсь танцами.",
+          "en": "I do dance."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Какой предлог",
+        "en": "Which little word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "игра «он»",
+            "en": "a “he” game"
+          },
+          "base": "le tennis",
+          "form": "jouer [au] tennis"
+        },
+        {
+          "who": {
+            "ru": "игра, много",
+            "en": "plural game"
+          },
+          "base": "les cartes",
+          "form": "jouer [aux] cartes"
+        },
+        {
+          "who": {
+            "ru": "инструмент «он»",
+            "en": "a “he” instrument"
+          },
+          "base": "le violon",
+          "form": "jouer [du] violon"
+        },
+        {
+          "who": {
+            "ru": "инструмент «она»",
+            "en": "a “she” instrument"
+          },
+          "base": "la guitare",
+          "form": "jouer [de la] guitare"
+        },
+        {
+          "who": {
+            "ru": "спорт «он»",
+            "en": "a “he” sport"
+          },
+          "base": "le vélo",
+          "form": "faire [du] vélo"
+        },
+        {
+          "who": {
+            "ru": "спорт «она»",
+            "en": "a “she” sport"
+          },
+          "base": "la natation",
+          "form": "faire [de la] natation"
+        },
+        {
+          "who": {
+            "ru": "спорт на гласную",
+            "en": "a sport with a vowel"
+          },
+          "base": "l'escalade",
+          "form": "faire [de l']escalade"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "О человеке je t'aime это «я тебя люблю», а je t'aime bien слабее: «ты мне нравишься».",
+        "en": "To a person, je t'aime is “I love you”, and je t'aime bien is weaker: “I like you”."
+      },
+      "example": {
+        "text": "Je t'aime [bien].",
+        "translation": {
+          "ru": "Ты мне симпатичен.",
+          "en": "I like you."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После jouer de и faire de «нет» превращает всё в de.",
+        "en": "After “not”, du and de la become de."
+      },
+      "example": {
+        "text": "Je ne fais pas [de] sport.",
+        "translation": {
+          "ru": "Я не занимаюсь спортом.",
+          "en": "I do not do any sport."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/articles/with-aimer-adorer",
+    "https://elon.io/grammar/french/expressions/with-faire",
+    "https://elon.io/grammar/french/verbs/present-indicative/faire"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

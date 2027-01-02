@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.dates",
+  "sources": [
+    "https://elon.io/grammar/french/numbers/dates-and-time",
+    "https://elon.io/grammar/french/prepositions/temporal"
+  ],
+  "exercises": [
+    {
+      "id": "fr-dat-001",
+      "kind": "word",
+      "before": "Le premier mois de l'année est ",
+      "after": ".",
+      "options": [
+        "juin",
+        "janvier",
+        "décembre"
+      ],
+      "accepted": [
+        "janvier"
+      ],
+      "translation": {
+        "ru": "Первый месяц года январь.",
+        "en": "The first month of the year is January."
+      },
+      "reason": {
+        "ru": "Год начинается с janvier.",
+        "en": "The year starts with janvier."
+      },
+      "mistakes": {
+        "juin": {
+          "ru": "Juin это июнь.",
+          "en": "Juin is June."
+        },
+        "décembre": {
+          "ru": "Décembre это декабрь.",
+          "en": "Décembre is December."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-002",
+      "kind": "word",
+      "before": "Je suis née ",
+      "after": " octobre.",
+      "options": [
+        "en",
+        "le",
+        "à"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "translation": {
+        "ru": "Я родилась в октябре.",
+        "en": "I was born in October."
+      },
+      "reason": {
+        "ru": "Перед месяцем: en.",
+        "en": "Before a month: en."
+      },
+      "mistakes": {
+        "le": {
+          "ru": "Le ставят перед числом: le dix octobre.",
+          "en": "Le goes before a date: le dix octobre."
+        },
+        "à": {
+          "ru": "À ставят перед часами: à dix heures.",
+          "en": "À goes before a clock time."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-003",
+      "kind": "word",
+      "before": "La fête nationale est ",
+      "after": " quatorze juillet.",
+      "options": [
+        "en",
+        "au",
+        "le"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "translation": {
+        "ru": "Национальный праздник четырнадцатого июля.",
+        "en": "The national holiday is on the fourteenth of July."
+      },
+      "reason": {
+        "ru": "Перед датой: le.",
+        "en": "Before a date: le."
+      },
+      "mistakes": {
+        "en": {
+          "ru": "En ставят перед месяцем без числа.",
+          "en": "En goes before a month with no date."
+        },
+        "au": {
+          "ru": "Au перед датой не ставят.",
+          "en": "Au does not go before a date."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-004",
+      "kind": "word",
+      "before": "Aujourd'hui, c'est le ",
+      "after": " avril !",
+      "options": [
+        "un",
+        "première",
+        "premier"
+      ],
+      "accepted": [
+        "premier"
+      ],
+      "translation": {
+        "ru": "Сегодня первое апреля!",
+        "en": "Today is the first of April!"
+      },
+      "reason": {
+        "ru": "Первое число: premier.",
+        "en": "The first is premier."
+      },
+      "mistakes": {
+        "un": {
+          "ru": "Un для первого числа не говорят.",
+          "en": "You do not say un for the first."
+        },
+        "première": {
+          "ru": "Première для «она».",
+          "en": "Première is for “she” words."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-005",
+      "kind": "word",
+      "before": "Mon ",
+      "after": " est le trois mars. J'ai trente ans ce jour-là.",
+      "options": [
+        "mois",
+        "anniversaire",
+        "date"
+      ],
+      "accepted": [
+        "anniversaire"
+      ],
+      "translation": {
+        "ru": "Мой день рождения третьего марта. В этот день мне тридцать.",
+        "en": "My birthday is on the third of March. I turn thirty that day."
+      },
+      "reason": {
+        "ru": "Anniversaire это день рождения.",
+        "en": "Anniversaire is a birthday."
+      },
+      "mistakes": {
+        "mois": {
+          "ru": "Mois это месяц.",
+          "en": "Mois is a month."
+        },
+        "date": {
+          "ru": "Date это «она»: ma date.",
+          "en": "Date is a “she” word: ma date."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-006",
+      "kind": "word",
+      "before": "Après juillet vient ",
+      "after": ".",
+      "options": [
+        "août",
+        "juin",
+        "mai"
+      ],
+      "accepted": [
+        "août"
+      ],
+      "translation": {
+        "ru": "После июля идёт август.",
+        "en": "After July comes August."
+      },
+      "reason": {
+        "ru": "Août это август.",
+        "en": "Août is August."
+      },
+      "mistakes": {
+        "juin": {
+          "ru": "Juin идёт перед juillet.",
+          "en": "Juin comes before juillet."
+        },
+        "mai": {
+          "ru": "Mai это май.",
+          "en": "Mai is May."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-007",
+      "kind": "word",
+      "before": "En été, les enfants ont deux mois de ",
+      "after": ".",
+      "options": [
+        "vacances",
+        "semaines",
+        "dates"
+      ],
+      "accepted": [
+        "vacances"
+      ],
+      "translation": {
+        "ru": "Летом у детей два месяца каникул.",
+        "en": "In summer children have two months of holidays."
+      },
+      "reason": {
+        "ru": "Vacances это каникулы.",
+        "en": "Vacances are holidays."
+      },
+      "mistakes": {
+        "semaines": {
+          "ru": "Semaine это неделя.",
+          "en": "Semaine is a week."
+        },
+        "dates": {
+          "ru": "Date это дата.",
+          "en": "Date is a date."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-008",
+      "kind": "word",
+      "before": "Cette semaine, je travaille, mais la semaine ",
+      "after": ", je suis en congé.",
+      "options": [
+        "prochain",
+        "dernière",
+        "prochaine"
+      ],
+      "accepted": [
+        "prochaine"
+      ],
+      "translation": {
+        "ru": "На этой неделе я работаю, а на следующей у меня отпуск.",
+        "en": "I am working this week, but next week I am off."
+      },
+      "reason": {
+        "ru": "Semaine это «она»: prochaine.",
+        "en": "Semaine is a “she” word: prochaine."
+      },
+      "mistakes": {
+        "prochain": {
+          "ru": "Prochain для «он».",
+          "en": "Prochain is for “he” words."
+        },
+        "dernière": {
+          "ru": "Dernière это «прошлая».",
+          "en": "Dernière is “last”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-009",
+      "kind": "word",
+      "before": "Quelle est votre ",
+      "after": " de naissance ?",
+      "options": [
+        "mois",
+        "date",
+        "âge"
+      ],
+      "accepted": [
+        "date"
+      ],
+      "translation": {
+        "ru": "Ваша дата рождения?",
+        "en": "What is your date of birth?"
+      },
+      "reason": {
+        "ru": "Date de naissance: дата рождения.",
+        "en": "Date de naissance: date of birth."
+      },
+      "mistakes": {
+        "mois": {
+          "ru": "Mois это «он»: quel mois.",
+          "en": "Mois is a “he” word: quel mois."
+        },
+        "âge": {
+          "ru": "Âge это «он»: quel âge.",
+          "en": "Âge is a “he” word: quel âge."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-010",
+      "kind": "word",
+      "before": "Le ",
+      "after": " jour de l'année est le 31 décembre.",
+      "options": [
+        "prochain",
+        "dernier",
+        "premier"
+      ],
+      "accepted": [
+        "dernier"
+      ],
+      "translation": {
+        "ru": "Последний день года 31 декабря.",
+        "en": "The last day of the year is the 31st of December."
+      },
+      "reason": {
+        "ru": "Dernier это «последний».",
+        "en": "Dernier is “last”."
+      },
+      "mistakes": {
+        "prochain": {
+          "ru": "Prochain это «следующий».",
+          "en": "Prochain is “next”."
+        },
+        "premier": {
+          "ru": "Premier это «первый».",
+          "en": "Premier is “first”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Le douze novembre.",
+        "À midi.",
+        "Trente ans."
+      ],
+      "accepted": [
+        "Le douze novembre."
+      ],
+      "say": "C'est quand, ton anniversaire ?",
+      "translation": {
+        "ru": "Когда у тебя день рождения?",
+        "en": "When is your birthday?"
+      },
+      "reason": {
+        "ru": "«Двенадцатого ноября.»",
+        "en": "“On the twelfth of November.”"
+      },
+      "mistakes": {
+        "À midi.": {
+          "ru": "Это «В полдень.»",
+          "en": "This says “At noon.”"
+        },
+        "Trente ans.": {
+          "ru": "Это «Тридцать лет.»",
+          "en": "This says “Thirty years old.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "En Bretagne, à la mer.",
+        "Avec les enfants.",
+        "En août, pour deux semaines."
+      ],
+      "accepted": [
+        "En août, pour deux semaines."
+      ],
+      "say": "Vous partez en vacances quand ?",
+      "translation": {
+        "ru": "Когда вы едете в отпуск?",
+        "en": "When are you going on holiday?"
+      },
+      "reason": {
+        "ru": "«В августе, на две недели.»",
+        "en": "“In August, for two weeks.”"
+      },
+      "mistakes": {
+        "En Bretagne, à la mer.": {
+          "ru": "Это о месте: «В Бретань, на море.»",
+          "en": "This says where: “To Brittany, to the sea.”"
+        },
+        "Avec les enfants.": {
+          "ru": "Это «С детьми.»",
+          "en": "This says “With the children.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-013",
+      "kind": "listen",
+      "accepted": [
+        "Le mariage est le vingt et un juin."
+      ],
+      "extra": [
+        "juillet",
+        "en"
+      ],
+      "translation": {
+        "ru": "Свадьба двадцать первого июня.",
+        "en": "The wedding is on the twenty-first of June."
+      },
+      "reason": {
+        "ru": "Juin короткий, juillet длиннее.",
+        "en": "Juin is short, juillet is longer."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dat-014",
+      "kind": "listen",
+      "accepted": [
+        "Nous arrivons le trente septembre."
+      ],
+      "extra": [
+        "treize",
+        "en"
+      ],
+      "translation": {
+        "ru": "Мы приезжаем тридцатого сентября.",
+        "en": "We arrive on the thirtieth of September."
+      },
+      "reason": {
+        "ru": "Перед датой le. Trente это 30, treize 13.",
+        "en": "Le before a date. Trente is 30, treize is 13."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

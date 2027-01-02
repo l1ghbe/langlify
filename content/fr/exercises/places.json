@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.places",
+  "sources": [
+    "https://elon.io/grammar/french/texts/dialogue-asking-directions-a1",
+    "https://elon.io/grammar/french/nouns/gender-overview"
+  ],
+  "exercises": [
+    {
+      "id": "fr-plx-001",
+      "kind": "word",
+      "before": "Je voudrais envoyer ce paquet. Où est la ",
+      "after": " ?",
+      "options": [
+        "piscine",
+        "mairie",
+        "poste"
+      ],
+      "accepted": [
+        "poste"
+      ],
+      "translation": {
+        "ru": "Я хочу отправить эту посылку. Где почта?",
+        "en": "I would like to send this parcel. Where is the post office?"
+      },
+      "reason": {
+        "ru": "Посылки отправляют с poste.",
+        "en": "You send parcels from la poste."
+      },
+      "mistakes": {
+        "piscine": {
+          "ru": "Piscine это бассейн.",
+          "en": "La piscine is a pool."
+        },
+        "mairie": {
+          "ru": "Mairie это мэрия.",
+          "en": "La mairie is the town hall."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-002",
+      "kind": "word",
+      "before": "On m'a volé mon sac ! Je vais au ",
+      "after": ".",
+      "options": [
+        "commissariat",
+        "parc",
+        "supermarché"
+      ],
+      "accepted": [
+        "commissariat"
+      ],
+      "translation": {
+        "ru": "У меня украли сумку! Я иду в полицию.",
+        "en": "My bag has been stolen! I am going to the police station."
+      },
+      "reason": {
+        "ru": "Commissariat это полицейский участок.",
+        "en": "Le commissariat is the police station."
+      },
+      "mistakes": {
+        "parc": {
+          "ru": "Parc это парк.",
+          "en": "Le parc is a park."
+        },
+        "supermarché": {
+          "ru": "Supermarché это супермаркет.",
+          "en": "Le supermarché is a supermarket."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-003",
+      "kind": "word",
+      "before": "J'emprunte des livres à la ",
+      "after": ", c'est gratuit.",
+      "options": [
+        "librairie",
+        "bibliothèque",
+        "poste"
+      ],
+      "accepted": [
+        "bibliothèque"
+      ],
+      "translation": {
+        "ru": "Я беру книги в библиотеке, это бесплатно.",
+        "en": "I borrow books from the library, it is free."
+      },
+      "reason": {
+        "ru": "Библиотека даёт книги бесплатно.",
+        "en": "The library lends books."
+      },
+      "mistakes": {
+        "librairie": {
+          "ru": "В librairie книги покупают.",
+          "en": "In a librairie you buy them."
+        },
+        "poste": {
+          "ru": "Poste это почта.",
+          "en": "La poste is the post office."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-004",
+      "kind": "word",
+      "before": "Les avions partent de l'",
+      "after": ".",
+      "options": [
+        "aéroport",
+        "hôpital",
+        "église"
+      ],
+      "accepted": [
+        "aéroport"
+      ],
+      "translation": {
+        "ru": "Самолёты улетают из аэропорта.",
+        "en": "Planes leave from the airport."
+      },
+      "reason": {
+        "ru": "Aéroport это аэропорт.",
+        "en": "L'aéroport is the airport."
+      },
+      "mistakes": {
+        "hôpital": {
+          "ru": "Hôpital это больница.",
+          "en": "L'hôpital is a hospital."
+        },
+        "église": {
+          "ru": "Église это церковь.",
+          "en": "Une église is a church."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-005",
+      "kind": "word",
+      "before": "Il nage une heure à la ",
+      "after": ".",
+      "options": [
+        "mairie",
+        "piscine",
+        "librairie"
+      ],
+      "accepted": [
+        "piscine"
+      ],
+      "translation": {
+        "ru": "Он час плавает в бассейне.",
+        "en": "He swims for an hour at the pool."
+      },
+      "reason": {
+        "ru": "Плавают в piscine.",
+        "en": "You swim in the piscine."
+      },
+      "mistakes": {
+        "mairie": {
+          "ru": "Mairie это мэрия.",
+          "en": "La mairie is the town hall."
+        },
+        "librairie": {
+          "ru": "Librairie это книжный.",
+          "en": "Une librairie is a bookshop."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-006",
+      "kind": "word",
+      "before": "Il est blessé, appelez l'",
+      "after": " !",
+      "options": [
+        "école",
+        "église",
+        "hôpital"
+      ],
+      "accepted": [
+        "hôpital"
+      ],
+      "translation": {
+        "ru": "Он ранен, звоните в больницу!",
+        "en": "He is hurt, call the hospital!"
+      },
+      "reason": {
+        "ru": "Раненому нужна больница.",
+        "en": "An injured person needs a hospital."
+      },
+      "mistakes": {
+        "école": {
+          "ru": "École это школа.",
+          "en": "Une école is a school."
+        },
+        "église": {
+          "ru": "Église это церковь.",
+          "en": "Une église is a church."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-007",
+      "kind": "word",
+      "before": "Les enfants jouent au ballon dans le ",
+      "after": ".",
+      "options": [
+        "coin",
+        "parc",
+        "commissariat"
+      ],
+      "accepted": [
+        "parc"
+      ],
+      "translation": {
+        "ru": "Дети играют в мяч в парке.",
+        "en": "The children are playing ball in the park."
+      },
+      "reason": {
+        "ru": "Parc это парк.",
+        "en": "Le parc is the park."
+      },
+      "mistakes": {
+        "coin": {
+          "ru": "Coin это угол.",
+          "en": "Le coin is a corner."
+        },
+        "commissariat": {
+          "ru": "Commissariat это полиция.",
+          "en": "Le commissariat is the police station."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-008",
+      "kind": "word",
+      "before": "Pour le passeport, il faut aller à la ",
+      "after": ".",
+      "options": [
+        "piscine",
+        "boulangerie",
+        "mairie"
+      ],
+      "accepted": [
+        "mairie"
+      ],
+      "translation": {
+        "ru": "За паспортом надо идти в мэрию.",
+        "en": "For a passport you have to go to the town hall."
+      },
+      "reason": {
+        "ru": "Документы оформляют в мэрии.",
+        "en": "You get documents at the town hall."
+      },
+      "mistakes": {
+        "piscine": {
+          "ru": "Piscine это бассейн.",
+          "en": "La piscine is a pool."
+        },
+        "boulangerie": {
+          "ru": "Boulangerie это булочная.",
+          "en": "La boulangerie is a bakery."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-009",
+      "kind": "word",
+      "before": "Mon fils a six ans, il va à l'",
+      "after": ".",
+      "options": [
+        "école",
+        "aéroport",
+        "hôtel"
+      ],
+      "accepted": [
+        "école"
+      ],
+      "translation": {
+        "ru": "Моему сыну шесть, он ходит в школу.",
+        "en": "My son is six, he goes to school."
+      },
+      "reason": {
+        "ru": "École это школа.",
+        "en": "L'école is school."
+      },
+      "mistakes": {
+        "aéroport": {
+          "ru": "Aéroport это аэропорт.",
+          "en": "L'aéroport is the airport."
+        },
+        "hôtel": {
+          "ru": "Hôtel это отель.",
+          "en": "Un hôtel is a hotel."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-010",
+      "kind": "word",
+      "before": "Le distributeur est au ",
+      "after": " de la rue, à l'angle.",
+      "options": [
+        "parc",
+        "centre",
+        "coin"
+      ],
+      "accepted": [
+        "coin"
+      ],
+      "translation": {
+        "ru": "Банкомат на углу улицы.",
+        "en": "The cash machine is on the corner of the street."
+      },
+      "reason": {
+        "ru": "Coin это угол.",
+        "en": "Le coin is the corner."
+      },
+      "mistakes": {
+        "parc": {
+          "ru": "Парк не часть угла.",
+          "en": "A park is not a corner."
+        },
+        "centre": {
+          "ru": "À l'angle это «на углу», а не в середине.",
+          "en": "À l'angle means “on the corner”, not in the middle."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oui, à côté de la poste.",
+        "Oui, des tomates.",
+        "Non, il est gentil."
+      ],
+      "accepted": [
+        "Oui, à côté de la poste."
+      ],
+      "say": "Il y a un supermarché près d'ici ?",
+      "translation": {
+        "ru": "Здесь рядом есть супермаркет?",
+        "en": "Is there a supermarket near here?"
+      },
+      "reason": {
+        "ru": "«Да, рядом с почтой.»",
+        "en": "“Yes, next to the post office.”"
+      },
+      "mistakes": {
+        "Oui, des tomates.": {
+          "ru": "Это «Да, помидоры.»",
+          "en": "This says “Yes, tomatoes.”"
+        },
+        "Non, il est gentil.": {
+          "ru": "Это «Нет, он добрый.»",
+          "en": "This says “No, he is kind.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Non, c'est loin.",
+        "Non, c'est fermé.",
+        "Oui, c'est cher."
+      ],
+      "accepted": [
+        "Non, c'est fermé."
+      ],
+      "say": "La bibliothèque est ouverte le dimanche ?",
+      "translation": {
+        "ru": "Библиотека открыта по воскресеньям?",
+        "en": "Is the library open on Sundays?"
+      },
+      "reason": {
+        "ru": "«Нет, закрыто.»",
+        "en": "“No, it is closed.”"
+      },
+      "mistakes": {
+        "Non, c'est loin.": {
+          "ru": "Это «Нет, далеко.»",
+          "en": "This says “No, it is far.”"
+        },
+        "Oui, c'est cher.": {
+          "ru": "Это «Да, дорого.»",
+          "en": "This says “Yes, it is expensive.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-013",
+      "kind": "listen",
+      "accepted": [
+        "La mairie est entre l'école et l'église."
+      ],
+      "extra": [
+        "le",
+        "entrée"
+      ],
+      "translation": {
+        "ru": "Мэрия между школой и церковью.",
+        "en": "The town hall is between the school and the church."
+      },
+      "reason": {
+        "ru": "Entre: «между».",
+        "en": "Entre is “between”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plx-014",
+      "kind": "listen",
+      "accepted": [
+        "Il travaille à l'hôpital depuis janvier."
+      ],
+      "extra": [
+        "au",
+        "hôtel"
+      ],
+      "translation": {
+        "ru": "Он работает в больнице с января.",
+        "en": "He has been working at the hospital since January."
+      },
+      "reason": {
+        "ru": "À l'hôpital: h молчит.",
+        "en": "À l'hôpital: the h is silent."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "skill": "fr.article.this",
+  "name": "ce, cette, ces",
+  "title": {
+    "ru": "Этот, эта, эти",
+    "en": "This and these"
+  },
+  "idea": {
+    "text": {
+      "ru": "Ce для «он», cette для «она», ces для многих. И «этот», и «тот» это одно слово.",
+      "en": "Ce for “he” words, cette for “she” words, ces for several. “This” and “that” are the same word."
+    },
+    "example": {
+      "text": "Combien coûte [ce] sac ?",
+      "translation": {
+        "ru": "Сколько стоит эта сумка?",
+        "en": "How much is this bag?"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Ce: «он».",
+        "en": "Ce: a “he” word."
+      },
+      "example": {
+        "text": "J'aime [ce] quartier.",
+        "translation": {
+          "ru": "Мне нравится этот район.",
+          "en": "I like this area."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Cet: «он» перед гласной или немой h.",
+        "en": "Cet: a “he” word before a vowel or a silent h."
+      },
+      "example": {
+        "text": "[Cet] hôtel est complet.",
+        "translation": {
+          "ru": "Этот отель заполнен.",
+          "en": "This hotel is full."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Cette: «она».",
+        "en": "Cette: a “she” word."
+      },
+      "example": {
+        "text": "[Cette] place est libre ?",
+        "translation": {
+          "ru": "Это место свободно?",
+          "en": "Is this seat free?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ces: много.",
+        "en": "Ces: several."
+      },
+      "example": {
+        "text": "[Ces] chaussures sont belles.",
+        "translation": {
+          "ru": "Эти туфли красивые.",
+          "en": "These shoes are beautiful."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Этот, эта, эти",
+        "en": "This, these"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "«он»",
+            "en": "a “he” word"
+          },
+          "base": "le train",
+          "form": "[ce] train"
+        },
+        {
+          "who": {
+            "ru": "«он», перед гласной",
+            "en": "“he”, before a vowel"
+          },
+          "base": "l'arbre",
+          "form": "[cet] arbre"
+        },
+        {
+          "who": {
+            "ru": "«она»",
+            "en": "a “she” word"
+          },
+          "base": "la ville",
+          "form": "[cette] ville"
+        },
+        {
+          "who": {
+            "ru": "«она», перед гласной",
+            "en": "“she”, before a vowel"
+          },
+          "base": "l'école",
+          "form": "[cette] école"
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "several"
+          },
+          "base": "les gens",
+          "form": "[ces] gens"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "О времени",
+        "en": "With time"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сегодня утром",
+            "en": "this morning"
+          },
+          "base": "le matin",
+          "form": "[ce] matin"
+        },
+        {
+          "who": {
+            "ru": "сегодня днём",
+            "en": "this afternoon"
+          },
+          "base": "l'après-midi",
+          "form": "[cet] après-midi"
+        },
+        {
+          "who": {
+            "ru": "сегодня вечером",
+            "en": "tonight"
+          },
+          "base": "le soir",
+          "form": "[ce] soir"
+        },
+        {
+          "who": {
+            "ru": "в этом году",
+            "en": "this year"
+          },
+          "base": "l'année",
+          "form": "[cette] année"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Этот, а не тот» говорят с -ci и -là: ce sac-ci, ce sac-là.",
+        "en": "To set “this” against “that” add -ci and -là: ce sac-ci, ce sac-là."
+      },
+      "example": {
+        "text": "Je préfère cette robe[-là].",
+        "translation": {
+          "ru": "Мне больше нравится вон то платье.",
+          "en": "I prefer that dress."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ces и ses звучат одинаково: «эти» и «его».",
+        "en": "Ces and ses sound the same: “these” and “his”."
+      },
+      "example": {
+        "text": "[Ces] clés sont à toi ?",
+        "translation": {
+          "ru": "Это твои ключи?",
+          "en": "Are these keys yours?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/determiners/demonstrative-ce-cet-cette-ces"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

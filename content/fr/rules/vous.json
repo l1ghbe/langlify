@@ -1,0 +1,219 @@
+{
+  "skill": "fr.sentence.vous",
+  "name": "tu, vous, toi",
+  "title": {
+    "ru": "«Ты» или «вы»?",
+    "en": "Tu or vous?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Tu это «ты», vous это «вы». Незнакомому взрослому всегда vous.",
+      "en": "French has two words for “you”: tu for friends and family, vous for everybody else."
+    },
+    "example": {
+      "text": "[Vous] parl[ez] russe ?",
+      "translation": {
+        "ru": "Вы говорите по-русски?",
+        "en": "Do you speak Russian?"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Tu: друзья, родные, дети, часто коллеги.",
+        "en": "Tu: friends, family, children, often colleagues."
+      },
+      "example": {
+        "text": "[Tu] viens avec nous ?",
+        "translation": {
+          "ru": "Ты идёшь с нами?",
+          "en": "Are you coming with us?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Vous: один незнакомый, продавец, врач, начальник.",
+        "en": "Vous: a stranger, a shop assistant, a doctor, your boss."
+      },
+      "example": {
+        "text": "[Vous] avez l'heure ?",
+        "translation": {
+          "ru": "Который час, не подскажете?",
+          "en": "Do you have the time?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Vous: несколько людей, даже друзей.",
+        "en": "Vous: several people, friends too."
+      },
+      "example": {
+        "text": "Les amis, [vous] êtes où ?",
+        "translation": {
+          "ru": "Друзья, вы где?",
+          "en": "Friends, where are you?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "На «ты» переходят вслух: on se tutoie ?",
+        "en": "People switch aloud: on se tutoie ?"
+      },
+      "example": {
+        "text": "On se [tutoie] ?",
+        "translation": {
+          "ru": "Перейдём на «ты»?",
+          "en": "Shall we say tu?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Одно и то же на «ты» и на «вы»",
+        "en": "The same thing with tu and with vous"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "пожалуйста",
+            "en": "please"
+          },
+          "base": "s'il te plaît",
+          "form": "s'il [vous] plaît"
+        },
+        {
+          "who": {
+            "ru": "как дела?",
+            "en": "how are you?"
+          },
+          "base": "tu vas bien ?",
+          "form": "[vous] allez bien ?"
+        },
+        {
+          "who": {
+            "ru": "а тебе, а вам?",
+            "en": "and you?"
+          },
+          "base": "et toi ?",
+          "form": "et [vous] ?"
+        },
+        {
+          "who": {
+            "ru": "извини, извините",
+            "en": "excuse me"
+          },
+          "base": "excuse-moi",
+          "form": "excusez-moi"
+        },
+        {
+          "who": {
+            "ru": "твой, ваш",
+            "en": "your"
+          },
+          "base": "ton livre",
+          "form": "[votre] livre"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "После et, avec, pour, chez",
+        "en": "After et, avec, pour, chez"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "me"
+          },
+          "base": "je",
+          "form": "avec [moi]"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you"
+          },
+          "base": "tu",
+          "form": "avec [toi]"
+        },
+        {
+          "who": {
+            "ru": "он",
+            "en": "him"
+          },
+          "base": "il",
+          "form": "avec [lui]"
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "her"
+          },
+          "base": "elle",
+          "form": "avec [elle]"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "us"
+          },
+          "base": "nous",
+          "form": "avec [nous]"
+        },
+        {
+          "who": {
+            "ru": "они",
+            "en": "them"
+          },
+          "base": "ils, elles",
+          "form": "avec [eux], avec [elles]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Начал с vous, так и продолжай: глагол и «ваш» тоже на vous.",
+        "en": "Once you start with vous, keep it: the verb and “your” follow."
+      },
+      "example": {
+        "text": "Vous avez [votre] billet ?",
+        "translation": {
+          "ru": "У вас есть ваш билет?",
+          "en": "Do you have your ticket?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В начале, чтобы выделить, говорят moi, je… и toi, tu…",
+        "en": "To stress who, people say moi, je… and toi, tu…"
+      },
+      "example": {
+        "text": "[Moi], je préfère le thé.",
+        "translation": {
+          "ru": "А я предпочитаю чай.",
+          "en": "Me, I prefer tea."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/pragmatics/tu-vs-vous-strategies",
+    "https://elon.io/grammar/french/pronouns/disjunctive-pronouns",
+    "https://elon.io/grammar/french/pronouns/subject"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

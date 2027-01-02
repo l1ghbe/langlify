@@ -1,0 +1,472 @@
+{
+  "skill": "fr.sentence.questions",
+  "sources": [
+    "https://elon.io/grammar/french/questions/three-forms-overview",
+    "https://elon.io/grammar/french/questions/est-ce-que-construction",
+    "https://elon.io/grammar/french/questions/inversion-rules",
+    "https://elon.io/grammar/french/syntax/t-euphonic",
+    "https://elon.io/grammar/french/adverbs/oui-non-si-bien"
+  ],
+  "exercises": [
+    {
+      "id": "fr-que-001",
+      "kind": "word",
+      "before": "",
+      "after": " vous avez des enfants ?",
+      "options": [
+        "Qu'est-ce que",
+        "Est-ce qui",
+        "Est-ce que"
+      ],
+      "accepted": [
+        "Est-ce que"
+      ],
+      "translation": {
+        "ru": "У вас есть дети?",
+        "en": "Do you have children?"
+      },
+      "reason": {
+        "ru": "Ответ «да» или «нет»: est-ce que.",
+        "en": "The answer is yes or no: est-ce que."
+      },
+      "mistakes": {
+        "Qu'est-ce que": {
+          "ru": "Qu'est-ce que это «что».",
+          "en": "Qu'est-ce que is “what”."
+        },
+        "Est-ce qui": {
+          "ru": "После est-ce стоит que.",
+          "en": "After est-ce comes que."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-002",
+      "kind": "word",
+      "before": "",
+      "after": " tu fais ce soir ?",
+      "options": [
+        "Qu'est-ce que",
+        "Est-ce que",
+        "Quel"
+      ],
+      "accepted": [
+        "Qu'est-ce que"
+      ],
+      "translation": {
+        "ru": "Что ты делаешь сегодня вечером?",
+        "en": "What are you doing tonight?"
+      },
+      "reason": {
+        "ru": "«Что» в начале: qu'est-ce que.",
+        "en": "“What” at the start: qu'est-ce que."
+      },
+      "mistakes": {
+        "Est-ce que": {
+          "ru": "Est-ce que ждёт «да» или «нет».",
+          "en": "Est-ce que expects yes or no."
+        },
+        "Quel": {
+          "ru": "Quel стоит перед предметом.",
+          "en": "Quel stands before a noun."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-003",
+      "kind": "word",
+      "before": "Parlez-",
+      "after": " français ?",
+      "options": [
+        "tu",
+        "vous",
+        "il"
+      ],
+      "accepted": [
+        "vous"
+      ],
+      "translation": {
+        "ru": "Вы говорите по-французски?",
+        "en": "Do you speak French?"
+      },
+      "reason": {
+        "ru": "Parlez это «вы».",
+        "en": "Parlez goes with vous."
+      },
+      "mistakes": {
+        "tu": {
+          "ru": "С tu: parles-tu.",
+          "en": "With tu: parles-tu."
+        },
+        "il": {
+          "ru": "С il: parle-t-il.",
+          "en": "With il: parle-t-il."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-004",
+      "kind": "word",
+      "before": "Où ",
+      "after": " tu habites ?",
+      "options": [
+        "est-ce que",
+        "qu'est-ce que",
+        "est-ce"
+      ],
+      "accepted": [
+        "est-ce que"
+      ],
+      "translation": {
+        "ru": "Где ты живёшь?",
+        "en": "Where do you live?"
+      },
+      "reason": {
+        "ru": "Où плюс est-ce que.",
+        "en": "Où plus est-ce que."
+      },
+      "mistakes": {
+        "qu'est-ce que": {
+          "ru": "Qu'est-ce que это «что».",
+          "en": "Qu'est-ce que is “what”."
+        },
+        "est-ce": {
+          "ru": "Без que не получится.",
+          "en": "Que cannot be left out."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-005",
+      "kind": "word",
+      "before": "Paul n'est pas là. ",
+      "after": " un téléphone ?",
+      "options": [
+        "A-il",
+        "A-t-il",
+        "As-t-il"
+      ],
+      "accepted": [
+        "A-t-il"
+      ],
+      "translation": {
+        "ru": "Поля нет. У него есть телефон?",
+        "en": "Paul is not here. Does he have a phone?"
+      },
+      "reason": {
+        "ru": "Две гласные разделяет -t-.",
+        "en": "A -t- separates the two vowels."
+      },
+      "mistakes": {
+        "A-il": {
+          "ru": "Между a и il нужна -t-.",
+          "en": "You need a -t- between a and il."
+        },
+        "As-t-il": {
+          "ru": "As говорят с tu.",
+          "en": "As goes with tu."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-006",
+      "kind": "word",
+      "before": "Tu n'aimes pas le chocolat ? — ",
+      "after": ", j'adore !",
+      "options": [
+        "Oui",
+        "Non",
+        "Si"
+      ],
+      "accepted": [
+        "Si"
+      ],
+      "translation": {
+        "ru": "Ты не любишь шоколад? — Люблю, обожаю!",
+        "en": "You do not like chocolate? — Yes, I love it!"
+      },
+      "reason": {
+        "ru": "На вопрос с «не» говорят si.",
+        "en": "You answer a negative question with si."
+      },
+      "mistakes": {
+        "Oui": {
+          "ru": "Oui отвечает на вопрос без «не».",
+          "en": "Oui answers a question without “not”."
+        },
+        "Non": {
+          "ru": "Non значило бы, что не любишь.",
+          "en": "Non would mean you do not."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-007",
+      "kind": "word",
+      "before": "",
+      "after": " est votre adresse ?",
+      "options": [
+        "Quel",
+        "Quelle",
+        "Quoi"
+      ],
+      "accepted": [
+        "Quelle"
+      ],
+      "translation": {
+        "ru": "Какой у вас адрес?",
+        "en": "What is your address?"
+      },
+      "reason": {
+        "ru": "Adresse это «она»: quelle.",
+        "en": "Adresse is a “she” word: quelle."
+      },
+      "mistakes": {
+        "Quel": {
+          "ru": "Quel говорят про «он».",
+          "en": "Quel is for a “he” word."
+        },
+        "Quoi": {
+          "ru": "Quoi не начинает вопрос.",
+          "en": "Quoi does not start a question."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-008",
+      "kind": "ending",
+      "before": "Est-ce ",
+      "after": "il y a une banque par ici ?",
+      "options": [
+        "que ",
+        "qui ",
+        "qu'"
+      ],
+      "accepted": [
+        "qu'"
+      ],
+      "translation": {
+        "ru": "Здесь где-нибудь есть банк?",
+        "en": "Is there a bank around here?"
+      },
+      "reason": {
+        "ru": "Que перед il: qu'il.",
+        "en": "Que before il: qu'il."
+      },
+      "mistakes": {
+        "que ": {
+          "ru": "Перед гласной e пропадает.",
+          "en": "The e drops out before a vowel."
+        },
+        "qui ": {
+          "ru": "Нужно que, а не «кто».",
+          "en": "It is que, not “who”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-009",
+      "kind": "word",
+      "before": "",
+      "after": " est-ce que tu pars ? — Dimanche.",
+      "options": [
+        "Quand",
+        "Comment",
+        "Combien"
+      ],
+      "accepted": [
+        "Quand"
+      ],
+      "translation": {
+        "ru": "Когда ты уезжаешь? — В воскресенье.",
+        "en": "When are you leaving? — On Sunday."
+      },
+      "reason": {
+        "ru": "День недели отвечает на quand.",
+        "en": "A weekday answers quand."
+      },
+      "mistakes": {
+        "Comment": {
+          "ru": "Comment это «как».",
+          "en": "Comment is “how”."
+        },
+        "Combien": {
+          "ru": "Combien это «сколько».",
+          "en": "Combien is “how much”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-010",
+      "kind": "word",
+      "before": "",
+      "after": " un verre d'eau ?",
+      "options": [
+        "Veux tu",
+        "Tu-veux",
+        "Veux-tu"
+      ],
+      "accepted": [
+        "Veux-tu"
+      ],
+      "translation": {
+        "ru": "Хочешь стакан воды?",
+        "en": "Would you like a glass of water?"
+      },
+      "reason": {
+        "ru": "Глагол впереди, через дефис.",
+        "en": "The verb comes first, with a hyphen."
+      },
+      "mistakes": {
+        "Veux tu": {
+          "ru": "Нужен дефис.",
+          "en": "The hyphen is missing."
+        },
+        "Tu-veux": {
+          "ru": "Дефис нужен, только когда глагол впереди.",
+          "en": "The hyphen appears only when the verb comes first."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-011",
+      "kind": "order",
+      "accepted": [
+        "Est-ce que vous acceptez les cartes ?"
+      ],
+      "extra": [
+        "qu'est-ce"
+      ],
+      "translation": {
+        "ru": "Вы принимаете карты?",
+        "en": "Do you take cards?"
+      },
+      "reason": {
+        "ru": "Est-ce que, потом обычный порядок слов.",
+        "en": "Est-ce que, then the normal word order."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-012",
+      "kind": "order",
+      "accepted": [
+        "À quelle heure est-ce que tu arrives ?"
+      ],
+      "extra": [
+        "quel"
+      ],
+      "translation": {
+        "ru": "Во сколько ты приезжаешь?",
+        "en": "What time do you arrive?"
+      },
+      "reason": {
+        "ru": "Heure это «она»: quelle.",
+        "en": "Heure is a “she” word: quelle."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-013",
+      "kind": "correct",
+      "accepted": [
+        "Où est-ce que tu travailles ?"
+      ],
+      "wrong": "Où est-ce qui tu travailles ?",
+      "translation": {
+        "ru": "Где ты работаешь?",
+        "en": "Where do you work?"
+      },
+      "reason": {
+        "ru": "Est-ce que, через que.",
+        "en": "It is est-ce que, with que."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-que-014",
+      "kind": "translate",
+      "accepted": [
+        "Est-ce que vous parlez anglais ?",
+        "Parlez-vous anglais ?",
+        "Vous parlez anglais ?"
+      ],
+      "hint": "vous, parler, anglais",
+      "translation": {
+        "ru": "Вы говорите по-английски?",
+        "en": "Do you speak English?"
+      },
+      "reason": {
+        "ru": "Подойдёт любой из трёх способов.",
+        "en": "Any of the three ways is fine."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "skill": "fr.sentence.mix",
+  "sources": [
+    "https://elon.io/grammar/french/articles/complete-reference",
+    "https://elon.io/grammar/french/syntax/word-order-overview"
+  ],
+  "exercises": [
+    {
+      "id": "fr-mix-001",
+      "kind": "word",
+      "before": "Ma mère ",
+      "after": " soixante-deux ans.",
+      "options": [
+        "est",
+        "fait",
+        "a"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Моей маме шестьдесят два года.",
+        "en": "My mother is sixty-two."
+      },
+      "reason": {
+        "ru": "Возраст: avoir.",
+        "en": "Age: avoir."
+      },
+      "mistakes": {
+        "est": {
+          "ru": "С être возраст не говорят.",
+          "en": "Age does not take être."
+        },
+        "fait": {
+          "ru": "Faire для погоды.",
+          "en": "Faire is for the weather."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-002",
+      "kind": "word",
+      "before": "Il n'y a pas ",
+      "after": " pain à la maison.",
+      "options": [
+        "de",
+        "du",
+        "des"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "Дома нет хлеба.",
+        "en": "There is no bread at home."
+      },
+      "reason": {
+        "ru": "После «нет»: de.",
+        "en": "After “not”: de."
+      },
+      "mistakes": {
+        "du": {
+          "ru": "Du после отрицания превращается в de.",
+          "en": "Du becomes de after a negative."
+        },
+        "des": {
+          "ru": "Des после отрицания превращается в de.",
+          "en": "Des becomes de after a negative."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-003",
+      "kind": "word",
+      "before": "Cette ",
+      "after": " maison est à vendre.",
+      "options": [
+        "grand",
+        "grande",
+        "grands"
+      ],
+      "accepted": [
+        "grande"
+      ],
+      "translation": {
+        "ru": "Этот большой дом продаётся.",
+        "en": "This big house is for sale."
+      },
+      "reason": {
+        "ru": "Maison это «она»: grande.",
+        "en": "Maison is a “she” word: grande."
+      },
+      "mistakes": {
+        "grand": {
+          "ru": "Grand для «он».",
+          "en": "Grand is for “he” words."
+        },
+        "grands": {
+          "ru": "Grands для многих «он».",
+          "en": "Grands is for several “he” words."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-004",
+      "kind": "word",
+      "before": "Nous ",
+      "after": " le petit déjeuner à l'hôtel.",
+      "options": [
+        "prenons",
+        "prenez",
+        "prennent"
+      ],
+      "accepted": [
+        "prenons"
+      ],
+      "translation": {
+        "ru": "Мы завтракаем в отеле.",
+        "en": "We have breakfast at the hotel."
+      },
+      "reason": {
+        "ru": "Nous prenons.",
+        "en": "Nous prenons."
+      },
+      "mistakes": {
+        "prenez": {
+          "ru": "Prenez говорят с vous.",
+          "en": "Prenez goes with vous."
+        },
+        "prennent": {
+          "ru": "Prennent говорят с ils.",
+          "en": "Prennent goes with ils."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-005",
+      "kind": "word",
+      "before": "Je vais ",
+      "after": " travail en voiture.",
+      "options": [
+        "à la",
+        "au",
+        "aux"
+      ],
+      "accepted": [
+        "au"
+      ],
+      "translation": {
+        "ru": "Я езжу на работу на машине.",
+        "en": "I go to work by car."
+      },
+      "reason": {
+        "ru": "Travail это «он»: au.",
+        "en": "Travail is a “he” word: au."
+      },
+      "mistakes": {
+        "à la": {
+          "ru": "À la для «она».",
+          "en": "À la is for “she” words."
+        },
+        "aux": {
+          "ru": "Aux для многих.",
+          "en": "Aux is for several."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-006",
+      "kind": "word",
+      "before": "Mes voisins lavent ",
+      "after": " voiture le dimanche.",
+      "options": [
+        "leurs",
+        "ses",
+        "leur"
+      ],
+      "accepted": [
+        "leur"
+      ],
+      "translation": {
+        "ru": "Мои соседи по воскресеньям моют свою машину.",
+        "en": "My neighbours wash their car on Sundays."
+      },
+      "reason": {
+        "ru": "Машина одна на всех: leur.",
+        "en": "One car for all of them: leur."
+      },
+      "mistakes": {
+        "leurs": {
+          "ru": "Leurs для нескольких вещей.",
+          "en": "Leurs is for several things."
+        },
+        "ses": {
+          "ru": "Ses значит «его» и стоит перед многими.",
+          "en": "Ses is “his” and goes before several things."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-007",
+      "kind": "word",
+      "before": "Vous ",
+      "after": " comment ?",
+      "options": [
+        "appelez vous",
+        "vous appelez",
+        "vous appelle"
+      ],
+      "accepted": [
+        "vous appelez"
+      ],
+      "translation": {
+        "ru": "Как вас зовут?",
+        "en": "What is your name?"
+      },
+      "reason": {
+        "ru": "Vous vous appelez.",
+        "en": "Vous vous appelez."
+      },
+      "mistakes": {
+        "appelez vous": {
+          "ru": "Второе vous стоит перед глаголом.",
+          "en": "The second vous goes before the verb."
+        },
+        "vous appelle": {
+          "ru": "Appelle говорят с il.",
+          "en": "Appelle goes with il."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-008",
+      "kind": "word",
+      "before": "Je voudrais ",
+      "after": " une table pour deux.",
+      "options": [
+        "réserve",
+        "réservez",
+        "réserver"
+      ],
+      "accepted": [
+        "réserver"
+      ],
+      "translation": {
+        "ru": "Я хотел бы забронировать стол на двоих.",
+        "en": "I would like to book a table for two."
+      },
+      "reason": {
+        "ru": "Второй глагол как в словаре.",
+        "en": "The second verb is as in the dictionary."
+      },
+      "mistakes": {
+        "réserve": {
+          "ru": "Réserve это «бронирую».",
+          "en": "Réserve is “I book”."
+        },
+        "réservez": {
+          "ru": "Réservez это «вы бронируете».",
+          "en": "Réservez is “you book”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-009",
+      "kind": "word",
+      "before": "Où ",
+      "after": " tu habites ?",
+      "options": [
+        "est-ce que",
+        "qu'est-ce que",
+        "quel"
+      ],
+      "accepted": [
+        "est-ce que"
+      ],
+      "translation": {
+        "ru": "Где ты живёшь?",
+        "en": "Where do you live?"
+      },
+      "reason": {
+        "ru": "Où est-ce que: вопрос о месте.",
+        "en": "Où est-ce que asks about a place."
+      },
+      "mistakes": {
+        "qu'est-ce que": {
+          "ru": "Qu'est-ce que это «что».",
+          "en": "Qu'est-ce que is “what”."
+        },
+        "quel": {
+          "ru": "Quel стоит перед предметом.",
+          "en": "Quel goes before a thing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-010",
+      "kind": "word",
+      "before": "Elle a deux ",
+      "after": " et un chien.",
+      "options": [
+        "cheval",
+        "chevals",
+        "chevaux"
+      ],
+      "accepted": [
+        "chevaux"
+      ],
+      "translation": {
+        "ru": "У неё две лошади и собака.",
+        "en": "She has two horses and a dog."
+      },
+      "reason": {
+        "ru": "Cheval, chevaux.",
+        "en": "Cheval, chevaux."
+      },
+      "mistakes": {
+        "cheval": {
+          "ru": "Лошадей две.",
+          "en": "There are two horses."
+        },
+        "chevals": {
+          "ru": "-al меняется на -aux.",
+          "en": "-al changes to -aux."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-011",
+      "kind": "order",
+      "accepted": [
+        "Est-ce que vous avez une chambre libre ?"
+      ],
+      "extra": [
+        "un"
+      ],
+      "translation": {
+        "ru": "У вас есть свободный номер?",
+        "en": "Do you have a free room?"
+      },
+      "reason": {
+        "ru": "Chambre это «она», а libre стоит после.",
+        "en": "Chambre is a “she” word, and libre comes after it."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-012",
+      "kind": "order",
+      "accepted": [
+        "Je ne travaille pas le samedi.",
+        "Le samedi je ne travaille pas."
+      ],
+      "extra": [
+        "non"
+      ],
+      "translation": {
+        "ru": "По субботам я не работаю.",
+        "en": "I do not work on Saturdays."
+      },
+      "reason": {
+        "ru": "Ne и pas вокруг глагола.",
+        "en": "Ne and pas go around the verb."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-013",
+      "kind": "correct",
+      "accepted": [
+        "Mes amis sont très gentils."
+      ],
+      "wrong": "Mes amis est très gentils.",
+      "translation": {
+        "ru": "Мои друзья очень добрые.",
+        "en": "My friends are very kind."
+      },
+      "reason": {
+        "ru": "Их много: sont.",
+        "en": "There are several: sont."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mix-014",
+      "kind": "translate",
+      "accepted": [
+        "Il y a une pharmacie près d'ici ?",
+        "Est-ce qu'il y a une pharmacie près d'ici ?",
+        "Y a-t-il une pharmacie près d'ici ?"
+      ],
+      "hint": "il y a, pharmacie, près, ici",
+      "translation": {
+        "ru": "Здесь рядом есть аптека?",
+        "en": "Is there a pharmacy near here?"
+      },
+      "reason": {
+        "ru": "Il y a: «есть».",
+        "en": "Il y a: “there is”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

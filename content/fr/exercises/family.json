@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.family",
+  "sources": [
+    "https://elon.io/grammar/french/expressions/family",
+    "https://elon.io/grammar/french/nouns/gender-overview"
+  ],
+  "exercises": [
+    {
+      "id": "fr-fam-001",
+      "kind": "word",
+      "before": "La sœur de ma mère est ma ",
+      "after": ".",
+      "options": [
+        "tante",
+        "cousine",
+        "nièce"
+      ],
+      "accepted": [
+        "tante"
+      ],
+      "translation": {
+        "ru": "Сестра моей мамы моя тётя.",
+        "en": "My mother's sister is my aunt."
+      },
+      "reason": {
+        "ru": "La tante это тётя.",
+        "en": "La tante is an aunt."
+      },
+      "mistakes": {
+        "cousine": {
+          "ru": "Cousine это дочь тёти.",
+          "en": "A cousine is the daughter of an aunt."
+        },
+        "nièce": {
+          "ru": "Nièce это племянница.",
+          "en": "Nièce is a niece."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-002",
+      "kind": "word",
+      "before": "Le père de mon père est mon ",
+      "after": ".",
+      "options": [
+        "oncle",
+        "grand-père",
+        "beau-père"
+      ],
+      "accepted": [
+        "grand-père"
+      ],
+      "translation": {
+        "ru": "Отец моего отца мой дедушка.",
+        "en": "My father's father is my grandfather."
+      },
+      "reason": {
+        "ru": "Дедушка: «большой отец».",
+        "en": "A grandfather."
+      },
+      "mistakes": {
+        "oncle": {
+          "ru": "Oncle это брат отца.",
+          "en": "An oncle is his brother."
+        },
+        "beau-père": {
+          "ru": "Beau-père это отец мужа или жены.",
+          "en": "A beau-père is the father of your husband or wife."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-003",
+      "kind": "word",
+      "before": "Ils ont deux enfants : un ",
+      "after": " et une fille.",
+      "options": [
+        "frère",
+        "mari",
+        "fils"
+      ],
+      "accepted": [
+        "fils"
+      ],
+      "translation": {
+        "ru": "У них двое детей: сын и дочь.",
+        "en": "They have two children: a son and a daughter."
+      },
+      "reason": {
+        "ru": "Fils и fille: сын и дочь.",
+        "en": "Fils and fille: son and daughter."
+      },
+      "mistakes": {
+        "frère": {
+          "ru": "Frère это брат.",
+          "en": "Frère is a brother."
+        },
+        "mari": {
+          "ru": "Mari это муж.",
+          "en": "Mari is a husband."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-004",
+      "kind": "word",
+      "before": "Julien est marié. Sa ",
+      "after": " s'appelle Inès.",
+      "options": [
+        "tante",
+        "femme",
+        "fille"
+      ],
+      "accepted": [
+        "femme"
+      ],
+      "translation": {
+        "ru": "Жюльен женат. Его жену зовут Инес.",
+        "en": "Julien is married. His wife is called Inès."
+      },
+      "reason": {
+        "ru": "Женат, значит есть жена: femme.",
+        "en": "He is married, so he has a wife: femme."
+      },
+      "mistakes": {
+        "tante": {
+          "ru": "Tante это тётя.",
+          "en": "Tante is an aunt."
+        },
+        "fille": {
+          "ru": "Fille это дочь.",
+          "en": "Fille is a daughter."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-005",
+      "kind": "word",
+      "before": "Le fils de ma sœur est mon ",
+      "after": ".",
+      "options": [
+        "cousin",
+        "oncle",
+        "neveu"
+      ],
+      "accepted": [
+        "neveu"
+      ],
+      "translation": {
+        "ru": "Сын моей сестры мой племянник.",
+        "en": "My sister's son is my nephew."
+      },
+      "reason": {
+        "ru": "Le neveu это племянник.",
+        "en": "Le neveu is a nephew."
+      },
+      "mistakes": {
+        "cousin": {
+          "ru": "Cousin это сын дяди или тёти.",
+          "en": "A cousin is the son of an uncle or aunt."
+        },
+        "oncle": {
+          "ru": "Oncle это дядя.",
+          "en": "Oncle is an uncle."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-006",
+      "kind": "word",
+      "before": "Mes ",
+      "after": " s'appellent Anne et Michel. Je suis leur fille.",
+      "options": [
+        "parents",
+        "enfants",
+        "mères"
+      ],
+      "accepted": [
+        "parents"
+      ],
+      "translation": {
+        "ru": "Моих родителей зовут Анн и Мишель. Я их дочь.",
+        "en": "My parents are called Anne and Michel. I am their daughter."
+      },
+      "reason": {
+        "ru": "Les parents это родители.",
+        "en": "Les parents are your mother and father."
+      },
+      "mistakes": {
+        "enfants": {
+          "ru": "Тогда я была бы их мамой.",
+          "en": "Then I would be their mother."
+        },
+        "mères": {
+          "ru": "Мама одна.",
+          "en": "You have one mother."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-007",
+      "kind": "word",
+      "before": "J'ai deux frères et une ",
+      "after": ".",
+      "options": [
+        "père",
+        "cousin",
+        "sœur"
+      ],
+      "accepted": [
+        "sœur"
+      ],
+      "translation": {
+        "ru": "У меня два брата и сестра.",
+        "en": "I have two brothers and a sister."
+      },
+      "reason": {
+        "ru": "Une: нужно слово «она».",
+        "en": "Une needs a “she” word."
+      },
+      "mistakes": {
+        "père": {
+          "ru": "Père это «он».",
+          "en": "Père is a “he” word."
+        },
+        "cousin": {
+          "ru": "Cousin это «он».",
+          "en": "Cousin is a “he” word."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-008",
+      "kind": "word",
+      "before": "Ma ",
+      "after": " a quatre-vingt-dix ans.",
+      "options": [
+        "grand-mère",
+        "fille",
+        "nièce"
+      ],
+      "accepted": [
+        "grand-mère"
+      ],
+      "translation": {
+        "ru": "Моей бабушке девяносто лет.",
+        "en": "My grandmother is ninety."
+      },
+      "reason": {
+        "ru": "В девяносто это бабушка.",
+        "en": "At ninety this is a grandmother."
+      },
+      "mistakes": {
+        "fille": {
+          "ru": "Fille это дочь.",
+          "en": "Fille is a daughter."
+        },
+        "nièce": {
+          "ru": "Nièce это племянница.",
+          "en": "Nièce is a niece."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-009",
+      "kind": "word",
+      "before": "Le dimanche, toute la ",
+      "after": " mange chez nous.",
+      "options": [
+        "femme",
+        "famille",
+        "tante"
+      ],
+      "accepted": [
+        "famille"
+      ],
+      "translation": {
+        "ru": "По воскресеньям вся семья обедает у нас.",
+        "en": "On Sundays the whole family eats at our place."
+      },
+      "reason": {
+        "ru": "Toute la famille это «вся семья».",
+        "en": "Toute la famille is “the whole family”."
+      },
+      "mistakes": {
+        "femme": {
+          "ru": "Femme это жена.",
+          "en": "Femme is a wife."
+        },
+        "tante": {
+          "ru": "Tante это тётя.",
+          "en": "Tante is an aunt."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-010",
+      "kind": "word",
+      "before": "Le fils de mon oncle est mon ",
+      "after": ".",
+      "options": [
+        "cousin",
+        "neveu",
+        "frère"
+      ],
+      "accepted": [
+        "cousin"
+      ],
+      "translation": {
+        "ru": "Сын моего дяди мой двоюродный брат.",
+        "en": "My uncle's son is my cousin."
+      },
+      "reason": {
+        "ru": "Le cousin это кузен.",
+        "en": "Le cousin is a cousin."
+      },
+      "mistakes": {
+        "neveu": {
+          "ru": "Neveu это сын брата или сестры.",
+          "en": "A neveu is the son of a brother or sister."
+        },
+        "frère": {
+          "ru": "Frère это родной брат.",
+          "en": "Frère is a brother."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oui, un chat.",
+        "Oui, une sœur.",
+        "Non, je suis marié."
+      ],
+      "accepted": [
+        "Oui, une sœur."
+      ],
+      "say": "Tu as des frères et sœurs ?",
+      "translation": {
+        "ru": "У тебя есть братья или сёстры?",
+        "en": "Do you have brothers or sisters?"
+      },
+      "reason": {
+        "ru": "«Да, сестра.»",
+        "en": "“Yes, a sister.”"
+      },
+      "mistakes": {
+        "Oui, un chat.": {
+          "ru": "Это «Да, кот.»",
+          "en": "This says “Yes, a cat.”"
+        },
+        "Non, je suis marié.": {
+          "ru": "Это «Нет, я женат.»",
+          "en": "This says “No, I am married.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Non, c'est mon neveu.",
+        "Oui, c'est mon fils.",
+        "Non, c'est ma nièce."
+      ],
+      "accepted": [
+        "Non, c'est ma nièce."
+      ],
+      "say": "C'est ta fille sur la photo ?",
+      "translation": {
+        "ru": "Это твоя дочь на фото?",
+        "en": "Is that your daughter in the photo?"
+      },
+      "reason": {
+        "ru": "«Нет, племянница.» На фото девочка.",
+        "en": "“No, my niece.” There is a girl in the photo."
+      },
+      "mistakes": {
+        "Non, c'est mon neveu.": {
+          "ru": "Это «Нет, племянник.» А на фото девочка.",
+          "en": "This says “No, my nephew.” But there is a girl in the photo."
+        },
+        "Oui, c'est mon fils.": {
+          "ru": "Это «Да, мой сын.»",
+          "en": "This says “Yes, it is my son.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-013",
+      "kind": "listen",
+      "accepted": [
+        "Mon frère et sa femme habitent à Nice."
+      ],
+      "extra": [
+        "ma",
+        "son"
+      ],
+      "translation": {
+        "ru": "Мой брат с женой живут в Ницце.",
+        "en": "My brother and his wife live in Nice."
+      },
+      "reason": {
+        "ru": "Femme звучит «фам».",
+        "en": "Femme sounds like “fam”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-fam-014",
+      "kind": "listen",
+      "accepted": [
+        "Ses enfants s'appellent Louis et Zoé."
+      ],
+      "extra": [
+        "ces",
+        "appelle"
+      ],
+      "translation": {
+        "ru": "Его детей зовут Луи и Зоэ.",
+        "en": "His children are called Louis and Zoé."
+      },
+      "reason": {
+        "ru": "В ses enfants слышно «з» на стыке.",
+        "en": "In ses enfants you hear a “z” between the words."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

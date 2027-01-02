@@ -1,0 +1,206 @@
+{
+  "skill": "fr.article.place",
+  "name": "un petit café noir",
+  "title": {
+    "ru": "Перед словом или после?",
+    "en": "Before or after the noun?"
+  },
+  "idea": {
+    "text": {
+      "ru": "По-русски «чёрный кофе», по-французски «кофе чёрный». Но короткие частые слова идут вперёд.",
+      "en": "English puts the describing word first. French puts most of them after the noun, and a few short ones before."
+    },
+    "example": {
+      "text": "Un [petit] café [noir].",
+      "translation": {
+        "ru": "Маленький чёрный кофе.",
+        "en": "A small black coffee."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "После: цвет, форма, страна и почти всё остальное.",
+        "en": "After: colour, shape, country and nearly everything else."
+      },
+      "example": {
+        "text": "Une cuisine [italienne].",
+        "translation": {
+          "ru": "Итальянская кухня.",
+          "en": "Italian cooking."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Перед: красивый, молодой, старый, новый, хороший, плохой, большой, маленький.",
+        "en": "Before: beautiful, young, old, new, good, bad, big, small."
+      },
+      "example": {
+        "text": "Une [bonne] soupe.",
+        "translation": {
+          "ru": "Хороший суп.",
+          "en": "A good soup."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Перед: первый, второй, последний, другой.",
+        "en": "Before: first, second, last, other."
+      },
+      "example": {
+        "text": "C'est le [dernier] train.",
+        "translation": {
+          "ru": "Это последний поезд.",
+          "en": "It is the last train."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Идут вперёд",
+        "en": "These go first"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "красивый",
+            "en": "beautiful"
+          },
+          "base": "beau, belle",
+          "form": "un [beau] jardin"
+        },
+        {
+          "who": {
+            "ru": "молодой, старый",
+            "en": "young, old"
+          },
+          "base": "jeune, vieux",
+          "form": "une [jeune] femme"
+        },
+        {
+          "who": {
+            "ru": "новый",
+            "en": "new"
+          },
+          "base": "nouveau, nouvelle",
+          "form": "un [nouveau] voisin"
+        },
+        {
+          "who": {
+            "ru": "хороший, плохой",
+            "en": "good, bad"
+          },
+          "base": "bon, mauvais",
+          "form": "un [bon] film"
+        },
+        {
+          "who": {
+            "ru": "большой, маленький",
+            "en": "big, small"
+          },
+          "base": "grand, petit",
+          "form": "une [petite] ville"
+        },
+        {
+          "who": {
+            "ru": "другой",
+            "en": "other"
+          },
+          "base": "autre",
+          "form": "une [autre] table"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Особая форма перед гласной",
+        "en": "A special form before a vowel"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "красивый",
+            "en": "beautiful"
+          },
+          "base": "un beau jardin",
+          "form": "un [bel] hôtel"
+        },
+        {
+          "who": {
+            "ru": "новый",
+            "en": "new"
+          },
+          "base": "un nouveau sac",
+          "form": "un [nouvel] ami"
+        },
+        {
+          "who": {
+            "ru": "старый",
+            "en": "old"
+          },
+          "base": "un vieux livre",
+          "form": "un [vieil] homme",
+          "note": {
+            "ru": "только перед словом «он»",
+            "en": "only before a “he” word"
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Un grand homme это «великий человек», а высокий: un homme grand.",
+        "en": "Un grand homme is “a great man”. A tall one is un homme grand."
+      },
+      "example": {
+        "text": "Mon frère est un homme [grand].",
+        "translation": {
+          "ru": "Мой брат высокий мужчина.",
+          "en": "My brother is a tall man."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Cher перед словом это «милый, дорогой сердцу», а после слова «дорогой по цене».",
+        "en": "Cher before the noun is “dear”, after it “expensive”."
+      },
+      "example": {
+        "text": "Un restaurant [cher].",
+        "translation": {
+          "ru": "Дорогой ресторан.",
+          "en": "An expensive restaurant."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Des перед таким словом часто становится de: de beaux yeux.",
+        "en": "Before such a word des often becomes de: de beaux yeux."
+      },
+      "example": {
+        "text": "Il y a [de] belles plages.",
+        "translation": {
+          "ru": "Здесь есть красивые пляжи.",
+          "en": "There are beautiful beaches."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/adjectives/position-before-after",
+    "https://elon.io/grammar/french/adjectives/meaning-by-position"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

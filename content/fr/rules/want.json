@@ -1,0 +1,214 @@
+{
+  "skill": "fr.verb.want",
+  "name": "je veux, je peux, je dois",
+  "title": {
+    "ru": "Хочу, могу, должен",
+    "en": "I want, I can, I must"
+  },
+  "idea": {
+    "text": {
+      "ru": "Три глагола, после которых второй остаётся как в словаре: je veux dormir.",
+      "en": "Three verbs, and the next one stays as in the dictionary: je veux dormir."
+    },
+    "example": {
+      "text": "Je [veux] dormir.",
+      "translation": {
+        "ru": "Я хочу спать.",
+        "en": "I want to sleep."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Vouloir: хочу. Вежливо: je voudrais.",
+        "en": "Vouloir: I want. Politely: je voudrais."
+      },
+      "example": {
+        "text": "Tu [veux] un café ?",
+        "translation": {
+          "ru": "Хочешь кофе?",
+          "en": "Do you want a coffee?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Pouvoir: могу, можно.",
+        "en": "Pouvoir: can, may."
+      },
+      "example": {
+        "text": "On [peut] entrer ?",
+        "translation": {
+          "ru": "Можно войти?",
+          "en": "May we come in?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Devoir: должен, надо.",
+        "en": "Devoir: must, have to."
+      },
+      "example": {
+        "text": "Je [dois] partir.",
+        "translation": {
+          "ru": "Мне надо идти.",
+          "en": "I have to go."
+        }
+      }
+    }
+  ],
+  "conjugations": [
+    {
+      "persons": [
+        {
+          "word": "je",
+          "meaning": {
+            "ru": "я",
+            "en": "I"
+          },
+          "form": "sg:1"
+        },
+        {
+          "word": "tu",
+          "meaning": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "form": "sg:2"
+        },
+        {
+          "word": "il, elle, on",
+          "meaning": {
+            "ru": "он, она, «мы» в речи",
+            "en": "he, she, and “we” in speech"
+          },
+          "form": "sg:3"
+        },
+        {
+          "word": "nous",
+          "meaning": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "form": "pl:1"
+        },
+        {
+          "word": "vous",
+          "meaning": {
+            "ru": "вы",
+            "en": "you, polite or many"
+          },
+          "form": "pl:2"
+        },
+        {
+          "word": "ils, elles",
+          "meaning": {
+            "ru": "они",
+            "en": "they"
+          },
+          "form": "pl:3"
+        }
+      ],
+      "verbs": [
+        {
+          "verb": "vouloir",
+          "meaning": {
+            "ru": "хотеть",
+            "en": "to want"
+          },
+          "note": {
+            "ru": "Внутри eu, но у nous и vous остаётся ou.",
+            "en": "Inside is eu, but nous and vous keep ou."
+          },
+          "forms": [
+            "[veux]",
+            "[veux]",
+            "[veut]",
+            "[voul]ons",
+            "[voul]ez",
+            "[veul]ent"
+          ]
+        },
+        {
+          "verb": "pouvoir",
+          "meaning": {
+            "ru": "мочь",
+            "en": "can"
+          },
+          "note": {
+            "ru": "Точно как vouloir.",
+            "en": "Exactly like vouloir."
+          },
+          "forms": [
+            "[peux]",
+            "[peux]",
+            "[peut]",
+            "[pouv]ons",
+            "[pouv]ez",
+            "[peuv]ent"
+          ]
+        },
+        {
+          "verb": "devoir",
+          "meaning": {
+            "ru": "быть должным",
+            "en": "must"
+          },
+          "note": {
+            "ru": "Ещё это «быть должным деньги»: je dois dix euros.",
+            "en": "It is also “to owe”: je dois dix euros."
+          },
+          "forms": [
+            "[dois]",
+            "[dois]",
+            "[doit]",
+            "[dev]ons",
+            "[dev]ez",
+            "[doiv]ent"
+          ]
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Умею плавать» это savoir, а не pouvoir: je sais nager.",
+        "en": "“I can swim” as a skill is savoir: je sais nager."
+      },
+      "example": {
+        "text": "Je [sais] nager.",
+        "translation": {
+          "ru": "Я умею плавать.",
+          "en": "I can swim."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ne и pas стоят вокруг первого глагола.",
+        "en": "Ne and pas go around the first verb."
+      },
+      "example": {
+        "text": "Je ne [peux] pas venir.",
+        "translation": {
+          "ru": "Я не могу прийти.",
+          "en": "I cannot come."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/present-indicative/vouloir",
+    "https://elon.io/grammar/french/verbs/present-indicative/pouvoir",
+    "https://elon.io/grammar/french/verbs/present-indicative/devoir",
+    "https://elon.io/grammar/french/verbs/present-indicative/modal-verbs-overview"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

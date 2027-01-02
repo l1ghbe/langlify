@@ -65,6 +65,121 @@
           ]
         }
       ]
+    },
+    {
+      "code": "A1",
+      "title": {
+        "ru": "Самое нужное",
+        "en": "The basics"
+      },
+      "about": {
+        "ru": "Расскажешь о себе, семье и своём дне, закажешь еду, поймёшь цену, спросишь дорогу и скажешь, что любишь.",
+        "en": "Talk about yourself, your family and your day, order food, understand a price, ask the way and say what you like."
+      },
+      "start": {
+        "ru": "Знаю несколько слов",
+        "en": "I know a few words"
+      },
+      "stages": [
+        {
+          "title": {
+            "ru": "Познакомиться",
+            "en": "Meet people"
+          },
+          "parts": [
+            "fr.words.about",
+            "fr.words.nations",
+            "fr.verb.present",
+            "fr.verb.etre",
+            "fr.sentence.vous",
+            "fr.words.ask",
+            "fr.sentence.questions",
+            "fr.sentence.not"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Рассказать о семье и доме",
+            "en": "Talk about your family and home"
+          },
+          "parts": [
+            "fr.words.family",
+            "fr.article.gender",
+            "fr.article.possessive",
+            "fr.words.looks",
+            "fr.article.adjectives",
+            "fr.words.home",
+            "fr.words.colours",
+            "fr.article.place",
+            "fr.verb.ilya"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Заказать и купить",
+            "en": "Order and buy"
+          },
+          "parts": [
+            "fr.words.food",
+            "fr.article.some",
+            "fr.verb.want",
+            "fr.words.numbers",
+            "fr.words.seventy",
+            "fr.words.prices",
+            "fr.article.plural",
+            "fr.words.shopping",
+            "fr.article.this"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Договориться и доехать",
+            "en": "Make plans and get there"
+          },
+          "parts": [
+            "fr.words.time",
+            "fr.words.dates",
+            "fr.verb.irregular",
+            "fr.words.town",
+            "fr.words.places",
+            "fr.sentence.prepositions",
+            "fr.verb.plans"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Рассказать о своём дне",
+            "en": "Talk about your day"
+          },
+          "parts": [
+            "fr.words.work",
+            "fr.verb.groups",
+            "fr.verb.reflexive",
+            "fr.words.health"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Поговорить о том, что нравится",
+            "en": "Talk about what you like"
+          },
+          "parts": [
+            "fr.verb.like",
+            "fr.words.leisure",
+            "fr.words.weather",
+            "fr.words.messages"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Собрать всё вместе",
+            "en": "Put it all together"
+          },
+          "parts": [
+            "fr.sentence.mix"
+          ]
+        }
+      ]
     }
   ],
   "sections": [
@@ -178,16 +293,16 @@
       "topics": [
         {
           "code": "fr.article.gender",
-          "name": "le, la, l'",
+          "name": "le, la, les, des",
           "title": {
             "ru": "Он или она?",
             "en": "Which “the”?"
           },
           "example": {
-            "text": "[Le] livre et [la] table.",
+            "text": "[Les] enfants et [des] amis.",
             "translation": {
-              "ru": "Книга и стол.",
-              "en": "The book and the table."
+              "ru": "Дети и друзья.",
+              "en": "The children and some friends."
             }
           },
           "parts": [
@@ -197,6 +312,14 @@
               "title": {
                 "ru": "Первое знакомство",
                 "en": "First look"
+              }
+            },
+            {
+              "code": "fr.article.gender",
+              "level": "A1",
+              "title": {
+                "ru": "Les, l' и подсказки в конце слова",
+                "en": "Les, l' and clues in the ending"
               }
             }
           ]
@@ -219,6 +342,334 @@
             {
               "code": "fr.article.un",
               "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "fr.article.possessive",
+          "name": "mon, ma, mes",
+          "title": {
+            "ru": "Мой, твой, его",
+            "en": "My, your, his"
+          },
+          "example": {
+            "text": "[Ma] sœur et [mes] parents.",
+            "translation": {
+              "ru": "Моя сестра и мои родители.",
+              "en": "My sister and my parents."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.article.possessive",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.article.adjectives",
+          "name": "petit, petite",
+          "title": {
+            "ru": "Какой он? Какая она?",
+            "en": "What is it like?"
+          },
+          "example": {
+            "text": "Une peti[te] maison.",
+            "translation": {
+              "ru": "Маленький дом.",
+              "en": "A small house."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.article.adjectives",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.article.place",
+          "name": "un petit café noir",
+          "title": {
+            "ru": "Перед словом или после?",
+            "en": "Before or after the noun?"
+          },
+          "example": {
+            "text": "Un [petit] café [noir].",
+            "translation": {
+              "ru": "Маленький чёрный кофе.",
+              "en": "A small black coffee."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.article.place",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.article.some",
+          "name": "du, de la, pas de",
+          "title": {
+            "ru": "Сколько-то: хлеба, воды, сыра",
+            "en": "Some bread, some water"
+          },
+          "example": {
+            "text": "Je prends [du] pain.",
+            "translation": {
+              "ru": "Я возьму хлеба.",
+              "en": "I will have some bread."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.article.some",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.article.plural",
+          "name": "les livres, les journaux",
+          "title": {
+            "ru": "Когда их много",
+            "en": "More than one"
+          },
+          "example": {
+            "text": "Les livre[s] sont sur la table.",
+            "translation": {
+              "ru": "Книги на столе.",
+              "en": "The books are on the table."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.article.plural",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.article.this",
+          "name": "ce, cette, ces",
+          "title": {
+            "ru": "Этот, эта, эти",
+            "en": "This and these"
+          },
+          "example": {
+            "text": "[Ce] livre et [cette] carte.",
+            "translation": {
+              "ru": "Эта книга и эта карта.",
+              "en": "This book and this map."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.article.this",
+              "level": "A1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "fr.verbs",
+      "title": {
+        "ru": "Глаголы",
+        "en": "Verbs"
+      },
+      "about": {
+        "ru": "Кто действует и когда: сейчас, вчера, завтра.",
+        "en": "Who does it and when: now, yesterday, tomorrow."
+      },
+      "topics": [
+        {
+          "code": "fr.verb.present",
+          "name": "je parle",
+          "title": {
+            "ru": "Что я делаю?",
+            "en": "What do I do?"
+          },
+          "example": {
+            "text": "Je parl[e] français.",
+            "translation": {
+              "ru": "Я говорю по-французски.",
+              "en": "I speak French."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.present",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.etre",
+          "name": "être, avoir",
+          "title": {
+            "ru": "Быть и иметь",
+            "en": "To be and to have"
+          },
+          "example": {
+            "text": "Je [suis] fatigué et j'[ai] faim.",
+            "translation": {
+              "ru": "Я устал и хочу есть.",
+              "en": "I am tired and hungry."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.etre",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.ilya",
+          "name": "il y a, c'est, il est",
+          "title": {
+            "ru": "«Там есть», «это», «он»",
+            "en": "There is, this is, it is"
+          },
+          "example": {
+            "text": "[Il y a] une boulangerie ici.",
+            "translation": {
+              "ru": "Здесь есть булочная.",
+              "en": "There is a bakery here."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.ilya",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.want",
+          "name": "je veux, je peux, je dois",
+          "title": {
+            "ru": "Хочу, могу, должен",
+            "en": "I want, I can, I must"
+          },
+          "example": {
+            "text": "Je [veux] dormir.",
+            "translation": {
+              "ru": "Я хочу спать.",
+              "en": "I want to sleep."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.want",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.irregular",
+          "name": "je vais, je fais, je prends",
+          "title": {
+            "ru": "Самые нужные упрямцы",
+            "en": "The most useful rebels"
+          },
+          "example": {
+            "text": "Je [vais] au travail.",
+            "translation": {
+              "ru": "Я иду на работу.",
+              "en": "I am going to work."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.irregular",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.plans",
+          "name": "je vais partir",
+          "title": {
+            "ru": "Что я собираюсь делать",
+            "en": "What I am going to do"
+          },
+          "example": {
+            "text": "Je [vais] manger.",
+            "translation": {
+              "ru": "Я сейчас поем.",
+              "en": "I am going to eat."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.plans",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.groups",
+          "name": "finir, attendre, partir",
+          "title": {
+            "ru": "Глаголы на -ir и -re",
+            "en": "Verbs in -ir and -re"
+          },
+          "example": {
+            "text": "Je fini[s] à six heures.",
+            "translation": {
+              "ru": "Я заканчиваю в шесть.",
+              "en": "I finish at six."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.groups",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.reflexive",
+          "name": "je me lève",
+          "title": {
+            "ru": "Встаю, моюсь, ложусь",
+            "en": "I get up, I wash, I go to bed"
+          },
+          "example": {
+            "text": "Je [me] lève à sept heures.",
+            "translation": {
+              "ru": "Я встаю в семь.",
+              "en": "I get up at seven."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.reflexive",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.like",
+          "name": "j'aime nager",
+          "title": {
+            "ru": "Люблю, играю, занимаюсь",
+            "en": "I like, I play, I do"
+          },
+          "example": {
+            "text": "J'aime [nager].",
+            "translation": {
+              "ru": "Я люблю плавать.",
+              "en": "I like swimming."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.like",
+              "level": "A1"
             }
           ]
         }
@@ -258,16 +709,16 @@
         },
         {
           "code": "fr.sentence.questions",
-          "name": "qui ? où ? quand ?",
+          "name": "est-ce que, parles-tu",
           "title": {
             "ru": "Спросить",
             "en": "Ask a question"
           },
           "example": {
-            "text": "[Où] est la gare ?",
+            "text": "[Est-ce que] tu parles allemand ?",
             "translation": {
-              "ru": "Где вокзал?",
-              "en": "Where is the station?"
+              "ru": "Ты говоришь по-немецки?",
+              "en": "Do you speak German?"
             }
           },
           "parts": [
@@ -277,6 +728,102 @@
               "title": {
                 "ru": "Кто, что, где, когда",
                 "en": "Who, what, where, when"
+              }
+            },
+            {
+              "code": "fr.sentence.questions",
+              "level": "A1",
+              "title": {
+                "ru": "Три способа задать вопрос",
+                "en": "Three ways to ask"
+              }
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.vous",
+          "name": "tu, vous, toi",
+          "title": {
+            "ru": "«Ты» или «вы»?",
+            "en": "Tu or vous?"
+          },
+          "example": {
+            "text": "[Vous] parl[ez] russe ?",
+            "translation": {
+              "ru": "Вы говорите по-русски?",
+              "en": "Do you speak Russian?"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.vous",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.not",
+          "name": "ne… pas, pas de",
+          "title": {
+            "ru": "Сказать «нет»",
+            "en": "Say no"
+          },
+          "example": {
+            "text": "Je [ne] fume [pas].",
+            "translation": {
+              "ru": "Я не курю.",
+              "en": "I do not smoke."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.not",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.prepositions",
+          "name": "à, de, en, chez",
+          "title": {
+            "ru": "Куда, откуда, у кого",
+            "en": "To, from, at somebody's"
+          },
+          "example": {
+            "text": "Je vais [au] marché.",
+            "translation": {
+              "ru": "Я иду на рынок.",
+              "en": "I am going to the market."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.prepositions",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.mix",
+          "name": "tout A1",
+          "title": {
+            "ru": "Всё вместе: кто, что и как",
+            "en": "All together: who, what and how"
+          },
+          "example": {
+            "text": "[Le] train part [à] huit heures.",
+            "translation": {
+              "ru": "Поезд отправляется в восемь.",
+              "en": "The train leaves at eight."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.mix",
+              "level": "A1",
+              "title": {
+                "ru": "Глагол, артикль, «какой»",
+                "en": "The verb, the article, the describing word"
               }
             }
           ]
@@ -359,16 +906,16 @@
         },
         {
           "code": "fr.words.numbers",
-          "name": "zéro, un, deux",
+          "name": "onze, vingt, soixante",
           "title": {
             "ru": "Числа",
             "en": "Numbers"
           },
           "example": {
-            "text": "Une table pour [deux].",
+            "text": "Il y a [vingt] personnes.",
             "translation": {
-              "ru": "Столик на двоих.",
-              "en": "A table for two."
+              "ru": "Здесь двадцать человек.",
+              "en": "There are twenty people."
             }
           },
           "parts": [
@@ -379,6 +926,434 @@
                 "ru": "От нуля до десяти",
                 "en": "From zero to ten"
               }
+            },
+            {
+              "code": "fr.words.numbers",
+              "level": "A1",
+              "title": {
+                "ru": "От 11 до 69",
+                "en": "From 11 to 69"
+              }
+            }
+          ]
+        },
+        {
+          "code": "fr.words.about",
+          "name": "parler de soi",
+          "title": {
+            "ru": "О себе",
+            "en": "About me"
+          },
+          "example": {
+            "text": "J'ai trente [ans].",
+            "translation": {
+              "ru": "Мне тридцать лет.",
+              "en": "I am thirty."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.about",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.nations",
+          "name": "français, italienne",
+          "title": {
+            "ru": "Кто откуда: страны и люди",
+            "en": "Where people are from"
+          },
+          "example": {
+            "text": "Mon voisin est [français].",
+            "translation": {
+              "ru": "Мой сосед француз.",
+              "en": "My neighbour is French."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.nations",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.ask",
+          "name": "comment dit-on ?",
+          "title": {
+            "ru": "Если что-то непонятно",
+            "en": "When you do not understand"
+          },
+          "example": {
+            "text": "Vous pouvez [répéter] ?",
+            "translation": {
+              "ru": "Можете повторить?",
+              "en": "Can you repeat?"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.ask",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.family",
+          "name": "la famille",
+          "title": {
+            "ru": "Семья",
+            "en": "Family"
+          },
+          "example": {
+            "text": "Ma [mère] s'appelle Claire.",
+            "translation": {
+              "ru": "Мою маму зовут Клер.",
+              "en": "My mother is called Claire."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.family",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.looks",
+          "name": "comment est-il ?",
+          "title": {
+            "ru": "Внешность и характер",
+            "en": "Looks and character"
+          },
+          "example": {
+            "text": "Mon fils est [grand].",
+            "translation": {
+              "ru": "Мой сын высокий.",
+              "en": "My son is tall."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.looks",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.home",
+          "name": "la maison",
+          "title": {
+            "ru": "Дом и мебель",
+            "en": "Home and furniture"
+          },
+          "example": {
+            "text": "Je suis à la [maison].",
+            "translation": {
+              "ru": "Я дома.",
+              "en": "I am at home."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.home",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.colours",
+          "name": "les couleurs",
+          "title": {
+            "ru": "Цвета",
+            "en": "Colours"
+          },
+          "example": {
+            "text": "La tomate est [rouge].",
+            "translation": {
+              "ru": "Помидор красный.",
+              "en": "The tomato is red."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.colours",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.food",
+          "name": "manger et boire",
+          "title": {
+            "ru": "Еда и кафе",
+            "en": "Food and cafés"
+          },
+          "example": {
+            "text": "Un verre d'[eau], s'il vous plaît.",
+            "translation": {
+              "ru": "Стакан воды, пожалуйста.",
+              "en": "A glass of water, please."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.food",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.seventy",
+          "name": "70, 80, 90",
+          "title": {
+            "ru": "Знаменитые 70, 80, 90",
+            "en": "The famous 70, 80, 90"
+          },
+          "example": {
+            "text": "[Quatre-vingts] euros.",
+            "translation": {
+              "ru": "Восемьдесят евро.",
+              "en": "Eighty euros."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.seventy",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.prices",
+          "name": "cent, mille, l'année",
+          "title": {
+            "ru": "Цены, сотни и годы",
+            "en": "Prices, hundreds and years"
+          },
+          "example": {
+            "text": "La chambre coûte [cent] euros.",
+            "translation": {
+              "ru": "Номер стоит сто евро.",
+              "en": "The room costs a hundred euros."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.prices",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.shopping",
+          "name": "faire les courses",
+          "title": {
+            "ru": "Покупки",
+            "en": "Shopping"
+          },
+          "example": {
+            "text": "Le [magasin] ouvre à dix heures.",
+            "translation": {
+              "ru": "Магазин открывается в десять.",
+              "en": "The shop opens at ten."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.shopping",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.time",
+          "name": "l'heure",
+          "title": {
+            "ru": "Время и дни недели",
+            "en": "Time and weekdays"
+          },
+          "example": {
+            "text": "Quelle [heure] est-il ?",
+            "translation": {
+              "ru": "Который час?",
+              "en": "What time is it?"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.time",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.dates",
+          "name": "les mois",
+          "title": {
+            "ru": "Месяцы и даты",
+            "en": "Months and dates"
+          },
+          "example": {
+            "text": "En quel [mois] sommes-nous ?",
+            "translation": {
+              "ru": "Какой сейчас месяц?",
+              "en": "What month is it?"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.dates",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.town",
+          "name": "la ville",
+          "title": {
+            "ru": "Город и дорога",
+            "en": "The town and the way"
+          },
+          "example": {
+            "text": "Il habite [rue] Pasteur.",
+            "translation": {
+              "ru": "Он живёт на улице Пастера.",
+              "en": "He lives in rue Pasteur."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.town",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.places",
+          "name": "la mairie, la poste",
+          "title": {
+            "ru": "Места в городе",
+            "en": "Places in a town"
+          },
+          "example": {
+            "text": "Le [supermarché] ferme à vingt et une heures.",
+            "translation": {
+              "ru": "Супермаркет закрывается в девять вечера.",
+              "en": "The supermarket closes at nine p.m."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.places",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.work",
+          "name": "ma journée",
+          "title": {
+            "ru": "Мой день и работа",
+            "en": "My day and work"
+          },
+          "example": {
+            "text": "Je vais au [travail] à vélo.",
+            "translation": {
+              "ru": "Я езжу на работу на велосипеде.",
+              "en": "I cycle to work."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.work",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.health",
+          "name": "le corps et la santé",
+          "title": {
+            "ru": "Здоровье и врач",
+            "en": "Health and the doctor"
+          },
+          "example": {
+            "text": "J'ai mal à la [tête].",
+            "translation": {
+              "ru": "У меня болит голова.",
+              "en": "I have a headache."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.health",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.leisure",
+          "name": "les loisirs",
+          "title": {
+            "ru": "Свободное время",
+            "en": "Free time"
+          },
+          "example": {
+            "text": "On va au [cinéma] ?",
+            "translation": {
+              "ru": "Пойдём в кино?",
+              "en": "Shall we go to the cinema?"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.leisure",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.weather",
+          "name": "il fait beau",
+          "title": {
+            "ru": "Погода",
+            "en": "The weather"
+          },
+          "example": {
+            "text": "Il fait [beau].",
+            "translation": {
+              "ru": "Хорошая погода.",
+              "en": "The weather is nice."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.weather",
+              "level": "A1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.messages",
+          "name": "cher, salut, bises",
+          "title": {
+            "ru": "Сообщения и открытки",
+            "en": "Messages and postcards"
+          },
+          "example": {
+            "text": "[Bises], à bientôt !",
+            "translation": {
+              "ru": "Целую, до скорого!",
+              "en": "Love, see you soon!"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.messages",
+              "level": "A1"
             }
           ]
         }

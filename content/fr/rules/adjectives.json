@@ -1,0 +1,229 @@
+{
+  "skill": "fr.article.adjectives",
+  "name": "petit, petite",
+  "title": {
+    "ru": "Какой он? Какая она?",
+    "en": "What is it like?"
+  },
+  "idea": {
+    "text": {
+      "ru": "«Какой» подстраивается под слово. Для «она» добавь e, для «много» добавь s.",
+      "en": "The describing word follows the noun: add e for “she”, add s for more than one."
+    },
+    "example": {
+      "text": "La rue est peti[te].",
+      "translation": {
+        "ru": "Улица маленькая.",
+        "en": "The street is small."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "«Он»: словарная форма.",
+        "en": "“He”: the dictionary form."
+      },
+      "example": {
+        "text": "Le café est froid[].",
+        "translation": {
+          "ru": "Кофе холодный.",
+          "en": "The coffee is cold."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Она»: + e, и последняя согласная оживает.",
+        "en": "“She”: + e, and the last consonant wakes up."
+      },
+      "example": {
+        "text": "La soupe est froid[e].",
+        "translation": {
+          "ru": "Суп холодный.",
+          "en": "The soup is cold."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Много: + s, его не слышно.",
+        "en": "More than one: + s, which is silent."
+      },
+      "example": {
+        "text": "Les mains sont froid[es].",
+        "translation": {
+          "ru": "Руки холодные.",
+          "en": "The hands are cold."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если в конце уже e, для «она» ничего не меняется.",
+        "en": "If it already ends in e, “she” changes nothing."
+      },
+      "example": {
+        "text": "Une question facil[e].",
+        "translation": {
+          "ru": "Лёгкий вопрос.",
+          "en": "An easy question."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Он и она",
+        "en": "He and she"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "большой",
+            "en": "big"
+          },
+          "base": "grand",
+          "form": "grand[e]",
+          "note": {
+            "ru": "слышно d",
+            "en": "you hear the d"
+          }
+        },
+        {
+          "who": {
+            "ru": "счастливый",
+            "en": "happy"
+          },
+          "base": "heureux",
+          "form": "heureu[se]",
+          "note": {
+            "ru": "-eux, -euse",
+            "en": "-eux, -euse"
+          }
+        },
+        {
+          "who": {
+            "ru": "активный",
+            "en": "active"
+          },
+          "base": "actif",
+          "form": "acti[ve]",
+          "note": {
+            "ru": "-f, -ve",
+            "en": "-f, -ve"
+          }
+        },
+        {
+          "who": {
+            "ru": "дорогой",
+            "en": "expensive"
+          },
+          "base": "cher",
+          "form": "ch[ère]",
+          "note": {
+            "ru": "-er, -ère",
+            "en": "-er, -ère"
+          }
+        },
+        {
+          "who": {
+            "ru": "хороший",
+            "en": "good"
+          },
+          "base": "bon",
+          "form": "bon[ne]",
+          "note": {
+            "ru": "n удваивается",
+            "en": "the n doubles"
+          }
+        },
+        {
+          "who": {
+            "ru": "белый",
+            "en": "white"
+          },
+          "base": "blanc",
+          "form": "blanc[he]"
+        },
+        {
+          "who": {
+            "ru": "красивый",
+            "en": "beautiful"
+          },
+          "base": "beau",
+          "form": "b[elle]"
+        },
+        {
+          "who": {
+            "ru": "новый",
+            "en": "new"
+          },
+          "base": "nouveau",
+          "form": "nouv[elle]"
+        },
+        {
+          "who": {
+            "ru": "старый",
+            "en": "old"
+          },
+          "base": "vieux",
+          "form": "vieil[le]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Мужчины и женщины вместе: форма мужская, множественное число.",
+        "en": "Men and women together take the “he” plural."
+      },
+      "example": {
+        "text": "Paul et Anna sont content[s].",
+        "translation": {
+          "ru": "Поль и Анна довольны.",
+          "en": "Paul and Anna are happy."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Слова на -x и -s во множественном не меняются: des hommes heureux.",
+        "en": "Words in -x and -s do not change for many: des hommes heureux."
+      },
+      "example": {
+        "text": "Ils sont heureu[x].",
+        "translation": {
+          "ru": "Они счастливы.",
+          "en": "They are happy."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После c'est слово всегда в форме «он»: c'est beau.",
+        "en": "After c'est the word is always in the “he” form: c'est beau."
+      },
+      "example": {
+        "text": "La mer, c'est b[eau].",
+        "translation": {
+          "ru": "Море это красиво.",
+          "en": "The sea is beautiful."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/adjectives/agreement-overview",
+    "https://elon.io/grammar/french/adjectives/feminine-formation",
+    "https://elon.io/grammar/french/adjectives/irregular-feminines",
+    "https://elon.io/grammar/french/adjectives/plural-formation"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

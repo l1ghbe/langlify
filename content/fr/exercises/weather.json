@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.weather",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/impersonal/meteo",
+    "https://elon.io/grammar/french/expressions/with-faire"
+  ],
+  "exercises": [
+    {
+      "id": "fr-wea-001",
+      "kind": "word",
+      "before": "Il ",
+      "after": ", prends un parapluie.",
+      "options": [
+        "pleut",
+        "fait",
+        "est"
+      ],
+      "accepted": [
+        "pleut"
+      ],
+      "translation": {
+        "ru": "Идёт дождь, возьми зонт.",
+        "en": "It is raining, take an umbrella."
+      },
+      "reason": {
+        "ru": "Il pleut: идёт дождь.",
+        "en": "Il pleut: it is raining."
+      },
+      "mistakes": {
+        "fait": {
+          "ru": "После fait нужно beau или froid.",
+          "en": "After fait you need beau or froid."
+        },
+        "est": {
+          "ru": "О погоде est так не говорят.",
+          "en": "You do not use est for the weather like this."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-002",
+      "kind": "word",
+      "before": "Il ",
+      "after": " froid, ferme la fenêtre.",
+      "options": [
+        "est",
+        "a",
+        "fait"
+      ],
+      "accepted": [
+        "fait"
+      ],
+      "translation": {
+        "ru": "Холодно, закрой окно.",
+        "en": "It is cold, close the window."
+      },
+      "reason": {
+        "ru": "О погоде: il fait.",
+        "en": "For the weather: il fait."
+      },
+      "mistakes": {
+        "est": {
+          "ru": "Il est froid это о предмете.",
+          "en": "Il est froid is about an object."
+        },
+        "a": {
+          "ru": "Il a froid это «ему холодно».",
+          "en": "Il a froid is “he is cold”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-003",
+      "kind": "word",
+      "before": "Il y a du ",
+      "after": ", mets tes lunettes.",
+      "options": [
+        "beau",
+        "soleil",
+        "chaud"
+      ],
+      "accepted": [
+        "soleil"
+      ],
+      "translation": {
+        "ru": "Светит солнце, надень очки.",
+        "en": "It is sunny, put your glasses on."
+      },
+      "reason": {
+        "ru": "Il y a du soleil.",
+        "en": "Il y a du soleil."
+      },
+      "mistakes": {
+        "beau": {
+          "ru": "Beau ставят после il fait.",
+          "en": "Beau goes after il fait."
+        },
+        "chaud": {
+          "ru": "Chaud ставят после il fait.",
+          "en": "Chaud goes after il fait."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-004",
+      "kind": "word",
+      "before": "En ",
+      "after": ", les montagnes sont blanches : il neige.",
+      "options": [
+        "printemps",
+        "hiver",
+        "juillet"
+      ],
+      "accepted": [
+        "hiver"
+      ],
+      "translation": {
+        "ru": "Зимой горы белые: идёт снег.",
+        "en": "In winter the mountains are white: it snows."
+      },
+      "reason": {
+        "ru": "Зимой снег.",
+        "en": "It snows in winter."
+      },
+      "mistakes": {
+        "printemps": {
+          "ru": "С весной говорят au printemps.",
+          "en": "With spring you say au printemps."
+        },
+        "juillet": {
+          "ru": "В июле снег редкость.",
+          "en": "Snow in July is rare."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-005",
+      "kind": "word",
+      "before": "J'",
+      "after": " froid ! Donne-moi un pull.",
+      "options": [
+        "ai",
+        "fais",
+        "suis"
+      ],
+      "accepted": [
+        "ai"
+      ],
+      "translation": {
+        "ru": "Мне холодно! Дай мне свитер.",
+        "en": "I am cold! Give me a jumper."
+      },
+      "reason": {
+        "ru": "О себе: j'ai froid.",
+        "en": "About yourself: j'ai froid."
+      },
+      "mistakes": {
+        "fais": {
+          "ru": "Fait говорят о погоде.",
+          "en": "Fait is for the weather."
+        },
+        "suis": {
+          "ru": "С être так не говорят.",
+          "en": "You do not use être here."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-006",
+      "kind": "word",
+      "before": "Le bateau ne part pas : il y a trop de ",
+      "after": ".",
+      "options": [
+        "soleil",
+        "degrés",
+        "vent"
+      ],
+      "accepted": [
+        "vent"
+      ],
+      "translation": {
+        "ru": "Корабль не отплывает: слишком сильный ветер.",
+        "en": "The boat is not leaving: there is too much wind."
+      },
+      "reason": {
+        "ru": "Кораблю мешает ветер.",
+        "en": "Wind stops a boat."
+      },
+      "mistakes": {
+        "soleil": {
+          "ru": "Солнце кораблю не мешает.",
+          "en": "Sun does not stop a boat."
+        },
+        "degrés": {
+          "ru": "Degré это градус.",
+          "en": "A degré is a degree."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-007",
+      "kind": "word",
+      "before": "Il fait trente-cinq ",
+      "after": " à l'ombre.",
+      "options": [
+        "nuages",
+        "temps",
+        "degrés"
+      ],
+      "accepted": [
+        "degrés"
+      ],
+      "translation": {
+        "ru": "Тридцать пять градусов в тени.",
+        "en": "It is thirty-five degrees in the shade."
+      },
+      "reason": {
+        "ru": "Degré это градус.",
+        "en": "A degré is a degree."
+      },
+      "mistakes": {
+        "nuages": {
+          "ru": "Nuage это облако.",
+          "en": "Un nuage is a cloud."
+        },
+        "temps": {
+          "ru": "Temps это погода.",
+          "en": "Le temps is the weather."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-008",
+      "kind": "word",
+      "before": "",
+      "after": " printemps, il y a des fleurs partout.",
+      "options": [
+        "En",
+        "Au",
+        "À"
+      ],
+      "accepted": [
+        "Au"
+      ],
+      "translation": {
+        "ru": "Весной везде цветы.",
+        "en": "In spring there are flowers everywhere."
+      },
+      "reason": {
+        "ru": "Только весна с au.",
+        "en": "Only spring takes au."
+      },
+      "mistakes": {
+        "En": {
+          "ru": "En ставят с été, automne, hiver.",
+          "en": "En goes with été, automne, hiver."
+        },
+        "À": {
+          "ru": "Нужен артикль: au.",
+          "en": "The article is needed: au."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-009",
+      "kind": "word",
+      "before": "Le ciel est gris, il y a beaucoup de ",
+      "after": ".",
+      "options": [
+        "nuages",
+        "soleil",
+        "parapluie"
+      ],
+      "accepted": [
+        "nuages"
+      ],
+      "translation": {
+        "ru": "Небо серое, много облаков.",
+        "en": "The sky is grey, there are a lot of clouds."
+      },
+      "reason": {
+        "ru": "Серое небо это облака.",
+        "en": "A grey sky means clouds."
+      },
+      "mistakes": {
+        "soleil": {
+          "ru": "С солнцем небо синее.",
+          "en": "With the sun the sky is blue."
+        },
+        "parapluie": {
+          "ru": "Parapluie это зонт.",
+          "en": "Un parapluie is an umbrella."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-010",
+      "kind": "word",
+      "before": "Les enfants font un bonhomme de ",
+      "after": ".",
+      "options": [
+        "neige",
+        "pluie",
+        "vent"
+      ],
+      "accepted": [
+        "neige"
+      ],
+      "translation": {
+        "ru": "Дети лепят снеговика.",
+        "en": "The children are making a snowman."
+      },
+      "reason": {
+        "ru": "Снеговик: bonhomme de neige.",
+        "en": "A snowman: bonhomme de neige."
+      },
+      "mistakes": {
+        "pluie": {
+          "ru": "Pluie это дождь.",
+          "en": "La pluie is rain."
+        },
+        "vent": {
+          "ru": "Vent это ветер.",
+          "en": "Le vent is wind."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Il est trois heures.",
+        "Je suis chez moi.",
+        "Il fait gris et il pleut."
+      ],
+      "accepted": [
+        "Il fait gris et il pleut."
+      ],
+      "say": "Il fait quel temps chez vous ?",
+      "translation": {
+        "ru": "Какая у вас погода?",
+        "en": "What is the weather like where you are?"
+      },
+      "reason": {
+        "ru": "«Пасмурно, идёт дождь.»",
+        "en": "“It is grey and raining.”"
+      },
+      "mistakes": {
+        "Il est trois heures.": {
+          "ru": "Это время: «три часа».",
+          "en": "This is the time: “three o'clock”."
+        },
+        "Je suis chez moi.": {
+          "ru": "Это «Я дома.»",
+          "en": "This says “I am at home.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oui, il neige.",
+        "Oui, j'ouvre la fenêtre.",
+        "Non, il est jeune."
+      ],
+      "accepted": [
+        "Oui, j'ouvre la fenêtre."
+      ],
+      "say": "Il fait chaud, non ?",
+      "translation": {
+        "ru": "Жарко, правда?",
+        "en": "It is hot, isn't it?"
+      },
+      "reason": {
+        "ru": "«Да, я открою окно.»",
+        "en": "“Yes, I will open the window.”"
+      },
+      "mistakes": {
+        "Oui, il neige.": {
+          "ru": "Это «Да, идёт снег.»",
+          "en": "This says “Yes, it is snowing.”"
+        },
+        "Non, il est jeune.": {
+          "ru": "Это «Нет, он молодой.»",
+          "en": "This says “No, he is young.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-013",
+      "kind": "listen",
+      "accepted": [
+        "Demain, il va faire beau."
+      ],
+      "extra": [
+        "fait",
+        "belle"
+      ],
+      "translation": {
+        "ru": "Завтра будет хорошая погода.",
+        "en": "The weather is going to be nice tomorrow."
+      },
+      "reason": {
+        "ru": "Il va faire beau: так говорят в прогнозе.",
+        "en": "Il va faire beau: this is how forecasts say it."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wea-014",
+      "kind": "listen",
+      "accepted": [
+        "En automne, il y a souvent du vent."
+      ],
+      "extra": [
+        "au",
+        "vin"
+      ],
+      "translation": {
+        "ru": "Осенью часто ветрено.",
+        "en": "In autumn it is often windy."
+      },
+      "reason": {
+        "ru": "En automne, но au printemps.",
+        "en": "En automne, but au printemps."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

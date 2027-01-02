@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.food",
+  "sources": [
+    "https://elon.io/grammar/french/expressions/restaurant-and-cafe",
+    "https://elon.io/grammar/french/texts/dialogue-cafe-a1"
+  ],
+  "exercises": [
+    {
+      "id": "fr-foo-001",
+      "kind": "word",
+      "before": "Le matin, je bois un ",
+      "after": " d'orange.",
+      "options": [
+        "jus",
+        "pain",
+        "œuf"
+      ],
+      "accepted": [
+        "jus"
+      ],
+      "translation": {
+        "ru": "Утром я пью апельсиновый сок.",
+        "en": "In the morning I drink an orange juice."
+      },
+      "reason": {
+        "ru": "Jus это сок.",
+        "en": "Le jus is juice."
+      },
+      "mistakes": {
+        "pain": {
+          "ru": "Хлеб не пьют.",
+          "en": "You do not drink bread."
+        },
+        "œuf": {
+          "ru": "Яйцо не пьют.",
+          "en": "You do not drink an egg."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-002",
+      "kind": "word",
+      "before": "Je suis végétarien : pas de ",
+      "after": " pour moi.",
+      "options": [
+        "légumes",
+        "viande",
+        "pommes"
+      ],
+      "accepted": [
+        "viande"
+      ],
+      "translation": {
+        "ru": "Я вегетарианец: мне без мяса.",
+        "en": "I am a vegetarian: no meat for me."
+      },
+      "reason": {
+        "ru": "Viande это мясо.",
+        "en": "La viande is meat."
+      },
+      "mistakes": {
+        "légumes": {
+          "ru": "Овощи вегетарианцы едят.",
+          "en": "Vegetarians eat vegetables."
+        },
+        "pommes": {
+          "ru": "Яблоки тоже можно.",
+          "en": "Apples are fine too."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-003",
+      "kind": "word",
+      "before": "Les Français mangent du ",
+      "after": " avec tout.",
+      "options": [
+        "thé",
+        "sel",
+        "pain"
+      ],
+      "accepted": [
+        "pain"
+      ],
+      "translation": {
+        "ru": "Французы едят хлеб со всем.",
+        "en": "The French eat bread with everything."
+      },
+      "reason": {
+        "ru": "Pain это хлеб.",
+        "en": "Le pain is bread."
+      },
+      "mistakes": {
+        "thé": {
+          "ru": "Чай пьют.",
+          "en": "You drink tea."
+        },
+        "sel": {
+          "ru": "Sel это соль.",
+          "en": "Le sel is salt."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-004",
+      "kind": "word",
+      "before": "Monsieur, ",
+      "after": ", s'il vous plaît ! On doit partir.",
+      "options": [
+        "le dessert",
+        "l'addition",
+        "le café"
+      ],
+      "accepted": [
+        "l'addition"
+      ],
+      "translation": {
+        "ru": "Счёт, пожалуйста! Нам пора.",
+        "en": "The bill, please! We have to go."
+      },
+      "reason": {
+        "ru": "Платят по addition.",
+        "en": "You pay l'addition."
+      },
+      "mistakes": {
+        "le dessert": {
+          "ru": "Dessert это десерт.",
+          "en": "Dessert is a sweet dish."
+        },
+        "le café": {
+          "ru": "Café заказывают, а тут уходят.",
+          "en": "You order a café, but here they are leaving."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-005",
+      "kind": "word",
+      "before": "Le saumon est un ",
+      "after": ".",
+      "options": [
+        "poulet",
+        "fromage",
+        "poisson"
+      ],
+      "accepted": [
+        "poisson"
+      ],
+      "translation": {
+        "ru": "Лосось это рыба.",
+        "en": "Salmon is a fish."
+      },
+      "reason": {
+        "ru": "Poisson это рыба.",
+        "en": "Un poisson is a fish."
+      },
+      "mistakes": {
+        "poulet": {
+          "ru": "Poulet это курица.",
+          "en": "Un poulet is a chicken."
+        },
+        "fromage": {
+          "ru": "Fromage это сыр.",
+          "en": "Fromage is cheese."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-006",
+      "kind": "word",
+      "before": "Une omelette avec trois ",
+      "after": ", s'il vous plaît.",
+      "options": [
+        "œufs",
+        "vins",
+        "laits"
+      ],
+      "accepted": [
+        "œufs"
+      ],
+      "translation": {
+        "ru": "Омлет из трёх яиц, пожалуйста.",
+        "en": "An omelette with three eggs, please."
+      },
+      "reason": {
+        "ru": "Омлет делают из яиц: œufs.",
+        "en": "An omelette is made of eggs: œufs."
+      },
+      "mistakes": {
+        "vins": {
+          "ru": "Vin это вино.",
+          "en": "Vin is wine."
+        },
+        "laits": {
+          "ru": "Lait это молоко.",
+          "en": "Lait is milk."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-007",
+      "kind": "word",
+      "before": "Le ",
+      "after": " : café, pain et confiture à sept heures du matin.",
+      "options": [
+        "dîner",
+        "dessert",
+        "petit déjeuner"
+      ],
+      "accepted": [
+        "petit déjeuner"
+      ],
+      "translation": {
+        "ru": "Завтрак: кофе, хлеб и варенье в семь утра.",
+        "en": "Breakfast: coffee, bread and jam at seven in the morning."
+      },
+      "reason": {
+        "ru": "Утром petit déjeuner.",
+        "en": "In the morning it is petit déjeuner."
+      },
+      "mistakes": {
+        "dîner": {
+          "ru": "Dîner это ужин.",
+          "en": "Le dîner is dinner."
+        },
+        "dessert": {
+          "ru": "Dessert это сладкое в конце.",
+          "en": "Le dessert comes at the end."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-008",
+      "kind": "word",
+      "before": "J'ai soif. Je voudrais ",
+      "after": " quelque chose.",
+      "options": [
+        "boire",
+        "manger",
+        "travailler"
+      ],
+      "accepted": [
+        "boire"
+      ],
+      "translation": {
+        "ru": "Я хочу пить. Я бы хотел чего-нибудь выпить.",
+        "en": "I am thirsty. I would like something to drink."
+      },
+      "reason": {
+        "ru": "Жажда, значит boire.",
+        "en": "Thirsty means boire."
+      },
+      "mistakes": {
+        "manger": {
+          "ru": "Manger это есть.",
+          "en": "Manger is to eat."
+        },
+        "travailler": {
+          "ru": "Travailler это работать.",
+          "en": "Travailler is to work."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-009",
+      "kind": "word",
+      "before": "Le camembert est un ",
+      "after": ".",
+      "options": [
+        "légume",
+        "fromage",
+        "vin"
+      ],
+      "accepted": [
+        "fromage"
+      ],
+      "translation": {
+        "ru": "Камамбер это сыр.",
+        "en": "Camembert is a cheese."
+      },
+      "reason": {
+        "ru": "Fromage это сыр.",
+        "en": "Un fromage is a cheese."
+      },
+      "mistakes": {
+        "légume": {
+          "ru": "Légume это овощ.",
+          "en": "Un légume is a vegetable."
+        },
+        "vin": {
+          "ru": "Vin это вино.",
+          "en": "Vin is wine."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-010",
+      "kind": "word",
+      "before": "Les frites, ce sont des ",
+      "after": ".",
+      "options": [
+        "pommes de terre",
+        "pommes",
+        "œufs"
+      ],
+      "accepted": [
+        "pommes de terre"
+      ],
+      "translation": {
+        "ru": "Картошка фри это картофель.",
+        "en": "Chips are potatoes."
+      },
+      "reason": {
+        "ru": "Pomme de terre: «земляное яблоко».",
+        "en": "Pomme de terre: “an apple of the earth”."
+      },
+      "mistakes": {
+        "pommes": {
+          "ru": "Pomme это яблоко.",
+          "en": "Pomme is an apple."
+        },
+        "œufs": {
+          "ru": "Œuf это яйцо.",
+          "en": "Œuf is an egg."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oui, je suis médecin.",
+        "Un thé au citron, s'il vous plaît.",
+        "L'addition est là."
+      ],
+      "accepted": [
+        "Un thé au citron, s'il vous plaît."
+      ],
+      "say": "Vous désirez ?",
+      "translation": {
+        "ru": "Что желаете?",
+        "en": "What would you like?"
+      },
+      "reason": {
+        "ru": "«Чай с лимоном, пожалуйста.» Vous désirez спрашивает официант.",
+        "en": "“A lemon tea, please.” A waiter asks vous désirez."
+      },
+      "mistakes": {
+        "Oui, je suis médecin.": {
+          "ru": "Это «Да, я врач.»",
+          "en": "This says “Yes, I am a doctor.”"
+        },
+        "L'addition est là.": {
+          "ru": "Это «Счёт здесь.»",
+          "en": "This says “The bill is here.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Une salade et du poulet.",
+        "À la caisse.",
+        "Une tarte aux pommes."
+      ],
+      "accepted": [
+        "Une tarte aux pommes."
+      ],
+      "say": "Et comme dessert ?",
+      "translation": {
+        "ru": "А на десерт?",
+        "en": "And for dessert?"
+      },
+      "reason": {
+        "ru": "«Яблочный пирог.» Comme dessert: «в качестве десерта».",
+        "en": "“An apple tart.” Comme dessert: “as a dessert”."
+      },
+      "mistakes": {
+        "Une salade et du poulet.": {
+          "ru": "Это «Салат и курицу», это не сладкое.",
+          "en": "This says “A salad and chicken”: not a dessert."
+        },
+        "À la caisse.": {
+          "ru": "Это «На кассе.»",
+          "en": "This says “At the till.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-013",
+      "kind": "listen",
+      "accepted": [
+        "Un café sans sucre et un verre d'eau."
+      ],
+      "extra": [
+        "avec",
+        "une"
+      ],
+      "translation": {
+        "ru": "Кофе без сахара и стакан воды.",
+        "en": "A coffee without sugar and a glass of water."
+      },
+      "reason": {
+        "ru": "Sans: «без». Un verre d'eau: стакан воды.",
+        "en": "Sans is “without”. Un verre d'eau is a glass of water."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-foo-014",
+      "kind": "listen",
+      "accepted": [
+        "Le poulet est meilleur que le poisson."
+      ],
+      "extra": [
+        "la",
+        "poison"
+      ],
+      "translation": {
+        "ru": "Курица вкуснее рыбы.",
+        "en": "The chicken is better than the fish."
+      },
+      "reason": {
+        "ru": "Poisson: две s, звук «с».",
+        "en": "Poisson has two s's and the sound “s”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

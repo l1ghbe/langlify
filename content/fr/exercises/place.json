@@ -1,0 +1,468 @@
+{
+  "skill": "fr.article.place",
+  "sources": [
+    "https://elon.io/grammar/french/adjectives/position-before-after",
+    "https://elon.io/grammar/french/adjectives/meaning-by-position"
+  ],
+  "exercises": [
+    {
+      "id": "fr-plc-001",
+      "kind": "word",
+      "before": "C'est une ",
+      "after": ".",
+      "options": [
+        "voiture allemande",
+        "allemande voiture",
+        "voiture allemand"
+      ],
+      "accepted": [
+        "voiture allemande"
+      ],
+      "translation": {
+        "ru": "Это немецкая машина.",
+        "en": "It is a German car."
+      },
+      "reason": {
+        "ru": "Страна стоит после слова.",
+        "en": "A nationality goes after the noun."
+      },
+      "mistakes": {
+        "allemande voiture": {
+          "ru": "Сначала машина, потом «какая».",
+          "en": "First the car, then what kind."
+        },
+        "voiture allemand": {
+          "ru": "Voiture это «она»: allemande.",
+          "en": "Voiture is a “she” word: allemande."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-002",
+      "kind": "word",
+      "before": "Nous avons un ",
+      "after": ".",
+      "options": [
+        "voisin nouveau",
+        "nouveau voisin",
+        "nouvel voisin"
+      ],
+      "accepted": [
+        "nouveau voisin"
+      ],
+      "translation": {
+        "ru": "У нас новый сосед.",
+        "en": "We have a new neighbour."
+      },
+      "reason": {
+        "ru": "Nouveau идёт вперёд.",
+        "en": "Nouveau goes first."
+      },
+      "mistakes": {
+        "voisin nouveau": {
+          "ru": "Nouveau обычно стоит перед словом.",
+          "en": "Nouveau normally stands before the noun."
+        },
+        "nouvel voisin": {
+          "ru": "Nouvel только перед гласной.",
+          "en": "Nouvel is only for a vowel."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-003",
+      "kind": "word",
+      "before": "Elle habite dans un ",
+      "after": " immeuble.",
+      "options": [
+        "vieux",
+        "vieille",
+        "vieil"
+      ],
+      "accepted": [
+        "vieil"
+      ],
+      "translation": {
+        "ru": "Она живёт в старом доме.",
+        "en": "She lives in an old building."
+      },
+      "reason": {
+        "ru": "Перед гласной и «он»: vieil.",
+        "en": "Before a vowel, for a “he” word: vieil."
+      },
+      "mistakes": {
+        "vieux": {
+          "ru": "Vieux перед согласной.",
+          "en": "Vieux goes before a consonant."
+        },
+        "vieille": {
+          "ru": "Vieille для «она».",
+          "en": "Vieille is for “she” words."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-004",
+      "kind": "word",
+      "before": "Je voudrais un ",
+      "after": ".",
+      "options": [
+        "vert thé",
+        "thé vert",
+        "thé verte"
+      ],
+      "accepted": [
+        "thé vert"
+      ],
+      "translation": {
+        "ru": "Я бы хотел зелёный чай.",
+        "en": "I would like a green tea."
+      },
+      "reason": {
+        "ru": "Цвет стоит после.",
+        "en": "A colour goes after."
+      },
+      "mistakes": {
+        "vert thé": {
+          "ru": "Сначала чай, потом цвет.",
+          "en": "First the tea, then the colour."
+        },
+        "thé verte": {
+          "ru": "Thé это «он»: vert.",
+          "en": "Thé is a “he” word: vert."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-005",
+      "kind": "word",
+      "before": "Quel ",
+      "after": " appartement !",
+      "options": [
+        "beau",
+        "belle",
+        "bel"
+      ],
+      "accepted": [
+        "bel"
+      ],
+      "translation": {
+        "ru": "Какая красивая квартира!",
+        "en": "What a beautiful flat!"
+      },
+      "reason": {
+        "ru": "Перед гласной и «он»: bel.",
+        "en": "Before a vowel, for a “he” word: bel."
+      },
+      "mistakes": {
+        "beau": {
+          "ru": "Beau перед согласной.",
+          "en": "Beau goes before a consonant."
+        },
+        "belle": {
+          "ru": "Belle для «она».",
+          "en": "Belle is for “she” words."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-006",
+      "kind": "word",
+      "before": "C'est la ",
+      "after": " rue à gauche.",
+      "options": [
+        "première",
+        "premier",
+        "prochain"
+      ],
+      "accepted": [
+        "première"
+      ],
+      "translation": {
+        "ru": "Это первая улица налево.",
+        "en": "It is the first street on the left."
+      },
+      "reason": {
+        "ru": "Rue это «она»: première.",
+        "en": "Rue is a “she” word: première."
+      },
+      "mistakes": {
+        "premier": {
+          "ru": "Premier для «он».",
+          "en": "Premier is for “he” words."
+        },
+        "prochain": {
+          "ru": "Prochain это «следующий», и форма мужская.",
+          "en": "Prochain is “next” and a “he” form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-007",
+      "kind": "word",
+      "before": "Il y a un ",
+      "after": " ici ?",
+      "options": [
+        "restaurant bon",
+        "bonne restaurant",
+        "bon restaurant"
+      ],
+      "accepted": [
+        "bon restaurant"
+      ],
+      "translation": {
+        "ru": "Здесь есть хороший ресторан?",
+        "en": "Is there a good restaurant here?"
+      },
+      "reason": {
+        "ru": "Bon идёт вперёд.",
+        "en": "Bon goes first."
+      },
+      "mistakes": {
+        "restaurant bon": {
+          "ru": "Bon стоит перед словом.",
+          "en": "Bon stands before the noun."
+        },
+        "bonne restaurant": {
+          "ru": "Restaurant это «он»: bon.",
+          "en": "Restaurant is a “he” word: bon."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-008",
+      "kind": "word",
+      "before": "Donnez-moi ",
+      "after": " bouteille, s'il vous plaît.",
+      "options": [
+        "une autre",
+        "un autre",
+        "autre une"
+      ],
+      "accepted": [
+        "une autre"
+      ],
+      "translation": {
+        "ru": "Дайте мне другую бутылку, пожалуйста.",
+        "en": "Give me another bottle, please."
+      },
+      "reason": {
+        "ru": "Bouteille это «она»: une autre.",
+        "en": "Bouteille is a “she” word: une autre."
+      },
+      "mistakes": {
+        "un autre": {
+          "ru": "Un для «он».",
+          "en": "Un is for “he” words."
+        },
+        "autre une": {
+          "ru": "Сначала une, потом autre.",
+          "en": "First une, then autre."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-009",
+      "kind": "word",
+      "before": "J'aime les ",
+      "after": ".",
+      "options": [
+        "français films",
+        "films français",
+        "films française"
+      ],
+      "accepted": [
+        "films français"
+      ],
+      "translation": {
+        "ru": "Я люблю французские фильмы.",
+        "en": "I like French films."
+      },
+      "reason": {
+        "ru": "Страна стоит после, и s уже есть.",
+        "en": "A nationality goes after, and it already ends in s."
+      },
+      "mistakes": {
+        "français films": {
+          "ru": "Сначала фильмы, потом «какие».",
+          "en": "First the films, then what kind."
+        },
+        "films française": {
+          "ru": "Фильмов много, и это «он»: français.",
+          "en": "Films is a “he” word: français."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-010",
+      "kind": "word",
+      "before": "Mon grand-père porte un ",
+      "after": " chapeau gris.",
+      "options": [
+        "petit",
+        "petite",
+        "petits"
+      ],
+      "accepted": [
+        "petit"
+      ],
+      "translation": {
+        "ru": "Мой дедушка носит маленькую серую шляпу.",
+        "en": "My grandfather wears a small grey hat."
+      },
+      "reason": {
+        "ru": "Chapeau это «он»: petit.",
+        "en": "Chapeau is a “he” word: petit."
+      },
+      "mistakes": {
+        "petite": {
+          "ru": "Petite для «она».",
+          "en": "Petite is for “she” words."
+        },
+        "petits": {
+          "ru": "Шляпа одна.",
+          "en": "There is one hat."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-011",
+      "kind": "order",
+      "accepted": [
+        "C'est une belle ville moderne."
+      ],
+      "extra": [
+        "beau"
+      ],
+      "translation": {
+        "ru": "Это красивый современный город.",
+        "en": "It is a beautiful modern town."
+      },
+      "reason": {
+        "ru": "Belle вперёд, moderne после.",
+        "en": "Belle goes first, moderne after."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-012",
+      "kind": "order",
+      "accepted": [
+        "Je cherche un grand sac noir."
+      ],
+      "extra": [
+        "noire"
+      ],
+      "translation": {
+        "ru": "Я ищу большую чёрную сумку.",
+        "en": "I am looking for a big black bag."
+      },
+      "reason": {
+        "ru": "Grand вперёд, цвет после.",
+        "en": "Grand goes first, the colour after."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-013",
+      "kind": "correct",
+      "accepted": [
+        "C'est un nouvel ordinateur."
+      ],
+      "wrong": "C'est un nouveau ordinateur.",
+      "translation": {
+        "ru": "Это новый компьютер.",
+        "en": "It is a new computer."
+      },
+      "reason": {
+        "ru": "Перед гласной nouvel.",
+        "en": "Before a vowel: nouvel."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-plc-014",
+      "kind": "translate",
+      "accepted": [
+        "Nous avons une petite maison blanche.",
+        "On a une petite maison blanche."
+      ],
+      "hint": "nous, avoir, petit, maison, blanc",
+      "translation": {
+        "ru": "У нас маленький белый дом.",
+        "en": "We have a small white house."
+      },
+      "reason": {
+        "ru": "Petite вперёд, цвет после: petite maison blanche.",
+        "en": "Petite goes first, the colour after: petite maison blanche."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

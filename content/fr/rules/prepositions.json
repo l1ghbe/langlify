@@ -1,0 +1,216 @@
+{
+  "skill": "fr.sentence.prepositions",
+  "name": "à, de, en, chez",
+  "title": {
+    "ru": "Куда, откуда, у кого",
+    "en": "To, from, at somebody's"
+  },
+  "idea": {
+    "text": {
+      "ru": "À это «в, на, к», de это «из, от». С артиклем они слипаются: à + le = au, de + le = du.",
+      "en": "À is “to” and “at”, de is “from” and “of”. They join the article: à + le = au, de + le = du."
+    },
+    "example": {
+      "text": "Je vais [au] marché.",
+      "translation": {
+        "ru": "Я иду на рынок.",
+        "en": "I am going to the market."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Куда и где: одно и то же à.",
+        "en": "Where and where to: the same à."
+      },
+      "example": {
+        "text": "Elle est [à la] poste.",
+        "translation": {
+          "ru": "Она на почте.",
+          "en": "She is at the post office."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Откуда и чей: de.",
+        "en": "From where and whose: de."
+      },
+      "example": {
+        "text": "C'est la voiture [de] Paul.",
+        "translation": {
+          "ru": "Это машина Поля.",
+          "en": "It is Paul's car."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "К человеку и у человека: chez.",
+        "en": "At or to somebody's place: chez."
+      },
+      "example": {
+        "text": "On dîne [chez] Anna.",
+        "translation": {
+          "ru": "Мы ужинаем у Анны.",
+          "en": "We are having dinner at Anna's."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В чём-то: dans. На чём-то: sur. Под: sous.",
+        "en": "In something: dans. On: sur. Under: sous."
+      },
+      "example": {
+        "text": "Le chat est [sous] la table.",
+        "translation": {
+          "ru": "Кот под столом.",
+          "en": "The cat is under the table."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что слипается",
+        "en": "What joins together"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "à + le",
+            "en": "à + le"
+          },
+          "base": "le bureau",
+          "form": "[au] bureau"
+        },
+        {
+          "who": {
+            "ru": "à + les",
+            "en": "à + les"
+          },
+          "base": "les toilettes",
+          "form": "[aux] toilettes"
+        },
+        {
+          "who": {
+            "ru": "à + la, l'",
+            "en": "à + la, l'"
+          },
+          "base": "la gare, l'école",
+          "form": "[à la] gare, [à l']école",
+          "note": {
+            "ru": "не меняется",
+            "en": "no change"
+          }
+        },
+        {
+          "who": {
+            "ru": "de + le",
+            "en": "de + le"
+          },
+          "base": "le bureau",
+          "form": "[du] bureau"
+        },
+        {
+          "who": {
+            "ru": "de + les",
+            "en": "de + les"
+          },
+          "base": "les vacances",
+          "form": "[des] vacances"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Города и страны",
+        "en": "Towns and countries"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "город",
+            "en": "a town"
+          },
+          "base": "Paris",
+          "form": "[à] Paris, [de] Paris"
+        },
+        {
+          "who": {
+            "ru": "страна «она», обычно на -e",
+            "en": "a “she” country, usually in -e"
+          },
+          "base": "la France",
+          "form": "[en] France, [de] France"
+        },
+        {
+          "who": {
+            "ru": "страна «он»",
+            "en": "a “he” country"
+          },
+          "base": "le Canada",
+          "form": "[au] Canada, [du] Canada"
+        },
+        {
+          "who": {
+            "ru": "страна «он» на гласную",
+            "en": "a “he” country with a vowel"
+          },
+          "base": "l'Iran",
+          "form": "[en] Iran, [d']Iran"
+        },
+        {
+          "who": {
+            "ru": "много",
+            "en": "plural"
+          },
+          "base": "les États-Unis",
+          "form": "[aux] États-Unis, [des] États-Unis"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "К врачу и к парикмахеру тоже chez: там человек.",
+        "en": "The doctor and the hairdresser are people too, so chez."
+      },
+      "example": {
+        "text": "Je vais [chez] le médecin.",
+        "translation": {
+          "ru": "Я иду к врачу.",
+          "en": "I am going to the doctor's."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "На транспорте en: en train, en bus. Но à pied и à vélo.",
+        "en": "By transport: en train, en bus. But à pied and à vélo."
+      },
+      "example": {
+        "text": "Il vient [en] bus et moi [à] pied.",
+        "translation": {
+          "ru": "Он едет на автобусе, а я иду пешком.",
+          "en": "He comes by bus and I come on foot."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/prepositions/contractions-au-aux-du-des",
+    "https://elon.io/grammar/french/prepositions/places-and-countries",
+    "https://elon.io/grammar/french/prepositions/chez",
+    "https://elon.io/grammar/french/prepositions/spatial"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,183 @@
+{
+  "skill": "fr.verb.ilya",
+  "name": "il y a, c'est, il est",
+  "title": {
+    "ru": "«Там есть», «это», «он»",
+    "en": "There is, this is, it is"
+  },
+  "idea": {
+    "text": {
+      "ru": "Il y a говорит, что что-то есть. И для одного, и для многих форма одна.",
+      "en": "Il y a is both “there is” and “there are”."
+    },
+    "example": {
+      "text": "[Il y a] un parc près d'ici.",
+      "translation": {
+        "ru": "Рядом есть парк.",
+        "en": "There is a park near here."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Есть ли здесь что-то: il y a + un, une, des.",
+        "en": "Is there one: il y a + un, une, des."
+      },
+      "example": {
+        "text": "[Il y a] des chaises dehors.",
+        "translation": {
+          "ru": "Снаружи есть стулья.",
+          "en": "There are chairs outside."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Где то, что мы уже знаем: il est, elle est.",
+        "en": "Where a known thing is: il est, elle est."
+      },
+      "example": {
+        "text": "La banque ? [Elle est] à gauche.",
+        "translation": {
+          "ru": "Банк? Он слева.",
+          "en": "The bank? It is on the left."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Что это, кто это: c'est + un, le, mon, имя.",
+        "en": "What or who it is: c'est + un, le, mon, a name."
+      },
+      "example": {
+        "text": "[C'est] mon frère Jules.",
+        "translation": {
+          "ru": "Это мой брат Жюль.",
+          "en": "This is my brother Jules."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Какой он: il est + слово.",
+        "en": "What it is like: il est + a describing word."
+      },
+      "example": {
+        "text": "[Il est] très gentil.",
+        "translation": {
+          "ru": "Он очень добрый.",
+          "en": "He is very kind."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что выбрать",
+        "en": "Which one to choose"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "есть, существует",
+            "en": "it exists"
+          },
+          "base": "un musée",
+          "form": "[il y a] un musée"
+        },
+        {
+          "who": {
+            "ru": "нет",
+            "en": "it does not exist"
+          },
+          "base": "un musée",
+          "form": "[il n'y a pas de] musée"
+        },
+        {
+          "who": {
+            "ru": "вот что это",
+            "en": "naming it"
+          },
+          "base": "un musée",
+          "form": "[c'est] un musée"
+        },
+        {
+          "who": {
+            "ru": "много таких",
+            "en": "naming several"
+          },
+          "base": "des musées",
+          "form": "[ce sont] des musées"
+        },
+        {
+          "who": {
+            "ru": "какой он",
+            "en": "describing it"
+          },
+          "base": "grand",
+          "form": "[il est] grand"
+        },
+        {
+          "who": {
+            "ru": "профессия",
+            "en": "a job"
+          },
+          "base": "médecin",
+          "form": "[il est] médecin",
+          "note": {
+            "ru": "без артикля",
+            "en": "no article"
+          }
+        },
+        {
+          "who": {
+            "ru": "то же с артиклем",
+            "en": "the same with un"
+          },
+          "base": "un bon médecin",
+          "form": "[c'est] un bon médecin"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Il y a и время: «два года назад» будет il y a deux ans.",
+        "en": "With time, il y a means “ago”: il y a deux ans."
+      },
+      "example": {
+        "text": "Le bus est parti [il y a] cinq minutes.",
+        "translation": {
+          "ru": "Автобус ушёл пять минут назад.",
+          "en": "The bus left five minutes ago."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Il est un médecin не говорят: либо il est médecin, либо c'est un médecin.",
+        "en": "You cannot say il est un médecin: it is il est médecin or c'est un médecin."
+      },
+      "example": {
+        "text": "[C'est] une actrice connue.",
+        "translation": {
+          "ru": "Это известная актриса.",
+          "en": "She is a famous actress."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/syntax/il-y-a-construction",
+    "https://elon.io/grammar/french/syntax/c-est-vs-il-est",
+    "https://elon.io/grammar/french/choosing/c-est-vs-il-est"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

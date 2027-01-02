@@ -1,0 +1,504 @@
+{
+  "skill": "fr.words.seventy",
+  "sources": [
+    "https://elon.io/grammar/french/numbers/cardinal",
+    "https://elon.io/grammar/french/regional/numbers-belgian-swiss",
+    "https://en.wikipedia.org/wiki/Vigesimal"
+  ],
+  "exercises": [
+    {
+      "id": "fr-sev-001",
+      "kind": "word",
+      "before": "70 : soixante-",
+      "after": ".",
+      "options": [
+        "dix",
+        "sept",
+        "onze"
+      ],
+      "accepted": [
+        "dix"
+      ],
+      "translation": {
+        "ru": "70: семьдесят.",
+        "en": "70: seventy."
+      },
+      "reason": {
+        "ru": "60 + 10.",
+        "en": "60 + 10."
+      },
+      "mistakes": {
+        "sept": {
+          "ru": "Soixante-sept это 67.",
+          "en": "Soixante-sept is 67."
+        },
+        "onze": {
+          "ru": "71 это soixante et onze.",
+          "en": "71 is soixante et onze."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-002",
+      "kind": "word",
+      "before": "75 : soixante-",
+      "after": ".",
+      "options": [
+        "cinq",
+        "dix-cinq",
+        "quinze"
+      ],
+      "accepted": [
+        "quinze"
+      ],
+      "translation": {
+        "ru": "75: семьдесят пять.",
+        "en": "75: seventy-five."
+      },
+      "reason": {
+        "ru": "60 + 15.",
+        "en": "60 + 15."
+      },
+      "mistakes": {
+        "cinq": {
+          "ru": "Soixante-cinq это 65.",
+          "en": "Soixante-cinq is 65."
+        },
+        "dix-cinq": {
+          "ru": "15 это quinze, а не dix-cinq.",
+          "en": "15 is quinze, not dix-cinq."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-003",
+      "kind": "word",
+      "before": "80 : ",
+      "after": ".",
+      "options": [
+        "huit-dix",
+        "quatre-vingts",
+        "quarante"
+      ],
+      "accepted": [
+        "quatre-vingts"
+      ],
+      "translation": {
+        "ru": "80: восемьдесят.",
+        "en": "80: eighty."
+      },
+      "reason": {
+        "ru": "Четыре двадцатки.",
+        "en": "Four twenties."
+      },
+      "mistakes": {
+        "huit-dix": {
+          "ru": "Такого числа нет.",
+          "en": "There is no such number."
+        },
+        "quarante": {
+          "ru": "Quarante это 40.",
+          "en": "Quarante is 40."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-004",
+      "kind": "word",
+      "before": "82 : quatre-vingt-",
+      "after": ".",
+      "options": [
+        "douze",
+        "deux",
+        "et deux"
+      ],
+      "accepted": [
+        "deux"
+      ],
+      "translation": {
+        "ru": "82: восемьдесят два.",
+        "en": "82: eighty-two."
+      },
+      "reason": {
+        "ru": "80 + 2.",
+        "en": "80 + 2."
+      },
+      "mistakes": {
+        "douze": {
+          "ru": "80 + 12 это уже 92.",
+          "en": "80 + 12 is already 92."
+        },
+        "et deux": {
+          "ru": "Et здесь не ставят.",
+          "en": "There is no et here."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-005",
+      "kind": "word",
+      "before": "92 : quatre-vingt-",
+      "after": ".",
+      "options": [
+        "douze",
+        "deux",
+        "dix-deux"
+      ],
+      "accepted": [
+        "douze"
+      ],
+      "translation": {
+        "ru": "92: девяносто два.",
+        "en": "92: ninety-two."
+      },
+      "reason": {
+        "ru": "80 + 12.",
+        "en": "80 + 12."
+      },
+      "mistakes": {
+        "deux": {
+          "ru": "80 + 2 это 82.",
+          "en": "80 + 2 is 82."
+        },
+        "dix-deux": {
+          "ru": "12 это douze, а не dix-deux.",
+          "en": "12 is douze, not dix-deux."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-006",
+      "kind": "word",
+      "before": "78 : soixante-",
+      "after": ".",
+      "options": [
+        "huit",
+        "vingt-huit",
+        "dix-huit"
+      ],
+      "accepted": [
+        "dix-huit"
+      ],
+      "translation": {
+        "ru": "78: семьдесят восемь.",
+        "en": "78: seventy-eight."
+      },
+      "reason": {
+        "ru": "60 + 10 + 8.",
+        "en": "60 + 10 + 8."
+      },
+      "mistakes": {
+        "huit": {
+          "ru": "Soixante-huit это 68.",
+          "en": "Soixante-huit is 68."
+        },
+        "vingt-huit": {
+          "ru": "60 + 28 было бы 88, так не говорят.",
+          "en": "60 + 28 would be 88, and nobody says that."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-007",
+      "kind": "word",
+      "before": "98 : quatre-vingt-",
+      "after": ".",
+      "options": [
+        "huit",
+        "vingt",
+        "dix-huit"
+      ],
+      "accepted": [
+        "dix-huit"
+      ],
+      "translation": {
+        "ru": "98: девяносто восемь.",
+        "en": "98: ninety-eight."
+      },
+      "reason": {
+        "ru": "80 + 10 + 8.",
+        "en": "80 + 10 + 8."
+      },
+      "mistakes": {
+        "huit": {
+          "ru": "80 + 8 это 88.",
+          "en": "80 + 8 is 88."
+        },
+        "vingt": {
+          "ru": "80 + 20 это сто, cent.",
+          "en": "80 + 20 is a hundred, cent."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-008",
+      "kind": "word",
+      "before": "71 : soixante ",
+      "after": ".",
+      "options": [
+        "onze",
+        "et onze",
+        "et un"
+      ],
+      "accepted": [
+        "et onze"
+      ],
+      "translation": {
+        "ru": "71: семьдесят один.",
+        "en": "71: seventy-one."
+      },
+      "reason": {
+        "ru": "60 и 11: единственное et после 61.",
+        "en": "60 and 11: the only et after 61."
+      },
+      "mistakes": {
+        "onze": {
+          "ru": "В 71 нужно et.",
+          "en": "71 needs et."
+        },
+        "et un": {
+          "ru": "Soixante et un это 61.",
+          "en": "Soixante et un is 61."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-009",
+      "kind": "word",
+      "before": "Trois fois trente : ",
+      "after": ".",
+      "options": [
+        "quatre-vingt-dix",
+        "soixante-dix",
+        "quatre-vingts"
+      ],
+      "accepted": [
+        "quatre-vingt-dix"
+      ],
+      "translation": {
+        "ru": "Трижды тридцать: девяносто.",
+        "en": "Three times thirty is ninety."
+      },
+      "reason": {
+        "ru": "90 это 80 + 10.",
+        "en": "90 is 80 + 10."
+      },
+      "mistakes": {
+        "soixante-dix": {
+          "ru": "Это 70.",
+          "en": "This is 70."
+        },
+        "quatre-vingts": {
+          "ru": "Это 80.",
+          "en": "This is 80."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-010",
+      "kind": "word",
+      "before": "Cent moins quatre : ",
+      "after": ".",
+      "options": [
+        "quatre-vingt-seize",
+        "quatre-vingt-six",
+        "soixante-seize"
+      ],
+      "accepted": [
+        "quatre-vingt-seize"
+      ],
+      "translation": {
+        "ru": "Сто минус четыре: девяносто шесть.",
+        "en": "A hundred minus four is ninety-six."
+      },
+      "reason": {
+        "ru": "80 + 16 = 96.",
+        "en": "80 + 16 = 96."
+      },
+      "mistakes": {
+        "quatre-vingt-six": {
+          "ru": "Это 86.",
+          "en": "This is 86."
+        },
+        "soixante-seize": {
+          "ru": "Это 76.",
+          "en": "This is 76."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Quatre-vingts ans.",
+        "À dix heures.",
+        "Quatre-vingt-dix, neuf fois dix."
+      ],
+      "accepted": [
+        "Quatre-vingt-dix, neuf fois dix."
+      ],
+      "say": "C'est soixante-dix ou quatre-vingt-dix euros ?",
+      "translation": {
+        "ru": "Это семьдесят или девяносто евро?",
+        "en": "Is it seventy or ninety euros?"
+      },
+      "reason": {
+        "ru": "«Девяносто, девять раз по десять.» Переспрашивать так нормально.",
+        "en": "“Ninety, nine times ten.” It is fine to check like this."
+      },
+      "mistakes": {
+        "Quatre-vingts ans.": {
+          "ru": "Это «Восемьдесят лет.»",
+          "en": "This says “Eighty years old.”"
+        },
+        "À dix heures.": {
+          "ru": "Это «В десять часов.»",
+          "en": "This says “At ten o'clock.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Quatre-vingt-trois euros.",
+        "Quatre-vingt-trois ans.",
+        "Au numéro trois."
+      ],
+      "accepted": [
+        "Quatre-vingt-trois ans."
+      ],
+      "say": "Quel âge a votre grand-père ?",
+      "translation": {
+        "ru": "Сколько лет вашему дедушке?",
+        "en": "How old is your grandfather?"
+      },
+      "reason": {
+        "ru": "«Восемьдесят три года.»",
+        "en": "“Eighty-three.”"
+      },
+      "mistakes": {
+        "Quatre-vingt-trois euros.": {
+          "ru": "Это цена: восемьдесят три евро.",
+          "en": "This is a price: eighty-three euros."
+        },
+        "Au numéro trois.": {
+          "ru": "Это «В доме номер три.»",
+          "en": "This says “At number three.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-013",
+      "kind": "listen",
+      "accepted": [
+        "Ça fait soixante-quinze euros."
+      ],
+      "extra": [
+        "cinq",
+        "soixante-cinq"
+      ],
+      "translation": {
+        "ru": "С вас семьдесят пять евро.",
+        "en": "That is seventy-five euros."
+      },
+      "reason": {
+        "ru": "60 + 15. Ça fait: «получается».",
+        "en": "60 + 15. Ça fait: “that makes”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sev-014",
+      "kind": "listen",
+      "accepted": [
+        "Mon numéro finit par quatre-vingt-quatorze."
+      ],
+      "extra": [
+        "quatre",
+        "quatorze"
+      ],
+      "translation": {
+        "ru": "Мой номер кончается на девяносто четыре.",
+        "en": "My number ends in ninety-four."
+      },
+      "reason": {
+        "ru": "80 + 14 = 94. Так диктуют телефоны: парами.",
+        "en": "80 + 14 = 94. Phone numbers are read in pairs."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

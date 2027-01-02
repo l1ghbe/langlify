@@ -1,0 +1,469 @@
+{
+  "skill": "fr.article.gender",
+  "sources": [
+    "https://elon.io/grammar/french/nouns/gender-by-ending",
+    "https://elon.io/grammar/french/articles/definite-le-la-les",
+    "https://elon.io/grammar/french/articles/indefinite-un-une-des",
+    "https://elon.io/grammar/french/articles/with-generics"
+  ],
+  "exercises": [
+    {
+      "id": "fr-gen-001",
+      "kind": "word",
+      "before": "",
+      "after": " situation est difficile.",
+      "options": [
+        "Le",
+        "La",
+        "L'"
+      ],
+      "accepted": [
+        "La"
+      ],
+      "translation": {
+        "ru": "Ситуация трудная.",
+        "en": "The situation is difficult."
+      },
+      "reason": {
+        "ru": "Слова на -tion женские: la.",
+        "en": "Words in -tion are “she”: la."
+      },
+      "mistakes": {
+        "Le": {
+          "ru": "-tion это всегда «она».",
+          "en": "-tion is always “she”."
+        },
+        "L'": {
+          "ru": "Situation начинается с согласной.",
+          "en": "Situation starts with a consonant."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-002",
+      "kind": "word",
+      "before": "Où sont ",
+      "after": " toilettes ?",
+      "options": [
+        "les",
+        "la",
+        "le"
+      ],
+      "accepted": [
+        "les"
+      ],
+      "translation": {
+        "ru": "Где туалет?",
+        "en": "Where are the toilets?"
+      },
+      "reason": {
+        "ru": "Sont: их много, les.",
+        "en": "Sont means more than one: les."
+      },
+      "mistakes": {
+        "la": {
+          "ru": "La это одна вещь.",
+          "en": "La is for one thing."
+        },
+        "le": {
+          "ru": "Le это одна вещь.",
+          "en": "Le is for one thing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-003",
+      "kind": "word",
+      "before": "Il y a ",
+      "after": " fleurs sur la table.",
+      "options": [
+        "une",
+        "les",
+        "des"
+      ],
+      "accepted": [
+        "des"
+      ],
+      "translation": {
+        "ru": "На столе цветы.",
+        "en": "There are flowers on the table."
+      },
+      "reason": {
+        "ru": "Какие-то цветы: des.",
+        "en": "Some flowers: des."
+      },
+      "mistakes": {
+        "une": {
+          "ru": "Une это один цветок.",
+          "en": "Une is one flower."
+        },
+        "les": {
+          "ru": "После il y a нужно des: о цветах говорят впервые.",
+          "en": "After il y a it is des: the flowers are new to us."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-004",
+      "kind": "word",
+      "before": "Mon frère adore ",
+      "after": " chocolat noir.",
+      "options": [
+        "la",
+        "un",
+        "le"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "translation": {
+        "ru": "Мой брат обожает чёрный шоколад.",
+        "en": "My brother loves dark chocolate."
+      },
+      "reason": {
+        "ru": "О шоколаде вообще: le.",
+        "en": "Chocolate in general: le."
+      },
+      "mistakes": {
+        "la": {
+          "ru": "Chocolat это «он».",
+          "en": "Chocolat is a “he” word."
+        },
+        "un": {
+          "ru": "После adorer стоит le: «шоколад вообще».",
+          "en": "After adorer it is le: chocolate in general."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-005",
+      "kind": "word",
+      "before": "Tu as ",
+      "after": " message.",
+      "options": [
+        "une",
+        "un",
+        "des"
+      ],
+      "accepted": [
+        "un"
+      ],
+      "translation": {
+        "ru": "У тебя одно сообщение.",
+        "en": "You have one message."
+      },
+      "reason": {
+        "ru": "Слова на -age обычно «он».",
+        "en": "Words in -age are usually “he”."
+      },
+      "mistakes": {
+        "une": {
+          "ru": "Message это «он».",
+          "en": "Message is a “he” word."
+        },
+        "des": {
+          "ru": "Сообщение одно: нет s.",
+          "en": "There is one message: no s."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-006",
+      "kind": "word",
+      "before": "Nous cherchons ",
+      "after": " chaises pour la cuisine.",
+      "options": [
+        "des",
+        "les",
+        "un"
+      ],
+      "accepted": [
+        "des"
+      ],
+      "translation": {
+        "ru": "Мы ищем стулья для кухни.",
+        "en": "We are looking for some chairs for the kitchen."
+      },
+      "reason": {
+        "ru": "Какие-то стулья: des.",
+        "en": "Some chairs: des."
+      },
+      "mistakes": {
+        "les": {
+          "ru": "Les были бы стулья, которые мы уже знаем. Здесь выбирают любые.",
+          "en": "Les would be chairs we already know. Here any will do."
+        },
+        "un": {
+          "ru": "Стульев несколько.",
+          "en": "There are several chairs."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-007",
+      "kind": "ending",
+      "before": "La liber",
+      "after": " est importante.",
+      "options": [
+        "té",
+        "tion",
+        "ment"
+      ],
+      "accepted": [
+        "té"
+      ],
+      "translation": {
+        "ru": "Свобода важна.",
+        "en": "Freedom is important."
+      },
+      "reason": {
+        "ru": "Liberté, как на монетах.",
+        "en": "Liberté, as on French coins."
+      },
+      "mistakes": {
+        "tion": {
+          "ru": "Слова libertion нет.",
+          "en": "There is no word libertion."
+        },
+        "ment": {
+          "ru": "На -ment слова мужские, а здесь la.",
+          "en": "Words in -ment are “he”, and here we have la."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-008",
+      "kind": "word",
+      "before": "",
+      "after": " gâteau est au chocolat.",
+      "options": [
+        "La",
+        "Les",
+        "Le"
+      ],
+      "accepted": [
+        "Le"
+      ],
+      "translation": {
+        "ru": "Торт шоколадный.",
+        "en": "The cake is chocolate."
+      },
+      "reason": {
+        "ru": "Слова на -eau обычно «он».",
+        "en": "Words in -eau are usually “he”."
+      },
+      "mistakes": {
+        "La": {
+          "ru": "Gâteau это «он».",
+          "en": "Gâteau is a “he” word."
+        },
+        "Les": {
+          "ru": "Торт один: est.",
+          "en": "There is one cake: est."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-009",
+      "kind": "ending",
+      "before": "",
+      "after": "appartement est petit, mais clair.",
+      "options": [
+        "Le ",
+        "L'",
+        "Les "
+      ],
+      "accepted": [
+        "L'"
+      ],
+      "translation": {
+        "ru": "Квартира маленькая, но светлая.",
+        "en": "The flat is small but bright."
+      },
+      "reason": {
+        "ru": "Перед гласной l'.",
+        "en": "Before a vowel: l'."
+      },
+      "mistakes": {
+        "Le ": {
+          "ru": "Le перед гласной теряет e.",
+          "en": "Le loses its e before a vowel."
+        },
+        "Les ": {
+          "ru": "Квартира одна: est.",
+          "en": "There is one flat: est."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-010",
+      "kind": "word",
+      "before": "Elle mange ",
+      "after": " omelette.",
+      "options": [
+        "un",
+        "une",
+        "la"
+      ],
+      "accepted": [
+        "une"
+      ],
+      "translation": {
+        "ru": "Она ест омлет.",
+        "en": "She is eating an omelette."
+      },
+      "reason": {
+        "ru": "Слова на -ette «она»: une.",
+        "en": "Words in -ette are “she”: une."
+      },
+      "mistakes": {
+        "un": {
+          "ru": "Omelette это «она», не как «омлет».",
+          "en": "Omelette is a “she” word."
+        },
+        "la": {
+          "ru": "La перед гласной стало бы l'.",
+          "en": "La before a vowel would be l'."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-011",
+      "kind": "order",
+      "accepted": [
+        "Les enfants mangent des pommes."
+      ],
+      "extra": [
+        "le"
+      ],
+      "translation": {
+        "ru": "Дети едят яблоки.",
+        "en": "The children are eating apples."
+      },
+      "reason": {
+        "ru": "Дети те самые: les. Яблоки какие-то: des.",
+        "en": "The children we know: les. Some apples: des."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-012",
+      "kind": "order",
+      "accepted": [
+        "J'aime les chats et les chiens."
+      ],
+      "extra": [
+        "des"
+      ],
+      "translation": {
+        "ru": "Я люблю кошек и собак.",
+        "en": "I like cats and dogs."
+      },
+      "reason": {
+        "ru": "О кошках вообще: les.",
+        "en": "Cats in general: les."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-013",
+      "kind": "correct",
+      "accepted": [
+        "La réservation est à mon nom."
+      ],
+      "wrong": "Le réservation est à mon nom.",
+      "translation": {
+        "ru": "Бронь на моё имя.",
+        "en": "The booking is in my name."
+      },
+      "reason": {
+        "ru": "Réservation на -tion: la.",
+        "en": "Réservation ends in -tion: la."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-gen-014",
+      "kind": "translate",
+      "accepted": [
+        "J'ai des questions."
+      ],
+      "hint": "je, avoir, question",
+      "translation": {
+        "ru": "У меня есть вопросы.",
+        "en": "I have some questions."
+      },
+      "reason": {
+        "ru": "Какие-то, несколько: des questions.",
+        "en": "Some, a few: des questions."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
