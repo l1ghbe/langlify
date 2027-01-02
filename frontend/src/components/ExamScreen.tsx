@@ -17,6 +17,7 @@ import { codePath, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { Notice } from "./Notice";
 import { isDone } from "./Progress";
+import { Fold } from "./Fold";
 import { HomeSkeleton } from "./Skeleton";
 import { MissingStep, Step, WideStep } from "./Step";
 import { Title } from "./Title";
@@ -98,9 +99,10 @@ interface GroupProps {
   group: ExamPage["groups"][number];
   topics: Map<string, Topic>;
   levels: string[];
+  isOpen: boolean;
 }
 
-function Group({ group, topics, levels }: GroupProps) {
+function Group({ group, topics, levels, isOpen }: GroupProps) {
   const { t } = useI18n();
   const language = useTargetLanguage();
   const rows = group.items.flatMap((item) => topics.get(item.topic ?? "") ?? []);
@@ -109,16 +111,18 @@ function Group({ group, topics, levels }: GroupProps) {
   const isThemes = !rows.length && group.items.every((item) => !item.example);
 
   return (
-    <section className="exam-group">
-      <h3>{group.title}</h3>
-      {rows.length > 0 && (
-        <p className="level-progress">
-          {t("levelProgress", {
-            done: rows.filter((topic) => forExam([topic], levels).done).length,
-            total: rows.length,
-          })}
-        </p>
-      )}
+    <Fold
+      title={group.title}
+      isOpen={isOpen}
+      note={
+        rows.length > 0
+          ? t("levelProgress", {
+              done: rows.filter((topic) => forExam([topic], levels).done).length,
+              total: rows.length,
+            })
+          : null
+      }
+    >
       {isThemes ? (
         <ul className="themes">
           {group.items.map((item) => (
@@ -161,7 +165,7 @@ function Group({ group, topics, levels }: GroupProps) {
           })}
         </ul>
       )}
-    </section>
+    </Fold>
   );
 }
 
@@ -271,8 +275,8 @@ export function ExamScreen({ exam, home, me, onGoal }: Props) {
               {t("sheet")}: {section.title}
             </Link>
           ))}
-        {page.groups.map((group) => (
-          <Group key={group.title} group={group} topics={topics} levels={levels} />
+        {page.groups.map((group, index) => (
+          <Group key={group.title} group={group} topics={topics} levels={levels} isOpen={index === 0} />
         ))}
       </section>
 

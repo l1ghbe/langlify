@@ -7,6 +7,7 @@ import { codePath, HOME, Link } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { BackLink } from "./BackLink";
 import { Prompt, PromptLinks, withDraft } from "./ExamPrompt";
+import { Fold } from "./Fold";
 import { Notice } from "./Notice";
 import { HomeSkeleton } from "./Skeleton";
 import { Title } from "./Title";
@@ -99,9 +100,8 @@ export function LevelScreen({ level, home }: { level: Level; home: HomeData }) {
       <section>
         <h2>{t("levelCan")}</h2>
         <p>{t("levelCanAbout")}</p>
-        {page.groups.map((group) => (
-          <section key={group.title} className="exam-group">
-            <h3>{group.title}</h3>
+        {page.groups.map((group, index) => (
+          <Fold key={group.title} title={group.title} isOpen={index === 0}>
             <ul className="abilities">
               {group.items.map((item) => (
                 <li key={item.text}>
@@ -137,7 +137,7 @@ export function LevelScreen({ level, home }: { level: Level; home: HomeData }) {
                 </li>
               ))}
             </ul>
-          </section>
+          </Fold>
         ))}
       </section>
 

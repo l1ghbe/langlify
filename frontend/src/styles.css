@@ -2826,7 +2826,7 @@ fieldset:disabled .exam-option {
   display: grid;
   align-content: start;
   min-height: 124px;
-  padding: 8px 10px 16px;
+  padding: 8px 10px 28px;
   border: 2px solid rgb(var(--tint) / 0.65);
   background: none;
   text-align: left;
@@ -2861,16 +2861,19 @@ fieldset:disabled .exam-option {
   font-weight: 700;
 }
 
+/* A line inside the card, as far from its edges as the text: on the edge the round corners cut it. */
 .level-button progress {
   position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  width: 100%;
+  right: 10px;
+  bottom: 12px;
+  left: 10px;
+  width: calc(100% - 20px);
   height: 6px;
   border: 0;
+  border-radius: 3px;
+  overflow: hidden;
   appearance: none;
-  background: rgb(var(--tint) / 0.2);
+  background: rgb(var(--tint) / 0.25);
 }
 
 .level-button progress::-webkit-progress-bar {
@@ -2878,6 +2881,7 @@ fieldset:disabled .exam-option {
 }
 
 .level-button progress::-webkit-progress-value {
+  border-radius: 3px;
   background: var(--accent);
 }
 

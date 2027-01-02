@@ -771,6 +771,10 @@ can fix one of them. A wide screen keeps the green look for now and will follow 
 - **An exercise:** the phrase at the top, the answers under the thumb. After an answer a coloured sheet comes
   from the bottom with the reason, and "Next" is always in the same place.
   The cross leads straight home.
+- **The other screens** share one coloured top with the way up, the name and a line about it. Lists are quiet:
+  names are dark, the level stands on the right. A story is a chat with the answer at the bottom. Long parts of
+  the exam and of a level are folded, and the first one is open.
+- **How far it is** is always a round line inside its card, with the same distance from every edge.
 - Pink no longer marks everything. It marks endings, the chosen thing and the main button of the dark theme.
 - All colours are roles (`--ground`, `--text`, `--accent`, `--fill`, `--go`) in `styles.css`; `phone.css` only
   gives them other values.
