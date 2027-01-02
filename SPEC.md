@@ -654,8 +654,7 @@ An attempt and its review card are saved in one transaction.
 | Method and path | Purpose |
 | --- | --- |
 | `GET /api/languages` | What can be learned. Open before signing in |
-| `GET /api/home` | What is due today, the roadmap, all sections and topics with their progress |
-| `GET /api/plan` | The goal for a day, and seven days with what was done and what comes back |
+| `GET /api/home` | The plan for today in every language, what is due, the roadmap, all sections and topics with their progress |
 | `GET /api/exams/{code}` | The parts of the exam, its dates and the topics it requires. The progress of topics comes from `GET /api/home` |
 | `GET /api/exams/{code}/parts/{part}` | How to approach a part of the exam, and its texts with questions, without the answers |
 | `POST /api/exams/{code}/parts/{part}/tasks/{task}/check` | Checks all answers to one text and explains them. Nothing is saved |
@@ -717,12 +716,13 @@ from the content, so a new language needs no code. The sign-in screen names the 
 **Today**, at the top of the home screen: how many phrases are due, from all topics together, and
 one button to start. If nothing is due, it offers the topic the user left last, or the next one of the
 roadmap. **The next step is the title** ("Who is it? What is it?"), with one example: the largest words on
-the screen say what to do. After the first answers there is a **week**: seven small squares for
-yesterday, today and five days ahead, with the number of phrases that come back. A square is a button. It opens a
-panel, on the right of a wide screen and at the bottom of a phone, which says in words what the number means: how
-many phrases, why (mistakes, or right answers to check again) and from which topics. Today it also shows how many of
-the 15 phrases of the day are done. Only the language being learned counts. It is a reason to return and never a
-streak.
+the screen say what to do.
+
+**The plan for today** is under it, in words and for every language that has answers, the open one first: what to
+repeat (at most 20 phrases, with the names of the topics), then the topic to continue or the new one, and how many
+phrases are done today. A row opens that screen, and changes the language if it has to. The plan has an end: when
+nothing is due and 15 phrases are done, it says that it is enough for today. There are no dates, no number of late
+phrases and no streak. Until 2 January 2027 this place had a week of seven squares, but they did not say what to do.
 
 **For a day without time** there is "One minute: 5 phrases" under the main button: what is due, then new
 phrases, with an end of its own that says it is enough for today. When something is due, a second link leads on to

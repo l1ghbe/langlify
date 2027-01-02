@@ -11,10 +11,10 @@ import { Example } from "./Example";
 import { Flag } from "./Flag";
 import { useLanguages } from "./LanguageChoice";
 import { PhoneHome } from "./PhoneHome";
+import { type Learn, Plan } from "./Plan";
 import { isDone } from "./Progress";
 import { Step } from "./Step";
 import { Title } from "./Title";
-import { Week } from "./Week";
 
 /** How many letters the longest line needs, when the title takes about three lines. */
 const lettersInLine = (title: string) =>
@@ -69,9 +69,6 @@ function Checkpoint({ checkpoint, home, next, onLevel }: CheckpointProps) {
           </Link>
         )}
       </div>
-      <div className="today-side">
-        <Week />
-      </div>
     </section>
   );
 }
@@ -86,7 +83,6 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
     : next
       ? (next.part.title ?? next.topic.title)
       : t("doneTitle");
-  // An empty week tells a new user nothing.
   const hasAnswers = [...places.values()].some(({ part }) => part.answered > 0);
   const isStarted = Boolean(home.next_topic?.is_started);
   const about = home.due
@@ -149,7 +145,6 @@ function Today({ home, places }: { home: HomeData; places: Map<string, Place> })
       </div>
       <div className="today-side">
         {!home.due && next && <Example example={next.topic.example} />}
-        {hasAnswers && <Week />}
       </div>
     </section>
   );
@@ -358,6 +353,7 @@ interface HomeProps {
   home: HomeData;
   me: Me;
   onStart: (start: Start) => void;
+  onLearn: Learn;
 }
 
 /** Patterns to guess. Once they are all found, the shelf is still one press away. */
@@ -441,7 +437,7 @@ export function HookLink({ home, places }: { home: HomeData; places: Map<string,
 }
 
 /** What to do today, and the whole way from the first letters. */
-export function Home({ home, me, onStart }: HomeProps) {
+export function Home({ home, me, onStart, onLearn }: HomeProps) {
   const { t, plural } = useI18n();
   const isPhone = useIsPhone();
   // No level: the first visit.
@@ -496,6 +492,7 @@ export function Home({ home, me, onStart }: HomeProps) {
         checkpoint={checkpoint || null}
         goal={goalLine}
         onChoose={choose}
+        onLearn={onLearn}
       />
     );
   }
@@ -503,6 +500,7 @@ export function Home({ home, me, onStart }: HomeProps) {
   return (
     <div className="home">
       {checkpoint || <Today home={home} places={places} />}
+      <Plan home={home} onLearn={onLearn} />
       <div className="home-links">
         <StoryLink home={home} level={level} />
         <HookLink home={home} places={places} />

@@ -1,6 +1,5 @@
 """HTTP routes: translate requests into use cases, and results into JSON."""
 
-from dataclasses import asdict
 from datetime import datetime, timedelta
 from typing import Annotated, Any
 
@@ -34,6 +33,7 @@ from app.api.schemas import (
     KeysProgressOut,
     LanguageOut,
     LanguagePageOut,
+    LanguagePlanOut,
     LetterPageOut,
     LevelAnswersIn,
     LevelOut,
@@ -42,8 +42,7 @@ from app.api.schemas import (
     MeUpdate,
     NextTopicOut,
     PartOut,
-    PlanDayOut,
-    PlanOut,
+    PlanTopicOut,
     ReportIn,
     RuleOut,
     SectionOut,
@@ -83,12 +82,11 @@ from app.services.exams import (
     set_goal,
 )
 from app.services.home import (
-    DAY_GOAL,
+    LanguagePlan,
     PartProgress,
     is_level,
     read_comparison,
     read_home,
-    read_plan,
     read_tenses,
 )
 from app.services.keys import find_key, list_keys
@@ -210,27 +208,18 @@ def read_words(
     }
 
 
-@router.get("/plan")
-def read_day_plan(
-    session: SessionDep,
-    user: UserDep,
-    now: NowDep,
-    offset: Annotated[int, Query(ge=-14 * 60, le=14 * 60)] = 0,
-) -> PlanOut:
-    """Yesterday, today and five days ahead. `offset`: minutes from the user's time to UTC."""
-    days = read_plan(session, user, now, timedelta(minutes=offset))
-    return PlanOut(
-        goal=DAY_GOAL, portion=REVIEW_SIZE, days=[PlanDayOut(**asdict(day)) for day in days]
-    )
-
-
 @router.get("/home")
 def read_home_screen(
-    session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
+    session: SessionDep,
+    user: UserDep,
+    language: BaseLanguageDep,
+    now: NowDep,
+    offset: Annotated[int, Query(ge=-14 * 60, le=14 * 60)] = 0,
 ) -> HomeOut:
+    """`offset`: minutes from the user's time to UTC, so that "today" is the user's own."""
     if user.target_language is None:
         raise HTTPException(status_code=409, detail="no_language")
-    home = read_home(session, user, now)
+    home = read_home(session, user, user.target_language, now, timedelta(minutes=offset))
     keys = list_keys(session, user)
 
     def part(item: PartProgress) -> PartOut:
@@ -256,6 +245,29 @@ def read_home_screen(
             total=sum(item.total for item in parts),
             answered=sum(item.answered for item in parts),
             due=sum(item.due for item in parts),
+        )
+
+    def plan(item: LanguagePlan) -> LanguagePlanOut:
+        part = item.next_part
+        return LanguagePlanOut(
+            language=item.language,
+            level=item.level,
+            done=item.done,
+            due=item.due,
+            due_now=min(item.due, REVIEW_SIZE),
+            due_topics=item.due_topics,
+            next_topic=PlanTopicOut(
+                topic=part.topic.code,
+                name=part.topic.name,
+                level=part.skill.level,
+                has_parts=item.next_has_parts,
+                is_started=item.next_is_started,
+                left=part.total - part.answered,
+            )
+            if part
+            else None,
+            is_level_done=item.is_level_done,
+            is_enough=item.is_enough,
         )
 
     following = home.next_part
@@ -323,6 +335,7 @@ def read_home_screen(
         )
         if hook and hook[1].note
         else None,
+        plan=[plan(item) for item in home.plan],
     )
 
 
