@@ -4,11 +4,13 @@ import { daysLeft } from "../dates";
 import { useI18n } from "../i18n";
 import { keysPath, languagePath, levelPath, levelTestPath, nextStory, partPath, type Place, placesByCode, practicePath, testPath } from "../map";
 import { flyMarks } from "../motion";
+import { useIsPhone } from "../phone";
 import { codePath, Link, MINUTE, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { Example } from "./Example";
 import { Flag } from "./Flag";
 import { useLanguages } from "./LanguageChoice";
+import { PhoneHome } from "./PhoneHome";
 import { isDone } from "./Progress";
 import { Step } from "./Step";
 import { Title } from "./Title";
@@ -227,7 +229,7 @@ interface RoadmapProps {
 }
 
 /** One level at a time. The others are one press away, with their progress in sight. */
-function Roadmap({ home, places, level }: RoadmapProps) {
+export function Roadmap({ home, places, level }: RoadmapProps) {
   const { t } = useI18n();
   const [shown, setShown] = useState(level);
   const levels = home.levels.map((item) => {
@@ -359,7 +361,7 @@ interface HomeProps {
 }
 
 /** Patterns to guess. Once they are all found, the shelf is still one press away. */
-function KeysLink({ home }: { home: HomeData }) {
+export function KeysLink({ home }: { home: HomeData }) {
   const { t } = useI18n();
   const { found, total } = home.keys;
   if (!total) return null;
@@ -378,7 +380,7 @@ function KeysLink({ home }: { home: HomeData }) {
 }
 
 /** The way to the facts about the language. */
-function LanguageLink({ home }: { home: HomeData }) {
+export function LanguageLink({ home }: { home: HomeData }) {
   const { t, language } = useI18n();
   const item = useLanguages().data?.find(({ code }) => code === home.language);
   if (!item) return null;
@@ -417,7 +419,7 @@ function StoryLink({ home, level }: { home: HomeData; level: string }) {
 }
 
 /** One word a day that Russian or English helps to remember. */
-function HookLink({ home, places }: { home: HomeData; places: Map<string, Place> }) {
+export function HookLink({ home, places }: { home: HomeData; places: Map<string, Place> }) {
   const language = useTargetLanguage();
   const { hook } = home;
   const place = hook && places.get(hook.code);
@@ -441,6 +443,7 @@ function HookLink({ home, places }: { home: HomeData; places: Map<string, Place>
 /** What to do today, and the whole way from the first letters. */
 export function Home({ home, me, onStart }: HomeProps) {
   const { t, plural } = useI18n();
+  const isPhone = useIsPhone();
   // No level: the first visit.
   const { level } = me;
   const places = useMemo(() => placesByCode(home), [home]);
@@ -468,19 +471,38 @@ export function Home({ home, me, onStart }: HomeProps) {
     );
   }
 
+  const checkpoint = home.checkpoint && !home.due && (
+    <Checkpoint
+      key={home.checkpoint.kind + home.checkpoint.level}
+      checkpoint={home.checkpoint}
+      home={home}
+      next={home.next_topic ? places.get(home.next_topic.code) : undefined}
+      onLevel={(code) => onStart({ level: code, exam: me.exam })}
+    />
+  );
+  const goalLine = goal && (
+    <p className="goal">
+      {t("goal")} <Link href={codePath(goal.code)}>{goal.title}</Link>
+      {days >= 0 && `, ${plural("daysToExam", days)}`}
+    </p>
+  );
+
+  if (isPhone) {
+    return (
+      <PhoneHome
+        home={home}
+        me={{ ...me, level }}
+        places={places}
+        checkpoint={checkpoint || null}
+        goal={goalLine}
+        onChoose={choose}
+      />
+    );
+  }
+
   return (
     <div className="home">
-      {home.checkpoint && !home.due ? (
-        <Checkpoint
-          key={home.checkpoint.kind + home.checkpoint.level}
-          checkpoint={home.checkpoint}
-          home={home}
-          next={home.next_topic ? places.get(home.next_topic.code) : undefined}
-          onLevel={(code) => onStart({ level: code, exam: me.exam })}
-        />
-      ) : (
-        <Today home={home} places={places} />
-      )}
+      {checkpoint || <Today home={home} places={places} />}
       <div className="home-links">
         <StoryLink home={home} level={level} />
         <HookLink home={home} places={places} />
@@ -491,12 +513,7 @@ export function Home({ home, me, onStart }: HomeProps) {
         <div className="roadmap-head">
           <div>
             <h2 id="roadmap">{t("roadmap")}</h2>
-            {goal && (
-              <p className="goal">
-                {t("goal")} <Link href={codePath(goal.code)}>{goal.title}</Link>
-                {days >= 0 && `, ${plural("daysToExam", days)}`}
-              </p>
-            )}
+            {goalLine}
           </div>
           <button type="button" className="quiet" onClick={choose}>
             {t("changeLevel")}

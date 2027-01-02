@@ -17,7 +17,8 @@ test("from the first question to a mistake", async ({ page }) => {
   await page.getByRole("button", { name: /Польский/ }).click();
   await expect(page.getByRole("heading", { name: "С чего начнём?" })).toBeVisible();
   await page.getByRole("button", { name: "Знаю несколько слов" }).click();
-  await expect(page.getByText("Сначала короткое объяснение, потом фразы.")).toBeVisible();
+  // One thing to do, and nothing that was started yet.
+  await expect(page.getByRole("link", { name: "Начать", exact: true })).toBeVisible();
 
   // The bar of a phone.
   await page.getByRole("link", { name: "Темы", exact: true }).click();
@@ -33,7 +34,8 @@ test("from the first question to a mistake", async ({ page }) => {
   await page.getByRole("button", { name: "Закрыть" }).click();
   await expect(page.getByRole("dialog")).toBeHidden();
 
-  await page.getByRole("link", { name: "Langlify" }).click();
+  // One step from an exercise to the home screen.
+  await page.getByRole("link", { name: "Закрыть" }).click();
   // It comes back tomorrow, not today.
-  await expect(page.getByText("Осталось 13 фраз")).toBeVisible();
+  await expect(page.getByRole("link", { name: "Продолжить, ещё 13" })).toBeVisible();
 });
