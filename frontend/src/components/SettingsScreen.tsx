@@ -5,8 +5,10 @@ import { api, type Me, type MeChanges } from "../api/client";
 import { useI18n } from "../i18n";
 import { LANGUAGES } from "../languages";
 import { MOTION_SETTINGS, motionSetting, setMotion } from "../motion";
+import { useIsPhone } from "../phone";
 import { HOME, LEARN, Link } from "../router";
 import { isSoundOn, playSound, setSound } from "../sound";
+import { setTheme, THEME_SETTINGS, themeSetting } from "../theme";
 import { BackLink } from "./BackLink";
 import { Field } from "./Field";
 import { useLanguages } from "./LanguageChoice";
@@ -163,6 +165,7 @@ function DeleteForm({ me, onDeleted }: Pick<Props, "me" | "onDeleted">) {
   );
 }
 
+const THEME_NAMES = { auto: "themeAuto", light: "themeLight", dark: "themeDark" } as const;
 const MOTION_NAMES = { auto: "motionAuto", on: "motionOn", off: "motionOff" } as const;
 
 export function SettingsScreen({ me, onChange, onDeleted }: Props) {
@@ -171,6 +174,8 @@ export function SettingsScreen({ me, onChange, onDeleted }: Props) {
   const isSame = me.ui_language === me.base_language;
   const set = useMutation({ mutationFn: onChange });
   const [motion, setMotionShown] = useState(motionSetting);
+  const isPhone = useIsPhone();
+  const [theme, setThemeShown] = useState(themeSetting);
   const [sound, setSoundShown] = useState(isSoundOn);
   return (
     <div className="account-page">
@@ -219,6 +224,28 @@ export function SettingsScreen({ me, onChange, onDeleted }: Props) {
           {set.isError && explain(set.error, t)}
         </p>
       </section>
+
+      {/* A wide screen has one look for now. */}
+      {isPhone && (
+        <section aria-labelledby="settings-theme">
+          <h2 id="settings-theme">{t("theme")}</h2>
+          <div className="setting">
+            <div>
+              <h3>{t("themeLabel")}</h3>
+              <p>{t("themeAbout")}</p>
+            </div>
+            <Select
+              label={t("themeLabel")}
+              value={theme}
+              options={THEME_SETTINGS.map((code) => ({ value: code, name: t(THEME_NAMES[code]) }))}
+              onChange={(code) => {
+                setTheme(code);
+                setThemeShown(code);
+              }}
+            />
+          </div>
+        </section>
+      )}
 
       <section aria-labelledby="settings-motion">
         <h2 id="settings-motion">{t("motion")}</h2>

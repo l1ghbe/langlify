@@ -1,8 +1,11 @@
 import type { Part, Topic } from "../api/client";
 import { useI18n } from "../i18n";
 import { morePath, practicePath } from "../map";
-import { Link } from "../router";
+import { useIsPhone } from "../phone";
+import { HOME, Link } from "../router";
+import { useTargetLanguage } from "../targetLanguage";
 import { BackLink } from "./BackLink";
+import { PhoneBack } from "./PhoneTop";
 import { isDone } from "./Progress";
 import { RulePage } from "./RulePage";
 
@@ -16,9 +19,16 @@ interface Props {
 /** A topic always opens here. Whoever wants only the phrases is one press away from them. */
 export function TopicStart({ topic, part, back }: Props) {
   const { t, plural } = useI18n();
+  const isPhone = useIsPhone();
+  const language = useTargetLanguage();
   return (
     <>
-      {back && (
+      {isPhone ? (
+        <div className="top top-head">
+          <PhoneBack href={back?.href ?? HOME} title={back?.title ?? t("myWay")} />
+          <span lang={language}>{topic.name}</span>
+        </div>
+      ) : back && (
         <div className="practice-head">
           <BackLink href={back.href} title={back.title} />
         </div>

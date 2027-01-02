@@ -37,7 +37,7 @@ export function ReplyExercise({ exercise, isLast, onNext, onOpenRule }: Props) {
         <Translation exercise={exercise} isAnswered={Boolean(result)} />
         {exercise.say && !result && <ListenButton text={exercise.say} />}
       </div>
-      <div className="answer-side">
+      <div className="answer-side" data-answer={result && (result.verdict === "correct" ? "right" : "wrong")}>
         <Feedback
           result={result}
           isError={attempt.isError}

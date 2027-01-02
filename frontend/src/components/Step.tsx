@@ -25,7 +25,18 @@ export function Step({ name, question, counts, href, done = isDone(counts), isNe
   const language = useTargetLanguage();
   const content = (
     <>
-      <span className={`step-mark step-${stateOf(counts, done)}`} aria-hidden="true" />
+      <span
+        className={`step-mark step-${stateOf(counts, done)}`}
+        // A phone shows the first letter inside the mark, or a tick.
+        data-letter={name.match(/\p{L}/u)?.[0]}
+        aria-hidden="true"
+      >
+        {done && counts.total > 0 && (
+          <svg viewBox="0 0 24 24" width="24" height="24">
+            <path d="m5 13 4.5 4.5L19 7.5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+          </svg>
+        )}
+      </span>
       <span className="step-name" lang={language}>
         {name}
       </span>

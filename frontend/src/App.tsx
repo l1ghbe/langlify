@@ -14,6 +14,7 @@ import { rememberAccount } from "./device";
 import { AccountMenu } from "./components/AccountMenu";
 import { AuthScreen } from "./components/AuthScreen";
 import { Brand } from "./components/Brand";
+import { Flag } from "./components/Flag";
 import { ComparisonScreen } from "./components/ComparisonScreen";
 import { ExamPractice } from "./components/ExamPractice";
 import { ExamScreen } from "./components/ExamScreen";
@@ -40,7 +41,7 @@ import { createTranslator, I18nContext, type Language, useI18n } from "./i18n";
 import { guessLanguage, LANGUAGES } from "./languages";
 import { findScreen, nextStory, partPath, placesByCode, type Screen, storiesPath, topicsOf, topicsPath } from "./map";
 import { useIsPhone } from "./phone";
-import { codePath, HOME, Link, navigate, usePath } from "./router";
+import { codePath, HOME, LEARN, Link, navigate, usePath } from "./router";
 import { LettersContext, TargetLanguageContext } from "./targetLanguage";
 import { GlossaryContext } from "./words";
 import { WordHelp } from "./components/WordHelp";
@@ -203,15 +204,16 @@ function openTab(home: HomeData, screen: Screen, isPhone: boolean): string | nul
 
 /** A phone has four links under the thumb. A wider screen has a tab for every section. */
 function tabsOf(home: HomeData, isPhone: boolean, names: Record<"way" | "topics" | "stories" | "exam", string>): Tab[] {
-  const stories = home.stories.length ? [{ href: storiesPath(home), title: names.stories }] : [];
+  const stories = home.stories.length ? [{ href: storiesPath(home), title: names.stories, icon: "stories" as const }] : [];
   const sections = home.sections.map(({ code, title }) => ({ href: codePath(code), title }));
   return [
-    { href: HOME, title: names.way },
-    ...(isPhone ? [{ href: topicsPath(home), title: names.topics }] : sections),
+    { href: HOME, title: names.way, icon: "way" },
+    ...(isPhone ? [{ href: topicsPath(home), title: names.topics, icon: "topics" as const }] : sections),
     ...stories,
     ...home.exams.map(({ code, title }) => ({
       href: codePath(code),
       title: isPhone ? names.exam : title,
+      icon: "exam" as const,
     })),
   ];
 }
@@ -320,9 +322,17 @@ function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
       <GlossaryContext value={home.data?.has_glossary ?? false}>
       <div className="page">
         <header>
-          <Link className="brand" href={HOME}>
-            <Brand name={productName} />
-          </Link>
+          {isPhone && learned ? (
+            <Link className="learned" href={LEARN}>
+              <Flag flag={learned.flag} />
+              {learned.title[me.ui_language]}
+              {me.level && <span className="learned-level">{me.level}</span>}
+            </Link>
+          ) : (
+            <Link className="brand" href={HOME}>
+              <Brand name={productName} />
+            </Link>
+          )}
           <AccountMenu
             name={me.name}
             learned={learned && { title: learned.title[me.ui_language], flag: learned.flag }}
