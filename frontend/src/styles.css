@@ -550,8 +550,8 @@ main {
 
 .learn-hello {
   font-family: var(--display);
-  /* A long greeting gets smaller and stays inside its card. --letters is set in LanguageChoice.tsx. */
-  font-size: min(128px, calc((100cqi - 44px) / (var(--letters) * 0.24)));
+  /* A long greeting gets smaller and stays inside its card. --width is measured in LanguageChoice.tsx. */
+  font-size: min(128px, calc((100cqi - 44px) / var(--width)));
   font-weight: 900;
   line-height: 1;
   white-space: nowrap;

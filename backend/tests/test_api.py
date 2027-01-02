@@ -428,3 +428,21 @@ def test_a_mistake_in_the_content_is_reported_once(
     assert client.post("/api/reports", json=unknown).status_code == 404
     empty = {"exercise_id": exercise, "comment": "  "}
     assert client.post("/api/reports", json=empty).status_code == 422
+
+
+def test_a_word_without_an_ending_is_an_answer(client: TestClient) -> None:
+    client.patch("/api/me", json={"target_language": "fr"})
+    items = client.get("/api/skills/fr.verb.groups").json()["exercises"]
+    [phrase] = [item for item in items if item["id"] == "fr-grp-004"]
+    assert "" in phrase["options"]
+    response = client.post("/api/exercises/fr-grp-004/attempts", json={"answer": ""})
+    assert response.json()["verdict"] == "correct"
+
+
+def test_nobody_is_asked_to_listen_without_a_recording(client: TestClient) -> None:
+    polish = client.get("/api/skills/pl.words.about").json()["exercises"]
+    assert "listen" in [item["kind"] for item in polish]
+    client.patch("/api/me", json={"target_language": "fr"})
+    french = client.get("/api/skills/fr.words.about").json()["exercises"]
+    assert "listen" not in [item["kind"] for item in french]
+    assert not any(item["is_translation_hidden"] for item in french if item["kind"] == "order")

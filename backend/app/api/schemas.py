@@ -955,7 +955,8 @@ class LetterPageOut(BaseModel):
 
 
 class AttemptIn(BaseModel):
-    answer: str = Field(min_length=1, max_length=200)
+    # Empty: a word without an ending can be the right form, as in "il répond".
+    answer: str = Field(max_length=200)
 
 
 class ReportIn(BaseModel):
