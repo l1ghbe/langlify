@@ -42,7 +42,8 @@ test("the mistake comes back, in any language", async ({ page }) => {
   await expect(page.getByText("Повторение закончено", { exact: true })).toBeVisible();
 
   await page.getByRole("link", { name: "На главный экран" }).click();
-  await expect(page.getByText("Осталось 13 фраз")).toBeVisible();
+  const plan = page.getByRole("region", { name: "План на сегодня" });
+  await expect(plan.getByRole("link", { name: "biernik Осталось 13 фраз" })).toBeVisible();
 
   await page.getByRole("button", { name: `Аккаунт: ${ANNA.name}` }).click();
   await page.getByRole("button", { name: "Выйти" }).click();
