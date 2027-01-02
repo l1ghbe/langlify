@@ -42,7 +42,10 @@ export function Step({ name, question, counts, href, done = isDone(counts), isNe
       </span>
       <span className="step-question">{question}</span>
       <span className="topic-state">
-        {isNext && <span className="step-now">{t("stepNow")}</span>}
+        {/* One mark is enough to look at, and what comes back goes first. */}
+        {isNext && (
+          <span className={counts.due ? "visually-hidden" : "step-now"}>{t("stepNow")}</span>
+        )}
         <Progress of={counts} />
       </span>
     </>
