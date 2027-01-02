@@ -239,7 +239,8 @@ export function Practice({ skillCode, isShort = false, isMore = false, back, fol
       {back && (
         <div className="practice-head">
           {isPhone ? (
-            <PhoneBack href={back.href} title={back.title} isCross />
+            // The rule opens over the exercise, so the cross leads straight home.
+            <PhoneBack href={HOME} title={t("myWay")} isCross />
           ) : (
             <BackLink href={back.href} title={skillCode ? t(current.page) : back.title} />
           )}

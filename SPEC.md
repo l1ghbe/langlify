@@ -770,6 +770,7 @@ can fix one of them. A wide screen keeps the green look for now and will follow 
   open, because somebody looks for one word there.
 - **An exercise:** the phrase at the top, the answers under the thumb. After an answer a coloured sheet comes
   from the bottom with the reason, and "Next" is always in the same place.
+  The cross leads straight home.
 - Pink no longer marks everything. It marks endings, the chosen thing and the main button of the dark theme.
 - All colours are roles (`--ground`, `--text`, `--accent`, `--fill`, `--go`) in `styles.css`; `phone.css` only
   gives them other values.
