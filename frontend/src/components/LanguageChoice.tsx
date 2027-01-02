@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { api, type LearnedLanguage, type Me } from "../api/client";
 import { useI18n } from "../i18n";
@@ -57,7 +58,11 @@ export function LanguageChoice({ current, onChosen }: Props) {
                 <Flag flag={item.flag} />
                 {item.title[language]}
               </span>
-              <span className="learn-hello" lang={item.code}>
+              <span
+                className="learn-hello"
+                lang={item.code}
+                style={{ "--letters": Math.max(item.hello.length, 6) } as CSSProperties}
+              >
                 {item.hello}
               </span>
               <span className="learn-fact">{item.fact[language]}</span>

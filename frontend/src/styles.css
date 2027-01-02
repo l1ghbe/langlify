@@ -518,8 +518,13 @@ main {
   list-style: none;
 }
 
+.learn-cards > li {
+  container-type: inline-size;
+}
+
 .learn-card {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-content: start;
   gap: 8px;
   width: 100%;
@@ -547,9 +552,11 @@ main {
 
 .learn-hello {
   font-family: var(--display);
-  font-size: clamp(76px, 20vw, 128px);
+  /* A long greeting gets smaller and stays inside its card. --letters is set in LanguageChoice.tsx. */
+  font-size: min(128px, calc((100cqi - 44px) / (var(--letters) * 0.24)));
   font-weight: 900;
   line-height: 1;
+  white-space: nowrap;
   letter-spacing: var(--tracking);
   color: var(--accent);
   transition:
@@ -573,6 +580,17 @@ main {
 
 .learn-card:active {
   transform: scale(0.98);
+}
+
+@media (min-width: 900px) {
+  .learn-cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  /* Four cards stand two by two, so that the last one is not alone in its row. */
+  .learn-cards:has(> li:nth-child(4):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (hover: hover) {
