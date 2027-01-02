@@ -1,0 +1,470 @@
+{
+  "skill": "fr.verb.imperative",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/imperative/formation",
+    "https://elon.io/grammar/french/verbs/imperative/special-forms",
+    "https://elon.io/grammar/french/verbs/imperative/pronoun-position-affirmative"
+  ],
+  "exercises": [
+    {
+      "id": "fr-ipv-001",
+      "kind": "word",
+      "before": "",
+      "after": " bien, c'est important.",
+      "options": [
+        "Écoutes",
+        "Écouter",
+        "Écoute"
+      ],
+      "accepted": [
+        "Écoute"
+      ],
+      "translation": {
+        "ru": "Слушай внимательно, это важно.",
+        "en": "Listen carefully, it is important."
+      },
+      "reason": {
+        "ru": "У -er без s.",
+        "en": "-er verbs have no s."
+      },
+      "mistakes": {
+        "Écoutes": {
+          "ru": "S пропадает в приказе.",
+          "en": "The s drops out in a command."
+        },
+        "Écouter": {
+          "ru": "Это форма из словаря.",
+          "en": "This is the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-002",
+      "kind": "word",
+      "before": "Madame, ",
+      "after": ", je vous en prie.",
+      "options": [
+        "assieds-toi",
+        "asseyez-vous",
+        "asseyez"
+      ],
+      "accepted": [
+        "asseyez-vous"
+      ],
+      "translation": {
+        "ru": "Присаживайтесь, пожалуйста.",
+        "en": "Please sit down, madam."
+      },
+      "reason": {
+        "ru": "Вежливо: asseyez-vous.",
+        "en": "Politely: asseyez-vous."
+      },
+      "mistakes": {
+        "assieds-toi": {
+          "ru": "Assieds-toi говорят на «ты».",
+          "en": "Assieds-toi is for a friend."
+        },
+        "asseyez": {
+          "ru": "Не хватает vous.",
+          "en": "The vous is missing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-003",
+      "kind": "word",
+      "before": "Ne ",
+      "after": " pas triste, on se voit bientôt.",
+      "options": [
+        "sois",
+        "es",
+        "être"
+      ],
+      "accepted": [
+        "sois"
+      ],
+      "translation": {
+        "ru": "Не грусти, скоро увидимся.",
+        "en": "Don't be sad, we will see each other soon."
+      },
+      "reason": {
+        "ru": "Être: sois.",
+        "en": "Être: sois."
+      },
+      "mistakes": {
+        "es": {
+          "ru": "Es это «ты есть».",
+          "en": "Es is “you are”."
+        },
+        "être": {
+          "ru": "Это форма из словаря.",
+          "en": "This is the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-004",
+      "kind": "word",
+      "before": "Tu as froid ? ",
+      "after": " mon pull.",
+      "options": [
+        "Prends",
+        "Prend",
+        "Prendre"
+      ],
+      "accepted": [
+        "Prends"
+      ],
+      "translation": {
+        "ru": "Тебе холодно? Возьми мой свитер.",
+        "en": "Are you cold? Take my jumper."
+      },
+      "reason": {
+        "ru": "S теряют только глаголы на -er.",
+        "en": "Only -er verbs lose the s."
+      },
+      "mistakes": {
+        "Prend": {
+          "ru": "Prend говорят с il.",
+          "en": "Prend goes with il."
+        },
+        "Prendre": {
+          "ru": "Это форма из словаря.",
+          "en": "This is the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-005",
+      "kind": "word",
+      "before": "",
+      "after": " danser tous les deux !",
+      "options": [
+        "Allez",
+        "Aller",
+        "Allons"
+      ],
+      "accepted": [
+        "Allons"
+      ],
+      "translation": {
+        "ru": "Пойдём вдвоём танцевать!",
+        "en": "Let's go dancing, the two of us!"
+      },
+      "reason": {
+        "ru": "Мы вместе: allons.",
+        "en": "You and I: allons."
+      },
+      "mistakes": {
+        "Allez": {
+          "ru": "Allez говорят другим, а тут «мы вдвоём».",
+          "en": "Allez is for others, and here it is the two of us."
+        },
+        "Aller": {
+          "ru": "Это форма из словаря.",
+          "en": "This is the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-006",
+      "kind": "word",
+      "before": "",
+      "after": ", s'il vous plaît, j'ai perdu mon fils !",
+      "options": [
+        "Aidez-me",
+        "Aidez-moi",
+        "Me aidez"
+      ],
+      "accepted": [
+        "Aidez-moi"
+      ],
+      "translation": {
+        "ru": "Помогите мне, пожалуйста, я потерял сына!",
+        "en": "Help me, please, I have lost my son!"
+      },
+      "reason": {
+        "ru": "После глагола moi и дефис.",
+        "en": "After the verb comes moi, with a hyphen."
+      },
+      "mistakes": {
+        "Aidez-me": {
+          "ru": "После глагола moi, а не me.",
+          "en": "After the verb it is moi, not me."
+        },
+        "Me aidez": {
+          "ru": "В просьбе слово стоит после.",
+          "en": "In a request it goes after the verb."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-007",
+      "kind": "word",
+      "before": "Il dort, ne ",
+      "after": " pas !",
+      "options": [
+        "réveille-le",
+        "le réveille",
+        "lui réveille"
+      ],
+      "accepted": [
+        "le réveille"
+      ],
+      "translation": {
+        "ru": "Он спит, не буди его!",
+        "en": "He is asleep, don't wake him!"
+      },
+      "reason": {
+        "ru": "С «не» слово стоит впереди.",
+        "en": "With “don't” it goes in front."
+      },
+      "mistakes": {
+        "réveille-le": {
+          "ru": "После глагола оно стоит только без «не».",
+          "en": "It follows the verb only without “don't”."
+        },
+        "lui réveille": {
+          "ru": "Lui значит «ему».",
+          "en": "Lui is “to him”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-008",
+      "kind": "word",
+      "before": "Julien, ",
+      "after": ", tu vas être en retard !",
+      "options": [
+        "lève-toi",
+        "lève-te",
+        "levez-vous"
+      ],
+      "accepted": [
+        "lève-toi"
+      ],
+      "translation": {
+        "ru": "Жюльен, вставай, ты опоздаешь!",
+        "en": "Julien, get up, you are going to be late!"
+      },
+      "reason": {
+        "ru": "После глагола toi.",
+        "en": "After the verb comes toi."
+      },
+      "mistakes": {
+        "lève-te": {
+          "ru": "После глагола toi, а не te.",
+          "en": "After the verb it is toi, not te."
+        },
+        "levez-vous": {
+          "ru": "К Жюльену на «ты».",
+          "en": "Julien is called tu here."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-009",
+      "kind": "word",
+      "before": "N'",
+      "after": " pas peur, le chien est gentil.",
+      "options": [
+        "avez",
+        "avoir",
+        "ayez"
+      ],
+      "accepted": [
+        "ayez"
+      ],
+      "translation": {
+        "ru": "Не бойтесь, собака добрая.",
+        "en": "Don't be afraid, the dog is friendly."
+      },
+      "reason": {
+        "ru": "Avoir: ayez.",
+        "en": "Avoir: ayez."
+      },
+      "mistakes": {
+        "avez": {
+          "ru": "Avez это «у вас есть».",
+          "en": "Avez is “you have”."
+        },
+        "avoir": {
+          "ru": "Это форма из словаря.",
+          "en": "This is the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-010",
+      "kind": "word",
+      "before": "",
+      "after": " attention à la marche !",
+      "options": [
+        "Faisez",
+        "Fait",
+        "Faites"
+      ],
+      "accepted": [
+        "Faites"
+      ],
+      "translation": {
+        "ru": "Осторожно, ступенька!",
+        "en": "Mind the step!"
+      },
+      "reason": {
+        "ru": "Vous faites.",
+        "en": "Vous faites."
+      },
+      "mistakes": {
+        "Faisez": {
+          "ru": "Формы faisez нет.",
+          "en": "There is no faisez."
+        },
+        "Fait": {
+          "ru": "Fait говорят с il.",
+          "en": "Fait goes with il."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-011",
+      "kind": "order",
+      "accepted": [
+        "Ne mange pas trop vite."
+      ],
+      "extra": [
+        "manges"
+      ],
+      "translation": {
+        "ru": "Не ешь слишком быстро.",
+        "en": "Don't eat too fast."
+      },
+      "reason": {
+        "ru": "У -er без s.",
+        "en": "-er verbs have no s."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-012",
+      "kind": "order",
+      "accepted": [
+        "Donnez-moi deux minutes, s'il vous plaît.",
+        "S'il vous plaît, donnez-moi deux minutes."
+      ],
+      "extra": [
+        "me"
+      ],
+      "translation": {
+        "ru": "Дайте мне две минуты, пожалуйста.",
+        "en": "Give me two minutes, please."
+      },
+      "reason": {
+        "ru": "После глагола moi.",
+        "en": "After the verb comes moi."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-013",
+      "kind": "correct",
+      "accepted": [
+        "Téléphone à ta mère ce soir."
+      ],
+      "wrong": "Téléphones à ta mère ce soir.",
+      "translation": {
+        "ru": "Позвони маме сегодня вечером.",
+        "en": "Call your mother tonight."
+      },
+      "reason": {
+        "ru": "У -er без s.",
+        "en": "-er verbs have no s."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ipv-014",
+      "kind": "translate",
+      "accepted": [
+        "Ne t'inquiète pas.",
+        "T'inquiète pas."
+      ],
+      "hint": "ne, s'inquiéter",
+      "translation": {
+        "ru": "Не волнуйся.",
+        "en": "Don't worry."
+      },
+      "reason": {
+        "ru": "T' перед глаголом с «не».",
+        "en": "With “don't”, t' goes before the verb."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

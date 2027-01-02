@@ -1,0 +1,166 @@
+{
+  "skill": "fr.verb.gerund",
+  "name": "en mangeant",
+  "title": {
+    "ru": "Делая одно, делаю другое",
+    "en": "While doing, by doing"
+  },
+  "idea": {
+    "text": {
+      "ru": "En и форма на -ant: «делая». Возьми nous, убери -ons, добавь -ant.",
+      "en": "En plus the form in -ant is “while doing” or “by doing”. Take nous, drop -ons, add -ant."
+    },
+    "example": {
+      "text": "J'écoute la radio [en] cuisin[ant].",
+      "translation": {
+        "ru": "Я слушаю радио, пока готовлю.",
+        "en": "I listen to the radio while cooking."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Одновременно.",
+        "en": "At the same time."
+      },
+      "example": {
+        "text": "Il chante [en] travaill[ant].",
+        "translation": {
+          "ru": "Он поёт за работой.",
+          "en": "He sings while he works."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Как, каким способом.",
+        "en": "How, by what means."
+      },
+      "example": {
+        "text": "J'ai appris [en] regard[ant] des films.",
+        "translation": {
+          "ru": "Я выучил, смотря фильмы.",
+          "en": "I learned by watching films."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В тот момент, когда.",
+        "en": "At the moment of."
+      },
+      "example": {
+        "text": "[En] rentr[ant], j'ai vu Paul.",
+        "translation": {
+          "ru": "По дороге домой я увидел Поля.",
+          "en": "On my way home I saw Paul."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Как сделать",
+        "en": "How to make it"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "говорить",
+            "en": "to speak"
+          },
+          "base": "nous parlons",
+          "form": "en parl[ant]"
+        },
+        {
+          "who": {
+            "ru": "заканчивать",
+            "en": "to finish"
+          },
+          "base": "nous finissons",
+          "form": "en finiss[ant]"
+        },
+        {
+          "who": {
+            "ru": "брать",
+            "en": "to take"
+          },
+          "base": "nous prenons",
+          "form": "en pren[ant]"
+        },
+        {
+          "who": {
+            "ru": "есть",
+            "en": "to eat"
+          },
+          "base": "nous mangeons",
+          "form": "en mange[ant]"
+        },
+        {
+          "who": {
+            "ru": "быть",
+            "en": "to be"
+          },
+          "base": "être",
+          "form": "en [étant]"
+        },
+        {
+          "who": {
+            "ru": "иметь",
+            "en": "to have"
+          },
+          "base": "avoir",
+          "form": "en [ayant]"
+        },
+        {
+          "who": {
+            "ru": "знать",
+            "en": "to know"
+          },
+          "base": "savoir",
+          "form": "en [sachant]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Оба дела делает один человек. Если разные, скажи pendant que.",
+        "en": "The same person does both things. If not, use pendant que."
+      },
+      "example": {
+        "text": "Je cuisine [pendant qu']elle lit.",
+        "translation": {
+          "ru": "Я готовлю, пока она читает.",
+          "en": "I cook while she reads."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Я работаю» по-французски не -ant: je travaille, je suis en train de travailler.",
+        "en": "“I am working” is never -ant: je travaille."
+      },
+      "example": {
+        "text": "Je [travaille].",
+        "translation": {
+          "ru": "Я работаю.",
+          "en": "I am working."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/gerund/formation",
+    "https://elon.io/grammar/french/verbs/gerund/uses-simultaneity",
+    "https://elon.io/grammar/french/verbs/gerund/uses-means"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

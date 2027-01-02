@@ -1,0 +1,335 @@
+{
+  "skill": "fr.sentence.object",
+  "sources": [
+    "https://elon.io/grammar/french/pronouns/direct-object/overview",
+    "https://elon.io/grammar/french/pronouns/direct-object/placement",
+    "https://elon.io/grammar/french/verbs/passe-compose/agreement-with-avoir"
+  ],
+  "exercises": [
+    {
+      "id": "fr-obj-m01",
+      "kind": "word",
+      "before": "Le directeur ? Je ",
+      "after": " vois demain à dix heures.",
+      "options": [
+        "lui",
+        "le",
+        "la"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "translation": {
+        "ru": "Директор? Я вижусь с ним завтра в десять.",
+        "en": "The manager? I am seeing him tomorrow at ten."
+      },
+      "reason": {
+        "ru": "Voir берёт le.",
+        "en": "Voir takes le."
+      },
+      "mistakes": {
+        "lui": {
+          "ru": "Lui значит «ему».",
+          "en": "Lui is “to him”."
+        },
+        "la": {
+          "ru": "La о ней.",
+          "en": "La is for “she”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-m02",
+      "kind": "word",
+      "before": "Où sont mes lunettes ? Je ",
+      "after": " cherche partout !",
+      "options": [
+        "la",
+        "leur",
+        "les"
+      ],
+      "accepted": [
+        "les"
+      ],
+      "translation": {
+        "ru": "Где мои очки? Я их везде ищу!",
+        "en": "Where are my glasses? I am looking for them everywhere!"
+      },
+      "reason": {
+        "ru": "Очки это много: les.",
+        "en": "Lunettes is plural: les."
+      },
+      "mistakes": {
+        "la": {
+          "ru": "La для одной вещи.",
+          "en": "La is for one thing."
+        },
+        "leur": {
+          "ru": "Leur значит «им».",
+          "en": "Leur is “to them”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-m03",
+      "kind": "word",
+      "before": "Ce livre est trop long, je ne vais pas ",
+      "after": ".",
+      "options": [
+        "le finir",
+        "finir le",
+        "le finis"
+      ],
+      "accepted": [
+        "le finir"
+      ],
+      "translation": {
+        "ru": "Эта книга слишком длинная, я её не дочитаю.",
+        "en": "This book is too long, I am not going to finish it."
+      },
+      "reason": {
+        "ru": "Le перед вторым глаголом.",
+        "en": "Le goes before the second verb."
+      },
+      "mistakes": {
+        "finir le": {
+          "ru": "Слово стоит перед глаголом.",
+          "en": "It goes before the verb."
+        },
+        "le finis": {
+          "ru": "После vais форма из словаря.",
+          "en": "After vais comes the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-m04",
+      "kind": "word",
+      "before": "La porte ? Je l'ai ",
+      "after": ".",
+      "options": [
+        "fermé",
+        "fermer",
+        "fermée"
+      ],
+      "accepted": [
+        "fermée"
+      ],
+      "translation": {
+        "ru": "Дверь? Я её закрыл.",
+        "en": "The door? I have closed it."
+      },
+      "reason": {
+        "ru": "L' здесь «она»: fermée.",
+        "en": "L' is a “she” word here: fermée."
+      },
+      "mistakes": {
+        "fermé": {
+          "ru": "Fermé для «он».",
+          "en": "Fermé is for “he” words."
+        },
+        "fermer": {
+          "ru": "После ai не форма из словаря.",
+          "en": "After ai it is not the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-m05",
+      "kind": "ending",
+      "before": "Tes parents ",
+      "after": "appellent tous les soirs ?",
+      "options": [
+        "t'",
+        "te ",
+        "toi "
+      ],
+      "accepted": [
+        "t'"
+      ],
+      "translation": {
+        "ru": "Родители звонят тебе каждый вечер?",
+        "en": "Do your parents call you every evening?"
+      },
+      "reason": {
+        "ru": "Перед гласной: t'.",
+        "en": "Before a vowel: t'."
+      },
+      "mistakes": {
+        "te ": {
+          "ru": "E пропадает перед гласной.",
+          "en": "The e drops out before a vowel."
+        },
+        "toi ": {
+          "ru": "Перед глаголом te, а не toi.",
+          "en": "Before the verb it is te, not toi."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-m06",
+      "kind": "word",
+      "before": "Le film était nul. — Ah bon ? Moi, je ",
+      "after": ".",
+      "options": [
+        "ai l'aimé",
+        "l'ai aimé",
+        "l'aimé"
+      ],
+      "accepted": [
+        "l'ai aimé"
+      ],
+      "translation": {
+        "ru": "Фильм был никакой. — Правда? А мне понравился.",
+        "en": "The film was rubbish. — Really? I liked it."
+      },
+      "reason": {
+        "ru": "L' стоит перед ai.",
+        "en": "L' goes before ai."
+      },
+      "mistakes": {
+        "ai l'aimé": {
+          "ru": "Слово стоит перед всем глаголом.",
+          "en": "It goes before the whole verb."
+        },
+        "l'aimé": {
+          "ru": "Не хватает ai.",
+          "en": "The ai is missing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-m07",
+      "kind": "word",
+      "before": "Ces chaussures, vous ",
+      "after": " ?",
+      "options": [
+        "les prenez",
+        "prenez les",
+        "leur prenez"
+      ],
+      "accepted": [
+        "les prenez"
+      ],
+      "translation": {
+        "ru": "Эти туфли берёте?",
+        "en": "These shoes, are you taking them?"
+      },
+      "reason": {
+        "ru": "Les перед глаголом.",
+        "en": "Les goes before the verb."
+      },
+      "mistakes": {
+        "prenez les": {
+          "ru": "Так говорят только в приказе и с дефисом.",
+          "en": "That order is only for commands, with a hyphen."
+        },
+        "leur prenez": {
+          "ru": "Leur значит «им».",
+          "en": "Leur is “to them”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-m08",
+      "kind": "order",
+      "accepted": [
+        "Il ne nous a pas vus."
+      ],
+      "extra": [
+        "pas nous"
+      ],
+      "translation": {
+        "ru": "Он нас не видел.",
+        "en": "He did not see us."
+      },
+      "reason": {
+        "ru": "Ne, nous, a, pas.",
+        "en": "Ne, nous, a, pas."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-m09",
+      "kind": "correct",
+      "accepted": [
+        "Mon pull ? Je ne le trouve plus."
+      ],
+      "wrong": "Mon pull ? Je ne la trouve plus.",
+      "translation": {
+        "ru": "Мой свитер? Не могу его найти.",
+        "en": "My jumper? I cannot find it any more."
+      },
+      "reason": {
+        "ru": "Pull это «он»: le.",
+        "en": "Pull is a “he” word: le."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-m10",
+      "kind": "translate",
+      "accepted": [
+        "Je t'attends.",
+        "Je t'attends ici."
+      ],
+      "hint": "te, attendre",
+      "translation": {
+        "ru": "Я тебя жду.",
+        "en": "I am waiting for you."
+      },
+      "reason": {
+        "ru": "Перед гласной: t'.",
+        "en": "Before a vowel: t'."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

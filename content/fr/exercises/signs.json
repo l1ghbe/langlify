@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.signs",
+  "sources": [
+    "https://fr.wiktionary.org/wiki/sortie",
+    "https://fr.wiktionary.org/wiki/caisse"
+  ],
+  "exercises": [
+    {
+      "id": "fr-sgn-001",
+      "kind": "word",
+      "before": "Je cherche la ",
+      "after": ". Le bus attend dehors.",
+      "options": [
+        "caisse",
+        "danger",
+        "sortie"
+      ],
+      "accepted": [
+        "sortie"
+      ],
+      "translation": {
+        "ru": "Я ищу выход. Автобус ждёт на улице.",
+        "en": "I am looking for the exit. The bus is waiting outside."
+      },
+      "reason": {
+        "ru": "La sortie ведёт наружу.",
+        "en": "La sortie takes you outside."
+      },
+      "mistakes": {
+        "caisse": {
+          "ru": "На caisse платят.",
+          "en": "At the caisse you pay."
+        },
+        "danger": {
+          "ru": "Danger это «опасно».",
+          "en": "Danger is a warning."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-002",
+      "kind": "word",
+      "before": "Il est minuit. La pharmacie est ",
+      "after": ".",
+      "options": [
+        "fermée",
+        "gratuite",
+        "libre"
+      ],
+      "accepted": [
+        "fermée"
+      ],
+      "translation": {
+        "ru": "Полночь. Аптека закрыта.",
+        "en": "It is midnight. The pharmacy is closed."
+      },
+      "reason": {
+        "ru": "Fermé это «закрыто», pharmacie «она», поэтому fermée.",
+        "en": "Fermé is “closed”, and pharmacie is a “she” word: fermée."
+      },
+      "mistakes": {
+        "gratuite": {
+          "ru": "Gratuit это «бесплатно».",
+          "en": "Gratuit is “free of charge”."
+        },
+        "libre": {
+          "ru": "Libre это «свободно».",
+          "en": "Libre is “vacant”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-003",
+      "kind": "word",
+      "before": "Pour les enfants, le musée est ",
+      "after": ".",
+      "options": [
+        "poussez",
+        "gratuit",
+        "occupé"
+      ],
+      "accepted": [
+        "gratuit"
+      ],
+      "translation": {
+        "ru": "Для детей музей бесплатный.",
+        "en": "The museum is free for children."
+      },
+      "reason": {
+        "ru": "Gratuit это «бесплатно».",
+        "en": "Gratuit is “free of charge”."
+      },
+      "mistakes": {
+        "poussez": {
+          "ru": "Poussez пишут на двери: «толкайте».",
+          "en": "Poussez stands on doors: “push”."
+        },
+        "occupé": {
+          "ru": "Occupé это «занято».",
+          "en": "Occupé is “taken”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-004",
+      "kind": "word",
+      "before": "On paie à la ",
+      "after": ", avec la carte.",
+      "options": [
+        "caisse",
+        "sortie",
+        "gare"
+      ],
+      "accepted": [
+        "caisse"
+      ],
+      "translation": {
+        "ru": "Платят на кассе, картой.",
+        "en": "You pay at the till, by card."
+      },
+      "reason": {
+        "ru": "La caisse это касса.",
+        "en": "La caisse is the till."
+      },
+      "mistakes": {
+        "sortie": {
+          "ru": "Sortie это выход.",
+          "en": "Sortie is the exit."
+        },
+        "gare": {
+          "ru": "Gare это вокзал.",
+          "en": "Gare is a railway station."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-005",
+      "kind": "word",
+      "before": "Le train pour Nantes part du ",
+      "after": " numéro cinq.",
+      "options": [
+        "hôtel",
+        "quai",
+        "musée"
+      ],
+      "accepted": [
+        "quai"
+      ],
+      "translation": {
+        "ru": "Поезд на Нант отправляется с пятой платформы.",
+        "en": "The train to Nantes leaves from platform five."
+      },
+      "reason": {
+        "ru": "Le quai это платформа.",
+        "en": "Le quai is a platform."
+      },
+      "mistakes": {
+        "hôtel": {
+          "ru": "Из отеля поезда не ходят.",
+          "en": "Trains do not leave from a hotel."
+        },
+        "musée": {
+          "ru": "Musée это музей.",
+          "en": "Musée is a museum."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-006",
+      "kind": "word",
+      "before": "Désolé, l'hôtel est ",
+      "after": ". Il n'y a pas de chambre.",
+      "options": [
+        "ouvert",
+        "libre",
+        "complet"
+      ],
+      "accepted": [
+        "complet"
+      ],
+      "translation": {
+        "ru": "Извините, отель заполнен. Номеров нет.",
+        "en": "Sorry, the hotel is full. There are no rooms."
+      },
+      "reason": {
+        "ru": "Complet: мест не осталось.",
+        "en": "Complet: nothing is left."
+      },
+      "mistakes": {
+        "ouvert": {
+          "ru": "Ouvert это «открыто».",
+          "en": "Ouvert is “open”."
+        },
+        "libre": {
+          "ru": "Libre значило бы, что места есть.",
+          "en": "Libre would mean there is room."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-007",
+      "kind": "word",
+      "before": "La place est ",
+      "after": " ? — Oui, asseyez-vous !",
+      "options": [
+        "interdite",
+        "libre",
+        "fermée"
+      ],
+      "accepted": [
+        "libre"
+      ],
+      "translation": {
+        "ru": "Место свободно? — Да, садитесь!",
+        "en": "Is this seat free? — Yes, sit down!"
+      },
+      "reason": {
+        "ru": "Libre: никто не сидит.",
+        "en": "Libre: nobody is sitting there."
+      },
+      "mistakes": {
+        "interdite": {
+          "ru": "На запрещённое место не зовут сесть.",
+          "en": "You would not be invited to sit there."
+        },
+        "fermée": {
+          "ru": "Место не «закрывают».",
+          "en": "A seat is not “closed”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-008",
+      "kind": "word",
+      "before": "Non, ne poussez pas ! C'est écrit « ",
+      "after": " ».",
+      "options": [
+        "Entrée",
+        "Ouvert",
+        "Tirez"
+      ],
+      "accepted": [
+        "Tirez"
+      ],
+      "translation": {
+        "ru": "Нет, не толкайте! Написано «На себя».",
+        "en": "No, do not push! It says “Pull”."
+      },
+      "reason": {
+        "ru": "Poussez от себя, tirez на себя.",
+        "en": "Poussez is push, tirez is pull."
+      },
+      "mistakes": {
+        "Entrée": {
+          "ru": "Entrée это «вход», а речь о том, как открыть.",
+          "en": "Entrée is “entrance”, and the question is how to open."
+        },
+        "Ouvert": {
+          "ru": "Ouvert это «открыто».",
+          "en": "Ouvert is “open”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-009",
+      "kind": "word",
+      "before": "Le film commence. Téléphone ",
+      "after": " !",
+      "options": [
+        "interdit",
+        "gratuit",
+        "complet"
+      ],
+      "accepted": [
+        "interdit"
+      ],
+      "translation": {
+        "ru": "Фильм начинается. Телефоны запрещены!",
+        "en": "The film is starting. No phones!"
+      },
+      "reason": {
+        "ru": "Interdit это «запрещено».",
+        "en": "Interdit is “forbidden”."
+      },
+      "mistakes": {
+        "gratuit": {
+          "ru": "Gratuit это «бесплатно».",
+          "en": "Gratuit is “free of charge”."
+        },
+        "complet": {
+          "ru": "Complet это «мест нет».",
+          "en": "Complet is “full”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-010",
+      "kind": "word",
+      "before": "Où sont les ",
+      "after": ", s'il vous plaît ?",
+      "options": [
+        "gare",
+        "quai",
+        "toilettes"
+      ],
+      "accepted": [
+        "toilettes"
+      ],
+      "translation": {
+        "ru": "Где туалет, скажите, пожалуйста?",
+        "en": "Where are the toilets, please?"
+      },
+      "reason": {
+        "ru": "Les и sont просят множественное: toilettes.",
+        "en": "Les and sont need a plural: toilettes."
+      },
+      "mistakes": {
+        "gare": {
+          "ru": "Gare одна: où est la gare.",
+          "en": "One station: où est la gare."
+        },
+        "quai": {
+          "ru": "Quai один: où est le quai.",
+          "en": "One platform: où est le quai."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "À droite, madame.",
+        "Non, c'est gratuit.",
+        "Oui, c'est libre."
+      ],
+      "accepted": [
+        "À droite, madame."
+      ],
+      "say": "Pardon, où est l'entrée ?",
+      "translation": {
+        "ru": "Извините, где вход?",
+        "en": "Excuse me, where is the entrance?"
+      },
+      "reason": {
+        "ru": "«Справа.» Спросили «где».",
+        "en": "“On the right.” The question was “where”."
+      },
+      "mistakes": {
+        "Non, c'est gratuit.": {
+          "ru": "Это «Нет, это бесплатно.»",
+          "en": "This says “No, it is free of charge.”"
+        },
+        "Oui, c'est libre.": {
+          "ru": "Это «Да, свободно.»",
+          "en": "This says “Yes, it is free.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Non, c'est fermé.",
+        "Non, c'est libre.",
+        "Oui, poussez."
+      ],
+      "accepted": [
+        "Non, c'est libre."
+      ],
+      "say": "C'est occupé ?",
+      "translation": {
+        "ru": "Здесь занято?",
+        "en": "Is this taken?"
+      },
+      "reason": {
+        "ru": "«Нет, свободно.» Occupé и libre это пара.",
+        "en": "“No, it is free.” Occupé and libre are a pair."
+      },
+      "mistakes": {
+        "Non, c'est fermé.": {
+          "ru": "Это «Нет, закрыто.»",
+          "en": "This says “No, it is closed.”"
+        },
+        "Oui, poussez.": {
+          "ru": "Это «Да, толкайте.»",
+          "en": "This says “Yes, push.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-013",
+      "kind": "listen",
+      "accepted": [
+        "Le magasin ferme à huit heures."
+      ],
+      "extra": [
+        "fermé",
+        "la"
+      ],
+      "translation": {
+        "ru": "Магазин закрывается в восемь.",
+        "en": "The shop closes at eight."
+      },
+      "reason": {
+        "ru": "Ferme это «закрывается», fermé «закрыто».",
+        "en": "Ferme is “closes”, fermé is “closed”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sgn-014",
+      "kind": "listen",
+      "accepted": [
+        "La gare est à gauche."
+      ],
+      "extra": [
+        "le",
+        "droite"
+      ],
+      "translation": {
+        "ru": "Вокзал слева.",
+        "en": "The station is on the left."
+      },
+      "reason": {
+        "ru": "La gare: вокзал. À gauche: слева.",
+        "en": "La gare is the station. À gauche is on the left."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

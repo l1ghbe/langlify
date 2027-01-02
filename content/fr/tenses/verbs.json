@@ -1,0 +1,3873 @@
+{
+  "section": "fr.verbs",
+  "title": {
+    "ru": "Все времена",
+    "en": "All tenses"
+  },
+  "about": {
+    "ru": "Выбери глагол и лицо. На слух многие формы совпадают, поэтому je, tu, il во французском говорят всегда.",
+    "en": "Choose a verb and a person. Many forms sound the same, so French always keeps je, tu, il."
+  },
+  "persons": [
+    {
+      "word": "je",
+      "meaning": {
+        "ru": "я",
+        "en": "I"
+      }
+    },
+    {
+      "word": "tu",
+      "meaning": {
+        "ru": "ты",
+        "en": "you, one friend"
+      }
+    },
+    {
+      "word": "il, elle, on",
+      "meaning": {
+        "ru": "он, она; «мы» в речи",
+        "en": "he, she; “we” in speech"
+      }
+    },
+    {
+      "word": "nous",
+      "meaning": {
+        "ru": "мы",
+        "en": "we"
+      }
+    },
+    {
+      "word": "vous",
+      "meaning": {
+        "ru": "вы; вежливое «вы»",
+        "en": "you, several; the polite “you”"
+      }
+    },
+    {
+      "word": "ils, elles",
+      "meaning": {
+        "ru": "они",
+        "en": "they"
+      }
+    }
+  ],
+  "tenses": [
+    {
+      "topic": "fr.verb.before",
+      "place": "past",
+      "name": "plus-que-parfait",
+      "title": {
+        "ru": "Уже сделал до того",
+        "en": "Had done before that"
+      },
+      "when": {
+        "ru": "Одно событие было раньше другого, тоже прошедшего. Как английское had done.",
+        "en": "One past event came before another one, exactly like “had done”."
+      },
+      "signals": "déjà, avant, jamais"
+    },
+    {
+      "topic": "fr.verb.imperfect",
+      "place": "past",
+      "name": "imparfait",
+      "title": {
+        "ru": "Делал",
+        "en": "Used to do"
+      },
+      "when": {
+        "ru": "Фон, привычка, описание: как было раньше. Похоже на русское «делал».",
+        "en": "The background, a habit, a description: “used to do” or “was doing”."
+      },
+      "signals": "avant, toujours, quand j'étais petit"
+    },
+    {
+      "topic": "fr.verb.perfect",
+      "place": "past",
+      "name": "passé composé",
+      "title": {
+        "ru": "Сделал",
+        "en": "Did, have done"
+      },
+      "when": {
+        "ru": "Законченное событие. Похоже на русское «сделал». Собирается из avoir или être и второй части.",
+        "en": "A finished event. It looks like “have done” but also means “did”."
+      },
+      "signals": "hier, lundi, en 2020, déjà"
+    },
+    {
+      "topic": "fr.verb.just",
+      "place": "past",
+      "name": "passé récent",
+      "title": {
+        "ru": "Только что сделал",
+        "en": "Have just done"
+      },
+      "when": {
+        "ru": "Случилось минуту назад: venir de и глагол из словаря.",
+        "en": "It happened a moment ago: venir de plus the dictionary form."
+      },
+      "signals": "à l'instant, juste"
+    },
+    {
+      "topic": "fr.verb.present",
+      "place": "now",
+      "name": "présent",
+      "title": {
+        "ru": "Делаю",
+        "en": "Do, am doing"
+      },
+      "when": {
+        "ru": "Что происходит сейчас или бывает обычно.",
+        "en": "What happens now or usually."
+      },
+      "signals": "maintenant, aujourd'hui, tous les jours"
+    },
+    {
+      "topic": "fr.verb.plans",
+      "place": "future",
+      "name": "futur proche",
+      "title": {
+        "ru": "Собираюсь сделать",
+        "en": "Going to do"
+      },
+      "when": {
+        "ru": "План или то, что вот-вот случится. Устроено точно как going to: je vais manger.",
+        "en": "A plan, or something about to happen. Built just like “going to”: je vais manger."
+      },
+      "signals": "ce soir, demain, tout de suite"
+    },
+    {
+      "topic": "fr.verb.future",
+      "place": "future",
+      "name": "futur simple",
+      "title": {
+        "ru": "Сделаю",
+        "en": "Will do"
+      },
+      "when": {
+        "ru": "Обещание, прогноз, далёкие планы. Окончание прибавляют к целому глаголу: parler + ai.",
+        "en": "A promise, a forecast, distant plans. The ending goes after the whole verb: parler + ai."
+      },
+      "signals": "un jour, dans dix ans, l'année prochaine"
+    },
+    {
+      "topic": "fr.verb.conditional",
+      "place": "would",
+      "name": "conditionnel",
+      "title": {
+        "ru": "Сделал бы",
+        "en": "Would do"
+      },
+      "when": {
+        "ru": "Мечта, совет, вежливая просьба. Начало от будущего, конец от -ais.",
+        "en": "A dream, advice, a polite request. The start of the future, the endings in -ais."
+      },
+      "signals": "à ta place, sans toi, avec plaisir"
+    },
+    {
+      "topic": "fr.verb.wish",
+      "place": "would",
+      "name": "subjonctif",
+      "title": {
+        "ru": "Хочу, чтобы сделал",
+        "en": "I want him to do"
+      },
+      "when": {
+        "ru": "После il faut que, je veux que, чувства и сомнения. Русское «чтобы» работает похоже.",
+        "en": "After il faut que, je veux que, a feeling or a doubt."
+      },
+      "signals": "il faut que, je veux que, pour que"
+    },
+    {
+      "topic": "fr.sentence.if",
+      "place": "would",
+      "name": "conditionnel passé",
+      "title": {
+        "ru": "Сделал бы тогда",
+        "en": "Would have done"
+      },
+      "when": {
+        "ru": "Уже не исправить: «надо было, сделал бы». Как английское would have done.",
+        "en": "Too late to change: “would have done”."
+      },
+      "signals": "si j'avais su, hélas"
+    }
+  ],
+  "verbs": [
+    {
+      "verb": "parler",
+      "meaning": {
+        "ru": "говорить",
+        "en": "to speak"
+      },
+      "note": {
+        "ru": "Так меняются почти все глаголы на -er.",
+        "en": "Almost all verbs in -er work like this."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[avais] parlé"
+            ],
+            [
+              "[avais] parlé"
+            ],
+            [
+              "[avait] parlé"
+            ],
+            [
+              "[avions] parlé"
+            ],
+            [
+              "[aviez] parlé"
+            ],
+            [
+              "[avaient] parlé"
+            ]
+          ],
+          "example": {
+            "text": "Je n'[avais] jamais parlé avec lui.",
+            "translation": {
+              "ru": "До этого я никогда с ним не говорил.",
+              "en": "I had never spoken to him before."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "parl[ais]"
+            ],
+            [
+              "parl[ais]"
+            ],
+            [
+              "parl[ait]"
+            ],
+            [
+              "parl[ions]"
+            ],
+            [
+              "parl[iez]"
+            ],
+            [
+              "parl[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Ma grand-mère parl[ait] trois langues.",
+            "translation": {
+              "ru": "Моя бабушка говорила на трёх языках.",
+              "en": "My grandmother spoke three languages."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[ai] parlé"
+            ],
+            [
+              "[as] parlé"
+            ],
+            [
+              "[a] parlé"
+            ],
+            [
+              "[avons] parlé"
+            ],
+            [
+              "[avez] parlé"
+            ],
+            [
+              "[ont] parlé"
+            ]
+          ],
+          "example": {
+            "text": "On [a] parlé toute la soirée.",
+            "translation": {
+              "ru": "Мы проговорили весь вечер.",
+              "en": "We talked all evening."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[viens de] parler"
+            ],
+            [
+              "[viens de] parler"
+            ],
+            [
+              "[vient de] parler"
+            ],
+            [
+              "[venons de] parler"
+            ],
+            [
+              "[venez de] parler"
+            ],
+            [
+              "[viennent de] parler"
+            ]
+          ],
+          "example": {
+            "text": "Je [viens de] parler à ton prof.",
+            "translation": {
+              "ru": "Я только что говорил с твоим учителем.",
+              "en": "I have just spoken to your teacher."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "parl[e]"
+            ],
+            [
+              "parl[es]"
+            ],
+            [
+              "parl[e]"
+            ],
+            [
+              "parl[ons]"
+            ],
+            [
+              "parl[ez]"
+            ],
+            [
+              "parl[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Tu parl[es] trop vite.",
+            "translation": {
+              "ru": "Ты слишком быстро говоришь.",
+              "en": "You speak too fast."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais] parler"
+            ],
+            [
+              "[vas] parler"
+            ],
+            [
+              "[va] parler"
+            ],
+            [
+              "[allons] parler"
+            ],
+            [
+              "[allez] parler"
+            ],
+            [
+              "[vont] parler"
+            ]
+          ],
+          "example": {
+            "text": "Je [vais] parler au chef.",
+            "translation": {
+              "ru": "Я поговорю с начальником.",
+              "en": "I am going to speak to the boss."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "parler[ai]"
+            ],
+            [
+              "parler[as]"
+            ],
+            [
+              "parler[a]"
+            ],
+            [
+              "parler[ons]"
+            ],
+            [
+              "parler[ez]"
+            ],
+            [
+              "parler[ont]"
+            ]
+          ],
+          "example": {
+            "text": "On en parler[a] demain.",
+            "translation": {
+              "ru": "Поговорим об этом завтра.",
+              "en": "We will talk about it tomorrow."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "parler[ais]"
+            ],
+            [
+              "parler[ais]"
+            ],
+            [
+              "parler[ait]"
+            ],
+            [
+              "parler[ions]"
+            ],
+            [
+              "parler[iez]"
+            ],
+            [
+              "parler[aient]"
+            ]
+          ],
+          "example": {
+            "text": "À ta place, je lui parler[ais].",
+            "translation": {
+              "ru": "На твоём месте я бы с ним поговорил.",
+              "en": "In your place I would talk to him."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "parl[e]"
+            ],
+            [
+              "parl[es]"
+            ],
+            [
+              "parl[e]"
+            ],
+            [
+              "parl[ions]"
+            ],
+            [
+              "parl[iez]"
+            ],
+            [
+              "parl[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Il faut que tu parl[es] plus fort.",
+            "translation": {
+              "ru": "Тебе надо говорить громче.",
+              "en": "You have to speak louder."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aurais] parlé"
+            ],
+            [
+              "[aurais] parlé"
+            ],
+            [
+              "[aurait] parlé"
+            ],
+            [
+              "[aurions] parlé"
+            ],
+            [
+              "[auriez] parlé"
+            ],
+            [
+              "[auraient] parlé"
+            ]
+          ],
+          "example": {
+            "text": "Sans toi, je n'[aurais] pas parlé.",
+            "translation": {
+              "ru": "Без тебя я бы не заговорил.",
+              "en": "Without you I would not have spoken."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "finir",
+      "meaning": {
+        "ru": "заканчивать",
+        "en": "to finish"
+      },
+      "note": {
+        "ru": "Так же choisir, réussir, grandir.",
+        "en": "Choisir, réussir and grandir work the same."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[avais] fini"
+            ],
+            [
+              "[avais] fini"
+            ],
+            [
+              "[avait] fini"
+            ],
+            [
+              "[avions] fini"
+            ],
+            [
+              "[aviez] fini"
+            ],
+            [
+              "[avaient] fini"
+            ]
+          ],
+          "example": {
+            "text": "Ils [avaient] déjà fini.",
+            "translation": {
+              "ru": "Они уже закончили.",
+              "en": "They had already finished."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "finiss[ais]"
+            ],
+            [
+              "finiss[ais]"
+            ],
+            [
+              "finiss[ait]"
+            ],
+            [
+              "finiss[ions]"
+            ],
+            [
+              "finiss[iez]"
+            ],
+            [
+              "finiss[aient]"
+            ]
+          ],
+          "example": {
+            "text": "L'école finiss[ait] à quatre heures.",
+            "translation": {
+              "ru": "Школа заканчивалась в четыре.",
+              "en": "School used to finish at four."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[ai] fini"
+            ],
+            [
+              "[as] fini"
+            ],
+            [
+              "[a] fini"
+            ],
+            [
+              "[avons] fini"
+            ],
+            [
+              "[avez] fini"
+            ],
+            [
+              "[ont] fini"
+            ]
+          ],
+          "example": {
+            "text": "Tu [as] fini ton livre ?",
+            "translation": {
+              "ru": "Ты дочитал книгу?",
+              "en": "Have you finished your book?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[viens de] finir"
+            ],
+            [
+              "[viens de] finir"
+            ],
+            [
+              "[vient de] finir"
+            ],
+            [
+              "[venons de] finir"
+            ],
+            [
+              "[venez de] finir"
+            ],
+            [
+              "[viennent de] finir"
+            ]
+          ],
+          "example": {
+            "text": "Nous [venons de] finir le dîner.",
+            "translation": {
+              "ru": "Мы только что закончили ужинать.",
+              "en": "We have just finished dinner."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "fin[is]"
+            ],
+            [
+              "fin[is]"
+            ],
+            [
+              "fin[it]"
+            ],
+            [
+              "fin[issons]"
+            ],
+            [
+              "fin[issez]"
+            ],
+            [
+              "fin[issent]"
+            ]
+          ],
+          "example": {
+            "text": "Le film fin[it] à minuit.",
+            "translation": {
+              "ru": "Фильм заканчивается в полночь.",
+              "en": "The film ends at midnight."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais] finir"
+            ],
+            [
+              "[vas] finir"
+            ],
+            [
+              "[va] finir"
+            ],
+            [
+              "[allons] finir"
+            ],
+            [
+              "[allez] finir"
+            ],
+            [
+              "[vont] finir"
+            ]
+          ],
+          "example": {
+            "text": "Ça [va] mal finir !",
+            "translation": {
+              "ru": "Это плохо кончится!",
+              "en": "This is going to end badly!"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "finir[ai]"
+            ],
+            [
+              "finir[as]"
+            ],
+            [
+              "finir[a]"
+            ],
+            [
+              "finir[ons]"
+            ],
+            [
+              "finir[ez]"
+            ],
+            [
+              "finir[ont]"
+            ]
+          ],
+          "example": {
+            "text": "Nous finir[ons] demain matin.",
+            "translation": {
+              "ru": "Мы закончим завтра утром.",
+              "en": "We will finish tomorrow morning."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "finir[ais]"
+            ],
+            [
+              "finir[ais]"
+            ],
+            [
+              "finir[ait]"
+            ],
+            [
+              "finir[ions]"
+            ],
+            [
+              "finir[iez]"
+            ],
+            [
+              "finir[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Avec ton aide, je finir[ais] plus vite.",
+            "translation": {
+              "ru": "С твоей помощью я бы закончил быстрее.",
+              "en": "With your help I would finish faster."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "finiss[e]"
+            ],
+            [
+              "finiss[es]"
+            ],
+            [
+              "finiss[e]"
+            ],
+            [
+              "finiss[ions]"
+            ],
+            [
+              "finiss[iez]"
+            ],
+            [
+              "finiss[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Je veux que tu finiss[es] ta soupe.",
+            "translation": {
+              "ru": "Я хочу, чтобы ты доел суп.",
+              "en": "I want you to finish your soup."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aurais] fini"
+            ],
+            [
+              "[aurais] fini"
+            ],
+            [
+              "[aurait] fini"
+            ],
+            [
+              "[aurions] fini"
+            ],
+            [
+              "[auriez] fini"
+            ],
+            [
+              "[auraient] fini"
+            ]
+          ],
+          "example": {
+            "text": "Sans la pluie, on [aurait] fini hier.",
+            "translation": {
+              "ru": "Если бы не дождь, закончили бы вчера.",
+              "en": "But for the rain we would have finished yesterday."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "attendre",
+      "meaning": {
+        "ru": "ждать",
+        "en": "to wait"
+      },
+      "note": {
+        "ru": "Так же répondre, vendre, perdre.",
+        "en": "Répondre, vendre and perdre work the same."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[avais] attendu"
+            ],
+            [
+              "[avais] attendu"
+            ],
+            [
+              "[avait] attendu"
+            ],
+            [
+              "[avions] attendu"
+            ],
+            [
+              "[aviez] attendu"
+            ],
+            [
+              "[avaient] attendu"
+            ]
+          ],
+          "example": {
+            "text": "Elle [avait] attendu toute la nuit.",
+            "translation": {
+              "ru": "Она прождала всю ночь.",
+              "en": "She had waited all night."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "attend[ais]"
+            ],
+            [
+              "attend[ais]"
+            ],
+            [
+              "attend[ait]"
+            ],
+            [
+              "attend[ions]"
+            ],
+            [
+              "attend[iez]"
+            ],
+            [
+              "attend[aient]"
+            ]
+          ],
+          "example": {
+            "text": "J'attend[ais] le bus sous la pluie.",
+            "translation": {
+              "ru": "Я ждал автобус под дождём.",
+              "en": "I was waiting for the bus in the rain."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[ai] attendu"
+            ],
+            [
+              "[as] attendu"
+            ],
+            [
+              "[a] attendu"
+            ],
+            [
+              "[avons] attendu"
+            ],
+            [
+              "[avez] attendu"
+            ],
+            [
+              "[ont] attendu"
+            ]
+          ],
+          "example": {
+            "text": "Vous [avez] attendu longtemps ?",
+            "translation": {
+              "ru": "Вы долго ждали?",
+              "en": "Did you wait long?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[viens d']attendre"
+            ],
+            [
+              "[viens d']attendre"
+            ],
+            [
+              "[vient d']attendre"
+            ],
+            [
+              "[venons d']attendre"
+            ],
+            [
+              "[venez d']attendre"
+            ],
+            [
+              "[viennent d']attendre"
+            ]
+          ],
+          "example": {
+            "text": "On [vient d']attendre une heure !",
+            "translation": {
+              "ru": "Мы только что прождали целый час!",
+              "en": "We have just waited a whole hour!"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "attend[s]"
+            ],
+            [
+              "attend[s]"
+            ],
+            [
+              "attend[]"
+            ],
+            [
+              "attend[ons]"
+            ],
+            [
+              "attend[ez]"
+            ],
+            [
+              "attend[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Il attend[] sa fille.",
+            "translation": {
+              "ru": "Он ждёт дочь.",
+              "en": "He is waiting for his daughter."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais] attendre"
+            ],
+            [
+              "[vas] attendre"
+            ],
+            [
+              "[va] attendre"
+            ],
+            [
+              "[allons] attendre"
+            ],
+            [
+              "[allez] attendre"
+            ],
+            [
+              "[vont] attendre"
+            ]
+          ],
+          "example": {
+            "text": "Je [vais] t'attendre en bas.",
+            "translation": {
+              "ru": "Я подожду тебя внизу.",
+              "en": "I am going to wait for you downstairs."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "attendr[ai]"
+            ],
+            [
+              "attendr[as]"
+            ],
+            [
+              "attendr[a]"
+            ],
+            [
+              "attendr[ons]"
+            ],
+            [
+              "attendr[ez]"
+            ],
+            [
+              "attendr[ont]"
+            ]
+          ],
+          "example": {
+            "text": "Ils attendr[ont] à la gare.",
+            "translation": {
+              "ru": "Они будут ждать на вокзале.",
+              "en": "They will wait at the station."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "attendr[ais]"
+            ],
+            [
+              "attendr[ais]"
+            ],
+            [
+              "attendr[ait]"
+            ],
+            [
+              "attendr[ions]"
+            ],
+            [
+              "attendr[iez]"
+            ],
+            [
+              "attendr[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Tu m'attendr[ais] deux minutes ?",
+            "translation": {
+              "ru": "Не подождёшь меня две минуты?",
+              "en": "Would you wait for me for two minutes?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "attend[e]"
+            ],
+            [
+              "attend[es]"
+            ],
+            [
+              "attend[e]"
+            ],
+            [
+              "attend[ions]"
+            ],
+            [
+              "attend[iez]"
+            ],
+            [
+              "attend[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Il faut que nous attend[ions].",
+            "translation": {
+              "ru": "Нам надо подождать.",
+              "en": "We have to wait."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aurais] attendu"
+            ],
+            [
+              "[aurais] attendu"
+            ],
+            [
+              "[aurait] attendu"
+            ],
+            [
+              "[aurions] attendu"
+            ],
+            [
+              "[auriez] attendu"
+            ],
+            [
+              "[auraient] attendu"
+            ]
+          ],
+          "example": {
+            "text": "J'[aurais] attendu, mais il était tard.",
+            "translation": {
+              "ru": "Я бы подождал, но было поздно.",
+              "en": "I would have waited, but it was late."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "faire",
+      "meaning": {
+        "ru": "делать",
+        "en": "to do, to make"
+      },
+      "note": {
+        "ru": "Vous faites, ils font. Звучит «фёзон», а пишется faisons.",
+        "en": "Vous faites, ils font. Faisons sounds like “fuh-ZON”."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[avais] fait"
+            ],
+            [
+              "[avais] fait"
+            ],
+            [
+              "[avait] fait"
+            ],
+            [
+              "[avions] fait"
+            ],
+            [
+              "[aviez] fait"
+            ],
+            [
+              "[avaient] fait"
+            ]
+          ],
+          "example": {
+            "text": "Il [avait] fait un gâteau.",
+            "translation": {
+              "ru": "Он испёк торт.",
+              "en": "He had made a cake."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "fais[ais]"
+            ],
+            [
+              "fais[ais]"
+            ],
+            [
+              "fais[ait]"
+            ],
+            [
+              "fais[ions]"
+            ],
+            [
+              "fais[iez]"
+            ],
+            [
+              "fais[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Il fais[ait] très froid.",
+            "translation": {
+              "ru": "Было очень холодно.",
+              "en": "It was very cold."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[ai] fait"
+            ],
+            [
+              "[as] fait"
+            ],
+            [
+              "[a] fait"
+            ],
+            [
+              "[avons] fait"
+            ],
+            [
+              "[avez] fait"
+            ],
+            [
+              "[ont] fait"
+            ]
+          ],
+          "example": {
+            "text": "Qu'est-ce que tu [as] fait ?",
+            "translation": {
+              "ru": "Что ты сделал?",
+              "en": "What did you do?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[viens de] faire"
+            ],
+            [
+              "[viens de] faire"
+            ],
+            [
+              "[vient de] faire"
+            ],
+            [
+              "[venons de] faire"
+            ],
+            [
+              "[venez de] faire"
+            ],
+            [
+              "[viennent de] faire"
+            ]
+          ],
+          "example": {
+            "text": "Je [viens de] faire du café.",
+            "translation": {
+              "ru": "Я только что сварил кофе.",
+              "en": "I have just made some coffee."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "fai[s]"
+            ],
+            [
+              "fai[s]"
+            ],
+            [
+              "fai[t]"
+            ],
+            [
+              "fais[ons]"
+            ],
+            [
+              "fait[es]"
+            ],
+            [
+              "f[ont]"
+            ]
+          ],
+          "example": {
+            "text": "Que fait[es]-vous ce soir ?",
+            "translation": {
+              "ru": "Что вы делаете сегодня вечером?",
+              "en": "What are you doing tonight?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais] faire"
+            ],
+            [
+              "[vas] faire"
+            ],
+            [
+              "[va] faire"
+            ],
+            [
+              "[allons] faire"
+            ],
+            [
+              "[allez] faire"
+            ],
+            [
+              "[vont] faire"
+            ]
+          ],
+          "example": {
+            "text": "On [va] faire les courses.",
+            "translation": {
+              "ru": "Мы пойдём за покупками.",
+              "en": "We are going to do the shopping."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "fer[ai]"
+            ],
+            [
+              "fer[as]"
+            ],
+            [
+              "fer[a]"
+            ],
+            [
+              "fer[ons]"
+            ],
+            [
+              "fer[ez]"
+            ],
+            [
+              "fer[ont]"
+            ]
+          ],
+          "example": {
+            "text": "Demain, il fer[a] beau.",
+            "translation": {
+              "ru": "Завтра будет хорошая погода.",
+              "en": "The weather will be nice tomorrow."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "fer[ais]"
+            ],
+            [
+              "fer[ais]"
+            ],
+            [
+              "fer[ait]"
+            ],
+            [
+              "fer[ions]"
+            ],
+            [
+              "fer[iez]"
+            ],
+            [
+              "fer[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Qu'est-ce que tu fer[ais] sans moi ?",
+            "translation": {
+              "ru": "Что бы ты без меня делал?",
+              "en": "What would you do without me?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "fass[e]"
+            ],
+            [
+              "fass[es]"
+            ],
+            [
+              "fass[e]"
+            ],
+            [
+              "fass[ions]"
+            ],
+            [
+              "fass[iez]"
+            ],
+            [
+              "fass[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Il faut que je fass[e] la cuisine.",
+            "translation": {
+              "ru": "Мне надо приготовить еду.",
+              "en": "I have to cook."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aurais] fait"
+            ],
+            [
+              "[aurais] fait"
+            ],
+            [
+              "[aurait] fait"
+            ],
+            [
+              "[aurions] fait"
+            ],
+            [
+              "[auriez] fait"
+            ],
+            [
+              "[auraient] fait"
+            ]
+          ],
+          "example": {
+            "text": "Qu'est-ce que tu [aurais] fait ?",
+            "translation": {
+              "ru": "Что бы ты сделал?",
+              "en": "What would you have done?"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "prendre",
+      "meaning": {
+        "ru": "брать",
+        "en": "to take"
+      },
+      "note": {
+        "ru": "Так же apprendre и comprendre.",
+        "en": "Apprendre and comprendre work the same."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[avais] pris"
+            ],
+            [
+              "[avais] pris"
+            ],
+            [
+              "[avait] pris"
+            ],
+            [
+              "[avions] pris"
+            ],
+            [
+              "[aviez] pris"
+            ],
+            [
+              "[avaient] pris"
+            ]
+          ],
+          "example": {
+            "text": "J'[avais] pris le mauvais train.",
+            "translation": {
+              "ru": "Я сел не на тот поезд.",
+              "en": "I had taken the wrong train."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "pren[ais]"
+            ],
+            [
+              "pren[ais]"
+            ],
+            [
+              "pren[ait]"
+            ],
+            [
+              "pren[ions]"
+            ],
+            [
+              "pren[iez]"
+            ],
+            [
+              "pren[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Nous pren[ions] toujours le même chemin.",
+            "translation": {
+              "ru": "Мы всегда ходили одной дорогой.",
+              "en": "We always took the same way."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[ai] pris"
+            ],
+            [
+              "[as] pris"
+            ],
+            [
+              "[a] pris"
+            ],
+            [
+              "[avons] pris"
+            ],
+            [
+              "[avez] pris"
+            ],
+            [
+              "[ont] pris"
+            ]
+          ],
+          "example": {
+            "text": "Qui [a] pris mon stylo ?",
+            "translation": {
+              "ru": "Кто взял мою ручку?",
+              "en": "Who took my pen?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[viens de] prendre"
+            ],
+            [
+              "[viens de] prendre"
+            ],
+            [
+              "[vient de] prendre"
+            ],
+            [
+              "[venons de] prendre"
+            ],
+            [
+              "[venez de] prendre"
+            ],
+            [
+              "[viennent de] prendre"
+            ]
+          ],
+          "example": {
+            "text": "Elle [vient de] prendre une douche.",
+            "translation": {
+              "ru": "Она только что приняла душ.",
+              "en": "She has just had a shower."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "prend[s]"
+            ],
+            [
+              "prend[s]"
+            ],
+            [
+              "prend[]"
+            ],
+            [
+              "pren[ons]"
+            ],
+            [
+              "pren[ez]"
+            ],
+            [
+              "prenn[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Je prend[s] le métro.",
+            "translation": {
+              "ru": "Я езжу на метро.",
+              "en": "I take the metro."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais] prendre"
+            ],
+            [
+              "[vas] prendre"
+            ],
+            [
+              "[va] prendre"
+            ],
+            [
+              "[allons] prendre"
+            ],
+            [
+              "[allez] prendre"
+            ],
+            [
+              "[vont] prendre"
+            ]
+          ],
+          "example": {
+            "text": "On [va] prendre un taxi.",
+            "translation": {
+              "ru": "Мы возьмём такси.",
+              "en": "We are going to take a taxi."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "prendr[ai]"
+            ],
+            [
+              "prendr[as]"
+            ],
+            [
+              "prendr[a]"
+            ],
+            [
+              "prendr[ons]"
+            ],
+            [
+              "prendr[ez]"
+            ],
+            [
+              "prendr[ont]"
+            ]
+          ],
+          "example": {
+            "text": "Tu prendr[as] un dessert ?",
+            "translation": {
+              "ru": "Будешь десерт?",
+              "en": "Will you have a dessert?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "prendr[ais]"
+            ],
+            [
+              "prendr[ais]"
+            ],
+            [
+              "prendr[ait]"
+            ],
+            [
+              "prendr[ions]"
+            ],
+            [
+              "prendr[iez]"
+            ],
+            [
+              "prendr[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Je prendr[ais] bien un café.",
+            "translation": {
+              "ru": "Я бы выпил кофе.",
+              "en": "I could do with a coffee."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "prenn[e]"
+            ],
+            [
+              "prenn[es]"
+            ],
+            [
+              "prenn[e]"
+            ],
+            [
+              "pren[ions]"
+            ],
+            [
+              "pren[iez]"
+            ],
+            [
+              "prenn[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Il faut que tu prenn[es] des vacances.",
+            "translation": {
+              "ru": "Тебе надо взять отпуск.",
+              "en": "You need to take a holiday."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aurais] pris"
+            ],
+            [
+              "[aurais] pris"
+            ],
+            [
+              "[aurait] pris"
+            ],
+            [
+              "[aurions] pris"
+            ],
+            [
+              "[auriez] pris"
+            ],
+            [
+              "[auraient] pris"
+            ]
+          ],
+          "example": {
+            "text": "Nous [aurions] pris l'avion.",
+            "translation": {
+              "ru": "Мы бы полетели самолётом.",
+              "en": "We would have taken the plane."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "dire",
+      "meaning": {
+        "ru": "говорить, сказать",
+        "en": "to say"
+      },
+      "note": {
+        "ru": "Vous dites, как vous faites и vous êtes.",
+        "en": "Vous dites, like vous faites and vous êtes."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[avais] dit"
+            ],
+            [
+              "[avais] dit"
+            ],
+            [
+              "[avait] dit"
+            ],
+            [
+              "[avions] dit"
+            ],
+            [
+              "[aviez] dit"
+            ],
+            [
+              "[avaient] dit"
+            ]
+          ],
+          "example": {
+            "text": "Tu m'[avais] dit la même chose.",
+            "translation": {
+              "ru": "Ты говорил мне то же самое.",
+              "en": "You had told me the same thing."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "dis[ais]"
+            ],
+            [
+              "dis[ais]"
+            ],
+            [
+              "dis[ait]"
+            ],
+            [
+              "dis[ions]"
+            ],
+            [
+              "dis[iez]"
+            ],
+            [
+              "dis[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Mon père dis[ait] toujours non.",
+            "translation": {
+              "ru": "Папа всегда говорил «нет».",
+              "en": "My father always said no."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[ai] dit"
+            ],
+            [
+              "[as] dit"
+            ],
+            [
+              "[a] dit"
+            ],
+            [
+              "[avons] dit"
+            ],
+            [
+              "[avez] dit"
+            ],
+            [
+              "[ont] dit"
+            ]
+          ],
+          "example": {
+            "text": "Elle ne m'[a] rien dit.",
+            "translation": {
+              "ru": "Она мне ничего не сказала.",
+              "en": "She did not tell me anything."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[viens de] dire"
+            ],
+            [
+              "[viens de] dire"
+            ],
+            [
+              "[vient de] dire"
+            ],
+            [
+              "[venons de] dire"
+            ],
+            [
+              "[venez de] dire"
+            ],
+            [
+              "[viennent de] dire"
+            ]
+          ],
+          "example": {
+            "text": "Je [viens de] dire oui !",
+            "translation": {
+              "ru": "Я только что согласился!",
+              "en": "I have just said yes!"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "di[s]"
+            ],
+            [
+              "di[s]"
+            ],
+            [
+              "di[t]"
+            ],
+            [
+              "dis[ons]"
+            ],
+            [
+              "dit[es]"
+            ],
+            [
+              "dis[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Qu'est-ce que vous dit[es] ?",
+            "translation": {
+              "ru": "Что вы говорите?",
+              "en": "What are you saying?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais] dire"
+            ],
+            [
+              "[vas] dire"
+            ],
+            [
+              "[va] dire"
+            ],
+            [
+              "[allons] dire"
+            ],
+            [
+              "[allez] dire"
+            ],
+            [
+              "[vont] dire"
+            ]
+          ],
+          "example": {
+            "text": "Je [vais] te dire un secret.",
+            "translation": {
+              "ru": "Я скажу тебе секрет.",
+              "en": "I am going to tell you a secret."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "dir[ai]"
+            ],
+            [
+              "dir[as]"
+            ],
+            [
+              "dir[a]"
+            ],
+            [
+              "dir[ons]"
+            ],
+            [
+              "dir[ez]"
+            ],
+            [
+              "dir[ont]"
+            ]
+          ],
+          "example": {
+            "text": "Je ne dir[ai] rien.",
+            "translation": {
+              "ru": "Я ничего не скажу.",
+              "en": "I will not say anything."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "dir[ais]"
+            ],
+            [
+              "dir[ais]"
+            ],
+            [
+              "dir[ait]"
+            ],
+            [
+              "dir[ions]"
+            ],
+            [
+              "dir[iez]"
+            ],
+            [
+              "dir[aient]"
+            ]
+          ],
+          "example": {
+            "text": "On dir[ait] ton frère !",
+            "translation": {
+              "ru": "Ну прямо твой брат!",
+              "en": "He looks just like your brother!"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "dis[e]"
+            ],
+            [
+              "dis[es]"
+            ],
+            [
+              "dis[e]"
+            ],
+            [
+              "dis[ions]"
+            ],
+            [
+              "dis[iez]"
+            ],
+            [
+              "dis[ent]"
+            ]
+          ],
+          "example": {
+            "text": "J'aimerais que tu dis[es] la vérité.",
+            "translation": {
+              "ru": "Я бы хотел, чтобы ты сказал правду.",
+              "en": "I would like you to tell the truth."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aurais] dit"
+            ],
+            [
+              "[aurais] dit"
+            ],
+            [
+              "[aurait] dit"
+            ],
+            [
+              "[aurions] dit"
+            ],
+            [
+              "[auriez] dit"
+            ],
+            [
+              "[auraient] dit"
+            ]
+          ],
+          "example": {
+            "text": "Je te l'[aurais] dit.",
+            "translation": {
+              "ru": "Я бы тебе сказал.",
+              "en": "I would have told you."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "aller",
+      "meaning": {
+        "ru": "идти, ехать",
+        "en": "to go"
+      },
+      "note": {
+        "ru": "В прошлом берёт être: je suis allé, о женщине allée.",
+        "en": "It takes être in the past: je suis allé, for a woman allée."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[étais] allé",
+              "[étais] allée"
+            ],
+            [
+              "[étais] allé",
+              "[étais] allée"
+            ],
+            [
+              "[était] allé",
+              "[était] allée"
+            ],
+            [
+              "[étions] allés",
+              "[étions] allées"
+            ],
+            [
+              "[étiez] allés",
+              "[étiez] allées"
+            ],
+            [
+              "[étaient] allés",
+              "[étaient] allées"
+            ]
+          ],
+          "example": {
+            "text": "Ils [étaient] allés à la plage.",
+            "translation": {
+              "ru": "Они ушли на пляж.",
+              "en": "They had gone to the beach."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "all[ais]"
+            ],
+            [
+              "all[ais]"
+            ],
+            [
+              "all[ait]"
+            ],
+            [
+              "all[ions]"
+            ],
+            [
+              "all[iez]"
+            ],
+            [
+              "all[aient]"
+            ]
+          ],
+          "example": {
+            "text": "J'all[ais] à l'école à pied.",
+            "translation": {
+              "ru": "Я ходил в школу пешком.",
+              "en": "I used to walk to school."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[suis] allé",
+              "[suis] allée"
+            ],
+            [
+              "[es] allé",
+              "[es] allée"
+            ],
+            [
+              "[est] allé",
+              "[est] allée"
+            ],
+            [
+              "[sommes] allés",
+              "[sommes] allées"
+            ],
+            [
+              "[êtes] allés",
+              "[êtes] allées"
+            ],
+            [
+              "[sont] allés",
+              "[sont] allées"
+            ]
+          ],
+          "example": {
+            "text": "Nous [sommes] allés au théâtre.",
+            "translation": {
+              "ru": "Мы ходили в театр.",
+              "en": "We went to the theatre."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[viens d']aller"
+            ],
+            [
+              "[viens d']aller"
+            ],
+            [
+              "[vient d']aller"
+            ],
+            [
+              "[venons d']aller"
+            ],
+            [
+              "[venez d']aller"
+            ],
+            [
+              "[viennent d']aller"
+            ]
+          ],
+          "example": {
+            "text": "Il [vient d']aller chez le médecin.",
+            "translation": {
+              "ru": "Он только что ходил к врачу.",
+              "en": "He has just been to the doctor's."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais]"
+            ],
+            [
+              "[vas]"
+            ],
+            [
+              "[va]"
+            ],
+            [
+              "all[ons]"
+            ],
+            [
+              "all[ez]"
+            ],
+            [
+              "[vont]"
+            ]
+          ],
+          "example": {
+            "text": "Où [vas]-tu ?",
+            "translation": {
+              "ru": "Куда ты идёшь?",
+              "en": "Where are you going?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais] aller"
+            ],
+            [
+              "[vas] aller"
+            ],
+            [
+              "[va] aller"
+            ],
+            [
+              "[allons] aller"
+            ],
+            [
+              "[allez] aller"
+            ],
+            [
+              "[vont] aller"
+            ]
+          ],
+          "example": {
+            "text": "On [va] aller voir la mer.",
+            "translation": {
+              "ru": "Мы поедем на море.",
+              "en": "We are going to go and see the sea."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "ir[ai]"
+            ],
+            [
+              "ir[as]"
+            ],
+            [
+              "ir[a]"
+            ],
+            [
+              "ir[ons]"
+            ],
+            [
+              "ir[ez]"
+            ],
+            [
+              "ir[ont]"
+            ]
+          ],
+          "example": {
+            "text": "Cet été, nous ir[ons] en Corse.",
+            "translation": {
+              "ru": "Этим летом мы поедем на Корсику.",
+              "en": "This summer we will go to Corsica."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "ir[ais]"
+            ],
+            [
+              "ir[ais]"
+            ],
+            [
+              "ir[ait]"
+            ],
+            [
+              "ir[ions]"
+            ],
+            [
+              "ir[iez]"
+            ],
+            [
+              "ir[aient]"
+            ]
+          ],
+          "example": {
+            "text": "J'ir[ais] bien au cinéma.",
+            "translation": {
+              "ru": "Я бы сходил в кино.",
+              "en": "I would quite like to go to the cinema."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "aill[e]"
+            ],
+            [
+              "aill[es]"
+            ],
+            [
+              "aill[e]"
+            ],
+            [
+              "all[ions]"
+            ],
+            [
+              "all[iez]"
+            ],
+            [
+              "aill[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Il faut que j'aill[e] à la banque.",
+            "translation": {
+              "ru": "Мне надо в банк.",
+              "en": "I have to go to the bank."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[serais] allé",
+              "[serais] allée"
+            ],
+            [
+              "[serais] allé",
+              "[serais] allée"
+            ],
+            [
+              "[serait] allé",
+              "[serait] allée"
+            ],
+            [
+              "[serions] allés",
+              "[serions] allées"
+            ],
+            [
+              "[seriez] allés",
+              "[seriez] allées"
+            ],
+            [
+              "[seraient] allés",
+              "[seraient] allées"
+            ]
+          ],
+          "example": {
+            "text": "Je [serais] allée avec toi.",
+            "translation": {
+              "ru": "Я бы пошла с тобой.",
+              "en": "I would have gone with you."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "venir",
+      "meaning": {
+        "ru": "приходить",
+        "en": "to come"
+      },
+      "note": {
+        "ru": "Так же revenir и devenir. В прошлом берёт être.",
+        "en": "Revenir and devenir work the same. It takes être in the past."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[étais] venu",
+              "[étais] venue"
+            ],
+            [
+              "[étais] venu",
+              "[étais] venue"
+            ],
+            [
+              "[était] venu",
+              "[était] venue"
+            ],
+            [
+              "[étions] venus",
+              "[étions] venues"
+            ],
+            [
+              "[étiez] venus",
+              "[étiez] venues"
+            ],
+            [
+              "[étaient] venus",
+              "[étaient] venues"
+            ]
+          ],
+          "example": {
+            "text": "Elle [était] venue sans son mari.",
+            "translation": {
+              "ru": "Она пришла без мужа.",
+              "en": "She had come without her husband."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "ven[ais]"
+            ],
+            [
+              "ven[ais]"
+            ],
+            [
+              "ven[ait]"
+            ],
+            [
+              "ven[ions]"
+            ],
+            [
+              "ven[iez]"
+            ],
+            [
+              "ven[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Mes cousins ven[aient] chaque été.",
+            "translation": {
+              "ru": "Двоюродные братья приезжали каждое лето.",
+              "en": "My cousins used to come every summer."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[suis] venu",
+              "[suis] venue"
+            ],
+            [
+              "[es] venu",
+              "[es] venue"
+            ],
+            [
+              "[est] venu",
+              "[est] venue"
+            ],
+            [
+              "[sommes] venus",
+              "[sommes] venues"
+            ],
+            [
+              "[êtes] venus",
+              "[êtes] venues"
+            ],
+            [
+              "[sont] venus",
+              "[sont] venues"
+            ]
+          ],
+          "example": {
+            "text": "Tu [es] venu comment ?",
+            "translation": {
+              "ru": "Как ты добрался?",
+              "en": "How did you get here?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[viens de] venir"
+            ],
+            [
+              "[viens de] venir"
+            ],
+            [
+              "[vient de] venir"
+            ],
+            [
+              "[venons de] venir"
+            ],
+            [
+              "[venez de] venir"
+            ],
+            [
+              "[viennent de] venir"
+            ]
+          ],
+          "example": {
+            "text": "Le facteur [vient de] venir.",
+            "translation": {
+              "ru": "Почтальон только что приходил.",
+              "en": "The postman has just been."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "vien[s]"
+            ],
+            [
+              "vien[s]"
+            ],
+            [
+              "vien[t]"
+            ],
+            [
+              "ven[ons]"
+            ],
+            [
+              "ven[ez]"
+            ],
+            [
+              "vienn[ent]"
+            ]
+          ],
+          "example": {
+            "text": "D'où vien[s]-tu ?",
+            "translation": {
+              "ru": "Откуда ты?",
+              "en": "Where do you come from?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais] venir"
+            ],
+            [
+              "[vas] venir"
+            ],
+            [
+              "[va] venir"
+            ],
+            [
+              "[allons] venir"
+            ],
+            [
+              "[allez] venir"
+            ],
+            [
+              "[vont] venir"
+            ]
+          ],
+          "example": {
+            "text": "Ils [vont] venir à six heures.",
+            "translation": {
+              "ru": "Они придут в шесть.",
+              "en": "They are going to come at six."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "viendr[ai]"
+            ],
+            [
+              "viendr[as]"
+            ],
+            [
+              "viendr[a]"
+            ],
+            [
+              "viendr[ons]"
+            ],
+            [
+              "viendr[ez]"
+            ],
+            [
+              "viendr[ont]"
+            ]
+          ],
+          "example": {
+            "text": "Vous viendr[ez] seul ?",
+            "translation": {
+              "ru": "Вы придёте один?",
+              "en": "Will you come alone?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "viendr[ais]"
+            ],
+            [
+              "viendr[ais]"
+            ],
+            [
+              "viendr[ait]"
+            ],
+            [
+              "viendr[ions]"
+            ],
+            [
+              "viendr[iez]"
+            ],
+            [
+              "viendr[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Tu viendr[ais] avec nous ?",
+            "translation": {
+              "ru": "Ты пошёл бы с нами?",
+              "en": "Would you come with us?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "vienn[e]"
+            ],
+            [
+              "vienn[es]"
+            ],
+            [
+              "vienn[e]"
+            ],
+            [
+              "ven[ions]"
+            ],
+            [
+              "ven[iez]"
+            ],
+            [
+              "vienn[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Je veux que vous ven[iez] tous.",
+            "translation": {
+              "ru": "Я хочу, чтобы вы пришли все.",
+              "en": "I want you all to come."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[serais] venu",
+              "[serais] venue"
+            ],
+            [
+              "[serais] venu",
+              "[serais] venue"
+            ],
+            [
+              "[serait] venu",
+              "[serait] venue"
+            ],
+            [
+              "[serions] venus",
+              "[serions] venues"
+            ],
+            [
+              "[seriez] venus",
+              "[seriez] venues"
+            ],
+            [
+              "[seraient] venus",
+              "[seraient] venues"
+            ]
+          ],
+          "example": {
+            "text": "On [serait] venus plus tôt.",
+            "translation": {
+              "ru": "Мы бы пришли раньше.",
+              "en": "We would have come earlier."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "être",
+      "meaning": {
+        "ru": "быть",
+        "en": "to be"
+      },
+      "note": {
+        "ru": "Самый частый и самый непохожий на себя глагол.",
+        "en": "The most common verb, and the least like itself."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[avais] été"
+            ],
+            [
+              "[avais] été"
+            ],
+            [
+              "[avait] été"
+            ],
+            [
+              "[avions] été"
+            ],
+            [
+              "[aviez] été"
+            ],
+            [
+              "[avaient] été"
+            ]
+          ],
+          "example": {
+            "text": "Il [avait] été mon professeur.",
+            "translation": {
+              "ru": "Он был когда-то моим учителем.",
+              "en": "He had been my teacher."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[étais]"
+            ],
+            [
+              "[étais]"
+            ],
+            [
+              "[était]"
+            ],
+            [
+              "[étions]"
+            ],
+            [
+              "[étiez]"
+            ],
+            [
+              "[étaient]"
+            ]
+          ],
+          "example": {
+            "text": "C'[était] magnifique !",
+            "translation": {
+              "ru": "Было великолепно!",
+              "en": "It was magnificent!"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[ai] été"
+            ],
+            [
+              "[as] été"
+            ],
+            [
+              "[a] été"
+            ],
+            [
+              "[avons] été"
+            ],
+            [
+              "[avez] été"
+            ],
+            [
+              "[ont] été"
+            ]
+          ],
+          "example": {
+            "text": "J'[ai] été malade une semaine.",
+            "translation": {
+              "ru": "Я проболел неделю.",
+              "en": "I was ill for a week."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[viens d']être"
+            ],
+            [
+              "[viens d']être"
+            ],
+            [
+              "[vient d']être"
+            ],
+            [
+              "[venons d']être"
+            ],
+            [
+              "[venez d']être"
+            ],
+            [
+              "[viennent d']être"
+            ]
+          ],
+          "example": {
+            "text": "Elle [vient d']être élue maire.",
+            "translation": {
+              "ru": "Её только что избрали мэром.",
+              "en": "She has just been elected mayor."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[suis]"
+            ],
+            [
+              "[es]"
+            ],
+            [
+              "[est]"
+            ],
+            [
+              "[sommes]"
+            ],
+            [
+              "[êtes]"
+            ],
+            [
+              "[sont]"
+            ]
+          ],
+          "example": {
+            "text": "Nous [sommes] en retard.",
+            "translation": {
+              "ru": "Мы опаздываем.",
+              "en": "We are late."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais] être"
+            ],
+            [
+              "[vas] être"
+            ],
+            [
+              "[va] être"
+            ],
+            [
+              "[allons] être"
+            ],
+            [
+              "[allez] être"
+            ],
+            [
+              "[vont] être"
+            ]
+          ],
+          "example": {
+            "text": "Tu [vas] être content.",
+            "translation": {
+              "ru": "Ты будешь доволен.",
+              "en": "You are going to be pleased."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[serai]"
+            ],
+            [
+              "[seras]"
+            ],
+            [
+              "[sera]"
+            ],
+            [
+              "[serons]"
+            ],
+            [
+              "[serez]"
+            ],
+            [
+              "[seront]"
+            ]
+          ],
+          "example": {
+            "text": "Je [serai] là à midi.",
+            "translation": {
+              "ru": "Я буду в полдень.",
+              "en": "I will be there at noon."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[serais]"
+            ],
+            [
+              "[serais]"
+            ],
+            [
+              "[serait]"
+            ],
+            [
+              "[serions]"
+            ],
+            [
+              "[seriez]"
+            ],
+            [
+              "[seraient]"
+            ]
+          ],
+          "example": {
+            "text": "Ce [serait] plus simple.",
+            "translation": {
+              "ru": "Так было бы проще.",
+              "en": "It would be simpler."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[sois]"
+            ],
+            [
+              "[sois]"
+            ],
+            [
+              "[soit]"
+            ],
+            [
+              "[soyons]"
+            ],
+            [
+              "[soyez]"
+            ],
+            [
+              "[soient]"
+            ]
+          ],
+          "example": {
+            "text": "Il faut que tu [sois] prudent.",
+            "translation": {
+              "ru": "Тебе надо быть осторожным.",
+              "en": "You must be careful."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aurais] été"
+            ],
+            [
+              "[aurais] été"
+            ],
+            [
+              "[aurait] été"
+            ],
+            [
+              "[aurions] été"
+            ],
+            [
+              "[auriez] été"
+            ],
+            [
+              "[auraient] été"
+            ]
+          ],
+          "example": {
+            "text": "Ça [aurait] été dommage.",
+            "translation": {
+              "ru": "Было бы жаль.",
+              "en": "It would have been a pity."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "avoir",
+      "meaning": {
+        "ru": "иметь",
+        "en": "to have"
+      },
+      "note": {
+        "ru": "Им же строят прошлое почти всех глаголов.",
+        "en": "It also builds the past of almost every other verb."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[avais] eu"
+            ],
+            [
+              "[avais] eu"
+            ],
+            [
+              "[avait] eu"
+            ],
+            [
+              "[avions] eu"
+            ],
+            [
+              "[aviez] eu"
+            ],
+            [
+              "[avaient] eu"
+            ]
+          ],
+          "example": {
+            "text": "Il [avait] eu de la chance.",
+            "translation": {
+              "ru": "Ему тогда повезло.",
+              "en": "He had been lucky."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[avais]"
+            ],
+            [
+              "[avais]"
+            ],
+            [
+              "[avait]"
+            ],
+            [
+              "[avions]"
+            ],
+            [
+              "[aviez]"
+            ],
+            [
+              "[avaient]"
+            ]
+          ],
+          "example": {
+            "text": "J'[avais] peur du noir.",
+            "translation": {
+              "ru": "Я боялся темноты.",
+              "en": "I was afraid of the dark."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[ai] eu"
+            ],
+            [
+              "[as] eu"
+            ],
+            [
+              "[a] eu"
+            ],
+            [
+              "[avons] eu"
+            ],
+            [
+              "[avez] eu"
+            ],
+            [
+              "[ont] eu"
+            ]
+          ],
+          "example": {
+            "text": "Nous [avons] eu un problème.",
+            "translation": {
+              "ru": "У нас возникла проблема.",
+              "en": "We had a problem."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[viens d']avoir"
+            ],
+            [
+              "[viens d']avoir"
+            ],
+            [
+              "[vient d']avoir"
+            ],
+            [
+              "[venons d']avoir"
+            ],
+            [
+              "[venez d']avoir"
+            ],
+            [
+              "[viennent d']avoir"
+            ]
+          ],
+          "example": {
+            "text": "Elle [vient d']avoir un bébé.",
+            "translation": {
+              "ru": "У неё только что родился малыш.",
+              "en": "She has just had a baby."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[ai]"
+            ],
+            [
+              "[as]"
+            ],
+            [
+              "[a]"
+            ],
+            [
+              "[avons]"
+            ],
+            [
+              "[avez]"
+            ],
+            [
+              "[ont]"
+            ]
+          ],
+          "example": {
+            "text": "Vous [avez] l'heure ?",
+            "translation": {
+              "ru": "Не подскажете, который час?",
+              "en": "Do you have the time?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais] avoir"
+            ],
+            [
+              "[vas] avoir"
+            ],
+            [
+              "[va] avoir"
+            ],
+            [
+              "[allons] avoir"
+            ],
+            [
+              "[allez] avoir"
+            ],
+            [
+              "[vont] avoir"
+            ]
+          ],
+          "example": {
+            "text": "Tu [vas] avoir froid.",
+            "translation": {
+              "ru": "Ты замёрзнешь.",
+              "en": "You are going to be cold."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aurai]"
+            ],
+            [
+              "[auras]"
+            ],
+            [
+              "[aura]"
+            ],
+            [
+              "[aurons]"
+            ],
+            [
+              "[aurez]"
+            ],
+            [
+              "[auront]"
+            ]
+          ],
+          "example": {
+            "text": "On [aura] le temps.",
+            "translation": {
+              "ru": "У нас будет время.",
+              "en": "We will have time."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aurais]"
+            ],
+            [
+              "[aurais]"
+            ],
+            [
+              "[aurait]"
+            ],
+            [
+              "[aurions]"
+            ],
+            [
+              "[auriez]"
+            ],
+            [
+              "[auraient]"
+            ]
+          ],
+          "example": {
+            "text": "Vous [auriez] un stylo ?",
+            "translation": {
+              "ru": "У вас не найдётся ручки?",
+              "en": "Would you have a pen?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aie]"
+            ],
+            [
+              "[aies]"
+            ],
+            [
+              "[ait]"
+            ],
+            [
+              "[ayons]"
+            ],
+            [
+              "[ayez]"
+            ],
+            [
+              "[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Je suis content que tu [aies] un travail.",
+            "translation": {
+              "ru": "Я рад, что у тебя есть работа.",
+              "en": "I am glad you have a job."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aurais] eu"
+            ],
+            [
+              "[aurais] eu"
+            ],
+            [
+              "[aurait] eu"
+            ],
+            [
+              "[aurions] eu"
+            ],
+            [
+              "[auriez] eu"
+            ],
+            [
+              "[auraient] eu"
+            ]
+          ],
+          "example": {
+            "text": "J'[aurais] eu honte à ta place.",
+            "translation": {
+              "ru": "На твоём месте мне было бы стыдно.",
+              "en": "In your place I would have been ashamed."
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "pouvoir",
+      "meaning": {
+        "ru": "мочь",
+        "en": "can, to be able"
+      },
+      "note": {
+        "ru": "Вежливая просьба: pourriez-vous, «не могли бы вы».",
+        "en": "A polite request: pourriez-vous, “could you”."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[avais] pu"
+            ],
+            [
+              "[avais] pu"
+            ],
+            [
+              "[avait] pu"
+            ],
+            [
+              "[avions] pu"
+            ],
+            [
+              "[aviez] pu"
+            ],
+            [
+              "[avaient] pu"
+            ]
+          ],
+          "example": {
+            "text": "Il n'[avait] pas pu venir.",
+            "translation": {
+              "ru": "Он тогда не смог прийти.",
+              "en": "He had not been able to come."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "pouv[ais]"
+            ],
+            [
+              "pouv[ais]"
+            ],
+            [
+              "pouv[ait]"
+            ],
+            [
+              "pouv[ions]"
+            ],
+            [
+              "pouv[iez]"
+            ],
+            [
+              "pouv[aient]"
+            ]
+          ],
+          "example": {
+            "text": "On ne pouv[ait] pas dormir.",
+            "translation": {
+              "ru": "Мы не могли уснуть.",
+              "en": "We could not sleep."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[ai] pu"
+            ],
+            [
+              "[as] pu"
+            ],
+            [
+              "[a] pu"
+            ],
+            [
+              "[avons] pu"
+            ],
+            [
+              "[avez] pu"
+            ],
+            [
+              "[ont] pu"
+            ]
+          ],
+          "example": {
+            "text": "Je n'[ai] pas pu t'appeler.",
+            "translation": {
+              "ru": "Я не смог тебе позвонить.",
+              "en": "I could not call you."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[viens de] pouvoir"
+            ],
+            [
+              "[viens de] pouvoir"
+            ],
+            [
+              "[vient de] pouvoir"
+            ],
+            [
+              "[venons de] pouvoir"
+            ],
+            [
+              "[venez de] pouvoir"
+            ],
+            [
+              "[viennent de] pouvoir"
+            ]
+          ],
+          "example": {
+            "text": "Je [viens de] pouvoir l'ouvrir !",
+            "translation": {
+              "ru": "Мне только что удалось её открыть!",
+              "en": "I have just managed to open it!"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "p[eux]"
+            ],
+            [
+              "p[eux]"
+            ],
+            [
+              "p[eut]"
+            ],
+            [
+              "pouv[ons]"
+            ],
+            [
+              "pouv[ez]"
+            ],
+            [
+              "p[euvent]"
+            ]
+          ],
+          "example": {
+            "text": "Je p[eux] entrer ?",
+            "translation": {
+              "ru": "Можно войти?",
+              "en": "May I come in?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais] pouvoir"
+            ],
+            [
+              "[vas] pouvoir"
+            ],
+            [
+              "[va] pouvoir"
+            ],
+            [
+              "[allons] pouvoir"
+            ],
+            [
+              "[allez] pouvoir"
+            ],
+            [
+              "[vont] pouvoir"
+            ]
+          ],
+          "example": {
+            "text": "Tu [vas] pouvoir te reposer.",
+            "translation": {
+              "ru": "Ты сможешь отдохнуть.",
+              "en": "You are going to be able to rest."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "pourr[ai]"
+            ],
+            [
+              "pourr[as]"
+            ],
+            [
+              "pourr[a]"
+            ],
+            [
+              "pourr[ons]"
+            ],
+            [
+              "pourr[ez]"
+            ],
+            [
+              "pourr[ont]"
+            ]
+          ],
+          "example": {
+            "text": "Vous pourr[ez] payer demain.",
+            "translation": {
+              "ru": "Сможете заплатить завтра.",
+              "en": "You will be able to pay tomorrow."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "pourr[ais]"
+            ],
+            [
+              "pourr[ais]"
+            ],
+            [
+              "pourr[ait]"
+            ],
+            [
+              "pourr[ions]"
+            ],
+            [
+              "pourr[iez]"
+            ],
+            [
+              "pourr[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Vous pourr[iez] m'aider ?",
+            "translation": {
+              "ru": "Не могли бы вы мне помочь?",
+              "en": "Could you help me?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "puiss[e]"
+            ],
+            [
+              "puiss[es]"
+            ],
+            [
+              "puiss[e]"
+            ],
+            [
+              "puiss[ions]"
+            ],
+            [
+              "puiss[iez]"
+            ],
+            [
+              "puiss[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Je suis ravi que tu puiss[es] venir.",
+            "translation": {
+              "ru": "Я очень рад, что ты сможешь прийти.",
+              "en": "I am delighted that you can come."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aurais] pu"
+            ],
+            [
+              "[aurais] pu"
+            ],
+            [
+              "[aurait] pu"
+            ],
+            [
+              "[aurions] pu"
+            ],
+            [
+              "[auriez] pu"
+            ],
+            [
+              "[auraient] pu"
+            ]
+          ],
+          "example": {
+            "text": "Tu [aurais] pu me le dire !",
+            "translation": {
+              "ru": "Мог бы и сказать!",
+              "en": "You could have told me!"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "verb": "vouloir",
+      "meaning": {
+        "ru": "хотеть",
+        "en": "to want"
+      },
+      "note": {
+        "ru": "Вежливо всегда je voudrais, а не je veux.",
+        "en": "To be polite say je voudrais, never je veux."
+      },
+      "tenses": [
+        {
+          "forms": [
+            [
+              "[avais] voulu"
+            ],
+            [
+              "[avais] voulu"
+            ],
+            [
+              "[avait] voulu"
+            ],
+            [
+              "[avions] voulu"
+            ],
+            [
+              "[aviez] voulu"
+            ],
+            [
+              "[avaient] voulu"
+            ]
+          ],
+          "example": {
+            "text": "Elle [avait] voulu partir seule.",
+            "translation": {
+              "ru": "Она захотела уехать одна.",
+              "en": "She had wanted to leave alone."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "voul[ais]"
+            ],
+            [
+              "voul[ais]"
+            ],
+            [
+              "voul[ait]"
+            ],
+            [
+              "voul[ions]"
+            ],
+            [
+              "voul[iez]"
+            ],
+            [
+              "voul[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Je voul[ais] te parler.",
+            "translation": {
+              "ru": "Я хотел с тобой поговорить.",
+              "en": "I wanted to talk to you."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[ai] voulu"
+            ],
+            [
+              "[as] voulu"
+            ],
+            [
+              "[a] voulu"
+            ],
+            [
+              "[avons] voulu"
+            ],
+            [
+              "[avez] voulu"
+            ],
+            [
+              "[ont] voulu"
+            ]
+          ],
+          "example": {
+            "text": "Ils n'[ont] pas voulu attendre.",
+            "translation": {
+              "ru": "Они не захотели ждать.",
+              "en": "They did not want to wait."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[viens de] vouloir"
+            ],
+            [
+              "[viens de] vouloir"
+            ],
+            [
+              "[vient de] vouloir"
+            ],
+            [
+              "[venons de] vouloir"
+            ],
+            [
+              "[venez de] vouloir"
+            ],
+            [
+              "[viennent de] vouloir"
+            ]
+          ],
+          "example": {
+            "text": "Il [vient de] vouloir sortir.",
+            "translation": {
+              "ru": "Он только что хотел выйти.",
+              "en": "He has just wanted to go out."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "v[eux]"
+            ],
+            [
+              "v[eux]"
+            ],
+            [
+              "v[eut]"
+            ],
+            [
+              "voul[ons]"
+            ],
+            [
+              "voul[ez]"
+            ],
+            [
+              "v[eulent]"
+            ]
+          ],
+          "example": {
+            "text": "Tu v[eux] du thé ?",
+            "translation": {
+              "ru": "Хочешь чаю?",
+              "en": "Do you want some tea?"
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[vais] vouloir"
+            ],
+            [
+              "[vas] vouloir"
+            ],
+            [
+              "[va] vouloir"
+            ],
+            [
+              "[allons] vouloir"
+            ],
+            [
+              "[allez] vouloir"
+            ],
+            [
+              "[vont] vouloir"
+            ]
+          ],
+          "example": {
+            "text": "Il [va] vouloir un dessert.",
+            "translation": {
+              "ru": "Он захочет десерт.",
+              "en": "He is going to want a dessert."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "voudr[ai]"
+            ],
+            [
+              "voudr[as]"
+            ],
+            [
+              "voudr[a]"
+            ],
+            [
+              "voudr[ons]"
+            ],
+            [
+              "voudr[ez]"
+            ],
+            [
+              "voudr[ont]"
+            ]
+          ],
+          "example": {
+            "text": "Fais comme tu voudr[as].",
+            "translation": {
+              "ru": "Делай как хочешь.",
+              "en": "Do as you like."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "voudr[ais]"
+            ],
+            [
+              "voudr[ais]"
+            ],
+            [
+              "voudr[ait]"
+            ],
+            [
+              "voudr[ions]"
+            ],
+            [
+              "voudr[iez]"
+            ],
+            [
+              "voudr[aient]"
+            ]
+          ],
+          "example": {
+            "text": "Nous voudr[ions] deux places.",
+            "translation": {
+              "ru": "Мы бы хотели два места.",
+              "en": "We would like two seats."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "veuill[e]"
+            ],
+            [
+              "veuill[es]"
+            ],
+            [
+              "veuill[e]"
+            ],
+            [
+              "voul[ions]"
+            ],
+            [
+              "voul[iez]"
+            ],
+            [
+              "veuill[ent]"
+            ]
+          ],
+          "example": {
+            "text": "Je ne crois pas qu'il veuill[e] venir.",
+            "translation": {
+              "ru": "Не думаю, что он захочет прийти.",
+              "en": "I do not think he wants to come."
+            }
+          }
+        },
+        {
+          "forms": [
+            [
+              "[aurais] voulu"
+            ],
+            [
+              "[aurais] voulu"
+            ],
+            [
+              "[aurait] voulu"
+            ],
+            [
+              "[aurions] voulu"
+            ],
+            [
+              "[auriez] voulu"
+            ],
+            [
+              "[auraient] voulu"
+            ]
+          ],
+          "example": {
+            "text": "J'[aurais] voulu être pilote.",
+            "translation": {
+              "ru": "Я хотел бы быть лётчиком.",
+              "en": "I would have liked to be a pilot."
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "checks": [],
+  "human_reviewed": false
+}

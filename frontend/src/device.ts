@@ -17,3 +17,14 @@ export function rememberAccount() {
     // Not important enough to tell the user.
   }
 }
+
+/** Drafts of level tests are kept in this tab, and the next person must not find them. */
+export function forgetDrafts() {
+  try {
+    for (const key of Object.keys(sessionStorage)) {
+      if (key.startsWith("level-test.")) sessionStorage.removeItem(key);
+    }
+  } catch {
+    // No storage, no drafts.
+  }
+}

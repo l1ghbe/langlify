@@ -1,6 +1,8 @@
 """Recorded speech: which texts are read aloud, and where the file of each one is."""
 
+import json
 from collections.abc import Iterator
+from functools import cache
 from hashlib import sha256
 from pathlib import Path
 from typing import NamedTuple
@@ -24,6 +26,12 @@ def file_name(text: str) -> str:
 
 def recording(content_dir: Path, language: str, text: str) -> Path:
     return content_dir / language / "audio" / file_name(text)
+
+
+@cache
+def has_recordings(content_dir: Path, language: str) -> bool:
+    """content/audio.json names an archive for every language that has been read aloud."""
+    return language in json.loads((content_dir / "audio.json").read_text())
 
 
 def without_marks(text: str) -> str:

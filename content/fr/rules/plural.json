@@ -1,0 +1,207 @@
+{
+  "skill": "fr.article.plural",
+  "name": "les livres, les journaux",
+  "title": {
+    "ru": "Когда их много",
+    "en": "More than one"
+  },
+  "idea": {
+    "text": {
+      "ru": "Чтобы стало много, добавь s. Но его не слышно: число выдаёт слово впереди, les или des.",
+      "en": "Add s for more than one. You do not hear it: the word in front, les or des, gives the number away."
+    },
+    "example": {
+      "text": "Les livre[s] sont sur la table.",
+      "translation": {
+        "ru": "Книги на столе.",
+        "en": "The books are on the table."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Обычно: + s.",
+        "en": "Usually: + s."
+      },
+      "example": {
+        "text": "J'ai deux chat[s].",
+        "translation": {
+          "ru": "У меня две кошки.",
+          "en": "I have two cats."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "На -s, -x, -z: ничего не меняется.",
+        "en": "Words in -s, -x, -z: no change."
+      },
+      "example": {
+        "text": "Tous les pri[x] sont affichés.",
+        "translation": {
+          "ru": "Все цены указаны.",
+          "en": "All the prices are on display."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "На -eau, -eu: + x.",
+        "en": "Words in -eau, -eu: + x."
+      },
+      "example": {
+        "text": "Les gâteau[x] sont prêts.",
+        "translation": {
+          "ru": "Пироги готовы.",
+          "en": "The cakes are ready."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "На -al: -aux.",
+        "en": "Words in -al: -aux."
+      },
+      "example": {
+        "text": "Deux journ[aux], s'il vous plaît.",
+        "translation": {
+          "ru": "Две газеты, пожалуйста.",
+          "en": "Two newspapers, please."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Один и много",
+        "en": "One and many"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "билет",
+            "en": "ticket"
+          },
+          "base": "un billet",
+          "form": "des billet[s]"
+        },
+        {
+          "who": {
+            "ru": "рука",
+            "en": "arm"
+          },
+          "base": "un bras",
+          "form": "des bras[]"
+        },
+        {
+          "who": {
+            "ru": "подарок",
+            "en": "present"
+          },
+          "base": "un cadeau",
+          "form": "des cadeau[x]"
+        },
+        {
+          "who": {
+            "ru": "игра",
+            "en": "game"
+          },
+          "base": "un jeu",
+          "form": "des jeu[x]"
+        },
+        {
+          "who": {
+            "ru": "газета",
+            "en": "newspaper"
+          },
+          "base": "un journal",
+          "form": "des journ[aux]"
+        },
+        {
+          "who": {
+            "ru": "животное",
+            "en": "animal"
+          },
+          "base": "un animal",
+          "form": "des anim[aux]"
+        },
+        {
+          "who": {
+            "ru": "глаз",
+            "en": "eye"
+          },
+          "base": "un œil",
+          "form": "des [yeux]"
+        },
+        {
+          "who": {
+            "ru": "господин",
+            "en": "sir"
+          },
+          "base": "monsieur",
+          "form": "[mes]sieur[s]"
+        },
+        {
+          "who": {
+            "ru": "госпожа",
+            "en": "madam"
+          },
+          "base": "madame",
+          "form": "[mes]dame[s]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Исключения на -al: festivals, bals. На -eu: un pneu, des pneus.",
+        "en": "Exceptions: festivals, bals, and un pneu, des pneus."
+      },
+      "example": {
+        "text": "Il y a beaucoup de festival[s] en été.",
+        "translation": {
+          "ru": "Летом много фестивалей.",
+          "en": "There are many festivals in summer."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Фамилии s не берут: les Martin.",
+        "en": "Surnames take no s: les Martin."
+      },
+      "example": {
+        "text": "Les [Martin] habitent en face.",
+        "translation": {
+          "ru": "Мартены живут напротив.",
+          "en": "The Martins live opposite."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Слова впереди и глагол тоже во множественном.",
+        "en": "The words around it and the verb change too."
+      },
+      "example": {
+        "text": "Les petit[s] magasins ferm[ent] tôt.",
+        "translation": {
+          "ru": "Маленькие магазины закрываются рано.",
+          "en": "Small shops close early."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/nouns/plural-formation",
+    "https://elon.io/grammar/french/nouns/irregular-plurals"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

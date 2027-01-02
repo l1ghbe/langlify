@@ -1,0 +1,389 @@
+{
+  "skill": "fr.sounds.spelling",
+  "sources": [
+    "https://elon.io/grammar/french/pronunciation/overview",
+    "https://elon.io/grammar/french/spelling/overview"
+  ],
+  "exercises": [
+    {
+      "id": "fr-spl-001",
+      "kind": "sound",
+      "before": "Je m'appelle ",
+      "after": "ina.",
+      "options": [
+        "G",
+        "J",
+        "C"
+      ],
+      "accepted": [
+        "G"
+      ],
+      "say": "G, I, N, A",
+      "translation": {
+        "ru": "Меня зовут Джина. По буквам: «жэ, и, эн, а».",
+        "en": "My name is Gina. Spelled: “zhay, ee, en, ah”."
+      },
+      "reason": {
+        "ru": "«Жэ» это G.",
+        "en": "“Zhay” is G."
+      },
+      "mistakes": {
+        "J": {
+          "ru": "J называется «жи».",
+          "en": "J is called “zhee”."
+        },
+        "C": {
+          "ru": "C называется «сэ».",
+          "en": "C is called “say”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-spl-002",
+      "kind": "sound",
+      "before": "Je m'appelle ",
+      "after": "ean.",
+      "options": [
+        "G",
+        "J",
+        "Z"
+      ],
+      "accepted": [
+        "J"
+      ],
+      "say": "J, E, A, N",
+      "translation": {
+        "ru": "Меня зовут Жан. По буквам: «жи, ё, а, эн».",
+        "en": "My name is Jean. Spelled: “zhee, uh, ah, en”."
+      },
+      "reason": {
+        "ru": "«Жи» это J.",
+        "en": "“Zhee” is J."
+      },
+      "mistakes": {
+        "G": {
+          "ru": "G называется «жэ».",
+          "en": "G is called “zhay”."
+        },
+        "Z": {
+          "ru": "Z называется «зэд».",
+          "en": "Z is called “zed”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-spl-003",
+      "kind": "sound",
+      "before": "Lu",
+      "after": "",
+      "options": [
+        "k",
+        "q",
+        "c"
+      ],
+      "accepted": [
+        "c"
+      ],
+      "say": "L, U, C",
+      "translation": {
+        "ru": "Люк. Последняя буква «сэ».",
+        "en": "Luc. The last letter is “say”."
+      },
+      "reason": {
+        "ru": "«Сэ» это C, хотя в имени она звучит «к».",
+        "en": "“Say” is C, though in the name it sounds like “k”."
+      },
+      "mistakes": {
+        "k": {
+          "ru": "K называется «ка».",
+          "en": "K is called “ka”."
+        },
+        "q": {
+          "ru": "Q называется «кю».",
+          "en": "Q is called “kü”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-spl-004",
+      "kind": "sound",
+      "before": "L",
+      "after": "se",
+      "options": [
+        "e",
+        "i",
+        "y"
+      ],
+      "accepted": [
+        "i"
+      ],
+      "say": "L, I, S, E",
+      "translation": {
+        "ru": "Лиз. Вторая буква «и».",
+        "en": "Lise. The second letter is “ee”."
+      },
+      "reason": {
+        "ru": "«И» это I.",
+        "en": "“Ee” is I."
+      },
+      "mistakes": {
+        "e": {
+          "ru": "E называется «ё».",
+          "en": "E is called “uh”."
+        },
+        "y": {
+          "ru": "Y называется «игрек».",
+          "en": "Y is called “ee-grek”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-spl-005",
+      "kind": "sound",
+      "before": "",
+      "after": "éloïse",
+      "options": [
+        "A",
+        "R",
+        "H"
+      ],
+      "accepted": [
+        "H"
+      ],
+      "say": "H, E accent aigu, L, O, I tréma, S, E",
+      "translation": {
+        "ru": "Элоиза. Первая буква «аш».",
+        "en": "Héloïse. The first letter is “ash”."
+      },
+      "reason": {
+        "ru": "«Аш» это H, в имени она молчит.",
+        "en": "“Ash” is H, and it is silent in the name."
+      },
+      "mistakes": {
+        "A": {
+          "ru": "A называется «а».",
+          "en": "A is called “ah”."
+        },
+        "R": {
+          "ru": "R называется «эр».",
+          "en": "R is called “air”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-spl-006",
+      "kind": "sound",
+      "before": "Thoma",
+      "after": "",
+      "options": [
+        "s",
+        "z",
+        "x"
+      ],
+      "accepted": [
+        "s"
+      ],
+      "say": "S à la fin",
+      "translation": {
+        "ru": "Тома. Говорят: «эс на конце».",
+        "en": "Thomas. You hear: “an s at the end”."
+      },
+      "reason": {
+        "ru": "«Эс» это S, хотя её не слышно.",
+        "en": "It is an S, though you do not hear it."
+      },
+      "mistakes": {
+        "z": {
+          "ru": "Z называется «зэд».",
+          "en": "Z is called “zed”."
+        },
+        "x": {
+          "ru": "X называется «икс».",
+          "en": "X is called “eeks”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-spl-007",
+      "kind": "sound",
+      "before": "",
+      "after": "illy",
+      "options": [
+        "V",
+        "U",
+        "W"
+      ],
+      "accepted": [
+        "W"
+      ],
+      "say": "W, I, deux L, Y",
+      "translation": {
+        "ru": "Вилли. Первая буква «дубль вэ».",
+        "en": "Willy. The first letter is “doo-bluh-vay”."
+      },
+      "reason": {
+        "ru": "W это «двойное v».",
+        "en": "W is “double v”."
+      },
+      "mistakes": {
+        "V": {
+          "ru": "V называется просто «вэ».",
+          "en": "V is just “vay”."
+        },
+        "U": {
+          "ru": "U называется как «ю» в «тюль».",
+          "en": "U is “ee” with round lips."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-spl-008",
+      "kind": "sound",
+      "before": "Su",
+      "after": "anne",
+      "options": [
+        "z",
+        "s",
+        "x"
+      ],
+      "accepted": [
+        "z"
+      ],
+      "say": "S, U, Z, A, deux N, E",
+      "translation": {
+        "ru": "Сюзанна. Третья буква «зэд».",
+        "en": "Suzanne. The third letter is “zed”."
+      },
+      "reason": {
+        "ru": "«Зэд» это Z.",
+        "en": "“Zed” is Z."
+      },
+      "mistakes": {
+        "s": {
+          "ru": "S называется «эс».",
+          "en": "S is called “ess”."
+        },
+        "x": {
+          "ru": "X называется «икс».",
+          "en": "X is called “eeks”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-spl-009",
+      "kind": "sound",
+      "before": "Andr",
+      "after": "",
+      "options": [
+        "è",
+        "é",
+        "e"
+      ],
+      "accepted": [
+        "é"
+      ],
+      "say": "E accent aigu",
+      "translation": {
+        "ru": "Андре. В конце «ё аксан тэгю».",
+        "en": "André. It ends in “uh, accent aigu”."
+      },
+      "reason": {
+        "ru": "Accent aigu это é.",
+        "en": "Accent aigu is é."
+      },
+      "mistakes": {
+        "è": {
+          "ru": "È это accent grave.",
+          "en": "È is accent grave."
+        },
+        "e": {
+          "ru": "Знак назвали, значит он есть.",
+          "en": "A mark was named, so there is one."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-spl-010",
+      "kind": "sound",
+      "before": "",
+      "after": "vonne",
+      "options": [
+        "Y",
+        "I",
+        "U"
+      ],
+      "accepted": [
+        "Y"
+      ],
+      "say": "Y, V, O, deux N, E",
+      "translation": {
+        "ru": "Ивонна. Первая буква «игрек».",
+        "en": "Yvonne. The first letter is “ee-grek”."
+      },
+      "reason": {
+        "ru": "«Игрек», «греческое i», это Y.",
+        "en": "“Ee-grek”, “Greek i”, is Y."
+      },
+      "mistakes": {
+        "I": {
+          "ru": "I называется «и».",
+          "en": "I is called “ee”."
+        },
+        "U": {
+          "ru": "U называется как «ю» в «тюль».",
+          "en": "U is “ee” with round lips."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

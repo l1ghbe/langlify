@@ -1,0 +1,551 @@
+{
+  "language": "fr",
+  "known": "en",
+  "sources": [
+    "https://elon.io/grammar/french/spelling/accents-overview",
+    "https://elon.io/grammar/french/nouns/gender-by-ending",
+    "https://elon.io/grammar/french/adverbs/formation-ment"
+  ],
+  "keys": [
+    {
+      "code": "fr.key.en.s",
+      "sign": "â ê ô",
+      "title": "The little roof hides an s",
+      "pairs": [
+        {
+          "word": "h[ô]pital",
+          "meaning": "ho[s]pital"
+        },
+        {
+          "word": "for[ê]t",
+          "meaning": "fore[s]t"
+        },
+        {
+          "word": "[î]le",
+          "meaning": "i[s]le"
+        }
+      ],
+      "guess": {
+        "word": "b[ê]te",
+        "options": [
+          "bet",
+          "boat",
+          "beast"
+        ],
+        "answer": "beast"
+      },
+      "rule": "French used to write hospital, forest, beste. The s fell silent and a roof was put there to mark the place. English borrowed the words before that.",
+      "limit": "The roof can have another reason: it may remember a lost vowel or a long sound.",
+      "opens": [
+        {
+          "word": "honn[ê]te",
+          "meaning": "hone[s]t"
+        },
+        {
+          "word": "intér[ê]t",
+          "meaning": "intere[s]t"
+        },
+        {
+          "word": "r[ô]ti",
+          "meaning": "roa[s]t"
+        },
+        {
+          "word": "cro[û]te",
+          "meaning": "cru[s]t"
+        },
+        {
+          "word": "f[ê]te",
+          "meaning": "party, fea[s]t"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "[â]me",
+          "meaning": "soul"
+        },
+        {
+          "word": "r[ô]le",
+          "meaning": "role"
+        },
+        {
+          "word": "s[û]r",
+          "meaning": "sure"
+        },
+        {
+          "word": "m[û]r",
+          "meaning": "ripe"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.en.e",
+      "sign": "é-",
+      "title": "A first é often stands for a lost s",
+      "pairs": [
+        {
+          "word": "[é]cole",
+          "meaning": "[s]chool"
+        },
+        {
+          "word": "[é]tat",
+          "meaning": "[s]tate"
+        },
+        {
+          "word": "[é]pice",
+          "meaning": "[s]pice"
+        }
+      ],
+      "guess": {
+        "word": "[é]tudiant",
+        "options": [
+          "student",
+          "tuition",
+          "editor"
+        ],
+        "answer": "student"
+      },
+      "rule": "It was hard for the French to start a word with st, sp or sc. They put an e in front, and later dropped the s. Take é away, put s back, and you know the word.",
+      "limit": "Not every é hides something. Some were always just an e.",
+      "opens": [
+        {
+          "word": "[é]cran",
+          "meaning": "[s]creen"
+        },
+        {
+          "word": "[é]ponge",
+          "meaning": "[s]ponge"
+        },
+        {
+          "word": "[é]tranger",
+          "meaning": "[s]tranger, foreigner"
+        },
+        {
+          "word": "[é]pinards",
+          "meaning": "[s]pinach"
+        },
+        {
+          "word": "[é]table",
+          "meaning": "cow[s]hed, [s]table"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "[é]lève",
+          "meaning": "pupil"
+        },
+        {
+          "word": "[é]gal",
+          "meaning": "equal"
+        },
+        {
+          "word": "[é]lection",
+          "meaning": "election"
+        },
+        {
+          "word": "[é]norme",
+          "meaning": "huge"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.en.g",
+      "sign": "gu- g-",
+      "title": "French g, English w",
+      "pairs": [
+        {
+          "word": "[gu]erre",
+          "meaning": "[w]ar"
+        },
+        {
+          "word": "[gu]êpe",
+          "meaning": "[w]asp"
+        },
+        {
+          "word": "[G]uillaume",
+          "meaning": "[W]illiam"
+        }
+      ],
+      "guess": {
+        "word": "[gu]ichet",
+        "options": [
+          "wicket",
+          "guess",
+          "quick"
+        ],
+        "answer": "wicket"
+      },
+      "rule": "These words began with a Germanic w, and the Normans said w. In Paris w turned into gu. That is why English has both warranty and guarantee.",
+      "limit": "It works only for old Germanic words.",
+      "opens": [
+        {
+          "word": "[g]age",
+          "meaning": "pledge, [w]age"
+        },
+        {
+          "word": "[g]arde-robe",
+          "meaning": "[w]ardrobe"
+        },
+        {
+          "word": "[g]arantie",
+          "meaning": "[w]arranty"
+        },
+        {
+          "word": "[g]aufre",
+          "meaning": "[w]affle"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "[gu]itare",
+          "meaning": "guitar"
+        },
+        {
+          "word": "[g]orge",
+          "meaning": "throat"
+        },
+        {
+          "word": "[g]omme",
+          "meaning": "rubber, eraser"
+        },
+        {
+          "word": "[g]enou",
+          "meaning": "knee"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.en.te",
+      "sign": "-té",
+      "title": "Where French ends in -té, English has -ty",
+      "pairs": [
+        {
+          "word": "liber[té]",
+          "meaning": "liber[ty]"
+        },
+        {
+          "word": "quali[té]",
+          "meaning": "quali[ty]"
+        },
+        {
+          "word": "beau[té]",
+          "meaning": "beau[ty]"
+        }
+      ],
+      "guess": {
+        "word": "socié[té]",
+        "options": [
+          "sociable",
+          "society",
+          "socket"
+        ],
+        "answer": "society"
+      },
+      "rule": "English took these words from French together with the ending. In French they are feminine: la liberté.",
+      "limit": "A few short words just happen to end in té.",
+      "opens": [
+        {
+          "word": "sécuri[té]",
+          "meaning": "securi[ty]"
+        },
+        {
+          "word": "réali[té]",
+          "meaning": "reali[ty]"
+        },
+        {
+          "word": "universi[té]",
+          "meaning": "universi[ty]"
+        },
+        {
+          "word": "nouveau[té]",
+          "meaning": "novel[ty]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "san[té]",
+          "meaning": "health"
+        },
+        {
+          "word": "é[té]",
+          "meaning": "summer"
+        },
+        {
+          "word": "cô[té]",
+          "meaning": "side"
+        },
+        {
+          "word": "pâ[té]",
+          "meaning": "pâté"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.en.aire",
+      "sign": "-aire",
+      "title": "Where French ends in -aire, English has -ary",
+      "pairs": [
+        {
+          "word": "second[aire]",
+          "meaning": "second[ary]"
+        },
+        {
+          "word": "nécess[aire]",
+          "meaning": "necess[ary]"
+        },
+        {
+          "word": "vocabul[aire]",
+          "meaning": "vocabul[ary]"
+        }
+      ],
+      "guess": {
+        "word": "sal[aire]",
+        "options": [
+          "salad",
+          "saline",
+          "salary"
+        ],
+        "answer": "salary"
+      },
+      "rule": "Both endings come from Latin -arius. The French one stays the same for “he” and “she” words.",
+      "limit": "Verbs in -aire have nothing to do with it.",
+      "opens": [
+        {
+          "word": "ordin[aire]",
+          "meaning": "ordin[ary]"
+        },
+        {
+          "word": "dictionn[aire]",
+          "meaning": "diction[ary]"
+        },
+        {
+          "word": "milit[aire]",
+          "meaning": "milit[ary]"
+        },
+        {
+          "word": "imagin[aire]",
+          "meaning": "imagin[ary]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "f[aire]",
+          "meaning": "to do"
+        },
+        {
+          "word": "pl[aire]",
+          "meaning": "to please"
+        },
+        {
+          "word": "m[aire]",
+          "meaning": "mayor"
+        },
+        {
+          "word": "aff[aire]",
+          "meaning": "business, deal"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.en.eux",
+      "sign": "-eux",
+      "title": "Where French ends in -eux, English has -ous",
+      "pairs": [
+        {
+          "word": "nerv[eux]",
+          "meaning": "nerv[ous]"
+        },
+        {
+          "word": "danger[eux]",
+          "meaning": "danger[ous]"
+        },
+        {
+          "word": "délici[eux]",
+          "meaning": "delici[ous]"
+        }
+      ],
+      "guess": {
+        "word": "curi[eux]",
+        "options": [
+          "curious",
+          "curly",
+          "cure"
+        ],
+        "answer": "curious"
+      },
+      "rule": "For a “she” word it becomes -euse: une question curieuse.",
+      "limit": "Some words in -eux have no English twin.",
+      "opens": [
+        {
+          "word": "séri[eux]",
+          "meaning": "seri[ous]"
+        },
+        {
+          "word": "préci[eux]",
+          "meaning": "preci[ous]"
+        },
+        {
+          "word": "furi[eux]",
+          "meaning": "furi[ous]"
+        },
+        {
+          "word": "mystéri[eux]",
+          "meaning": "mysteri[ous]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "heur[eux]",
+          "meaning": "happy"
+        },
+        {
+          "word": "ennuy[eux]",
+          "meaning": "boring"
+        },
+        {
+          "word": "amour[eux]",
+          "meaning": "in love"
+        },
+        {
+          "word": "d[eux]",
+          "meaning": "two"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.en.ment",
+      "sign": "-ment",
+      "title": "Where English has -ly, French has -ment",
+      "pairs": [
+        {
+          "word": "rapide[ment]",
+          "meaning": "rapid[ly]"
+        },
+        {
+          "word": "finale[ment]",
+          "meaning": "final[ly]"
+        },
+        {
+          "word": "exacte[ment]",
+          "meaning": "exact[ly]"
+        }
+      ],
+      "guess": {
+        "word": "probable[ment]",
+        "options": [
+          "problem",
+          "probably",
+          "provable"
+        ],
+        "answer": "probably"
+      },
+      "rule": "Take the “she” form and add -ment: rapide, rapidement. It comes from Latin mente, “with a … mind”.",
+      "limit": "Nouns end in -ment too, and they are not adverbs.",
+      "opens": [
+        {
+          "word": "normale[ment]",
+          "meaning": "normal[ly]"
+        },
+        {
+          "word": "rare[ment]",
+          "meaning": "rare[ly]"
+        },
+        {
+          "word": "certaine[ment]",
+          "meaning": "certain[ly]"
+        },
+        {
+          "word": "lente[ment]",
+          "meaning": "slow[ly]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "apparte[ment]",
+          "meaning": "flat"
+        },
+        {
+          "word": "com[ment]",
+          "meaning": "how"
+        },
+        {
+          "word": "mo[ment]",
+          "meaning": "moment"
+        },
+        {
+          "word": "vête[ment]",
+          "meaning": "piece of clothing"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.en.ch",
+      "sign": "ch",
+      "title": "French ch, English c or k",
+      "pairs": [
+        {
+          "word": "[ch]at",
+          "meaning": "[c]at"
+        },
+        {
+          "word": "[ch]âteau",
+          "meaning": "[c]astle"
+        },
+        {
+          "word": "[ch]ameau",
+          "meaning": "[c]amel"
+        }
+      ],
+      "guess": {
+        "word": "[ch]andelle",
+        "options": [
+          "chandler",
+          "chance",
+          "candle"
+        ],
+        "answer": "candle"
+      },
+      "rule": "Latin c before a became ch around Paris. The Normans kept the hard c and took it to England.",
+      "limit": "Words that came later from Paris keep ch in English too.",
+      "opens": [
+        {
+          "word": "[ch]arpentier",
+          "meaning": "[c]arpenter"
+        },
+        {
+          "word": "mar[ch]é",
+          "meaning": "mar[k]et"
+        },
+        {
+          "word": "four[ch]ette",
+          "meaning": "for[k]"
+        },
+        {
+          "word": "blan[ch]e",
+          "meaning": "white, blan[k]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "[ch]ef",
+          "meaning": "boss, [ch]ef"
+        },
+        {
+          "word": "ri[ch]e",
+          "meaning": "ri[ch]"
+        },
+        {
+          "word": "[ch]oisir",
+          "meaning": "to [ch]oose"
+        },
+        {
+          "word": "[ch]ambre",
+          "meaning": "bedroom, [ch]amber"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

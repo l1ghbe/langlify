@@ -1,0 +1,472 @@
+{
+  "skill": "fr.sentence.object",
+  "sources": [
+    "https://elon.io/grammar/french/pronouns/direct-object/overview",
+    "https://elon.io/grammar/french/pronouns/direct-object/placement",
+    "https://elon.io/grammar/french/verbs/passe-compose/agreement-with-avoir"
+  ],
+  "exercises": [
+    {
+      "id": "fr-obj-001",
+      "kind": "word",
+      "before": "Ton frère ? Je ",
+      "after": " connais depuis l'école.",
+      "options": [
+        "la",
+        "le",
+        "les"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "translation": {
+        "ru": "Твой брат? Я знаю его со школы.",
+        "en": "Your brother? I have known him since school."
+      },
+      "reason": {
+        "ru": "Брат это «он»: le.",
+        "en": "A brother is “he”: le."
+      },
+      "mistakes": {
+        "la": {
+          "ru": "La о ней.",
+          "en": "La is for “she”."
+        },
+        "les": {
+          "ru": "Les о многих.",
+          "en": "Les is for several."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-002",
+      "kind": "word",
+      "before": "Ces gâteaux sont délicieux, tu ",
+      "after": " as faits toi-même ?",
+      "options": [
+        "le",
+        "en",
+        "les"
+      ],
+      "accepted": [
+        "les"
+      ],
+      "translation": {
+        "ru": "Эти пирожные чудесные, ты их сам испёк?",
+        "en": "These cakes are delicious, did you make them yourself?"
+      },
+      "reason": {
+        "ru": "Пирожных много: les.",
+        "en": "Several cakes: les."
+      },
+      "mistakes": {
+        "le": {
+          "ru": "Le об одном.",
+          "en": "Le is for one."
+        },
+        "en": {
+          "ru": "En значило бы «сколько-то», а здесь именно эти.",
+          "en": "En would mean “some”, and here it is these very ones."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-003",
+      "kind": "word",
+      "before": "La radio ? Non, je ne ",
+      "after": " jamais.",
+      "options": [
+        "l'écoute",
+        "la écoute",
+        "écoute la"
+      ],
+      "accepted": [
+        "l'écoute"
+      ],
+      "translation": {
+        "ru": "Радио? Нет, я его никогда не слушаю.",
+        "en": "The radio? No, I never listen to it."
+      },
+      "reason": {
+        "ru": "Перед гласной: l'.",
+        "en": "Before a vowel: l'."
+      },
+      "mistakes": {
+        "la écoute": {
+          "ru": "La перед гласной становится l'.",
+          "en": "La becomes l' before a vowel."
+        },
+        "écoute la": {
+          "ru": "Слово стоит перед глаголом.",
+          "en": "It goes before the verb."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-004",
+      "kind": "word",
+      "before": "J'adore cette chanson, je vais ",
+      "after": " sur Internet.",
+      "options": [
+        "chercher la",
+        "le chercher",
+        "la chercher"
+      ],
+      "accepted": [
+        "la chercher"
+      ],
+      "translation": {
+        "ru": "Обожаю эту песню, поищу её в интернете.",
+        "en": "I love this song, I am going to look for it online."
+      },
+      "reason": {
+        "ru": "Перед вторым глаголом: la.",
+        "en": "Before the second verb: la."
+      },
+      "mistakes": {
+        "chercher la": {
+          "ru": "Слово стоит перед глаголом.",
+          "en": "It goes before the verb."
+        },
+        "le chercher": {
+          "ru": "Chanson это «она».",
+          "en": "Chanson is a “she” word."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-005",
+      "kind": "word",
+      "before": "Tu as vu mes clés ? — Oui, je les ai ",
+      "after": " sur la table.",
+      "options": [
+        "mises",
+        "mis",
+        "mise"
+      ],
+      "accepted": [
+        "mises"
+      ],
+      "translation": {
+        "ru": "Ты видел мои ключи? — Да, я положил их на стол.",
+        "en": "Have you seen my keys? — Yes, I put them on the table."
+      },
+      "reason": {
+        "ru": "Clés это «она» и много: mises.",
+        "en": "Clés is “she” and several: mises."
+      },
+      "mistakes": {
+        "mis": {
+          "ru": "Mis для «он».",
+          "en": "Mis is for “he” words."
+        },
+        "mise": {
+          "ru": "Mise для одной.",
+          "en": "Mise is for one."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-006",
+      "kind": "word",
+      "before": "Nos voisins sont gentils, ils ",
+      "after": " invitent souvent. Nous y allons avec plaisir.",
+      "options": [
+        "vous",
+        "nous",
+        "les"
+      ],
+      "accepted": [
+        "nous"
+      ],
+      "translation": {
+        "ru": "Наши соседи милые, они часто нас приглашают. Мы ходим к ним с удовольствием.",
+        "en": "Our neighbours are kind, they often invite us. We are glad to go."
+      },
+      "reason": {
+        "ru": "Нас: nous.",
+        "en": "Us: nous."
+      },
+      "mistakes": {
+        "vous": {
+          "ru": "Vous это «вас».",
+          "en": "Vous is “you”."
+        },
+        "les": {
+          "ru": "Les это «их».",
+          "en": "Les is “them”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-007",
+      "kind": "word",
+      "before": "Le lait est au frigo. Tu peux ",
+      "after": " ?",
+      "options": [
+        "le sortir",
+        "sortir le",
+        "la sortir"
+      ],
+      "accepted": [
+        "le sortir"
+      ],
+      "translation": {
+        "ru": "Молоко в холодильнике. Можешь достать?",
+        "en": "The milk is in the fridge. Can you take it out?"
+      },
+      "reason": {
+        "ru": "Перед вторым глаголом: le.",
+        "en": "Before the second verb: le."
+      },
+      "mistakes": {
+        "sortir le": {
+          "ru": "Слово стоит перед глаголом.",
+          "en": "It goes before the verb."
+        },
+        "la sortir": {
+          "ru": "Lait это «он».",
+          "en": "Lait is a “he” word."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-008",
+      "kind": "word",
+      "before": "Cette jupe est trop courte, je ne ",
+      "after": ".",
+      "options": [
+        "prends la pas",
+        "la prends pas",
+        "prends pas la"
+      ],
+      "accepted": [
+        "la prends pas"
+      ],
+      "translation": {
+        "ru": "Эта юбка слишком короткая, не беру.",
+        "en": "This skirt is too short, I am not taking it."
+      },
+      "reason": {
+        "ru": "Ne, la, глагол, pas.",
+        "en": "Ne, la, the verb, pas."
+      },
+      "mistakes": {
+        "prends la pas": {
+          "ru": "La стоит перед глаголом.",
+          "en": "La goes before the verb."
+        },
+        "prends pas la": {
+          "ru": "La стоит перед глаголом, pas после.",
+          "en": "La goes before the verb, pas after it."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-009",
+      "kind": "word",
+      "before": "Allô ? Tu ",
+      "after": " ?",
+      "options": [
+        "me entends",
+        "moi entends",
+        "m'entends"
+      ],
+      "accepted": [
+        "m'entends"
+      ],
+      "translation": {
+        "ru": "Алло? Ты меня слышишь?",
+        "en": "Hello? Can you hear me?"
+      },
+      "reason": {
+        "ru": "Перед гласной: m'.",
+        "en": "Before a vowel: m'."
+      },
+      "mistakes": {
+        "me entends": {
+          "ru": "E пропадает перед гласной.",
+          "en": "The e drops out before a vowel."
+        },
+        "moi entends": {
+          "ru": "Перед глаголом стоит me, а не moi.",
+          "en": "Before the verb it is me, not moi."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-010",
+      "kind": "word",
+      "before": "Les enfants ? Leur père ",
+      "after": " amène à l'école.",
+      "options": [
+        "leur",
+        "les",
+        "lui"
+      ],
+      "accepted": [
+        "les"
+      ],
+      "translation": {
+        "ru": "Дети? Их отводит в школу отец.",
+        "en": "The children? Their father takes them to school."
+      },
+      "reason": {
+        "ru": "Отводит их: les.",
+        "en": "He takes them: les."
+      },
+      "mistakes": {
+        "leur": {
+          "ru": "Leur значит «им».",
+          "en": "Leur is “to them”."
+        },
+        "lui": {
+          "ru": "Lui значит «ему».",
+          "en": "Lui is “to him”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-011",
+      "kind": "order",
+      "accepted": [
+        "Je ne le crois pas."
+      ],
+      "extra": [
+        "pas le"
+      ],
+      "translation": {
+        "ru": "Я ему не верю.",
+        "en": "I do not believe him."
+      },
+      "reason": {
+        "ru": "Croire берёт le: «верить кого».",
+        "en": "Croire takes le, like “believe him”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-012",
+      "kind": "order",
+      "accepted": [
+        "On va vous rappeler demain.",
+        "Demain on va vous rappeler."
+      ],
+      "extra": [
+        "rappelez"
+      ],
+      "translation": {
+        "ru": "Мы вам перезвоним завтра.",
+        "en": "We will call you back tomorrow."
+      },
+      "reason": {
+        "ru": "Vous перед вторым глаголом.",
+        "en": "Vous goes before the second verb."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-013",
+      "kind": "correct",
+      "accepted": [
+        "Je les attends devant la gare."
+      ],
+      "wrong": "Je leur attends devant la gare.",
+      "translation": {
+        "ru": "Я жду их у вокзала.",
+        "en": "I am waiting for them outside the station."
+      },
+      "reason": {
+        "ru": "Attendre берёт les, без «к» и «для».",
+        "en": "Attendre takes les, with no “for”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-obj-014",
+      "kind": "translate",
+      "accepted": [
+        "Je l'ai acheté hier.",
+        "Je l'ai achetée hier.",
+        "Hier, je l'ai acheté.",
+        "Hier, je l'ai achetée."
+      ],
+      "hint": "le, acheter, hier",
+      "translation": {
+        "ru": "Я купил его вчера.",
+        "en": "I bought it yesterday."
+      },
+      "reason": {
+        "ru": "L' перед ai.",
+        "en": "L' goes before ai."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

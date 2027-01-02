@@ -1,0 +1,267 @@
+{
+  "story": "fr.story.bakery",
+  "level": "A0",
+  "position": 0,
+  "title": {
+    "ru": "Утро в булочной",
+    "en": "Morning at the bakery"
+  },
+  "about": {
+    "ru": "Лион, восемь утра. Поздоровайся, купи завтрак и познакомься.",
+    "en": "Lyon, eight in the morning. Say hello, buy breakfast and meet somebody."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Lyon. Il est huit heures. La boulangerie est ouverte.",
+      "translation": {
+        "ru": "Лион. Восемь часов. Булочная открыта.",
+        "en": "Lyon. It is eight o'clock. The bakery is open."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La boulangère",
+      "text": "Bonjour !",
+      "translation": {
+        "ru": "Здравствуйте!",
+        "en": "Hello!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздоровайся в ответ",
+        "en": "Say hello back"
+      },
+      "before": "",
+      "after": " !",
+      "options": [
+        "Au revoir",
+        "Bonjour",
+        "Merci"
+      ],
+      "accepted": [
+        "Bonjour"
+      ],
+      "translation": {
+        "ru": "Здравствуйте!",
+        "en": "Hello!"
+      },
+      "why": {
+        "ru": "Во Франции здороваются, как только входят. Au revoir это «до свидания».",
+        "en": "In France you say hello as soon as you walk in. Au revoir is “goodbye”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La boulangère",
+      "text": "Vous désirez ?",
+      "translation": {
+        "ru": "Что желаете?",
+        "en": "What would you like?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси два круассана",
+        "en": "Ask for two croissants"
+      },
+      "before": "",
+      "after": " croissants, s'il vous plaît.",
+      "options": [
+        "Dix",
+        "Six",
+        "Deux"
+      ],
+      "accepted": [
+        "Deux"
+      ],
+      "translation": {
+        "ru": "Два круассана, пожалуйста.",
+        "en": "Two croissants, please."
+      },
+      "why": {
+        "ru": "Deux это 2, dix 10, six 6. X в deux не слышно.",
+        "en": "Deux is 2, dix is 10, six is 6. The x in deux is silent."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La boulangère",
+      "text": "Et un café ?",
+      "translation": {
+        "ru": "И кофе?",
+        "en": "And a coffee?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Согласись вежливо: «да, пожалуйста». Напиши первое слово",
+        "en": "Say “yes, please”. Type the first word"
+      },
+      "before": "",
+      "after": ", s'il vous plaît.",
+      "options": [],
+      "accepted": [
+        "Oui"
+      ],
+      "translation": {
+        "ru": "Да, пожалуйста.",
+        "en": "Yes, please."
+      },
+      "why": {
+        "ru": "Oui звучит «уи». «Нет» это non.",
+        "en": "Oui sounds like “wee”. “No” is non."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La boulangère",
+      "text": "Voilà. C'est cinq euros.",
+      "translation": {
+        "ru": "Вот. С вас пять евро.",
+        "en": "Here you are. That is five euros."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поблагодари",
+        "en": "Say thank you"
+      },
+      "before": "",
+      "after": ", madame !",
+      "options": [
+        "Merci",
+        "Pardon",
+        "Bonsoir"
+      ],
+      "accepted": [
+        "Merci"
+      ],
+      "translation": {
+        "ru": "Спасибо!",
+        "en": "Thank you!"
+      },
+      "why": {
+        "ru": "Merci это «спасибо», pardon «извините». К продавщице обращаются madame.",
+        "en": "Merci is “thank you”, pardon is “sorry”. Call her madame."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Il y a une table. Une fille lit un livre.",
+      "translation": {
+        "ru": "Есть столик. Девушка читает книгу.",
+        "en": "There is a table. A girl is reading a book."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, свободно ли место",
+        "en": "Ask whether the seat is free"
+      },
+      "before": "C'est ",
+      "after": " ?",
+      "options": [
+        "fermé",
+        "libre",
+        "ouvert"
+      ],
+      "accepted": [
+        "libre"
+      ],
+      "translation": {
+        "ru": "Здесь свободно?",
+        "en": "Is this seat free?"
+      },
+      "why": {
+        "ru": "Libre это «свободно». Fermé «закрыто», ouvert «открыто».",
+        "en": "Libre is “free”. Fermé is “closed”, ouvert is “open”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La fille",
+      "text": "Oui ! Moi, c'est Inès. Et toi ?",
+      "translation": {
+        "ru": "Да! Я Инес. А ты?",
+        "en": "Yes! I am Inès. And you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Назови себя: «Меня зовут Саша». Напиши первое слово",
+        "en": "Say “My name is Sasha”. Type the first word"
+      },
+      "before": "",
+      "after": " m'appelle Sasha.",
+      "options": [],
+      "accepted": [
+        "Je"
+      ],
+      "translation": {
+        "ru": "Меня зовут Саша.",
+        "en": "My name is Sasha."
+      },
+      "why": {
+        "ru": "Je m'appelle: «я зовусь».",
+        "en": "Je m'appelle is “I call myself”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Inès",
+      "text": "Enchantée, Sasha ! Le croissant est bon ?",
+      "translation": {
+        "ru": "Очень приятно, Саша! Круассан вкусный?",
+        "en": "Nice to meet you, Sasha! Is the croissant good?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что очень вкусный",
+        "en": "Say it is very good"
+      },
+      "before": "Oui, c'est ",
+      "after": " bon !",
+      "options": [
+        "non",
+        "où",
+        "très"
+      ],
+      "accepted": [
+        "très"
+      ],
+      "translation": {
+        "ru": "Да, очень вкусный!",
+        "en": "Yes, it is very good!"
+      },
+      "why": {
+        "ru": "Très это «очень», où «где».",
+        "en": "Très is “very”, où is “where”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Inès",
+      "text": "À demain, Sasha !",
+      "translation": {
+        "ru": "До завтра, Саша!",
+        "en": "See you tomorrow, Sasha!"
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

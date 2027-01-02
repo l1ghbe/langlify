@@ -1,0 +1,191 @@
+{
+  "skill": "fr.article.possessive",
+  "name": "mon, ma, mes",
+  "title": {
+    "ru": "Мой, твой, его",
+    "en": "My, your, his"
+  },
+  "idea": {
+    "text": {
+      "ru": "«Мой» зависит от вещи, а не от хозяина: mon livre, ma clé, mes amis.",
+      "en": "“My” depends on the thing, not on the owner: mon livre, ma clé, mes amis."
+    },
+    "example": {
+      "text": "C'est [ma] clé.",
+      "translation": {
+        "ru": "Это мой ключ.",
+        "en": "It is my key."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Mon, ton, son: вещь «он».",
+        "en": "Mon, ton, son: a “he” thing."
+      },
+      "example": {
+        "text": "Où est [ton] téléphone ?",
+        "translation": {
+          "ru": "Где твой телефон?",
+          "en": "Where is your phone?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ma, ta, sa: вещь «она».",
+        "en": "Ma, ta, sa: a “she” thing."
+      },
+      "example": {
+        "text": "Il aime [sa] ville.",
+        "translation": {
+          "ru": "Он любит свой город.",
+          "en": "He loves his town."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Mes, tes, ses: вещей много.",
+        "en": "Mes, tes, ses: several things."
+      },
+      "example": {
+        "text": "[Mes] voisins sont calmes.",
+        "translation": {
+          "ru": "Мои соседи тихие.",
+          "en": "My neighbours are quiet."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Наш, ваш, их: рода нет вообще.",
+        "en": "Our, your, their: no gender at all."
+      },
+      "example": {
+        "text": "[Notre] train part à midi.",
+        "translation": {
+          "ru": "Наш поезд отправляется в полдень.",
+          "en": "Our train leaves at noon."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Один хозяин",
+        "en": "One owner"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "мой",
+            "en": "my"
+          },
+          "base": "un sac, une clé, des amis",
+          "form": "[mon] sac, [ma] clé, [mes] amis"
+        },
+        {
+          "who": {
+            "ru": "твой",
+            "en": "your, a friend"
+          },
+          "base": "un sac, une clé, des amis",
+          "form": "[ton] sac, [ta] clé, [tes] amis"
+        },
+        {
+          "who": {
+            "ru": "его, её",
+            "en": "his, her"
+          },
+          "base": "un sac, une clé, des amis",
+          "form": "[son] sac, [sa] clé, [ses] amis"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Несколько хозяев",
+        "en": "Several owners"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "наш",
+            "en": "our"
+          },
+          "base": "un sac, une clé, des amis",
+          "form": "[notre] sac, [notre] clé, [nos] amis"
+        },
+        {
+          "who": {
+            "ru": "ваш",
+            "en": "your"
+          },
+          "base": "un sac, une clé, des amis",
+          "form": "[votre] sac, [votre] clé, [vos] amis"
+        },
+        {
+          "who": {
+            "ru": "их",
+            "en": "their"
+          },
+          "base": "un sac, une clé, des amis",
+          "form": "[leur] sac, [leur] clé, [leurs] amis"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Son и sa это и «его», и «её». Смотри только на вещь.",
+        "en": "Son and sa are both “his” and “her”. Only the thing matters."
+      },
+      "example": {
+        "text": "Paul cherche [sa] veste.",
+        "translation": {
+          "ru": "Поль ищет свою куртку.",
+          "en": "Paul is looking for his jacket."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Перед гласной вместо ma стоит mon, чтобы гласные не столкнулись: mon amie.",
+        "en": "Before a vowel ma becomes mon, so that two vowels do not meet: mon amie."
+      },
+      "example": {
+        "text": "[Mon] amie Lucie est là.",
+        "translation": {
+          "ru": "Моя подруга Люси здесь.",
+          "en": "My friend Lucie is here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Отдельного «свой» нет: его, её и свой одно слово.",
+        "en": "There is no special word for “his own”."
+      },
+      "example": {
+        "text": "Elle appelle [son] frère.",
+        "translation": {
+          "ru": "Она звонит своему брату.",
+          "en": "She is calling her brother."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/determiners/possessive-determiners",
+    "https://elon.io/grammar/french/determiners/mon-vs-ma-with-vowels"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

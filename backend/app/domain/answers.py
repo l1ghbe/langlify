@@ -20,9 +20,15 @@ class Verdict(StrEnum):
         return self is Verdict.CORRECT
 
 
+# A phone types a curly apostrophe, and "œ" is not on most keyboards.
+_TYPED = str.maketrans({"’": "'", "œ": "oe"})
+
+
 def normalize(text: str) -> str:
-    """Ignore letter case, extra spaces and the final full stop."""
-    return re.sub(r"\s+", " ", text).strip().removesuffix(".").strip().lower()
+    """Ignore letter case, extra spaces, the final full stop and how a sign was typed."""
+    # Some keyboards send a letter and its mark as two signs.
+    text = unicodedata.normalize("NFC", text).lower().translate(_TYPED)
+    return re.sub(r"\s+", " ", text).strip().removesuffix(".").strip()
 
 
 # Without the letters on the keyboard, Germans write "schoen" and "Strasse".
@@ -33,6 +39,22 @@ def without_marks(text: str) -> str:
     """ "kawę" gives "kawe", "schön" gives "schon". Works for any language in Latin letters."""
     letters = unicodedata.normalize("NFD", text)
     return "".join(c for c in letters if not unicodedata.combining(c)).translate(_WITHOUT_STROKE)
+
+
+def _with_or_without_marks(form: str) -> str:
+    """A pattern: every letter of the form can have its mark or not, but never another mark.
+
+    So "żołty" is almost "żółty", and "kawą" is not "kawę".
+    """
+    return "".join(
+        "(?:{})".format(
+            "|".join(
+                re.escape(way)
+                for way in dict.fromkeys((c, without_marks(c), c.translate(_SPELLED_OUT)))
+            )
+        )
+        for c in form
+    )
 
 
 def words_of(sentence: str) -> list[str]:
@@ -57,8 +79,6 @@ def check_answer(answer: str, accepted: Iterable[str], options: Iterable[str] = 
         return Verdict.CORRECT
     if given in {normalize(item) for item in options}:
         return Verdict.WRONG
-    plain = {without_marks(form).replace("ß", "ss") for form in accepted_forms}
-    spelled_out = {form.translate(_SPELLED_OUT) for form in accepted_forms}
-    if given in plain | spelled_out:
+    if any(re.fullmatch(_with_or_without_marks(form), given) for form in accepted_forms):
         return Verdict.MISSING_MARKS
     return Verdict.WRONG

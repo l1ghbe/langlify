@@ -20,6 +20,7 @@ const home: HomeData = {
   has_glossary: false,
   keys: { found: 0, total: 0 },
   hook: null,
+  plan: [],
   due: 0, due_now: 0, checkpoint: null,
   next_topic: null,
   levels: [],

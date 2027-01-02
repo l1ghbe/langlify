@@ -1,0 +1,280 @@
+{
+  "story": "fr.story.market",
+  "level": "A1",
+  "position": 1,
+  "title": {
+    "ru": "Ужин на четверых",
+    "en": "Dinner for four"
+  },
+  "about": {
+    "ru": "Вечером придут друзья. Купи всё на рынке и уложись в двадцать евро.",
+    "en": "Friends are coming tonight. Buy everything at the market for under twenty euros."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Samedi matin, au marché. Ce soir, trois amis viennent dîner. Tu as vingt euros.",
+      "translation": {
+        "ru": "Суббота, утро, рынок. Вечером на ужин придут трое друзей. У тебя двадцать евро.",
+        "en": "Saturday morning, at the market. Three friends are coming to dinner tonight. You have twenty euros."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Le marchand",
+      "text": "Bonjour ! Qu'est-ce que je vous donne ?",
+      "translation": {
+        "ru": "Здравствуйте! Что вам дать?",
+        "en": "Hello! What can I get you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси килограмм помидоров",
+        "en": "Ask for a kilo of tomatoes"
+      },
+      "before": "Un kilo ",
+      "after": " tomates, s'il vous plaît.",
+      "options": [
+        "des",
+        "de",
+        "du"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "Килограмм помидоров, пожалуйста.",
+        "en": "A kilo of tomatoes, please."
+      },
+      "why": {
+        "ru": "После количества всегда de: un kilo de.",
+        "en": "After an amount it is always de: un kilo de."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Le marchand",
+      "text": "Voilà. Et avec ça ?",
+      "translation": {
+        "ru": "Вот. Что-нибудь ещё?",
+        "en": "Here you are. Anything else?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ищешь сыр для салата",
+        "en": "Say you are looking for cheese for a salad"
+      },
+      "before": "Je cherche ",
+      "after": " fromage pour une salade.",
+      "options": [
+        "de la",
+        "des",
+        "du"
+      ],
+      "accepted": [
+        "du"
+      ],
+      "translation": {
+        "ru": "Я ищу сыр для салата.",
+        "en": "I am looking for some cheese for a salad."
+      },
+      "why": {
+        "ru": "Сколько-то сыра: du fromage. Fromage это «он» и здесь один.",
+        "en": "Some cheese: du fromage. Fromage is a “he” word, and it is singular."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Le marchand",
+      "text": "Pour le fromage, c'est Mme Petit, à gauche, en face du café.",
+      "translation": {
+        "ru": "За сыром к мадам Пети, налево, напротив кафе.",
+        "en": "For cheese see Mme Petit, on the left, opposite the café."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tu vas à gauche. Mme Petit coupe un gros fromage.",
+      "translation": {
+        "ru": "Ты идёшь налево. Мадам Пети режет большой сыр.",
+        "en": "You go left. Mme Petit is cutting a big cheese."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи вежливо, что хочешь этот сыр",
+        "en": "Say politely that you would like this cheese"
+      },
+      "before": "Je ",
+      "after": " ce fromage, s'il vous plaît.",
+      "options": [
+        "voudrais",
+        "veut",
+        "voulons"
+      ],
+      "accepted": [
+        "voudrais"
+      ],
+      "translation": {
+        "ru": "Я бы хотел этот сыр, пожалуйста.",
+        "en": "I would like this cheese, please."
+      },
+      "why": {
+        "ru": "Je voudrais это вежливое «хотел бы». Veut говорят с il.",
+        "en": "Je voudrais is the polite “I would like”. Veut goes with il."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Petit",
+      "text": "Un morceau comme ça ? Ça fait neuf euros quatre-vingts.",
+      "translation": {
+        "ru": "Такой кусок? Девять восемьдесят.",
+        "en": "A piece like this? That is nine euros eighty."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Сколько это в цифрах?",
+        "en": "How much is that in figures?"
+      },
+      "before": "Il coûte ",
+      "after": " €.",
+      "options": [
+        "9,24",
+        "9,80",
+        "4,20"
+      ],
+      "accepted": [
+        "9,80"
+      ],
+      "translation": {
+        "ru": "Он стоит 9,80 €.",
+        "en": "It costs €9.80."
+      },
+      "why": {
+        "ru": "Quatre-vingts это четыре раза по двадцать, 80.",
+        "en": "Quatre-vingts is four times twenty: 80."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "C'est cher pour toi : il faut encore acheter du pain et des fruits.",
+      "translation": {
+        "ru": "Для тебя дорого: ещё нужно купить хлеб и фрукты.",
+        "en": "That is a lot for you: you still need bread and fruit."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси кусок поменьше. Напиши слово «маленький» в нужной форме",
+        "en": "Ask for a smaller piece. Type “small”"
+      },
+      "before": "Un plus ",
+      "after": " morceau, c'est possible ?",
+      "options": [],
+      "accepted": [
+        "petit"
+      ],
+      "translation": {
+        "ru": "А можно кусок поменьше?",
+        "en": "Could I have a smaller piece?"
+      },
+      "why": {
+        "ru": "Morceau это «он»: petit. Меньше: plus petit.",
+        "en": "Morceau is a “he” word: petit. Smaller: plus petit."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Petit",
+      "text": "Bien sûr. Comme ça ? Cinq euros.",
+      "translation": {
+        "ru": "Конечно. Так? Пять евро.",
+        "en": "Of course. Like this? Five euros."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Согласись и попроси пакет",
+        "en": "Agree and ask for a bag"
+      },
+      "before": "Parfait ! Et un ",
+      "after": ", s'il vous plaît.",
+      "options": [
+        "prix",
+        "four",
+        "sac"
+      ],
+      "accepted": [
+        "sac"
+      ],
+      "translation": {
+        "ru": "Отлично! И пакет, пожалуйста.",
+        "en": "Perfect! And a bag, please."
+      },
+      "why": {
+        "ru": "Un sac это сумка или пакет. Prix «цена», four «духовка».",
+        "en": "Un sac is a bag. Prix is “price”, four is “oven”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Le soir, tes amis sonnent à la porte. Il reste même trois euros.",
+      "translation": {
+        "ru": "Вечером друзья звонят в дверь. Осталось даже три евро.",
+        "en": "In the evening your friends ring the bell. You even have three euros left."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Hugo",
+      "text": "Mmm, ce fromage est délicieux ! Tu l'as acheté où ?",
+      "translation": {
+        "ru": "Ммм, какой вкусный сыр! Где ты его купил?",
+        "en": "Mmm, this cheese is delicious! Where did you buy it?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: на рынке",
+        "en": "Answer: at the market"
+      },
+      "before": "",
+      "after": " marché, chez Mme Petit.",
+      "options": [
+        "Au",
+        "À la",
+        "Aux"
+      ],
+      "accepted": [
+        "Au"
+      ],
+      "translation": {
+        "ru": "На рынке, у мадам Пети.",
+        "en": "At the market, from Mme Petit."
+      },
+      "why": {
+        "ru": "À + le = au marché. К человеку и у человека: chez.",
+        "en": "À + le = au marché. At somebody's: chez."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

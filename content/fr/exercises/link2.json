@@ -1,0 +1,472 @@
+{
+  "skill": "fr.sentence.link",
+  "sources": [
+    "https://elon.io/grammar/french/discourse/d-abord-ensuite-enfin",
+    "https://elon.io/grammar/french/conjunctions/coordinating",
+    "https://elon.io/grammar/french/discourse/donc-alors-difference"
+  ],
+  "exercises": [
+    {
+      "id": "fr-lin-001",
+      "kind": "word",
+      "before": "Je reste à la maison ",
+      "after": " je suis fatigué.",
+      "options": [
+        "parce que",
+        "donc",
+        "mais"
+      ],
+      "accepted": [
+        "parce que"
+      ],
+      "translation": {
+        "ru": "Я остаюсь дома, потому что устал.",
+        "en": "I am staying at home because I am tired."
+      },
+      "reason": {
+        "ru": "Дальше причина: parce que.",
+        "en": "A reason follows: parce que."
+      },
+      "mistakes": {
+        "donc": {
+          "ru": "Donc вводит вывод.",
+          "en": "Donc brings in a result."
+        },
+        "mais": {
+          "ru": "Mais это «но».",
+          "en": "Mais is “but”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-002",
+      "kind": "word",
+      "before": "Il n'y a plus de bus, ",
+      "after": " je rentre à pied.",
+      "options": [
+        "parce que",
+        "donc",
+        "quand"
+      ],
+      "accepted": [
+        "donc"
+      ],
+      "translation": {
+        "ru": "Автобусов больше нет, поэтому иду пешком.",
+        "en": "There are no more buses, so I am walking home."
+      },
+      "reason": {
+        "ru": "Дальше вывод: donc.",
+        "en": "A result follows: donc."
+      },
+      "mistakes": {
+        "parce que": {
+          "ru": "Parce que вводит причину.",
+          "en": "Parce que brings in a reason."
+        },
+        "quand": {
+          "ru": "Quand это «когда».",
+          "en": "Quand is “when”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-003",
+      "kind": "word",
+      "before": "",
+      "after": ", tu laves les légumes. Ensuite, tu les coupes.",
+      "options": [
+        "Enfin",
+        "Donc",
+        "D'abord"
+      ],
+      "accepted": [
+        "D'abord"
+      ],
+      "translation": {
+        "ru": "Сначала моешь овощи. Потом режешь их.",
+        "en": "First you wash the vegetables. Then you cut them."
+      },
+      "reason": {
+        "ru": "Первый шаг: d'abord.",
+        "en": "The first step: d'abord."
+      },
+      "mistakes": {
+        "Enfin": {
+          "ru": "Enfin это последний шаг.",
+          "en": "Enfin is the last step."
+        },
+        "Donc": {
+          "ru": "Donc это вывод.",
+          "en": "Donc is a result."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-004",
+      "kind": "word",
+      "before": "Ma chambre est petite, ",
+      "after": " elle est très claire.",
+      "options": [
+        "donc",
+        "mais",
+        "ou"
+      ],
+      "accepted": [
+        "mais"
+      ],
+      "translation": {
+        "ru": "Моя комната маленькая, но очень светлая.",
+        "en": "My room is small but very bright."
+      },
+      "reason": {
+        "ru": "Одно против другого: mais.",
+        "en": "One thing against another: mais."
+      },
+      "mistakes": {
+        "donc": {
+          "ru": "Из маленькой не следует светлая.",
+          "en": "Small does not lead to bright."
+        },
+        "ou": {
+          "ru": "Ou это «или».",
+          "en": "Ou is “or”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-005",
+      "kind": "word",
+      "before": "On dormait. ",
+      "after": ", le téléphone a sonné.",
+      "options": [
+        "D'abord",
+        "Parce que",
+        "Tout à coup"
+      ],
+      "accepted": [
+        "Tout à coup"
+      ],
+      "translation": {
+        "ru": "Мы спали. Вдруг зазвонил телефон.",
+        "en": "We were asleep. Suddenly the phone rang."
+      },
+      "reason": {
+        "ru": "Неожиданность: tout à coup.",
+        "en": "A surprise: tout à coup."
+      },
+      "mistakes": {
+        "D'abord": {
+          "ru": "D'abord начинает перечисление.",
+          "en": "D'abord starts a list."
+        },
+        "Parce que": {
+          "ru": "Parce que не начинает новый рассказ.",
+          "en": "Parce que does not start a new event."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-006",
+      "kind": "word",
+      "before": "Tu préfères partir samedi ",
+      "after": " dimanche ?",
+      "options": [
+        "ou",
+        "où",
+        "et"
+      ],
+      "accepted": [
+        "ou"
+      ],
+      "translation": {
+        "ru": "Ты хочешь уехать в субботу или в воскресенье?",
+        "en": "Would you rather leave on Saturday or Sunday?"
+      },
+      "reason": {
+        "ru": "Выбор: ou без крыши.",
+        "en": "A choice: ou with no accent."
+      },
+      "mistakes": {
+        "où": {
+          "ru": "Où это «где».",
+          "en": "Où is “where”."
+        },
+        "et": {
+          "ru": "Préfères просит выбрать одно.",
+          "en": "Préfères asks you to pick one."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-007",
+      "kind": "word",
+      "before": "",
+      "after": " il fait chaud, on dort la fenêtre ouverte.",
+      "options": [
+        "Donc",
+        "Pendant",
+        "Quand"
+      ],
+      "accepted": [
+        "Quand"
+      ],
+      "translation": {
+        "ru": "Когда жарко, мы спим с открытым окном.",
+        "en": "When it is hot, we sleep with the window open."
+      },
+      "reason": {
+        "ru": "Время: quand.",
+        "en": "Time: quand."
+      },
+      "mistakes": {
+        "Donc": {
+          "ru": "Donc это вывод.",
+          "en": "Donc is a result."
+        },
+        "Pendant": {
+          "ru": "Перед фразой нужно pendant que.",
+          "en": "Before a whole clause you need pendant que."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-008",
+      "kind": "word",
+      "before": "J'ai cherché mes clés partout. ",
+      "after": ", je les ai trouvées dans mon sac !",
+      "options": [
+        "À la fin",
+        "D'abord",
+        "Car"
+      ],
+      "accepted": [
+        "À la fin"
+      ],
+      "translation": {
+        "ru": "Я везде искал ключи. В конце концов нашёл их в сумке!",
+        "en": "I looked for my keys everywhere. In the end I found them in my bag!"
+      },
+      "reason": {
+        "ru": "Чем кончилось: à la fin.",
+        "en": "How it ended: à la fin."
+      },
+      "mistakes": {
+        "D'abord": {
+          "ru": "D'abord это начало.",
+          "en": "D'abord is the beginning."
+        },
+        "Car": {
+          "ru": "Car вводит причину.",
+          "en": "Car brings in a reason."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-009",
+      "kind": "ending",
+      "before": "Il apprend l'italien ",
+      "after": "il va vivre à Rome.",
+      "options": [
+        "parce que ",
+        "parce qu'",
+        "donc "
+      ],
+      "accepted": [
+        "parce qu'"
+      ],
+      "translation": {
+        "ru": "Он учит итальянский, потому что будет жить в Риме.",
+        "en": "He is learning Italian because he is going to live in Rome."
+      },
+      "reason": {
+        "ru": "Перед гласной: parce qu'.",
+        "en": "Before a vowel: parce qu'."
+      },
+      "mistakes": {
+        "parce que ": {
+          "ru": "E пропадает перед il.",
+          "en": "The e drops out before il."
+        },
+        "donc ": {
+          "ru": "Donc это вывод, а тут причина.",
+          "en": "Donc is a result, and this is a reason."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-010",
+      "kind": "word",
+      "before": "",
+      "after": " tu prépares la salade, je mets la table.",
+      "options": [
+        "Pendant que",
+        "Pendant",
+        "Puis"
+      ],
+      "accepted": [
+        "Pendant que"
+      ],
+      "translation": {
+        "ru": "Пока ты готовишь салат, я накрою на стол.",
+        "en": "While you make the salad, I will set the table."
+      },
+      "reason": {
+        "ru": "Два дела сразу: pendant que.",
+        "en": "Two things at once: pendant que."
+      },
+      "mistakes": {
+        "Pendant": {
+          "ru": "Pendant стоит перед предметом: pendant le repas.",
+          "en": "Pendant goes before a thing: pendant le repas."
+        },
+        "Puis": {
+          "ru": "Puis это «потом».",
+          "en": "Puis is “then”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-011",
+      "kind": "order",
+      "accepted": [
+        "Je ne viens pas car je travaille."
+      ],
+      "extra": [
+        "donc"
+      ],
+      "translation": {
+        "ru": "Я не приду, потому что работаю.",
+        "en": "I am not coming because I am working."
+      },
+      "reason": {
+        "ru": "Car это «потому что», чуть книжное.",
+        "en": "Car is “because”, a little formal."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-012",
+      "kind": "order",
+      "accepted": [
+        "Ensuite, nous avons pris un café.",
+        "Nous avons pris un café ensuite."
+      ],
+      "extra": [
+        "avant"
+      ],
+      "translation": {
+        "ru": "Потом мы выпили кофе.",
+        "en": "Then we had a coffee."
+      },
+      "reason": {
+        "ru": "Ensuite: «затем».",
+        "en": "Ensuite is “then”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-013",
+      "kind": "correct",
+      "accepted": [
+        "Il dort tard parce que c'est dimanche."
+      ],
+      "wrong": "Il dort tard parce qui c'est dimanche.",
+      "translation": {
+        "ru": "Он долго спит, потому что воскресенье.",
+        "en": "He is sleeping late because it is Sunday."
+      },
+      "reason": {
+        "ru": "Причина: parce que.",
+        "en": "A reason: parce que."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lin-014",
+      "kind": "translate",
+      "accepted": [
+        "Quand j'étais petit, j'avais peur du noir.",
+        "Quand j'étais petite, j'avais peur du noir.",
+        "J'avais peur du noir quand j'étais petit.",
+        "J'avais peur du noir quand j'étais petite."
+      ],
+      "hint": "quand, petit, peur, noir",
+      "translation": {
+        "ru": "В детстве я боялся темноты.",
+        "en": "When I was little, I was afraid of the dark."
+      },
+      "reason": {
+        "ru": "Quand и две фразы о прошлом.",
+        "en": "Quand and two sentences about the past."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

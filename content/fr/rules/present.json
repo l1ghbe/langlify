@@ -1,0 +1,208 @@
+{
+  "skill": "fr.verb.present",
+  "name": "je parle",
+  "title": {
+    "ru": "Что я делаю?",
+    "en": "What do I do?"
+  },
+  "idea": {
+    "text": {
+      "ru": "Почти все глаголы кончаются на -er. Отними -er и добавь окончание.",
+      "en": "Most verbs end in -er. Take -er off and add an ending."
+    },
+    "example": {
+      "text": "Je parl[e] français.",
+      "translation": {
+        "ru": "Я говорю по-французски.",
+        "en": "I speak French."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "То, что происходит сейчас. Отдельного «прямо сейчас» нет.",
+        "en": "What is happening now. There is no special “-ing” form."
+      },
+      "example": {
+        "text": "Il regard[e] la télé.",
+        "translation": {
+          "ru": "Он смотрит телевизор.",
+          "en": "He is watching TV."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "То, что бывает обычно.",
+        "en": "What happens usually."
+      },
+      "example": {
+        "text": "Nous mange[ons] à midi.",
+        "translation": {
+          "ru": "Мы едим в полдень.",
+          "en": "We eat at noon."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Скорое будущее, если есть слово «завтра».",
+        "en": "The near future, with a word like “tomorrow”."
+      },
+      "example": {
+        "text": "J'arriv[e] demain.",
+        "translation": {
+          "ru": "Я приезжаю завтра.",
+          "en": "I am arriving tomorrow."
+        }
+      }
+    }
+  ],
+  "conjugations": [
+    {
+      "persons": [
+        {
+          "word": "je",
+          "meaning": {
+            "ru": "я",
+            "en": "I"
+          },
+          "form": "sg:1"
+        },
+        {
+          "word": "tu",
+          "meaning": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "form": "sg:2"
+        },
+        {
+          "word": "il, elle, on",
+          "meaning": {
+            "ru": "он, она, «мы» в речи",
+            "en": "he, she, and “we” in speech"
+          },
+          "form": "sg:3"
+        },
+        {
+          "word": "nous",
+          "meaning": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "form": "pl:1"
+        },
+        {
+          "word": "vous",
+          "meaning": {
+            "ru": "вы",
+            "en": "you, polite or many"
+          },
+          "form": "pl:2"
+        },
+        {
+          "word": "ils, elles",
+          "meaning": {
+            "ru": "они",
+            "en": "they"
+          },
+          "form": "pl:3"
+        }
+      ],
+      "verbs": [
+        {
+          "verb": "parler",
+          "meaning": {
+            "ru": "говорить",
+            "en": "to speak"
+          },
+          "note": {
+            "ru": "Так же: travailler, habiter, aimer, chercher, regarder и ещё тысячи.",
+            "en": "The same: travailler, habiter, aimer, chercher, regarder and thousands more."
+          },
+          "forms": [
+            "parl[e]",
+            "parl[es]",
+            "parl[e]",
+            "parl[ons]",
+            "parl[ez]",
+            "parl[ent]"
+          ]
+        },
+        {
+          "verb": "manger",
+          "meaning": {
+            "ru": "есть",
+            "en": "to eat"
+          },
+          "note": {
+            "ru": "Перед -ons остаётся e, чтобы звук был «ж». Так же voyager.",
+            "en": "Before -ons an e stays to keep the soft sound. The same: voyager."
+          },
+          "forms": [
+            "mang[e]",
+            "mang[es]",
+            "mang[e]",
+            "mang[eons]",
+            "mang[ez]",
+            "mang[ent]"
+          ]
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Parle, parles, parlent звучат одинаково. Поэтому je, tu, ils не пропускают.",
+        "en": "Parle, parles, parlent sound the same. That is why you never drop je, tu, ils."
+      },
+      "example": {
+        "text": "Ils parl[ent] vite.",
+        "translation": {
+          "ru": "Они говорят быстро.",
+          "en": "They speak fast."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Je перед гласной это j'.",
+        "en": "Je before a vowel is j'."
+      },
+      "example": {
+        "text": "[J']aime le thé.",
+        "translation": {
+          "ru": "Я люблю чай.",
+          "en": "I like tea."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Acheter, appeler, préférer: внутри меняется знак или буква, кроме nous и vous.",
+        "en": "Acheter, appeler, préférer change inside, except with nous and vous."
+      },
+      "example": {
+        "text": "J'ach[è]te du pain.",
+        "translation": {
+          "ru": "Я покупаю хлеб.",
+          "en": "I am buying bread."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/present-indicative/regular-er",
+    "https://elon.io/grammar/french/verbs/fundamentals/three-groups",
+    "https://elon.io/grammar/french/verbs/fundamentals/subject-pronouns-mandatory",
+    "https://elon.io/grammar/french/verbs/fundamentals/spelling-changes-overview"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,471 @@
+{
+  "skill": "fr.sentence.nobody",
+  "sources": [
+    "https://elon.io/grammar/french/negation/ne-rien",
+    "https://elon.io/grammar/french/negation/ne-personne",
+    "https://elon.io/grammar/french/negation/ne-jamais",
+    "https://elon.io/grammar/french/negation/ne-plus",
+    "https://elon.io/grammar/french/negation/ne-que"
+  ],
+  "exercises": [
+    {
+      "id": "fr-nob-001",
+      "kind": "word",
+      "before": "Il est parti, il n'habite ",
+      "after": " ici.",
+      "options": [
+        "jamais",
+        "plus",
+        "rien"
+      ],
+      "accepted": [
+        "plus"
+      ],
+      "translation": {
+        "ru": "Он уехал, он здесь больше не живёт.",
+        "en": "He has left, he does not live here any more."
+      },
+      "reason": {
+        "ru": "Раньше жил, теперь нет: plus.",
+        "en": "He used to, now he does not: plus."
+      },
+      "mistakes": {
+        "jamais": {
+          "ru": "Jamais это «никогда», а он здесь жил.",
+          "en": "Jamais is “never”, but he did live here."
+        },
+        "rien": {
+          "ru": "Rien это «ничего».",
+          "en": "Rien is “nothing”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-002",
+      "kind": "word",
+      "before": "J'ai frappé, mais ",
+      "after": " n'a ouvert.",
+      "options": [
+        "personne",
+        "rien",
+        "jamais"
+      ],
+      "accepted": [
+        "personne"
+      ],
+      "translation": {
+        "ru": "Я постучал, но никто не открыл.",
+        "en": "I knocked, but nobody opened the door."
+      },
+      "reason": {
+        "ru": "Дверь открывают люди: personne.",
+        "en": "People open doors: personne."
+      },
+      "mistakes": {
+        "rien": {
+          "ru": "Rien это «ничто».",
+          "en": "Rien is “nothing”."
+        },
+        "jamais": {
+          "ru": "Jamais это «никогда».",
+          "en": "Jamais is “never”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-003",
+      "kind": "word",
+      "before": "Le frigo est vide, il n'y a ",
+      "after": " à manger.",
+      "options": [
+        "personne",
+        "jamais",
+        "rien"
+      ],
+      "accepted": [
+        "rien"
+      ],
+      "translation": {
+        "ru": "Холодильник пуст, есть нечего.",
+        "en": "The fridge is empty, there is nothing to eat."
+      },
+      "reason": {
+        "ru": "О еде: rien.",
+        "en": "For food: rien."
+      },
+      "mistakes": {
+        "personne": {
+          "ru": "Personne о людях.",
+          "en": "Personne is for people."
+        },
+        "jamais": {
+          "ru": "Jamais это «никогда».",
+          "en": "Jamais is “never”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-004",
+      "kind": "word",
+      "before": "Elle est végétarienne depuis toujours, elle n'a ",
+      "after": " mangé de viande.",
+      "options": [
+        "personne",
+        "rien",
+        "jamais"
+      ],
+      "accepted": [
+        "jamais"
+      ],
+      "translation": {
+        "ru": "Она всю жизнь вегетарианка, она никогда не ела мяса.",
+        "en": "She has always been a vegetarian and has never eaten meat."
+      },
+      "reason": {
+        "ru": "Ни разу: jamais.",
+        "en": "Not once: jamais."
+      },
+      "mistakes": {
+        "personne": {
+          "ru": "Personne о людях.",
+          "en": "Personne is for people."
+        },
+        "rien": {
+          "ru": "Rien не сочетается с de viande.",
+          "en": "Rien does not go with de viande."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-005",
+      "kind": "word",
+      "before": "Je n'ai ",
+      "after": ".",
+      "options": [
+        "compris rien",
+        "rien compris",
+        "pas rien compris"
+      ],
+      "accepted": [
+        "rien compris"
+      ],
+      "translation": {
+        "ru": "Я ничего не понял.",
+        "en": "I did not understand anything."
+      },
+      "reason": {
+        "ru": "Rien стоит в середине.",
+        "en": "Rien goes in the middle."
+      },
+      "mistakes": {
+        "compris rien": {
+          "ru": "Rien ставят перед compris.",
+          "en": "Rien goes before compris."
+        },
+        "pas rien compris": {
+          "ru": "Pas и rien вместе не ставят.",
+          "en": "Pas and rien do not go together."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-006",
+      "kind": "word",
+      "before": "Nous n'avons ",
+      "after": ".",
+      "options": [
+        "vu personne",
+        "personne vu",
+        "pas vu personne"
+      ],
+      "accepted": [
+        "vu personne"
+      ],
+      "translation": {
+        "ru": "Мы никого не видели.",
+        "en": "We did not see anybody."
+      },
+      "reason": {
+        "ru": "Personne стоит после всего.",
+        "en": "Personne goes after everything."
+      },
+      "mistakes": {
+        "personne vu": {
+          "ru": "В середину ставят rien, а personne в конец.",
+          "en": "Rien goes in the middle, personne at the end."
+        },
+        "pas vu personne": {
+          "ru": "Pas с personne не ставят.",
+          "en": "Pas does not go with personne."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-007",
+      "kind": "word",
+      "before": "Il ne reste ",
+      "after": " deux places, dépêche-toi !",
+      "options": [
+        "que",
+        "plus",
+        "rien"
+      ],
+      "accepted": [
+        "que"
+      ],
+      "translation": {
+        "ru": "Осталось только два места, поторопись!",
+        "en": "There are only two seats left, hurry up!"
+      },
+      "reason": {
+        "ru": "Только: ne… que.",
+        "en": "Only: ne… que."
+      },
+      "mistakes": {
+        "plus": {
+          "ru": "Plus значило бы «больше нет».",
+          "en": "Plus would mean there are none."
+        },
+        "rien": {
+          "ru": "Rien перед числом не ставят.",
+          "en": "Rien does not go before a number."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-008",
+      "kind": "word",
+      "before": "Je ne joue ",
+      "after": " au foot : j'ai mal au genou.",
+      "options": [
+        "rien",
+        "personne",
+        "plus"
+      ],
+      "accepted": [
+        "plus"
+      ],
+      "translation": {
+        "ru": "Я больше не играю в футбол: болит колено.",
+        "en": "I do not play football any more: my knee hurts."
+      },
+      "reason": {
+        "ru": "Играл, а теперь нет: plus.",
+        "en": "I used to, now I do not: plus."
+      },
+      "mistakes": {
+        "rien": {
+          "ru": "Rien это «ничего».",
+          "en": "Rien is “nothing”."
+        },
+        "personne": {
+          "ru": "Personne о людях.",
+          "en": "Personne is for people."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-009",
+      "kind": "word",
+      "before": "Dans cet hôtel, rien ",
+      "after": " marche : ni la douche, ni la télé.",
+      "options": [
+        "pas",
+        "ne",
+        "n'est"
+      ],
+      "accepted": [
+        "ne"
+      ],
+      "translation": {
+        "ru": "В этом отеле ничего не работает: ни душ, ни телевизор.",
+        "en": "In this hotel nothing works: neither the shower nor the TV."
+      },
+      "reason": {
+        "ru": "Rien ne marche.",
+        "en": "Rien ne marche."
+      },
+      "mistakes": {
+        "pas": {
+          "ru": "Ne нужно, а pas нет.",
+          "en": "You need ne, not pas."
+        },
+        "n'est": {
+          "ru": "Est здесь лишнее.",
+          "en": "Est is one word too many."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-010",
+      "kind": "word",
+      "before": "Tu veux ",
+      "after": " du gâteau ? — Non merci, je n'en veux plus.",
+      "options": [
+        "jamais",
+        "encore",
+        "rien"
+      ],
+      "accepted": [
+        "encore"
+      ],
+      "translation": {
+        "ru": "Хочешь ещё торта? — Нет, спасибо, больше не хочу.",
+        "en": "Would you like some more cake? — No, thank you, no more for me."
+      },
+      "reason": {
+        "ru": "Ещё: encore. Больше не: plus.",
+        "en": "Some more: encore. No more: plus."
+      },
+      "mistakes": {
+        "jamais": {
+          "ru": "Jamais это «никогда».",
+          "en": "Jamais is “never”."
+        },
+        "rien": {
+          "ru": "Rien это «ничего».",
+          "en": "Rien is “nothing”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-011",
+      "kind": "order",
+      "accepted": [
+        "Il n'est jamais en retard."
+      ],
+      "extra": [
+        "pas"
+      ],
+      "translation": {
+        "ru": "Он никогда не опаздывает.",
+        "en": "He is never late."
+      },
+      "reason": {
+        "ru": "Jamais вместо pas.",
+        "en": "Jamais instead of pas."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-012",
+      "kind": "order",
+      "accepted": [
+        "Personne ne parle anglais ici.",
+        "Ici personne ne parle anglais."
+      ],
+      "extra": [
+        "pas"
+      ],
+      "translation": {
+        "ru": "Здесь никто не говорит по-английски.",
+        "en": "Nobody speaks English here."
+      },
+      "reason": {
+        "ru": "Personne в начале, и после него ne.",
+        "en": "Personne comes first, and then ne."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-013",
+      "kind": "correct",
+      "accepted": [
+        "Il n'y a plus de lait."
+      ],
+      "wrong": "Il n'y a plus du lait.",
+      "translation": {
+        "ru": "Молока больше нет.",
+        "en": "There is no milk left."
+      },
+      "reason": {
+        "ru": "После plus: de.",
+        "en": "After plus: de."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nob-014",
+      "kind": "translate",
+      "accepted": [
+        "Je ne vois personne."
+      ],
+      "hint": "voir, personne",
+      "translation": {
+        "ru": "Я никого не вижу.",
+        "en": "I cannot see anybody."
+      },
+      "reason": {
+        "ru": "Ne и personne.",
+        "en": "Ne and personne."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

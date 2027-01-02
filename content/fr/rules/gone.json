@@ -1,0 +1,216 @@
+{
+  "skill": "fr.verb.gone",
+  "name": "je suis allé, elle est venue",
+  "title": {
+    "ru": "Пришёл, ушёл, родился",
+    "en": "Came, went, was born"
+  },
+  "idea": {
+    "text": {
+      "ru": "У десятка с небольшим глаголов вместо avoir стоит être. Это «пришёл, ушёл, родился, остался». И тогда форма меняется, как прилагательное.",
+      "en": "A dozen or so verbs use être instead of avoir: came, went, was born, stayed. Then the form agrees, like an adjective."
+    },
+    "example": {
+      "text": "Elle [est] arrivé[e].",
+      "translation": {
+        "ru": "Она приехала.",
+        "en": "She has arrived."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Движение: aller, venir, arriver, partir, entrer, sortir, monter, descendre, tomber, rentrer.",
+        "en": "Movement: aller, venir, arriver, partir, entrer, sortir, monter, descendre, tomber, rentrer."
+      },
+      "example": {
+        "text": "Il [est] parti tôt.",
+        "translation": {
+          "ru": "Он рано уехал.",
+          "en": "He left early."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Родиться, умереть, остаться, стать: naître, mourir, rester, devenir.",
+        "en": "To be born, die, stay, become: naître, mourir, rester, devenir."
+      },
+      "example": {
+        "text": "Je [suis] né en mai.",
+        "translation": {
+          "ru": "Я родился в мае.",
+          "en": "I was born in May."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Все глаголы с se.",
+        "en": "Every verb with se."
+      },
+      "example": {
+        "text": "Elle s'[est] levé[e] à six heures.",
+        "translation": {
+          "ru": "Она встала в шесть.",
+          "en": "She got up at six."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Кто и какой конец",
+        "en": "Who, and which ending"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он",
+            "en": "he"
+          },
+          "base": "aller",
+          "form": "il est all[é]"
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "she"
+          },
+          "base": "aller",
+          "form": "elle est all[ée]"
+        },
+        {
+          "who": {
+            "ru": "они, он + он",
+            "en": "they, he + he"
+          },
+          "base": "aller",
+          "form": "ils sont all[és]"
+        },
+        {
+          "who": {
+            "ru": "они, она + она",
+            "en": "they, she + she"
+          },
+          "base": "aller",
+          "form": "elles sont all[ées]"
+        },
+        {
+          "who": {
+            "ru": "он + она",
+            "en": "he + she"
+          },
+          "base": "aller",
+          "form": "ils sont all[és]",
+          "note": {
+            "ru": "один «он», и уже -és",
+            "en": "one “he” is enough for -és"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Особые формы",
+        "en": "Special forms"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "приходить",
+            "en": "to come"
+          },
+          "base": "venir",
+          "form": "ven[u]"
+        },
+        {
+          "who": {
+            "ru": "становиться",
+            "en": "to become"
+          },
+          "base": "devenir",
+          "form": "deven[u]"
+        },
+        {
+          "who": {
+            "ru": "рождаться",
+            "en": "to be born"
+          },
+          "base": "naître",
+          "form": "n[é]"
+        },
+        {
+          "who": {
+            "ru": "умирать",
+            "en": "to die"
+          },
+          "base": "mourir",
+          "form": "m[ort]"
+        },
+        {
+          "who": {
+            "ru": "спускаться",
+            "en": "to go down"
+          },
+          "base": "descendre",
+          "form": "descend[u]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Если у глагола есть «что?», вернись к avoir: j'ai sorti le chien.",
+        "en": "If there is a “what?”, go back to avoir: j'ai sorti le chien."
+      },
+      "example": {
+        "text": "Elle [a] monté les valises.",
+        "translation": {
+          "ru": "Она подняла чемоданы.",
+          "en": "She took the suitcases up."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Elle s'est lavée, но elle s'est lavé les mains: «что?» стоит после, и e не нужно.",
+        "en": "Elle s'est lavée, but elle s'est lavé les mains: the “what” comes after, so no e."
+      },
+      "example": {
+        "text": "Elle s'est lav[é] les cheveux.",
+        "translation": {
+          "ru": "Она помыла голову.",
+          "en": "She washed her hair."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Я был в Риме» тоже можно через aller.",
+        "en": "“I have been to Rome” is usually aller."
+      },
+      "example": {
+        "text": "Tu [es] déjà all[é] à Rome ?",
+        "translation": {
+          "ru": "Ты уже был в Риме?",
+          "en": "Have you ever been to Rome?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/passe-compose/formation-etre-maison",
+    "https://elon.io/grammar/french/verbs/passe-compose/agreement-with-etre",
+    "https://elon.io/grammar/french/verbs/reflexive/passe-compose-agreement",
+    "https://elon.io/grammar/french/verbs/passe-compose/formation-etre-reflexive"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

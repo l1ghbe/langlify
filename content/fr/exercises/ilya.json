@@ -1,0 +1,468 @@
+{
+  "skill": "fr.verb.ilya",
+  "sources": [
+    "https://elon.io/grammar/french/syntax/il-y-a-construction",
+    "https://elon.io/grammar/french/syntax/c-est-vs-il-est",
+    "https://elon.io/grammar/french/choosing/c-est-vs-il-est"
+  ],
+  "exercises": [
+    {
+      "id": "fr-ily-001",
+      "kind": "word",
+      "before": "",
+      "after": " une pharmacie dans cette rue ?",
+      "options": [
+        "C'est",
+        "Il y a",
+        "Elle est"
+      ],
+      "accepted": [
+        "Il y a"
+      ],
+      "translation": {
+        "ru": "На этой улице есть аптека?",
+        "en": "Is there a pharmacy in this street?"
+      },
+      "reason": {
+        "ru": "Спрашиваем, есть ли: il y a.",
+        "en": "Is there one: il y a."
+      },
+      "mistakes": {
+        "C'est": {
+          "ru": "C'est называет: «это аптека».",
+          "en": "C'est names it: “it is a pharmacy”."
+        },
+        "Elle est": {
+          "ru": "Elle est говорит, какая она или где.",
+          "en": "Elle est says what it is like or where."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-002",
+      "kind": "word",
+      "before": "Où est la gare ? — ",
+      "after": " derrière l'église.",
+      "options": [
+        "Elle est",
+        "Il y a",
+        "C'est une"
+      ],
+      "accepted": [
+        "Elle est"
+      ],
+      "translation": {
+        "ru": "Где вокзал? — Он за церковью.",
+        "en": "Where is the station? — It is behind the church."
+      },
+      "reason": {
+        "ru": "Вокзал уже назван: elle est.",
+        "en": "We know which one: elle est."
+      },
+      "mistakes": {
+        "Il y a": {
+          "ru": "Il y a говорит о новом.",
+          "en": "Il y a brings in something new."
+        },
+        "C'est une": {
+          "ru": "После c'est une нужен предмет.",
+          "en": "C'est une needs a noun."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-003",
+      "kind": "word",
+      "before": "Qui est-ce ? — ",
+      "after": " mon professeur.",
+      "options": [
+        "Il est",
+        "Il y a",
+        "C'est"
+      ],
+      "accepted": [
+        "C'est"
+      ],
+      "translation": {
+        "ru": "Кто это? — Это мой учитель.",
+        "en": "Who is it? — It is my teacher."
+      },
+      "reason": {
+        "ru": "Перед mon: c'est.",
+        "en": "Before mon: c'est."
+      },
+      "mistakes": {
+        "Il est": {
+          "ru": "Il est перед mon не ставят.",
+          "en": "Il est does not go before mon."
+        },
+        "Il y a": {
+          "ru": "Il y a это «есть, существует».",
+          "en": "Il y a is “there is”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-004",
+      "kind": "word",
+      "before": "J'aime bien Paul. ",
+      "after": " très drôle.",
+      "options": [
+        "C'est",
+        "Il y a",
+        "Il est"
+      ],
+      "accepted": [
+        "Il est"
+      ],
+      "translation": {
+        "ru": "Мне нравится Поль. Он очень забавный.",
+        "en": "I like Paul. He is very funny."
+      },
+      "reason": {
+        "ru": "Какой он: il est.",
+        "en": "What he is like: il est."
+      },
+      "mistakes": {
+        "C'est": {
+          "ru": "C'est drôle было бы о ситуации.",
+          "en": "C'est drôle would be about a situation."
+        },
+        "Il y a": {
+          "ru": "Il y a это «есть, существует».",
+          "en": "Il y a is “there is”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-005",
+      "kind": "word",
+      "before": "Il n'y a pas ",
+      "after": " place dans ce train.",
+      "options": [
+        "une",
+        "de",
+        "la"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "В этом поезде нет мест.",
+        "en": "There are no seats on this train."
+      },
+      "reason": {
+        "ru": "После il n'y a pas стоит de.",
+        "en": "After il n'y a pas comes de."
+      },
+      "mistakes": {
+        "une": {
+          "ru": "Une после «нет» превращается в de.",
+          "en": "After “not”, une turns into de."
+        },
+        "la": {
+          "ru": "La значило бы одно известное место.",
+          "en": "La would mean one seat we know."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-006",
+      "kind": "word",
+      "before": "Dans mon quartier, ",
+      "after": " trois cafés.",
+      "options": [
+        "il y a",
+        "il est",
+        "ce sont"
+      ],
+      "accepted": [
+        "il y a"
+      ],
+      "translation": {
+        "ru": "В моём районе три кафе.",
+        "en": "There are three cafés in my area."
+      },
+      "reason": {
+        "ru": "Il y a и для многих.",
+        "en": "Il y a works for several too."
+      },
+      "mistakes": {
+        "il est": {
+          "ru": "Il est говорит, какой он.",
+          "en": "Il est says what he is like."
+        },
+        "ce sont": {
+          "ru": "Ce sont называет, а тут «есть».",
+          "en": "Ce sont names things; here we need “there are”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-007",
+      "kind": "word",
+      "before": "Sophie travaille à l'hôpital. ",
+      "after": " infirmière.",
+      "options": [
+        "Elle est",
+        "C'est",
+        "Elle a"
+      ],
+      "accepted": [
+        "Elle est"
+      ],
+      "translation": {
+        "ru": "Софи работает в больнице. Она медсестра.",
+        "en": "Sophie works at the hospital. She is a nurse."
+      },
+      "reason": {
+        "ru": "Профессия без артикля: elle est.",
+        "en": "A job without an article: elle est."
+      },
+      "mistakes": {
+        "C'est": {
+          "ru": "После c'est нужен артикль: c'est une infirmière.",
+          "en": "C'est needs an article: c'est une infirmière."
+        },
+        "Elle a": {
+          "ru": "Elle a это «у неё есть».",
+          "en": "Elle a is “she has”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-008",
+      "kind": "word",
+      "before": "Regarde ces photos : ",
+      "after": " mes amis de Lyon.",
+      "options": [
+        "c'est",
+        "ils sont",
+        "ce sont"
+      ],
+      "accepted": [
+        "ce sont"
+      ],
+      "translation": {
+        "ru": "Посмотри фото: это мои друзья из Лиона.",
+        "en": "Look at these photos: these are my friends from Lyon."
+      },
+      "reason": {
+        "ru": "Перед mes: ce sont.",
+        "en": "Before mes: ce sont."
+      },
+      "mistakes": {
+        "c'est": {
+          "ru": "Друзей несколько: ce sont.",
+          "en": "There are several friends: ce sont."
+        },
+        "ils sont": {
+          "ru": "Ils sont перед mes не ставят.",
+          "en": "Ils sont does not go before mes."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-009",
+      "kind": "word",
+      "before": "Le restaurant a ouvert ",
+      "after": " un mois.",
+      "options": [
+        "c'est",
+        "il y a",
+        "depuis"
+      ],
+      "accepted": [
+        "il y a"
+      ],
+      "translation": {
+        "ru": "Ресторан открылся месяц назад.",
+        "en": "The restaurant opened a month ago."
+      },
+      "reason": {
+        "ru": "Il y a и время: «назад».",
+        "en": "Il y a with time is “ago”."
+      },
+      "mistakes": {
+        "c'est": {
+          "ru": "C'est это «это».",
+          "en": "C'est is “it is”."
+        },
+        "depuis": {
+          "ru": "Depuis это «уже месяц», с настоящим временем.",
+          "en": "Depuis is “for”, with something still going on."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-010",
+      "kind": "word",
+      "before": "Ce livre ? ",
+      "after": " intéressant.",
+      "options": [
+        "C'est un",
+        "Il est",
+        "Il y a"
+      ],
+      "accepted": [
+        "Il est"
+      ],
+      "translation": {
+        "ru": "Эта книга? Она интересная.",
+        "en": "This book? It is interesting."
+      },
+      "reason": {
+        "ru": "Какая она: il est, потому что livre «он».",
+        "en": "What it is like: il est, because livre is a “he” word."
+      },
+      "mistakes": {
+        "C'est un": {
+          "ru": "После c'est un нужен предмет.",
+          "en": "C'est un needs a noun."
+        },
+        "Il y a": {
+          "ru": "Il y a это «есть, существует».",
+          "en": "Il y a is “there is”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-011",
+      "kind": "order",
+      "accepted": [
+        "Il y a un problème avec ma chambre."
+      ],
+      "extra": [
+        "est"
+      ],
+      "translation": {
+        "ru": "С моим номером проблема.",
+        "en": "There is a problem with my room."
+      },
+      "reason": {
+        "ru": "Il y a: что-то есть.",
+        "en": "Il y a: there is something."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-012",
+      "kind": "order",
+      "accepted": [
+        "C'est une très bonne question."
+      ],
+      "extra": [
+        "il"
+      ],
+      "translation": {
+        "ru": "Это очень хороший вопрос.",
+        "en": "That is a very good question."
+      },
+      "reason": {
+        "ru": "Перед une: c'est.",
+        "en": "Before une: c'est."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-013",
+      "kind": "correct",
+      "accepted": [
+        "Il n'y a pas de lait dans le frigo."
+      ],
+      "wrong": "Il n'y a pas le lait dans le frigo.",
+      "translation": {
+        "ru": "В холодильнике нет молока.",
+        "en": "There is no milk in the fridge."
+      },
+      "reason": {
+        "ru": "После pas стоит de.",
+        "en": "After pas comes de."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ily-014",
+      "kind": "translate",
+      "accepted": [
+        "Il y a deux chambres."
+      ],
+      "hint": "deux, chambre",
+      "translation": {
+        "ru": "Есть две спальни.",
+        "en": "There are two bedrooms."
+      },
+      "reason": {
+        "ru": "Il y a и для одного, и для многих.",
+        "en": "Il y a for one and for many."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

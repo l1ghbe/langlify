@@ -1,0 +1,471 @@
+{
+  "skill": "fr.sentence.very",
+  "sources": [
+    "https://elon.io/grammar/french/adverbs/intensifiers",
+    "https://elon.io/grammar/french/adverbs/quantity",
+    "https://elon.io/grammar/french/determiners/tout-determiner",
+    "https://elon.io/grammar/french/adverbs/comparative-of-adverbs"
+  ],
+  "exercises": [
+    {
+      "id": "fr-ver-001",
+      "kind": "word",
+      "before": "Il y a ",
+      "after": " de bruit ici, on ne s'entend pas.",
+      "options": [
+        "très",
+        "bien",
+        "trop"
+      ],
+      "accepted": [
+        "trop"
+      ],
+      "translation": {
+        "ru": "Здесь слишком шумно, мы друг друга не слышим.",
+        "en": "There is too much noise here, we cannot hear each other."
+      },
+      "reason": {
+        "ru": "Слишком много: trop de.",
+        "en": "Too much: trop de."
+      },
+      "mistakes": {
+        "très": {
+          "ru": "Très не стоит перед de.",
+          "en": "Très does not go before de."
+        },
+        "bien": {
+          "ru": "Bien de так не говорят.",
+          "en": "You do not say bien de here."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-002",
+      "kind": "word",
+      "before": "Ta sœur est ",
+      "after": " drôle !",
+      "options": [
+        "beaucoup",
+        "très",
+        "beaucoup de"
+      ],
+      "accepted": [
+        "très"
+      ],
+      "translation": {
+        "ru": "Твоя сестра очень смешная!",
+        "en": "Your sister is very funny!"
+      },
+      "reason": {
+        "ru": "Перед «какой»: très.",
+        "en": "Before a describing word: très."
+      },
+      "mistakes": {
+        "beaucoup": {
+          "ru": "Beaucoup стоит после глагола.",
+          "en": "Beaucoup goes after a verb."
+        },
+        "beaucoup de": {
+          "ru": "Beaucoup de стоит перед вещами.",
+          "en": "Beaucoup de goes before things."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-003",
+      "kind": "word",
+      "before": "Nous avons ",
+      "after": " marché hier.",
+      "options": [
+        "beaucoup",
+        "très",
+        "tout"
+      ],
+      "accepted": [
+        "beaucoup"
+      ],
+      "translation": {
+        "ru": "Вчера мы много ходили.",
+        "en": "We walked a lot yesterday."
+      },
+      "reason": {
+        "ru": "С глаголом beaucoup.",
+        "en": "With a verb: beaucoup."
+      },
+      "mistakes": {
+        "très": {
+          "ru": "Très не сочетается с глаголом.",
+          "en": "Très does not go with a verb."
+        },
+        "tout": {
+          "ru": "Tout это «всё».",
+          "en": "Tout is “everything”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-004",
+      "kind": "word",
+      "before": "Elle parle ",
+      "after": " le chinois.",
+      "options": [
+        "bien",
+        "bon",
+        "bonne"
+      ],
+      "accepted": [
+        "bien"
+      ],
+      "translation": {
+        "ru": "Она хорошо говорит по-китайски.",
+        "en": "She speaks Chinese well."
+      },
+      "reason": {
+        "ru": "Как говорит: bien.",
+        "en": "How she speaks: bien."
+      },
+      "mistakes": {
+        "bon": {
+          "ru": "Bon отвечает на «какой».",
+          "en": "Bon says what a thing is like."
+        },
+        "bonne": {
+          "ru": "Bonne отвечает на «какая».",
+          "en": "Bonne says what a thing is like."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-005",
+      "kind": "word",
+      "before": "C'est une ",
+      "after": " nouvelle, je suis content pour toi !",
+      "options": [
+        "bien",
+        "mieux",
+        "bonne"
+      ],
+      "accepted": [
+        "bonne"
+      ],
+      "translation": {
+        "ru": "Это хорошая новость, я рад за тебя!",
+        "en": "That is good news, I am happy for you!"
+      },
+      "reason": {
+        "ru": "Какая новость: bonne.",
+        "en": "What the news is like: bonne."
+      },
+      "mistakes": {
+        "bien": {
+          "ru": "Bien отвечает на «как».",
+          "en": "Bien says how."
+        },
+        "mieux": {
+          "ru": "Mieux это «лучше» о том, как делают.",
+          "en": "Mieux is “better” for how something is done."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-006",
+      "kind": "word",
+      "before": "Je cours ",
+      "after": " les matins.",
+      "options": [
+        "tout",
+        "tous",
+        "toutes"
+      ],
+      "accepted": [
+        "tous"
+      ],
+      "translation": {
+        "ru": "Я бегаю каждое утро.",
+        "en": "I run every morning."
+      },
+      "reason": {
+        "ru": "Matins это «он» и много: tous.",
+        "en": "Matins is “he” and several: tous."
+      },
+      "mistakes": {
+        "tout": {
+          "ru": "Tout для одного.",
+          "en": "Tout is for one."
+        },
+        "toutes": {
+          "ru": "Toutes для «она».",
+          "en": "Toutes is for “she” words."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-007",
+      "kind": "word",
+      "before": "Il a mangé ",
+      "after": " la tarte !",
+      "options": [
+        "tout",
+        "toute",
+        "tous"
+      ],
+      "accepted": [
+        "toute"
+      ],
+      "translation": {
+        "ru": "Он съел весь пирог!",
+        "en": "He ate the whole tart!"
+      },
+      "reason": {
+        "ru": "Tarte это «она»: toute.",
+        "en": "Tarte is a “she” word: toute."
+      },
+      "mistakes": {
+        "tout": {
+          "ru": "Tout для «он».",
+          "en": "Tout is for “he” words."
+        },
+        "tous": {
+          "ru": "Tous для многих.",
+          "en": "Tous is for several."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-008",
+      "kind": "word",
+      "before": "Cette valise est ",
+      "after": " lourde, je ne peux pas la porter.",
+      "options": [
+        "trop",
+        "trop de",
+        "beaucoup"
+      ],
+      "accepted": [
+        "trop"
+      ],
+      "translation": {
+        "ru": "Этот чемодан слишком тяжёлый, я не могу его нести.",
+        "en": "This suitcase is too heavy, I cannot carry it."
+      },
+      "reason": {
+        "ru": "Слишком: trop.",
+        "en": "Too: trop."
+      },
+      "mistakes": {
+        "trop de": {
+          "ru": "De нужно только перед вещами.",
+          "en": "De is only for things."
+        },
+        "beaucoup": {
+          "ru": "Beaucoup не стоит перед «какой».",
+          "en": "Beaucoup does not go before a describing word."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-009",
+      "kind": "word",
+      "before": "On n'a pas ",
+      "after": " d'argent pour un taxi.",
+      "options": [
+        "très",
+        "beaucoup de",
+        "assez"
+      ],
+      "accepted": [
+        "assez"
+      ],
+      "translation": {
+        "ru": "У нас не хватает денег на такси.",
+        "en": "We do not have enough money for a taxi."
+      },
+      "reason": {
+        "ru": "Достаточно: assez de.",
+        "en": "Enough: assez de."
+      },
+      "mistakes": {
+        "très": {
+          "ru": "Très не стоит перед de.",
+          "en": "Très does not go before de."
+        },
+        "beaucoup de": {
+          "ru": "De получилось бы дважды.",
+          "en": "De would come twice."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-010",
+      "kind": "word",
+      "before": "Ton café est bon, mais le café italien est ",
+      "after": ".",
+      "options": [
+        "meilleure",
+        "plus bon",
+        "meilleur"
+      ],
+      "accepted": [
+        "meilleur"
+      ],
+      "translation": {
+        "ru": "Твой кофе хороший, но итальянский лучше.",
+        "en": "Your coffee is good, but Italian coffee is better."
+      },
+      "reason": {
+        "ru": "Какой: bon, meilleur.",
+        "en": "What it is like: bon, meilleur."
+      },
+      "mistakes": {
+        "meilleure": {
+          "ru": "Café это «он»: meilleur.",
+          "en": "Café is a “he” word: meilleur."
+        },
+        "plus bon": {
+          "ru": "Plus bon не говорят.",
+          "en": "You do not say plus bon."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-011",
+      "kind": "order",
+      "accepted": [
+        "Il y a peu de touristes en hiver.",
+        "En hiver il y a peu de touristes."
+      ],
+      "extra": [
+        "des"
+      ],
+      "translation": {
+        "ru": "Зимой мало туристов.",
+        "en": "There are few tourists in winter."
+      },
+      "reason": {
+        "ru": "После peu: de.",
+        "en": "After peu: de."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-012",
+      "kind": "order",
+      "accepted": [
+        "Tu travailles beaucoup trop."
+      ],
+      "extra": [
+        "très"
+      ],
+      "translation": {
+        "ru": "Ты слишком много работаешь.",
+        "en": "You work far too much."
+      },
+      "reason": {
+        "ru": "Beaucoup trop: «намного больше, чем надо».",
+        "en": "Beaucoup trop: “much too much”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-013",
+      "kind": "correct",
+      "accepted": [
+        "Je vais mieux aujourd'hui."
+      ],
+      "wrong": "Je vais meilleur aujourd'hui.",
+      "translation": {
+        "ru": "Сегодня мне лучше.",
+        "en": "I am better today."
+      },
+      "reason": {
+        "ru": "Как дела: bien, mieux.",
+        "en": "How you are: bien, mieux."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-ver-014",
+      "kind": "translate",
+      "accepted": [
+        "J'ai beaucoup d'amis.",
+        "J'ai beaucoup d'amies."
+      ],
+      "hint": "avoir, beaucoup, ami",
+      "translation": {
+        "ru": "У меня много друзей.",
+        "en": "I have a lot of friends."
+      },
+      "reason": {
+        "ru": "После beaucoup: d'.",
+        "en": "After beaucoup: d'."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

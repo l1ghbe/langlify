@@ -1,0 +1,154 @@
+{
+  "skill": "fr.sentence.mix.a2",
+  "name": "tout A2",
+  "title": {
+    "ru": "Всё вместе: вчера, раньше, завтра",
+    "en": "All together: yesterday, before, tomorrow"
+  },
+  "idea": {
+    "text": {
+      "ru": "Сначала найди слово о времени: hier, avant, demain, depuis. Оно подскажет форму.",
+      "en": "First find the time word: hier, avant, demain, depuis. It tells you the form."
+    },
+    "example": {
+      "text": "[Hier] j'ai travaillé.",
+      "translation": {
+        "ru": "Вчера я работал.",
+        "en": "Yesterday I worked."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Один раз и готово: j'ai fait, je suis allé.",
+        "en": "Once and done: j'ai fait, je suis allé."
+      },
+      "example": {
+        "text": "Il [est] tombé hier.",
+        "translation": {
+          "ru": "Вчера он упал.",
+          "en": "He fell yesterday."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Раньше, обычно, картинка: -ais.",
+        "en": "It used to be, a picture: -ais."
+      },
+      "example": {
+        "text": "Avant, j'all[ais] à l'école à pied.",
+        "translation": {
+          "ru": "Раньше я ходил в школу пешком.",
+          "en": "I used to walk to school."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Завтра, когда-нибудь: -rai.",
+        "en": "Tomorrow, one day: -rai."
+      },
+      "example": {
+        "text": "On se ver[ra] demain.",
+        "translation": {
+          "ru": "Увидимся завтра.",
+          "en": "We will see each other tomorrow."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "До сих пор: depuis и настоящее.",
+        "en": "Up to now: depuis and the present."
+      },
+      "example": {
+        "text": "Je l'attends [depuis] midi.",
+        "translation": {
+          "ru": "Я жду его с полудня.",
+          "en": "I have been waiting for him since noon."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Слово подсказывает форму",
+        "en": "The word gives the form away"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "hier",
+            "en": "hier"
+          },
+          "base": "manger",
+          "form": "j'[ai mangé]"
+        },
+        {
+          "who": {
+            "ru": "avant",
+            "en": "avant"
+          },
+          "base": "manger",
+          "form": "je mange[ais]"
+        },
+        {
+          "who": {
+            "ru": "maintenant",
+            "en": "maintenant"
+          },
+          "base": "manger",
+          "form": "je [suis en train de] manger"
+        },
+        {
+          "who": {
+            "ru": "demain",
+            "en": "demain"
+          },
+          "base": "manger",
+          "form": "je manger[ai]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Aller, venir, partir и глаголы с se берут être.",
+        "en": "Aller, venir, partir and verbs with se take être."
+      },
+      "example": {
+        "text": "Elle s'[est] endormie.",
+        "translation": {
+          "ru": "Она уснула.",
+          "en": "She fell asleep."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Le, la, les, lui, y, en стоят перед глаголом.",
+        "en": "Le, la, les, lui, y, en go before the verb."
+      },
+      "example": {
+        "text": "Je [lui] ai dit merci.",
+        "translation": {
+          "ru": "Я сказал ему спасибо.",
+          "en": "I said thank you to him."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/past-tenses/passe-compose-vs-imparfait",
+    "https://elon.io/grammar/french/syntax/word-order-svo"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

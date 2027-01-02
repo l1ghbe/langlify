@@ -1,0 +1,473 @@
+{
+  "skill": "fr.sentence.passive",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/passive/overview",
+    "https://elon.io/grammar/french/verbs/passive/formation-tenses",
+    "https://elon.io/grammar/french/verbs/passive/avoiding-passive-with-on",
+    "https://elon.io/grammar/french/verbs/passive/by-agent-par-vs-de"
+  ],
+  "exercises": [
+    {
+      "id": "fr-pss-001",
+      "kind": "word",
+      "before": "La Joconde a été ",
+      "after": " par Léonard de Vinci.",
+      "options": [
+        "peint",
+        "peindre",
+        "peinte"
+      ],
+      "accepted": [
+        "peinte"
+      ],
+      "translation": {
+        "ru": "«Джоконду» написал Леонардо да Винчи.",
+        "en": "The Mona Lisa was painted by Leonardo da Vinci."
+      },
+      "reason": {
+        "ru": "Joconde это «она»: peinte.",
+        "en": "Joconde is “she”: peinte."
+      },
+      "mistakes": {
+        "peint": {
+          "ru": "Peint для «он».",
+          "en": "Peint is for “he” words."
+        },
+        "peindre": {
+          "ru": "После été не форма из словаря.",
+          "en": "After été it is not the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-002",
+      "kind": "word",
+      "before": "Ce roman a été traduit ",
+      "after": " ma professeure.",
+      "options": [
+        "par",
+        "de",
+        "à"
+      ],
+      "accepted": [
+        "par"
+      ],
+      "translation": {
+        "ru": "Этот роман перевела моя преподавательница.",
+        "en": "This novel was translated by my teacher."
+      },
+      "reason": {
+        "ru": "Кем: par.",
+        "en": "By whom: par."
+      },
+      "mistakes": {
+        "de": {
+          "ru": "De говорят с «любим, окружён».",
+          "en": "De goes with “loved, surrounded”."
+        },
+        "à": {
+          "ru": "À это «к, в».",
+          "en": "À is “to, at”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-003",
+      "kind": "word",
+      "before": "",
+      "after": " demandé mon passeport à l'entrée.",
+      "options": [
+        "Je suis",
+        "On m'a",
+        "J'ai été"
+      ],
+      "accepted": [
+        "On m'a"
+      ],
+      "translation": {
+        "ru": "На входе у меня попросили паспорт.",
+        "en": "I was asked for my passport at the entrance."
+      },
+      "reason": {
+        "ru": "Demander à: только on m'a demandé.",
+        "en": "Demander à: only on m'a demandé."
+      },
+      "mistakes": {
+        "Je suis": {
+          "ru": "Je suis demandé значит «я востребован», и без паспорта.",
+          "en": "Je suis demandé is “I am in demand”."
+        },
+        "J'ai été": {
+          "ru": "Так по-английски, а во французском on.",
+          "en": "That is the English way; French uses on."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-004",
+      "kind": "word",
+      "before": "Les résultats ",
+      "after": " publiés demain matin.",
+      "options": [
+        "seront",
+        "ont",
+        "auront"
+      ],
+      "accepted": [
+        "seront"
+      ],
+      "translation": {
+        "ru": "Результаты опубликуют завтра утром.",
+        "en": "The results will be published tomorrow morning."
+      },
+      "reason": {
+        "ru": "Будущее с être: seront.",
+        "en": "The future with être: seront."
+      },
+      "mistakes": {
+        "ont": {
+          "ru": "Ont publiés значило бы, что результаты сами публикуют.",
+          "en": "With ont the results would be doing the publishing."
+        },
+        "auront": {
+          "ru": "Нужен être, а не avoir.",
+          "en": "You need être, not avoir."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-005",
+      "kind": "word",
+      "before": "Le champagne ",
+      "after": " frais.",
+      "options": [
+        "se bois",
+        "se boit",
+        "boit"
+      ],
+      "accepted": [
+        "se boit"
+      ],
+      "translation": {
+        "ru": "Шампанское пьют холодным.",
+        "en": "Champagne is drunk chilled."
+      },
+      "reason": {
+        "ru": "Так принято: se boit.",
+        "en": "That is how it is done: se boit."
+      },
+      "mistakes": {
+        "se bois": {
+          "ru": "Bois говорят с je и tu.",
+          "en": "Bois goes with je and tu."
+        },
+        "boit": {
+          "ru": "Без se шампанское пьёт само.",
+          "en": "Without se the champagne does the drinking."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-006",
+      "kind": "word",
+      "before": "Trois maisons ont ",
+      "after": " détruites par l'incendie.",
+      "options": [
+        "étaient",
+        "être",
+        "été"
+      ],
+      "accepted": [
+        "été"
+      ],
+      "translation": {
+        "ru": "Пожар уничтожил три дома.",
+        "en": "Three houses were destroyed by the fire."
+      },
+      "reason": {
+        "ru": "Ont été détruites.",
+        "en": "Ont été détruites."
+      },
+      "mistakes": {
+        "étaient": {
+          "ru": "После ont: été.",
+          "en": "After ont: été."
+        },
+        "être": {
+          "ru": "После ont не форма из словаря.",
+          "en": "After ont it is not the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-007",
+      "kind": "word",
+      "before": "Autrefois, le pain ",
+      "after": " fait à la maison.",
+      "options": [
+        "a",
+        "était",
+        "sera"
+      ],
+      "accepted": [
+        "était"
+      ],
+      "translation": {
+        "ru": "Раньше хлеб делали дома.",
+        "en": "In the old days bread was made at home."
+      },
+      "reason": {
+        "ru": "Autrefois: était.",
+        "en": "Autrefois: était."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Нужен être, а не avoir.",
+          "en": "You need être, not avoir."
+        },
+        "sera": {
+          "ru": "Sera о будущем.",
+          "en": "Sera is about the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-008",
+      "kind": "word",
+      "before": "Ma voiture a été ",
+      "after": " en deux heures.",
+      "options": [
+        "réparé",
+        "réparées",
+        "réparée"
+      ],
+      "accepted": [
+        "réparée"
+      ],
+      "translation": {
+        "ru": "Мою машину починили за два часа.",
+        "en": "My car was repaired in two hours."
+      },
+      "reason": {
+        "ru": "Voiture это «она»: réparée.",
+        "en": "Voiture is a “she” word: réparée."
+      },
+      "mistakes": {
+        "réparé": {
+          "ru": "Réparé для «он».",
+          "en": "Réparé is for “he” words."
+        },
+        "réparées": {
+          "ru": "Машина одна.",
+          "en": "There is one car."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-009",
+      "kind": "word",
+      "before": "Comment ça ",
+      "after": ", votre nom ?",
+      "options": [
+        "s'écrit",
+        "écrit",
+        "est écrire"
+      ],
+      "accepted": [
+        "s'écrit"
+      ],
+      "translation": {
+        "ru": "Как пишется ваша фамилия?",
+        "en": "How is your name spelled?"
+      },
+      "reason": {
+        "ru": "Ça s'écrit: «пишется».",
+        "en": "Ça s'écrit: “it is written”."
+      },
+      "mistakes": {
+        "écrit": {
+          "ru": "Без s' имя пишет само.",
+          "en": "Without s' the name does the writing."
+        },
+        "est écrire": {
+          "ru": "После est не форма из словаря.",
+          "en": "After est it is not the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-010",
+      "kind": "word",
+      "before": "En Suisse, ",
+      "after": " parle quatre langues.",
+      "options": [
+        "se",
+        "il",
+        "on"
+      ],
+      "accepted": [
+        "on"
+      ],
+      "translation": {
+        "ru": "В Швейцарии говорят на четырёх языках.",
+        "en": "Four languages are spoken in Switzerland."
+      },
+      "reason": {
+        "ru": "Люди вообще: on.",
+        "en": "People in general: on."
+      },
+      "mistakes": {
+        "se": {
+          "ru": "Se не может начинать фразу.",
+          "en": "Se cannot start the sentence."
+        },
+        "il": {
+          "ru": "Il это «он», а кто он?",
+          "en": "Il is “he”, but who?"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-011",
+      "kind": "order",
+      "accepted": [
+        "Le village est entouré de montagnes."
+      ],
+      "extra": [
+        "par des"
+      ],
+      "translation": {
+        "ru": "Деревня окружена горами.",
+        "en": "The village is surrounded by mountains."
+      },
+      "reason": {
+        "ru": "Entouré de.",
+        "en": "Entouré de."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-012",
+      "kind": "order",
+      "accepted": [
+        "On construit un hôpital près du lac.",
+        "Près du lac on construit un hôpital."
+      ],
+      "extra": [
+        "construite"
+      ],
+      "translation": {
+        "ru": "У озера строят больницу.",
+        "en": "A hospital is being built near the lake."
+      },
+      "reason": {
+        "ru": "Кто строит, неважно: on.",
+        "en": "It does not matter who: on."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-013",
+      "kind": "correct",
+      "accepted": [
+        "Cette loi a été votée en 1905."
+      ],
+      "wrong": "Cette loi a été voté en 1905.",
+      "translation": {
+        "ru": "Этот закон приняли в 1905 году.",
+        "en": "This law was passed in 1905."
+      },
+      "reason": {
+        "ru": "Loi это «она»: votée.",
+        "en": "Loi is a “she” word: votée."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pss-014",
+      "kind": "translate",
+      "accepted": [
+        "On m'a volé mon téléphone.",
+        "On m'a volé mon portable.",
+        "Mon téléphone a été volé.",
+        "Mon portable a été volé."
+      ],
+      "hint": "on, voler, téléphone",
+      "translation": {
+        "ru": "У меня украли телефон.",
+        "en": "My phone has been stolen."
+      },
+      "reason": {
+        "ru": "On m'a volé или a été volé.",
+        "en": "On m'a volé or a été volé."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

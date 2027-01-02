@@ -1,0 +1,504 @@
+{
+  "skill": "fr.words.prices",
+  "sources": [
+    "https://elon.io/grammar/french/numbers/prices-and-money",
+    "https://elon.io/grammar/french/numbers/large-numbers",
+    "https://elon.io/grammar/french/numbers/decimal-comma"
+  ],
+  "exercises": [
+    {
+      "id": "fr-pri-001",
+      "kind": "word",
+      "before": "Dix fois dix : ",
+      "after": ".",
+      "options": [
+        "mille",
+        "cent",
+        "dix"
+      ],
+      "accepted": [
+        "cent"
+      ],
+      "translation": {
+        "ru": "Десять на десять: сто.",
+        "en": "Ten times ten is a hundred."
+      },
+      "reason": {
+        "ru": "Cent это 100.",
+        "en": "Cent is 100."
+      },
+      "mistakes": {
+        "mille": {
+          "ru": "Mille это 1000.",
+          "en": "Mille is 1000."
+        },
+        "dix": {
+          "ru": "Dix это 10.",
+          "en": "Dix is 10."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-002",
+      "kind": "word",
+      "before": "300 € : trois ",
+      "after": " euros.",
+      "options": [
+        "cent",
+        "mille",
+        "cents"
+      ],
+      "accepted": [
+        "cents"
+      ],
+      "translation": {
+        "ru": "Триста евро.",
+        "en": "Three hundred euros."
+      },
+      "reason": {
+        "ru": "Круглая сотня с s: trois cents.",
+        "en": "A round hundred takes an s: trois cents."
+      },
+      "mistakes": {
+        "cent": {
+          "ru": "Без s, только если дальше ещё число.",
+          "en": "No s only if another number follows."
+        },
+        "mille": {
+          "ru": "Trois mille это 3000.",
+          "en": "Trois mille is 3000."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-003",
+      "kind": "word",
+      "before": "2 000 € : deux ",
+      "after": " euros.",
+      "options": [
+        "mille",
+        "milles",
+        "cents"
+      ],
+      "accepted": [
+        "mille"
+      ],
+      "translation": {
+        "ru": "Две тысячи евро.",
+        "en": "Two thousand euros."
+      },
+      "reason": {
+        "ru": "Mille никогда не берёт s.",
+        "en": "Mille never takes an s."
+      },
+      "mistakes": {
+        "milles": {
+          "ru": "S не добавляют.",
+          "en": "You do not add an s."
+        },
+        "cents": {
+          "ru": "Deux cents это 200.",
+          "en": "Deux cents is 200."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-004",
+      "kind": "word",
+      "before": "Trois baguettes à un euro : trois ",
+      "after": ".",
+      "options": [
+        "centimes",
+        "prix",
+        "euros"
+      ],
+      "accepted": [
+        "euros"
+      ],
+      "translation": {
+        "ru": "Три багета по евро: три евро.",
+        "en": "Three baguettes at one euro: three euros."
+      },
+      "reason": {
+        "ru": "Три раза по евро.",
+        "en": "Three times one euro."
+      },
+      "mistakes": {
+        "centimes": {
+          "ru": "Centime это сотая часть евро.",
+          "en": "A centime is a hundredth of a euro."
+        },
+        "prix": {
+          "ru": "Prix это «цена».",
+          "en": "Prix is “price”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-005",
+      "kind": "word",
+      "before": "Cinquante pour cent, c'est la ",
+      "after": ".",
+      "options": [
+        "moitié",
+        "année",
+        "couleur"
+      ],
+      "accepted": [
+        "moitié"
+      ],
+      "translation": {
+        "ru": "Пятьдесят процентов это половина.",
+        "en": "Fifty per cent is half."
+      },
+      "reason": {
+        "ru": "La moitié это половина.",
+        "en": "La moitié is half."
+      },
+      "mistakes": {
+        "année": {
+          "ru": "Année это год.",
+          "en": "Année is a year."
+        },
+        "couleur": {
+          "ru": "Couleur это цвет.",
+          "en": "Couleur is a colour."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-006",
+      "kind": "word",
+      "before": "Ces bottes ",
+      "after": " cher.",
+      "options": [
+        "coûte",
+        "coûtent",
+        "paient"
+      ],
+      "accepted": [
+        "coûtent"
+      ],
+      "translation": {
+        "ru": "Эти сапоги дорого стоят.",
+        "en": "These boots are expensive."
+      },
+      "reason": {
+        "ru": "Сапог два: coûtent.",
+        "en": "There are two boots: coûtent."
+      },
+      "mistakes": {
+        "coûte": {
+          "ru": "Coûte об одной вещи.",
+          "en": "Coûte is for one thing."
+        },
+        "paient": {
+          "ru": "Payer это «платить».",
+          "en": "Payer is “to pay”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-007",
+      "kind": "word",
+      "before": "Cent ans, c'est un ",
+      "after": ".",
+      "options": [
+        "siècle",
+        "million",
+        "prix"
+      ],
+      "accepted": [
+        "siècle"
+      ],
+      "translation": {
+        "ru": "Сто лет это век.",
+        "en": "A hundred years is a century."
+      },
+      "reason": {
+        "ru": "Le siècle это век.",
+        "en": "Un siècle is a century."
+      },
+      "mistakes": {
+        "million": {
+          "ru": "Million это миллион.",
+          "en": "Un million is a million."
+        },
+        "prix": {
+          "ru": "Prix это цена.",
+          "en": "Un prix is a price."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-008",
+      "kind": "word",
+      "before": "1,20 € : un euro ",
+      "after": ".",
+      "options": [
+        "douze",
+        "vingt",
+        "deux"
+      ],
+      "accepted": [
+        "vingt"
+      ],
+      "translation": {
+        "ru": "Евро двадцать.",
+        "en": "One euro twenty."
+      },
+      "reason": {
+        "ru": "Сантимы говорят сразу после euro.",
+        "en": "The cents come right after euro."
+      },
+      "mistakes": {
+        "douze": {
+          "ru": "Это было бы 1,12.",
+          "en": "That would be 1.12."
+        },
+        "deux": {
+          "ru": "Это было бы 1,02.",
+          "en": "That would be 1.02."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-009",
+      "kind": "word",
+      "before": "250 : deux ",
+      "after": " cinquante.",
+      "options": [
+        "cents",
+        "mille",
+        "cent"
+      ],
+      "accepted": [
+        "cent"
+      ],
+      "translation": {
+        "ru": "Двести пятьдесят.",
+        "en": "Two hundred and fifty."
+      },
+      "reason": {
+        "ru": "Дальше есть число, поэтому без s.",
+        "en": "Another number follows, so there is no s."
+      },
+      "mistakes": {
+        "cents": {
+          "ru": "S остаётся только у круглой сотни.",
+          "en": "The s stays only on a round hundred."
+        },
+        "mille": {
+          "ru": "Это было бы 2050.",
+          "en": "That would be 2050."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-010",
+      "kind": "word",
+      "before": "Elle est née en mille neuf cent ",
+      "after": ". Elle a trente-sept ans en 2027.",
+      "options": [
+        "dix-neuf",
+        "quatre-vingt-dix",
+        "vingt"
+      ],
+      "accepted": [
+        "quatre-vingt-dix"
+      ],
+      "translation": {
+        "ru": "Она родилась в 1990 году. В 2027 ей тридцать семь.",
+        "en": "She was born in 1990. She is thirty-seven in 2027."
+      },
+      "reason": {
+        "ru": "1900 + 90.",
+        "en": "1900 + 90."
+      },
+      "mistakes": {
+        "dix-neuf": {
+          "ru": "Это 1919 год.",
+          "en": "That is 1919."
+        },
+        "vingt": {
+          "ru": "Это 1920 год.",
+          "en": "That is 1920."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "En deux mille vingt.",
+        "Oui, j'en ai deux.",
+        "Ça fait cent vingt euros."
+      ],
+      "accepted": [
+        "Ça fait cent vingt euros."
+      ],
+      "say": "C'est combien, les deux ?",
+      "translation": {
+        "ru": "Сколько за оба?",
+        "en": "How much for both?"
+      },
+      "reason": {
+        "ru": "«Сто двадцать евро.» Ça fait: «получается».",
+        "en": "“A hundred and twenty euros.” Ça fait: “that makes”."
+      },
+      "mistakes": {
+        "En deux mille vingt.": {
+          "ru": "Это год: «в 2020».",
+          "en": "This is a year: “in 2020”."
+        },
+        "Oui, j'en ai deux.": {
+          "ru": "Это «Да, у меня два.»",
+          "en": "This says “Yes, I have two.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oui, trente pour cent.",
+        "Oui, trente ans.",
+        "Non, trente et un."
+      ],
+      "accepted": [
+        "Oui, trente pour cent."
+      ],
+      "say": "Il y a une réduction ?",
+      "translation": {
+        "ru": "Скидка есть?",
+        "en": "Is there a discount?"
+      },
+      "reason": {
+        "ru": "«Да, тридцать процентов.»",
+        "en": "“Yes, thirty per cent.”"
+      },
+      "mistakes": {
+        "Oui, trente ans.": {
+          "ru": "Это «Да, тридцать лет.»",
+          "en": "This says “Yes, thirty years old.”"
+        },
+        "Non, trente et un.": {
+          "ru": "Это «Нет, тридцать один.»",
+          "en": "This says “No, thirty-one.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-013",
+      "kind": "listen",
+      "accepted": [
+        "Le loyer est de six cent quatre-vingts euros."
+      ],
+      "extra": [
+        "cents",
+        "quatre"
+      ],
+      "translation": {
+        "ru": "Аренда шестьсот восемьдесят евро.",
+        "en": "The rent is six hundred and eighty euros."
+      },
+      "reason": {
+        "ru": "600 + 80. Cent без s, потому что дальше есть число.",
+        "en": "600 + 80. Cent has no s, because a number follows."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pri-014",
+      "kind": "listen",
+      "accepted": [
+        "Ils se sont mariés en deux mille douze."
+      ],
+      "extra": [
+        "dix",
+        "milles"
+      ],
+      "translation": {
+        "ru": "Они поженились в две тысячи двенадцатом.",
+        "en": "They got married in 2012."
+      },
+      "reason": {
+        "ru": "Год: en deux mille douze.",
+        "en": "A year: en deux mille douze."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "language": "fr",
+  "known": "ru",
+  "sources": [
+    "https://elon.io/grammar/french/spelling/accents-overview",
+    "https://elon.io/grammar/french/nouns/gender-by-ending",
+    "https://elon.io/grammar/french/spelling/silent-letters"
+  ],
+  "keys": [
+    {
+      "code": "fr.key.ru.s",
+      "sign": "â ê ô",
+      "title": "Домик на букве прячет s",
+      "pairs": [
+        {
+          "word": "h[ô]pital",
+          "meaning": "го[с]питаль"
+        },
+        {
+          "word": "intér[ê]t",
+          "meaning": "интере[с]"
+        },
+        {
+          "word": "ap[ô]tre",
+          "meaning": "апо[с]тол"
+        }
+      ],
+      "guess": {
+        "word": "b[ê]te",
+        "options": [
+          "бестия",
+          "белка",
+          "бита"
+        ],
+        "answer": "бестия"
+      },
+      "rule": "Раньше писали hospital, interest, beste. S перестали произносить, а на память поставили крышу. В русский эти слова пришли из латыни вместе с s.",
+      "limit": "Домик бывает и по другой причине: он помнит не s, а пропавшую гласную или длинный звук.",
+      "opens": [
+        {
+          "word": "f[ê]te",
+          "meaning": "праздник, фе[с]тиваль"
+        },
+        {
+          "word": "go[û]t",
+          "meaning": "вкус, дегу[с]тация"
+        },
+        {
+          "word": "m[â]t",
+          "meaning": "ма[ч]та"
+        },
+        {
+          "word": "pl[â]tre",
+          "meaning": "гипс, пла[с]тырь"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "[â]me",
+          "meaning": "душа"
+        },
+        {
+          "word": "r[ô]le",
+          "meaning": "роль"
+        },
+        {
+          "word": "s[û]r",
+          "meaning": "уверенный"
+        },
+        {
+          "word": "m[û]r",
+          "meaning": "спелый"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.ru.e",
+      "sign": "é-",
+      "title": "Первая é часто стоит на месте «с» или «ш»",
+      "pairs": [
+        {
+          "word": "[é]tudiant",
+          "meaning": "[с]тудент"
+        },
+        {
+          "word": "[é]cole",
+          "meaning": "[ш]кола"
+        },
+        {
+          "word": "[é]pinards",
+          "meaning": "[ш]пинат"
+        }
+      ],
+      "guess": {
+        "word": "[é]pice",
+        "options": [
+          "пицца",
+          "специя",
+          "эпизод"
+        ],
+        "answer": "специя"
+      },
+      "rule": "Французу было трудно начать слово с st, sp, sc. Сначала он поставил впереди e, потом потерял s. Убери é, верни s, и слово узнаётся.",
+      "limit": "Не каждая é что-то прячет. Иногда она просто была в слове всегда.",
+      "opens": [
+        {
+          "word": "[é]ponge",
+          "meaning": "губка, [с]понж"
+        },
+        {
+          "word": "[é]tat",
+          "meaning": "государство, [ш]тат"
+        },
+        {
+          "word": "[é]cluse",
+          "meaning": "[ш]люз"
+        },
+        {
+          "word": "[é]toile",
+          "meaning": "звезда, [С]телла"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "[é]lève",
+          "meaning": "ученик"
+        },
+        {
+          "word": "[é]norme",
+          "meaning": "огромный"
+        },
+        {
+          "word": "[é]gal",
+          "meaning": "равный"
+        },
+        {
+          "word": "[é]lection",
+          "meaning": "выборы"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.ru.tion",
+      "sign": "-tion",
+      "title": "Где в конце -tion, там «-ция»",
+      "pairs": [
+        {
+          "word": "na[tion]",
+          "meaning": "на[ция]"
+        },
+        {
+          "word": "situa[tion]",
+          "meaning": "ситуа[ция]"
+        },
+        {
+          "word": "opéra[tion]",
+          "meaning": "опера[ция]"
+        }
+      ],
+      "guess": {
+        "word": "tradi[tion]",
+        "options": [
+          "трактор",
+          "трансляция",
+          "традиция"
+        ],
+        "answer": "традиция"
+      },
+      "rule": "Оба языка взяли эти слова из латыни. T здесь звучит как «с»: «насьон». Слово всегда женского рода: la nation.",
+      "limit": "Иногда слово узнаётся, а значит другое.",
+      "opens": [
+        {
+          "word": "réac[tion]",
+          "meaning": "реак[ция]"
+        },
+        {
+          "word": "informa[tion]",
+          "meaning": "информа[ция]"
+        },
+        {
+          "word": "posi[tion]",
+          "meaning": "пози[ция]"
+        },
+        {
+          "word": "émo[tion]",
+          "meaning": "эмо[ция]"
+        },
+        {
+          "word": "fonc[tion]",
+          "meaning": "функ[ция]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "addi[tion]",
+          "meaning": "счёт в кафе"
+        },
+        {
+          "word": "ques[tion]",
+          "meaning": "вопрос"
+        },
+        {
+          "word": "loca[tion]",
+          "meaning": "аренда"
+        },
+        {
+          "word": "affec[tion]",
+          "meaning": "нежность"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.ru.eur",
+      "sign": "-eur",
+      "title": "Кто на -eur, тот «-ёр» или «-ор»",
+      "pairs": [
+        {
+          "word": "ac[teur]",
+          "meaning": "ак[тёр]"
+        },
+        {
+          "word": "régiss[eur]",
+          "meaning": "режисс[ёр]"
+        },
+        {
+          "word": "direc[teur]",
+          "meaning": "дирек[тор]"
+        }
+      ],
+      "guess": {
+        "word": "contrôl[eur]",
+        "options": [
+          "контролёр",
+          "контракт",
+          "контур"
+        ],
+        "answer": "контролёр"
+      },
+      "rule": "Русский взял из французского целую компанию профессий вместе с окончанием.",
+      "limit": "На -eur кончаются и чувства, и качества. Они женского рода: la peur.",
+      "opens": [
+        {
+          "word": "jongl[eur]",
+          "meaning": "жонгл[ёр]"
+        },
+        {
+          "word": "mont[eur]",
+          "meaning": "монт[ёр]"
+        },
+        {
+          "word": "chauff[eur]",
+          "meaning": "шоф[ёр], водитель"
+        },
+        {
+          "word": "visi[teur]",
+          "meaning": "посетитель, визи[тёр]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "fl[eur]",
+          "meaning": "цветок"
+        },
+        {
+          "word": "doul[eur]",
+          "meaning": "боль"
+        },
+        {
+          "word": "coul[eur]",
+          "meaning": "цвет"
+        },
+        {
+          "word": "p[eur]",
+          "meaning": "страх"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.ru.age",
+      "sign": "-age",
+      "title": "Где в конце -age, там «-аж»",
+      "pairs": [
+        {
+          "word": "gar[age]",
+          "meaning": "гар[аж]"
+        },
+        {
+          "word": "mass[age]",
+          "meaning": "масс[аж]"
+        },
+        {
+          "word": "ét[age]",
+          "meaning": "эт[аж]"
+        }
+      ],
+      "guess": {
+        "word": "bag[age]",
+        "options": [
+          "баржа",
+          "багаж",
+          "бандаж"
+        ],
+        "answer": "багаж"
+      },
+      "rule": "Эти слова русский взял прямо у французов. Почти все они мужского рода: le garage.",
+      "limit": "Если слова в русском нет, угадать не выйдет, надо учить.",
+      "opens": [
+        {
+          "word": "mont[age]",
+          "meaning": "монт[аж]"
+        },
+        {
+          "word": "vir[age]",
+          "meaning": "вир[аж]"
+        },
+        {
+          "word": "tir[age]",
+          "meaning": "тир[аж]"
+        },
+        {
+          "word": "pl[age]",
+          "meaning": "пл[яж]"
+        },
+        {
+          "word": "report[age]",
+          "meaning": "репорт[аж]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "vis[age]",
+          "meaning": "лицо"
+        },
+        {
+          "word": "from[age]",
+          "meaning": "сыр"
+        },
+        {
+          "word": "mari[age]",
+          "meaning": "свадьба"
+        },
+        {
+          "word": "im[age]",
+          "meaning": "картинка"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.ru.te",
+      "sign": "-té",
+      "title": "Где в конце -té, там иногда «-тет»",
+      "pairs": [
+        {
+          "word": "universi[té]",
+          "meaning": "универси[тет]"
+        },
+        {
+          "word": "autori[té]",
+          "meaning": "автори[тет]"
+        },
+        {
+          "word": "priori[té]",
+          "meaning": "приори[тет]"
+        }
+      ],
+      "guess": {
+        "word": "facul[té]",
+        "options": [
+          "фактура",
+          "факел",
+          "факультет"
+        ],
+        "answer": "факультет"
+      },
+      "rule": "Русский взял эти слова через немецкий, а там сохранился старый латинский конец. Во французском они женского рода: la faculté.",
+      "limit": "Чаще -té это просто «-ость» или отдельное слово.",
+      "opens": [
+        {
+          "word": "immuni[té]",
+          "meaning": "иммуни[тет]"
+        },
+        {
+          "word": "souveraine[té]",
+          "meaning": "суверени[тет]"
+        },
+        {
+          "word": "neutrali[té]",
+          "meaning": "нейтрали[тет]"
+        },
+        {
+          "word": "pari[té]",
+          "meaning": "пари[тет]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "liber[té]",
+          "meaning": "свобода"
+        },
+        {
+          "word": "san[té]",
+          "meaning": "здоровье"
+        },
+        {
+          "word": "beau[té]",
+          "meaning": "красота"
+        },
+        {
+          "word": "socié[té]",
+          "meaning": "общество"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.ru.iste",
+      "sign": "-iste",
+      "title": "Кто на -iste, тот «-ист»",
+      "pairs": [
+        {
+          "word": "tour[iste]",
+          "meaning": "тур[ист]"
+        },
+        {
+          "word": "art[iste]",
+          "meaning": "арт[ист]"
+        },
+        {
+          "word": "pian[iste]",
+          "meaning": "пиан[ист]"
+        }
+      ],
+      "guess": {
+        "word": "dent[iste]",
+        "options": [
+          "дантист",
+          "десант",
+          "дивизия"
+        ],
+        "answer": "дантист"
+      },
+      "rule": "Слово одно для мужчин и женщин: un touriste, une touriste.",
+      "limit": "Короткие слова на -iste это не люди.",
+      "opens": [
+        {
+          "word": "journal[iste]",
+          "meaning": "журнал[ист]"
+        },
+        {
+          "word": "optim[iste]",
+          "meaning": "оптим[ист]"
+        },
+        {
+          "word": "spécial[iste]",
+          "meaning": "специал[ист]"
+        },
+        {
+          "word": "cycl[iste]",
+          "meaning": "велосипед[ист]"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "l[iste]",
+          "meaning": "список"
+        },
+        {
+          "word": "tr[iste]",
+          "meaning": "грустный"
+        },
+        {
+          "word": "p[iste]",
+          "meaning": "след, дорожка"
+        },
+        {
+          "word": "il ex[iste]",
+          "meaning": "он существует"
+        }
+      ]
+    },
+    {
+      "code": "fr.key.ru.ch",
+      "sign": "ch",
+      "title": "Ch это «ш», как в «шеф»",
+      "pairs": [
+        {
+          "word": "[ch]ef",
+          "meaning": "[ш]еф"
+        },
+        {
+          "word": "[ch]ocolat",
+          "meaning": "[ш]околад"
+        },
+        {
+          "word": "[ch]arme",
+          "meaning": "[ш]арм"
+        }
+      ],
+      "guess": {
+        "word": "para[ch]ute",
+        "options": [
+          "параграф",
+          "парашют",
+          "парабола"
+        ],
+        "answer": "парашют"
+      },
+      "rule": "Русский записал французские слова на слух, поэтому ch в них стало буквой «ш».",
+      "limit": "В словах из греческого ch читается как «к», а по-русски там «х» или «к».",
+      "opens": [
+        {
+          "word": "ma[ch]ine",
+          "meaning": "ма[ш]ина"
+        },
+        {
+          "word": "affi[ch]e",
+          "meaning": "афи[ш]а"
+        },
+        {
+          "word": "[ch]ampagne",
+          "meaning": "[ш]ампанское"
+        },
+        {
+          "word": "[ch]antage",
+          "meaning": "[ш]антаж"
+        }
+      ],
+      "exceptions": [
+        {
+          "word": "[ch]aos",
+          "meaning": "хаос"
+        },
+        {
+          "word": "or[ch]estre",
+          "meaning": "оркестр"
+        },
+        {
+          "word": "[ch]œur",
+          "meaning": "хор"
+        },
+        {
+          "word": "te[ch]nique",
+          "meaning": "техника"
+        }
+      ]
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

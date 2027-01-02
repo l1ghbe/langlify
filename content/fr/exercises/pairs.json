@@ -1,0 +1,393 @@
+{
+  "skill": "fr.sounds.pairs",
+  "sources": [
+    "https://elon.io/grammar/french/pronunciation/u-vs-ou",
+    "https://elon.io/grammar/french/pronunciation/nasal-vowels",
+    "https://elon.io/grammar/french/pronunciation/oral-vowels",
+    "https://elon.io/grammar/french/pronunciation/qu-and-c",
+    "https://elon.io/grammar/french/pronunciation/c-and-g-soft-vs-hard",
+    "https://elon.io/grammar/french/pronunciation/uvular-r"
+  ],
+  "exercises": [
+    {
+      "id": "fr-prs-001",
+      "kind": "sound",
+      "before": "r",
+      "after": "te",
+      "options": [
+        "u",
+        "ou",
+        "o"
+      ],
+      "accepted": [
+        "ou"
+      ],
+      "say": "route",
+      "translation": {
+        "ru": "Дорога. Слышно «рут».",
+        "en": "Road. You hear “root”."
+      },
+      "reason": {
+        "ru": "Ou это «у».",
+        "en": "Ou is “oo”."
+      },
+      "mistakes": {
+        "u": {
+          "ru": "U звучит тоньше, как «ю» в «тюль».",
+          "en": "U is a thinner sound, with round lips."
+        },
+        "o": {
+          "ru": "O звучит «о».",
+          "en": "O sounds like “o”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-prs-002",
+      "kind": "sound",
+      "before": "tr",
+      "after": "s",
+      "options": [
+        "oi",
+        "o",
+        "ou"
+      ],
+      "accepted": [
+        "oi"
+      ],
+      "say": "trois",
+      "translation": {
+        "ru": "Три. Слышно «труа».",
+        "en": "Three. You hear “trwa”."
+      },
+      "reason": {
+        "ru": "Oi это «уа».",
+        "en": "Oi is “wa”."
+      },
+      "mistakes": {
+        "o": {
+          "ru": "O одна звучит «о».",
+          "en": "O alone sounds like “o”."
+        },
+        "ou": {
+          "ru": "Ou звучит «у».",
+          "en": "Ou sounds like “oo”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-prs-003",
+      "kind": "sound",
+      "before": "gât",
+      "after": "",
+      "options": [
+        "ou",
+        "eu",
+        "eau"
+      ],
+      "accepted": [
+        "eau"
+      ],
+      "say": "gâteau",
+      "translation": {
+        "ru": "Пирог, торт. В конце слышно «о».",
+        "en": "Cake. It ends in “o”."
+      },
+      "reason": {
+        "ru": "Eau целиком это «о», как в слове plateau, «плато».",
+        "en": "The three letters eau make one “o”, as in plateau."
+      },
+      "mistakes": {
+        "ou": {
+          "ru": "Ou звучит «у».",
+          "en": "Ou sounds like “oo”."
+        },
+        "eu": {
+          "ru": "Eu звучит почти как «ё».",
+          "en": "Eu is “e” with round lips."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-prs-004",
+      "kind": "sound",
+      "before": "",
+      "after": "ocolat",
+      "options": [
+        "qu",
+        "j",
+        "ch"
+      ],
+      "accepted": [
+        "ch"
+      ],
+      "say": "chocolat",
+      "translation": {
+        "ru": "Шоколад. Слышно «шокола».",
+        "en": "Chocolate. You hear “sho-ko-LA”."
+      },
+      "reason": {
+        "ru": "Ch это «ш», а t на конце молчит.",
+        "en": "Ch is “sh”, and the t at the end is silent."
+      },
+      "mistakes": {
+        "qu": {
+          "ru": "Qu звучит «к».",
+          "en": "Qu sounds like “k”."
+        },
+        "j": {
+          "ru": "J звучит «ж».",
+          "en": "J sounds like “s” in pleasure."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-prs-005",
+      "kind": "sound",
+      "before": "champi",
+      "after": "on",
+      "options": [
+        "n",
+        "gn",
+        "ch"
+      ],
+      "accepted": [
+        "gn"
+      ],
+      "say": "champignon",
+      "translation": {
+        "ru": "Гриб. Слышно «шампиньон».",
+        "en": "Mushroom. You hear “shahm-pee-NYON”."
+      },
+      "reason": {
+        "ru": "Gn это «нь», как в нашем «шампиньон».",
+        "en": "Gn is “ny”, as in canyon."
+      },
+      "mistakes": {
+        "n": {
+          "ru": "Одна n звучит просто «н».",
+          "en": "One n is a plain “n”."
+        },
+        "ch": {
+          "ru": "Ch звучит «ш».",
+          "en": "Ch sounds like “sh”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-prs-006",
+      "kind": "sound",
+      "before": "mais",
+      "after": "",
+      "options": [
+        "on",
+        "an",
+        "in"
+      ],
+      "accepted": [
+        "on"
+      ],
+      "say": "maison",
+      "translation": {
+        "ru": "Дом. В конце «о» в нос.",
+        "en": "House. It ends in a nasal “o”."
+      },
+      "reason": {
+        "ru": "On это «о» в нос.",
+        "en": "On is “o” through the nose."
+      },
+      "mistakes": {
+        "an": {
+          "ru": "An это «а» в нос.",
+          "en": "An is “ah” through the nose."
+        },
+        "in": {
+          "ru": "In это «э» в нос.",
+          "en": "In is “a” through the nose."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-prs-007",
+      "kind": "sound",
+      "before": "l",
+      "after": "ne",
+      "options": [
+        "u",
+        "ou",
+        "oi"
+      ],
+      "accepted": [
+        "u"
+      ],
+      "say": "lune",
+      "translation": {
+        "ru": "Луна. Гласная тонкая: губы для «у», а язык для «и».",
+        "en": "Moon. The vowel is thin: lips for “oo”, tongue for “ee”."
+      },
+      "reason": {
+        "ru": "Это u, как в tu.",
+        "en": "This is u, as in tu."
+      },
+      "mistakes": {
+        "ou": {
+          "ru": "Ou это простое «у».",
+          "en": "Ou is a plain “oo”."
+        },
+        "oi": {
+          "ru": "Oi звучит «уа».",
+          "en": "Oi sounds like “wa”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-prs-008",
+      "kind": "sound",
+      "before": "",
+      "after": "atre",
+      "options": [
+        "ch",
+        "g",
+        "qu"
+      ],
+      "accepted": [
+        "qu"
+      ],
+      "say": "quatre",
+      "translation": {
+        "ru": "Четыре. Слышно «катр».",
+        "en": "Four. You hear “katr”."
+      },
+      "reason": {
+        "ru": "Qu это «к».",
+        "en": "Qu is “k”."
+      },
+      "mistakes": {
+        "ch": {
+          "ru": "Ch звучит «ш».",
+          "en": "Ch sounds like “sh”."
+        },
+        "g": {
+          "ru": "G перед a звучит «г».",
+          "en": "G before a sounds like “g” in go."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-prs-009",
+      "kind": "sound",
+      "before": "v",
+      "after": "t",
+      "options": [
+        "on",
+        "en",
+        "in"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "say": "vent",
+      "translation": {
+        "ru": "Ветер. Слышно «а» в нос.",
+        "en": "Wind. You hear “ah” through the nose."
+      },
+      "reason": {
+        "ru": "En это «а» в нос, t молчит.",
+        "en": "En is “ah” through the nose, and the t is silent."
+      },
+      "mistakes": {
+        "on": {
+          "ru": "On это «о» в нос.",
+          "en": "On is “o” through the nose."
+        },
+        "in": {
+          "ru": "In это «э» в нос.",
+          "en": "In is “a” through the nose."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-prs-010",
+      "kind": "sound",
+      "before": "fam",
+      "after": "e",
+      "options": [
+        "il",
+        "ill",
+        "ign"
+      ],
+      "accepted": [
+        "ill"
+      ],
+      "say": "famille",
+      "translation": {
+        "ru": "Семья. В конце слышно «ий».",
+        "en": "Family. It ends in “ee-y”."
+      },
+      "reason": {
+        "ru": "Ill это «й», как в fille.",
+        "en": "Ill is “y”, as in fille."
+      },
+      "mistakes": {
+        "il": {
+          "ru": "Одна l звучит «ль».",
+          "en": "One l is a plain “l”."
+        },
+        "ign": {
+          "ru": "Gn звучит «нь».",
+          "en": "Gn sounds like “ny”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

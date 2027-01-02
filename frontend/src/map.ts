@@ -1,4 +1,4 @@
-import type { Exam, HomeData, Level, Part, Section, StoryCard, Topic } from "./api/client";
+import type { Exam, HomeData, LanguagePlan, Level, Part, Section, StoryCard, Topic } from "./api/client";
 import { HOME, LEARN, MINUTE, PROFILE, SETTINGS, TODAY, codePath } from "./router";
 
 /** A topic with one part opens it at once, so both have the same address. */
@@ -7,6 +7,12 @@ export const partPath = (topic: Topic, part: Part) =>
 
 /** The phrases have their own address, so the same link always opens the same screen. */
 export const practicePath = (topic: Topic, part: Part) => `${partPath(topic, part)}/practice`;
+
+/** The same addresses for a topic of another language, whose map is not here. */
+export function plannedPath(next: NonNullable<LanguagePlan["next_topic"]>) {
+  const path = next.has_parts ? `${codePath(next.topic)}/${next.level.toLowerCase()}` : codePath(next.topic);
+  return next.is_started ? `${path}/practice` : path;
+}
 
 export const morePath = (topic: Topic, part: Part) => `${partPath(topic, part)}/more`;
 

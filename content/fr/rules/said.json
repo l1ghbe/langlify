@@ -1,0 +1,180 @@
+{
+  "skill": "fr.sentence.said",
+  "name": "il a dit que",
+  "title": {
+    "ru": "Он сказал, что",
+    "en": "He said that"
+  },
+  "idea": {
+    "text": {
+      "ru": "Чужие слова передают через que. Если «сказал» в прошлом, глагол внутри сдвигается назад. По-русски так не бывает, по-английски бывает.",
+      "en": "Other people's words come after que. If “said” is in the past, the verb inside moves one step back, as in English."
+    },
+    "example": {
+      "text": "Il a dit qu'il [était] fatigué.",
+      "translation": {
+        "ru": "Он сказал, что устал.",
+        "en": "He said he was tired."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Говорит сейчас: ничего не меняется.",
+        "en": "He says it now: nothing changes."
+      },
+      "example": {
+        "text": "Il dit qu'il [est] fatigué.",
+        "translation": {
+          "ru": "Он говорит, что устал.",
+          "en": "He says he is tired."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сказал: сдвиг назад.",
+        "en": "He said: one step back."
+      },
+      "example": {
+        "text": "Elle a dit qu'elle [viendrait].",
+        "translation": {
+          "ru": "Она сказала, что придёт.",
+          "en": "She said she would come."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вопрос да или нет: si.",
+        "en": "A yes-or-no question: si."
+      },
+      "example": {
+        "text": "Demande-lui [si] c'est loin.",
+        "translation": {
+          "ru": "Спроси, далеко ли это.",
+          "en": "Ask him whether it is far."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Приказ: de и форма из словаря.",
+        "en": "An order: de and the dictionary form."
+      },
+      "example": {
+        "text": "Il m'a dit [de] rentrer.",
+        "translation": {
+          "ru": "Он сказал мне идти домой.",
+          "en": "He told me to go home."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Сдвиг после «он сказал»",
+        "en": "The step back after “he said”"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сейчас",
+            "en": "now"
+          },
+          "base": "« Je suis là. »",
+          "form": "qu'il [était] là"
+        },
+        {
+          "who": {
+            "ru": "прошлое",
+            "en": "the past"
+          },
+          "base": "« J'ai fini. »",
+          "form": "qu'il [avait fini]"
+        },
+        {
+          "who": {
+            "ru": "будущее",
+            "en": "the future"
+          },
+          "base": "« Je viendrai. »",
+          "form": "qu'il [viendrait]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Вопросы внутри фразы",
+        "en": "Questions inside a sentence"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "да или нет",
+            "en": "yes or no"
+          },
+          "base": "« Tu viens ? »",
+          "form": "il demande [si] je viens"
+        },
+        {
+          "who": {
+            "ru": "что",
+            "en": "what"
+          },
+          "base": "« Qu'est-ce que tu fais ? »",
+          "form": "il demande [ce que] je fais"
+        },
+        {
+          "who": {
+            "ru": "где",
+            "en": "where"
+          },
+          "base": "« Où est-ce que tu vas ? »",
+          "form": "il demande [où] je vais"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Не забудь, что меняются и люди: «je» становится il, «mon» становится son.",
+        "en": "People change too: “je” becomes il, “mon” becomes son."
+      },
+      "example": {
+        "text": "Elle dit que c'est [son] sac.",
+        "translation": {
+          "ru": "Она говорит, что это её сумка.",
+          "en": "She says it is her bag."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Demain и hier в рассказе: le lendemain, la veille.",
+        "en": "Demain and hier in a story: le lendemain, la veille."
+      },
+      "example": {
+        "text": "Il a dit qu'il partait [le lendemain].",
+        "translation": {
+          "ru": "Он сказал, что уезжает на следующий день.",
+          "en": "He said he was leaving the next day."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/complex/indirect-speech",
+    "https://elon.io/grammar/french/syntax/reported-speech",
+    "https://elon.io/grammar/french/questions/indirect-questions",
+    "https://elon.io/grammar/french/verbs/conditional/future-in-past"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,181 @@
+{
+  "skill": "fr.sentence.since",
+  "name": "depuis, pendant, il y a",
+  "title": {
+    "ru": "Сколько времени",
+    "en": "For how long"
+  },
+  "idea": {
+    "text": {
+      "ru": "Спроси себя: ещё длится? Тогда depuis и настоящее время. Уже кончилось? Pendant и прошлое.",
+      "en": "Ask yourself: is it still going on? Then depuis and the present. Is it over? Pendant and the past."
+    },
+    "example": {
+      "text": "J'habite ici [depuis] un an.",
+      "translation": {
+        "ru": "Я живу здесь уже год.",
+        "en": "I have been living here for a year."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Ещё длится: depuis.",
+        "en": "Still going on: depuis."
+      },
+      "example": {
+        "text": "Elle travaille [depuis] 2020.",
+        "translation": {
+          "ru": "Она работает с 2020 года.",
+          "en": "She has been working since 2020."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Длилось и кончилось: pendant.",
+        "en": "It lasted and ended: pendant."
+      },
+      "example": {
+        "text": "J'ai dormi [pendant] dix heures.",
+        "translation": {
+          "ru": "Я проспал десять часов.",
+          "en": "I slept for ten hours."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Назад от сейчас: il y a.",
+        "en": "Back from now: il y a."
+      },
+      "example": {
+        "text": "Il est parti [il y a] une heure.",
+        "translation": {
+          "ru": "Он ушёл час назад.",
+          "en": "He left an hour ago."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вперёд от сейчас: dans.",
+        "en": "Forward from now: dans."
+      },
+      "example": {
+        "text": "Je reviens [dans] cinq minutes.",
+        "translation": {
+          "ru": "Вернусь через пять минут.",
+          "en": "I will be back in five minutes."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "За сколько сделал: en.",
+        "en": "How long it took: en."
+      },
+      "example": {
+        "text": "J'ai lu ce livre [en] deux jours.",
+        "translation": {
+          "ru": "Я прочитал эту книгу за два дня.",
+          "en": "I read this book in two days."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Какое слово",
+        "en": "Which word"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "уже год, и сейчас",
+            "en": "a year, and still now"
+          },
+          "form": "[depuis] un an"
+        },
+        {
+          "who": {
+            "ru": "год, потом перестал",
+            "en": "a year, then it stopped"
+          },
+          "form": "[pendant] un an"
+        },
+        {
+          "who": {
+            "ru": "год назад",
+            "en": "a year ago"
+          },
+          "base": "un an",
+          "form": "[il y a] un an"
+        },
+        {
+          "who": {
+            "ru": "через год",
+            "en": "in a year's time"
+          },
+          "base": "un an",
+          "form": "[dans] un an"
+        },
+        {
+          "who": {
+            "ru": "за год",
+            "en": "within a year"
+          },
+          "base": "un an",
+          "form": "[en] un an"
+        },
+        {
+          "who": {
+            "ru": "на год, план",
+            "en": "for a year, as planned"
+          },
+          "base": "un an",
+          "form": "[pour] un an"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "С depuis настоящее время, хотя началось раньше.",
+        "en": "With depuis use the present, though it began in the past."
+      },
+      "example": {
+        "text": "J'[attends] depuis une heure.",
+        "translation": {
+          "ru": "Я жду уже час.",
+          "en": "I have been waiting for an hour."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Il y a это ещё и «есть»: il y a un chat. О времени это «назад».",
+        "en": "Il y a also means “there is”; with time it is “ago”."
+      },
+      "example": {
+        "text": "Je l'ai vu [il y a] trois jours.",
+        "translation": {
+          "ru": "Я видел его три дня назад.",
+          "en": "I saw him three days ago."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/prepositions/pendant-depuis-il-y-a-pour",
+    "https://elon.io/grammar/french/prepositions/temporal"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

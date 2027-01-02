@@ -1,0 +1,469 @@
+{
+  "skill": "fr.verb.groups",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/present-indicative/regular-ir-iss",
+    "https://elon.io/grammar/french/verbs/present-indicative/regular-re",
+    "https://elon.io/grammar/french/verbs/present-indicative/sortir-partir-dormir"
+  ],
+  "exercises": [
+    {
+      "id": "fr-grp-001",
+      "kind": "ending",
+      "before": "Tu chois",
+      "after": " quel dessert ?",
+      "options": [
+        "it",
+        "is",
+        "issez"
+      ],
+      "accepted": [
+        "is"
+      ],
+      "translation": {
+        "ru": "Какой десерт ты выбираешь?",
+        "en": "Which dessert are you choosing?"
+      },
+      "reason": {
+        "ru": "Tu: -is.",
+        "en": "Tu: -is."
+      },
+      "mistakes": {
+        "it": {
+          "ru": "-it для il.",
+          "en": "-it is for il."
+        },
+        "issez": {
+          "ru": "-issez для vous.",
+          "en": "-issez is for vous."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-002",
+      "kind": "ending",
+      "before": "Nous fin",
+      "after": " le travail à cinq heures.",
+      "options": [
+        "issons",
+        "ons",
+        "issent"
+      ],
+      "accepted": [
+        "issons"
+      ],
+      "translation": {
+        "ru": "Мы заканчиваем работу в пять.",
+        "en": "We finish work at five."
+      },
+      "reason": {
+        "ru": "Nous: -issons.",
+        "en": "Nous: -issons."
+      },
+      "mistakes": {
+        "ons": {
+          "ru": "Не хватает -iss-.",
+          "en": "The -iss- is missing."
+        },
+        "issent": {
+          "ru": "-issent для ils.",
+          "en": "-issent is for ils."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-003",
+      "kind": "ending",
+      "before": "J'attend",
+      "after": " une réponse.",
+      "options": [
+        "",
+        "t",
+        "s"
+      ],
+      "accepted": [
+        "s"
+      ],
+      "translation": {
+        "ru": "Я жду ответа.",
+        "en": "I am waiting for an answer."
+      },
+      "reason": {
+        "ru": "Je: -s.",
+        "en": "Je: -s."
+      },
+      "mistakes": {
+        "": {
+          "ru": "Без окончания говорят с il.",
+          "en": "No ending is for il."
+        },
+        "t": {
+          "ru": "T после d не ставят.",
+          "en": "You do not put t after d."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-004",
+      "kind": "ending",
+      "before": "Elle ne répond",
+      "after": " pas au téléphone.",
+      "options": [
+        "s",
+        "t",
+        ""
+      ],
+      "accepted": [
+        ""
+      ],
+      "translation": {
+        "ru": "Она не отвечает на звонки.",
+        "en": "She is not answering the phone."
+      },
+      "reason": {
+        "ru": "Il, elle: без окончания.",
+        "en": "Il, elle: no ending."
+      },
+      "mistakes": {
+        "s": {
+          "ru": "-s для je и tu.",
+          "en": "-s is for je and tu."
+        },
+        "t": {
+          "ru": "T после d не ставят.",
+          "en": "You do not put t after d."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-005",
+      "kind": "word",
+      "before": "Le train ",
+      "after": " dans cinq minutes.",
+      "options": [
+        "pars",
+        "part",
+        "partent"
+      ],
+      "accepted": [
+        "part"
+      ],
+      "translation": {
+        "ru": "Поезд отправляется через пять минут.",
+        "en": "The train leaves in five minutes."
+      },
+      "reason": {
+        "ru": "Il part.",
+        "en": "Il part."
+      },
+      "mistakes": {
+        "pars": {
+          "ru": "Pars говорят с je и tu.",
+          "en": "Pars goes with je and tu."
+        },
+        "partent": {
+          "ru": "Partent говорят с ils.",
+          "en": "Partent goes with ils."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-006",
+      "kind": "word",
+      "before": "Les enfants ",
+      "after": " déjà.",
+      "options": [
+        "dorment",
+        "dort",
+        "dormes"
+      ],
+      "accepted": [
+        "dorment"
+      ],
+      "translation": {
+        "ru": "Дети уже спят.",
+        "en": "The children are already asleep."
+      },
+      "reason": {
+        "ru": "Ils dorment: m возвращается.",
+        "en": "Ils dorment: the m comes back."
+      },
+      "mistakes": {
+        "dort": {
+          "ru": "Dort об одном.",
+          "en": "Dort is for one."
+        },
+        "dormes": {
+          "ru": "Формы dormes в обычной речи нет.",
+          "en": "There is no dormes here."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-007",
+      "kind": "word",
+      "before": "Vous ",
+      "after": " souvent le soir ?",
+      "options": [
+        "sortez",
+        "sortent",
+        "sors"
+      ],
+      "accepted": [
+        "sortez"
+      ],
+      "translation": {
+        "ru": "Вы часто выходите по вечерам?",
+        "en": "Do you often go out in the evening?"
+      },
+      "reason": {
+        "ru": "Vous sortez.",
+        "en": "Vous sortez."
+      },
+      "mistakes": {
+        "sortent": {
+          "ru": "Sortent говорят с ils.",
+          "en": "Sortent goes with ils."
+        },
+        "sors": {
+          "ru": "Sors говорят с je и tu.",
+          "en": "Sors goes with je and tu."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-008",
+      "kind": "word",
+      "before": "Ils ",
+      "after": " leur appartement.",
+      "options": [
+        "vend",
+        "vendissent",
+        "vendent"
+      ],
+      "accepted": [
+        "vendent"
+      ],
+      "translation": {
+        "ru": "Они продают квартиру.",
+        "en": "They are selling their flat."
+      },
+      "reason": {
+        "ru": "Ils: -ent.",
+        "en": "Ils: -ent."
+      },
+      "mistakes": {
+        "vend": {
+          "ru": "Vend об одном.",
+          "en": "Vend is for one."
+        },
+        "vendissent": {
+          "ru": "-iss- бывает у finir, а не у vendre.",
+          "en": "-iss- belongs to finir, not to vendre."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-009",
+      "kind": "word",
+      "before": "Je ",
+      "after": " mal dans ce lit.",
+      "options": [
+        "dort",
+        "dors",
+        "dorme"
+      ],
+      "accepted": [
+        "dors"
+      ],
+      "translation": {
+        "ru": "Я плохо сплю в этой кровати.",
+        "en": "I sleep badly in this bed."
+      },
+      "reason": {
+        "ru": "Je dors, без m.",
+        "en": "Je dors, without m."
+      },
+      "mistakes": {
+        "dort": {
+          "ru": "Dort говорят с il.",
+          "en": "Dort goes with il."
+        },
+        "dorme": {
+          "ru": "Dormir не меняется как parler.",
+          "en": "Dormir does not change like parler."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-010",
+      "kind": "word",
+      "before": "Mes enfants ",
+      "after": " vite.",
+      "options": [
+        "grandent",
+        "grandissent",
+        "grandit"
+      ],
+      "accepted": [
+        "grandissent"
+      ],
+      "translation": {
+        "ru": "Мои дети быстро растут.",
+        "en": "My children are growing fast."
+      },
+      "reason": {
+        "ru": "Ils: -issent.",
+        "en": "Ils: -issent."
+      },
+      "mistakes": {
+        "grandent": {
+          "ru": "Не хватает -iss-.",
+          "en": "The -iss- is missing."
+        },
+        "grandit": {
+          "ru": "Grandit об одном.",
+          "en": "Grandit is for one."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-011",
+      "kind": "order",
+      "accepted": [
+        "Vous remplissez ce formulaire, s'il vous plaît.",
+        "S'il vous plaît, vous remplissez ce formulaire."
+      ],
+      "extra": [
+        "remplit"
+      ],
+      "translation": {
+        "ru": "Заполните, пожалуйста, эту анкету.",
+        "en": "Please fill in this form."
+      },
+      "reason": {
+        "ru": "Vous: -issez.",
+        "en": "Vous: -issez."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-012",
+      "kind": "order",
+      "accepted": [
+        "Il perd toujours ses clés."
+      ],
+      "extra": [
+        "perds"
+      ],
+      "translation": {
+        "ru": "Он всегда теряет ключи.",
+        "en": "He always loses his keys."
+      },
+      "reason": {
+        "ru": "Il perd, без окончания.",
+        "en": "Il perd, with no ending."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-013",
+      "kind": "correct",
+      "accepted": [
+        "Nous attendons nos amis."
+      ],
+      "wrong": "Nous attendent nos amis.",
+      "translation": {
+        "ru": "Мы ждём наших друзей.",
+        "en": "We are waiting for our friends."
+      },
+      "reason": {
+        "ru": "Nous: -ons.",
+        "en": "Nous: -ons."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-grp-014",
+      "kind": "translate",
+      "accepted": [
+        "Je pars à huit heures."
+      ],
+      "hint": "je, partir, huit, heure",
+      "translation": {
+        "ru": "Я ухожу в восемь.",
+        "en": "I am leaving at eight."
+      },
+      "reason": {
+        "ru": "Je pars, без t.",
+        "en": "Je pars, without t."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

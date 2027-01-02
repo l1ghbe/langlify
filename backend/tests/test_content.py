@@ -6,7 +6,7 @@ import pytest
 
 from app.config import REPO_ROOT
 from app.content import ChoiceExercise, SentenceExercise, marked_words, read_content
-from app.domain.answers import Verdict, words_of
+from app.domain.answers import Verdict, normalize, words_of
 
 CONTENT = REPO_ROOT / "content"
 RULE = Path("pl/rules/accusative.json")
@@ -149,3 +149,29 @@ def test_a_rule_has_a_table(tmp_path: Path) -> None:
     path.write_text(json.dumps(rule | {"tables": []}), encoding="utf-8")
     with pytest.raises(ValueError, match="endings, conjugations or tables"):
         read_content(content)
+
+
+def test_options_differ_for_the_program_too() -> None:
+    """ "China" and "china" are one answer, because the case of letters is not checked."""
+    content = read_content(CONTENT)
+    same = [
+        item.id
+        for file in [*content.skills, *content.more]
+        for item in file.exercises
+        if isinstance(item, ChoiceExercise)
+        and len({normalize(option) for option in item.options}) < len(item.options)
+    ]
+    assert same == []
+
+
+def test_a_mistake_in_a_mark_is_still_a_mistake() -> None:
+    [item] = [
+        exercise
+        for file in read_content(CONTENT, "pl").skills
+        for exercise in file.exercises
+        if exercise.id == "pl-pas-013"
+    ]
+    assert isinstance(item, SentenceExercise)
+    assert item.check("Zamknięto główna drogę.") is Verdict.WRONG
+    assert item.check("Zamknięto główną droge.") is Verdict.MISSING_MARKS
+    assert item.check("Zamknięto główną drogę.") is Verdict.CORRECT

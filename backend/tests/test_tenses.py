@@ -33,7 +33,12 @@ def test_other_sections_have_no_tenses(client: TestClient) -> None:
 
 def test_every_language_shows_its_tenses() -> None:
     content = read_content(get_settings().content_dir)
-    assert {page.section for page in content.tenses} == {"pl.verbs", "de.verbs", "es.verbs"}
+    assert {page.section for page in content.tenses} == {
+        "pl.verbs",
+        "de.verbs",
+        "es.verbs",
+        "fr.verbs",
+    }
 
 
 def test_a_form_for_every_person_is_needed() -> None:

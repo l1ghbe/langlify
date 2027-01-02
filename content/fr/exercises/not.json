@@ -1,0 +1,471 @@
+{
+  "skill": "fr.sentence.not",
+  "sources": [
+    "https://elon.io/grammar/french/negation/ne-pas-overview",
+    "https://elon.io/grammar/french/articles/negation-with-articles",
+    "https://elon.io/grammar/french/errors/ne-drop-confusion"
+  ],
+  "exercises": [
+    {
+      "id": "fr-not-001",
+      "kind": "word",
+      "before": "Je ",
+      "after": " mange pas de viande.",
+      "options": [
+        "ne",
+        "pas",
+        "non"
+      ],
+      "accepted": [
+        "ne"
+      ],
+      "translation": {
+        "ru": "Я не ем мяса.",
+        "en": "I do not eat meat."
+      },
+      "reason": {
+        "ru": "Ne стоит перед глаголом.",
+        "en": "Ne stands before the verb."
+      },
+      "mistakes": {
+        "pas": {
+          "ru": "Pas стоит после глагола.",
+          "en": "Pas comes after the verb."
+        },
+        "non": {
+          "ru": "Non это отдельное «нет».",
+          "en": "Non is a “no” on its own."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-002",
+      "kind": "word",
+      "before": "Il ne neige ",
+      "after": " aujourd'hui.",
+      "options": [
+        "ne",
+        "non",
+        "pas"
+      ],
+      "accepted": [
+        "pas"
+      ],
+      "translation": {
+        "ru": "Сегодня не идёт снег.",
+        "en": "It is not snowing today."
+      },
+      "reason": {
+        "ru": "Pas стоит после глагола.",
+        "en": "Pas comes after the verb."
+      },
+      "mistakes": {
+        "ne": {
+          "ru": "Ne уже есть перед глаголом.",
+          "en": "Ne is already there."
+        },
+        "non": {
+          "ru": "Non это ответ на вопрос.",
+          "en": "Non is an answer."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-003",
+      "kind": "ending",
+      "before": "Nous ",
+      "after": "habitons pas loin.",
+      "options": [
+        "ne ",
+        "n'",
+        "pas "
+      ],
+      "accepted": [
+        "n'"
+      ],
+      "translation": {
+        "ru": "Мы живём недалеко.",
+        "en": "We do not live far away."
+      },
+      "reason": {
+        "ru": "Перед гласной и немой h: n'.",
+        "en": "Before a vowel or a silent h: n'."
+      },
+      "mistakes": {
+        "ne ": {
+          "ru": "Перед habitons e пропадает.",
+          "en": "The e drops out before habitons."
+        },
+        "pas ": {
+          "ru": "Pas стоит после глагола.",
+          "en": "Pas comes after the verb."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-004",
+      "kind": "word",
+      "before": "Désolé, je n'ai pas ",
+      "after": " parapluie.",
+      "options": [
+        "un",
+        "de",
+        "la"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "Извини, у меня нет зонта.",
+        "en": "Sorry, I do not have an umbrella."
+      },
+      "reason": {
+        "ru": "Un после «нет» стало de.",
+        "en": "Un became de after “not”."
+      },
+      "mistakes": {
+        "un": {
+          "ru": "После pas вместо un стоит de.",
+          "en": "After pas, un turns into de."
+        },
+        "la": {
+          "ru": "Parapluie это «он», и речь о любом зонте.",
+          "en": "Parapluie is a “he” word, and any umbrella would do."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-005",
+      "kind": "word",
+      "before": "Tu n'aimes pas ",
+      "after": " fromage ?",
+      "options": [
+        "le",
+        "de",
+        "du"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "translation": {
+        "ru": "Ты не любишь сыр?",
+        "en": "You do not like cheese?"
+      },
+      "reason": {
+        "ru": "После aimer le остаётся и в отрицании.",
+        "en": "After aimer, le stays even with “not”."
+      },
+      "mistakes": {
+        "de": {
+          "ru": "В de превращаются un и du, а не le.",
+          "en": "Un and du become de, but le does not."
+        },
+        "du": {
+          "ru": "После aimer стоит le.",
+          "en": "After aimer you say le."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-006",
+      "kind": "word",
+      "before": "Ce n'est pas ",
+      "after": " bonne idée.",
+      "options": [
+        "de",
+        "d'",
+        "une"
+      ],
+      "accepted": [
+        "une"
+      ],
+      "translation": {
+        "ru": "Это плохая идея.",
+        "en": "It is not a good idea."
+      },
+      "reason": {
+        "ru": "После être артикль остаётся.",
+        "en": "After être the article stays."
+      },
+      "mistakes": {
+        "de": {
+          "ru": "С c'est une не меняют.",
+          "en": "With c'est, une does not change."
+        },
+        "d'": {
+          "ru": "D' ставят перед гласной, и не после c'est.",
+          "en": "D' goes before a vowel, and not after c'est."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-007",
+      "kind": "ending",
+      "before": "Il n'y a pas ",
+      "after": "eau dans le frigo.",
+      "options": [
+        "de ",
+        "de l'",
+        "d'"
+      ],
+      "accepted": [
+        "d'"
+      ],
+      "translation": {
+        "ru": "В холодильнике нет воды.",
+        "en": "There is no water in the fridge."
+      },
+      "reason": {
+        "ru": "De перед гласной: d'.",
+        "en": "De before a vowel: d'."
+      },
+      "mistakes": {
+        "de ": {
+          "ru": "Перед eau e пропадает.",
+          "en": "The e drops out before eau."
+        },
+        "de l'": {
+          "ru": "Partitif после «нет» превращается в de.",
+          "en": "After “not” de l' becomes d'."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-008",
+      "kind": "word",
+      "before": "Je ne ",
+      "after": " danser ce soir.",
+      "options": [
+        "pas veux",
+        "veux pas",
+        "veux"
+      ],
+      "accepted": [
+        "veux pas"
+      ],
+      "translation": {
+        "ru": "Я не хочу танцевать сегодня.",
+        "en": "I do not want to dance tonight."
+      },
+      "reason": {
+        "ru": "Ne и pas обнимают первый глагол.",
+        "en": "Ne and pas go around the first verb."
+      },
+      "mistakes": {
+        "pas veux": {
+          "ru": "Pas стоит после глагола.",
+          "en": "Pas comes after the verb."
+        },
+        "veux": {
+          "ru": "Без pas фраза не закончена.",
+          "en": "Without pas the sentence is not finished."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-009",
+      "kind": "word",
+      "before": "C'est cher ? — Non, ce ",
+      "after": " cher.",
+      "options": [
+        "n'est pas",
+        "est pas",
+        "n'est"
+      ],
+      "accepted": [
+        "n'est pas"
+      ],
+      "translation": {
+        "ru": "Это дорого? — Нет, недорого.",
+        "en": "Is it expensive? — No, it is not."
+      },
+      "reason": {
+        "ru": "Ce n'est pas: «это не».",
+        "en": "Ce n'est pas: “it is not”."
+      },
+      "mistakes": {
+        "est pas": {
+          "ru": "Ce перед est не стоит: c'est или ce n'est.",
+          "en": "Ce cannot stand before est: it is c'est or ce n'est."
+        },
+        "n'est": {
+          "ru": "Не хватает pas.",
+          "en": "Pas is missing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-010",
+      "kind": "ending",
+      "before": "Mon frère n'a pas ",
+      "after": "enfants.",
+      "options": [
+        "d'",
+        "des ",
+        "un "
+      ],
+      "accepted": [
+        "d'"
+      ],
+      "translation": {
+        "ru": "У моего брата нет детей.",
+        "en": "My brother has no children."
+      },
+      "reason": {
+        "ru": "Des после «нет»: d' перед гласной.",
+        "en": "After “not” des becomes d' before a vowel."
+      },
+      "mistakes": {
+        "des ": {
+          "ru": "Des после «нет» становится de, d'.",
+          "en": "Des turns into de or d' after “not”."
+        },
+        "un ": {
+          "ru": "Enfants здесь много, un не подходит.",
+          "en": "Enfants is plural, so un cannot fit."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-011",
+      "kind": "order",
+      "accepted": [
+        "Je ne trouve pas mes lunettes."
+      ],
+      "extra": [
+        "n'",
+        "non"
+      ],
+      "translation": {
+        "ru": "Я не могу найти очки.",
+        "en": "I cannot find my glasses."
+      },
+      "reason": {
+        "ru": "Ne и pas вокруг trouve.",
+        "en": "Ne and pas go around trouve."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-012",
+      "kind": "order",
+      "accepted": [
+        "Elle n'a pas de frères."
+      ],
+      "extra": [
+        "un",
+        "ne"
+      ],
+      "translation": {
+        "ru": "У неё нет братьев.",
+        "en": "She has no brothers."
+      },
+      "reason": {
+        "ru": "Pas de, даже если братьев было бы много.",
+        "en": "Pas de, also with a plural."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-013",
+      "kind": "correct",
+      "accepted": [
+        "Nous n'avons pas de jardin."
+      ],
+      "wrong": "Nous n'avons pas un jardin.",
+      "translation": {
+        "ru": "У нас нет сада.",
+        "en": "We do not have a garden."
+      },
+      "reason": {
+        "ru": "После pas вместо un стоит de.",
+        "en": "After pas, un turns into de."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-not-014",
+      "kind": "translate",
+      "accepted": [
+        "Je ne comprends pas cette phrase.",
+        "Je ne comprends pas la phrase."
+      ],
+      "hint": "je, comprendre, phrase",
+      "translation": {
+        "ru": "Я не понимаю это предложение.",
+        "en": "I do not understand this sentence."
+      },
+      "reason": {
+        "ru": "Ne перед глаголом, pas после.",
+        "en": "Ne before the verb, pas after it."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

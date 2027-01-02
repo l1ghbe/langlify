@@ -127,7 +127,7 @@ class SentenceExercise(StrictModel):
         if (self.hint is not None) != (self.kind == "translate"):
             raise ValueError(f"{self.id}: only a translation has a hint")
         if self.wrong is not None:
-            if self.check(self.wrong) is not Verdict.WRONG:
+            if check_sentence(self.wrong, self.accepted) is Verdict.CORRECT:
                 raise ValueError(f"{self.id}: the wrong sentence is right")
             pairs = zip(self.wrong.split(), self.accepted[0].split(), strict=True)
             if sum(shown != right for shown, right in pairs) != 1:
@@ -145,6 +145,9 @@ class SentenceExercise(StrictModel):
 
     def check(self, answer: str) -> Verdict:
         verdict = check_sentence(answer, self.accepted)
+        # The mistake to find can be the mark itself: "główna" for "główną".
+        if self.wrong is not None and check_sentence(answer, [self.wrong]) is Verdict.CORRECT:
+            return Verdict.WRONG
         # A tile is picked, not typed: "kawa" there is another form, not a forgotten mark.
         if self.has_tiles and verdict is Verdict.MISSING_MARKS:
             return Verdict.WRONG

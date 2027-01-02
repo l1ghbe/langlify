@@ -1,0 +1,196 @@
+{
+  "skill": "fr.sentence.very",
+  "name": "très, trop, beaucoup",
+  "title": {
+    "ru": "Очень, слишком, много",
+    "en": "Very, too, a lot"
+  },
+  "idea": {
+    "text": {
+      "ru": "Très стоит перед «каким», beaucoup перед «чего много» и после глагола.",
+      "en": "Très goes before a describing word; beaucoup goes before things and after verbs."
+    },
+    "example": {
+      "text": "C'est [très] bon.",
+      "translation": {
+        "ru": "Это очень вкусно.",
+        "en": "It is very good."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Très: очень.",
+        "en": "Très: very."
+      },
+      "example": {
+        "text": "Il est [très] gentil.",
+        "translation": {
+          "ru": "Он очень добрый.",
+          "en": "He is very kind."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Trop: слишком, уже мешает.",
+        "en": "Trop: too, more than is good."
+      },
+      "example": {
+        "text": "C'est [trop] cher.",
+        "translation": {
+          "ru": "Это слишком дорого.",
+          "en": "It is too expensive."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Beaucoup: много, сильно.",
+        "en": "Beaucoup: a lot, much."
+      },
+      "example": {
+        "text": "Merci [beaucoup].",
+        "translation": {
+          "ru": "Большое спасибо.",
+          "en": "Thank you very much."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Assez: достаточно. Peu: мало.",
+        "en": "Assez: enough. Peu: little, few."
+      },
+      "example": {
+        "text": "Il y a [assez] de chaises.",
+        "translation": {
+          "ru": "Стульев достаточно.",
+          "en": "There are enough chairs."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Bon или bien",
+        "en": "Bon or bien"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "какой?",
+            "en": "what is it like?"
+          },
+          "base": "le vin",
+          "form": "un [bon] vin, une [bonne] idée"
+        },
+        {
+          "who": {
+            "ru": "как?",
+            "en": "how?"
+          },
+          "base": "chanter",
+          "form": "elle chante [bien]"
+        },
+        {
+          "who": {
+            "ru": "лучше, какой",
+            "en": "better, a thing"
+          },
+          "base": "bon",
+          "form": "c'est [meilleur]"
+        },
+        {
+          "who": {
+            "ru": "лучше, как",
+            "en": "better, how"
+          },
+          "base": "bien",
+          "form": "elle chante [mieux]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Весь и всё",
+        "en": "All and every"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "весь",
+            "en": "all, whole"
+          },
+          "base": "le jour",
+          "form": "[tout] le jour"
+        },
+        {
+          "who": {
+            "ru": "вся",
+            "en": "all, whole"
+          },
+          "base": "la ville",
+          "form": "[toute] la ville"
+        },
+        {
+          "who": {
+            "ru": "все",
+            "en": "all, every"
+          },
+          "base": "les jours",
+          "form": "[tous] les jours"
+        },
+        {
+          "who": {
+            "ru": "все, «она»",
+            "en": "all, “she” words"
+          },
+          "base": "les semaines",
+          "form": "[toutes] les semaines"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Très beaucoup» не бывает. Просто beaucoup.",
+        "en": "Never “très beaucoup”. Just beaucoup."
+      },
+      "example": {
+        "text": "J'aime [beaucoup] ce livre.",
+        "translation": {
+          "ru": "Мне очень нравится эта книга.",
+          "en": "I like this book a lot."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После beaucoup, trop, assez, peu стоит de.",
+        "en": "After beaucoup, trop, assez and peu comes de."
+      },
+      "example": {
+        "text": "J'ai [trop] de travail.",
+        "translation": {
+          "ru": "У меня слишком много работы.",
+          "en": "I have too much work."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/adverbs/intensifiers",
+    "https://elon.io/grammar/french/adverbs/quantity",
+    "https://elon.io/grammar/french/determiners/tout-determiner",
+    "https://elon.io/grammar/french/adverbs/comparative-of-adverbs"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

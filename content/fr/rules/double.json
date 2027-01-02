@@ -1,0 +1,174 @@
+{
+  "skill": "fr.sentence.double",
+  "name": "je te le donne",
+  "title": {
+    "ru": "Дам тебе его: два слова подряд",
+    "en": "I'll give it to you: two in a row"
+  },
+  "idea": {
+    "text": {
+      "ru": "«Тебе» и «его» встают рядом перед глаголом. Порядок один раз выучить: me, te, nous, vous, потом le, la, les, потом lui, leur.",
+      "en": "“You” and “it” stand together before the verb. Learn the order once: me, te, nous, vous, then le, la, les, then lui, leur."
+    },
+    "example": {
+      "text": "Je [te le] donne.",
+      "translation": {
+        "ru": "Я тебе его дам.",
+        "en": "I will give it to you."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Мне, тебе стоит раньше, чем его, её.",
+        "en": "“To me, to you” come before “it”."
+      },
+      "example": {
+        "text": "Elle [me les] montre.",
+        "translation": {
+          "ru": "Она мне их показывает.",
+          "en": "She is showing them to me."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Ему, им стоит позже.",
+        "en": "“To him, to them” come after “it”."
+      },
+      "example": {
+        "text": "Je [le lui] dis.",
+        "translation": {
+          "ru": "Я ему это скажу.",
+          "en": "I will tell him."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Y и en всегда последние.",
+        "en": "Y and en always come last."
+      },
+      "example": {
+        "text": "Il [m'en] a parlé.",
+        "translation": {
+          "ru": "Он мне об этом говорил.",
+          "en": "He told me about it."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Порядок перед глаголом",
+        "en": "The order before the verb"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "первые",
+            "en": "first"
+          },
+          "base": "me te se nous vous",
+          "form": "on [me] le dit"
+        },
+        {
+          "who": {
+            "ru": "вторые",
+            "en": "second"
+          },
+          "base": "le la les",
+          "form": "on me [le] dit"
+        },
+        {
+          "who": {
+            "ru": "третьи",
+            "en": "third"
+          },
+          "base": "lui leur",
+          "form": "on le [lui] dit"
+        },
+        {
+          "who": {
+            "ru": "последние",
+            "en": "last"
+          },
+          "base": "y en",
+          "form": "on lui [en] parle"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Просьба: после глагола",
+        "en": "A request: after the verb"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "его мне",
+            "en": "it to me"
+          },
+          "base": "donne !",
+          "form": "donne-[le-moi]"
+        },
+        {
+          "who": {
+            "ru": "их ему",
+            "en": "them to him"
+          },
+          "base": "donne !",
+          "form": "donne-[les-lui]"
+        },
+        {
+          "who": {
+            "ru": "этого мне",
+            "en": "some to me"
+          },
+          "base": "donne !",
+          "form": "donne-[m'en]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Просьба с «не» возвращает обычный порядок: ne me le donne pas.",
+        "en": "“Don't” brings back the usual order: ne me le donne pas."
+      },
+      "example": {
+        "text": "Ne [me le] dis pas !",
+        "translation": {
+          "ru": "Не говори мне!",
+          "en": "Don't tell me!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Je lui le не бывает, только je le lui.",
+        "en": "There is no je lui le, only je le lui."
+      },
+      "example": {
+        "text": "Je [la lui] ai rendue.",
+        "translation": {
+          "ru": "Я её ему вернул.",
+          "en": "I gave it back to him."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/pronouns/multiple-clitics/order",
+    "https://elon.io/grammar/french/pronouns/multiple-clitics/order-imperative",
+    "https://elon.io/grammar/french/pronouns/multiple-clitics/with-modal-verbs"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

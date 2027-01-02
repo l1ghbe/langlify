@@ -1,6 +1,5 @@
 """What the API receives and returns."""
 
-import datetime as dt
 from collections.abc import Mapping
 from datetime import date, datetime
 from typing import Annotated, Literal, Self, cast
@@ -127,6 +126,9 @@ class MeUpdate(BaseModel):
     ui_language: BaseLanguage | None = None
     # Another language brings back its own level and goal.
     target_language: str | None = None
+    # The language that the page shows. Another tab may have changed it, and then a level would go
+    # to the wrong one.
+    language: str | None = None
     level: str | None = None
     # Sent as null: no exam is planned. Its date goes with it.
     exam: str | None = None
@@ -590,24 +592,6 @@ class StoryStepIn(BaseModel):
     step: int = Field(ge=0)
 
 
-class PlanDayOut(BaseModel):
-    date: dt.date
-    done: int
-    done_topics: list[str]
-    # Phrases that come back on this day. What is late belongs to today.
-    due: int
-    # How many of them had a mistake the last time. The rest were right.
-    mistakes: int
-    due_topics: list[str]
-
-
-class PlanOut(BaseModel):
-    goal: int
-    # One repetition never has more phrases than this.
-    portion: int
-    days: list[PlanDayOut]
-
-
 class FoundKeyOut(BaseModel):
     """What is told only after a guess."""
 
@@ -684,6 +668,31 @@ class GlossaryWordOut(BaseModel):
     base: str | None
 
 
+class PlanTopicOut(BaseModel):
+    topic: str
+    name: str
+    level: str
+    # The address of a part names its level only when the topic has several parts.
+    has_parts: bool
+    is_started: bool
+    left: int
+
+
+class LanguagePlanOut(BaseModel):
+    """What to do today in one language."""
+
+    language: str
+    level: str | None
+    done: int
+    due: int
+    due_now: int
+    due_topics: list[str]
+    next_topic: PlanTopicOut | None
+    is_level_done: bool
+    # Nothing waits, and about ten minutes are behind.
+    is_enough: bool
+
+
 class HomeOut(BaseModel):
     language: str
     letters: str
@@ -701,6 +710,8 @@ class HomeOut(BaseModel):
     stories: list[StoryCardOut]
     keys: KeysProgressOut
     hook: HookOut | None
+    # Every language with answers. The open one is the first.
+    plan: list[LanguagePlanOut]
 
 
 class SkillOut(BaseModel):
@@ -947,7 +958,8 @@ class LetterPageOut(BaseModel):
 
 
 class AttemptIn(BaseModel):
-    answer: str = Field(min_length=1, max_length=200)
+    # Empty: a word without an ending can be the right form, as in "il répond".
+    answer: str = Field(max_length=200, pattern=r"^[^\x00]*$")
 
 
 class ReportIn(BaseModel):
@@ -1163,6 +1175,8 @@ class TestTryOut(BaseModel):
 class ExamTestOut(BaseModel):
     title: str
     pass_percent: int
+    # As long as the state exam. A shorter one says that it is shorter.
+    is_full: bool
     is_started: bool
     is_finished: bool
     parts: list[TestPartOut]
@@ -1182,6 +1196,12 @@ class ExamTestOut(BaseModel):
         return cls(
             title=title,
             pass_percent=latest.page.pass_percent,
+            is_full=all(
+                item.part.minutes >= real.minutes
+                for item in latest.parts
+                for real in latest.page.parts
+                if real.code == item.part.part
+            ),
             is_started=latest.started_at is not None,
             is_finished=done,
             parts=[

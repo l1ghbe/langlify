@@ -196,7 +196,7 @@ export function SettingsScreen({ me, onChange, onDeleted }: Props) {
         <div className="setting">
           <div>
             <h3>{t("languageLabel")}</h3>
-            <p>{t("languageAbout")}</p>
+            <p>{t("explanationsAbout")}</p>
           </div>
           <Select
             label={t("languageLabel")}

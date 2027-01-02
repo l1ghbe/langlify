@@ -1,8 +1,8 @@
 """Use case: the map of the language that the user learns, by section and by level."""
 
-from collections import defaultdict
-from dataclasses import dataclass, field
-from datetime import date, datetime, timedelta
+from collections import Counter, defaultdict
+from dataclasses import dataclass
+from datetime import UTC, date, datetime, time, timedelta
 from typing import Literal
 
 from sqlalchemy import func, select
@@ -13,7 +13,9 @@ from app.db.models import (
     Attempt,
     Exam,
     Exercise,
+    LearnedLanguage,
     Level,
+    PausedLanguage,
     ReviewCard,
     Rule,
     Section,
@@ -55,6 +57,35 @@ class Checkpoint:
     level: str
 
 
+# About one topic, or one repetition: ten minutes.
+DAY_GOAL = 15
+# So many names say what a repetition is about. More would be a list to read.
+PLAN_TOPICS = 3
+
+
+@dataclass(frozen=True, slots=True)
+class LanguagePlan:
+    """What to do today in one of the languages that the user learns."""
+
+    language: str
+    level: str | None
+    # Different phrases answered today, however many attempts there were.
+    done: int
+    due: int
+    # The topics with the most phrases to repeat.
+    due_topics: list[str]
+    next_part: PartProgress | None
+    next_is_started: bool
+    # The topic has parts of several levels, so its address names the level.
+    next_has_parts: bool
+    # Every topic of the level is done: a test or another level comes before a new topic.
+    is_level_done: bool
+
+    @property
+    def is_enough(self) -> bool:
+        return not self.due and self.done >= DAY_GOAL
+
+
 @dataclass(frozen=True, slots=True)
 class Home:
     sections: list[tuple[Section, list[tuple[Topic, list[PartProgress]]]]]
@@ -67,6 +98,7 @@ class Home:
     checkpoint: Checkpoint | None
     # A word from a topic that has been started, tied to a word of another language.
     hook: tuple[PartProgress, Word] | None
+    plan: list[LanguagePlan]
 
 
 def _hook_of_the_day(
@@ -108,7 +140,10 @@ def _checkpoint(
     return Checkpoint("next", following[0].code) if following else None
 
 
-def read_home(session: Session, user: User, now: datetime) -> Home:
+def _read_roadmap(
+    session: Session, user: User, language: str, now: datetime
+) -> tuple[list[PartProgress], dict[str, int]]:
+    """Every part of a language in the order of its levels, and the last answer in each of them."""
     # One row per exercise that has been answered, however many attempts there were.
     answered = (
         select(Attempt.exercise_id, func.max(Attempt.id).label("last_attempt"))
@@ -138,12 +173,94 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
             & ReviewCard.learned_at.is_(None)
             & (ReviewCard.due_at <= now),
         )
-        .where(Skill.language == user.target_language)
+        .where(Skill.language == language)
         .group_by(Skill.code, Topic.code, Level.position)
         .order_by(Level.position, Skill.position)
     ).all()
     roadmap = [PartProgress(skill, topic, *counts) for skill, topic, *counts, _ in rows]
-    last_attempts = {skill.code: last for skill, *_, last in rows if last is not None}
+    return roadmap, {skill.code: last for skill, *_, last in rows if last is not None}
+
+
+def _next_part(
+    roadmap: list[PartProgress], last_attempts: dict[str, int], level: str | None
+) -> tuple[PartProgress | None, bool]:
+    """The part left in the middle, or the next one in the roadmap. Has it been started?"""
+    unfinished = [part for part in roadmap if part.has_new]
+    # A user who starts from A2 is not sent back to A1, unless there is nothing else.
+    codes = list(dict.fromkeys(part.skill.level for part in roadmap))
+    from_level = codes[codes.index(level) :] if level in codes else codes
+    ahead = [part for part in unfinished if part.skill.level in from_level] or unfinished
+    started = [part for part in ahead if part.answered]
+    left_last = max(started, key=lambda part: last_attempts[part.skill.code], default=None)
+    return left_last or next(iter(ahead), None), left_last is not None
+
+
+def _read_plan(
+    session: Session,
+    user: User,
+    open_language: str,
+    current: tuple[list[PartProgress], dict[str, int]],
+    now: datetime,
+    offset: timedelta,
+) -> list[LanguagePlan]:
+    """Today in the user's own calendar. The language that is open comes first."""
+    paused = session.scalars(
+        select(PausedLanguage)
+        .join(LearnedLanguage, LearnedLanguage.code == PausedLanguage.language)
+        .where(PausedLanguage.user_id == user.id)
+        .order_by(LearnedLanguage.position)
+    )
+    learned = [
+        (open_language, user.level, *current),
+        *(
+            (row.language, row.level, *_read_roadmap(session, user, row.language, now))
+            for row in paused
+        ),
+    ]
+    midnight = datetime.combine((now - offset).date(), time(), UTC) + offset
+    done = dict(
+        session.execute(
+            select(Skill.language, func.count(Attempt.exercise_id.distinct()))
+            .join(Exercise, Exercise.skill_code == Skill.code)
+            .join(Attempt, Attempt.exercise_id == Exercise.id)
+            .where(Attempt.user_id == user.id, Attempt.created_at >= midnight)
+            .group_by(Skill.language)
+        )
+        .tuples()
+        .all()
+    )
+    plans = []
+    for language, level, roadmap, last_attempts in learned:
+        # Somebody only had a look at this language.
+        if not last_attempts:
+            continue
+        by_topic: Counter[str] = Counter()
+        for part in roadmap:
+            by_topic[part.topic.name] += part.due
+        next_part, is_started = _next_part(roadmap, last_attempts, level)
+        own = [part for part in roadmap if part.skill.level == level and part.total]
+        plans.append(
+            LanguagePlan(
+                language=language,
+                level=level,
+                done=done.get(language, 0),
+                due=by_topic.total(),
+                due_topics=[name for name, due in by_topic.most_common(PLAN_TOPICS) if due],
+                next_part=next_part,
+                next_is_started=is_started,
+                next_has_parts=next_part is not None
+                and sum(part.topic is next_part.topic for part in roadmap) > 1,
+                is_level_done=bool(own) and not any(part.has_new for part in own),
+            )
+        )
+    return plans
+
+
+def read_home(
+    session: Session, user: User, language: str, now: datetime, offset: timedelta
+) -> Home:
+    """`language` is the one the user learns now."""
+    roadmap, last_attempts = _read_roadmap(session, user, language, now)
 
     by_topic: defaultdict[str, list[PartProgress]] = defaultdict(list)
     for part in roadmap:
@@ -164,22 +281,17 @@ def read_home(session: Session, user: User, now: datetime) -> Home:
         select(Exam).where(Exam.language == user.target_language).order_by(Exam.position)
     ).all()
 
-    unfinished = [part for part in roadmap if part.has_new]
-    # A user who starts from A2 is not sent back to A1, unless there is nothing else.
-    codes = [level.code for level in levels]
-    from_level = codes[codes.index(user.level) :] if user.level in codes else codes
-    ahead = [part for part in unfinished if part.skill.level in from_level] or unfinished
-    started = [part for part in ahead if part.answered]
-    left_last = max(started, key=lambda part: last_attempts[part.skill.code], default=None)
+    next_part, next_is_started = _next_part(roadmap, last_attempts, user.level)
     return Home(
         sections=[(section, by_section[section.code]) for section in sections],
         levels=list(levels),
         exams=list(exams),
         due=sum(part.due for part in roadmap),
-        next_part=left_last or next(iter(ahead), None),
-        next_is_started=left_last is not None,
+        next_part=next_part,
+        next_is_started=next_is_started,
         checkpoint=_checkpoint(session, user, list(levels), list(exams), roadmap),
         hook=_hook_of_the_day(session, roadmap, now.date()),
+        plan=_read_plan(session, user, language, (roadmap, last_attempts), now, offset),
     )
 
 
@@ -199,68 +311,3 @@ def read_tenses(session: Session, user: User, code: str) -> TensesPage:
 
 def is_level(session: Session, user: User, code: str) -> bool:
     return session.get(Level, (user.target_language, code)) is not None
-
-
-# About one topic, or one repetition: ten minutes.
-DAY_GOAL = 15
-
-
-@dataclass(slots=True)
-class PlanDay:
-    """A day in the language that is being learned: what was done on it and what comes back."""
-
-    date: date
-    # Different phrases, however many attempts there were.
-    done: int = 0
-    done_topics: list[str] = field(default_factory=list)
-    due: int = 0
-    # How many of them had a mistake the last time.
-    mistakes: int = 0
-    due_topics: list[str] = field(default_factory=list)
-
-
-def read_plan(session: Session, user: User, now: datetime, offset: timedelta) -> list[PlanDay]:
-    """Yesterday, today and five days ahead in the user's own calendar."""
-    today = (now - offset).date()
-    days = {
-        day: PlanDay(day) for day in (today + timedelta(days=number) for number in range(-1, 6))
-    }
-    answered = func.date(func.timezone("UTC", Attempt.created_at) - offset)
-    phrases = func.count(Attempt.exercise_id.distinct())
-    for day, topic, count in session.execute(
-        select(answered, Topic.name, phrases)
-        .join(Exercise, Exercise.id == Attempt.exercise_id)
-        .join(Skill, Skill.code == Exercise.skill_code)
-        .join(Topic, Topic.code == Skill.topic_code)
-        .where(
-            Attempt.user_id == user.id,
-            Skill.language == user.target_language,
-            answered.in_(days),
-        )
-        .group_by(answered, Topic.code)
-        # The topic with the most phrases says best what the day was about.
-        .order_by(answered, phrases.desc(), Topic.code)
-    ):
-        days[day].done += count
-        days[day].done_topics.append(topic)
-    # What is late is waiting today.
-    returns = func.greatest(func.date(func.timezone("UTC", ReviewCard.due_at) - offset), today)
-    for day, topic, count, mistakes in session.execute(
-        select(returns, Topic.name, func.count(), func.count().filter(ReviewCard.stage == 0))
-        .join(Exercise, Exercise.id == ReviewCard.exercise_id)
-        .join(Skill, Skill.code == Exercise.skill_code)
-        .join(Topic, Topic.code == Skill.topic_code)
-        .where(
-            ReviewCard.user_id == user.id,
-            ReviewCard.learned_at.is_(None),
-            Exercise.is_active,
-            Skill.language == user.target_language,
-            returns.in_(days),
-        )
-        .group_by(returns, Topic.code)
-        .order_by(returns, func.count().desc(), Topic.code)
-    ):
-        days[day].due += count
-        days[day].mistakes += mistakes
-        days[day].due_topics.append(topic)
-    return list(days.values())

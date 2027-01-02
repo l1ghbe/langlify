@@ -1,0 +1,472 @@
+{
+  "skill": "fr.sentence.vous",
+  "sources": [
+    "https://elon.io/grammar/french/pragmatics/tu-vs-vous-strategies",
+    "https://elon.io/grammar/french/pronouns/disjunctive-pronouns/overview",
+    "https://elon.io/grammar/french/pronouns/subject/overview"
+  ],
+  "exercises": [
+    {
+      "id": "fr-vou-001",
+      "kind": "word",
+      "before": "Bonjour, docteur. ",
+      "after": " un moment ?",
+      "options": [
+        "Tu as",
+        "Vous avez",
+        "Vous as"
+      ],
+      "accepted": [
+        "Vous avez"
+      ],
+      "translation": {
+        "ru": "Здравствуйте, доктор. У вас есть минутка?",
+        "en": "Hello, doctor. Do you have a moment?"
+      },
+      "reason": {
+        "ru": "Врачу говорят vous.",
+        "en": "With a doctor you use vous."
+      },
+      "mistakes": {
+        "Tu as": {
+          "ru": "Tu говорят другу.",
+          "en": "Tu is for a friend."
+        },
+        "Vous as": {
+          "ru": "As стоит только с tu.",
+          "en": "As goes only with tu."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-002",
+      "kind": "word",
+      "before": "Papa, ",
+      "after": " où ?",
+      "options": [
+        "vous êtes",
+        "tu êtes",
+        "tu es"
+      ],
+      "accepted": [
+        "tu es"
+      ],
+      "translation": {
+        "ru": "Папа, ты где?",
+        "en": "Dad, where are you?"
+      },
+      "reason": {
+        "ru": "Родным говорят tu.",
+        "en": "Family is tu."
+      },
+      "mistakes": {
+        "vous êtes": {
+          "ru": "Vous для папы слишком официально.",
+          "en": "Vous is too formal for your dad."
+        },
+        "tu êtes": {
+          "ru": "Êtes стоит только с vous.",
+          "en": "Êtes goes only with vous."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-003",
+      "kind": "word",
+      "before": "Les filles, ",
+      "after": " une glace ?",
+      "options": [
+        "vous voulez",
+        "tu veux",
+        "tu voulez"
+      ],
+      "accepted": [
+        "vous voulez"
+      ],
+      "translation": {
+        "ru": "Девочки, хотите мороженое?",
+        "en": "Girls, do you want an ice cream?"
+      },
+      "reason": {
+        "ru": "Их несколько: vous.",
+        "en": "There are several of them: vous."
+      },
+      "mistakes": {
+        "tu veux": {
+          "ru": "Tu это один человек.",
+          "en": "Tu is one person."
+        },
+        "tu voulez": {
+          "ru": "Voulez стоит только с vous.",
+          "en": "Voulez goes only with vous."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-004",
+      "kind": "word",
+      "before": "Un café, s'il ",
+      "after": " plaît, monsieur.",
+      "options": [
+        "te",
+        "toi",
+        "vous"
+      ],
+      "accepted": [
+        "vous"
+      ],
+      "translation": {
+        "ru": "Кофе, пожалуйста, месье.",
+        "en": "A coffee, please, sir."
+      },
+      "reason": {
+        "ru": "Месье это «вы»: s'il vous plaît.",
+        "en": "Monsieur means vous: s'il vous plaît."
+      },
+      "mistakes": {
+        "te": {
+          "ru": "Te говорят другу.",
+          "en": "Te is for a friend."
+        },
+        "toi": {
+          "ru": "Toi стоит после et, avec, pour.",
+          "en": "Toi goes after et, avec, pour."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-005",
+      "kind": "word",
+      "before": "Salut, Emma ! Ça va bien. Et ",
+      "after": " ?",
+      "options": [
+        "toi",
+        "vous",
+        "tu"
+      ],
+      "accepted": [
+        "toi"
+      ],
+      "translation": {
+        "ru": "Привет, Эмма! У меня всё хорошо. А у тебя?",
+        "en": "Hi, Emma! I am fine. And you?"
+      },
+      "reason": {
+        "ru": "После et: toi.",
+        "en": "After et it is toi."
+      },
+      "mistakes": {
+        "vous": {
+          "ru": "Salut и имя это «ты».",
+          "en": "Salut and a first name mean tu."
+        },
+        "tu": {
+          "ru": "Tu стоит только перед глаголом.",
+          "en": "Tu stands only before a verb."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-006",
+      "kind": "word",
+      "before": "Je vais au cinéma avec Léo. Tu viens avec ",
+      "after": " ?",
+      "options": [
+        "on",
+        "nous",
+        "ils"
+      ],
+      "accepted": [
+        "nous"
+      ],
+      "translation": {
+        "ru": "Я иду в кино с Лео. Пойдёшь с нами?",
+        "en": "I am going to the cinema with Léo. Will you come with us?"
+      },
+      "reason": {
+        "ru": "После avec: nous.",
+        "en": "After avec: nous."
+      },
+      "mistakes": {
+        "on": {
+          "ru": "On стоит только перед глаголом.",
+          "en": "On stands only before a verb."
+        },
+        "ils": {
+          "ru": "После avec «они» будет eux.",
+          "en": "After avec “them” is eux."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-007",
+      "kind": "word",
+      "before": "Ce cadeau est pour Anna ? — Oui, c'est pour ",
+      "after": ".",
+      "options": [
+        "elle",
+        "la",
+        "lui"
+      ],
+      "accepted": [
+        "elle"
+      ],
+      "translation": {
+        "ru": "Этот подарок Анне? — Да, он для неё.",
+        "en": "Is this present for Anna? — Yes, it is for her."
+      },
+      "reason": {
+        "ru": "После pour: elle.",
+        "en": "After pour: elle."
+      },
+      "mistakes": {
+        "la": {
+          "ru": "La это артикль.",
+          "en": "La is an article."
+        },
+        "lui": {
+          "ru": "Lui после pour это «него».",
+          "en": "After pour, lui is “him”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-008",
+      "kind": "word",
+      "before": "Madame, c'est ",
+      "after": " sac ?",
+      "options": [
+        "ton",
+        "votre",
+        "tu"
+      ],
+      "accepted": [
+        "votre"
+      ],
+      "translation": {
+        "ru": "Мадам, это ваша сумка?",
+        "en": "Madam, is this your bag?"
+      },
+      "reason": {
+        "ru": "С madame говорят votre.",
+        "en": "With madame it is votre."
+      },
+      "mistakes": {
+        "ton": {
+          "ru": "Ton это «твой».",
+          "en": "Ton is for a friend."
+        },
+        "tu": {
+          "ru": "Tu это «ты», а не «твой».",
+          "en": "Tu is “you”, not “your”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-009",
+      "kind": "word",
+      "before": "",
+      "after": ", je prends une salade. Et vous ?",
+      "options": [
+        "Je",
+        "Me",
+        "Moi"
+      ],
+      "accepted": [
+        "Moi"
+      ],
+      "translation": {
+        "ru": "А я возьму салат. А вы?",
+        "en": "I will have a salad. And you?"
+      },
+      "reason": {
+        "ru": "Чтобы выделить «я»: moi, je.",
+        "en": "To stress “I”: moi, je."
+      },
+      "mistakes": {
+        "Je": {
+          "ru": "Je одно не выделяют.",
+          "en": "Je cannot stand alone."
+        },
+        "Me": {
+          "ru": "Me стоит только перед глаголом.",
+          "en": "Me stands only before a verb."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-010",
+      "kind": "word",
+      "before": "Marc et Zoé sont en vacances. Je garde le chat chez ",
+      "after": ".",
+      "options": [
+        "ils",
+        "eux",
+        "leur"
+      ],
+      "accepted": [
+        "eux"
+      ],
+      "translation": {
+        "ru": "Марк и Зоэ в отпуске. Я присматриваю за котом у них.",
+        "en": "Marc and Zoé are on holiday. I look after the cat at their place."
+      },
+      "reason": {
+        "ru": "После chez: eux, «у них».",
+        "en": "After chez: eux."
+      },
+      "mistakes": {
+        "ils": {
+          "ru": "Ils стоит только перед глаголом.",
+          "en": "Ils stands only before a verb."
+        },
+        "leur": {
+          "ru": "Leur это «их» или «им».",
+          "en": "Leur is “their” or “to them”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-011",
+      "kind": "order",
+      "accepted": [
+        "On se tutoie, d'accord ?",
+        "D'accord, on se tutoie ?"
+      ],
+      "extra": [
+        "vous"
+      ],
+      "translation": {
+        "ru": "Давай на «ты», хорошо?",
+        "en": "Let's say tu, all right?"
+      },
+      "reason": {
+        "ru": "Tutoyer: говорить tu.",
+        "en": "Tutoyer: to say tu to somebody."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-012",
+      "kind": "order",
+      "accepted": [
+        "Vous allez bien, madame Durand ?",
+        "Madame Durand, vous allez bien ?"
+      ],
+      "extra": [
+        "vas"
+      ],
+      "translation": {
+        "ru": "У вас всё хорошо, мадам Дюран?",
+        "en": "Are you well, Mrs Durand?"
+      },
+      "reason": {
+        "ru": "Vous: allez. Vas говорят с tu.",
+        "en": "Vous: allez. Vas goes with tu."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-013",
+      "kind": "correct",
+      "accepted": [
+        "Ce message est pour toi."
+      ],
+      "wrong": "Ce message est pour tu.",
+      "translation": {
+        "ru": "Это сообщение тебе.",
+        "en": "This message is for you."
+      },
+      "reason": {
+        "ru": "После pour: toi.",
+        "en": "After pour: toi."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-vou-014",
+      "kind": "translate",
+      "accepted": [
+        "Tu viens avec moi ?",
+        "Est-ce que tu viens avec moi ?",
+        "Viens-tu avec moi ?"
+      ],
+      "hint": "tu, venir, avec, je",
+      "translation": {
+        "ru": "Ты пойдёшь со мной?",
+        "en": "Will you come with me?"
+      },
+      "reason": {
+        "ru": "После avec: moi.",
+        "en": "After avec: moi."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

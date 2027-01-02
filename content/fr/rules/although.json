@@ -1,0 +1,172 @@
+{
+  "skill": "fr.sentence.although",
+  "name": "pourtant, malgré, grâce à",
+  "title": {
+    "ru": "Несмотря, благодаря, из-за",
+    "en": "In spite of, thanks to, because of"
+  },
+  "idea": {
+    "text": {
+      "ru": "У каждого связного слова свой сосед: предмет, целая фраза или точка перед ним. Учи их парой.",
+      "en": "Every linking word has its own neighbour: a thing, a whole clause, or a full stop before it. Learn them in pairs."
+    },
+    "example": {
+      "text": "[Malgré] la pluie, on sort.",
+      "translation": {
+        "ru": "Несмотря на дождь, мы выходим.",
+        "en": "In spite of the rain we are going out."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Вопреки: malgré и предмет, pourtant и новая фраза.",
+        "en": "Against expectations: malgré plus a thing, pourtant plus a new sentence."
+      },
+      "example": {
+        "text": "Il pleut. [Pourtant], on sort.",
+        "translation": {
+          "ru": "Идёт дождь. И всё же мы выходим.",
+          "en": "It is raining. Still, we are going out."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Хорошая причина: grâce à. Плохая: à cause de.",
+        "en": "A good cause: grâce à. A bad one: à cause de."
+      },
+      "example": {
+        "text": "[Grâce à] toi, j'ai réussi.",
+        "translation": {
+          "ru": "Благодаря тебе у меня получилось.",
+          "en": "Thanks to you I made it."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вывод: c'est pourquoi, par conséquent.",
+        "en": "A result: c'est pourquoi, par conséquent."
+      },
+      "example": {
+        "text": "Il neige, [c'est pourquoi] l'école est fermée.",
+        "translation": {
+          "ru": "Идёт снег, поэтому школа закрыта.",
+          "en": "It is snowing, which is why the school is closed."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вместо: au lieu de. Кроме: sauf.",
+        "en": "Instead: au lieu de. Except: sauf."
+      },
+      "example": {
+        "text": "Viens [au lieu de] râler.",
+        "translation": {
+          "ru": "Иди сюда, вместо того чтобы ворчать.",
+          "en": "Come along instead of grumbling."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Кто за кем",
+        "en": "What follows what"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "предмет",
+            "en": "a thing"
+          },
+          "base": "la neige",
+          "form": "[malgré] la neige, [à cause de] la neige"
+        },
+        {
+          "who": {
+            "ru": "фраза",
+            "en": "a clause"
+          },
+          "base": "il neige",
+          "form": "[parce qu']il neige, [comme] il neige"
+        },
+        {
+          "who": {
+            "ru": "новая фраза",
+            "en": "a new sentence"
+          },
+          "base": "il neige",
+          "form": "Il neige. [Pourtant], [cependant], [donc]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Сравнить два",
+        "en": "Set two things side by side"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "а, в то время как",
+            "en": "while, whereas"
+          },
+          "base": "moi, toi",
+          "form": "moi je dors, [alors que] toi tu travailles"
+        },
+        {
+          "who": {
+            "ru": "зато",
+            "en": "but then"
+          },
+          "base": "cher, bon",
+          "form": "c'est cher, [par contre] c'est bon"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Comme «так как» стоит в начале фразы, parce que в середине.",
+        "en": "Comme, “since”, opens the sentence; parce que stays in the middle."
+      },
+      "example": {
+        "text": "[Comme] il est tard, on rentre.",
+        "translation": {
+          "ru": "Раз поздно, идём домой.",
+          "en": "As it is late, we are going home."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Car, donc, mais стоят в начале своей части, а не в конце.",
+        "en": "Car, donc and mais start their part, never end it."
+      },
+      "example": {
+        "text": "Il dort, [donc] je parle bas.",
+        "translation": {
+          "ru": "Он спит, поэтому я говорю тихо.",
+          "en": "He is asleep, so I speak quietly."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/complex/concession-strategies",
+    "https://elon.io/grammar/french/complex/contrast-and-opposition",
+    "https://elon.io/grammar/french/prepositions/cause-and-purpose",
+    "https://elon.io/grammar/french/discourse/mais-par-contre"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -338,47 +338,79 @@ def test_a_whole_sentence_is_the_answer(client: TestClient) -> None:
     assert answer(translate, "To samochod mojej siostry")["verdict"] == "missing_marks"
 
 
-def test_the_plan_follows_the_calendar_of_the_user(client: TestClient, clock: Clock) -> None:
-    exercises = client.get(SKILL).json()["exercises"]
-    url = f"/api/exercises/{exercises[0]['id']}/attempts"
-    client.post(url, json={"answer": "a"})
+def test_the_plan_says_what_to_do_today_in_every_language(client: TestClient, clock: Clock) -> None:
+    def plan(offset: int = 0) -> list[dict[str, Any]]:
+        items: list[dict[str, Any]] = client.get(f"/api/home?offset={offset}").json()["plan"]
+        return items
+
+    def answer(code: str, count: int) -> int:
+        """Some answers are right and some are wrong. How many are wrong?"""
+        items = client.get(f"/api/skills/{code}").json()["exercises"][:count]
+        verdicts = [
+            client.post(f"/api/exercises/{item['id']}/attempts", json={"answer": "a"}).json()[
+                "verdict"
+            ]
+            for item in items
+        ]
+        return count - verdicts.count("correct")
+
+    # Nothing has been learned, so there is nothing to plan.
+    assert plan() == []
+    client.patch("/api/me", json={"level": "A1"})
+    wrong = answer("pl.case.accusative", 4)
+    [polish] = plan()
+    left = polish["next_topic"].pop("left")
+    assert left > 0
+    assert polish == {
+        "language": "pl",
+        "level": "A1",
+        "done": 4,
+        "due": 0,
+        "due_now": 0,
+        "due_topics": [],
+        "next_topic": {
+            "topic": "pl.case.accusative",
+            "name": "biernik",
+            "level": "A1",
+            "has_parts": polish["next_topic"]["has_parts"],
+            "is_started": True,
+        },
+        "is_level_done": False,
+        "is_enough": False,
+    }
+
+    # A look at another language is not a plan. The first answer in it is.
+    client.patch("/api/me", json={"target_language": "de"})
+    assert [item["language"] for item in plan()] == ["pl"]
+    first = client.get("/api/home").json()["next_topic"]["code"]
+    answer(first, 1)
+    assert [(item["language"], item["done"]) for item in plan()] == [("de", 1), ("pl", 4)]
+
+    # The mistakes come back tomorrow, in both languages at once. The day is the user's own:
     # 23:30 in UTC is already tomorrow in Warsaw.
     clock.now = clock.now.replace(hour=23, minute=30)
-    client.post(url, json={"answer": "a"})
+    assert [item["done"] for item in plan()] == [1, 4]
+    assert [item["done"] for item in plan(-60)] == [0, 0]
+    clock.now += timedelta(days=1)
+    polish = plan()[1]
+    assert (polish["due"], polish["due_topics"]) == (wrong, ["biernik"])
+    assert polish["level"] == "A1"
+    assert client.get("/api/home?offset=9999").status_code == 422
 
-    def plan(offset: int = 0) -> list[dict[str, Any]]:
-        days: list[dict[str, Any]] = client.get(f"/api/plan?offset={offset}").json()["days"]
-        assert len(days) == 7
-        return [day for day in days if day["done"] or day["due"]]
 
-    # Two answers to one phrase are one phrase, today and tomorrow.
-    nothing: dict[str, Any] = {"done": 0, "done_topics": [], "due": 0, "mistakes": 0}
-    today = nothing | {"done": 1, "done_topics": ["biernik"], "due_topics": []}
-    tomorrow = nothing | {"due": 1, "mistakes": 1, "due_topics": ["biernik"]}
-    assert plan() == [{"date": "2027-01-01"} | today, {"date": "2027-01-02"} | tomorrow]
-    assert [(day["date"], day["done"], day["due"]) for day in plan(-60)] == [
-        ("2027-01-01", 1, 0),
-        ("2027-01-02", 1, 0),
-        ("2027-01-03", 0, 1),
-    ]
-    # What was right comes back in a week, and not as a mistake.
-    verdicts = [
-        client.post(
-            f"/api/exercises/{item['id']}/attempts", json={"answer": item["options"][0]}
-        ).json()["verdict"]
-        for item in exercises[1:10]
-    ]
-    right = verdicts.count("correct")
-    assert 0 < right < 9
-    assert plan()[0]["done"] == 10
-    clock.now += timedelta(days=5)
-    # The mistakes are late, so they wait today.
-    assert [(day["date"], day["due"], day["mistakes"]) for day in plan()] == [
-        ("2027-01-06", 10 - right, 10 - right),
-        ("2027-01-08", right, 0),
-    ]
-    assert client.get("/api/plan?offset=9999").status_code == 422
+def test_the_home_screen_has_the_letters(client: TestClient) -> None:
     assert client.get("/api/home").json()["letters"] == "ąćęłńóśźż"
+
+
+def test_a_day_has_an_end(client: TestClient) -> None:
+    done = 0
+    while done < 15:
+        code = client.get("/api/home").json()["next_topic"]["code"]
+        for item in client.get(f"/api/skills/{code}").json()["exercises"][: 15 - done]:
+            client.post(f"/api/exercises/{item['id']}/attempts", json={"answer": "a"})
+            done += 1
+        [plan] = client.get("/api/home").json()["plan"]
+        assert (plan["done"], plan["is_enough"]) == (done, done == 15)
 
 
 def test_a_mistake_in_the_content_is_reported_once(
@@ -396,3 +428,29 @@ def test_a_mistake_in_the_content_is_reported_once(
     assert client.post("/api/reports", json=unknown).status_code == 404
     empty = {"exercise_id": exercise, "comment": "  "}
     assert client.post("/api/reports", json=empty).status_code == 422
+
+
+def test_a_word_without_an_ending_is_an_answer(client: TestClient) -> None:
+    client.patch("/api/me", json={"target_language": "fr"})
+    items = client.get("/api/skills/fr.verb.groups").json()["exercises"]
+    [phrase] = [item for item in items if item["id"] == "fr-grp-004"]
+    assert "" in phrase["options"]
+    response = client.post("/api/exercises/fr-grp-004/attempts", json={"answer": ""})
+    assert response.json()["verdict"] == "correct"
+
+
+def test_nobody_is_asked_to_listen_without_a_recording(client: TestClient) -> None:
+    polish = client.get("/api/skills/pl.words.about").json()["exercises"]
+    assert "listen" in [item["kind"] for item in polish]
+    client.patch("/api/me", json={"target_language": "fr"})
+    french = client.get("/api/skills/fr.words.about").json()["exercises"]
+    assert "listen" not in [item["kind"] for item in french]
+    assert not any(item["is_translation_hidden"] for item in french if item["kind"] == "order")
+
+
+def test_a_level_never_goes_to_the_language_of_another_tab(client: TestClient) -> None:
+    client.patch("/api/me", json={"target_language": "de"})
+    late = client.patch("/api/me", json={"language": "pl", "level": "A0"})
+    assert (late.status_code, late.json()["detail"]) == (409, "another_language")
+    assert client.get("/api/me").json()["level"] is None
+    assert client.patch("/api/me", json={"language": "de", "level": "A1"}).status_code == 200

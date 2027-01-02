@@ -1,0 +1,189 @@
+{
+  "skill": "fr.verb.just",
+  "name": "venir de, en train de",
+  "title": {
+    "ru": "Только что и прямо сейчас",
+    "en": "Just done, right now"
+  },
+  "idea": {
+    "text": {
+      "ru": "Venir de и глагол: «только что». Дословно «иду оттуда, где сделал».",
+      "en": "Venir de plus a verb is “have just”: “I come from doing it”."
+    },
+    "example": {
+      "text": "Je [viens de] manger.",
+      "translation": {
+        "ru": "Я только что поел.",
+        "en": "I have just eaten."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Только что: venir de.",
+        "en": "Just a moment ago: venir de."
+      },
+      "example": {
+        "text": "Il [vient de] sortir.",
+        "translation": {
+          "ru": "Он только что вышел.",
+          "en": "He has just gone out."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Прямо сейчас, не мешай: être en train de.",
+        "en": "Right now, in the middle of it: être en train de."
+      },
+      "example": {
+        "text": "Je [suis en train de] travailler.",
+        "translation": {
+          "ru": "Я как раз работаю.",
+          "en": "I am in the middle of working."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вот-вот: aller.",
+        "en": "About to: aller."
+      },
+      "example": {
+        "text": "Le film [va] finir.",
+        "translation": {
+          "ru": "Фильм вот-вот закончится.",
+          "en": "The film is about to end."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Три момента одного дела",
+        "en": "Three moments of one action"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "вот-вот",
+            "en": "about to"
+          },
+          "base": "partir",
+          "form": "je [vais] partir"
+        },
+        {
+          "who": {
+            "ru": "прямо сейчас",
+            "en": "right now"
+          },
+          "base": "partir",
+          "form": "je [suis en train de] partir"
+        },
+        {
+          "who": {
+            "ru": "только что",
+            "en": "just now"
+          },
+          "base": "partir",
+          "form": "je [viens de] partir"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Кто",
+        "en": "Who"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "arriver",
+          "form": "je [viens d']arriver"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you"
+          },
+          "base": "arriver",
+          "form": "tu [viens d']arriver"
+        },
+        {
+          "who": {
+            "ru": "он, она",
+            "en": "he, she"
+          },
+          "base": "arriver",
+          "form": "il, elle [vient d']arriver"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "arriver",
+          "form": "nous [venons d']arriver"
+        },
+        {
+          "who": {
+            "ru": "вы",
+            "en": "you"
+          },
+          "base": "arriver",
+          "form": "vous [venez d']arriver"
+        },
+        {
+          "who": {
+            "ru": "они",
+            "en": "they"
+          },
+          "base": "arriver",
+          "form": "ils, elles [viennent d']arriver"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Обычное «я работаю» это просто je travaille. En train de говорят, когда важно «прямо сейчас».",
+        "en": "Plain “I am working” is je travaille. Use en train de to stress “right now”."
+      },
+      "example": {
+        "text": "Chut, il est [en train de] dormir.",
+        "translation": {
+          "ru": "Тсс, он как раз спит.",
+          "en": "Shh, he is sleeping."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "En train de ничего не говорит о поезде: train значит «ход дела».",
+        "en": "This train is not a railway: it means “the course of things”."
+      },
+      "example": {
+        "text": "On est [en train de] manger.",
+        "translation": {
+          "ru": "Мы как раз едим.",
+          "en": "We are in the middle of eating."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/periphrastic/passe-recent-venir-de",
+    "https://elon.io/grammar/french/verbs/periphrastic/etre-en-train-de"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.numbers.a0",
+  "sources": [
+    "https://elon.io/grammar/french/numbers/cardinal",
+    "https://elon.io/grammar/french/numbers/overview"
+  ],
+  "exercises": [
+    {
+      "id": "fr-nma-001",
+      "kind": "word",
+      "before": "Un triangle a ",
+      "after": " côtés.",
+      "options": [
+        "quatre",
+        "trois",
+        "deux"
+      ],
+      "accepted": [
+        "trois"
+      ],
+      "translation": {
+        "ru": "У треугольника три стороны.",
+        "en": "A triangle has three sides."
+      },
+      "reason": {
+        "ru": "Trois это 3.",
+        "en": "Trois is 3."
+      },
+      "mistakes": {
+        "quatre": {
+          "ru": "Quatre стороны у квадрата.",
+          "en": "A square has quatre."
+        },
+        "deux": {
+          "ru": "Deux это 2.",
+          "en": "Deux is 2."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-002",
+      "kind": "word",
+      "before": "Six et un : ",
+      "after": ".",
+      "options": [
+        "sept",
+        "huit",
+        "cinq"
+      ],
+      "accepted": [
+        "sept"
+      ],
+      "translation": {
+        "ru": "Шесть и один: семь.",
+        "en": "Six and one is seven."
+      },
+      "reason": {
+        "ru": "Sept это 7, p молчит.",
+        "en": "Sept is 7, and the p is silent."
+      },
+      "mistakes": {
+        "huit": {
+          "ru": "Huit это 8.",
+          "en": "Huit is 8."
+        },
+        "cinq": {
+          "ru": "Cinq это 5.",
+          "en": "Cinq is 5."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-003",
+      "kind": "word",
+      "before": "J'ai ",
+      "after": " mains.",
+      "options": [
+        "une",
+        "dix",
+        "deux"
+      ],
+      "accepted": [
+        "deux"
+      ],
+      "translation": {
+        "ru": "У меня две руки.",
+        "en": "I have two hands."
+      },
+      "reason": {
+        "ru": "Deux это 2.",
+        "en": "Deux is 2."
+      },
+      "mistakes": {
+        "une": {
+          "ru": "Une это одна, а mains много.",
+          "en": "Une is one, and mains is plural."
+        },
+        "dix": {
+          "ru": "Dix это 10: столько пальцев.",
+          "en": "Dix is 10, the number of fingers."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-004",
+      "kind": "word",
+      "before": "Une voiture a ",
+      "after": " roues.",
+      "options": [
+        "trois",
+        "six",
+        "quatre"
+      ],
+      "accepted": [
+        "quatre"
+      ],
+      "translation": {
+        "ru": "У машины четыре колеса.",
+        "en": "A car has four wheels."
+      },
+      "reason": {
+        "ru": "Quatre это 4.",
+        "en": "Quatre is 4."
+      },
+      "mistakes": {
+        "trois": {
+          "ru": "Trois это 3.",
+          "en": "Trois is 3."
+        },
+        "six": {
+          "ru": "Six это 6.",
+          "en": "Six is 6."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-005",
+      "kind": "word",
+      "before": "Cinq et cinq : ",
+      "after": ".",
+      "options": [
+        "six",
+        "dix",
+        "neuf"
+      ],
+      "accepted": [
+        "dix"
+      ],
+      "translation": {
+        "ru": "Пять и пять: десять.",
+        "en": "Five and five is ten."
+      },
+      "reason": {
+        "ru": "Dix это 10.",
+        "en": "Dix is 10."
+      },
+      "mistakes": {
+        "six": {
+          "ru": "Six это 6.",
+          "en": "Six is 6."
+        },
+        "neuf": {
+          "ru": "Neuf это 9.",
+          "en": "Neuf is 9."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-006",
+      "kind": "word",
+      "before": "Sept, huit, ",
+      "after": ", dix.",
+      "options": [
+        "neuf",
+        "six",
+        "quatre"
+      ],
+      "accepted": [
+        "neuf"
+      ],
+      "translation": {
+        "ru": "Семь, восемь, девять, десять.",
+        "en": "Seven, eight, nine, ten."
+      },
+      "reason": {
+        "ru": "Перед dix стоит neuf.",
+        "en": "Neuf comes before dix."
+      },
+      "mistakes": {
+        "six": {
+          "ru": "Six идёт перед sept.",
+          "en": "Six comes before sept."
+        },
+        "quatre": {
+          "ru": "Quatre это 4.",
+          "en": "Quatre is 4."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-007",
+      "kind": "word",
+      "before": "Une semaine, c'est ",
+      "after": " jours.",
+      "options": [
+        "sept",
+        "cinq",
+        "dix"
+      ],
+      "accepted": [
+        "sept"
+      ],
+      "translation": {
+        "ru": "Неделя это семь дней.",
+        "en": "A week is seven days."
+      },
+      "reason": {
+        "ru": "Sept это 7.",
+        "en": "Sept is 7."
+      },
+      "mistakes": {
+        "cinq": {
+          "ru": "Cinq только рабочих дней.",
+          "en": "Cinq are only the working days."
+        },
+        "dix": {
+          "ru": "Dix это 10.",
+          "en": "Dix is 10."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-008",
+      "kind": "word",
+      "before": "Dix moins deux : ",
+      "after": ".",
+      "options": [
+        "sept",
+        "trois",
+        "huit"
+      ],
+      "accepted": [
+        "huit"
+      ],
+      "translation": {
+        "ru": "Десять минус два: восемь.",
+        "en": "Ten minus two is eight."
+      },
+      "reason": {
+        "ru": "Huit это 8.",
+        "en": "Huit is 8."
+      },
+      "mistakes": {
+        "sept": {
+          "ru": "Sept это 7.",
+          "en": "Sept is 7."
+        },
+        "trois": {
+          "ru": "Trois это 3.",
+          "en": "Trois is 3."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-009",
+      "kind": "word",
+      "before": "Une main a ",
+      "after": " doigts.",
+      "options": [
+        "huit",
+        "cinq",
+        "deux"
+      ],
+      "accepted": [
+        "cinq"
+      ],
+      "translation": {
+        "ru": "На руке пять пальцев.",
+        "en": "A hand has five fingers."
+      },
+      "reason": {
+        "ru": "Cinq это 5.",
+        "en": "Cinq is 5."
+      },
+      "mistakes": {
+        "huit": {
+          "ru": "Huit это 8.",
+          "en": "Huit is 8."
+        },
+        "deux": {
+          "ru": "Deux это 2.",
+          "en": "Deux is 2."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-010",
+      "kind": "word",
+      "before": "Trois et trois : ",
+      "after": ".",
+      "options": [
+        "dix",
+        "six",
+        "sept"
+      ],
+      "accepted": [
+        "six"
+      ],
+      "translation": {
+        "ru": "Три и три: шесть.",
+        "en": "Three and three is six."
+      },
+      "reason": {
+        "ru": "Six это 6, пишется как по-английски.",
+        "en": "Six is 6, just as in English."
+      },
+      "mistakes": {
+        "dix": {
+          "ru": "Dix это 10.",
+          "en": "Dix is 10."
+        },
+        "sept": {
+          "ru": "Sept это 7.",
+          "en": "Sept is 7."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Trois, s'il vous plaît.",
+        "Trois euros.",
+        "À trois heures."
+      ],
+      "accepted": [
+        "Trois, s'il vous plaît."
+      ],
+      "say": "Vous êtes combien ?",
+      "translation": {
+        "ru": "Сколько вас?",
+        "en": "How many are you?"
+      },
+      "reason": {
+        "ru": "«Трое, пожалуйста.» Это спрашивает официант.",
+        "en": "“Three, please.” A waiter asks this."
+      },
+      "mistakes": {
+        "Trois euros.": {
+          "ru": "Это «Три евро.»",
+          "en": "This says “Three euros.”"
+        },
+        "À trois heures.": {
+          "ru": "Это «В три часа.»",
+          "en": "This says “At three o'clock.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Quatre personnes.",
+        "Chambre quatre.",
+        "Quatre euros."
+      ],
+      "accepted": [
+        "Quatre euros."
+      ],
+      "say": "C'est combien ?",
+      "translation": {
+        "ru": "Сколько это стоит?",
+        "en": "How much is it?"
+      },
+      "reason": {
+        "ru": "«Четыре евро.» Спросили цену.",
+        "en": "“Four euros.” The question is about the price."
+      },
+      "mistakes": {
+        "Quatre personnes.": {
+          "ru": "Это «Четыре человека.»",
+          "en": "This says “Four people.”"
+        },
+        "Chambre quatre.": {
+          "ru": "Это «Комната четыре.»",
+          "en": "This says “Room four.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-013",
+      "kind": "listen",
+      "accepted": [
+        "Deux cafés et un thé, s'il vous plaît."
+      ],
+      "extra": [
+        "dix",
+        "une"
+      ],
+      "translation": {
+        "ru": "Два кофе и чай, пожалуйста.",
+        "en": "Two coffees and a tea, please."
+      },
+      "reason": {
+        "ru": "Deux звучит «дё», а dix «дис».",
+        "en": "Deux sounds like “duh”, and dix like “deess”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nma-014",
+      "kind": "listen",
+      "accepted": [
+        "Le train part dans six minutes."
+      ],
+      "extra": [
+        "dix",
+        "minute"
+      ],
+      "translation": {
+        "ru": "Поезд отправляется через шесть минут.",
+        "en": "The train leaves in six minutes."
+      },
+      "reason": {
+        "ru": "Six: «си» перед согласной.",
+        "en": "Six sounds like “see” before a consonant."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

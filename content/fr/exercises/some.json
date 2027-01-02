@@ -1,0 +1,470 @@
+{
+  "skill": "fr.article.some",
+  "sources": [
+    "https://elon.io/grammar/french/articles/partitive-du-de-la",
+    "https://elon.io/grammar/french/articles/partitive-vs-definite",
+    "https://elon.io/grammar/french/articles/de-vs-des-after-quantity",
+    "https://elon.io/grammar/french/articles/negation-with-articles"
+  ],
+  "exercises": [
+    {
+      "id": "fr-som-001",
+      "kind": "word",
+      "before": "J'achète ",
+      "after": " fromage au marché.",
+      "options": [
+        "de la",
+        "du",
+        "de l'"
+      ],
+      "accepted": [
+        "du"
+      ],
+      "translation": {
+        "ru": "Я покупаю сыр на рынке.",
+        "en": "I buy cheese at the market."
+      },
+      "reason": {
+        "ru": "Fromage это «он»: du.",
+        "en": "Fromage is a “he” word: du."
+      },
+      "mistakes": {
+        "de la": {
+          "ru": "De la для «она».",
+          "en": "De la is for “she” words."
+        },
+        "de l'": {
+          "ru": "De l' перед гласной.",
+          "en": "De l' goes before a vowel."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-002",
+      "kind": "word",
+      "before": "Tu mets ",
+      "after": " crème dans la sauce ?",
+      "options": [
+        "de la",
+        "du",
+        "de"
+      ],
+      "accepted": [
+        "de la"
+      ],
+      "translation": {
+        "ru": "Ты кладёшь сливки в соус?",
+        "en": "Do you put cream in the sauce?"
+      },
+      "reason": {
+        "ru": "Crème это «она»: de la.",
+        "en": "Crème is a “she” word: de la."
+      },
+      "mistakes": {
+        "du": {
+          "ru": "Du для «он».",
+          "en": "Du is for “he” words."
+        },
+        "de": {
+          "ru": "De одно ставят после «нет» и «много».",
+          "en": "De alone follows “not” and “a lot”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-003",
+      "kind": "word",
+      "before": "Il n'y a pas ",
+      "after": " sel sur la table.",
+      "options": [
+        "du",
+        "le",
+        "de"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "На столе нет соли.",
+        "en": "There is no salt on the table."
+      },
+      "reason": {
+        "ru": "После pas: de.",
+        "en": "After pas: de."
+      },
+      "mistakes": {
+        "du": {
+          "ru": "Du после «нет» превращается в de.",
+          "en": "After “not”, du becomes de."
+        },
+        "le": {
+          "ru": "Le значило бы известную соль.",
+          "en": "Le would mean salt we both know."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-004",
+      "kind": "word",
+      "before": "J'adore ",
+      "after": " chocolat !",
+      "options": [
+        "du",
+        "de",
+        "le"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "translation": {
+        "ru": "Обожаю шоколад!",
+        "en": "I love chocolate!"
+      },
+      "reason": {
+        "ru": "После adorer: le.",
+        "en": "After adorer: le."
+      },
+      "mistakes": {
+        "du": {
+          "ru": "Du значит «сколько-то», а любят вообще.",
+          "en": "Du is “some”, but you love it in general."
+        },
+        "de": {
+          "ru": "De ставят после «нет» и «много».",
+          "en": "De follows “not” and “a lot”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-005",
+      "kind": "ending",
+      "before": "Ajoutez ",
+      "after": "huile d'olive.",
+      "options": [
+        "du ",
+        "de l'",
+        "de la "
+      ],
+      "accepted": [
+        "de l'"
+      ],
+      "translation": {
+        "ru": "Добавьте оливкового масла.",
+        "en": "Add some olive oil."
+      },
+      "reason": {
+        "ru": "Huile начинается с немой h: de l'.",
+        "en": "Huile starts with a silent h: de l'."
+      },
+      "mistakes": {
+        "du ": {
+          "ru": "Du перед гласной не ставят.",
+          "en": "Du does not go before a vowel."
+        },
+        "de la ": {
+          "ru": "De la перед гласной становится de l'.",
+          "en": "De la becomes de l' before a vowel."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-006",
+      "kind": "word",
+      "before": "Nous avons beaucoup ",
+      "after": " travail cette semaine.",
+      "options": [
+        "de",
+        "des",
+        "du"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "На этой неделе у нас много работы.",
+        "en": "We have a lot of work this week."
+      },
+      "reason": {
+        "ru": "После beaucoup: de.",
+        "en": "After beaucoup: de."
+      },
+      "mistakes": {
+        "des": {
+          "ru": "Beaucoup des обычно не говорят.",
+          "en": "You do not normally say beaucoup des."
+        },
+        "du": {
+          "ru": "После количества de, а не du.",
+          "en": "After an amount it is de, not du."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-007",
+      "kind": "word",
+      "before": "Le soir, elle mange ",
+      "after": " légumes.",
+      "options": [
+        "des",
+        "du",
+        "de"
+      ],
+      "accepted": [
+        "des"
+      ],
+      "translation": {
+        "ru": "Вечером она ест овощи.",
+        "en": "In the evening she eats vegetables."
+      },
+      "reason": {
+        "ru": "Овощей несколько: des.",
+        "en": "Several vegetables: des."
+      },
+      "mistakes": {
+        "du": {
+          "ru": "Du об одном.",
+          "en": "Du is for one thing."
+        },
+        "de": {
+          "ru": "De без «нет» и «много» здесь не ставят.",
+          "en": "De needs “not” or “a lot” before it."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-008",
+      "kind": "word",
+      "before": "Un litre ",
+      "after": " lait, s'il vous plaît.",
+      "options": [
+        "du",
+        "de le",
+        "de"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "Литр молока, пожалуйста.",
+        "en": "A litre of milk, please."
+      },
+      "reason": {
+        "ru": "После литра: de.",
+        "en": "After a litre: de."
+      },
+      "mistakes": {
+        "du": {
+          "ru": "После количества de без артикля.",
+          "en": "After an amount there is no article."
+        },
+        "de le": {
+          "ru": "De le не бывает, и после количества артикль не нужен.",
+          "en": "De le does not exist, and an amount takes no article."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-009",
+      "kind": "word",
+      "before": "Tu bois ",
+      "after": " thé le matin ? — Oui, deux tasses.",
+      "options": [
+        "de la",
+        "du",
+        "de"
+      ],
+      "accepted": [
+        "du"
+      ],
+      "translation": {
+        "ru": "Ты пьёшь чай по утрам? — Да, две чашки.",
+        "en": "Do you drink tea in the morning? — Yes, two cups."
+      },
+      "reason": {
+        "ru": "Сколько-то чая: du.",
+        "en": "Some tea: du."
+      },
+      "mistakes": {
+        "de la": {
+          "ru": "Thé это «он».",
+          "en": "Thé is a “he” word."
+        },
+        "de": {
+          "ru": "De одно ставят после «нет» и количества.",
+          "en": "De alone follows “not” or an amount."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-010",
+      "kind": "ending",
+      "before": "Elle ne boit pas ",
+      "after": "alcool.",
+      "options": [
+        "de l'",
+        "d'",
+        "de "
+      ],
+      "accepted": [
+        "d'"
+      ],
+      "translation": {
+        "ru": "Она не пьёт алкоголь.",
+        "en": "She does not drink alcohol."
+      },
+      "reason": {
+        "ru": "После pas перед гласной: d'.",
+        "en": "After pas before a vowel: d'."
+      },
+      "mistakes": {
+        "de l'": {
+          "ru": "De l' после «нет» превращается в d'.",
+          "en": "After “not”, de l' becomes d'."
+        },
+        "de ": {
+          "ru": "Перед гласной e пропадает.",
+          "en": "The e drops out before a vowel."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-011",
+      "kind": "order",
+      "accepted": [
+        "Je voudrais un peu de lait."
+      ],
+      "extra": [
+        "du"
+      ],
+      "translation": {
+        "ru": "Я бы хотел немного молока.",
+        "en": "I would like a little milk."
+      },
+      "reason": {
+        "ru": "После un peu: de.",
+        "en": "After un peu: de."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-012",
+      "kind": "order",
+      "accepted": [
+        "Il y a encore de la glace ?"
+      ],
+      "extra": [
+        "du"
+      ],
+      "translation": {
+        "ru": "Мороженое ещё есть?",
+        "en": "Is there any ice cream left?"
+      },
+      "reason": {
+        "ru": "Glace это «она»: de la.",
+        "en": "Glace is a “she” word: de la."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-013",
+      "kind": "correct",
+      "accepted": [
+        "Je ne mange pas de pain le soir."
+      ],
+      "wrong": "Je ne mange pas du pain le soir.",
+      "translation": {
+        "ru": "Вечером я не ем хлеба.",
+        "en": "I do not eat bread in the evening."
+      },
+      "reason": {
+        "ru": "После pas: de.",
+        "en": "After pas: de."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-som-014",
+      "kind": "translate",
+      "accepted": [
+        "On achète du vin et de la bière.",
+        "Nous achetons du vin et de la bière."
+      ],
+      "hint": "on, acheter, vin, bière",
+      "translation": {
+        "ru": "Мы покупаем вино и пиво.",
+        "en": "We are buying wine and beer."
+      },
+      "reason": {
+        "ru": "Vin «он»: du. Bière «она»: de la.",
+        "en": "Vin is “he”: du. Bière is “she”: de la."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

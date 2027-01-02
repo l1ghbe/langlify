@@ -1,0 +1,186 @@
+{
+  "skill": "fr.sentence.not",
+  "name": "ne… pas, pas de",
+  "title": {
+    "ru": "Сказать «нет»",
+    "en": "Say no"
+  },
+  "idea": {
+    "text": {
+      "ru": "«Не» состоит из двух частей: ne перед глаголом и pas после.",
+      "en": "“Not” has two parts: ne before the verb and pas after it."
+    },
+    "example": {
+      "text": "Je [ne] fume [pas].",
+      "translation": {
+        "ru": "Я не курю.",
+        "en": "I do not smoke."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "С любым глаголом: ne + глагол + pas.",
+        "en": "With any verb: ne + verb + pas."
+      },
+      "example": {
+        "text": "Elle [ne] travaille [pas] le samedi.",
+        "translation": {
+          "ru": "Она не работает по субботам.",
+          "en": "She does not work on Saturdays."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Перед гласной n'.",
+        "en": "Before a vowel it is n'."
+      },
+      "example": {
+        "text": "Il [n']est [pas] là.",
+        "translation": {
+          "ru": "Его нет.",
+          "en": "He is not here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Un, une, des, du после «нет» превращаются в de.",
+        "en": "After “not”, un, une, des, du become de."
+      },
+      "example": {
+        "text": "Je n'ai [pas] [de] monnaie.",
+        "translation": {
+          "ru": "У меня нет мелочи.",
+          "en": "I have no change."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Где стоят ne и pas",
+        "en": "Where ne and pas stand"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я не знаю",
+            "en": "I do not know"
+          },
+          "base": "je sais",
+          "form": "je [ne] sais [pas]"
+        },
+        {
+          "who": {
+            "ru": "я не люблю",
+            "en": "I do not like"
+          },
+          "base": "j'aime",
+          "form": "je [n']aime [pas]"
+        },
+        {
+          "who": {
+            "ru": "я не хочу идти",
+            "en": "I do not want to go"
+          },
+          "base": "je veux aller",
+          "form": "je [ne] veux [pas] aller"
+        },
+        {
+          "who": {
+            "ru": "это не",
+            "en": "it is not"
+          },
+          "base": "c'est",
+          "form": "ce [n']est [pas]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Что делается с артиклем",
+        "en": "What happens to the article"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "un, une, des",
+            "en": "un, une, des"
+          },
+          "base": "j'ai un stylo",
+          "form": "je n'ai pas [de] stylo"
+        },
+        {
+          "who": {
+            "ru": "du, de la",
+            "en": "du, de la"
+          },
+          "base": "je bois du lait",
+          "form": "je ne bois pas [de] lait"
+        },
+        {
+          "who": {
+            "ru": "перед гласной",
+            "en": "before a vowel"
+          },
+          "base": "j'ai une idée",
+          "form": "je n'ai pas [d']idée"
+        },
+        {
+          "who": {
+            "ru": "le, la, les",
+            "en": "le, la, les"
+          },
+          "base": "j'aime le lait",
+          "form": "je n'aime pas [le] lait",
+          "note": {
+            "ru": "Не меняются!",
+            "en": "They do not change!"
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "В быстрой речи ne пропадает: je sais pas, c'est pas grave. Писать его нужно.",
+        "en": "In fast speech ne drops out: je sais pas, c'est pas grave. In writing you keep it."
+      },
+      "example": {
+        "text": "C'est [pas] grave !",
+        "translation": {
+          "ru": "Ничего страшного!",
+          "en": "It does not matter!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После être артикль не меняется: ce n'est pas un problème.",
+        "en": "After être the article stays: ce n'est pas un problème."
+      },
+      "example": {
+        "text": "Ce n'est pas [un] problème.",
+        "translation": {
+          "ru": "Это не проблема.",
+          "en": "It is not a problem."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/negation/ne-pas-overview",
+    "https://elon.io/grammar/french/articles/negation-with-articles",
+    "https://elon.io/grammar/french/errors/ne-drop-confusion"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,194 @@
+{
+  "skill": "fr.verb.must",
+  "name": "il faut, on doit, on peut",
+  "title": {
+    "ru": "Надо, нужно, можно",
+    "en": "Have to, need to, may"
+  },
+  "idea": {
+    "text": {
+      "ru": "Il faut значит «надо» для всех сразу. Этот il никто, и форма всегда одна.",
+      "en": "Il faut is “one has to”. This il is nobody, and the form never changes."
+    },
+    "example": {
+      "text": "Il [faut] partir.",
+      "translation": {
+        "ru": "Надо идти.",
+        "en": "We have to go."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Надо что-то сделать: il faut и глагол.",
+        "en": "It has to be done: il faut plus a verb."
+      },
+      "example": {
+        "text": "Il [faut] attendre.",
+        "translation": {
+          "ru": "Надо подождать.",
+          "en": "You have to wait."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Нужен предмет: il faut du pain.",
+        "en": "A thing is needed: il faut du pain."
+      },
+      "example": {
+        "text": "Il [faut] du sel.",
+        "translation": {
+          "ru": "Нужна соль.",
+          "en": "We need salt."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Именно я должен: je dois.",
+        "en": "I am the one who must: je dois."
+      },
+      "example": {
+        "text": "Je [dois] appeler ma mère.",
+        "translation": {
+          "ru": "Мне надо позвонить маме.",
+          "en": "I must call my mother."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Мне нужно что-то: j'ai besoin de.",
+        "en": "I need something: j'ai besoin de."
+      },
+      "example": {
+        "text": "J'ai [besoin] de toi.",
+        "translation": {
+          "ru": "Ты мне нужен.",
+          "en": "I need you."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Надо и нельзя",
+        "en": "Must and must not"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "надо",
+            "en": "you have to"
+          },
+          "base": "payer",
+          "form": "il [faut] payer"
+        },
+        {
+          "who": {
+            "ru": "нельзя, не надо",
+            "en": "you must not"
+          },
+          "base": "fumer",
+          "form": "il ne [faut] pas fumer"
+        },
+        {
+          "who": {
+            "ru": "запрещено",
+            "en": "it is forbidden"
+          },
+          "base": "entrer",
+          "form": "il est [interdit] d'entrer"
+        },
+        {
+          "who": {
+            "ru": "можно",
+            "en": "you may"
+          },
+          "base": "entrer",
+          "form": "on [peut] entrer"
+        },
+        {
+          "who": {
+            "ru": "не обязательно",
+            "en": "you do not have to"
+          },
+          "base": "venir",
+          "form": "tu n'es pas [obligé] de venir"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Нужно в прошлом и будущем",
+        "en": "In the past and the future"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "было надо",
+            "en": "we had to"
+          },
+          "base": "il faut",
+          "form": "il [fallait]"
+        },
+        {
+          "who": {
+            "ru": "пришлось",
+            "en": "we ended up having to"
+          },
+          "base": "il faut",
+          "form": "il a [fallu]"
+        },
+        {
+          "who": {
+            "ru": "надо будет",
+            "en": "we will have to"
+          },
+          "base": "il faut",
+          "form": "il [faudra]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Il ne faut pas это «нельзя», а не «не обязательно».",
+        "en": "Il ne faut pas is “you must not”, not “you don't have to”."
+      },
+      "example": {
+        "text": "Il ne [faut] pas toucher.",
+        "translation": {
+          "ru": "Трогать нельзя.",
+          "en": "You must not touch it."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После besoin стоит de без артикля: besoin d'aide.",
+        "en": "After besoin comes de with no article: besoin d'aide."
+      },
+      "example": {
+        "text": "Elle a [besoin] d'aide.",
+        "translation": {
+          "ru": "Ей нужна помощь.",
+          "en": "She needs help."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/impersonal/falloir-and-il-faut",
+    "https://elon.io/grammar/french/verbs/present-indicative/devoir"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

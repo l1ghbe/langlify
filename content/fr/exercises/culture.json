@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.culture",
+  "sources": [
+    "https://elon.io/grammar/french/expressions/with-faire",
+    "https://elon.io/grammar/french/texts/dialogue-vacation-plans-a2"
+  ],
+  "exercises": [
+    {
+      "id": "fr-cul-001",
+      "kind": "word",
+      "before": "J'ai ",
+      "after": " deux places pour samedi soir.",
+      "options": [
+        "visité",
+        "réservé",
+        "plu"
+      ],
+      "accepted": [
+        "réservé"
+      ],
+      "translation": {
+        "ru": "Я забронировал два места на субботу вечером.",
+        "en": "I booked two seats for Saturday night."
+      },
+      "reason": {
+        "ru": "Места бронируют: réserver.",
+        "en": "You book seats: réserver."
+      },
+      "mistakes": {
+        "visité": {
+          "ru": "Visiter это «осматривать».",
+          "en": "Visiter is “to visit a place”."
+        },
+        "plu": {
+          "ru": "Plu это «понравилось».",
+          "en": "Plu is “pleased”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-002",
+      "kind": "word",
+      "before": "Ce ",
+      "after": " est de Monet. Regarde les couleurs !",
+      "options": [
+        "spectacle",
+        "concert",
+        "tableau"
+      ],
+      "accepted": [
+        "tableau"
+      ],
+      "translation": {
+        "ru": "Эта картина Моне. Посмотри на цвета!",
+        "en": "This painting is by Monet. Look at the colours!"
+      },
+      "reason": {
+        "ru": "Моне писал картины: tableaux.",
+        "en": "Monet made paintings: tableaux."
+      },
+      "mistakes": {
+        "spectacle": {
+          "ru": "Spectacle это представление.",
+          "en": "Un spectacle is a show."
+        },
+        "concert": {
+          "ru": "Concert это концерт.",
+          "en": "Un concert is a concert."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-003",
+      "kind": "word",
+      "before": "On a attendu une heure dans la ",
+      "after": ".",
+      "options": [
+        "file d'attente",
+        "pièce",
+        "place"
+      ],
+      "accepted": [
+        "file d'attente"
+      ],
+      "translation": {
+        "ru": "Мы час простояли в очереди.",
+        "en": "We waited an hour in the queue."
+      },
+      "reason": {
+        "ru": "Ждут в очереди.",
+        "en": "You wait in a queue."
+      },
+      "mistakes": {
+        "pièce": {
+          "ru": "Pièce это пьеса или комната.",
+          "en": "Une pièce is a play or a room."
+        },
+        "place": {
+          "ru": "С площадью говорят sur la place.",
+          "en": "With a square you say sur la place."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-004",
+      "kind": "word",
+      "before": "Le film m'a beaucoup ",
+      "after": ".",
+      "options": [
+        "aimé",
+        "visité",
+        "plu"
+      ],
+      "accepted": [
+        "plu"
+      ],
+      "translation": {
+        "ru": "Фильм мне очень понравился.",
+        "en": "I liked the film a lot."
+      },
+      "reason": {
+        "ru": "Plaire: il m'a plu.",
+        "en": "Plaire: il m'a plu."
+      },
+      "mistakes": {
+        "aimé": {
+          "ru": "Aimer наоборот: j'ai aimé le film.",
+          "en": "Aimer goes the other way: j'ai aimé le film."
+        },
+        "visité": {
+          "ru": "Visiter это «осматривать».",
+          "en": "Visiter is “to visit”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-005",
+      "kind": "word",
+      "before": "J'ai dormi pendant la pièce, c'était ",
+      "after": ".",
+      "options": [
+        "ennuyeux",
+        "drôle",
+        "gratuit"
+      ],
+      "accepted": [
+        "ennuyeux"
+      ],
+      "translation": {
+        "ru": "Я спал во время пьесы, было скучно.",
+        "en": "I slept during the play, it was boring."
+      },
+      "reason": {
+        "ru": "Уснул, значит скучно.",
+        "en": "You fell asleep, so it was boring."
+      },
+      "mistakes": {
+        "drôle": {
+          "ru": "Drôle это «смешно».",
+          "en": "Drôle is “funny”."
+        },
+        "gratuit": {
+          "ru": "Gratuit это «бесплатно».",
+          "en": "Gratuit is “free”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-006",
+      "kind": "word",
+      "before": "Les rois de France ont habité ce ",
+      "after": ".",
+      "options": [
+        "musée",
+        "château",
+        "concert"
+      ],
+      "accepted": [
+        "château"
+      ],
+      "translation": {
+        "ru": "В этом замке жили короли Франции.",
+        "en": "The kings of France lived in this castle."
+      },
+      "reason": {
+        "ru": "Короли жили в замках.",
+        "en": "Kings lived in castles."
+      },
+      "mistakes": {
+        "musée": {
+          "ru": "В музее не живут.",
+          "en": "Nobody lives in a museum."
+        },
+        "concert": {
+          "ru": "Concert это концерт.",
+          "en": "Un concert is a concert."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-007",
+      "kind": "word",
+      "before": "On a beaucoup ri, la pièce est très ",
+      "after": ".",
+      "options": [
+        "drôle",
+        "ennuyeuse",
+        "longue"
+      ],
+      "accepted": [
+        "drôle"
+      ],
+      "translation": {
+        "ru": "Мы очень смеялись, пьеса очень смешная.",
+        "en": "We laughed a lot, the play is very funny."
+      },
+      "reason": {
+        "ru": "Смеялись, значит drôle.",
+        "en": "You laughed, so drôle."
+      },
+      "mistakes": {
+        "ennuyeuse": {
+          "ru": "Ennuyeuse это «скучная».",
+          "en": "Ennuyeuse is “boring”."
+        },
+        "longue": {
+          "ru": "Longue это «длинная».",
+          "en": "Longue is “long”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-008",
+      "kind": "word",
+      "before": "Il y a une ",
+      "after": " de photos à la mairie.",
+      "options": [
+        "pièce",
+        "exposition",
+        "acteur"
+      ],
+      "accepted": [
+        "exposition"
+      ],
+      "translation": {
+        "ru": "В мэрии проходит фотовыставка.",
+        "en": "There is a photo exhibition at the town hall."
+      },
+      "reason": {
+        "ru": "Фотографии показывают на выставке.",
+        "en": "Photos are shown at an exhibition."
+      },
+      "mistakes": {
+        "pièce": {
+          "ru": "Pièce это пьеса.",
+          "en": "Une pièce is a play."
+        },
+        "acteur": {
+          "ru": "Acteur это актёр.",
+          "en": "Un acteur is an actor."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-009",
+      "kind": "word",
+      "before": "Ce week-end, on va ",
+      "after": " Dijon.",
+      "options": [
+        "plaire",
+        "jouer",
+        "visiter"
+      ],
+      "accepted": [
+        "visiter"
+      ],
+      "translation": {
+        "ru": "На выходных мы поедем смотреть Дижон.",
+        "en": "This weekend we are going to visit Dijon."
+      },
+      "reason": {
+        "ru": "Города осматривают: visiter.",
+        "en": "You visit towns: visiter."
+      },
+      "mistakes": {
+        "plaire": {
+          "ru": "Plaire это «нравиться».",
+          "en": "Plaire is “to please”."
+        },
+        "jouer": {
+          "ru": "Jouer это «играть».",
+          "en": "Jouer is “to play”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-010",
+      "kind": "word",
+      "before": "Quelle belle ",
+      "after": " ! J'ai pleuré à la fin du livre.",
+      "options": [
+        "file",
+        "histoire",
+        "place"
+      ],
+      "accepted": [
+        "histoire"
+      ],
+      "translation": {
+        "ru": "Какая прекрасная история! Я плакал в конце книги.",
+        "en": "What a beautiful story! I cried at the end of the book."
+      },
+      "reason": {
+        "ru": "В книге история: histoire.",
+        "en": "A book tells a story: histoire."
+      },
+      "mistakes": {
+        "file": {
+          "ru": "File это очередь.",
+          "en": "Une file is a queue."
+        },
+        "place": {
+          "ru": "Place это место.",
+          "en": "Une place is a seat."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oui, il pleut beaucoup.",
+        "Non, à gauche.",
+        "Oui, j'ai adoré les acteurs."
+      ],
+      "accepted": [
+        "Oui, j'ai adoré les acteurs."
+      ],
+      "say": "Alors, ça t'a plu ?",
+      "translation": {
+        "ru": "Ну что, понравилось?",
+        "en": "So, did you like it?"
+      },
+      "reason": {
+        "ru": "«Да, актёры просто чудо.»",
+        "en": "“Yes, I loved the actors.”"
+      },
+      "mistakes": {
+        "Oui, il pleut beaucoup.": {
+          "ru": "Это «Да, сильный дождь.» Plu бывает и от pleuvoir.",
+          "en": "This says “Yes, it is raining hard.” Plu can come from pleuvoir too."
+        },
+        "Non, à gauche.": {
+          "ru": "Это «Нет, налево.»",
+          "en": "This says “No, on the left.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Désolée, c'est complet.",
+        "Oui, il a bien joué.",
+        "Non, c'est un tableau."
+      ],
+      "accepted": [
+        "Désolée, c'est complet."
+      ],
+      "say": "Vous avez encore des places pour ce soir ?",
+      "translation": {
+        "ru": "На сегодня ещё есть места?",
+        "en": "Do you still have seats for tonight?"
+      },
+      "reason": {
+        "ru": "«Извините, всё занято.»",
+        "en": "“Sorry, it is full.”"
+      },
+      "mistakes": {
+        "Oui, il a bien joué.": {
+          "ru": "Это «Да, он хорошо сыграл.»",
+          "en": "This says “Yes, he played well.”"
+        },
+        "Non, c'est un tableau.": {
+          "ru": "Это «Нет, это картина.»",
+          "en": "This says “No, it is a painting.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-013",
+      "kind": "listen",
+      "accepted": [
+        "L'exposition finit dans trois jours."
+      ],
+      "extra": [
+        "treize",
+        "position"
+      ],
+      "translation": {
+        "ru": "Выставка заканчивается через три дня.",
+        "en": "The exhibition ends in three days."
+      },
+      "reason": {
+        "ru": "Dans trois jours: через три дня.",
+        "en": "Dans trois jours: in three days."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cul-014",
+      "kind": "listen",
+      "accepted": [
+        "Cette histoire m'a fait rire."
+      ],
+      "extra": [
+        "a",
+        "faire"
+      ],
+      "translation": {
+        "ru": "Эта история меня рассмешила.",
+        "en": "This story made me laugh."
+      },
+      "reason": {
+        "ru": "Faire rire: рассмешить.",
+        "en": "Faire rire: to make somebody laugh."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

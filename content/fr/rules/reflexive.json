@@ -1,0 +1,208 @@
+{
+  "skill": "fr.verb.reflexive",
+  "name": "je me lève",
+  "title": {
+    "ru": "Встаю, моюсь, ложусь",
+    "en": "I get up, I wash, I go to bed"
+  },
+  "idea": {
+    "text": {
+      "ru": "Русское «-ся» во французском стоит впереди и меняется: je me lave, tu te laves.",
+      "en": "Some verbs carry an extra “myself, yourself” in front: je me lave, “I wash myself”."
+    },
+    "example": {
+      "text": "Je [me] lève à sept heures.",
+      "translation": {
+        "ru": "Я встаю в семь.",
+        "en": "I get up at seven."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Утро и вечер: вставать, мыться, одеваться, ложиться.",
+        "en": "Morning and evening: get up, wash, dress, go to bed."
+      },
+      "example": {
+        "text": "Il [se] couche tard.",
+        "translation": {
+          "ru": "Он ложится поздно.",
+          "en": "He goes to bed late."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Друг друга.",
+        "en": "Each other."
+      },
+      "example": {
+        "text": "Ils [s']aiment.",
+        "translation": {
+          "ru": "Они любят друг друга.",
+          "en": "They love each other."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Многие частые глаголы: s'appeler, se promener, s'amuser.",
+        "en": "Many common verbs: s'appeler, se promener, s'amuser."
+      },
+      "example": {
+        "text": "On [s']amuse bien !",
+        "translation": {
+          "ru": "Нам весело!",
+          "en": "We are having fun!"
+        }
+      }
+    }
+  ],
+  "conjugations": [
+    {
+      "persons": [
+        {
+          "word": "je",
+          "meaning": {
+            "ru": "я",
+            "en": "I"
+          },
+          "form": "sg:1"
+        },
+        {
+          "word": "tu",
+          "meaning": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "form": "sg:2"
+        },
+        {
+          "word": "il, elle, on",
+          "meaning": {
+            "ru": "он, она, «мы» в речи",
+            "en": "he, she, and “we” in speech"
+          },
+          "form": "sg:3"
+        },
+        {
+          "word": "nous",
+          "meaning": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "form": "pl:1"
+        },
+        {
+          "word": "vous",
+          "meaning": {
+            "ru": "вы",
+            "en": "you, polite or many"
+          },
+          "form": "pl:2"
+        },
+        {
+          "word": "ils, elles",
+          "meaning": {
+            "ru": "они",
+            "en": "they"
+          },
+          "form": "pl:3"
+        }
+      ],
+      "verbs": [
+        {
+          "verb": "se laver",
+          "meaning": {
+            "ru": "мыться",
+            "en": "to wash"
+          },
+          "note": {
+            "ru": "Перед гласной: m', t', s'.",
+            "en": "Before a vowel: m', t', s'."
+          },
+          "forms": [
+            "[me] lave",
+            "[te] laves",
+            "[se] lave",
+            "[nous] lavons",
+            "[vous] lavez",
+            "[se] lavent"
+          ]
+        },
+        {
+          "verb": "s'habiller",
+          "meaning": {
+            "ru": "одеваться",
+            "en": "to get dressed"
+          },
+          "note": {
+            "ru": "H молчит.",
+            "en": "The h is silent."
+          },
+          "forms": [
+            "[m']habille",
+            "[t']habilles",
+            "[s']habille",
+            "[nous] habillons",
+            "[vous] habillez",
+            "[s']habillent"
+          ]
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Нет» обнимает оба слова: je ne me lève pas.",
+        "en": "“Not” goes around both words: je ne me lève pas."
+      },
+      "example": {
+        "text": "Je ne [me] souviens pas.",
+        "translation": {
+          "ru": "Я не помню.",
+          "en": "I do not remember."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Мою руки: je me lave les mains, с les, а не mes.",
+        "en": "“I wash my hands” is je me lave les mains, with les."
+      },
+      "example": {
+        "text": "Lave-toi [les] mains !",
+        "translation": {
+          "ru": "Помой руки!",
+          "en": "Wash your hands!"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Не все совпадает: se lever это «вставать», без «-ся».",
+        "en": "The verbs do not always match English: je me lève is just “I get up”."
+      },
+      "example": {
+        "text": "Le soleil [se] lève.",
+        "translation": {
+          "ru": "Солнце встаёт.",
+          "en": "The sun is rising."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/reflexive/overview",
+    "https://elon.io/grammar/french/verbs/reflexive/reflexive-proper",
+    "https://elon.io/grammar/french/verbs/reflexive/reciprocal",
+    "https://elon.io/grammar/french/pronouns/reflexive/overview"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

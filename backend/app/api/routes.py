@@ -1,6 +1,5 @@
 """HTTP routes: translate requests into use cases, and results into JSON."""
 
-from dataclasses import asdict
 from datetime import datetime, timedelta
 from typing import Annotated, Any
 
@@ -34,6 +33,7 @@ from app.api.schemas import (
     KeysProgressOut,
     LanguageOut,
     LanguagePageOut,
+    LanguagePlanOut,
     LetterPageOut,
     LevelAnswersIn,
     LevelOut,
@@ -42,8 +42,7 @@ from app.api.schemas import (
     MeUpdate,
     NextTopicOut,
     PartOut,
-    PlanDayOut,
-    PlanOut,
+    PlanTopicOut,
     ReportIn,
     RuleOut,
     SectionOut,
@@ -59,6 +58,7 @@ from app.api.schemas import (
     TopicOut,
     WordListOut,
 )
+from app.config import get_settings
 from app.content import (
     BaseLanguage,
     ChoiceExercise,
@@ -83,12 +83,11 @@ from app.services.exams import (
     set_goal,
 )
 from app.services.home import (
-    DAY_GOAL,
+    LanguagePlan,
     PartProgress,
     is_level,
     read_comparison,
     read_home,
-    read_plan,
     read_tenses,
 )
 from app.services.keys import find_key, list_keys
@@ -116,7 +115,7 @@ from app.services.practice import (
 from app.services.reports import report_mistake
 from app.services.rules import read_page
 from app.services.stories import answer_step, list_stories, read_story, save_step
-from app.speech import recording
+from app.speech import has_recordings, recording
 
 router = APIRouter(prefix="/api")
 
@@ -136,6 +135,8 @@ def read_me(user: UserDep, settings: SettingsDep) -> MeOut:
 def update_me(
     changes: MeUpdate, session: SessionDep, user: UserDep, settings: SettingsDep
 ) -> MeOut:
+    if changes.language is not None and changes.language != user.target_language:
+        raise HTTPException(status_code=409, detail="another_language")
     if changes.target_language is not None:
         try:
             learn_language(session, user, changes.target_language)
@@ -210,27 +211,18 @@ def read_words(
     }
 
 
-@router.get("/plan")
-def read_day_plan(
-    session: SessionDep,
-    user: UserDep,
-    now: NowDep,
-    offset: Annotated[int, Query(ge=-14 * 60, le=14 * 60)] = 0,
-) -> PlanOut:
-    """Yesterday, today and five days ahead. `offset`: minutes from the user's time to UTC."""
-    days = read_plan(session, user, now, timedelta(minutes=offset))
-    return PlanOut(
-        goal=DAY_GOAL, portion=REVIEW_SIZE, days=[PlanDayOut(**asdict(day)) for day in days]
-    )
-
-
 @router.get("/home")
 def read_home_screen(
-    session: SessionDep, user: UserDep, language: BaseLanguageDep, now: NowDep
+    session: SessionDep,
+    user: UserDep,
+    language: BaseLanguageDep,
+    now: NowDep,
+    offset: Annotated[int, Query(ge=-14 * 60, le=14 * 60)] = 0,
 ) -> HomeOut:
+    """`offset`: minutes from the user's time to UTC, so that "today" is the user's own."""
     if user.target_language is None:
         raise HTTPException(status_code=409, detail="no_language")
-    home = read_home(session, user, now)
+    home = read_home(session, user, user.target_language, now, timedelta(minutes=offset))
     keys = list_keys(session, user)
 
     def part(item: PartProgress) -> PartOut:
@@ -256,6 +248,29 @@ def read_home_screen(
             total=sum(item.total for item in parts),
             answered=sum(item.answered for item in parts),
             due=sum(item.due for item in parts),
+        )
+
+    def plan(item: LanguagePlan) -> LanguagePlanOut:
+        part = item.next_part
+        return LanguagePlanOut(
+            language=item.language,
+            level=item.level,
+            done=item.done,
+            due=item.due,
+            due_now=min(item.due, REVIEW_SIZE),
+            due_topics=item.due_topics,
+            next_topic=PlanTopicOut(
+                topic=part.topic.code,
+                name=part.topic.name,
+                level=part.skill.level,
+                has_parts=item.next_has_parts,
+                is_started=item.next_is_started,
+                left=part.total - part.answered,
+            )
+            if part
+            else None,
+            is_level_done=item.is_level_done,
+            is_enough=item.is_enough,
         )
 
     following = home.next_part
@@ -323,6 +338,7 @@ def read_home_screen(
         )
         if hook and hook[1].note
         else None,
+        plan=[plan(item) for item in home.plan],
     )
 
 
@@ -448,19 +464,22 @@ def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
             "say": exercise.say,
         }
     )
+    kind = exercise.kind
+    # Nothing to hear in this language yet, and the text is a secret until the answer. The same
+    # sentence is put together from its translation.
+    if kind == "listen" and not has_recordings(get_settings().content_dir, item.skill.language):
+        kind = "order"
     return ExerciseOut(
         **task,
         id=exercise.id,
         skill=item.skill.code,
         topic=item.topic.name,
-        kind=exercise.kind,
+        kind=kind,
         translation=exercise.translation.in_language(language),
-        is_translation_hidden=exercise.kind in ("listen", "reply")
+        is_translation_hidden=kind in ("listen", "reply")
         # "Mówię, ___ jestem zmęczony": the translation names the missing word, and here the phrase
         # itself says enough. At A0 and A1 the phrase is not clear without it.
-        or (
-            exercise.kind == "word" and item.page == "rule" and item.skill.level not in ("A0", "A1")
-        ),
+        or (kind == "word" and item.page == "rule" and item.skill.level not in ("A0", "A1")),
         state=item.state,
         page=item.page,
     )
