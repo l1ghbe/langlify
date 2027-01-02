@@ -1,6 +1,5 @@
 """What the API receives and returns."""
 
-import datetime as dt
 from collections.abc import Mapping
 from datetime import date, datetime
 from typing import Annotated, Literal, Self, cast
@@ -590,24 +589,6 @@ class StoryStepIn(BaseModel):
     step: int = Field(ge=0)
 
 
-class PlanDayOut(BaseModel):
-    date: dt.date
-    done: int
-    done_topics: list[str]
-    # Phrases that come back on this day. What is late belongs to today.
-    due: int
-    # How many of them had a mistake the last time. The rest were right.
-    mistakes: int
-    due_topics: list[str]
-
-
-class PlanOut(BaseModel):
-    goal: int
-    # One repetition never has more phrases than this.
-    portion: int
-    days: list[PlanDayOut]
-
-
 class FoundKeyOut(BaseModel):
     """What is told only after a guess."""
 
@@ -684,6 +665,31 @@ class GlossaryWordOut(BaseModel):
     base: str | None
 
 
+class PlanTopicOut(BaseModel):
+    topic: str
+    name: str
+    level: str
+    # The address of a part names its level only when the topic has several parts.
+    has_parts: bool
+    is_started: bool
+    left: int
+
+
+class LanguagePlanOut(BaseModel):
+    """What to do today in one language."""
+
+    language: str
+    level: str | None
+    done: int
+    due: int
+    due_now: int
+    due_topics: list[str]
+    next_topic: PlanTopicOut | None
+    is_level_done: bool
+    # Nothing waits, and about ten minutes are behind.
+    is_enough: bool
+
+
 class HomeOut(BaseModel):
     language: str
     letters: str
@@ -701,6 +707,8 @@ class HomeOut(BaseModel):
     stories: list[StoryCardOut]
     keys: KeysProgressOut
     hook: HookOut | None
+    # Every language with answers. The open one is the first.
+    plan: list[LanguagePlanOut]
 
 
 class SkillOut(BaseModel):

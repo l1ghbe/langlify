@@ -25,6 +25,7 @@ import { LanguageScreen } from "./components/LanguageScreen";
 import { KeysScreen } from "./components/KeysScreen";
 import { LevelPrompt, LevelScreen } from "./components/LevelScreen";
 import { LevelTest } from "./components/LevelTest";
+import type { Learn } from "./components/Plan";
 import { Notice } from "./components/Notice";
 import { Practice } from "./components/Practice";
 import { ProfileScreen } from "./components/ProfileScreen";
@@ -73,7 +74,7 @@ interface ContentProps {
   onGoal: (goal: ExamGoal) => void;
   onChange: (changes: MeChanges) => Promise<unknown>;
   onDeleted: () => void;
-  onLearn: (me: Me) => void;
+  onLearn: Learn;
 }
 
 function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted, onLearn }: ContentProps) {
@@ -81,7 +82,7 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted, onLea
   const isPhone = useIsPhone();
   switch (screen.kind) {
     case "home":
-      return <Home home={home} me={me} onStart={onStart} />;
+      return <Home home={home} me={me} onStart={onStart} onLearn={onLearn} />;
     case "section":
       return (
         <SectionScreen
@@ -232,7 +233,7 @@ interface SignedInProps {
   me: Me;
   onSignedOut: () => void;
   /** Another language: other sections, levels and mistakes. */
-  onLearn: (me: Me) => void;
+  onLearn: Learn;
 }
 
 /** Everything after signing in. */
@@ -451,8 +452,8 @@ export function App() {
         <SignedIn
           key={`${me.data.email}-${me.data.target_language}`}
           me={me.data}
-          onLearn={(updated) => {
-            navigate(HOME);
+          onLearn={(updated, path = HOME) => {
+            navigate(path);
             setUser(updated);
           }}
           onSignedOut={() => {

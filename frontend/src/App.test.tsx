@@ -54,6 +54,30 @@ const home: HomeData = {
   stories: [],
   keys: { found: 0, total: 2 },
   hook: null,
+  plan: [
+    {
+      language: "pl",
+      level: "A1",
+      done: 4,
+      due: 0,
+      due_now: 0,
+      due_topics: [],
+      next_topic: { topic: "pl.case.genitive", name: "dopełniacz", level: "A1", has_parts: true, is_started: false, left: 10 },
+      is_level_done: false,
+      is_enough: false,
+    },
+    {
+      language: "de",
+      level: "A2",
+      done: 0,
+      due: 33,
+      due_now: 20,
+      due_topics: ["Präsens", "Zahlen"],
+      next_topic: { topic: "de.verb.perfekt", name: "Perfekt", level: "A2", has_parts: false, is_started: true, left: 7 },
+      is_level_done: false,
+      is_enough: false,
+    },
+  ],
   sections: [
     {
       code: "pl.cases",
@@ -97,17 +121,6 @@ beforeEach(() => {
     { code: "de", name: "Deutsch", title: { ru: "Немецкий", en: "German" }, hello: "Hallo!", about: { ru: "Начало", en: "The start" }, flag: { direction: "rows", bands: [{ color: "#000000", size: 1 }, { color: "#DD0000", size: 1 }] }, fact: { ru: "Самый частый в ЕС", en: "Most common in the EU" } },
   ]);
   vi.spyOn(api, "home").mockResolvedValue(home);
-  const free = { done: 0, done_topics: [], due: 0, mistakes: 0, due_topics: [] };
-  vi.spyOn(api, "plan").mockResolvedValue({
-    goal: 15,
-    portion: 20,
-    days: [
-      { ...free, date: "2026-12-27" },
-      { ...free, date: "2026-12-28", done: 3, done_topics: ["biernik"] },
-      { ...free, date: "2026-12-29", due: 25, mistakes: 0, due_topics: ["biernik", "dom"] },
-      { ...free, date: "2026-12-30" },
-    ],
-  });
   vi.spyOn(api, "due").mockResolvedValue([]);
   vi.spyOn(api, "rule").mockImplementation(async (code) => ({
     kind: "words",
@@ -447,33 +460,38 @@ test("a long section opens on the level of the user", async () => {
   expect(screen.queryByRole("link", { name: /słowo4/ })).toBeNull();
 });
 
-test("a day of the week tells what comes back and why", async () => {
-  HTMLDialogElement.prototype.showModal = function showModal() {
-    this.open = true;
-  };
-  HTMLDialogElement.prototype.close = function close() {
-    this.open = false;
-    this.dispatchEvent(new Event("close"));
-  };
+test("the plan says what to do today in every language, and opens it there", async () => {
+  const learn = vi.spyOn(api, "learn").mockResolvedValue({ ...me, target_language: "de", level: "A2" });
   renderApp();
-  expect(await screen.findByText("Завтра: повторить 25 фраз")).toBeTruthy();
-  await userEvent.click(screen.getByRole("button", { name: "Завтра: Повторить 25 фраз" }));
-  const tomorrow = screen.getByRole("dialog", { name: "Завтра" });
-  expect(tomorrow.textContent).toContain("29 декабря");
-  expect(tomorrow.textContent).toContain("Здесь всё было верно");
-  expect(within(tomorrow).getAllByRole("listitem").map((item) => item.textContent)).toEqual([
-    "biernik",
-    "dom",
-  ]);
-  await userEvent.click(within(tomorrow).getByRole("button", { name: "Закрыть" }));
-  expect(screen.queryByRole("dialog")).toBeNull();
-  await userEvent.click(screen.getByRole("button", { name: "Сегодня: Пройдено 3 фразы" }));
-  expect(screen.getByRole("dialog").textContent).toContain("Цель на день: 15");
+  const plan = await screen.findByRole("region", { name: "План на сегодня" });
+  const [polish, german] = within(plan).getAllByRole("heading", { level: 3 }).map((title) => title.parentElement as HTMLElement);
+  expect(polish?.textContent).toContain("dopełniaczНовая тема");
+  expect(polish?.textContent).toContain("Сегодня пройдено 4 фразы");
+  // The open language has links. The address names the level of a topic with several parts.
+  expect(within(polish as HTMLElement).getByRole("link").getAttribute("href")).toBe("/pl/case/genitive/a1");
+
+  expect(german?.textContent).toContain("НемецкийA2");
+  expect(german?.textContent).toContain("Повторить 20 фразPräsens · Zahlen");
+  await userEvent.click(within(german as HTMLElement).getByRole("button", { name: /Perfekt.*Осталось 7 фраз/ }));
+  expect(learn.mock.calls[0]?.[0]).toBe("de");
+  await waitFor(() => expect(window.location.pathname).toBe("/de/verb/perfekt/practice"));
+});
+
+test("the plan has an end, and a new user has none", async () => {
+  const [polish] = home.plan;
+  vi.spyOn(api, "home").mockResolvedValue({ ...home, plan: polish ? [{ ...polish, done: 15, is_enough: true }] : [] });
+  const { unmount } = renderApp();
+  expect(await screen.findByText(/На сегодня хватит/)).toBeTruthy();
+  unmount();
+  vi.spyOn(api, "home").mockResolvedValue({ ...home, plan: [] });
+  renderApp();
+  expect(await screen.findByRole("heading", { level: 1 })).toBeTruthy();
+  expect(screen.queryByText("План на сегодня")).toBeNull();
 });
 
 test("practice leads on to the next topic", async () => {
   renderApp();
-  await screen.findByText("Завтра: повторить 25 фраз");
+  await screen.findByText("План на сегодня");
   await userEvent.click(screen.getByRole("link", { name: /biernik.*4 из 10/ }));
   expect((await screen.findByRole("link", { name: "← Падежи" })).getAttribute("href")).toBe(
     "/pl/cases",

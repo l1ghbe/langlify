@@ -31,6 +31,7 @@ const home: HomeData = {
   stories: [],
   keys: { found: 0, total: 0 },
   hook: null,
+  plan: [],
 };
 const question = (id: string, prompt: string | null, options: string[]) => ({
   id,
