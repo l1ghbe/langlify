@@ -1,0 +1,932 @@
+/* The look of a phone, in a dark and a light theme. A wide screen takes nothing from this file.
+   The width is the same as in phone.ts. */
+@media (max-width: 599px) {
+  :root {
+    --ground: #08261d;
+    --text: #eef6f2;
+    --soft: #a3bdb1;
+    --accent: #ffb0d0;
+    --fill: #ffb0d0;
+    --on-fill: #3a0b20;
+    --solid: #eef6f2;
+    --on-solid: #0c3427;
+    --go: #ffb0d0;
+    --on-go: #3a0b20;
+    --field: #eef6f2;
+    --on-field: #0c3427;
+    --tint: 163 189 177;
+    --shade: 163 189 177;
+    /* The coloured top of a screen, its title and its notes. */
+    --top: #11483a;
+    --on-top: #eef6f2;
+    --top-title: #ffb0d0;
+    --top-soft: #b9d3c8;
+    --tile: #123b2e;
+    --pick: #174a3a;
+    --on-pick: #eef6f2;
+    --right: #cfe5dc;
+    --on-right: #0c3427;
+    --wrong: #5a2039;
+    --on-wrong: #ffe6ef;
+    color-scheme: dark;
+  }
+
+  :root[data-theme="light"] {
+    --ground: #ffffff;
+    --text: #14382c;
+    --soft: #566b62;
+    --accent: #0c4634;
+    --on-fill: #3a0b20;
+    --solid: #0c4634;
+    --on-solid: #ffffff;
+    --go: #0c4634;
+    --on-go: #ffffff;
+    --field: #ffffff;
+    --on-field: #14382c;
+    --tint: 12 70 52;
+    --shade: 12 70 52;
+    --top: #ffb0d0;
+    --on-top: #3a0b20;
+    --top-title: #3a0b20;
+    --top-soft: #702544;
+    --tile: #edf4f0;
+    --pick: #ffd9e8;
+    --on-pick: #3a0b20;
+    --right: #0c4634;
+    --on-right: #ffffff;
+    --wrong: #ffd9e8;
+    --on-wrong: #3a0b20;
+    color-scheme: light;
+  }
+
+  /* Before signing in there is one look on every screen. */
+  :root:has(.auth) {
+    --ground: var(--green);
+    --text: white;
+    --soft: var(--mint);
+    --accent: var(--pink);
+    --fill: var(--pink);
+    --on-fill: var(--green);
+    --go: white;
+    --on-go: var(--green);
+    --field: white;
+    --on-field: var(--green);
+    --tint: 255 176 208;
+  }
+
+  :focus-visible {
+    outline-color: var(--text);
+  }
+
+  .select-list,
+  .word-card {
+    color: #0c3427;
+  }
+
+  /* --- What every screen has --- */
+
+  .page {
+    padding: 12px 20px calc(20px + env(safe-area-inset-bottom));
+  }
+
+  .page > header {
+    min-height: 48px;
+    color: var(--text);
+  }
+
+  .learned {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 48px;
+    font-size: var(--size-text);
+    font-weight: 600;
+  }
+
+  .learned .flag {
+    width: 28px;
+    height: 20px;
+    border: 0;
+    border-radius: 5px;
+    box-shadow: 0 0 0 1px rgb(0 0 0 / 0.15);
+  }
+
+  :is(.flag, .flag-wide) {
+    border-color: rgb(var(--tint) / 0.35);
+  }
+
+  .flag-wide {
+    border: 1px solid rgb(var(--tint) / 0.35);
+  }
+
+  .learned-level {
+    color: var(--soft);
+  }
+
+  .account .select-button {
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    margin-right: -4px;
+    padding: 0;
+  }
+
+  .account :is(.account-name, .select-button .chevron) {
+    display: none;
+  }
+
+  .account .avatar {
+    width: 40px;
+    height: 40px;
+    border: 2px solid currentcolor;
+    border-radius: 50%;
+    background: none;
+    color: inherit;
+  }
+
+  .select-list {
+    right: 0;
+  }
+
+  .primary,
+  .secondary {
+    min-height: 56px;
+    border-radius: 28px;
+  }
+
+  .secondary {
+    border-color: rgb(var(--tint) / 0.5);
+  }
+
+  .secondary.listen {
+    width: 48px;
+    min-height: 48px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--tile);
+    color: var(--accent);
+  }
+
+  .tabs.bar {
+    padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
+    border-top-color: rgb(var(--tint) / 0.25);
+  }
+
+  .bar .tab {
+    flex-direction: column;
+    gap: 2px;
+    min-height: 50px;
+    padding: 0;
+    color: var(--soft);
+    font-size: 14px;
+    font-weight: 550;
+  }
+
+  .bar .tab[aria-current] {
+    color: var(--accent);
+    font-weight: 700;
+  }
+
+  .bar .tab-block {
+    display: none;
+  }
+
+  /* --- The coloured top and the sheet under it --- */
+
+  .page:has(.phone-home) > header {
+    margin: -12px -20px 0;
+    padding: 12px 20px 0;
+    background: var(--top);
+    color: var(--on-top);
+  }
+
+  .page:has(.phone-home) .learned-level {
+    color: var(--top-soft);
+  }
+
+  .top {
+    margin-inline: -20px;
+    padding: 12px 20px 48px;
+    background: var(--top);
+    color: var(--on-top);
+    font-size: var(--size-text);
+    line-height: 27px;
+  }
+
+  .top-phrase,
+  .phone-home .top .today h1 {
+    margin: 0;
+    font-family: "Sofia Sans Variable", sans-serif;
+    font-size: min(60px, calc((100vw - 48px) / (var(--letters, 8) * 0.56)));
+    font-style: italic;
+    font-weight: 750;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+    color: var(--top-title);
+  }
+
+  .top-phrase[data-size="middle"],
+  .phone-home .top .today h1 {
+    font-size: min(46px, calc((100vw - 48px) / (var(--letters, 8) * 0.56)));
+  }
+
+  .top-phrase[data-size="long"] {
+    font-size: min(36px, calc((100vw - 48px) / (var(--letters, 8) * 0.56)));
+    line-height: 1.14;
+  }
+
+  .top-phrase:not(:has(.mark)) {
+    font-style: normal;
+  }
+
+  .top-phrase .mark {
+    padding: 0 0.1em 0.04em;
+    line-height: 1.02;
+    border-radius: 0.14em;
+  }
+
+  .phone-home .top {
+    padding-top: 20px;
+  }
+
+  .phone-home .top p {
+    margin: 14px 0 0;
+  }
+
+  .top-question {
+    display: block;
+  }
+
+  .phone-home .top .primary {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 18px;
+  }
+
+  .phone-home .top .quiet {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 8px;
+    color: var(--on-top);
+  }
+
+  .phone-home .today {
+    padding: 0;
+  }
+
+  .phone-home .today-side {
+    display: none;
+  }
+
+  .top-sheet {
+    position: relative;
+    flex: 1;
+    margin: -28px -20px 0;
+    padding: 20px 20px 24px;
+    border-radius: 28px 28px 0 0;
+    background: var(--ground);
+  }
+
+  /* --- Home --- */
+
+  .page:has(.phone-home) main,
+  .phone-home {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 0;
+    padding: 0;
+  }
+
+  .shorts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .shorts:empty {
+    display: none;
+  }
+
+  .short {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 0 14px;
+    border-radius: 26px;
+    background: var(--tile);
+    font-size: 18px;
+    font-weight: 650;
+  }
+
+  .short > svg {
+    flex: none;
+  }
+
+  .short > span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .stage-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 24px;
+  }
+
+  .stage-head h2 {
+    color: var(--text);
+    font-size: 21px;
+    line-height: 27px;
+  }
+
+  .stage-head > span {
+    flex: none;
+    color: var(--soft);
+  }
+
+  .phone-home .steps {
+    overflow: visible;
+  }
+
+  .phone-home .step {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 0 16px;
+    align-items: center;
+    min-height: 70px;
+    padding-block: 9px;
+  }
+
+  .phone-home .step-mark {
+    grid-row: 1 / span 2;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--tile);
+    color: var(--text);
+  }
+
+  .phone-home .step-mark > svg {
+    display: block;
+  }
+
+  .phone-home .step-mark:empty::after {
+    content: attr(data-letter);
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .phone-home .step-done {
+    background: var(--fill);
+    color: var(--on-fill);
+  }
+
+  .phone-home .step-next .step-mark {
+    box-shadow: inset 0 0 0 3px var(--accent);
+  }
+
+  .phone-home li:not(:last-child) > .step::before {
+    top: 62px;
+    bottom: -6px;
+    left: calc(22.5px + var(--row-space));
+    width: 3px;
+    background: rgb(var(--tint) / 0.3);
+  }
+
+  .phone-home .step-name {
+    align-self: end;
+    color: var(--text);
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 25px;
+  }
+
+  .phone-home .step-question {
+    grid-column: 2;
+    align-self: start;
+    color: var(--soft);
+    font-size: var(--size-small);
+    line-height: 22px;
+  }
+
+  /* The mark says it already. */
+  .phone-home .step .topic-state {
+    display: none;
+  }
+
+  .whole-way {
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  .phone-home .goal {
+    margin-top: 24px;
+    font-size: var(--size-text);
+  }
+
+  .phone-home .home-links {
+    gap: 0;
+    margin-top: 28px;
+  }
+
+  .phone-home .keys-link {
+    padding: 16px 0;
+    border: 0;
+    border-top: 1px solid rgb(var(--tint) / 0.25);
+    border-radius: 0;
+  }
+
+  .phone-home .keys-link-name {
+    color: var(--text);
+    font-family: inherit;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 27px;
+  }
+
+  .phone-home .hook-link .keys-link-name {
+    font-style: italic;
+  }
+
+  .phone-home .keys-link-about {
+    color: var(--soft);
+  }
+
+  .phone-home .keys-link-count {
+    font-family: inherit;
+    font-size: var(--size-text);
+    font-weight: 650;
+  }
+
+  .phone-home .language-link .flag {
+    width: 42px;
+    height: 28px;
+  }
+
+  .phone-home .level-picker {
+    margin-top: 12px;
+  }
+
+  /* --- A topic --- */
+
+  .page:has(.top-head) {
+    padding-top: 0;
+  }
+
+  .page:has(.top-head) > header {
+    display: none;
+  }
+
+  .top-head {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr) 48px;
+    align-items: center;
+    padding: 8px 12px 0;
+    font-weight: 650;
+  }
+
+  .top-head > span {
+    overflow: hidden;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .top-button {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+  }
+
+  .phone-rule {
+    flex: 1;
+    gap: 0;
+    padding: 0;
+  }
+
+  .phone-rule > .top {
+    padding-top: 0;
+  }
+
+  .parts-tabs {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 -8px 20px;
+  }
+
+  .parts-tabs button {
+    min-width: 48px;
+    min-height: 48px;
+    padding: 0 8px;
+    border: 0;
+    background: none;
+    color: var(--top-soft);
+    font-size: 18px;
+    font-weight: 550;
+  }
+
+  .parts-tabs button[aria-selected="true"] {
+    color: var(--on-top);
+    font-weight: 700;
+    text-decoration: underline 3px;
+    text-decoration-color: var(--top-title);
+    text-underline-offset: 12px;
+  }
+
+  .top-say {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 48px;
+    margin-top: 14px;
+  }
+
+  .top-say .secondary.listen {
+    background: var(--go);
+    color: var(--on-go);
+  }
+
+  .phone-rule > .top-sheet {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    outline-offset: -3px;
+  }
+
+  .phone-rule section h2 {
+    margin-bottom: 10px;
+    color: var(--text);
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .rule > header {
+    margin: 0 -20px;
+    padding: 8px 20px 28px;
+  }
+
+  .top-head + .rule > header {
+    background: var(--top);
+    color: var(--on-top);
+  }
+
+  .top-head + .rule:not(.phone-rule) {
+    padding-top: 0;
+    gap: 28px;
+  }
+
+  /* The name stands next to the arrow already. */
+  .top-head + .rule .rule-name {
+    font-family: inherit;
+    font-size: min(46px, calc((100vw - 48px) / (var(--letters, 8) * 0.56)));
+    font-style: italic;
+    font-weight: 750;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--top-title);
+  }
+
+  .top-head + .rule .rule-title {
+    margin: 4px 0 10px;
+    color: var(--top-soft);
+  }
+
+  /* What is in the learned language is in italics, and the explanations are not. */
+  .example-text,
+  .rule :is(.points, .words) .example-text,
+  .forms,
+  .wide-table .forms,
+  .signal {
+    color: var(--text);
+    font-family: "Sofia Sans Variable", sans-serif;
+    font-size: 21px;
+    font-style: italic;
+    font-weight: 650;
+    line-height: 29px;
+    letter-spacing: 0;
+  }
+
+  .signal,
+  .words .signal {
+    font-size: var(--size-name);
+    line-height: 31px;
+  }
+
+  .forms {
+    font-size: 23px;
+  }
+
+  .form-base {
+    color: var(--soft);
+  }
+
+  .rule .mark {
+    padding: 0 0.16em 0.04em;
+    line-height: 1.15;
+    border-radius: 0.2em;
+  }
+
+  .rule .top-sheet .mark,
+  .rule .words .mark {
+    background: var(--fill);
+    color: var(--on-fill);
+  }
+
+  .endings-table th,
+  .endings-table td {
+    padding-block: 12px;
+    border-top-color: rgb(var(--tint) / 0.22);
+  }
+
+  .rule > section {
+    border-top-width: 1px;
+    border-top-color: rgb(var(--tint) / 0.25);
+  }
+
+  .contrast {
+    border-left: 0;
+    border-radius: 16px;
+    padding: 12px 16px 14px;
+    background: var(--tile);
+  }
+
+  .rule-start {
+    margin-inline: -20px;
+    padding: 12px 20px;
+  }
+
+  .rule-start .primary {
+    max-width: none;
+  }
+
+  /* --- An exercise --- */
+
+  .page:has(.practice-head) {
+    padding-top: 4px;
+  }
+
+  .page:has(.practice-head) > header {
+    display: none;
+  }
+
+  .practice-head {
+    grid-template-columns: 48px minmax(0, 1fr) auto;
+    gap: 8px;
+    min-height: 56px;
+    margin-left: -12px;
+  }
+
+  .practice-left {
+    min-width: 28px;
+    text-align: right;
+    font-size: var(--size-text);
+  }
+
+  .story-progress {
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+    background: rgb(var(--tint) / 0.22);
+  }
+
+  .practice-head + .topic {
+    display: none;
+  }
+
+  .practice-head ~ .exercise {
+    gap: 20px;
+    padding-top: clamp(12px, 7vh, 64px);
+  }
+
+  .exercise .phrase {
+    margin-top: 0;
+    color: var(--text);
+    font-weight: 850;
+    font-size: min(88px, var(--fit));
+    line-height: 1.02;
+    letter-spacing: 0.01em;
+  }
+
+  /* The phrase first, its meaning under it. */
+  .exercise:not(.sentence) .phrase-side {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .exercise:not(.sentence) .phrase-side > :is(.phrase, .reply-said) {
+    order: -1;
+  }
+
+  .exercise .phrase-side > .translation:not(.sentence-task) {
+    margin-top: 16px;
+    color: var(--soft);
+    font-size: 20px;
+    line-height: 28px;
+  }
+
+  .exercise .phrase-side > .sentence-task {
+    color: var(--text);
+  }
+
+  .exercise .phrase-side > .listen {
+    order: 1;
+    align-self: flex-start;
+  }
+
+  /* One text that breaks at any space. The gap has the width of the longest answer, so nothing
+     moves to another line when the answer comes. */
+  .phrase .line {
+    display: inline;
+    white-space: normal;
+  }
+
+  .line-word {
+    white-space: nowrap;
+  }
+
+  .slot {
+    min-width: calc(var(--slot, 0.4) * 1em + 0.1em);
+    border-radius: 0.14em;
+  }
+
+  .slot:not(.slot-filled) {
+    background: var(--pick);
+    color: transparent;
+    box-shadow: inset 0 0 0 3px var(--accent);
+  }
+
+  .slot-filled {
+    background: var(--solid);
+    color: var(--on-solid);
+  }
+
+  .practice-head ~ .exercise .feedback {
+    min-height: 0;
+  }
+
+  .answer-side:not([data-answer]) .feedback {
+    color: var(--soft);
+  }
+
+  .answer-side:not([data-answer]) > :is(.actions, .report) {
+    display: none;
+  }
+
+  .endings {
+    grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+  }
+
+  .endings .ending,
+  .replies .ending {
+    border: 0;
+    border-radius: 24px;
+    background: var(--pick);
+    color: var(--on-pick);
+  }
+
+  .endings .ending {
+    font-size: min(54px, calc(80px / var(--width, 1)));
+    font-weight: 850;
+  }
+
+  /* Words stand in a row while they fit, and go to the next one when they do not. */
+  .endings-words {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .endings-words .ending {
+    flex: 1 1 auto;
+    height: 72px;
+    min-width: 88px;
+    padding: 0 16px 6px;
+    font-size: min(36px, calc((100vw - 80px) / var(--width, 1)));
+  }
+
+  /* The answer comes as a sheet from the bottom, with "Next" always in the same place. */
+  .answer-side[data-answer] {
+    --text: var(--on-right);
+    --accent: var(--on-right);
+    --soft: var(--on-right);
+    --tint: 12 70 52;
+    margin: 0 -20px calc(-20px - env(safe-area-inset-bottom));
+    padding: 20px 20px calc(12px + env(safe-area-inset-bottom));
+    border-radius: 28px 28px 0 0;
+    background: var(--right);
+    color: var(--on-right);
+    --go: var(--green);
+    --on-go: white;
+    animation: rise var(--time-content) var(--ease) backwards;
+  }
+
+  :root[data-theme="light"] .answer-side[data-answer="right"] {
+    --go: var(--pink);
+    --on-go: #3a0b20;
+    --tint: 207 229 220;
+  }
+
+  .answer-side[data-answer="wrong"] {
+    --text: var(--on-wrong);
+    --accent: var(--on-wrong);
+    --soft: var(--on-wrong);
+    --go: var(--pink);
+    --on-go: #3a0b20;
+    --tint: 255 176 208;
+    background: var(--wrong);
+    color: var(--on-wrong);
+  }
+
+  :root[data-theme="light"] .answer-side[data-answer="wrong"] {
+    --go: #3a0b20;
+    --on-go: white;
+    --tint: 58 11 32;
+  }
+
+  .answer-side[data-answer="right"] > :is(.endings, .replies, .typed) {
+    display: none;
+  }
+
+  .answer-side[data-answer="wrong"] .endings:not(.endings-words) .ending {
+    height: 52px;
+    padding-bottom: 4px;
+    font-size: 32px;
+  }
+
+  .answer-side[data-answer="wrong"] .endings-words .ending {
+    height: 48px;
+    font-size: 26px;
+  }
+
+  .answer-side[data-answer] .endings-words {
+    gap: 8px;
+  }
+
+  .answer-side[data-answer="wrong"] .ending {
+    background: rgb(var(--tint) / 0.12);
+    color: inherit;
+  }
+
+  .answer-side[data-answer="wrong"] .ending[data-result="right"] {
+    background: var(--on-wrong);
+    color: var(--wrong);
+  }
+
+  .answer-side .secondary.listen {
+    width: 56px;
+    min-height: 56px;
+    background: rgb(var(--tint) / 0.14);
+  }
+
+  /* On a short phone the reason scrolls, and "Next" stays in sight. */
+  .answer-side .actions:not(.hidden) {
+    position: sticky;
+    bottom: 0;
+    z-index: 1;
+    margin-block: -8px;
+    padding-block: 8px;
+    background: inherit;
+  }
+
+  .answer-side .report {
+    margin: -6px 0 0;
+  }
+}
+
+/* A short phone: the phrase and the answers have to be seen together. */
+@media (max-width: 599px) and (max-height: 740px) {
+  .practice-head ~ .exercise {
+    gap: 12px;
+    padding-top: 4px;
+  }
+
+  .exercise .phrase {
+    font-size: min(64px, var(--fit));
+  }
+
+  .exercise .phrase-side > .translation:not(.sentence-task) {
+    margin-top: 10px;
+  }
+
+  .exercise .word-tip {
+    display: none;
+  }
+}

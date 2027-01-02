@@ -2,6 +2,7 @@ import { keepPreviousData, useQuery, useQueryClient } from "@tanstack/react-quer
 import { useEffect, useState } from "react";
 import { api, type Exercise } from "../api/client";
 import { useI18n } from "../i18n";
+import { useIsPhone } from "../phone";
 import { HOME, Link } from "../router";
 import { warmUpVoices } from "../speech";
 import { useTargetLanguage } from "../targetLanguage";
@@ -9,6 +10,7 @@ import { BackLink } from "./BackLink";
 import { EndingExercise } from "./EndingExercise";
 import { Finish, type Learned } from "./Finish";
 import { Notice } from "./Notice";
+import { PhoneBack } from "./PhoneTop";
 import { ReplyExercise } from "./ReplyExercise";
 import { RuleDialog } from "./RuleDialog";
 import { SentenceExercise } from "./SentenceExercise";
@@ -83,6 +85,7 @@ export function Practice({ skillCode, isShort = false, isMore = false, back, fol
   const { t, plural, language } = useI18n();
   const targetLanguage = useTargetLanguage();
   const queryClient = useQueryClient();
+  const isPhone = useIsPhone();
   useEffect(warmUpVoices, []);
   const practice = useQuery({
     queryKey: ["practice", skillCode, isShort, isMore, language],
@@ -235,13 +238,22 @@ export function Practice({ skillCode, isShort = false, isMore = false, back, fol
     <>
       {back && (
         <div className="practice-head">
-          <BackLink href={back.href} title={skillCode ? t(current.page) : back.title} />
+          {isPhone ? (
+            <PhoneBack href={back.href} title={back.title} isCross />
+          ) : (
+            <BackLink href={back.href} title={skillCode ? t(current.page) : back.title} />
+          )}
           <progress
             className="story-progress"
             aria-label={plural("left", queue.length - index)}
             value={index}
             max={queue.length}
           />
+          {isPhone && (
+            <b className="practice-left" aria-hidden="true">
+              {queue.length - index}
+            </b>
+          )}
         </div>
       )}
       <div className="topic">

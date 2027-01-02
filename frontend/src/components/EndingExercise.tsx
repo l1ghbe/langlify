@@ -4,6 +4,7 @@ import { api, type Exercise } from "../api/client";
 import { useMeasured, widthOf } from "../fit";
 import { useI18n } from "../i18n";
 import { useOptionKeys } from "../optionKeys";
+import { useIsPhone } from "../phone";
 import { useTargetLanguage } from "../targetLanguage";
 import { useWordHelp } from "../words";
 import { Feedback, NextActions } from "./Answered";
@@ -32,6 +33,8 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
   const help = useWordHelp();
   const slot = useRef<HTMLSpanElement>(null);
   const endings = useRef<HTMLDivElement>(null);
+  /** Where the buttons were: a phone takes them away when the answer comes. */
+  const places = useRef<DOMRect[]>([]);
   const [typed, setTyped] = useState("");
   // Somebody without the letters of this language on the keyboard is not stuck.
   const [isChoosing, setIsChoosing] = useState(!isTyped);
@@ -42,9 +45,14 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
   const isCorrect = result?.verdict === "correct";
   const shown = result?.accepted;
 
+  const choose = (option: string) => {
+    places.current = [...(endings.current?.children ?? [])].map((button) => button.getBoundingClientRect());
+    attempt.mutate(option);
+  };
+
   useOptionKeys(exercise.options.length, isChoosing && !result && !attempt.isPending, (index) => {
     const option = exercise.options[index];
-    if (option !== undefined) attempt.mutate(option);
+    if (option !== undefined) choose(option);
   });
 
   const send = (event: FormEvent) => {
@@ -56,9 +64,8 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
   // here we only measure where it starts.
   useLayoutEffect(() => {
     if (!shown || !slot.current) return;
-    const button = endings.current?.children[exercise.options.indexOf(shown)];
-    if (!button) return;
-    const from = button.getBoundingClientRect();
+    const from = places.current[exercise.options.indexOf(shown)];
+    if (!from) return;
     const to = slot.current.getBoundingClientRect();
     const { style } = slot.current;
     style.setProperty("--from-x", `${from.x + from.width / 2 - (to.x + to.width / 2)}px`);
@@ -79,29 +86,41 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
   // The longest line that cannot be broken decides how large the letters may be. Every option is
   // measured, so the size is the same before and after the answer.
   const option = useMeasured(() => Math.max(...exercise.options.map(widthOf)));
-  const width = useMeasured(() =>
-    Math.max(
+  // A phone breaks the phrase at any space, so only the word with the gap has to fit in a line.
+  // A long phrase gets smaller letters, and it takes about three lines.
+  const tail = after.split(" ")[0] ?? "";
+  const isPhone = useIsPhone();
+  const width = useMeasured(() => {
+    if (isPhone) {
+      const word = widthOf(exercise.before.slice(split)) + slotWidth(option) + widthOf(tail);
+      const rest = `${exercise.before.slice(0, split)}${after.slice(tail.length)}`;
+      return Math.max(word, (word + widthOf(rest)) / 2.6, ...rest.split(" ").map(widthOf));
+    }
+    return Math.max(
       widthOf(exercise.before.slice(split)) + slotWidth(option) + widthOf(after),
       startLetters * LETTER,
       ...exercise.before.slice(0, split).split(" ").map(widthOf),
-    ),
-  );
+    );
+  });
 
   return (
     <section className="exercise">
       <div className="phrase-side">
         <Translation exercise={exercise} isAnswered={Boolean(result)} />
-        <h1 {...help} className="phrase" lang={language} style={{ "--width": width } as CSSProperties}>
+        <h1 {...help} className="phrase" lang={language} style={{ "--width": width, "--slot": option } as CSSProperties}>
           <span className="line line-start">{exercise.before.slice(0, split)}</span>
           <span className="line">
-            {exercise.before.slice(split)}
-            <span
-              ref={slot}
-              className={result ? `slot slot-filled ${isCorrect ? "slot-right" : "slot-calm"}` : "slot"}
-            >
-              {shown ?? <span aria-label={t(isWord ? "emptyWord" : "emptyEnding")}>?</span>}
+            <span className="line-word">
+              {exercise.before.slice(split)}
+              <span
+                ref={slot}
+                className={result ? `slot slot-filled ${isCorrect ? "slot-right" : "slot-calm"}` : "slot"}
+              >
+                {shown ?? <span aria-label={t(isWord ? "emptyWord" : "emptyEnding")}>?</span>}
+              </span>
+              {tail}
             </span>
-            {after}
+            {after.slice(tail.length)}
           </span>
         </h1>
         <WordTip />
@@ -109,7 +128,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
         {exercise.say && !result && <ListenButton text={exercise.say} />}
       </div>
 
-      <div className="answer-side">
+      <div className="answer-side" data-answer={result && (result.verdict === "correct" ? "right" : "wrong")}>
         <Feedback
           result={result}
           isError={attempt.isError}
@@ -156,7 +175,7 @@ export function EndingExercise({ exercise, isTyped = false, isLast, onNext, onOp
               aria-pressed={attempt.variables === ending && !attempt.isError}
               data-result={result && (ending === shown ? "right" : attempt.variables === ending ? "wrong" : "other")}
               disabled={attempt.isPending || Boolean(result)}
-              onClick={() => attempt.mutate(ending)}
+              onClick={() => choose(ending)}
             >
               {ending}
             </button>

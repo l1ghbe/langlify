@@ -754,6 +754,26 @@ are compact: only a topic in progress shows its example.
 type, a corrected mistake first. Under it are true numbers: how many phrases, how many were right at
 first try, how many come back tomorrow. Then one main button, the next topic, and quiet links.
 
+### The phone look
+
+A phone has its own layout and two themes, a dark and a light one. It follows the system, and the settings
+can fix one of them. A wide screen keeps the green look for now and will follow later.
+
+- **One thing to do.** The coloured top of the home screen has one phrase, its topic and one button. Under it
+  are two short ways (what comes back, or one minute, and a story) and the steps of the open stage. The whole
+  way opens with a button.
+- **The title is a phrase, not a term.** "Piję kaw[ę]" says at once what the topic teaches. The name and the
+  question stand under it in small letters. The phrase is the example of the topic, in italics.
+- **Italics are the learned language**, upright letters are explanations. The large condensed letters stay
+  only in exercises, where the phrase is the main thing on the screen.
+- **A topic has four parts**, one at a time: idea, forms, traps, phrases. Over an exercise the whole rule is
+  open, because somebody looks for one word there.
+- **An exercise:** the phrase at the top, the answers under the thumb. After an answer a coloured sheet comes
+  from the bottom with the reason, and "Next" is always in the same place.
+- Pink no longer marks everything. It marks endings, the chosen thing and the main button of the dark theme.
+- All colours are roles (`--ground`, `--text`, `--accent`, `--fill`, `--go`) in `styles.css`; `phone.css` only
+  gives them other values.
+
 ### Motion
 
 The app teaches how the end of a word changes, so the letters themselves move. This is its own
@@ -911,7 +931,7 @@ comes right after sign-up.
 | Sign-up | Name, email, password. The language of explanations can be chosen here, because nothing is known about the user yet |
 | Sign-in | Email and password. A wrong email and a wrong password give the same message |
 | Profile | Name, first letter, level and goal, what has been learned |
-| Settings | Language of explanations, language of buttons, motion (as the system, on, off), sound after an answer (on, off), password, delete the account |
+| Settings | Language of explanations, language of buttons, theme on a phone (as the system, light, dark), motion (as the system, on, off), sound after an answer (on, off), password, delete the account |
 
 **The header.** An icon and the name of the user take the place of the language select. They open a
 menu: "Profile", "Settings", "Sign out". It follows the rules of "Controls". The final layout is

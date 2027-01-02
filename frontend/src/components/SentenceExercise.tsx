@@ -255,7 +255,7 @@ export function SentenceExercise({ exercise, isLast, onNext, onOpenRule }: Props
           </>
         )}
       </div>
-      <div className="answer-side">
+      <div className="answer-side" data-answer={result && (result.verdict === "correct" ? "right" : "wrong")}>
         <Feedback
           result={result}
           isError={attempt.isError}

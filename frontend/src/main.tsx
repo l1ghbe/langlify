@@ -7,7 +7,10 @@ import { ApiError } from "./api/client";
 import { App } from "./App";
 import { startMotion } from "./motion";
 import { startSounds } from "./sound";
+import { startTheme } from "./theme";
+import "@fontsource-variable/sofia-sans/wght-italic.css";
 import "./styles.css";
+import "./phone.css";
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -19,6 +22,7 @@ const queryClient = new QueryClient({
   },
 });
 
+startTheme();
 startMotion();
 startSounds();
 

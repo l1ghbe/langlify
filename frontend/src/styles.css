@@ -13,6 +13,26 @@
   --green: #0c4634;
   --pink: #ffb0d0;
   --mint: #cfe5dc;
+  /* Roles. Every rule below uses these, so that a theme only has to change this list. */
+  --ground: var(--green);
+  --text: white;
+  --soft: var(--mint);
+  /* Names, lines and marks of the learned language. */
+  --accent: var(--pink);
+  /* What is chosen: a block with a dark text on it. */
+  --fill: var(--pink);
+  --on-fill: var(--green);
+  /* A right answer and the part of a word that changes. */
+  --solid: white;
+  --on-solid: var(--green);
+  /* The main button. */
+  --go: white;
+  --on-go: var(--green);
+  --field: white;
+  --on-field: var(--green);
+  /* Thin lines and light fills, used with an opacity. */
+  --tint: 255 176 208;
+  --shade: 255 255 255;
   /* The fill of a row in a list goes this far past its text, which stays in line with the page. */
   --row-space: clamp(12px, 2vw, 24px);
   /* Motion: short for controls, longer for content, the longest for the ending. */
@@ -27,8 +47,8 @@
   --tracking: 0.02em;
   --display: "Sofia Sans Extra Condensed Variable", sans-serif;
   font-family: "Sofia Sans Variable", sans-serif;
-  color: white;
-  background: var(--green);
+  color: var(--text);
+  background: var(--ground);
 }
 
 * {
@@ -57,7 +77,7 @@ button:not(:disabled) {
 }
 
 :focus-visible {
-  outline: 3px solid white;
+  outline: 3px solid var(--text);
   outline-offset: 3px;
 }
 
@@ -145,7 +165,7 @@ main:focus {
   justify-content: space-between;
   align-items: center;
   min-height: 44px;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 /* Large letters have empty space on their left side. Without this they start to the right of all else. */
@@ -271,7 +291,7 @@ main {
   margin-top: 8px;
   font-size: var(--size-small);
   line-height: 24px;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .exercise {
@@ -305,7 +325,7 @@ main {
   font-size: min(clamp(84px, 30vw, 150px), var(--fit));
   line-height: 0.92;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .line {
@@ -323,13 +343,13 @@ main {
   margin-left: 0.04em;
   padding: 0 0.05em 0.08em;
   text-align: center;
-  color: var(--green);
-  background: var(--pink);
+  color: var(--on-fill);
+  background: var(--fill);
 }
 
 .slot-filled {
   position: relative;
-  background: white;
+  background: var(--solid);
   animation: land var(--time-ending) var(--ease);
 }
 
@@ -357,11 +377,11 @@ main {
 .feedback h2 {
   font-size: var(--size-name);
   line-height: 30px;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .returns {
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .endings {
@@ -373,9 +393,9 @@ main {
 .ending {
   height: 96px;
   padding: 0 0 10px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
   background: transparent;
-  color: var(--pink);
+  color: var(--accent);
   font-family: var(--display);
   font-weight: 900;
   /* Three buttons in a row on a phone: the widest ending has to fit too. --width is measured in fit.ts. */
@@ -388,22 +408,22 @@ main {
 }
 
 .ending[aria-pressed="true"]:not([data-result]) {
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 /* After an answer: the right one is white, as in the word, and the wrong one is crossed out. */
 :is(.endings, .replies, .story-options, .key-options) button[data-result="right"] {
-  border-color: white;
-  background: white;
-  color: var(--green);
+  border-color: var(--solid);
+  background: var(--solid);
+  color: var(--on-solid);
 }
 
 :is(.endings, .replies, .story-options, .key-options) button[data-result="wrong"] {
-  border-color: rgb(255 255 255 / 0.6);
+  border-color: rgb(var(--shade) / 0.6);
   border-style: dashed;
   background: transparent;
-  color: white;
+  color: var(--text);
   text-decoration: line-through;
   text-decoration-thickness: 0.09em;
 }
@@ -413,7 +433,7 @@ main {
 }
 
 .feedback h2[data-wrong="true"] {
-  color: white;
+  color: var(--text);
 }
 
 /* Whole words are too long for a row on a phone, so they stand one under another. */
@@ -434,9 +454,9 @@ main {
   min-width: 0;
   min-height: 64px;
   padding: 6px 16px 10px;
-  border: 2px solid var(--pink);
-  background: white;
-  color: var(--green);
+  border: 2px solid var(--accent);
+  background: var(--field);
+  color: var(--on-field);
   font: inherit;
   font-size: var(--size-name);
   font-weight: 700;
@@ -448,7 +468,7 @@ main {
 
 .typed input[data-wrong="true"] {
   background: transparent;
-  color: white;
+  color: var(--text);
   text-decoration: line-through;
 }
 
@@ -506,9 +526,9 @@ main {
   height: 100%;
   min-height: 220px;
   padding: 16px 20px 22px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
   background: none;
-  color: white;
+  color: var(--text);
   text-align: left;
   transition:
     background-color var(--time-control),
@@ -531,7 +551,7 @@ main {
   font-weight: 900;
   line-height: 1;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
   transition:
     transform var(--time-content) var(--bounce),
     color var(--time-control);
@@ -546,8 +566,8 @@ main {
 .learn-now {
   justify-self: start;
   padding: 1px 9px 3px;
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
   font-weight: 700;
 }
 
@@ -557,17 +577,17 @@ main {
 
 @media (hover: hover) {
   .learn-card:hover {
-    background: var(--pink);
-    color: var(--green);
+    background: var(--fill);
+    color: var(--on-fill);
   }
 
   .learn-card:hover .learn-hello {
-    color: var(--green);
+    color: var(--on-fill);
     transform: scale(1.06);
   }
 
   .learn-card:hover .learn-now {
-    background: var(--green);
+    background: var(--on-fill);
     color: white;
   }
 }
@@ -590,8 +610,8 @@ main {
   min-height: 0;
   margin: 0;
   padding: 6px 8px calc(6px + env(safe-area-inset-bottom));
-  border-top: 1px solid rgb(255 176 208 / 0.4);
-  background: var(--green);
+  border-top: 1px solid rgb(var(--tint) / 0.4);
+  background: var(--ground);
 }
 
 .bar .tab {
@@ -618,7 +638,7 @@ main {
   align-items: baseline;
   gap: 2px 16px;
   padding: 14px 0 16px;
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
 }
 
 .section-row-name {
@@ -627,12 +647,12 @@ main {
   font-weight: 900;
   line-height: 48px;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .section-row-count {
   font-size: var(--size-small);
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .section-row-about {
@@ -649,16 +669,16 @@ main {
   gap: 8px;
   margin: 16px 0 12px;
   padding: 8px 0;
-  background: var(--green);
+  background: var(--ground);
 }
 
 .level-filter button {
   min-width: 52px;
   min-height: 44px;
   padding: 2px 12px 5px;
-  border: 2px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(var(--tint) / 0.65);
   background: none;
-  color: white;
+  color: var(--text);
   font-size: var(--size-small);
   font-weight: 700;
   transition:
@@ -672,9 +692,9 @@ main {
 }
 
 .level-filter button[aria-pressed="true"] {
-  border-color: var(--pink);
-  background: var(--pink);
-  color: var(--green);
+  border-color: var(--fill);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 .topics-compact .topic-item {
@@ -703,9 +723,9 @@ main {
   margin-inline: calc(-1 * var(--row-space));
   padding: 10px var(--row-space) 14px;
   border: 0;
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
   background: none;
-  color: white;
+  color: var(--text);
   text-align: left;
   transition: background-color var(--time-control);
 }
@@ -721,12 +741,12 @@ main {
 }
 
 .stage[aria-expanded="true"] .stage-name {
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .stage-count {
   font-size: var(--size-small);
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .stage-strip {
@@ -738,15 +758,15 @@ main {
 .stage-strip i {
   width: 12px;
   height: 12px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
 }
 
 .stage-strip i[data-state="done"] {
-  background: var(--pink);
+  background: var(--accent);
 }
 
 .stage-strip i[data-state="started"] {
-  background: linear-gradient(to top, var(--pink) 50%, transparent 50%);
+  background: linear-gradient(to top, var(--accent) 50%, transparent 50%);
 }
 
 .stages .steps {
@@ -754,22 +774,22 @@ main {
 }
 
 .step-next .step-name {
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .step-now {
   display: inline-block;
   margin-right: 8px;
   padding: 1px 9px 3px;
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
   font-weight: 700;
 }
 
 @media (hover: hover) {
   .stage:not([aria-expanded="true"]):hover,
   .section-row:hover {
-    background: rgb(255 176 208 / 0.14);
+    background: rgb(var(--tint) / 0.14);
   }
 }
 
@@ -791,7 +811,7 @@ main {
   }
 
   .stage[aria-expanded="true"] {
-    background: rgb(255 176 208 / 0.14);
+    background: rgb(var(--tint) / 0.14);
   }
 
   .stages .steps {
@@ -830,7 +850,7 @@ main {
     bottom: 0;
     z-index: 1;
     padding-block: 8px;
-    background: var(--green);
+    background: var(--ground);
   }
 }
 
@@ -844,7 +864,7 @@ main {
   min-height: 44px;
   font-size: var(--size-text);
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
   text-underline-offset: 5px;
 }
 
@@ -864,15 +884,15 @@ main {
   min-height: 44px;
   padding: 0 0 4px;
   border: 0;
-  background: rgb(255 176 208 / 0.18);
+  background: rgb(var(--tint) / 0.18);
   font-size: var(--size-lead);
   font-weight: 700;
   transition: background-color var(--time-control);
 }
 
 .letters button:active {
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 .secondary.listen {
@@ -912,36 +932,36 @@ main {
   width: 100%;
   padding: 0;
   background: transparent;
-  color: white;
+  color: var(--text);
   transition: background-color var(--time-control);
   place-content: center;
   justify-items: center;
   height: 60px;
-  border: 2px solid rgb(255 176 208 / 0.35);
+  border: 2px solid rgb(var(--tint) / 0.35);
   font-size: var(--size-small);
   font-weight: 700;
 }
 
 /* What is done is filled. What comes back has a number. */
 .week button[data-kind="done"] {
-  border-color: var(--pink);
-  background: var(--pink);
-  color: var(--green);
+  border-color: var(--fill);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 .week button[data-kind="due"] {
-  border-color: var(--pink);
+  border-color: var(--accent);
 }
 
 .week button b {
   font-family: var(--display);
   font-size: var(--size-name);
   line-height: 24px;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .week button[aria-current] {
-  box-shadow: 0 7px 0 -3px white;
+  box-shadow: 0 7px 0 -3px var(--text);
 }
 
 .today .week p {
@@ -959,8 +979,8 @@ main {
   border: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
   animation: rise var(--time-content) var(--ease) backwards;
 }
 
@@ -984,7 +1004,7 @@ html:has(.day-panel[open]) {
   font-weight: 900;
   line-height: 0.9;
   letter-spacing: var(--tracking);
-  color: var(--green);
+  color: var(--on-fill);
 }
 
 .day-panel h2::first-letter {
@@ -1018,11 +1038,11 @@ html:has(.day-panel[open]) {
 }
 
 .day-panel .story-progress::-webkit-progress-value {
-  background: var(--green);
+  background: var(--on-fill);
 }
 
 .day-panel .story-progress::-moz-progress-bar {
-  background: var(--green);
+  background: var(--on-fill);
 }
 
 .day-topics {
@@ -1040,8 +1060,8 @@ html:has(.day-panel[open]) {
 }
 
 .day-panel .secondary {
-  border-color: var(--green);
-  color: var(--green);
+  border-color: var(--on-fill);
+  color: var(--on-fill);
 }
 
 @media (min-width: 900px) {
@@ -1059,16 +1079,16 @@ html:has(.day-panel[open]) {
 
 @media (hover: hover) {
   .week button:hover {
-    background: rgb(255 176 208 / 0.18);
+    background: rgb(var(--tint) / 0.18);
   }
 
   .week button[data-kind="done"]:hover {
-    background: white;
+    background: var(--solid);
   }
 
   .day-panel .secondary:hover {
-    background: var(--green);
-    color: var(--pink);
+    background: var(--on-fill);
+    color: var(--fill);
   }
 }
 
@@ -1080,7 +1100,7 @@ html:has(.day-panel[open]) {
   gap: 2px 20px;
   margin-top: 36px;
   padding: 16px 20px 20px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
   transition:
     background-color var(--time-control),
     color var(--time-control);
@@ -1090,7 +1110,7 @@ html:has(.day-panel[open]) {
   font-weight: 900;
   font-size: 40px;
   line-height: 1;
-  color: var(--pink);
+  color: var(--accent);
 }
 .keys-link-about {
   grid-row: 2;
@@ -1104,7 +1124,7 @@ html:has(.day-panel[open]) {
   font-weight: 900;
   font-size: 34px;
   line-height: 1;
-  color: var(--pink);
+  color: var(--accent);
 }
 .keys {
   max-width: 1200px;
@@ -1240,7 +1260,7 @@ html:has(.day-panel[open]) {
   font-weight: 900;
   line-height: 1;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .language-part {
@@ -1273,7 +1293,7 @@ html:has(.day-panel[open]) {
   font-weight: 900;
   line-height: 1.1;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .language-part p,
@@ -1311,9 +1331,9 @@ html:has(.day-panel[open]) {
   max-width: 97px;
   min-height: 60px;
   padding: 0 4px 5px;
-  border: 2px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(var(--tint) / 0.65);
   background: transparent;
-  color: var(--pink);
+  color: var(--accent);
   font-family: var(--display);
   font-weight: 900;
   font-size: clamp(24px, 7vw, 32px);
@@ -1324,13 +1344,13 @@ html:has(.day-panel[open]) {
     border-color var(--time-control);
 }
 .key-shelf button[data-found="true"] {
-  background: rgb(255 176 208 / 0.2);
+  background: rgb(var(--tint) / 0.2);
   border-color: transparent;
 }
 .key-shelf button[aria-pressed="true"] {
-  border-color: var(--pink);
-  background: var(--pink);
-  color: var(--green);
+  border-color: var(--fill);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 /* The words are as large as the longest line allows. */
 .key-side,
@@ -1347,7 +1367,7 @@ html:has(.day-panel[open]) {
   font-weight: 900;
   font-size: clamp(38px, 100cqi / (var(--letters) * 0.45), 72px);
   line-height: 1.12;
-  color: var(--pink);
+  color: var(--accent);
 }
 .key-pairs li {
   display: flex;
@@ -1363,15 +1383,15 @@ html:has(.day-panel[open]) {
   animation-delay: 900ms;
 }
 .key-meaning {
-  color: white;
+  color: var(--text);
 }
 .key-meaning .mark {
-  background: white;
+  background: var(--solid);
 }
 .key-guess {
   margin-top: 28px;
   padding-top: 20px;
-  border-top: 3px solid var(--pink);
+  border-top: 3px solid var(--accent);
   animation: rise var(--time-ending) var(--ease) 1350ms backwards;
 }
 .key-guess > p:first-child {
@@ -1382,7 +1402,7 @@ html:has(.day-panel[open]) {
   font-weight: 900;
   font-size: min(150px, 100cqi / (var(--letters) * 0.5));
   line-height: 1.1;
-  color: var(--pink);
+  color: var(--accent);
 }
 /* Equal while the longest word fits. If it does not, the last answer goes to the next line. */
 .key-options {
@@ -1396,9 +1416,9 @@ html:has(.day-panel[open]) {
   min-width: max-content;
   min-height: 64px;
   padding: 0 16px 4px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
   background: transparent;
-  color: var(--pink);
+  color: var(--accent);
   font-weight: 900;
   font-size: clamp(19px, 5vw, 24px);
   transition:
@@ -1407,7 +1427,7 @@ html:has(.day-panel[open]) {
     transform var(--time-control) var(--ease);
 }
 .key-options button[aria-pressed="true"]:not([data-result]) {
-  background: rgb(255 176 208 / 0.3);
+  background: rgb(var(--tint) / 0.3);
 }
 .key-options button:active:not(:disabled) {
   transform: scale(0.96);
@@ -1427,11 +1447,11 @@ html:has(.day-panel[open]) {
   margin: 4px 0 8px;
   font-size: var(--size-head);
   line-height: 36px;
-  color: var(--pink);
+  color: var(--accent);
 }
 .key-limit {
   margin: 0 0 12px;
-  color: var(--mint);
+  color: var(--soft);
 }
 .key-rule h3 {
   margin: 24px 0 8px;
@@ -1452,11 +1472,11 @@ html:has(.day-panel[open]) {
   display: flex;
   flex-wrap: wrap;
   column-gap: 0.35em;
-  color: var(--pink);
+  color: var(--accent);
   animation: rise var(--time-content) var(--ease) backwards;
 }
 .key-exceptions li {
-  color: white;
+  color: var(--text);
 }
 .key-opens li:nth-child(2) {
   animation-delay: 80ms;
@@ -1469,16 +1489,16 @@ html:has(.day-panel[open]) {
 }
 @media (hover: hover) {
   .keys-link:hover {
-    background: var(--pink);
-    color: var(--green);
+    background: var(--fill);
+    color: var(--on-fill);
   }
   .keys-link:hover > * {
     color: inherit;
   }
   .key-shelf button:not([aria-pressed="true"]):hover,
   .key-options button:hover:not(:disabled) {
-    border-color: var(--pink);
-    background: rgb(255 176 208 / 0.14);
+    border-color: var(--accent);
+    background: rgb(var(--tint) / 0.14);
   }
 }
 
@@ -1493,7 +1513,7 @@ html:has(.day-panel[open]) {
     margin-top: 32px;
     padding: 0 0 0 clamp(32px, 4vw, 48px);
     border-top: 0;
-    border-left: 3px solid var(--pink);
+    border-left: 3px solid var(--accent);
   }
   .key-word {
     font-size: min(116px, 100cqi / (var(--letters) * 0.5));
@@ -1511,7 +1531,7 @@ html:has(.day-panel[open]) {
   font-size: min(clamp(46px, 11vw, 92px), var(--fit));
   line-height: 0.98;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
 }
 
 h1.translation {
@@ -1528,7 +1548,7 @@ h1.sentence-task {
   font-weight: 900;
   font-size: min(clamp(46px, 11vw, 92px), var(--fit));
   line-height: 0.98;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .sentence-given {
@@ -1565,27 +1585,27 @@ h1.sentence-task {
   min-height: 44px;
   padding: 0 2px;
   border: 0;
-  border-bottom: 3px dotted var(--pink);
+  border-bottom: 3px dotted var(--accent);
   background: none;
   line-height: 38px;
   transition: color var(--time-control);
 }
 
 .fix-word:hover {
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .fix-word[aria-pressed="true"] {
   border-bottom-color: transparent;
-  color: var(--mint);
+  color: var(--soft);
   text-decoration: line-through;
 }
 
 .fix-new {
   margin-left: 8px;
   padding: 0 8px 3px;
-  background: white;
-  color: var(--green);
+  background: var(--solid);
+  color: var(--on-solid);
 }
 
 .built,
@@ -1604,13 +1624,13 @@ h1.sentence-task {
   align-content: flex-start;
   min-height: 68px;
   padding: 8px 0;
-  border-bottom: 3px solid var(--mint);
+  border-bottom: 3px solid var(--soft);
 }
 
 .tile {
   min-height: 48px;
   padding: 2px 16px 6px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
   background: transparent;
   font-size: var(--size-lead);
   font-weight: 700;
@@ -1622,8 +1642,8 @@ h1.sentence-task {
 
 .built .tile,
 .tile[aria-pressed="true"] {
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 /* The word has moved up. Its place stays, so the others do not move under the finger. */
@@ -1640,7 +1660,7 @@ h1.sentence-task {
 
 .hint span {
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 /* A whole sentence is read, not looked at, so its letters are calmer than those of an ending. */
@@ -1650,7 +1670,7 @@ h1.sentence-task {
   font-size: min(clamp(44px, 12vw, 76px), var(--fit));
   line-height: 1.02;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
   text-wrap: balance;
 }
 
@@ -1691,8 +1711,8 @@ h1.sentence-task {
   min-height: 60px;
   padding: 0 28px;
   border: 0;
-  background: white;
-  color: var(--green);
+  background: var(--go);
+  color: var(--on-go);
   font-size: var(--size-text);
   font-weight: 700;
   transition:
@@ -1703,9 +1723,9 @@ h1.sentence-task {
 .secondary {
   min-height: 60px;
   padding: 0 24px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
   background: transparent;
-  color: var(--pink);
+  color: var(--accent);
   font-size: var(--size-text);
   font-weight: 700;
   transition:
@@ -1746,7 +1766,7 @@ a.secondary {
   font-size: clamp(84px, 16vw, 200px);
   line-height: 0.9;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .notice-actions {
@@ -1764,7 +1784,7 @@ a.secondary {
   gap: 16px;
   margin: auto 0;
   padding: 24px 0;
-  color: var(--green);
+  color: var(--on-fill);
   font-size: var(--size-lead);
   line-height: 30px;
 }
@@ -1774,7 +1794,7 @@ a.secondary {
   position: fixed;
   inset: 0;
   z-index: -1;
-  background: var(--pink);
+  background: var(--fill);
   animation: field 520ms cubic-bezier(0.7, 0, 0.15, 1) backwards;
 }
 
@@ -1792,16 +1812,16 @@ html[data-motion="off"] .finish::before {
 }
 
 .page:has(.finish) > header {
-  color: var(--green);
+  color: var(--on-fill);
 }
 
 .page:has(.finish) .avatar {
-  background: var(--green);
-  color: var(--pink);
+  background: var(--on-fill);
+  color: var(--fill);
 }
 
 .page:has(.finish) .account .option:is(:hover, :focus-visible) {
-  background: var(--green);
+  background: var(--on-fill);
   color: white;
 }
 
@@ -1834,11 +1854,11 @@ html[data-motion="off"] .finish::before {
 .finish-actions .quiet {
   display: inline-flex;
   align-items: center;
-  color: var(--green);
+  color: var(--on-fill);
 }
 
 .finish :focus-visible {
-  outline-color: var(--green);
+  outline-color: var(--on-fill);
 }
 
 /* A question that everybody understands, and the name from the grammar books under it. */
@@ -1877,16 +1897,16 @@ html[data-motion="off"] .finish::before {
   padding: 0 0 2px;
   font-size: var(--size-text);
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
   transition: color var(--time-content);
 }
 
 .tab[aria-current] {
-  color: white;
+  color: var(--text);
 }
 
 .bar .tab[aria-current] {
-  color: var(--green);
+  color: var(--on-fill);
 }
 
 .tab:focus-visible {
@@ -1904,7 +1924,7 @@ html[data-motion="off"] .finish::before {
   width: calc(var(--width) * 1px);
   height: 3px;
   margin-top: 38px;
-  background: var(--pink);
+  background: var(--fill);
   transform: translate(var(--x), var(--y));
   transition:
     transform 700ms var(--spring),
@@ -1948,7 +1968,7 @@ html[data-motion="off"] .finish::before {
   font-size: min(clamp(72px, 20vw, 150px), calc((100vw - 48px) / (var(--letters, 1) * 0.48)));
   line-height: 0.95;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
 }
 
 /* Titles are made of letters, so that each one can move: components/Title.tsx. */
@@ -2012,7 +2032,7 @@ html[data-motion="off"] .finish::before {
 .curtain > i {
   /* One pixel more: no lines between the columns. */
   margin-right: -1px;
-  background: var(--pink);
+  background: var(--fill);
 }
 
 .curtain > p {
@@ -2028,7 +2048,7 @@ html[data-motion="off"] .finish::before {
   font-size: min(230px, calc((100vw - 48px) / (var(--letters) * 0.48)));
   line-height: 0.95;
   letter-spacing: var(--tracking);
-  color: var(--green);
+  color: var(--on-fill);
 }
 
 .burst {
@@ -2041,11 +2061,11 @@ html[data-motion="off"] .finish::before {
 
 .burst > i {
   position: absolute;
-  background: white;
+  background: var(--solid);
 }
 
 .burst > i:nth-child(odd) {
-  background: var(--pink);
+  background: var(--fill);
 }
 
 .screen-about {
@@ -2076,12 +2096,12 @@ html[data-motion="off"] .finish::before {
   margin-bottom: 12px;
   font-size: var(--size-lead);
   line-height: 28px;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .goal a {
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -2128,7 +2148,7 @@ html[data-motion="off"] .finish::before {
   font-weight: 900;
   font-size: clamp(44px, 11vw, 80px);
   line-height: 1;
-  color: white;
+  color: var(--text);
 }
 
 .exam-sessions,
@@ -2150,7 +2170,7 @@ html[data-motion="off"] .finish::before {
 .exam-session {
   min-height: 52px;
   padding: 4px 18px 6px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
   background: transparent;
   font-weight: 700;
   transition:
@@ -2160,14 +2180,14 @@ html[data-motion="off"] .finish::before {
 }
 
 .exam-session[aria-pressed="true"] {
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 .exam-notice {
   margin: 20px 0 0;
   padding: 14px 18px 16px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
 }
 
 .exam-parts {
@@ -2180,7 +2200,7 @@ html[data-motion="off"] .finish::before {
   align-items: baseline;
   gap: 0 16px;
   padding: 14px 0 16px;
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
 }
 
 .exam-parts h3 {
@@ -2196,7 +2216,7 @@ html[data-motion="off"] .finish::before {
 
 .exam-part-name,
 .exam-checked {
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .exam-part-name,
@@ -2219,7 +2239,7 @@ html[data-motion="off"] .finish::before {
   justify-self: start;
   min-height: 44px;
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -2254,11 +2274,11 @@ html[data-motion="off"] .finish::before {
   justify-content: space-between;
   gap: 0 16px;
   padding: 14px 0 16px;
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
   font-size: var(--size-name);
   line-height: 30px;
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
   text-decoration: none;
   transition: color var(--time-control);
 }
@@ -2266,7 +2286,7 @@ html[data-motion="off"] .finish::before {
 .exam-task span {
   font-size: var(--size-small);
   font-weight: 400;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .exam-text {
@@ -2320,7 +2340,7 @@ html[data-motion="off"] .finish::before {
   min-height: 60px;
   margin-top: 12px;
   padding: 12px 18px 14px;
-  border: 2px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(var(--tint) / 0.65);
   cursor: pointer;
   transition:
     background-color var(--time-control),
@@ -2333,17 +2353,17 @@ html[data-motion="off"] .finish::before {
   width: 20px;
   height: 20px;
   margin: 0;
-  accent-color: var(--green);
+  accent-color: var(--on-fill);
 }
 
 .exam-option:not([data-result]):has(input:checked) {
-  background: var(--pink);
-  border-color: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  border-color: var(--fill);
+  color: var(--on-fill);
 }
 
 .exam-option:has(input:focus-visible) {
-  outline: 3px solid white;
+  outline: 3px solid var(--text);
   outline-offset: 3px;
 }
 
@@ -2352,15 +2372,15 @@ fieldset:disabled .exam-option {
 }
 
 .exam-option[data-result="right"] {
-  background: white;
-  border-color: white;
-  color: var(--green);
+  background: var(--solid);
+  border-color: var(--solid);
+  color: var(--on-solid);
 }
 
 .exam-option[data-result="wrong"] {
   background: transparent;
-  border-color: var(--pink);
-  color: white;
+  border-color: var(--accent);
+  color: var(--text);
   text-decoration: line-through;
 }
 
@@ -2385,7 +2405,7 @@ fieldset:disabled .exam-option {
 
 .prompt-phrases strong {
   display: block;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .prompt-timer {
@@ -2409,9 +2429,9 @@ fieldset:disabled .exam-option {
   max-width: 34em;
   min-height: 320px;
   padding: 14px 16px;
-  border: 2px solid var(--pink);
-  background: white;
-  color: var(--green);
+  border: 2px solid var(--accent);
+  background: var(--field);
+  color: var(--on-field);
   font: inherit;
   font-size: var(--size-text);
   line-height: 29px;
@@ -2424,7 +2444,7 @@ fieldset:disabled .exam-option {
   justify-content: space-between;
   max-width: 34em;
   margin-top: 8px;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .prompt-check {
@@ -2441,7 +2461,7 @@ fieldset:disabled .exam-option {
   width: 24px;
   height: 24px;
   margin: 2px 0 0;
-  accent-color: var(--pink);
+  accent-color: var(--accent);
 }
 
 .prompt-sample summary {
@@ -2450,7 +2470,7 @@ fieldset:disabled .exam-option {
   min-height: 44px;
   font-size: var(--size-name);
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 4px;
   cursor: pointer;
@@ -2462,9 +2482,9 @@ fieldset:disabled .exam-option {
   max-width: 420px;
   min-height: 56px;
   padding: 8px 16px 10px;
-  border: 2px solid var(--pink);
-  background: white;
-  color: var(--green);
+  border: 2px solid var(--accent);
+  background: var(--field);
+  color: var(--on-field);
   font: inherit;
   font-size: var(--size-lead);
   font-weight: 700;
@@ -2472,7 +2492,7 @@ fieldset:disabled .exam-option {
 
 .exam-input[data-result="wrong"] {
   background: transparent;
-  color: white;
+  color: var(--text);
   text-decoration: line-through;
 }
 
@@ -2499,8 +2519,8 @@ fieldset:disabled .exam-option {
   gap: 16px;
   margin-top: 12px;
   padding: 10px 0;
-  border-bottom: 3px solid var(--pink);
-  background: var(--green);
+  border-bottom: 3px solid var(--accent);
+  background: var(--ground);
 }
 
 .test-time {
@@ -2512,7 +2532,7 @@ fieldset:disabled .exam-option {
 }
 
 .test-time[data-hurry="true"] {
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .exam > .test-task {
@@ -2538,23 +2558,23 @@ fieldset:disabled .exam-option {
   justify-content: space-between;
   gap: 0 16px;
   padding: 14px 0 16px;
-  border-top: 1px solid rgb(255 176 208 / 0.35);
-  color: var(--mint);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
+  color: var(--soft);
 }
 
 .test-part-title {
   font-size: var(--size-name);
   line-height: 30px;
   font-weight: 700;
-  color: white;
+  color: var(--text);
 }
 
 .test-parts > [data-next="true"] .test-part-title {
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .test-result {
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
 }
 
 .test-result summary {
@@ -2564,7 +2584,7 @@ fieldset:disabled .exam-option {
   gap: 0 16px;
   margin-inline: calc(-1 * var(--row-space));
   padding: 14px var(--row-space) 18px;
-  color: var(--mint);
+  color: var(--soft);
   cursor: pointer;
   list-style: none;
 }
@@ -2580,7 +2600,7 @@ fieldset:disabled .exam-option {
   font-size: 84px;
   line-height: 0.9;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .test-score small {
@@ -2593,7 +2613,7 @@ fieldset:disabled .exam-option {
 
 .test-earlier strong {
   display: block;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .test-earlier li + li {
@@ -2628,7 +2648,7 @@ fieldset:disabled .exam-option {
   align-items: center;
   gap: 0 16px;
   min-height: 44px;
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
 }
 
 .exam-prompt,
@@ -2638,7 +2658,7 @@ fieldset:disabled .exam-option {
 
 .exam-prompt + span {
   margin-top: 4px;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .level-open {
@@ -2661,7 +2681,7 @@ fieldset:disabled .exam-option {
   justify-content: space-between;
   gap: 16px;
   padding: 8px 0 10px;
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
 }
 
 .level-page .exam-split .primary {
@@ -2680,7 +2700,7 @@ fieldset:disabled .exam-option {
   display: grid;
   gap: 4px 32px;
   padding: 12px 0 14px;
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
 }
 
 .abilities p {
@@ -2689,7 +2709,7 @@ fieldset:disabled .exam-option {
 
 .abilities p > span {
   display: block;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .abilities > li > div {
@@ -2700,7 +2720,7 @@ fieldset:disabled .exam-option {
 }
 
 .ability-missing {
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .abilities a,
@@ -2710,7 +2730,7 @@ fieldset:disabled .exam-option {
   align-items: center;
   min-height: 44px;
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -2722,7 +2742,7 @@ fieldset:disabled .exam-option {
   width: 100%;
   min-height: 76px;
   padding: 8px 20px 10px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
   background: transparent;
   font-size: var(--size-lead);
   line-height: 26px;
@@ -2741,14 +2761,14 @@ fieldset:disabled .exam-option {
   font-weight: 900;
   font-size: 48px;
   line-height: 1;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 /* The present level, when the question is asked again. */
 .start-answer[aria-pressed="true"],
 .start-answer[aria-pressed="true"] .start-level {
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 .start-keep {
@@ -2779,7 +2799,7 @@ fieldset:disabled .exam-option {
   border: 0;
   background: none;
   font-size: var(--size-small);
-  color: var(--mint);
+  color: var(--soft);
   text-decoration: underline;
   text-underline-offset: 4px;
 }
@@ -2792,7 +2812,7 @@ fieldset:disabled .exam-option {
 }
 
 .parts > li {
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
 }
 
 .level-picker {
@@ -2807,7 +2827,7 @@ fieldset:disabled .exam-option {
   align-content: start;
   min-height: 124px;
   padding: 8px 10px 16px;
-  border: 2px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(var(--tint) / 0.65);
   background: none;
   text-align: left;
   transition:
@@ -2818,7 +2838,7 @@ fieldset:disabled .exam-option {
 }
 
 .level-button:hover {
-  border-color: var(--pink);
+  border-color: var(--accent);
 }
 
 .level-button:active {
@@ -2832,7 +2852,7 @@ fieldset:disabled .exam-option {
 .level-count {
   font-size: var(--size-small);
   line-height: 20px;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .level-mine {
@@ -2850,7 +2870,7 @@ fieldset:disabled .exam-option {
   height: 6px;
   border: 0;
   appearance: none;
-  background: rgb(255 176 208 / 0.2);
+  background: rgb(var(--tint) / 0.2);
 }
 
 .level-button progress::-webkit-progress-bar {
@@ -2858,21 +2878,21 @@ fieldset:disabled .exam-option {
 }
 
 .level-button progress::-webkit-progress-value {
-  background: var(--pink);
+  background: var(--accent);
 }
 
 .level-button progress::-moz-progress-bar {
-  background: var(--pink);
+  background: var(--accent);
 }
 
 .level-button[aria-pressed="true"] {
-  border-color: var(--pink);
-  background: var(--pink);
-  color: var(--green);
+  border-color: var(--fill);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 .level-button[aria-pressed="true"] :is(.level-code, .level-count) {
-  color: var(--green);
+  color: var(--on-fill);
 }
 
 .level-button[aria-pressed="true"] progress {
@@ -2880,11 +2900,11 @@ fieldset:disabled .exam-option {
 }
 
 .level-button[aria-pressed="true"] progress::-webkit-progress-value {
-  background: var(--green);
+  background: var(--on-fill);
 }
 
 .level-button[aria-pressed="true"] progress::-moz-progress-bar {
-  background: var(--green);
+  background: var(--on-fill);
 }
 
 .level {
@@ -2906,7 +2926,7 @@ fieldset:disabled .exam-option {
 .level-progress {
   font-size: var(--size-small);
   line-height: 24px;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .steps {
@@ -2940,7 +2960,7 @@ li:not(:last-child) > .step::before {
   bottom: -14px;
   left: calc(9px + var(--row-space));
   width: 2px;
-  background: rgb(255 176 208 / 0.5);
+  background: rgb(var(--tint) / 0.5);
 }
 
 .step-mark {
@@ -2948,20 +2968,25 @@ li:not(:last-child) > .step::before {
   width: 20px;
   height: 20px;
   margin-top: 5px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
   transition: transform var(--time-control) var(--bounce);
 }
 
+/* The tick is for the large marks of a phone: phone.css. */
+.step-mark > svg {
+  display: none;
+}
+
 .step-done {
-  background: var(--pink);
+  background: var(--fill);
 }
 
 .step-started {
-  background: linear-gradient(to top, var(--pink) 50%, transparent 50%);
+  background: linear-gradient(to top, var(--accent) 50%, transparent 50%);
 }
 
 .step-soon {
-  border: 2px dashed var(--mint);
+  border: 2px dashed var(--soft);
 }
 
 .step-name {
@@ -2973,7 +2998,7 @@ li:not(:last-child) > .step::before {
 .step-question {
   grid-column: 2;
   grid-row: 2;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .step-links {
@@ -2987,7 +3012,7 @@ li:not(:last-child) > .step::before {
   align-items: center;
   min-height: 44px;
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
   text-decoration: underline;
 }
 
@@ -3016,7 +3041,7 @@ li:not(:last-child) > .step::before {
 
 .part-soon > *,
 .topic-soon .level-chip {
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .topic-levels {
@@ -3028,16 +3053,16 @@ li:not(:last-child) > .step::before {
 
 .level-chip {
   padding: 0 7px 2px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
   font-size: var(--size-small);
   line-height: 22px;
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .level-soon {
-  border: 2px dashed var(--mint);
-  color: var(--mint);
+  border: 2px dashed var(--soft);
+  color: var(--soft);
 }
 
 .exam-sheet {
@@ -3073,7 +3098,7 @@ li:not(:last-child) > .step::before {
 .sheet-numbers button {
   min-height: 60px;
   padding: 0 14px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
   background: none;
   font-size: var(--size-small);
   font-weight: 700;
@@ -3083,8 +3108,8 @@ li:not(:last-child) > .step::before {
 }
 
 .sheet-numbers button[aria-pressed="true"] {
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 .sheet-table {
@@ -3101,14 +3126,14 @@ li:not(:last-child) > .step::before {
   z-index: 1;
   padding: 8px 6px 8px 0;
   vertical-align: bottom;
-  background: var(--green);
+  background: var(--ground);
   font-size: var(--size-small);
   line-height: 19px;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .sheet-table tbody {
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
 }
 
 .sheet-table tbody th {
@@ -3116,7 +3141,7 @@ li:not(:last-child) > .step::before {
   font-size: var(--size-small);
   line-height: 24px;
   font-weight: 400;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .sheet-name {
@@ -3125,7 +3150,7 @@ li:not(:last-child) > .step::before {
   min-height: 44px;
   font-size: var(--size-lead);
   font-weight: 700;
-  color: white;
+  color: var(--text);
 }
 
 .sheet-table td {
@@ -3144,7 +3169,7 @@ li:not(:last-child) > .step::before {
   font-size: clamp(38px, 10vw, 52px);
   font-weight: 900;
   line-height: 1;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .sheet-form > span {
@@ -3157,7 +3182,7 @@ li:not(:last-child) > .step::before {
   padding: 0;
   line-height: inherit;
   background: none;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .sheet-hidden {
@@ -3165,8 +3190,8 @@ li:not(:last-child) > .step::before {
   max-width: 120px;
   height: 62px;
   border: 0;
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
   font-family: var(--display);
   font-size: 38px;
   font-weight: 900;
@@ -3182,11 +3207,11 @@ li:not(:last-child) > .step::before {
   padding: 2px 0 16px;
   font-size: var(--size-small);
   line-height: 24px;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .sheet-notes p:first-child {
-  color: white;
+  color: var(--text);
 }
 
 /* One word in all cases. */
@@ -3202,7 +3227,7 @@ li:not(:last-child) > .step::before {
 }
 
 .compare-about {
-  color: var(--mint);
+  color: var(--soft);
   font-size: var(--size-small);
 }
 
@@ -3216,9 +3241,9 @@ li:not(:last-child) > .step::before {
 .compare-words button,
 .compare-topics button {
   min-height: 44px;
-  border: 2px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(var(--tint) / 0.65);
   background: transparent;
-  color: white;
+  color: var(--text);
   text-align: left;
   transition:
     background-color var(--time-control),
@@ -3234,9 +3259,9 @@ li:not(:last-child) > .step::before {
 }
 
 .compare :is(.compare-words, .compare-topics) button[aria-pressed="true"] {
-  border-color: var(--pink);
-  background: var(--pink);
-  color: var(--green);
+  border-color: var(--fill);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 .compare-word {
@@ -3248,7 +3273,7 @@ li:not(:last-child) > .step::before {
   line-height: 1;
   letter-spacing: var(--tracking);
   white-space: nowrap;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .compare-ending {
@@ -3256,16 +3281,16 @@ li:not(:last-child) > .step::before {
   min-width: 0.5em;
   margin-left: 0.04em;
   padding: 0 0.06em 0.08em;
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
   text-align: center;
   animation: compare-ending var(--time-content) var(--ease) backwards;
 }
 
 .compare-ending[data-empty="true"] {
   background: transparent;
-  box-shadow: inset 0 0 0 3px var(--pink);
-  color: var(--pink);
+  box-shadow: inset 0 0 0 3px var(--accent);
+  color: var(--accent);
 }
 
 @keyframes compare-ending {
@@ -3282,11 +3307,11 @@ li:not(:last-child) > .step::before {
 }
 
 .compare-sentence strong {
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .compare-translation {
-  color: var(--mint);
+  color: var(--soft);
 }
 
 /* The place is kept, so that the buttons below stay where they are. */
@@ -3371,9 +3396,9 @@ li:not(:last-child) > .step::before {
 .tense-choice button,
 .tense,
 .tense-persons button {
-  border: 2px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(var(--tint) / 0.65);
   background: transparent;
-  color: white;
+  color: var(--text);
   text-align: left;
   transition:
     background-color var(--time-control),
@@ -3390,19 +3415,19 @@ li:not(:last-child) > .step::before {
 }
 
 .tenses button[aria-pressed="true"] {
-  border-color: var(--pink);
-  background: var(--pink);
-  color: var(--green);
+  border-color: var(--fill);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 .tense-note {
   max-width: 44em;
   margin-top: 12px;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .tense-note strong {
-  color: white;
+  color: var(--text);
 }
 
 .tense-line {
@@ -3422,7 +3447,7 @@ li:not(:last-child) > .step::before {
   bottom: 0;
   left: 6px;
   width: 4px;
-  background: linear-gradient(var(--pink) 78%, transparent);
+  background: linear-gradient(var(--accent) 78%, transparent);
   transform-origin: top;
   animation: tense-line-down calc(var(--time-ending) * 1.6) var(--ease) backwards;
 }
@@ -3467,18 +3492,18 @@ li:not(:last-child) > .step::before {
   left: -28px;
   width: 16px;
   height: 16px;
-  background: var(--pink);
+  background: var(--fill);
 }
 
 .tense-stop[data-place="now"]::before {
-  background: white;
+  background: var(--solid);
   transform: scale(1.25);
 }
 
 /* It never happened: the stop is empty. */
 .tense-stop[data-place="would"]::before {
-  border: 2px solid var(--pink);
-  background: var(--green);
+  border: 2px solid var(--accent);
+  background: var(--ground);
 }
 
 .tense-stop h2 {
@@ -3502,7 +3527,7 @@ li:not(:last-child) > .step::before {
 }
 
 .tense-name {
-  color: var(--mint);
+  color: var(--soft);
   font-size: var(--size-small);
   line-height: 20px;
 }
@@ -3512,7 +3537,7 @@ li:not(:last-child) > .step::before {
 }
 
 .tense-forms {
-  color: var(--pink);
+  color: var(--accent);
   font-family: var(--display);
   font-weight: 900;
   letter-spacing: var(--tracking);
@@ -3525,11 +3550,11 @@ li:not(:last-child) > .step::before {
 }
 
 .tenses button[aria-pressed="true"] .tense-forms {
-  color: var(--green);
+  color: var(--on-fill);
 }
 
 .tenses button[aria-pressed="true"] .mark {
-  background: var(--green);
+  background: var(--on-fill);
   color: white;
 }
 
@@ -3559,17 +3584,17 @@ li:not(:last-child) > .step::before {
 }
 
 .tense-details h2 span {
-  color: var(--mint);
+  color: var(--soft);
   font-weight: 400;
 }
 
 .tense-signals {
   margin-top: 10px;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .tense-signals strong {
-  color: white;
+  color: var(--text);
 }
 
 .tense-example {
@@ -3581,7 +3606,7 @@ li:not(:last-child) > .step::before {
 }
 
 .tense-example > :first-child {
-  color: var(--pink);
+  color: var(--accent);
   font-family: var(--display);
   font-size: 34px;
   font-weight: 900;
@@ -3591,7 +3616,7 @@ li:not(:last-child) > .step::before {
 
 .tense-translation {
   grid-column: 1 / -1;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .tenses .compare-practice {
@@ -3632,7 +3657,7 @@ li:not(:last-child) > .step::before {
 }
 
 .tense-person > :last-child {
-  color: var(--mint);
+  color: var(--soft);
   font-size: var(--size-small);
 }
 
@@ -3687,7 +3712,7 @@ li:not(:last-child) > .step::before {
     inset: 6px 0 auto;
     width: auto;
     height: 4px;
-    background: linear-gradient(90deg, var(--pink) 72%, transparent);
+    background: linear-gradient(90deg, var(--accent) 72%, transparent);
     transform-origin: left;
     animation-name: tense-line-right;
   }
@@ -3703,7 +3728,7 @@ li:not(:last-child) > .step::before {
   font-size: var(--size-name);
   line-height: 32px;
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .story {
@@ -3717,7 +3742,7 @@ li:not(:last-child) > .step::before {
   height: 6px;
   margin-top: 20px;
   border: 0;
-  background: rgb(255 176 208 / 0.25);
+  background: rgb(var(--tint) / 0.25);
 }
 
 .story-progress::-webkit-progress-bar {
@@ -3725,12 +3750,12 @@ li:not(:last-child) > .step::before {
 }
 
 .story-progress::-webkit-progress-value {
-  background: var(--pink);
+  background: var(--accent);
   transition: inline-size var(--time-content) var(--ease);
 }
 
 .story-progress::-moz-progress-bar {
-  background: var(--pink);
+  background: var(--accent);
 }
 
 .story-lines {
@@ -3750,21 +3775,21 @@ li:not(:last-child) > .step::before {
 
 .story-line[data-by="other"] {
   padding: 10px 16px 14px;
-  border: 2px solid rgb(255 176 208 / 0.65);
+  border: 2px solid rgb(var(--tint) / 0.65);
 }
 
 .story-line[data-by="me"] {
   justify-self: end;
   padding: 10px 16px 14px;
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 .story-speaker {
   font-size: var(--size-small);
   line-height: 23px;
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .story-line[data-by="me"] .story-speaker,
@@ -3783,7 +3808,7 @@ li:not(:last-child) > .step::before {
 .story-translation {
   font-size: var(--size-small);
   line-height: 25px;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 /* The line that is read now fills the screen. Then it takes its place in the talk. */
@@ -3798,7 +3823,7 @@ li:not(:last-child) > .step::before {
   font-size: clamp(44px, 12.5vw, 88px);
   line-height: 1.02;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
   text-wrap: balance;
 }
 
@@ -3815,7 +3840,7 @@ li:not(:last-child) > .step::before {
 
 .story-line[data-now="true"][data-by="other"] {
   padding: 14px 20px 20px;
-  border-color: var(--pink);
+  border-color: var(--accent);
 }
 
 .story-go,
@@ -3827,12 +3852,12 @@ li:not(:last-child) > .step::before {
 .story-answer {
   margin-top: 28px;
   padding-top: 18px;
-  border-top: 3px solid var(--pink);
+  border-top: 3px solid var(--accent);
   animation: rise var(--time-content) var(--ease) backwards;
 }
 
 .story-prompt {
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .story-mine {
@@ -3841,7 +3866,7 @@ li:not(:last-child) > .step::before {
   font-weight: 900;
   font-size: clamp(40px, 11vw, 60px);
   line-height: 1.12;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .story-options {
@@ -3857,9 +3882,9 @@ li:not(:last-child) > .step::before {
 .story-options button {
   min-height: 64px;
   padding: 0 10px 6px;
-  border: 2px solid var(--pink);
+  border: 2px solid var(--accent);
   background: transparent;
-  color: var(--pink);
+  color: var(--accent);
   font-family: var(--display);
   font-weight: 900;
   font-size: 34px;
@@ -3870,8 +3895,8 @@ li:not(:last-child) > .step::before {
 }
 
 .story-options button[aria-pressed="true"]:not([data-result]) {
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 .story-form {
@@ -3915,7 +3940,7 @@ li:not(:last-child) > .step::before {
   text-wrap: balance;
   line-height: 0.95;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .today p {
@@ -3932,7 +3957,7 @@ li:not(:last-child) > .step::before {
 .today .today-name {
   margin-bottom: 0;
   font-weight: 700;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .today .primary + .quiet {
@@ -3967,7 +3992,7 @@ li:not(:last-child) > .step::before {
 .home h2 {
   font-size: var(--size-head);
   line-height: 36px;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .topics {
@@ -3979,7 +4004,7 @@ li:not(:last-child) > .step::before {
 
 .topics > li {
   display: grid;
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
 }
 
 .topic-item {
@@ -4001,13 +4026,13 @@ li:not(:last-child) > .step::before {
 
 .topic-state {
   font-size: var(--size-small);
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .topic-state strong {
   padding: 2px 8px 3px;
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
 }
 
 .topic-question,
@@ -4016,7 +4041,7 @@ li:not(:last-child) > .step::before {
 }
 
 .topic-question {
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .topic-example {
@@ -4025,7 +4050,7 @@ li:not(:last-child) > .step::before {
   font-weight: 900;
   font-size: 44px;
   line-height: 1.1;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .topic-example .mark {
@@ -4035,13 +4060,13 @@ li:not(:last-child) > .step::before {
 /* Not written yet: calm, but still easy to read. */
 .topic-soon .topic-name,
 .topic-soon .topic-example {
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .topic-soon .mark {
   background: transparent;
   color: inherit;
-  box-shadow: inset 0 0 0 2px var(--mint);
+  box-shadow: inset 0 0 0 2px var(--soft);
 }
 
 /* The rule page. The same word style as in the exercise, but smaller: here people read. */
@@ -4060,12 +4085,12 @@ li:not(:last-child) > .step::before {
   margin-bottom: 16px;
   font-size: var(--size-head);
   line-height: 34px;
-  color: white;
+  color: var(--text);
 }
 
 .rule > section {
   padding-top: 20px;
-  border-top: 2px solid rgb(255 176 208 / 0.5);
+  border-top: 2px solid rgb(var(--tint) / 0.5);
 }
 
 .rule :is(.points, .words) .example-text {
@@ -4079,7 +4104,7 @@ li:not(:last-child) > .step::before {
   width: fit-content;
   min-height: 44px;
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
   cursor: pointer;
   list-style: none;
 }
@@ -4104,7 +4129,7 @@ li:not(:last-child) > .step::before {
   margin-top: 12px;
   font-size: var(--size-small);
   line-height: 23px;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .rule-idea p:first-child {
@@ -4120,7 +4145,7 @@ li:not(:last-child) > .step::before {
   font-size: min(clamp(72px, 23vw, 190px), calc((100vw - 48px) / (var(--letters, 1) * 0.45)));
   line-height: 0.95;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .rule-title {
@@ -4128,7 +4153,7 @@ li:not(:last-child) > .step::before {
   margin: 4px 0 20px;
   font-size: var(--size-text);
   font-weight: 500;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .points {
@@ -4148,11 +4173,11 @@ li:not(:last-child) > .step::before {
 .signal {
   font-size: var(--size-name);
   font-weight: 700;
-  color: white;
+  color: var(--text);
 }
 
 .meaning {
-  color: var(--mint);
+  color: var(--soft);
 }
 
 /* The meaning of one word, next to it: see WordHelp.tsx. */
@@ -4200,11 +4225,11 @@ li:not(:last-child) > .step::before {
   font-weight: 900;
   font-size: 44px;
   line-height: 1.15;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .example-translation {
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .mark {
@@ -4213,8 +4238,8 @@ li:not(:last-child) > .step::before {
   margin: 0 0.03em;
   padding: 0 0.07em 0.06em;
   line-height: 0.95;
-  background: white;
-  color: var(--green);
+  background: var(--solid);
+  color: var(--on-solid);
 }
 
 .word-about {
@@ -4302,7 +4327,7 @@ li:not(:last-child) > .step::before {
 
 .letter-list li {
   padding-top: 14px;
-  border-top: 3px solid rgb(255 176 208 / 0.45);
+  border-top: 3px solid rgb(var(--tint) / 0.45);
 }
 
 .rule .letter-sign {
@@ -4312,7 +4337,7 @@ li:not(:last-child) > .step::before {
   font-weight: 900;
   line-height: 1;
   letter-spacing: var(--tracking);
-  color: var(--pink);
+  color: var(--accent);
 }
 
 /* A whole word: the longest one has to fit a narrow phone. */
@@ -4348,18 +4373,18 @@ li:not(:last-child) > .step::before {
 .word-note {
   font-size: var(--size-small);
   line-height: 23px;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .word-note {
   margin-top: 6px;
-  color: white;
+  color: var(--text);
 }
 
 .contrast {
   margin-top: 14px;
   padding-left: 16px;
-  border-left: 3px solid var(--pink);
+  border-left: 3px solid var(--accent);
 }
 
 .rule .contrast .example-text {
@@ -4378,26 +4403,26 @@ li:not(:last-child) > .step::before {
 .endings-table caption {
   padding-bottom: 4px;
   text-align: left;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .endings-table caption [lang] {
   font-size: var(--size-name);
   line-height: 30px;
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .caption-note {
   display: block;
   margin: 4px 0 10px;
-  color: white;
+  color: var(--text);
 }
 
 .endings-table th,
 .endings-table td {
   padding: 9px 0;
-  border-top: 1px solid rgb(255 176 208 / 0.35);
+  border-top: 1px solid rgb(var(--tint) / 0.35);
   text-align: left;
   vertical-align: top;
   font-weight: 500;
@@ -4412,7 +4437,7 @@ li:not(:last-child) > .step::before {
 .report {
   margin: -10px 0 -8px;
   font-size: var(--size-small);
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .report > p {
@@ -4424,9 +4449,9 @@ li:not(:last-child) > .step::before {
 .report-dialog {
   width: min(520px, 100vw - 32px);
   padding: 24px;
-  border: 2px solid var(--pink);
-  background: var(--green);
-  color: white;
+  border: 2px solid var(--accent);
+  background: var(--ground);
+  color: var(--text);
 }
 
 .report-dialog::backdrop {
@@ -4443,9 +4468,9 @@ li:not(:last-child) > .step::before {
 .report-dialog textarea {
   width: 100%;
   padding: 12px 14px;
-  border: 2px solid var(--mint);
-  background: white;
-  color: var(--green);
+  border: 2px solid var(--soft);
+  background: var(--field);
+  color: var(--on-field);
   font: inherit;
   resize: vertical;
 }
@@ -4458,11 +4483,11 @@ li:not(:last-child) > .step::before {
   font-weight: 900;
   font-size: 32px;
   line-height: 1.1;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .form-base {
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .marked-word {
@@ -4505,7 +4530,7 @@ li:not(:last-child) > .step::before {
   font-size: var(--size-small);
   line-height: 23px;
   font-weight: 400;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .rule-start,
@@ -4513,7 +4538,7 @@ li:not(:last-child) > .step::before {
   position: sticky;
   z-index: 1;
   display: flex;
-  background: var(--green);
+  background: var(--ground);
 }
 
 .rule-start {
@@ -4555,8 +4580,8 @@ li:not(:last-child) > .step::before {
   border: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
-  background: var(--green);
-  color: white;
+  background: var(--ground);
+  color: var(--text);
 }
 
 html:has(.rule-dialog[open]) {
@@ -4891,7 +4916,7 @@ main[data-from="left"] > :is(.map, .home) {
   font-size: var(--size-text);
   line-height: 26px;
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .form-actions {
@@ -4914,23 +4939,23 @@ main[data-from="left"] > :is(.map, .home) {
 
 .field-row {
   display: flex;
-  border: 2px solid var(--mint);
-  background: white;
-  color: var(--green);
+  border: 2px solid var(--soft);
+  background: var(--field);
+  color: var(--on-field);
   transition: border-color var(--time-control);
 }
 
 .field-row:focus-within {
-  border-color: var(--pink);
+  border-color: var(--accent);
 }
 
 .field-row:has(input:focus-visible) {
-  outline: 3px solid white;
+  outline: 3px solid var(--text);
   outline-offset: 3px;
 }
 
 .field-row:has([aria-invalid="true"]) {
-  border-color: var(--pink);
+  border-color: var(--accent);
 }
 
 .field-row input {
@@ -4957,7 +4982,7 @@ main[data-from="left"] > :is(.map, .home) {
 }
 
 .field-show:focus-visible {
-  outline-color: var(--green);
+  outline-color: var(--on-fill);
   outline-offset: -5px;
 }
 
@@ -4966,12 +4991,12 @@ main[data-from="left"] > :is(.map, .home) {
   margin-top: 6px;
   font-size: var(--size-small);
   line-height: 24px;
-  color: var(--mint);
+  color: var(--soft);
 }
 
 .field-error {
   font-weight: 700;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .avatar {
@@ -4980,8 +5005,8 @@ main[data-from="left"] > :is(.map, .home) {
   flex: none;
   width: 32px;
   height: 32px;
-  background: var(--pink);
-  color: var(--green);
+  background: var(--fill);
+  color: var(--on-fill);
   font-size: var(--size-text);
   font-weight: 700;
 }
@@ -5035,7 +5060,7 @@ main[data-from="left"] > :is(.map, .home) {
   margin-bottom: 14px;
   font-size: var(--size-head);
   line-height: 36px;
-  color: var(--pink);
+  color: var(--accent);
 }
 
 .account-page h3 {
@@ -5093,7 +5118,7 @@ main[data-from="left"] > :is(.map, .home) {
   justify-content: space-between;
   gap: 16px;
   min-height: 60px;
-  border-bottom: 3px solid rgb(255 255 255 / 0.18);
+  border-bottom: 3px solid rgb(var(--shade) / 0.18);
   font-weight: 700;
 }
 
@@ -5101,7 +5126,7 @@ main[data-from="left"] > :is(.map, .home) {
   position: absolute;
   inset: auto 0 -3px;
   height: 3px;
-  background: var(--pink);
+  background: var(--fill);
   transform-origin: left;
 }
 
@@ -5113,7 +5138,7 @@ main[data-from="left"] > :is(.map, .home) {
   max-width: 720px;
   min-height: 76px;
   padding: 10px 0 12px;
-  border-bottom: 3px solid rgb(255 255 255 / 0.18);
+  border-bottom: 3px solid rgb(var(--shade) / 0.18);
 }
 
 .setting .select-button {
@@ -5137,7 +5162,7 @@ main[data-from="left"] > :is(.map, .home) {
   .start-answer:hover,
   .exam-session:not([aria-pressed="true"]):hover,
   .tab:not([aria-current]):hover {
-    color: white;
+    color: var(--text);
   }
 
   /* The ending lands on its block again, as in practice. */
@@ -5146,46 +5171,46 @@ main[data-from="left"] > :is(.map, .home) {
   }
 
   .quiet:hover {
-    color: white;
+    color: var(--text);
   }
 
   .select-button:hover {
-    background: rgb(255 176 208 / 0.14);
+    background: rgb(var(--tint) / 0.14);
   }
 
   .tiles .tile:hover:not([aria-disabled="true"], [aria-pressed="true"]) {
-    background: rgb(255 176 208 / 0.14);
+    background: rgb(var(--tint) / 0.14);
   }
 
   .story-options button:hover:not(:disabled),
   .tenses button:not([aria-pressed="true"]):hover,
   .compare :is(.compare-words, .compare-topics) button:not([aria-pressed="true"]):hover {
-    border-color: var(--pink);
-    background: rgb(255 176 208 / 0.14);
+    border-color: var(--accent);
+    background: rgb(var(--tint) / 0.14);
   }
 
   .ending:hover:not(:disabled, :active) {
-    background: rgb(255 176 208 / 0.14);
+    background: rgb(var(--tint) / 0.14);
     transform: scale(1.04);
   }
 
   .primary:hover {
-    background: var(--pink);
+    background: var(--fill);
   }
 
   /* The finish is pink itself, so its button turns green. */
   .finish .primary:hover {
-    background: var(--green);
+    background: var(--on-fill);
     color: white;
   }
 
   .finish .quiet:hover {
-    color: var(--green);
+    color: var(--on-fill);
     text-decoration-thickness: 3px;
   }
 
   .secondary:hover {
-    background: rgb(255 176 208 / 0.14);
+    background: rgb(var(--tint) / 0.14);
   }
 }
 
@@ -5196,7 +5221,7 @@ main[data-from="left"] > :is(.map, .home) {
 }
 
 .bone {
-  background: var(--pink);
+  background: var(--fill);
   opacity: 0.16;
   animation: breathe 1.4s ease-in-out infinite alternate;
 }
