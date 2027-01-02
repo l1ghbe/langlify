@@ -22,6 +22,9 @@ const home = {
   stories: [],
   keys: { found: 0, total: 0 },
   hook: null,
+  plan: [
+    { language: "pl", level: "A1", done: 0, due: 3, due_now: 3, due_topics: ["biernik"], next_topic: null, is_level_done: false, is_enough: false },
+  ],
   checkpoint: null,
   sections: [
     {
@@ -71,11 +74,11 @@ afterEach(() => {
 
 test("the phone home has the phrase as its title and one button to go on", () => {
   show(
-    <PhoneHome home={home} me={{ level: "A1" } as never} places={placesByCode(home)} checkpoint={null} goal={null} onChoose={() => {}} />,
+    <PhoneHome home={home} me={{ level: "A1" } as never} places={placesByCode(home)} checkpoint={null} goal={null} onChoose={() => {}} onLearn={() => {}} />,
   );
   expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Piję kawę");
   expect(screen.getByRole("link", { name: "Продолжить, ещё 6" }).getAttribute("href")).toBe("/pl/case/accusative/practice");
-  expect(screen.getByRole("link", { name: "Начать повторение: 3 фразы" })).toBeTruthy();
+  expect(screen.getByRole("link", { name: /Повторить 3 фразы.*biernik/ }).getAttribute("href")).toBe("/today");
 });
 
 test("the parts of a rule are tabs, and the arrows move between them", async () => {

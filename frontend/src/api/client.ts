@@ -54,20 +54,29 @@ export interface Me {
   created_at: string;
 }
 
-export interface Plan {
-  /** Phrases for a day. */
-  goal: number;
-  /** One repetition never has more phrases than this. */
-  portion: number;
-  /** Yesterday, today and five days ahead. */
-  days: {
-    date: string;
-    done: number;
-    done_topics: string[];
-    due: number;
-    mistakes: number;
-    due_topics: string[];
-  }[];
+/** What to do today in one language. */
+export interface LanguagePlan {
+  language: string;
+  level: string | null;
+  /** Different phrases answered today. */
+  done: number;
+  due: number;
+  /** How many of them one repetition has. */
+  due_now: number;
+  /** The names of the topics with the most phrases to repeat. */
+  due_topics: string[];
+  next_topic: {
+    topic: string;
+    name: string;
+    level: string;
+    /** The address of a part names its level only when the topic has several parts. */
+    has_parts: boolean;
+    is_started: boolean;
+    left: number;
+  } | null;
+  is_level_done: boolean;
+  /** Nothing waits, and about ten minutes are behind. */
+  is_enough: boolean;
 }
 
 export type MeChanges = Partial<
@@ -450,6 +459,8 @@ export interface HomeData {
   keys: { found: number; total: number };
   /** A word that has been met, tied to a word of another language. Another one every day. */
   hook: { word: string; meaning: string; note: string; code: string } | null;
+  /** Every language with answers. The open one is the first. */
+  plan: LanguagePlan[];
 }
 
 export interface Skill {
@@ -691,8 +702,8 @@ export const api = {
   dropTest: (code: string, test: string) => request<ExamTest>(`/exams/${code}/tests/${test}`, "DELETE"),
   words: (language: string) =>
     request<Record<string, WordMeaning>>(`/languages/${encodeURIComponent(language)}/words`),
-  home: () => request<HomeData>("/home"),
-  plan: () => request<Plan>(`/plan?offset=${new Date().getTimezoneOffset()}`),
+  /** The plan is for today, and only the browser knows when the day of the user starts. */
+  home: () => request<HomeData>(`/home?offset=${new Date().getTimezoneOffset()}`),
   due: () => request<Exercise[]>("/reviews/due"),
   skill: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}`),
   moreOf: (code: string) => request<Skill>(`/skills/${encodeURIComponent(code)}?more=true`),

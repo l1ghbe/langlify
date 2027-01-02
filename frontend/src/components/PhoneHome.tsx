@@ -5,6 +5,7 @@ import { nextStory, partPath, type Place, practicePath } from "../map";
 import { codePath, Link, MINUTE, TODAY } from "../router";
 import { useTargetLanguage } from "../targetLanguage";
 import { HookLink, KeysLink, LanguageLink, Roadmap } from "./Home";
+import { type Learn, Plan } from "./Plan";
 import { PhraseTitle } from "./PhoneTop";
 import { isDone } from "./Progress";
 import { Step } from "./Step";
@@ -14,7 +15,7 @@ interface TopProps {
   next: Place | undefined;
 }
 
-/** One thing to do now. What comes back waits in the row under it. */
+/** One thing to do now. What comes back waits in the plan under it. */
 function Now({ home, next }: TopProps) {
   const { t, plural } = useI18n();
   const language = useTargetLanguage();
@@ -50,7 +51,6 @@ function Now({ home, next }: TopProps) {
 }
 
 const ICONS = {
-  again: "M20 11a8 8 0 0 0-14.3-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14.3 4l1.7-2M20 20v-5h-5",
   story: "M5 5h14a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-8l-5 4v-4H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z",
   minute: "M12 8v4.5l3 2M12 4a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17ZM9.5 1.5h5",
 } as const;
@@ -66,18 +66,13 @@ function Short({ href, icon, text, label }: { href: string; icon: keyof typeof I
   );
 }
 
-/** Two short ways off the path: what comes back, and a story. */
+/** Two short ways off the path: one minute, and a story. */
 function Shorts({ home, level }: { home: HomeData; level: string }) {
-  const { t, plural } = useI18n();
+  const { t } = useI18n();
   const story = nextStory(home, level);
-  const hasAnswers = home.sections.some(({ topics }) => topics.some(({ answered }) => answered > 0));
   return (
     <div className="shorts">
-      {home.due > 0 ? (
-        <Short href={TODAY} icon="again" text={plural("duePhrases", home.due)} label={`${t("repeatMistakes")}: ${plural("duePhrases", home.due)}`} />
-      ) : (
-        hasAnswers && <Short href={MINUTE} icon="minute" text={t("minute")} label={t("minuteStart")} />
-      )}
+      {home.plan.length > 0 && <Short href={MINUTE} icon="minute" text={t("minute")} label={t("minuteStart")} />}
       {story && <Short href={codePath(story.code)} icon="story" text={story.title} label={`${t("stories")}: ${story.title}`} />}
     </div>
   );
@@ -127,10 +122,11 @@ interface Props {
   checkpoint: ReactNode;
   goal: ReactNode;
   onChoose: () => void;
+  onLearn: Learn;
 }
 
 /** The home screen of a phone: one thing to do, the steps around it, and the whole way on request. */
-export function PhoneHome({ home, me, places, checkpoint, goal, onChoose }: Props) {
+export function PhoneHome({ home, me, places, checkpoint, goal, onChoose, onLearn }: Props) {
   const { t } = useI18n();
   const next = home.next_topic ? places.get(home.next_topic.code) : undefined;
   const [isWhole, setIsWhole] = useState(!next || Boolean(checkpoint));
@@ -139,6 +135,7 @@ export function PhoneHome({ home, me, places, checkpoint, goal, onChoose }: Prop
       <section className="top">{checkpoint ?? <Now home={home} next={next} />}</section>
       <div className="top-sheet">
         <Shorts home={home} level={me.level} />
+        <Plan home={home} onLearn={onLearn} />
         {isWhole ? (
           <section aria-labelledby="roadmap">
             <div className="stage-head">
