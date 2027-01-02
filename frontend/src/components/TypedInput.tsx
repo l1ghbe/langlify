@@ -52,7 +52,12 @@ export function TypedInput({ value, onChange, inputRef, disabled, ...input }: Pr
         onChange={(event) => onChange(event.target.value)}
       />
       {letters && !disabled && (
-        <div className="letters" role="group" aria-label={t("letters")} lang={language}>
+        <div
+          className={letters.length > 10 ? "letters is-long" : "letters"}
+          role="group"
+          aria-label={t("letters")}
+          lang={language}
+        >
           {[...letters].map((letter) => (
             <button
               key={letter}

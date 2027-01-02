@@ -860,6 +860,12 @@ main {
   width: 100%;
 }
 
+/* French has fourteen: in one row they are too narrow for a finger. */
+.letters.is-long {
+  grid-auto-flow: row;
+  grid-template-columns: repeat(7, minmax(0, 52px));
+}
+
 .letters button {
   min-height: 44px;
   padding: 0 0 4px;
