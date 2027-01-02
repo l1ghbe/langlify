@@ -1,0 +1,188 @@
+{
+  "skill": "fr.sentence.who",
+  "name": "je, tu, il, elle",
+  "title": {
+    "ru": "Я, ты, он, она",
+    "en": "I, you, he, she"
+  },
+  "idea": {
+    "text": {
+      "ru": "Во французском «я» и «ты» всегда говорят вслух, а «есть» не пропускают: «я есть Леа».",
+      "en": "In French you always say who: je, tu, il. And “to be” changes with it, as in I am, you are."
+    },
+    "example": {
+      "text": "Je [suis] Léa.",
+      "translation": {
+        "ru": "Я Леа.",
+        "en": "I am Léa."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Je это «я», tu «ты», для друга, ребёнка, родных.",
+        "en": "Je is “I”, tu is “you” for a friend, a child, the family."
+      },
+      "example": {
+        "text": "Tu [es] prêt ?",
+        "translation": {
+          "ru": "Ты готов?",
+          "en": "Are you ready?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Il это «он», elle «она». Даже о вещах: стол il, машина elle.",
+        "en": "Il is “he”, elle is “she”, and things are he or she too."
+      },
+      "example": {
+        "text": "Elle [est] à Rome.",
+        "translation": {
+          "ru": "Она в Риме.",
+          "en": "She is in Rome."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Vous это «вы»: один незнакомый человек или несколько людей.",
+        "en": "Vous is “you” for a stranger, or for several people."
+      },
+      "example": {
+        "text": "Vous [êtes] médecin ?",
+        "translation": {
+          "ru": "Вы врач?",
+          "en": "Are you a doctor?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "On дословно «люди», а в речи «мы».",
+        "en": "On is “people”, and in speech simply “we”."
+      },
+      "example": {
+        "text": "On [est] deux.",
+        "translation": {
+          "ru": "Нас двое.",
+          "en": "There are two of us."
+        }
+      }
+    }
+  ],
+  "conjugations": [
+    {
+      "persons": [
+        {
+          "word": "je",
+          "meaning": {
+            "ru": "я",
+            "en": "I"
+          },
+          "form": "sg:1"
+        },
+        {
+          "word": "tu",
+          "meaning": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "form": "sg:2"
+        },
+        {
+          "word": "il, elle, on",
+          "meaning": {
+            "ru": "он, она, «мы» в речи",
+            "en": "he, she, and “we” in speech"
+          },
+          "form": "sg:3"
+        },
+        {
+          "word": "nous",
+          "meaning": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "form": "pl:1"
+        },
+        {
+          "word": "vous",
+          "meaning": {
+            "ru": "вы",
+            "en": "you, polite or many"
+          },
+          "form": "pl:2"
+        },
+        {
+          "word": "ils, elles",
+          "meaning": {
+            "ru": "они",
+            "en": "they"
+          },
+          "form": "pl:3"
+        }
+      ],
+      "verbs": [
+        {
+          "verb": "être",
+          "meaning": {
+            "ru": "быть",
+            "en": "to be"
+          },
+          "note": {
+            "ru": "Самый нужный глагол. Учи всю строчку.",
+            "en": "The most useful verb. Learn the whole line."
+          },
+          "forms": [
+            "[suis]",
+            "[es]",
+            "[est]",
+            "[sommes]",
+            "[êtes]",
+            "[sont]"
+          ]
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Ils и elles пишут с s, но звучат как il и elle. Число слышно по глаголу.",
+        "en": "Ils and elles sound like il and elle. You hear the number in the verb."
+      },
+      "example": {
+        "text": "Ils [sont] là.",
+        "translation": {
+          "ru": "Они здесь.",
+          "en": "They are here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Профессию называют без артикля: «я врач».",
+        "en": "A job has no article: “I am doctor”."
+      },
+      "example": {
+        "text": "Il [est] cuisinier.",
+        "translation": {
+          "ru": "Он повар.",
+          "en": "He is a cook."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/present-indicative/etre",
+    "https://elon.io/grammar/french/pronouns/subject",
+    "https://elon.io/grammar/french/verbs/fundamentals/subject-pronouns-mandatory"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

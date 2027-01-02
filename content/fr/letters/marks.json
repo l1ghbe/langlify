@@ -1,0 +1,197 @@
+{
+  "kind": "letters",
+  "skill": "fr.sounds.marks",
+  "name": "é, è, ç, h",
+  "title": {
+    "ru": "Знаки над буквами и немые буквы",
+    "en": "Marks on letters and silent letters"
+  },
+  "about": {
+    "ru": "Знак над e меняет звук. А конец слова часто не читается совсем.",
+    "en": "A mark on e changes the sound. And the end of a word is often not read at all."
+  },
+  "groups": [
+    {
+      "title": {
+        "ru": "Буква e и её знаки",
+        "en": "The letter e and its marks"
+      },
+      "letters": [
+        {
+          "sign": "é",
+          "sound": {
+            "ru": "«э» с улыбкой, рот почти закрыт",
+            "en": "“ay” in day, but shorter"
+          },
+          "example": {
+            "text": "caf[é]",
+            "translation": {
+              "ru": "кофе",
+              "en": "coffee"
+            }
+          }
+        },
+        {
+          "sign": "è, ê",
+          "sound": {
+            "ru": "открытое «э», как в «это»",
+            "en": "“e” in bed"
+          },
+          "example": {
+            "text": "p[è]re",
+            "translation": {
+              "ru": "отец",
+              "en": "father"
+            }
+          },
+          "note": {
+            "ru": "Домик ê звучит так же: fête.",
+            "en": "The little roof sounds the same: fête."
+          }
+        },
+        {
+          "sign": "e",
+          "sound": {
+            "ru": "короткий звук между «э» и «о», или тишина",
+            "en": "a quick “uh”, or nothing"
+          },
+          "example": {
+            "text": "l[e] chat",
+            "translation": {
+              "ru": "кот",
+              "en": "the cat"
+            }
+          },
+          "note": {
+            "ru": "В конце длинного слова e молчит: madame.",
+            "en": "At the end of a longer word it is silent: madame."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Ещё знаки",
+        "en": "More marks"
+      },
+      "letters": [
+        {
+          "sign": "ç",
+          "sound": {
+            "ru": "«с»",
+            "en": "“s”"
+          },
+          "example": {
+            "text": "fran[ç]ais",
+            "translation": {
+              "ru": "французский",
+              "en": "French"
+            }
+          },
+          "note": {
+            "ru": "Без хвостика c перед a, o, u звучит «к»: café.",
+            "en": "Without the tail, c before a, o, u is “k”: café."
+          }
+        },
+        {
+          "sign": "ë, ï",
+          "sound": {
+            "ru": "две точки: читай гласную отдельно",
+            "en": "two dots: say this vowel on its own"
+          },
+          "example": {
+            "text": "No[ë]l",
+            "translation": {
+              "ru": "Рождество",
+              "en": "Christmas"
+            }
+          }
+        },
+        {
+          "sign": "à, ù",
+          "sound": {
+            "ru": "звучит как без знака",
+            "en": "sounds the same as without the mark"
+          },
+          "example": {
+            "text": "o[ù]",
+            "translation": {
+              "ru": "где",
+              "en": "where"
+            }
+          },
+          "note": {
+            "ru": "Ou без знака это «или», où со знаком «где».",
+            "en": "Ou without the mark is “or”, où with it is “where”."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Что не читается",
+        "en": "What you do not read"
+      },
+      "letters": [
+        {
+          "sign": "-s, -t, -d, -x",
+          "sound": {
+            "ru": "в конце слова молчат",
+            "en": "silent at the end of a word"
+          },
+          "example": {
+            "text": "Pari[s]",
+            "translation": {
+              "ru": "Париж",
+              "en": "Paris"
+            }
+          },
+          "note": {
+            "ru": "А c, r, f, l в конце чаще слышны: avec, sac.",
+            "en": "But c, r, f, l are usually heard: avec, sac."
+          }
+        },
+        {
+          "sign": "-e, -es, -ent",
+          "sound": {
+            "ru": "в конце глагола и длинного слова молчат",
+            "en": "silent at the end of a verb or a longer word"
+          },
+          "example": {
+            "text": "il parl[e]",
+            "translation": {
+              "ru": "он говорит",
+              "en": "he speaks"
+            }
+          }
+        },
+        {
+          "sign": "h",
+          "sound": {
+            "ru": "не читается никогда",
+            "en": "never said"
+          },
+          "example": {
+            "text": "[h]ôtel",
+            "translation": {
+              "ru": "отель",
+              "en": "hotel"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/pronunciation/silent-final-consonants",
+    "https://elon.io/grammar/french/spelling/accents-overview",
+    "https://elon.io/grammar/french/spelling/accent-grave-vs-aigu",
+    "https://elon.io/grammar/french/spelling/c-cedilla",
+    "https://elon.io/grammar/french/pronunciation/aspirated-vs-silent-h"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

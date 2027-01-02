@@ -1,0 +1,388 @@
+{
+  "language": "fr",
+  "position": 4,
+  "name": "français",
+  "title": {
+    "ru": "Французский",
+    "en": "French"
+  },
+  "hello": "Bonjour !",
+  "about": {
+    "ru": "От первых букв до B1: познакомиться, решить дела, рассказать историю и поспорить.",
+    "en": "From the first letters to B1: meet people, get things done, tell a story and argue."
+  },
+  "letters": "éèêëàâçîïôûùüœ",
+  "levels": [
+    {
+      "code": "A0",
+      "title": {
+        "ru": "Первые шаги",
+        "en": "First steps"
+      },
+      "about": {
+        "ru": "Прочитаешь слово вслух, поздороваешься, скажешь «я, ты, он» и поймёшь, где он, а где она.",
+        "en": "Read a word aloud, say hello, say “I, you, he” and tell “he” words from “she” words."
+      },
+      "start": {
+        "ru": "Начинаю с нуля",
+        "en": "I am starting from zero"
+      },
+      "stages": [
+        {
+          "title": {
+            "ru": "Буквы и звуки",
+            "en": "Letters and sounds"
+          },
+          "parts": [
+            "fr.sounds.marks",
+            "fr.sounds.pairs",
+            "fr.sounds.link",
+            "fr.sounds.spelling"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Первые слова и вывески",
+            "en": "First words and signs"
+          },
+          "parts": [
+            "fr.words.start",
+            "fr.words.first",
+            "fr.words.signs",
+            "fr.words.numbers.a0"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Я, ты и предметы вокруг",
+            "en": "You, me and the things around"
+          },
+          "parts": [
+            "fr.sentence.who",
+            "fr.sentence.questions.a0",
+            "fr.article.gender.a0",
+            "fr.article.un"
+          ]
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "code": "fr.sounds",
+      "title": {
+        "ru": "Звуки",
+        "en": "Sounds"
+      },
+      "about": {
+        "ru": "С нуля: какая буква как звучит и какая молчит.",
+        "en": "From zero: what each letter sounds like, and which ones are silent."
+      },
+      "topics": [
+        {
+          "code": "fr.sounds.marks",
+          "name": "é, è, ç, h",
+          "title": {
+            "ru": "Знаки над буквами и немые буквы",
+            "en": "Marks on letters and silent letters"
+          },
+          "example": {
+            "text": "caf[é]",
+            "translation": {
+              "ru": "кофе",
+              "en": "coffee"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sounds.marks",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "fr.sounds.pairs",
+          "name": "ou, oi, au, on, ch",
+          "title": {
+            "ru": "Как читать слова",
+            "en": "How to read words"
+          },
+          "example": {
+            "text": "r[ou]ge",
+            "translation": {
+              "ru": "красный",
+              "en": "red"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sounds.pairs",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "fr.sounds.link",
+          "name": "l'ami, les‿amis",
+          "title": {
+            "ru": "Как слова сливаются",
+            "en": "How words flow together"
+          },
+          "example": {
+            "text": "[l']hôtel",
+            "translation": {
+              "ru": "отель",
+              "en": "the hotel"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sounds.link",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "fr.sounds.spelling",
+          "name": "a, bé, cé",
+          "title": {
+            "ru": "Имя по буквам",
+            "en": "Spell your name"
+          },
+          "example": {
+            "text": "E comme [E]mma",
+            "translation": {
+              "ru": "Е, как «Эмма»",
+              "en": "E as in Emma"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sounds.spelling",
+              "level": "A0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "fr.articles",
+      "title": {
+        "ru": "Артикли и предметы",
+        "en": "Articles and things"
+      },
+      "about": {
+        "ru": "Он или она, один или много, мой или этот.",
+        "en": "He or she, one or many, mine or this one."
+      },
+      "topics": [
+        {
+          "code": "fr.article.gender",
+          "name": "le, la, l'",
+          "title": {
+            "ru": "Он или она?",
+            "en": "Which “the”?"
+          },
+          "example": {
+            "text": "[Le] livre et [la] table.",
+            "translation": {
+              "ru": "Книга и стол.",
+              "en": "The book and the table."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.article.gender.a0",
+              "level": "A0",
+              "title": {
+                "ru": "Первое знакомство",
+                "en": "First look"
+              }
+            }
+          ]
+        },
+        {
+          "code": "fr.article.un",
+          "name": "un, une",
+          "title": {
+            "ru": "Какой-то один",
+            "en": "A, an, one"
+          },
+          "example": {
+            "text": "Un café et [une] pizza.",
+            "translation": {
+              "ru": "Кофе и пицца.",
+              "en": "A coffee and a pizza."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.article.un",
+              "level": "A0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "fr.sentence",
+      "title": {
+        "ru": "Фразы",
+        "en": "Sentences"
+      },
+      "about": {
+        "ru": "Как спросить, сказать «нет» и связать слова.",
+        "en": "How to ask, say no and join words."
+      },
+      "topics": [
+        {
+          "code": "fr.sentence.who",
+          "name": "je, tu, il, elle",
+          "title": {
+            "ru": "Я, ты, он, она",
+            "en": "I, you, he, she"
+          },
+          "example": {
+            "text": "Je [suis] Léa.",
+            "translation": {
+              "ru": "Я Леа.",
+              "en": "I am Léa."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.who",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.questions",
+          "name": "qui ? où ? quand ?",
+          "title": {
+            "ru": "Спросить",
+            "en": "Ask a question"
+          },
+          "example": {
+            "text": "[Où] est la gare ?",
+            "translation": {
+              "ru": "Где вокзал?",
+              "en": "Where is the station?"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.questions.a0",
+              "level": "A0",
+              "title": {
+                "ru": "Кто, что, где, когда",
+                "en": "Who, what, where, when"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "fr.words",
+      "title": {
+        "ru": "Слова",
+        "en": "Words"
+      },
+      "about": {
+        "ru": "Слова по темам, сразу с артиклем.",
+        "en": "Words by theme, with their articles."
+      },
+      "topics": [
+        {
+          "code": "fr.words.start",
+          "name": "les premiers mots",
+          "title": {
+            "ru": "Приветствия и вежливые слова",
+            "en": "Greetings and polite words"
+          },
+          "example": {
+            "text": "[Bonjour], madame !",
+            "translation": {
+              "ru": "Здравствуйте!",
+              "en": "Hello!"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.start",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.first",
+          "name": "premières phrases",
+          "title": {
+            "ru": "Первые фразы",
+            "en": "First sentences"
+          },
+          "example": {
+            "text": "[Qu'est-ce que c'est] ?",
+            "translation": {
+              "ru": "Что это?",
+              "en": "What is this?"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.first",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.signs",
+          "name": "les panneaux",
+          "title": {
+            "ru": "Вывески и таблички",
+            "en": "Signs"
+          },
+          "example": {
+            "text": "Où est la [sortie] ?",
+            "translation": {
+              "ru": "Где выход?",
+              "en": "Where is the exit?"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.signs",
+              "level": "A0"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.numbers",
+          "name": "zéro, un, deux",
+          "title": {
+            "ru": "Числа",
+            "en": "Numbers"
+          },
+          "example": {
+            "text": "Une table pour [deux].",
+            "translation": {
+              "ru": "Столик на двоих.",
+              "en": "A table for two."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.numbers.a0",
+              "level": "A0",
+              "title": {
+                "ru": "От нуля до десяти",
+                "en": "From zero to ten"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

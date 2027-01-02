@@ -1,0 +1,470 @@
+{
+  "skill": "fr.sentence.who",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/present-indicative/etre",
+    "https://elon.io/grammar/french/pronouns/subject",
+    "https://elon.io/grammar/french/verbs/fundamentals/subject-pronouns-mandatory"
+  ],
+  "exercises": [
+    {
+      "id": "fr-who-001",
+      "kind": "word",
+      "before": "Bonjour, je ",
+      "after": " Marie.",
+      "options": [
+        "es",
+        "est",
+        "suis"
+      ],
+      "accepted": [
+        "suis"
+      ],
+      "translation": {
+        "ru": "Здравствуйте, я Мари.",
+        "en": "Hello, I am Marie."
+      },
+      "reason": {
+        "ru": "Je suis: я есть.",
+        "en": "Je suis: I am."
+      },
+      "mistakes": {
+        "es": {
+          "ru": "Es говорят с tu.",
+          "en": "Es goes with tu."
+        },
+        "est": {
+          "ru": "Est говорят с il и elle.",
+          "en": "Est goes with il and elle."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-002",
+      "kind": "word",
+      "before": "Tu ",
+      "after": " en vacances ?",
+      "options": [
+        "es",
+        "suis",
+        "êtes"
+      ],
+      "accepted": [
+        "es"
+      ],
+      "translation": {
+        "ru": "Ты в отпуске?",
+        "en": "Are you on holiday?"
+      },
+      "reason": {
+        "ru": "Tu es: ты есть.",
+        "en": "Tu es: you are."
+      },
+      "mistakes": {
+        "suis": {
+          "ru": "Suis говорят с je.",
+          "en": "Suis goes with je."
+        },
+        "êtes": {
+          "ru": "Êtes говорят с vous.",
+          "en": "Êtes goes with vous."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-003",
+      "kind": "word",
+      "before": "Paul n'est pas là. Il ",
+      "after": " au travail.",
+      "options": [
+        "es",
+        "est",
+        "sont"
+      ],
+      "accepted": [
+        "est"
+      ],
+      "translation": {
+        "ru": "Поля нет. Он на работе.",
+        "en": "Paul is not here. He is at work."
+      },
+      "reason": {
+        "ru": "Il est: он есть.",
+        "en": "Il est: he is."
+      },
+      "mistakes": {
+        "es": {
+          "ru": "Es говорят с tu.",
+          "en": "Es goes with tu."
+        },
+        "sont": {
+          "ru": "Sont это «они есть».",
+          "en": "Sont is “they are”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-004",
+      "kind": "word",
+      "before": "Anna est ma voisine. ",
+      "after": " est polonaise.",
+      "options": [
+        "Elle",
+        "Il",
+        "Je"
+      ],
+      "accepted": [
+        "Elle"
+      ],
+      "translation": {
+        "ru": "Анна моя соседка. Она полька.",
+        "en": "Anna is my neighbour. She is Polish."
+      },
+      "reason": {
+        "ru": "Анна «она»: elle.",
+        "en": "Anna is a woman: elle."
+      },
+      "mistakes": {
+        "Il": {
+          "ru": "Il это «он».",
+          "en": "Il is “he”."
+        },
+        "Je": {
+          "ru": "Je это «я», и было бы suis.",
+          "en": "Je is “I”, and it needs suis."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-005",
+      "kind": "word",
+      "before": "Monsieur, vous ",
+      "after": " espagnol ?",
+      "options": [
+        "es",
+        "êtes",
+        "sont"
+      ],
+      "accepted": [
+        "êtes"
+      ],
+      "translation": {
+        "ru": "Месье, вы испанец?",
+        "en": "Sir, are you Spanish?"
+      },
+      "reason": {
+        "ru": "Vous êtes: вы есть.",
+        "en": "Vous êtes: you are."
+      },
+      "mistakes": {
+        "es": {
+          "ru": "Es говорят с tu.",
+          "en": "Es goes with tu."
+        },
+        "sont": {
+          "ru": "Sont говорят с ils.",
+          "en": "Sont goes with ils."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-006",
+      "kind": "word",
+      "before": "Léo et Max ",
+      "after": " au café.",
+      "options": [
+        "est",
+        "sommes",
+        "sont"
+      ],
+      "accepted": [
+        "sont"
+      ],
+      "translation": {
+        "ru": "Лео и Макс в кафе.",
+        "en": "Léo and Max are at the café."
+      },
+      "reason": {
+        "ru": "Их двое: ils sont.",
+        "en": "There are two of them: ils sont."
+      },
+      "mistakes": {
+        "est": {
+          "ru": "Est это об одном.",
+          "en": "Est is for one person."
+        },
+        "sommes": {
+          "ru": "Sommes это «мы есть».",
+          "en": "Sommes is “we are”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-007",
+      "kind": "word",
+      "before": "Nous ",
+      "after": " de Riga. Et vous ?",
+      "options": [
+        "êtes",
+        "sommes",
+        "sont"
+      ],
+      "accepted": [
+        "sommes"
+      ],
+      "translation": {
+        "ru": "Мы из Риги. А вы?",
+        "en": "We are from Riga. And you?"
+      },
+      "reason": {
+        "ru": "Nous sommes: мы есть.",
+        "en": "Nous sommes: we are."
+      },
+      "mistakes": {
+        "êtes": {
+          "ru": "Êtes говорят с vous.",
+          "en": "Êtes goes with vous."
+        },
+        "sont": {
+          "ru": "Sont говорят с ils.",
+          "en": "Sont goes with ils."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-008",
+      "kind": "word",
+      "before": "Où est le chat ? ",
+      "after": " est sur la table !",
+      "options": [
+        "Elle",
+        "Tu",
+        "Il"
+      ],
+      "accepted": [
+        "Il"
+      ],
+      "translation": {
+        "ru": "Где кот? Он на столе!",
+        "en": "Where is the cat? He is on the table!"
+      },
+      "reason": {
+        "ru": "Le chat это «он»: il.",
+        "en": "Le chat is a “he” word: il."
+      },
+      "mistakes": {
+        "Elle": {
+          "ru": "Elle это «она».",
+          "en": "Elle is “she”."
+        },
+        "Tu": {
+          "ru": "Tu это «ты».",
+          "en": "Tu is “you”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-009",
+      "kind": "word",
+      "before": "",
+      "after": " êtes prêts, les enfants ?",
+      "options": [
+        "Vous",
+        "Tu",
+        "Je"
+      ],
+      "accepted": [
+        "Vous"
+      ],
+      "translation": {
+        "ru": "Вы готовы, дети?",
+        "en": "Are you ready, children?"
+      },
+      "reason": {
+        "ru": "Êtes говорят только с vous.",
+        "en": "Êtes goes only with vous."
+      },
+      "mistakes": {
+        "Tu": {
+          "ru": "С tu было бы es.",
+          "en": "With tu it is es."
+        },
+        "Je": {
+          "ru": "С je было бы suis.",
+          "en": "With je it is suis."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-010",
+      "kind": "word",
+      "before": "On ",
+      "after": " en retard !",
+      "options": [
+        "suis",
+        "es",
+        "est"
+      ],
+      "accepted": [
+        "est"
+      ],
+      "translation": {
+        "ru": "Мы опаздываем!",
+        "en": "We are late!"
+      },
+      "reason": {
+        "ru": "On по смыслу «мы», а глагол как у il: est.",
+        "en": "On means “we”, but the verb is as with il: est."
+      },
+      "mistakes": {
+        "suis": {
+          "ru": "Suis говорят с je.",
+          "en": "Suis goes with je."
+        },
+        "es": {
+          "ru": "Es говорят с tu.",
+          "en": "Es goes with tu."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-011",
+      "kind": "order",
+      "accepted": [
+        "Elle est très gentille."
+      ],
+      "extra": [
+        "es"
+      ],
+      "translation": {
+        "ru": "Она очень милая.",
+        "en": "She is very kind."
+      },
+      "reason": {
+        "ru": "Elle est: она есть.",
+        "en": "Elle est: she is."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-012",
+      "kind": "order",
+      "accepted": [
+        "Vous êtes à l'hôtel ?",
+        "Vous êtes à l'hôtel."
+      ],
+      "extra": [
+        "sommes"
+      ],
+      "translation": {
+        "ru": "Вы в отеле?",
+        "en": "Are you at the hotel?"
+      },
+      "reason": {
+        "ru": "Vous êtes. Вопрос слышно по голосу.",
+        "en": "Vous êtes. You hear the question in the voice."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-013",
+      "kind": "correct",
+      "accepted": [
+        "Ils sont à la maison."
+      ],
+      "wrong": "Ils est à la maison.",
+      "translation": {
+        "ru": "Они дома.",
+        "en": "They are at home."
+      },
+      "reason": {
+        "ru": "Ils это «они»: sont.",
+        "en": "Ils is “they”: sont."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-who-014",
+      "kind": "translate",
+      "accepted": [
+        "Je suis prêt.",
+        "Je suis prête."
+      ],
+      "hint": "je, être, prêt",
+      "translation": {
+        "ru": "Я готов.",
+        "en": "I am ready."
+      },
+      "reason": {
+        "ru": "Je suis. О женщине prête.",
+        "en": "Je suis. A woman says prête."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "skill": "fr.words.start",
+  "sources": [
+    "https://elon.io/grammar/french/pragmatics/greetings-and-leavings",
+    "https://elon.io/grammar/french/sentences/saluations-and-leave-taking",
+    "https://elon.io/grammar/french/pragmatics/politeness-strategies"
+  ],
+  "exercises": [
+    {
+      "id": "fr-sta-001",
+      "kind": "word",
+      "before": "",
+      "after": ", je suis Léa. Et vous ?",
+      "options": [
+        "Merci",
+        "Au revoir",
+        "Bonjour"
+      ],
+      "accepted": [
+        "Bonjour"
+      ],
+      "translation": {
+        "ru": "Здравствуйте, я Леа. А вы?",
+        "en": "Hello, I am Léa. And you?"
+      },
+      "reason": {
+        "ru": "Знакомство начинают с bonjour.",
+        "en": "You start with bonjour."
+      },
+      "mistakes": {
+        "Merci": {
+          "ru": "Merci это «спасибо».",
+          "en": "Merci is “thank you”."
+        },
+        "Au revoir": {
+          "ru": "Au revoir говорят, когда уходят.",
+          "en": "Au revoir is for leaving."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-002",
+      "kind": "word",
+      "before": "",
+      "after": ", une table pour deux ?",
+      "options": [
+        "Bonsoir",
+        "Bonne nuit",
+        "À bientôt"
+      ],
+      "accepted": [
+        "Bonsoir"
+      ],
+      "translation": {
+        "ru": "Добрый вечер, столик на двоих?",
+        "en": "Good evening, a table for two?"
+      },
+      "reason": {
+        "ru": "Bonsoir говорят вечером при встрече.",
+        "en": "Bonsoir is for meeting in the evening."
+      },
+      "mistakes": {
+        "Bonne nuit": {
+          "ru": "Bonne nuit говорят перед сном.",
+          "en": "Bonne nuit is only for bedtime."
+        },
+        "À bientôt": {
+          "ru": "À bientôt это «до скорого».",
+          "en": "À bientôt is “see you soon”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-003",
+      "kind": "word",
+      "before": "Un café, s'il vous ",
+      "after": ".",
+      "options": [
+        "merci",
+        "plaît",
+        "va"
+      ],
+      "accepted": [
+        "plaît"
+      ],
+      "translation": {
+        "ru": "Кофе, пожалуйста.",
+        "en": "A coffee, please."
+      },
+      "reason": {
+        "ru": "S'il vous plaît целиком это «пожалуйста».",
+        "en": "S'il vous plaît as a whole is “please”."
+      },
+      "mistakes": {
+        "merci": {
+          "ru": "Merci это «спасибо».",
+          "en": "Merci is “thank you”."
+        },
+        "va": {
+          "ru": "Va стоит в ça va.",
+          "en": "Va belongs to ça va."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-004",
+      "kind": "word",
+      "before": "Ça va ? Oui, ça va ",
+      "after": ".",
+      "options": [
+        "bien",
+        "rien",
+        "non"
+      ],
+      "accepted": [
+        "bien"
+      ],
+      "translation": {
+        "ru": "Как дела? Да, хорошо.",
+        "en": "How are you? Yes, I am fine."
+      },
+      "reason": {
+        "ru": "Bien это «хорошо».",
+        "en": "Bien is “well”."
+      },
+      "mistakes": {
+        "rien": {
+          "ru": "Rien это «ничего».",
+          "en": "Rien is “nothing”."
+        },
+        "non": {
+          "ru": "Non это «нет».",
+          "en": "Non is “no”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-005",
+      "kind": "word",
+      "before": "Voilà votre café. — ",
+      "after": " !",
+      "options": [
+        "Pardon",
+        "Merci",
+        "Salut"
+      ],
+      "accepted": [
+        "Merci"
+      ],
+      "translation": {
+        "ru": "Вот ваш кофе. — Спасибо!",
+        "en": "Here is your coffee. — Thank you!"
+      },
+      "reason": {
+        "ru": "Тебе что-то дали: merci.",
+        "en": "You were given something: merci."
+      },
+      "mistakes": {
+        "Pardon": {
+          "ru": "Pardon просит прощения.",
+          "en": "Pardon is an apology."
+        },
+        "Salut": {
+          "ru": "Salut это «привет».",
+          "en": "Salut is “hi”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-006",
+      "kind": "word",
+      "before": "",
+      "after": " ! C'est votre place ?",
+      "options": [
+        "De rien",
+        "Bonsoir",
+        "Pardon"
+      ],
+      "accepted": [
+        "Pardon"
+      ],
+      "translation": {
+        "ru": "Извините! Это ваше место?",
+        "en": "Sorry! Is this your seat?"
+      },
+      "reason": {
+        "ru": "Pardon извиняется и привлекает внимание.",
+        "en": "Pardon says sorry and gets attention."
+      },
+      "mistakes": {
+        "De rien": {
+          "ru": "De rien отвечает на «спасибо».",
+          "en": "De rien answers “thank you”."
+        },
+        "Bonsoir": {
+          "ru": "Bonsoir это приветствие, не извинение.",
+          "en": "Bonsoir is a greeting, not “sorry”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-007",
+      "kind": "word",
+      "before": "",
+      "after": ", Hugo, tu vas bien ?",
+      "options": [
+        "Bonjour madame",
+        "Salut",
+        "Bonne nuit"
+      ],
+      "accepted": [
+        "Salut"
+      ],
+      "translation": {
+        "ru": "Привет, Юго, у тебя всё хорошо?",
+        "en": "Hi Hugo, are you well?"
+      },
+      "reason": {
+        "ru": "С другом на «ты»: salut.",
+        "en": "With a friend you say salut."
+      },
+      "mistakes": {
+        "Bonjour madame": {
+          "ru": "Юго не madame.",
+          "en": "Hugo is not madame."
+        },
+        "Bonne nuit": {
+          "ru": "Bonne nuit говорят перед сном.",
+          "en": "Bonne nuit is for bedtime."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-008",
+      "kind": "word",
+      "before": "Je pars. Au ",
+      "after": " !",
+      "options": [
+        "rien",
+        "plaît",
+        "revoir"
+      ],
+      "accepted": [
+        "revoir"
+      ],
+      "translation": {
+        "ru": "Я ухожу. До свидания!",
+        "en": "I am leaving. Goodbye!"
+      },
+      "reason": {
+        "ru": "Au revoir: «до новой встречи».",
+        "en": "Au revoir: “until we meet again”."
+      },
+      "mistakes": {
+        "rien": {
+          "ru": "Rien стоит в de rien.",
+          "en": "Rien belongs to de rien."
+        },
+        "plaît": {
+          "ru": "Plaît стоит в s'il vous plaît.",
+          "en": "Plaît belongs to s'il vous plaît."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-009",
+      "kind": "word",
+      "before": "Merci pour tout ! — De ",
+      "after": ".",
+      "options": [
+        "rien",
+        "bien",
+        "jour"
+      ],
+      "accepted": [
+        "rien"
+      ],
+      "translation": {
+        "ru": "Спасибо за всё! — Не за что.",
+        "en": "Thanks for everything! — You are welcome."
+      },
+      "reason": {
+        "ru": "De rien: «за ничего».",
+        "en": "De rien: “for nothing”."
+      },
+      "mistakes": {
+        "bien": {
+          "ru": "Bien это «хорошо».",
+          "en": "Bien is “well”."
+        },
+        "jour": {
+          "ru": "Jour это «день».",
+          "en": "Jour is “day”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-010",
+      "kind": "word",
+      "before": "Encore du thé ? — ",
+      "after": ", merci. Ça va comme ça.",
+      "options": [
+        "Oui",
+        "Salut",
+        "Non"
+      ],
+      "accepted": [
+        "Non"
+      ],
+      "translation": {
+        "ru": "Ещё чаю? — Нет, спасибо. Мне хватит.",
+        "en": "More tea? — No, thank you. I am fine."
+      },
+      "reason": {
+        "ru": "Ça va comme ça: «и так хорошо», это отказ.",
+        "en": "Ça va comme ça means “that is enough”, so it is a no."
+      },
+      "mistakes": {
+        "Oui": {
+          "ru": "После «да» не говорят «мне хватит».",
+          "en": "After “yes” you would not say “that is enough”."
+        },
+        "Salut": {
+          "ru": "Salut это «привет».",
+          "en": "Salut is “hi”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Ça va, merci. Et vous ?",
+        "Oui, un café.",
+        "De rien."
+      ],
+      "accepted": [
+        "Ça va, merci. Et vous ?"
+      ],
+      "say": "Bonjour, ça va ?",
+      "translation": {
+        "ru": "Здравствуйте, как дела?",
+        "en": "Hello, how are you?"
+      },
+      "reason": {
+        "ru": "«Хорошо, спасибо. А вы?» Вопрос возвращают.",
+        "en": "“Fine, thank you. And you?” You ask back."
+      },
+      "mistakes": {
+        "Oui, un café.": {
+          "ru": "Это «Да, кофе.»",
+          "en": "This says “Yes, a coffee.”"
+        },
+        "De rien.": {
+          "ru": "Это «Не за что.»",
+          "en": "This says “You are welcome.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Bonsoir, madame.",
+        "De rien, madame.",
+        "S'il vous plaît."
+      ],
+      "accepted": [
+        "De rien, madame."
+      ],
+      "say": "Merci beaucoup, monsieur.",
+      "translation": {
+        "ru": "Большое спасибо.",
+        "en": "Thank you very much, sir."
+      },
+      "reason": {
+        "ru": "«Не за что.» Так отвечают на «спасибо».",
+        "en": "“You are welcome.” This answers “thank you”."
+      },
+      "mistakes": {
+        "Bonsoir, madame.": {
+          "ru": "Это «Добрый вечер.»",
+          "en": "This says “Good evening.”"
+        },
+        "S'il vous plaît.": {
+          "ru": "Это «пожалуйста» в просьбе, а не ответ на «спасибо».",
+          "en": "This is “please” in a request, not the answer to “thank you”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-013",
+      "kind": "listen",
+      "accepted": [
+        "Salut, à demain !"
+      ],
+      "extra": [
+        "au",
+        "bientôt"
+      ],
+      "translation": {
+        "ru": "Пока, до завтра!",
+        "en": "Bye, see you tomorrow!"
+      },
+      "reason": {
+        "ru": "À demain: «до завтра». T в salut молчит.",
+        "en": "À demain is “until tomorrow”. The t in salut is silent."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sta-014",
+      "kind": "listen",
+      "accepted": [
+        "Merci et bonne journée !"
+      ],
+      "extra": [
+        "bon",
+        "jour"
+      ],
+      "translation": {
+        "ru": "Спасибо и хорошего дня!",
+        "en": "Thank you, and have a nice day!"
+      },
+      "reason": {
+        "ru": "Bonne journée говорят на прощание, почти в каждом магазине.",
+        "en": "Bonne journée is for leaving. You will hear it in almost every shop."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}
