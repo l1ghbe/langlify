@@ -5,7 +5,7 @@ Status: draft 4.
 ## 1. Goal
 
 A language learning web app that a person can really study with. Polish is the first language,
-German is the second and Spanish the third. The app is built for many languages: a language is a folder of
+German is the second, Spanish the third and French the fourth. The app is built for many languages: a language is a folder of
 content, not a copy of the code.
 
 There are two ways through the same content, and one progress history:
@@ -485,6 +485,13 @@ Every ability on the four level pages now leads to a topic.
 Before publishing, LanguageTool checks the spelling and the grammar of all German texts, and the gender of every
 noun is compared with Wiktionary. LanguageTool misses some wrong endings, so it is not enough. No native speaker has read the texts yet.
 
+### French
+
+The French of France, A0 to B1, in the same order of steps as the other languages. Differences of Belgium,
+Switzerland and Canada are mentioned where people will hear them (`septante`, `nonante`). Sounds come first, because most last
+letters are silent. There are no recordings yet: the device reads aloud, and a listening exercise without any voice
+shows the translation instead. An answer may have a curly apostrophe or `oe` for `œ`.
+
 ### Spanish, the first steps
 
 **Which Spanish.** The one of Spain, as in the programme of the Instituto Cervantes: with `vosotros`, `coche` and
@@ -885,6 +892,7 @@ follows a key, the answer screen may remind of it.
 | German | English | Shifted sounds: `Wasser – water`, `Pfeffer – pepper`, `zehn – ten`. Long words taken apart: `Hand` + `Schuh` = `Handschuh` |
 | German | Russian | Long words taken apart. The verb is always second: `Heute trinke ich Kaffee` |
 | Spanish | English, Russian | `-ción`, `-tion` and `-ция`: `nación – nation – нация`. `-dad` and `-ty`: `universidad – university`. The verb shows who acts, so `yo` is left out |
+| French | English, Russian | Thousands of words English took from French, and `багаж – bagage`, `этаж – étage`. The hat over a letter hides an old s: `forêt – forest`. Endings are written but silent, so spelling and sound are learned apart |
 
 **In the content.** A folder `keys/` in the language, next to `rules/`. Each file names the known language,
 and a course without keys simply does not show them. The code knows nothing about a particular pair.
