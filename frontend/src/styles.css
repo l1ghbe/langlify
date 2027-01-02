@@ -841,6 +841,18 @@ main {
   }
 }
 
+/* Beside the stages there is no room for a third column yet. */
+@media (min-width: 900px) and (max-width: 1199px) {
+  .stages .step {
+    grid-template-columns: 20px minmax(0, 1fr) 168px;
+  }
+
+  .stages .step-question {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
+
 /* A short phone: the phrase and the answers need the place of the header. The way back stays. */
 @media (max-width: 899px) and (max-height: 780px) {
   /* The answers have to be seen together with the question. */
