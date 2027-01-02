@@ -1,0 +1,320 @@
+{
+  "story": "fr.story.viewing",
+  "level": "B1",
+  "position": 7,
+  "title": {
+    "ru": "Просмотр квартиры",
+    "en": "The viewing"
+  },
+  "about": {
+    "ru": "Двадцать человек хотят ту же квартиру. Задай нужные вопросы и убеди хозяина.",
+    "en": "Twenty people want the same flat. Ask the right questions and convince the landlord."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tu cherches un appartement depuis deux mois. Aujourd'hui, tu en visites un qui te plaît déjà.",
+      "translation": {
+        "ru": "Ты ищешь квартиру уже два месяца. Сегодня смотришь ту, что уже тебе нравится.",
+        "en": "You have been looking for a flat for two months. Today you are seeing one you already like."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "M. Girard",
+      "text": "Entrez, entrez. Comme vous voyez, c'est très lumineux.",
+      "translation": {
+        "ru": "Проходите, проходите. Как видите, здесь очень светло.",
+        "en": "Come in, come in. As you can see, it is very bright."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, входят ли платежи в аренду",
+        "en": "Ask whether the charges are included"
+      },
+      "before": "Est-ce que les charges sont ",
+      "after": " dans le loyer ?",
+      "options": [
+        "comprendre",
+        "comprises",
+        "comprends"
+      ],
+      "accepted": [
+        "comprises"
+      ],
+      "translation": {
+        "ru": "Коммунальные входят в аренду?",
+        "en": "Are the charges included in the rent?"
+      },
+      "why": {
+        "ru": "Charges это «она» и много: comprises.",
+        "en": "Charges is “she” and several: comprises."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "M. Girard",
+      "text": "Oui, sauf l'électricité. Le chauffage est collectif.",
+      "translation": {
+        "ru": "Да, кроме электричества. Отопление центральное.",
+        "en": "Yes, except electricity. The heating is shared."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, с какого числа она была бы свободна. Глагол: être, вежливо",
+        "en": "Ask when it would be available. The verb: être, politely"
+      },
+      "before": "Et il ",
+      "after": " disponible à partir de quand ?",
+      "options": [],
+      "accepted": [
+        "serait"
+      ],
+      "translation": {
+        "ru": "А с какого числа она была бы свободна?",
+        "en": "And when would it be available?"
+      },
+      "why": {
+        "ru": "Вежливый вопрос: serait.",
+        "en": "A polite question: serait."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "M. Girard",
+      "text": "Le locataire actuel part le trente. Donc à partir du premier.",
+      "translation": {
+        "ru": "Нынешний жилец съезжает тридцатого. Значит, с первого.",
+        "en": "The current tenant leaves on the thirtieth. So from the first."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Dans la salle de bains, tu vois une tache au plafond.",
+      "translation": {
+        "ru": "В ванной ты видишь пятно на потолке.",
+        "en": "In the bathroom you notice a stain on the ceiling."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси про пятно без упрёка",
+        "en": "Ask about the stain without blaming him"
+      },
+      "before": "J'ai remarqué une tache. Il y a ",
+      "after": " une fuite ?",
+      "options": [
+        "été",
+        "avait",
+        "eu"
+      ],
+      "accepted": [
+        "eu"
+      ],
+      "translation": {
+        "ru": "Я заметил пятно. Была протечка?",
+        "en": "I noticed a stain. Was there a leak?"
+      },
+      "why": {
+        "ru": "Il y a eu: «была, случилась».",
+        "en": "Il y a eu: “there was”, something that happened."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "M. Girard",
+      "text": "Bien vu. Oui, l'hiver dernier. Le toit a été refait, mais je n'ai pas encore repeint.",
+      "translation": {
+        "ru": "Верно подмечено. Да, прошлой зимой. Крышу переделали, но я ещё не покрасил.",
+        "en": "Well spotted. Yes, last winter. The roof has been redone, but I have not repainted yet."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси покрасить до твоего въезда",
+        "en": "Ask him to repaint before you move in"
+      },
+      "before": "Vous pourriez repeindre avant que ",
+      "after": " ?",
+      "options": [
+        "j'emménage",
+        "j'emménagerai",
+        "emménager"
+      ],
+      "accepted": [
+        "j'emménage"
+      ],
+      "translation": {
+        "ru": "Вы могли бы покрасить, прежде чем я въеду?",
+        "en": "Could you repaint before I move in?"
+      },
+      "why": {
+        "ru": "После avant que идёт особая форма, у -er она звучит как обычная.",
+        "en": "After avant que comes the special form; with -er verbs it sounds the same."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "M. Girard",
+      "text": "C'est prévu. Vous savez, vingt personnes ont visité cette semaine. Pourquoi je vous choisirais, vous ?",
+      "translation": {
+        "ru": "Уже запланировано. Знаете, за неделю приходило двадцать человек. Почему мне выбрать именно вас?",
+        "en": "It is planned. You know, twenty people have been round this week. Why should I choose you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что у тебя постоянная работа уже три года",
+        "en": "Say you have had a permanent job for three years"
+      },
+      "before": "J'ai un CDI ",
+      "after": " trois ans et je n'ai jamais payé en retard.",
+      "options": [
+        "pendant",
+        "depuis",
+        "dans"
+      ],
+      "accepted": [
+        "depuis"
+      ],
+      "translation": {
+        "ru": "У меня уже три года постоянный договор, и я ни разу не платил с опозданием.",
+        "en": "I have had a permanent contract for three years and have never paid late."
+      },
+      "why": {
+        "ru": "Ещё работаешь: depuis. CDI это бессрочный договор.",
+        "en": "You still work there: depuis. A CDI is a permanent contract."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "M. Girard",
+      "text": "Et le bruit ? La voisine du dessous est âgée.",
+      "translation": {
+        "ru": "А шум? Соседка снизу пожилая.",
+        "en": "And noise? The lady downstairs is elderly."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ты живёшь тихо. Глагол: vivre, «я»",
+        "en": "Say that you live quietly. The verb: vivre, “I”"
+      },
+      "before": "Ne vous inquiétez pas, je ",
+      "after": " tranquillement.",
+      "options": [],
+      "accepted": [
+        "vis"
+      ],
+      "translation": {
+        "ru": "Не волнуйтесь, я живу тихо.",
+        "en": "Don't worry, I live quietly."
+      },
+      "why": {
+        "ru": "Vivre: je vis.",
+        "en": "Vivre: je vis."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "M. Girard",
+      "text": "Vous avez apporté votre dossier ?",
+      "translation": {
+        "ru": "Вы принесли документы?",
+        "en": "Have you brought your documents?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Отдай ему папку",
+        "en": "Hand him the folder"
+      },
+      "before": "Oui, je ",
+      "after": "ai préparé hier soir. Tout y est.",
+      "options": [
+        "l'vous ",
+        "vous le ",
+        "vous l'"
+      ],
+      "accepted": [
+        "vous l'"
+      ],
+      "translation": {
+        "ru": "Да, я подготовил его вам вчера вечером. Там всё есть.",
+        "en": "Yes, I put it together for you last night. Everything is in it."
+      },
+      "why": {
+        "ru": "Vous стоит раньше, чем le, а перед ai остаётся l'.",
+        "en": "Vous comes before le, and before ai it is l'."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "M. Girard",
+      "text": "C'est rare, quelqu'un d'aussi bien organisé. Je vous appelle demain.",
+      "translation": {
+        "ru": "Редко встретишь такого организованного человека. Я позвоню вам завтра.",
+        "en": "It is rare to see somebody so well organised. I will call you tomorrow."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Le lendemain, à neuf heures, ton téléphone sonne.",
+      "translation": {
+        "ru": "На следующий день в девять звонит телефон.",
+        "en": "The next day at nine your phone rings."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "M. Girard",
+      "text": "Si vous êtes toujours intéressé, l'appartement est à vous.",
+      "translation": {
+        "ru": "Если вам всё ещё интересно, квартира ваша.",
+        "en": "If you are still interested, the flat is yours."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Прими предложение и договорись о подписании",
+        "en": "Accept and arrange to sign"
+      },
+      "before": "Avec grand plaisir ! Quand est-ce qu'on ",
+      "after": " le bail ?",
+      "options": [
+        "signe",
+        "signons",
+        "signez"
+      ],
+      "accepted": [
+        "signe"
+      ],
+      "translation": {
+        "ru": "С огромным удовольствием! Когда подписываем договор?",
+        "en": "With great pleasure! When do we sign the lease?"
+      },
+      "why": {
+        "ru": "On как il: signe. Настоящее здесь о близком будущем.",
+        "en": "On is like il: signe. The present here means the near future."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

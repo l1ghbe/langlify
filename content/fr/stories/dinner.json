@@ -1,0 +1,290 @@
+{
+  "story": "fr.story.dinner",
+  "level": "A2",
+  "position": 6,
+  "title": {
+    "ru": "Столик на шестерых",
+    "en": "A table for six"
+  },
+  "about": {
+    "ru": "В ресторане не находят твою бронь. Реши вопрос и закажи для друзей.",
+    "en": "The restaurant cannot find your booking. Sort it out and order for your friends."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Vendredi, vingt heures. Tu as réservé une table pour six. Tes amis arrivent dans dix minutes.",
+      "translation": {
+        "ru": "Пятница, восемь вечера. Ты забронировал столик на шестерых. Друзья придут через десять минут.",
+        "en": "Friday, eight p.m. You have booked a table for six. Your friends will be here in ten minutes."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La serveuse",
+      "text": "Bonsoir ! Vous avez une réservation ?",
+      "translation": {
+        "ru": "Добрый вечер! У вас забронировано?",
+        "en": "Good evening! Do you have a booking?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что забронировал во вторник",
+        "en": "Say that you booked on Tuesday"
+      },
+      "before": "Oui, j'",
+      "after": " mardi, au nom de Weber.",
+      "options": [
+        "ai réserver",
+        "ai réservé",
+        "avais réserve"
+      ],
+      "accepted": [
+        "ai réservé"
+      ],
+      "translation": {
+        "ru": "Да, я забронировал во вторник, на фамилию Вебер.",
+        "en": "Yes, I booked on Tuesday, in the name of Weber."
+      },
+      "why": {
+        "ru": "Один раз и готово: j'ai réservé.",
+        "en": "Once and done: j'ai réservé."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La serveuse",
+      "text": "Weber… Je ne trouve rien ce soir. Ah ! J'ai une table Weber demain.",
+      "translation": {
+        "ru": "Вебер… На сегодня ничего нет. А! Есть столик Вебер на завтра.",
+        "en": "Weber… I have nothing for tonight. Ah! I have a Weber table tomorrow."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи спокойно, что это ошибка",
+        "en": "Say calmly that there is a mistake"
+      },
+      "before": "Je crois qu'il y a une ",
+      "after": ". J'ai dit vendredi.",
+      "options": [
+        "note",
+        "faim",
+        "erreur"
+      ],
+      "accepted": [
+        "erreur"
+      ],
+      "translation": {
+        "ru": "Думаю, тут ошибка. Я говорил про пятницу.",
+        "en": "I think there is a mistake. I said Friday."
+      },
+      "why": {
+        "ru": "Erreur «ошибка», note «оценка», faim «голод».",
+        "en": "Erreur is “mistake”, note is “mark”, faim is “hunger”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La serveuse",
+      "text": "Je suis désolée. La salle est complète jusqu'à vingt et une heures.",
+      "translation": {
+        "ru": "Мне очень жаль. Зал занят до девяти.",
+        "en": "I am so sorry. The room is full until nine."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Предложи сесть на террасе",
+        "en": "Suggest sitting on the terrace"
+      },
+      "before": "Et si on ",
+      "after": " en terrasse ? Il ne fait pas froid.",
+      "options": [
+        "mangeait",
+        "mangera",
+        "mangerait"
+      ],
+      "accepted": [
+        "mangeait"
+      ],
+      "translation": {
+        "ru": "А если мы поедим на террасе? Не холодно.",
+        "en": "What if we ate on the terrace? It is not cold."
+      },
+      "why": {
+        "ru": "Предложение: si и -ait. После si не бывает -rait.",
+        "en": "A suggestion: si and -ait. There is never -rait after si."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La serveuse",
+      "text": "En terrasse ? Oui, c'est possible ! Je vous prépare une grande table.",
+      "translation": {
+        "ru": "На террасе? Да, можно! Я накрою вам большой стол.",
+        "en": "On the terrace? Yes, that is possible! I will set you a big table."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tes amis arrivent. Tout le monde a faim.",
+      "translation": {
+        "ru": "Приходят друзья. Все голодные.",
+        "en": "Your friends arrive. Everybody is hungry."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La serveuse",
+      "text": "Vous avez choisi ?",
+      "translation": {
+        "ru": "Вы выбрали?",
+        "en": "Have you chosen?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Закажи шесть блюд дня. Глагол: prendre, «мы»",
+        "en": "Order six dishes of the day. The verb: prendre, “we”"
+      },
+      "before": "Oui, nous ",
+      "after": " six plats du jour.",
+      "options": [],
+      "accepted": [
+        "prenons",
+        "allons prendre"
+      ],
+      "translation": {
+        "ru": "Да, мы возьмём шесть блюд дня.",
+        "en": "Yes, we will have six dishes of the day."
+      },
+      "why": {
+        "ru": "Nous prenons, без d.",
+        "en": "Nous prenons, without d."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La serveuse",
+      "text": "C'est du bœuf aux carottes. Ça va pour tout le monde ?",
+      "translation": {
+        "ru": "Это говядина с морковью. Всем подходит?",
+        "en": "It is beef with carrots. Is that all right for everybody?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что Лина не ест мяса",
+        "en": "Say that Lina does not eat meat"
+      },
+      "before": "Lina ne mange pas ",
+      "after": " viande. Vous avez autre chose ?",
+      "options": [
+        "la",
+        "de",
+        "du"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "Лина не ест мяса. У вас есть что-нибудь другое?",
+        "en": "Lina does not eat meat. Do you have anything else?"
+      },
+      "why": {
+        "ru": "После «нет»: de.",
+        "en": "After “not”: de."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La serveuse",
+      "text": "Nous avons une tarte aux légumes. Elle est très bonne.",
+      "translation": {
+        "ru": "Есть овощной пирог. Он очень вкусный.",
+        "en": "We have a vegetable tart. It is very good."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Лина хочет его. Скажи: «она возьмёт»",
+        "en": "Lina wants it. Say she will have one"
+      },
+      "before": "Elle ",
+      "after": " prend une ! Et une carafe d'eau, s'il vous plaît.",
+      "options": [
+        "la",
+        "y",
+        "en"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "translation": {
+        "ru": "Она возьмёт один! И графин воды, пожалуйста.",
+        "en": "She will have one! And a jug of water, please."
+      },
+      "why": {
+        "ru": "С числом нужно en: elle en prend une.",
+        "en": "With a number you need en: elle en prend une."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Deux heures plus tard, la serveuse apporte l'addition et six desserts.",
+      "translation": {
+        "ru": "Через два часа официантка приносит счёт и шесть десертов.",
+        "en": "Two hours later the waitress brings the bill and six desserts."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La serveuse",
+      "text": "Les desserts sont offerts par la maison. Pardon encore pour l'erreur !",
+      "translation": {
+        "ru": "Десерты за счёт заведения. Ещё раз простите за ошибку!",
+        "en": "The desserts are on the house. Sorry again about the mistake!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Похвали вечер",
+        "en": "Say the evening was lovely"
+      },
+      "before": "C'est très gentil ! On a passé ",
+      "after": " excellente soirée.",
+      "options": [
+        "une",
+        "un",
+        "des"
+      ],
+      "accepted": [
+        "une"
+      ],
+      "translation": {
+        "ru": "Очень мило! Мы отлично провели вечер.",
+        "en": "That is very kind! We have had a wonderful evening."
+      },
+      "why": {
+        "ru": "Soirée это «она»: une excellente soirée.",
+        "en": "Soirée is a “she” word: une excellente soirée."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

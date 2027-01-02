@@ -1,0 +1,289 @@
+{
+  "story": "fr.story.train",
+  "level": "A1",
+  "position": 2,
+  "title": {
+    "ru": "Поезд в 14:12",
+    "en": "The 14:12 train"
+  },
+  "about": {
+    "ru": "На табло нет твоей платформы, а до поезда девять минут.",
+    "en": "Your platform is not on the board, and the train leaves in nine minutes."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Gare de Dijon, quatorze heures trois. Ton train pour Nancy part à quatorze heures douze.",
+      "translation": {
+        "ru": "Вокзал Дижона, 14:03. Твой поезд до Нанси отправляется в 14:12.",
+        "en": "Dijon station, 14:03. Your train to Nancy leaves at 14:12."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Sur le panneau, il n'y a pas de voie. Tu vas au guichet.",
+      "translation": {
+        "ru": "На табло нет номера пути. Ты идёшь к окошку.",
+        "en": "There is no platform on the board. You go to the counter."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Начни вежливо",
+        "en": "Start politely"
+      },
+      "before": "",
+      "after": ", le train pour Nancy, c'est quelle voie ?",
+      "options": [
+        "De rien",
+        "Excusez-moi",
+        "Bonne nuit"
+      ],
+      "accepted": [
+        "Excusez-moi"
+      ],
+      "translation": {
+        "ru": "Извините, поезд до Нанси, какой путь?",
+        "en": "Excuse me, which platform is the train to Nancy?"
+      },
+      "why": {
+        "ru": "Excusez-moi говорят, чтобы привлечь внимание. De rien это «не за что».",
+        "en": "Excusez-moi gets somebody's attention. De rien is “you're welcome”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "L'agent",
+      "text": "Nancy ? Voie C, au fond, à droite.",
+      "translation": {
+        "ru": "Нанси? Путь C, в конце, направо.",
+        "en": "Nancy? Platform C, at the end, on the right."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Переспроси одно слово: «направо?» Напиши его после à",
+        "en": "Check one word: “right?” Type it after à"
+      },
+      "before": "À ",
+      "after": " ?",
+      "options": [],
+      "accepted": [
+        "droite"
+      ],
+      "translation": {
+        "ru": "Направо?",
+        "en": "On the right?"
+      },
+      "why": {
+        "ru": "Droite, t слышно. Droit без e это «прямо».",
+        "en": "Droite, and you hear the t. Droit without e is “straight on”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "L'agent",
+      "text": "Oui, et dépêchez-vous, il part dans neuf minutes !",
+      "translation": {
+        "ru": "Да, и поторопитесь, он отходит через девять минут!",
+        "en": "Yes, and hurry up, it leaves in nine minutes!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ты не расслышал число. Попроси повторить",
+        "en": "You did not catch the number. Ask him to say it again"
+      },
+      "before": "Vous pouvez ",
+      "after": ", s'il vous plaît ?",
+      "options": [
+        "réserver",
+        "regarder",
+        "répéter"
+      ],
+      "accepted": [
+        "répéter"
+      ],
+      "translation": {
+        "ru": "Можете повторить, пожалуйста?",
+        "en": "Can you say that again, please?"
+      },
+      "why": {
+        "ru": "Répéter «повторить», réserver «забронировать».",
+        "en": "Répéter is “to repeat”, réserver is “to book”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "L'agent",
+      "text": "Dans neuf minutes, à quatorze heures douze.",
+      "translation": {
+        "ru": "Через девять минут, в 14:12.",
+        "en": "In nine minutes, at 14:12."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tu cours. Sur la voie C, il y a deux trains.",
+      "translation": {
+        "ru": "Ты бежишь. На пути C стоят два поезда.",
+        "en": "You run. There are two trains at platform C."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси женщину у двери, идёт ли этот поезд в Нанси",
+        "en": "Ask a woman at the door whether this train goes to Nancy"
+      },
+      "before": "Pardon madame, ce train ",
+      "after": " à Nancy ?",
+      "options": [
+        "va",
+        "vais",
+        "aller"
+      ],
+      "accepted": [
+        "va"
+      ],
+      "translation": {
+        "ru": "Простите, этот поезд идёт в Нанси?",
+        "en": "Excuse me, does this train go to Nancy?"
+      },
+      "why": {
+        "ru": "Поезд это «он»: il va. Vais говорят с je.",
+        "en": "The train is “he”: il va. Vais goes with je."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La dame",
+      "text": "Non, celui-ci va à Lyon. Nancy, c'est le train derrière vous.",
+      "translation": {
+        "ru": "Нет, этот в Лион. В Нанси поезд позади вас.",
+        "en": "No, this one goes to Lyon. Nancy is the train behind you."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поблагодари от души",
+        "en": "Thank her warmly"
+      },
+      "before": "Merci ",
+      "after": " !",
+      "options": [
+        "très",
+        "beaucoup",
+        "trop peu"
+      ],
+      "accepted": [
+        "beaucoup"
+      ],
+      "translation": {
+        "ru": "Большое спасибо!",
+        "en": "Thank you very much!"
+      },
+      "why": {
+        "ru": "Merci beaucoup. С merci не говорят très.",
+        "en": "Merci beaucoup. Très does not go with merci."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tu montes dans le bon train. Un homme est assis à ta place, la place 71.",
+      "translation": {
+        "ru": "Ты садишься в нужный поезд. На твоём месте, 71, сидит мужчина.",
+        "en": "You get on the right train. A man is sitting in your seat, number 71."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи вежливо, что это твоё место",
+        "en": "Say politely that this is your seat"
+      },
+      "before": "Excusez-moi, je crois que c'est ",
+      "after": " place.",
+      "options": [
+        "mon",
+        "mes",
+        "ma"
+      ],
+      "accepted": [
+        "ma"
+      ],
+      "translation": {
+        "ru": "Извините, кажется, это моё место.",
+        "en": "Excuse me, I think this is my seat."
+      },
+      "why": {
+        "ru": "Place это «она»: ma place.",
+        "en": "Place is a “she” word: ma place."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "L'homme",
+      "text": "Ah ? Moi, j'ai la place soixante et onze.",
+      "translation": {
+        "ru": "Да? А у меня место семьдесят один.",
+        "en": "Oh? I have seat seventy-one."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Il regarde son billet. Il a la place soixante-dix-sept.",
+      "translation": {
+        "ru": "Он смотрит в билет. У него место семьдесят семь.",
+        "en": "He looks at his ticket. He has seat seventy-seven."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Какое это число?",
+        "en": "Which number is that?"
+      },
+      "before": "Soixante-dix-sept, c'est ",
+      "after": ".",
+      "options": [
+        "77",
+        "67",
+        "71"
+      ],
+      "accepted": [
+        "77"
+      ],
+      "translation": {
+        "ru": "Soixante-dix-sept это 77.",
+        "en": "Soixante-dix-sept is 77."
+      },
+      "why": {
+        "ru": "60 + 10 + 7 = 77. А 71 это soixante et onze.",
+        "en": "60 + 10 + 7 = 77. And 71 is soixante et onze."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "L'homme",
+      "text": "Oh, pardon ! Bon voyage !",
+      "translation": {
+        "ru": "Ой, простите! Счастливого пути!",
+        "en": "Oh, sorry! Have a good trip!"
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

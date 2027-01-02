@@ -1,0 +1,311 @@
+{
+  "story": "fr.story.interview",
+  "level": "B1",
+  "position": 8,
+  "title": {
+    "ru": "Собеседование в музее",
+    "en": "The museum interview"
+  },
+  "about": {
+    "ru": "Расскажи об опыте, объясни перерыв в резюме и узнай условия.",
+    "en": "Talk about your experience, explain a gap in your CV and find out the terms."
+  },
+  "is_natural": true,
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Le musée de la Mer cherche un guide. Tu as envoyé ton CV et on t'a rappelé.",
+      "translation": {
+        "ru": "Музей моря ищет экскурсовода. Ты отправил резюме, и тебе перезвонили.",
+        "en": "The Museum of the Sea is looking for a guide. You sent your CV and they called you back."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Le Goff",
+      "text": "Bonjour, asseyez-vous. Vous avez trouvé facilement ?",
+      "translation": {
+        "ru": "Здравствуйте, присаживайтесь. Легко нашли?",
+        "en": "Hello, have a seat. Did you find us easily?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поддержи разговор",
+        "en": "Make small talk"
+      },
+      "before": "Oui, merci. Je suis ",
+      "after": " à pied, j'habite tout près.",
+      "options": [
+        "allé",
+        "venu",
+        "resté"
+      ],
+      "accepted": [
+        "venu"
+      ],
+      "translation": {
+        "ru": "Да, спасибо. Я пришёл пешком, живу совсем рядом.",
+        "en": "Yes, thank you. I walked here, I live very close."
+      },
+      "why": {
+        "ru": "Сюда приходят: venir. Туда идут: aller.",
+        "en": "You come here: venir. You go there: aller."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Le Goff",
+      "text": "Parlez-moi de votre expérience.",
+      "translation": {
+        "ru": "Расскажите о вашем опыте.",
+        "en": "Tell me about your experience."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что четыре года проработал гидом, но уже не работаешь",
+        "en": "Say you were a guide for four years, and that it is over"
+      },
+      "before": "J'ai travaillé comme guide ",
+      "after": " quatre ans, à Saint-Malo.",
+      "options": [
+        "depuis",
+        "dans",
+        "pendant"
+      ],
+      "accepted": [
+        "pendant"
+      ],
+      "translation": {
+        "ru": "Я четыре года проработал гидом в Сен-Мало.",
+        "en": "I worked as a guide for four years in Saint-Malo."
+      },
+      "why": {
+        "ru": "Срок закончился: pendant. Depuis значило бы, что ещё работаешь.",
+        "en": "It is over: pendant. Depuis would mean you still work there."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Le Goff",
+      "text": "Je vois un trou dans votre CV, l'année dernière.",
+      "translation": {
+        "ru": "Вижу пробел в резюме, в прошлом году.",
+        "en": "I see a gap in your CV, last year."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Объясни: ты ухаживал за отцом, он был болен. Глагол: être",
+        "en": "Explain: you looked after your father, who was ill. The verb: être"
+      },
+      "before": "Oui, je me suis occupé de mon père, qui ",
+      "after": " malade.",
+      "options": [],
+      "accepted": [
+        "était"
+      ],
+      "translation": {
+        "ru": "Да, я ухаживал за отцом, он был болен.",
+        "en": "Yes, I looked after my father, who was ill."
+      },
+      "why": {
+        "ru": "Фон рассказа: était.",
+        "en": "The background of the story: était."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Le Goff",
+      "text": "Je comprends. Il va mieux ?",
+      "translation": {
+        "ru": "Понимаю. Ему лучше?",
+        "en": "I understand. Is he better?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь коротко и вернись к делу",
+        "en": "Answer briefly and return to the point"
+      },
+      "before": "Oui, beaucoup ",
+      "after": ", merci. Je suis prêt à reprendre.",
+      "options": [
+        "mieux",
+        "meilleur",
+        "bon"
+      ],
+      "accepted": [
+        "mieux"
+      ],
+      "translation": {
+        "ru": "Да, намного лучше, спасибо. Я готов снова работать.",
+        "en": "Yes, much better, thank you. I am ready to start again."
+      },
+      "why": {
+        "ru": "Как он: bien, mieux. Meilleur отвечает на «какой».",
+        "en": "How he is: bien, mieux. Meilleur says what a thing is like."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Le Goff",
+      "text": "Que feriez-vous si un groupe d'enfants n'écoutait pas ?",
+      "translation": {
+        "ru": "Что бы вы сделали, если бы группа детей не слушала?",
+        "en": "What would you do if a group of children were not listening?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь с «бы»: задал бы им загадку",
+        "en": "Answer with “would”: you would ask them a riddle"
+      },
+      "before": "Je leur ",
+      "after": " une devinette sur les requins.",
+      "options": [
+        "poserai",
+        "poserais",
+        "posais"
+      ],
+      "accepted": [
+        "poserais"
+      ],
+      "translation": {
+        "ru": "Я бы загадал им загадку об акулах.",
+        "en": "I would ask them a riddle about sharks."
+      },
+      "why": {
+        "ru": "Вопрос с feriez, значит и ответ с -rais.",
+        "en": "The question has feriez, so the answer takes -rais."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Le Goff",
+      "text": "Bonne idée ! Avez-vous des questions ?",
+      "translation": {
+        "ru": "Хорошая идея! Есть вопросы?",
+        "en": "Good idea! Do you have any questions?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси о графике",
+        "en": "Ask about the hours"
+      },
+      "before": "Oui. Est-ce que je ",
+      "after": " travailler le week-end ?",
+      "options": [
+        "devrait",
+        "devriez",
+        "devrais"
+      ],
+      "accepted": [
+        "devrais"
+      ],
+      "translation": {
+        "ru": "Да. Мне нужно было бы работать по выходным?",
+        "en": "Yes. Would I have to work at weekends?"
+      },
+      "why": {
+        "ru": "Вежливо и с условием: devrais.",
+        "en": "Polite, and depending on the job: devrais."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Le Goff",
+      "text": "Un week-end sur deux. Mais vous auriez deux jours de repos en semaine.",
+      "translation": {
+        "ru": "Каждые вторые выходные. Но у вас было бы два выходных на неделе.",
+        "en": "Every other weekend. But you would have two days off during the week."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси о зарплате. Напиши слово «зарплата»",
+        "en": "Ask about the pay. Type the word"
+      },
+      "before": "D'accord. Et quel est le ",
+      "after": " prévu ?",
+      "options": [],
+      "accepted": [
+        "salaire"
+      ],
+      "translation": {
+        "ru": "Понятно. А какая предполагается зарплата?",
+        "en": "All right. And what salary do you have in mind?"
+      },
+      "why": {
+        "ru": "Le salaire это «он». На собеседовании спросить об этом в конце нормально.",
+        "en": "Le salaire is a “he” word. It is fine to ask at the end."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Le Goff",
+      "text": "Deux mille cent euros brut pour commencer.",
+      "translation": {
+        "ru": "Две тысячи сто евро до вычетов для начала.",
+        "en": "Two thousand one hundred euros gross to start with."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tu réfléchis deux secondes. C'est un peu plus que dans ton ancien travail.",
+      "translation": {
+        "ru": "Ты думаешь пару секунд. Это чуть больше, чем на прежней работе.",
+        "en": "You think for two seconds. It is a little more than in your old job."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что это тебя устраивает",
+        "en": "Say that it suits you"
+      },
+      "before": "Ça me ",
+      "after": " tout à fait.",
+      "options": [
+        "convient",
+        "conviens",
+        "convenir"
+      ],
+      "accepted": [
+        "convient"
+      ],
+      "translation": {
+        "ru": "Меня это вполне устраивает.",
+        "en": "That suits me very well."
+      },
+      "why": {
+        "ru": "Ça convient: форма для «это, он».",
+        "en": "Ça convient: the form for “it, he”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Le Goff",
+      "text": "Alors, à lundi ? Je veux que vous rencontriez l'équipe.",
+      "translation": {
+        "ru": "Тогда до понедельника? Я хочу, чтобы вы познакомились с командой.",
+        "en": "See you on Monday, then? I want you to meet the team."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

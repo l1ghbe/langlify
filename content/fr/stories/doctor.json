@@ -1,0 +1,283 @@
+{
+  "story": "fr.story.doctor",
+  "level": "A2",
+  "position": 4,
+  "title": {
+    "ru": "Колено",
+    "en": "The knee"
+  },
+  "about": {
+    "ru": "Ты упал с велосипеда. Расскажи врачу, что случилось, и получи лечение.",
+    "en": "You fell off your bike. Tell the doctor what happened and get treatment."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tu es tombé à vélo hier soir. Ce matin, ton genou est gros et rouge.",
+      "translation": {
+        "ru": "Вчера вечером ты упал с велосипеда. Утром колено распухло и покраснело.",
+        "en": "You fell off your bike last night. This morning your knee is swollen and red."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La secrétaire",
+      "text": "Cabinet du docteur Lambert, bonjour.",
+      "translation": {
+        "ru": "Кабинет доктора Ламбера, здравствуйте.",
+        "en": "Dr Lambert's surgery, hello."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси приём сегодня",
+        "en": "Ask for an appointment today"
+      },
+      "before": "Bonjour, je voudrais un ",
+      "after": " aujourd'hui, si possible.",
+      "options": [
+        "ordonnance",
+        "rendez-vous",
+        "comprimé"
+      ],
+      "accepted": [
+        "rendez-vous"
+      ],
+      "translation": {
+        "ru": "Здравствуйте, я бы хотел записаться на сегодня, если можно.",
+        "en": "Hello, I would like an appointment today, if possible."
+      },
+      "why": {
+        "ru": "Запись к врачу это rendez-vous. Ordonnance рецепт, comprimé таблетка.",
+        "en": "An appointment is a rendez-vous. Ordonnance is a prescription, comprimé a tablet."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La secrétaire",
+      "text": "À onze heures et quart, ça vous va ?",
+      "translation": {
+        "ru": "В четверть двенадцатого вам подходит?",
+        "en": "Would a quarter past eleven suit you?"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "À onze heures et quart, tu entres dans le cabinet.",
+      "translation": {
+        "ru": "В четверть двенадцатого ты входишь в кабинет.",
+        "en": "At a quarter past eleven you go into the surgery."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Le docteur",
+      "text": "Alors, qu'est-ce qui vous arrive ?",
+      "translation": {
+        "ru": "Ну, что с вами случилось?",
+        "en": "So, what has happened to you?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Расскажи, что упал. Глагол: tomber",
+        "en": "Say that you fell. The verb: tomber"
+      },
+      "before": "Hier soir, je suis ",
+      "after": " de mon vélo.",
+      "options": [],
+      "accepted": [
+        "tombé",
+        "tombée"
+      ],
+      "translation": {
+        "ru": "Вчера вечером я упал с велосипеда.",
+        "en": "I fell off my bike last night."
+      },
+      "why": {
+        "ru": "Tomber берёт être: je suis tombé. О женщине: tombée.",
+        "en": "Tomber takes être: je suis tombé. A woman writes tombée."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Le docteur",
+      "text": "Vous alliez vite ?",
+      "translation": {
+        "ru": "Вы быстро ехали?",
+        "en": "Were you going fast?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь: нет, но шёл дождь",
+        "en": "Answer: no, but it was raining"
+      },
+      "before": "Non, mais il ",
+      "after": " et la route était glissante.",
+      "options": [
+        "a plu",
+        "pleut",
+        "pleuvait"
+      ],
+      "accepted": [
+        "pleuvait"
+      ],
+      "translation": {
+        "ru": "Нет, но шёл дождь, и дорога была скользкой.",
+        "en": "No, but it was raining and the road was slippery."
+      },
+      "why": {
+        "ru": "Фон рассказа: il pleuvait, la route était.",
+        "en": "The background of the story: il pleuvait, la route était."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Le docteur",
+      "text": "Vous avez mal quand vous marchez ?",
+      "translation": {
+        "ru": "Вам больно, когда вы ходите?",
+        "en": "Does it hurt when you walk?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что больно с утра",
+        "en": "Say it has hurt since this morning"
+      },
+      "before": "Oui, j'ai mal ",
+      "after": " ce matin.",
+      "options": [
+        "depuis",
+        "pendant",
+        "il y a"
+      ],
+      "accepted": [
+        "depuis"
+      ],
+      "translation": {
+        "ru": "Да, болит с утра.",
+        "en": "Yes, it has hurt since this morning."
+      },
+      "why": {
+        "ru": "С какого момента и до сих пор: depuis.",
+        "en": "Since a moment and still now: depuis."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Le docteur",
+      "text": "Pliez le genou… Bon, rien n'est cassé.",
+      "translation": {
+        "ru": "Согните колено… Так, ничего не сломано.",
+        "en": "Bend your knee… Good, nothing is broken."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, сколько нельзя ездить на велосипеде",
+        "en": "Ask for how long you must not cycle"
+      },
+      "before": "Je ne dois pas faire de vélo ",
+      "after": " combien de temps ?",
+      "options": [
+        "depuis",
+        "pendant",
+        "en"
+      ],
+      "accepted": [
+        "pendant"
+      ],
+      "translation": {
+        "ru": "Сколько мне нельзя ездить на велосипеде?",
+        "en": "How long must I stay off the bike?"
+      },
+      "why": {
+        "ru": "Pendant combien de temps: «в течение какого времени».",
+        "en": "Pendant combien de temps: “for how long”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Le docteur",
+      "text": "Dix jours. Et mettez cette crème deux fois par jour. Voici l'ordonnance.",
+      "translation": {
+        "ru": "Десять дней. И мажьте этой мазью два раза в день. Вот рецепт.",
+        "en": "Ten days. And use this cream twice a day. Here is the prescription."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "À la pharmacie.",
+      "translation": {
+        "ru": "В аптеке.",
+        "en": "At the pharmacy."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La pharmacienne",
+      "text": "Vous êtes allergique à quelque chose ?",
+      "translation": {
+        "ru": "У вас есть на что-нибудь аллергия?",
+        "en": "Are you allergic to anything?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Ответь, что ни на что",
+        "en": "Say you are not allergic to anything"
+      },
+      "before": "Non, à ",
+      "after": ".",
+      "options": [
+        "personne",
+        "jamais",
+        "rien"
+      ],
+      "accepted": [
+        "rien"
+      ],
+      "translation": {
+        "ru": "Нет, ни на что.",
+        "en": "No, to nothing."
+      },
+      "why": {
+        "ru": "Rien о вещах, personne о людях.",
+        "en": "Rien is for things, personne for people."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "La pharmacienne",
+      "text": "Très bien. Voilà votre crème. Et reposez-vous !",
+      "translation": {
+        "ru": "Отлично. Вот ваша мазь. И отдыхайте!",
+        "en": "Very good. Here is your cream. And get some rest!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Dix jours plus tard, tu remontes sur ton vélo. Avec un casque.",
+      "translation": {
+        "ru": "Через десять дней ты снова садишься на велосипед. В шлеме.",
+        "en": "Ten days later you are back on your bike. With a helmet on."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
