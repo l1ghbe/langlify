@@ -1,0 +1,180 @@
+{
+  "skill": "fr.sentence.passive",
+  "name": "être fait, on, se",
+  "title": {
+    "ru": "Сделано: страдательный залог и on",
+    "en": "It was done: the passive and on"
+  },
+  "idea": {
+    "text": {
+      "ru": "Кто сделал, неважно или неизвестно. Во французском для этого три пути: être fait, on fait, ça se fait.",
+      "en": "It does not matter who did it. French has three ways to say so: être fait, on fait, ça se fait."
+    },
+    "example": {
+      "text": "[On] a volé mon vélo.",
+      "translation": {
+        "ru": "У меня украли велосипед.",
+        "en": "My bike has been stolen."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Être и форма прошлого, которая меняется по роду.",
+        "en": "Être plus the past form, which agrees."
+      },
+      "example": {
+        "text": "La tour a [été] construit[e] en 1889.",
+        "translation": {
+          "ru": "Башню построили в 1889 году.",
+          "en": "The tower was built in 1889."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "On: самое частое в речи.",
+        "en": "On: by far the most common in speech."
+      },
+      "example": {
+        "text": "[On] parle français ici.",
+        "translation": {
+          "ru": "Здесь говорят по-французски.",
+          "en": "French is spoken here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Se: как обычно делают.",
+        "en": "Se: how things are normally done."
+      },
+      "example": {
+        "text": "Ça [se mange] froid.",
+        "translation": {
+          "ru": "Это едят холодным.",
+          "en": "It is eaten cold."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Кем: par.",
+        "en": "By whom: par."
+      },
+      "example": {
+        "text": "Le livre est écrit [par] une jeune femme.",
+        "translation": {
+          "ru": "Книга написана молодой женщиной.",
+          "en": "The book is written by a young woman."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Время видно по être",
+        "en": "Être shows the time"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сейчас",
+            "en": "now"
+          },
+          "base": "on ferme la porte",
+          "form": "la porte [est] fermée"
+        },
+        {
+          "who": {
+            "ru": "случилось",
+            "en": "it happened"
+          },
+          "base": "on a fermé la porte",
+          "form": "la porte [a été] fermée"
+        },
+        {
+          "who": {
+            "ru": "раньше было",
+            "en": "it used to be"
+          },
+          "base": "on fermait la porte",
+          "form": "la porte [était] fermée"
+        },
+        {
+          "who": {
+            "ru": "будет",
+            "en": "it will be"
+          },
+          "base": "on fermera la porte",
+          "form": "la porte [sera] fermée"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Три пути",
+        "en": "Three ways"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "продают",
+            "en": "it is sold"
+          },
+          "base": "vendre",
+          "form": "c'est [vendu], [on] vend ça, ça [se vend]"
+        },
+        {
+          "who": {
+            "ru": "говорят",
+            "en": "it is said"
+          },
+          "base": "dire",
+          "form": "c'est [dit], [on] dit ça, ça [se dit]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "«Мне сказали» нельзя через être: только on m'a dit.",
+        "en": "“I was told” does not work with être: say on m'a dit."
+      },
+      "example": {
+        "text": "[On] m'a dit d'attendre.",
+        "translation": {
+          "ru": "Мне сказали подождать.",
+          "en": "I was told to wait."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После «любим, знаком, окружён» вместо par часто de: aimé de tous.",
+        "en": "After “loved, known, surrounded” you often find de, not par: aimé de tous."
+      },
+      "example": {
+        "text": "La maison est entourée [d']arbres.",
+        "translation": {
+          "ru": "Дом окружён деревьями.",
+          "en": "The house is surrounded by trees."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/passive/overview",
+    "https://elon.io/grammar/french/verbs/passive/formation-tenses",
+    "https://elon.io/grammar/french/verbs/passive/avoiding-passive-with-on",
+    "https://elon.io/grammar/french/verbs/passive/by-agent-par-vs-de"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

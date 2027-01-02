@@ -1,0 +1,171 @@
+{
+  "skill": "fr.sentence.mix.b1",
+  "name": "tout B1",
+  "title": {
+    "ru": "Всё вместе: факт, желание, мечта",
+    "en": "All together: a fact, a wish, a dream"
+  },
+  "idea": {
+    "text": {
+      "ru": "Один глагол, три наклона мысли: факт, желание, мечта. Спроси себя, что ты говоришь.",
+      "en": "One verb, three ways of thinking: a fact, a wish, a dream. Ask yourself which one you mean."
+    },
+    "example": {
+      "text": "Je sais qu'il [vient].",
+      "translation": {
+        "ru": "Я знаю, что он придёт.",
+        "en": "I know he is coming."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Факт: je sais que, je crois que.",
+        "en": "A fact: je sais que, je crois que."
+      },
+      "example": {
+        "text": "Je crois qu'elle [est] là.",
+        "translation": {
+          "ru": "Думаю, она здесь.",
+          "en": "I think she is here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Желание, чувство: je veux que, il faut que.",
+        "en": "A wish, a feeling: je veux que, il faut que."
+      },
+      "example": {
+        "text": "Il faut qu'elle [soit] là.",
+        "translation": {
+          "ru": "Надо, чтобы она была здесь.",
+          "en": "She has to be here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Мечта: -rais, а после si -ais.",
+        "en": "A dream: -rais, and -ais after si."
+      },
+      "example": {
+        "text": "Si elle [était] là, on [rirait].",
+        "translation": {
+          "ru": "Будь она здесь, мы бы смеялись.",
+          "en": "If she were here we would be laughing."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Рассказ: фон -ais, событие a fait, ещё раньше avait fait.",
+        "en": "A story: background -ais, event a fait, earlier avait fait."
+      },
+      "example": {
+        "text": "Il [dormait], car il [avait travaillé].",
+        "translation": {
+          "ru": "Он спал, потому что работал.",
+          "en": "He was asleep, because he had been working."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Один глагол, все формы",
+        "en": "One verb, every form"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "факт",
+            "en": "a fact"
+          },
+          "base": "venir",
+          "form": "il [vient]"
+        },
+        {
+          "who": {
+            "ru": "желание",
+            "en": "a wish"
+          },
+          "base": "venir",
+          "form": "qu'il [vienne]"
+        },
+        {
+          "who": {
+            "ru": "мечта",
+            "en": "a dream"
+          },
+          "base": "venir",
+          "form": "il [viendrait]"
+        },
+        {
+          "who": {
+            "ru": "событие",
+            "en": "an event"
+          },
+          "base": "venir",
+          "form": "il [est venu]"
+        },
+        {
+          "who": {
+            "ru": "фон",
+            "en": "background"
+          },
+          "base": "venir",
+          "form": "il [venait]"
+        },
+        {
+          "who": {
+            "ru": "ещё раньше",
+            "en": "earlier still"
+          },
+          "base": "venir",
+          "form": "il [était venu]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Один и тот же человек: без que. Je veux venir.",
+        "en": "The same person: no que. Je veux venir."
+      },
+      "example": {
+        "text": "Je suis content de [venir].",
+        "translation": {
+          "ru": "Я рад прийти.",
+          "en": "I am glad to come."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После espérer que обычная форма, чаще будущее.",
+        "en": "After espérer que use the plain form, often the future."
+      },
+      "example": {
+        "text": "J'espère qu'il [viendra].",
+        "translation": {
+          "ru": "Надеюсь, он придёт.",
+          "en": "I hope he will come."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/subjunctive/overview",
+    "https://elon.io/grammar/french/verbs/conditional/overview",
+    "https://elon.io/grammar/french/verbs/past-tenses/narrative-overview"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,0 +1,470 @@
+{
+  "skill": "fr.sentence.said",
+  "sources": [
+    "https://elon.io/grammar/french/complex/indirect-speech",
+    "https://elon.io/grammar/french/syntax/reported-speech",
+    "https://elon.io/grammar/french/questions/indirect-questions",
+    "https://elon.io/grammar/french/verbs/conditional/future-in-past"
+  ],
+  "exercises": [
+    {
+      "id": "fr-sai-001",
+      "kind": "word",
+      "before": "« Je n'ai pas faim. » Hier, elle a dit qu'elle n'",
+      "after": " pas faim.",
+      "options": [
+        "avait",
+        "a",
+        "aura"
+      ],
+      "accepted": [
+        "avait"
+      ],
+      "translation": {
+        "ru": "«Я не хочу есть.» Вчера она сказала, что не хочет есть.",
+        "en": "“I am not hungry.” Yesterday she said she was not hungry."
+      },
+      "reason": {
+        "ru": "A dit: сдвиг назад, avait.",
+        "en": "A dit: one step back, avait."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "После «сказала» время сдвигается.",
+          "en": "After “she said” the time moves back."
+        },
+        "aura": {
+          "ru": "Речь не о будущем.",
+          "en": "This is not the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-002",
+      "kind": "word",
+      "before": "« Je t'appellerai. » Il m'avait promis qu'il m'",
+      "after": ", mais le téléphone n'a jamais sonné.",
+      "options": [
+        "appellera",
+        "appelait",
+        "appellerait"
+      ],
+      "accepted": [
+        "appellerait"
+      ],
+      "translation": {
+        "ru": "«Я тебе позвоню.» Он обещал, что позвонит, но телефон так и не зазвонил.",
+        "en": "“I will call you.” He had promised he would call me, but the phone never rang."
+      },
+      "reason": {
+        "ru": "Будущее в прошлом: appellerait.",
+        "en": "The future seen from the past: appellerait."
+      },
+      "mistakes": {
+        "appellera": {
+          "ru": "Appellera смотрит из сегодня.",
+          "en": "Appellera looks from today."
+        },
+        "appelait": {
+          "ru": "Звонок тогда был ещё впереди.",
+          "en": "The call was still to come."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-003",
+      "kind": "word",
+      "before": "Je ne sais pas ",
+      "after": " le musée est ouvert le lundi.",
+      "options": [
+        "que",
+        "si",
+        "est-ce que"
+      ],
+      "accepted": [
+        "si"
+      ],
+      "translation": {
+        "ru": "Я не знаю, открыт ли музей по понедельникам.",
+        "en": "I do not know whether the museum is open on Mondays."
+      },
+      "reason": {
+        "ru": "Да или нет: si.",
+        "en": "Yes or no: si."
+      },
+      "mistakes": {
+        "que": {
+          "ru": "Que вводит факт.",
+          "en": "Que brings in a fact."
+        },
+        "est-ce que": {
+          "ru": "Est-ce que только в прямом вопросе.",
+          "en": "Est-ce que is only for a direct question."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-004",
+      "kind": "word",
+      "before": "Le professeur nous a demandé ",
+      "after": " nous voulions lire.",
+      "options": [
+        "qu'est-ce que",
+        "ce que",
+        "que"
+      ],
+      "accepted": [
+        "ce que"
+      ],
+      "translation": {
+        "ru": "Учитель спросил, что мы хотим читать.",
+        "en": "The teacher asked us what we wanted to read."
+      },
+      "reason": {
+        "ru": "«Что» внутри фразы: ce que.",
+        "en": "“What” inside a sentence: ce que."
+      },
+      "mistakes": {
+        "qu'est-ce que": {
+          "ru": "Так спрашивают прямо.",
+          "en": "That is for a direct question."
+        },
+        "que": {
+          "ru": "Перед que нужно ce.",
+          "en": "You need ce before que."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-005",
+      "kind": "word",
+      "before": "Le médecin m'a dit ",
+      "after": " boire plus d'eau.",
+      "options": [
+        "de",
+        "que",
+        "à"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "Врач сказал мне пить больше воды.",
+        "en": "The doctor told me to drink more water."
+      },
+      "reason": {
+        "ru": "Совет: de и форма из словаря.",
+        "en": "Advice: de and the dictionary form."
+      },
+      "mistakes": {
+        "que": {
+          "ru": "После que нужно «кто».",
+          "en": "After que you need a “who”."
+        },
+        "à": {
+          "ru": "Dire de, а не à.",
+          "en": "It is dire de, not à."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-006",
+      "kind": "word",
+      "before": "« J'ai perdu mes papiers. » Il a expliqué qu'il ",
+      "after": " ses papiers.",
+      "options": [
+        "a perdu",
+        "perdra",
+        "avait perdu"
+      ],
+      "accepted": [
+        "avait perdu"
+      ],
+      "translation": {
+        "ru": "«Я потерял документы.» Он объяснил, что потерял документы.",
+        "en": "“I have lost my papers.” He explained that he had lost his papers."
+      },
+      "reason": {
+        "ru": "Ещё раньше: avait perdu.",
+        "en": "Earlier still: avait perdu."
+      },
+      "mistakes": {
+        "a perdu": {
+          "ru": "После «объяснил» время сдвигается.",
+          "en": "After “explained” the time moves back."
+        },
+        "perdra": {
+          "ru": "Речь не о будущем.",
+          "en": "This is not the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-007",
+      "kind": "word",
+      "before": "Ma fille dit qu'elle ",
+      "after": " devenir vétérinaire. Elle le répète chaque jour.",
+      "options": [
+        "voulait",
+        "voudrait que",
+        "veut"
+      ],
+      "accepted": [
+        "veut"
+      ],
+      "translation": {
+        "ru": "Моя дочь говорит, что хочет стать ветеринаром. Повторяет каждый день.",
+        "en": "My daughter says she wants to be a vet. She repeats it every day."
+      },
+      "reason": {
+        "ru": "Dit сейчас: ничего не меняется.",
+        "en": "Dit is now: nothing changes."
+      },
+      "mistakes": {
+        "voulait": {
+          "ru": "Сдвиг бывает после a dit.",
+          "en": "The step back comes after a dit."
+        },
+        "voudrait que": {
+          "ru": "После que нужно «кто».",
+          "en": "After que you need a “who”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-008",
+      "kind": "word",
+      "before": "Le touriste demande où ",
+      "after": " la cathédrale.",
+      "options": [
+        "est-ce que se trouve",
+        "se trouve",
+        "trouve"
+      ],
+      "accepted": [
+        "se trouve"
+      ],
+      "translation": {
+        "ru": "Турист спрашивает, где находится собор.",
+        "en": "The tourist is asking where the cathedral is."
+      },
+      "reason": {
+        "ru": "Внутри фразы без est-ce que.",
+        "en": "Inside a sentence there is no est-ce que."
+      },
+      "mistakes": {
+        "est-ce que se trouve": {
+          "ru": "Est-ce que только в прямом вопросе.",
+          "en": "Est-ce que is only for a direct question."
+        },
+        "trouve": {
+          "ru": "Без se это «находит».",
+          "en": "Without se it is “finds”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-009",
+      "kind": "word",
+      "before": "« Mon train part demain. » Dans sa lettre, Louis écrivait que son train partait ",
+      "after": ".",
+      "options": [
+        "le lendemain",
+        "la veille",
+        "hier"
+      ],
+      "accepted": [
+        "le lendemain"
+      ],
+      "translation": {
+        "ru": "«Мой поезд уходит завтра.» В письме Луи писал, что его поезд уходит на следующий день.",
+        "en": "“My train leaves tomorrow.” In his letter Louis wrote that his train was leaving the next day."
+      },
+      "reason": {
+        "ru": "Demain превращается в le lendemain.",
+        "en": "Demain becomes le lendemain."
+      },
+      "mistakes": {
+        "la veille": {
+          "ru": "La veille это «накануне».",
+          "en": "La veille is “the day before”."
+        },
+        "hier": {
+          "ru": "Hier это «вчера».",
+          "en": "Hier is “yesterday”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-010",
+      "kind": "word",
+      "before": "Les voisins nous ont demandé ",
+      "after": " faire de bruit après dix heures.",
+      "options": [
+        "de ne pas",
+        "ne pas de",
+        "de pas ne"
+      ],
+      "accepted": [
+        "de ne pas"
+      ],
+      "translation": {
+        "ru": "Соседи попросили нас не шуметь после десяти.",
+        "en": "The neighbours asked us not to make any noise after ten."
+      },
+      "reason": {
+        "ru": "De ne pas и форма из словаря.",
+        "en": "De ne pas and the dictionary form."
+      },
+      "mistakes": {
+        "ne pas de": {
+          "ru": "De стоит первым.",
+          "en": "De comes first."
+        },
+        "de pas ne": {
+          "ru": "Ne стоит перед pas.",
+          "en": "Ne comes before pas."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-011",
+      "kind": "order",
+      "accepted": [
+        "Elle m'a demandé si j'étais marié."
+      ],
+      "extra": [
+        "que"
+      ],
+      "translation": {
+        "ru": "Она спросила, женат ли я.",
+        "en": "She asked me whether I was married."
+      },
+      "reason": {
+        "ru": "Да или нет: si.",
+        "en": "Yes or no: si."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-012",
+      "kind": "order",
+      "accepted": [
+        "Il a répondu qu'il ne savait pas."
+      ],
+      "extra": [
+        "pense"
+      ],
+      "translation": {
+        "ru": "Он ответил, что не знает.",
+        "en": "He answered that he did not know."
+      },
+      "reason": {
+        "ru": "После a répondu: savait.",
+        "en": "After a répondu: savait."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-013",
+      "kind": "correct",
+      "accepted": [
+        "Tu m'avais dit que tu viendrais."
+      ],
+      "wrong": "Tu m'avais dit que tu viendras.",
+      "translation": {
+        "ru": "Ты говорил, что придёшь.",
+        "en": "You told me you would come."
+      },
+      "reason": {
+        "ru": "Будущее в прошлом: viendrais.",
+        "en": "The future seen from the past: viendrais."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sai-014",
+      "kind": "translate",
+      "accepted": [
+        "Il dit qu'il est malade.",
+        "Il dit être malade."
+      ],
+      "hint": "il, dire, que, être, malade",
+      "translation": {
+        "ru": "Он говорит, что болен.",
+        "en": "He says he is ill."
+      },
+      "reason": {
+        "ru": "Dit сейчас: est не меняется.",
+        "en": "Dit is now: est does not change."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

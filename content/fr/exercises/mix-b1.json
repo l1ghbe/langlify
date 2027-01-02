@@ -1,0 +1,470 @@
+{
+  "skill": "fr.sentence.mix.b1",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/subjunctive/overview",
+    "https://elon.io/grammar/french/verbs/conditional/overview",
+    "https://elon.io/grammar/french/verbs/past-tenses/narrative-overview"
+  ],
+  "exercises": [
+    {
+      "id": "fr-mxb-001",
+      "kind": "word",
+      "before": "Je sais que tu ",
+      "after": " la vérité, j'ai vérifié.",
+      "options": [
+        "dis",
+        "dises",
+        "dirais"
+      ],
+      "accepted": [
+        "dis"
+      ],
+      "translation": {
+        "ru": "Я знаю, что ты говоришь правду, я проверил.",
+        "en": "I know you are telling the truth, I checked."
+      },
+      "reason": {
+        "ru": "Факт: dis.",
+        "en": "A fact: dis."
+      },
+      "mistakes": {
+        "dises": {
+          "ru": "Dises нужно после il faut que.",
+          "en": "Dises goes after il faut que."
+        },
+        "dirais": {
+          "ru": "Dirais это «сказал бы».",
+          "en": "Dirais is “would say”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-002",
+      "kind": "word",
+      "before": "Il faut que nous ",
+      "after": " une décision ce soir.",
+      "options": [
+        "prenons",
+        "prenions",
+        "prendrons"
+      ],
+      "accepted": [
+        "prenions"
+      ],
+      "translation": {
+        "ru": "Сегодня вечером нам надо принять решение.",
+        "en": "We must take a decision tonight."
+      },
+      "reason": {
+        "ru": "После il faut que: prenions.",
+        "en": "After il faut que: prenions."
+      },
+      "mistakes": {
+        "prenons": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "prendrons": {
+          "ru": "Это будущее.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-003",
+      "kind": "word",
+      "before": "Si j'avais une maison, j'",
+      "after": " un jardin plein de roses.",
+      "options": [
+        "aurai",
+        "avais",
+        "aurais"
+      ],
+      "accepted": [
+        "aurais"
+      ],
+      "translation": {
+        "ru": "Был бы у меня дом, был бы и сад, полный роз.",
+        "en": "If I had a house, I would have a garden full of roses."
+      },
+      "reason": {
+        "ru": "Мечта: aurais.",
+        "en": "A dream: aurais."
+      },
+      "mistakes": {
+        "aurai": {
+          "ru": "Aurai просит si j'ai.",
+          "en": "Aurai needs si j'ai."
+        },
+        "avais": {
+          "ru": "После si одна -ais, в другой части -rais.",
+          "en": "-ais comes after si, and -rais in the other part."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-004",
+      "kind": "word",
+      "before": "Le facteur a sonné pendant que je ",
+      "after": " mon bain.",
+      "options": [
+        "ai pris",
+        "prenais",
+        "avais pris"
+      ],
+      "accepted": [
+        "prenais"
+      ],
+      "translation": {
+        "ru": "Почтальон позвонил, пока я принимал ванну.",
+        "en": "The postman rang while I was having my bath."
+      },
+      "reason": {
+        "ru": "Фон: prenais.",
+        "en": "Background: prenais."
+      },
+      "mistakes": {
+        "ai pris": {
+          "ru": "Pendant que здесь берёт фон.",
+          "en": "Pendant que takes the background here."
+        },
+        "avais pris": {
+          "ru": "Ванна была в тот же момент, а не раньше.",
+          "en": "The bath was at that moment, not earlier."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-005",
+      "kind": "word",
+      "before": "Voici la collègue ",
+      "after": " je t'ai parlé.",
+      "options": [
+        "que",
+        "qui",
+        "dont"
+      ],
+      "accepted": [
+        "dont"
+      ],
+      "translation": {
+        "ru": "Вот коллега, о которой я тебе говорил.",
+        "en": "Here is the colleague I told you about."
+      },
+      "reason": {
+        "ru": "Parler de: dont.",
+        "en": "Parler de: dont."
+      },
+      "mistakes": {
+        "que": {
+          "ru": "Parler просит de.",
+          "en": "Parler needs de."
+        },
+        "qui": {
+          "ru": "После qui сразу глагол.",
+          "en": "After qui the verb comes at once."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-006",
+      "kind": "word",
+      "before": "Bien qu'il ",
+      "after": " beaucoup d'argent, il porte toujours le même manteau.",
+      "options": [
+        "ait",
+        "a",
+        "aurait"
+      ],
+      "accepted": [
+        "ait"
+      ],
+      "translation": {
+        "ru": "Хотя у него много денег, он вечно в одном и том же пальто.",
+        "en": "Although he has a lot of money, he always wears the same coat."
+      },
+      "reason": {
+        "ru": "После bien que: ait.",
+        "en": "After bien que: ait."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "aurait": {
+          "ru": "«Бы» здесь не нужно.",
+          "en": "No “would” is needed here."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-007",
+      "kind": "word",
+      "before": "Ton livre ? Je ",
+      "after": " rendu lundi !",
+      "options": [
+        "l'ai te",
+        "t'ai le",
+        "te l'ai"
+      ],
+      "accepted": [
+        "te l'ai"
+      ],
+      "translation": {
+        "ru": "Твоя книга? Я вернул её тебе в понедельник!",
+        "en": "Your book? I gave it back to you on Monday!"
+      },
+      "reason": {
+        "ru": "Te, l', ai.",
+        "en": "Te, l', ai."
+      },
+      "mistakes": {
+        "l'ai te": {
+          "ru": "Te стоит первым.",
+          "en": "Te comes first."
+        },
+        "t'ai le": {
+          "ru": "Le стоит перед ai.",
+          "en": "Le goes before ai."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-008",
+      "kind": "word",
+      "before": "On s'est connus en ",
+      "after": " dans le même café.",
+      "options": [
+        "travaillant",
+        "travailler",
+        "travaillé"
+      ],
+      "accepted": [
+        "travaillant"
+      ],
+      "translation": {
+        "ru": "Мы познакомились, работая в одном кафе.",
+        "en": "We met while working in the same café."
+      },
+      "reason": {
+        "ru": "После en: -ant.",
+        "en": "After en: -ant."
+      },
+      "mistakes": {
+        "travailler": {
+          "ru": "После en не форма из словаря.",
+          "en": "After en it is not the dictionary form."
+        },
+        "travaillé": {
+          "ru": "После en не -é.",
+          "en": "After en there is no -é."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-009",
+      "kind": "word",
+      "before": "Ce château a été ",
+      "after": " au seizième siècle.",
+      "options": [
+        "construite",
+        "construit",
+        "construire"
+      ],
+      "accepted": [
+        "construit"
+      ],
+      "translation": {
+        "ru": "Этот замок построили в шестнадцатом веке.",
+        "en": "This castle was built in the sixteenth century."
+      },
+      "reason": {
+        "ru": "Château это «он»: construit.",
+        "en": "Château is a “he” word: construit."
+      },
+      "mistakes": {
+        "construite": {
+          "ru": "Construite для «она».",
+          "en": "Construite is for “she” words."
+        },
+        "construire": {
+          "ru": "После été не форма из словаря.",
+          "en": "After été it is not the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-010",
+      "kind": "word",
+      "before": "Le technicien m'a dit que la machine ",
+      "after": " prête le lendemain, mais elle ne l'était pas.",
+      "options": [
+        "serait",
+        "sera",
+        "soit"
+      ],
+      "accepted": [
+        "serait"
+      ],
+      "translation": {
+        "ru": "Мастер сказал, что машина будет готова на следующий день, но она не была.",
+        "en": "The technician told me the machine would be ready the next day, but it was not."
+      },
+      "reason": {
+        "ru": "Будущее в прошлом: serait.",
+        "en": "The future seen from the past: serait."
+      },
+      "mistakes": {
+        "sera": {
+          "ru": "Sera смотрит из сегодня, а день уже прошёл.",
+          "en": "Sera looks from today, but that day is over."
+        },
+        "soit": {
+          "ru": "Dire que берёт обычную форму.",
+          "en": "Dire que takes the plain form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-011",
+      "kind": "order",
+      "accepted": [
+        "Je ne pense pas que ce soit une bonne idée."
+      ],
+      "extra": [
+        "est"
+      ],
+      "translation": {
+        "ru": "Не думаю, что это хорошая идея.",
+        "en": "I do not think it is a good idea."
+      },
+      "reason": {
+        "ru": "После ne pas penser que: soit.",
+        "en": "After ne pas penser que: soit."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-012",
+      "kind": "order",
+      "accepted": [
+        "Quand nous sommes arrivés, ils avaient déjà mangé.",
+        "Ils avaient déjà mangé quand nous sommes arrivés."
+      ],
+      "extra": [
+        "mangeaient"
+      ],
+      "translation": {
+        "ru": "Когда мы приехали, они уже поели.",
+        "en": "When we arrived, they had already eaten."
+      },
+      "reason": {
+        "ru": "Ещё раньше: avaient mangé.",
+        "en": "Earlier still: avaient mangé."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-013",
+      "kind": "correct",
+      "accepted": [
+        "J'aimerais que tu sois plus patient."
+      ],
+      "wrong": "J'aimerais que tu es plus patient.",
+      "translation": {
+        "ru": "Я бы хотел, чтобы ты был терпеливее.",
+        "en": "I would like you to be more patient."
+      },
+      "reason": {
+        "ru": "После aimer que: sois.",
+        "en": "After aimer que: sois."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-mxb-014",
+      "kind": "translate",
+      "accepted": [
+        "Si j'avais le temps, je viendrais.",
+        "Je viendrais si j'avais le temps."
+      ],
+      "hint": "avoir, temps, venir",
+      "translation": {
+        "ru": "Будь у меня время, я бы пришёл.",
+        "en": "If I had time, I would come."
+      },
+      "reason": {
+        "ru": "После si: avais, потом viendrais.",
+        "en": "After si: avais, then viendrais."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

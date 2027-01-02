@@ -1,0 +1,336 @@
+{
+  "skill": "fr.verb.wish",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/subjunctive/formation-present",
+    "https://elon.io/grammar/french/verbs/subjunctive/irregular-stems",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/desire-volition",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/falloir",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/emotion-feelings"
+  ],
+  "exercises": [
+    {
+      "id": "fr-wis-m01",
+      "kind": "word",
+      "before": "Il faut que vous ",
+      "after": " voir notre nouvelle maison !",
+      "options": [
+        "veniez",
+        "venez",
+        "viendrez"
+      ],
+      "accepted": [
+        "veniez"
+      ],
+      "translation": {
+        "ru": "Вы должны приехать посмотреть наш новый дом!",
+        "en": "You must come and see our new house!"
+      },
+      "reason": {
+        "ru": "После il faut que: veniez.",
+        "en": "After il faut que: veniez."
+      },
+      "mistakes": {
+        "venez": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "viendrez": {
+          "ru": "Это будущее.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-m02",
+      "kind": "word",
+      "before": "Mon père ne veut pas que j'",
+      "after": " à cette fête.",
+      "options": [
+        "vais",
+        "aille",
+        "irai"
+      ],
+      "accepted": [
+        "aille"
+      ],
+      "translation": {
+        "ru": "Папа не хочет, чтобы я шёл на эту вечеринку.",
+        "en": "My father does not want me to go to that party."
+      },
+      "reason": {
+        "ru": "После veut que: aille.",
+        "en": "After veut que: aille."
+      },
+      "mistakes": {
+        "vais": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "irai": {
+          "ru": "Это будущее.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-m03",
+      "kind": "word",
+      "before": "C'est dommage que tu n'",
+      "after": " pas le temps.",
+      "options": [
+        "as",
+        "auras",
+        "aies"
+      ],
+      "accepted": [
+        "aies"
+      ],
+      "translation": {
+        "ru": "Жаль, что у тебя нет времени.",
+        "en": "It is a pity you have no time."
+      },
+      "reason": {
+        "ru": "После c'est dommage que: aies.",
+        "en": "After c'est dommage que: aies."
+      },
+      "mistakes": {
+        "as": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "auras": {
+          "ru": "Это будущее.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-m04",
+      "kind": "word",
+      "before": "Je pense qu'ils ",
+      "after": " en route.",
+      "options": [
+        "soient",
+        "sont",
+        "être"
+      ],
+      "accepted": [
+        "sont"
+      ],
+      "translation": {
+        "ru": "Думаю, они в пути.",
+        "en": "I think they are on their way."
+      },
+      "reason": {
+        "ru": "Je pense que берёт обычную форму.",
+        "en": "Je pense que takes the plain form."
+      },
+      "mistakes": {
+        "soient": {
+          "ru": "Soient нужно после il faut que.",
+          "en": "Soient goes after il faut que."
+        },
+        "être": {
+          "ru": "Форма из словаря после ils не стоит.",
+          "en": "The dictionary form does not follow ils."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-m05",
+      "kind": "word",
+      "before": "Nous sommes heureux que tout le monde ",
+      "after": " là ce soir.",
+      "options": [
+        "est",
+        "sera",
+        "soit"
+      ],
+      "accepted": [
+        "soit"
+      ],
+      "translation": {
+        "ru": "Мы счастливы, что сегодня все здесь.",
+        "en": "We are happy that everybody is here tonight."
+      },
+      "reason": {
+        "ru": "После чувства: soit.",
+        "en": "After a feeling: soit."
+      },
+      "mistakes": {
+        "est": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "sera": {
+          "ru": "Это будущее.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-m06",
+      "kind": "word",
+      "before": "Tu préfères que je ",
+      "after": " ?",
+      "options": [
+        "conduise",
+        "conduis",
+        "conduire"
+      ],
+      "accepted": [
+        "conduise"
+      ],
+      "translation": {
+        "ru": "Хочешь, я поведу?",
+        "en": "Would you rather I drove?"
+      },
+      "reason": {
+        "ru": "После préférer que: conduise.",
+        "en": "After préférer que: conduise."
+      },
+      "mistakes": {
+        "conduis": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "conduire": {
+          "ru": "После que je не форма из словаря.",
+          "en": "After que je it is not the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-m07",
+      "kind": "word",
+      "before": "Il est possible que le train ",
+      "after": " du retard.",
+      "options": [
+        "a",
+        "aura",
+        "ait"
+      ],
+      "accepted": [
+        "ait"
+      ],
+      "translation": {
+        "ru": "Возможно, поезд опоздает.",
+        "en": "The train may be late."
+      },
+      "reason": {
+        "ru": "После il est possible que: ait.",
+        "en": "After il est possible que: ait."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "aura": {
+          "ru": "Это будущее.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-m08",
+      "kind": "order",
+      "accepted": [
+        "Elle a peur que son fils tombe."
+      ],
+      "extra": [
+        "tombera"
+      ],
+      "translation": {
+        "ru": "Она боится, что её сын упадёт.",
+        "en": "She is afraid her son will fall."
+      },
+      "reason": {
+        "ru": "После страха: tombe, у -er звучит как обычно.",
+        "en": "After fear: tombe. With -er verbs it sounds the same."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-m09",
+      "kind": "correct",
+      "accepted": [
+        "Il faut que je fasse les courses."
+      ],
+      "wrong": "Il faut que je fais les courses.",
+      "translation": {
+        "ru": "Мне надо сходить за продуктами.",
+        "en": "I have to do the shopping."
+      },
+      "reason": {
+        "ru": "После il faut que: fasse.",
+        "en": "After il faut que: fasse."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-m10",
+      "kind": "translate",
+      "accepted": [
+        "Il faut que tu dormes."
+      ],
+      "hint": "falloir, que, tu, dormir",
+      "translation": {
+        "ru": "Тебе надо поспать.",
+        "en": "You need to sleep."
+      },
+      "reason": {
+        "ru": "После il faut que: dormes.",
+        "en": "After il faut que: dormes."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

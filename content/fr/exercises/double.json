@@ -1,0 +1,470 @@
+{
+  "skill": "fr.sentence.double",
+  "sources": [
+    "https://elon.io/grammar/french/pronouns/multiple-clitics/order",
+    "https://elon.io/grammar/french/pronouns/multiple-clitics/order-imperative",
+    "https://elon.io/grammar/french/pronouns/multiple-clitics/with-modal-verbs"
+  ],
+  "exercises": [
+    {
+      "id": "fr-dou-001",
+      "kind": "word",
+      "before": "Ce vélo est à toi ? Tu ",
+      "after": " prêtes ?",
+      "options": [
+        "le me",
+        "me le",
+        "moi le"
+      ],
+      "accepted": [
+        "me le"
+      ],
+      "translation": {
+        "ru": "Это твой велосипед? Одолжишь его мне?",
+        "en": "Is this bike yours? Will you lend it to me?"
+      },
+      "reason": {
+        "ru": "Me, потом le.",
+        "en": "Me, then le."
+      },
+      "mistakes": {
+        "le me": {
+          "ru": "Me стоит первым.",
+          "en": "Me comes first."
+        },
+        "moi le": {
+          "ru": "Перед глаголом me, а не moi.",
+          "en": "Before the verb it is me, not moi."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-002",
+      "kind": "word",
+      "before": "Les photos ? Je ",
+      "after": " envoie demain.",
+      "options": [
+        "vous les",
+        "les vous",
+        "vous leur"
+      ],
+      "accepted": [
+        "vous les"
+      ],
+      "translation": {
+        "ru": "Фотографии? Я пришлю их вам завтра.",
+        "en": "The photos? I will send them to you tomorrow."
+      },
+      "reason": {
+        "ru": "Vous, потом les.",
+        "en": "Vous, then les."
+      },
+      "mistakes": {
+        "les vous": {
+          "ru": "Vous стоит первым.",
+          "en": "Vous comes first."
+        },
+        "vous leur": {
+          "ru": "Leur значит «им».",
+          "en": "Leur is “to them”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-003",
+      "kind": "word",
+      "before": "Il ne connaît pas la nouvelle, je vais ",
+      "after": " annoncer.",
+      "options": [
+        "lui la",
+        "la le",
+        "la lui"
+      ],
+      "accepted": [
+        "la lui"
+      ],
+      "translation": {
+        "ru": "Он не знает новости, я ему её сообщу.",
+        "en": "He does not know the news, I am going to tell him."
+      },
+      "reason": {
+        "ru": "La, потом lui.",
+        "en": "La, then lui."
+      },
+      "mistakes": {
+        "lui la": {
+          "ru": "Lui стоит после la.",
+          "en": "Lui comes after la."
+        },
+        "la le": {
+          "ru": "Кому: lui.",
+          "en": "To whom: lui."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-004",
+      "kind": "word",
+      "before": "Tu as des timbres ? Donne-",
+      "after": " deux.",
+      "options": [
+        "me en",
+        "en-moi",
+        "m'en"
+      ],
+      "accepted": [
+        "m'en"
+      ],
+      "translation": {
+        "ru": "У тебя есть марки? Дай мне две.",
+        "en": "Do you have any stamps? Give me two."
+      },
+      "reason": {
+        "ru": "Перед en: m'.",
+        "en": "Before en: m'."
+      },
+      "mistakes": {
+        "me en": {
+          "ru": "E пропадает перед en.",
+          "en": "The e drops out before en."
+        },
+        "en-moi": {
+          "ru": "En стоит последним.",
+          "en": "En comes last."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-005",
+      "kind": "word",
+      "before": "Mes clés ! Rends-",
+      "after": " tout de suite !",
+      "options": [
+        "moi-les",
+        "les-moi",
+        "me les"
+      ],
+      "accepted": [
+        "les-moi"
+      ],
+      "translation": {
+        "ru": "Мои ключи! Верни их мне сейчас же!",
+        "en": "My keys! Give them back to me at once!"
+      },
+      "reason": {
+        "ru": "После глагола: les-moi.",
+        "en": "After the verb: les-moi."
+      },
+      "mistakes": {
+        "moi-les": {
+          "ru": "Сначала les, потом moi.",
+          "en": "First les, then moi."
+        },
+        "me les": {
+          "ru": "После глагола moi, а не me.",
+          "en": "After the verb it is moi, not me."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-006",
+      "kind": "word",
+      "before": "Tes parents savent que tu pars ? — Oui, je ",
+      "after": " ai dit hier.",
+      "options": [
+        "le leur",
+        "leur le",
+        "les leur"
+      ],
+      "accepted": [
+        "le leur"
+      ],
+      "translation": {
+        "ru": "Родители знают, что ты уезжаешь? — Да, я вчера им сказал.",
+        "en": "Do your parents know you are leaving? — Yes, I told them yesterday."
+      },
+      "reason": {
+        "ru": "Le, потом leur.",
+        "en": "Le, then leur."
+      },
+      "mistakes": {
+        "leur le": {
+          "ru": "Leur стоит после le.",
+          "en": "Leur comes after le."
+        },
+        "les leur": {
+          "ru": "«Это» одно: le.",
+          "en": "It is one thing: le."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-007",
+      "kind": "word",
+      "before": "Son divorce ? Elle ne ",
+      "after": " parle jamais.",
+      "options": [
+        "nous en",
+        "en nous",
+        "nous y"
+      ],
+      "accepted": [
+        "nous en"
+      ],
+      "translation": {
+        "ru": "Её развод? Она нам о нём никогда не говорит.",
+        "en": "Her divorce? She never talks to us about it."
+      },
+      "reason": {
+        "ru": "Parler de: en, и он последний.",
+        "en": "Parler de: en, and it comes last."
+      },
+      "mistakes": {
+        "en nous": {
+          "ru": "En стоит последним.",
+          "en": "En comes last."
+        },
+        "nous y": {
+          "ru": "Y заменяет à, а здесь de.",
+          "en": "Y stands for à, and here it is de."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-008",
+      "kind": "word",
+      "before": "Cette histoire est secrète, ne ",
+      "after": " !",
+      "options": [
+        "lui la raconte pas",
+        "raconte-la-lui pas",
+        "la lui raconte pas"
+      ],
+      "accepted": [
+        "la lui raconte pas"
+      ],
+      "translation": {
+        "ru": "Это секрет, не рассказывай ему!",
+        "en": "This story is a secret, don't tell it to him!"
+      },
+      "reason": {
+        "ru": "С «не» впереди: la lui.",
+        "en": "With “don't” they go in front: la lui."
+      },
+      "mistakes": {
+        "lui la raconte pas": {
+          "ru": "Lui стоит после la.",
+          "en": "Lui comes after la."
+        },
+        "raconte-la-lui pas": {
+          "ru": "С «не» слова стоят перед глаголом.",
+          "en": "With “don't” they go before the verb."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-009",
+      "kind": "word",
+      "before": "Le vin est excellent, je ",
+      "after": " sers un verre ?",
+      "options": [
+        "te le",
+        "t'en",
+        "t'y"
+      ],
+      "accepted": [
+        "t'en"
+      ],
+      "translation": {
+        "ru": "Вино отличное, налить тебе бокал?",
+        "en": "The wine is excellent, shall I pour you a glass?"
+      },
+      "reason": {
+        "ru": "Бокал вина: en.",
+        "en": "A glass of it: en."
+      },
+      "mistakes": {
+        "te le": {
+          "ru": "Le значило бы всё вино, а тут un verre.",
+          "en": "Le would be all of it, but here it is un verre."
+        },
+        "t'y": {
+          "ru": "Y это «туда».",
+          "en": "Y is “there”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-010",
+      "kind": "word",
+      "before": "Ma guitare ? Mon oncle ",
+      "after": ".",
+      "options": [
+        "l'a me offerte",
+        "me l'a offerte",
+        "me la offerte"
+      ],
+      "accepted": [
+        "me l'a offerte"
+      ],
+      "translation": {
+        "ru": "Гитара? Мне её подарил дядя.",
+        "en": "My guitar? My uncle gave it to me."
+      },
+      "reason": {
+        "ru": "Me, l', a.",
+        "en": "Me, l', a."
+      },
+      "mistakes": {
+        "l'a me offerte": {
+          "ru": "Me стоит первым.",
+          "en": "Me comes first."
+        },
+        "me la offerte": {
+          "ru": "Не хватает a.",
+          "en": "The a is missing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-011",
+      "kind": "order",
+      "accepted": [
+        "Je te les rendrai la semaine prochaine.",
+        "La semaine prochaine je te les rendrai."
+      ],
+      "extra": [
+        "leur"
+      ],
+      "translation": {
+        "ru": "Я верну их тебе на следующей неделе.",
+        "en": "I will give them back to you next week."
+      },
+      "reason": {
+        "ru": "Te, потом les.",
+        "en": "Te, then les."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-012",
+      "kind": "order",
+      "accepted": [
+        "Tu peux me l'expliquer encore ?"
+      ],
+      "extra": [
+        "le"
+      ],
+      "translation": {
+        "ru": "Можешь объяснить мне это ещё раз?",
+        "en": "Can you explain it to me again?"
+      },
+      "reason": {
+        "ru": "Me, потом l', перед вторым глаголом.",
+        "en": "Me, then l', before the second verb."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-013",
+      "kind": "correct",
+      "accepted": [
+        "Je le leur ai promis."
+      ],
+      "wrong": "Je les leur ai promis.",
+      "translation": {
+        "ru": "Я им это пообещал.",
+        "en": "I promised them that."
+      },
+      "reason": {
+        "ru": "«Это» одно: le.",
+        "en": "It is one thing: le."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-dou-014",
+      "kind": "translate",
+      "accepted": [
+        "Il me l'a dit.",
+        "Il me l'a dit hier."
+      ],
+      "hint": "il, me, le, dire",
+      "translation": {
+        "ru": "Он мне это сказал.",
+        "en": "He told me."
+      },
+      "reason": {
+        "ru": "Me, l', a.",
+        "en": "Me, l', a."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

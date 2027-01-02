@@ -1,0 +1,172 @@
+{
+  "skill": "fr.sentence.until",
+  "name": "pour que, avant que, bien que",
+  "title": {
+    "ru": "Чтобы, пока, хотя",
+    "en": "So that, before, although"
+  },
+  "idea": {
+    "text": {
+      "ru": "После этих слов с que глагол меняется, как после il faut que. Учи их вместе с ним.",
+      "en": "After these words with que the verb changes as after il faut que. Learn them together."
+    },
+    "example": {
+      "text": "Je parle lentement [pour que] tu comprennes.",
+      "translation": {
+        "ru": "Я говорю медленно, чтобы ты понял.",
+        "en": "I speak slowly so that you understand."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Чтобы кто-то: pour que.",
+        "en": "So that somebody: pour que."
+      },
+      "example": {
+        "text": "Baisse la radio [pour que] je dorme.",
+        "translation": {
+          "ru": "Сделай радио тише, чтобы я поспал.",
+          "en": "Turn the radio down so that I can sleep."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Прежде чем: avant que.",
+        "en": "Before: avant que."
+      },
+      "example": {
+        "text": "Rentrons [avant qu']il pleuve.",
+        "translation": {
+          "ru": "Пойдём домой, пока нет дождя.",
+          "en": "Let's go home before it rains."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Пока не: jusqu'à ce que.",
+        "en": "Until: jusqu'à ce que."
+      },
+      "example": {
+        "text": "Attends [jusqu'à ce que] je revienne.",
+        "translation": {
+          "ru": "Подожди, пока я не вернусь.",
+          "en": "Wait until I come back."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Хотя: bien que. При условии: à condition que.",
+        "en": "Although: bien que. On condition that: à condition que."
+      },
+      "example": {
+        "text": "Il sort [bien qu']il soit malade.",
+        "translation": {
+          "ru": "Он выходит, хотя болен.",
+          "en": "He goes out although he is ill."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Один человек или два",
+        "en": "One person or two"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "один: чтобы",
+            "en": "one: in order to"
+          },
+          "base": "pour que",
+          "form": "je travaille [pour] réussir"
+        },
+        {
+          "who": {
+            "ru": "двое: чтобы",
+            "en": "two: so that"
+          },
+          "base": "pour que",
+          "form": "je travaille [pour que] tu réussisses"
+        },
+        {
+          "who": {
+            "ru": "один: прежде чем",
+            "en": "one: before"
+          },
+          "base": "avant que",
+          "form": "mange [avant de] partir"
+        },
+        {
+          "who": {
+            "ru": "двое: прежде чем",
+            "en": "two: before"
+          },
+          "base": "avant que",
+          "form": "mange [avant que] je parte"
+        },
+        {
+          "who": {
+            "ru": "один: не сделав",
+            "en": "one: without doing"
+          },
+          "base": "sans que",
+          "form": "il sort [sans] parler"
+        },
+        {
+          "who": {
+            "ru": "двое: так что никто не",
+            "en": "two: without somebody"
+          },
+          "base": "sans que",
+          "form": "il sort [sans que] je le voie"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Après que, pendant que, parce que берут обычную форму.",
+        "en": "Après que, pendant que, parce que take the normal form."
+      },
+      "example": {
+        "text": "Je lis [pendant que] tu dors.",
+        "translation": {
+          "ru": "Я читаю, пока ты спишь.",
+          "en": "I read while you sleep."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "В письме перед глаголом после avant que бывает ne. Это не «не».",
+        "en": "In writing you may see ne after avant que. It is not “not”."
+      },
+      "example": {
+        "text": "Pars [avant qu']il ne soit trop tard.",
+        "translation": {
+          "ru": "Уходи, пока не поздно.",
+          "en": "Leave before it is too late."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/conjunctions-purpose",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/conjunctions-time-anteriority",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/conjunctions-concession",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/conjunctions-condition"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

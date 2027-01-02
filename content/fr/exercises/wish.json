@@ -1,0 +1,471 @@
+{
+  "skill": "fr.verb.wish",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/subjunctive/formation-present",
+    "https://elon.io/grammar/french/verbs/subjunctive/irregular-stems",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/desire-volition",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/falloir",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/emotion-feelings"
+  ],
+  "exercises": [
+    {
+      "id": "fr-wis-001",
+      "kind": "word",
+      "before": "Il faut que tu ",
+      "after": " ce rapport avant ce soir.",
+      "options": [
+        "finisses",
+        "finis",
+        "finiras"
+      ],
+      "accepted": [
+        "finisses"
+      ],
+      "translation": {
+        "ru": "Тебе надо закончить этот отчёт до вечера.",
+        "en": "You have to finish this report before tonight."
+      },
+      "reason": {
+        "ru": "После il faut que: finisses.",
+        "en": "After il faut que: finisses."
+      },
+      "mistakes": {
+        "finis": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "finiras": {
+          "ru": "Это будущее.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-002",
+      "kind": "word",
+      "before": "Je suis triste que vous ",
+      "after": " déjà.",
+      "options": [
+        "partez",
+        "partiez",
+        "partirez"
+      ],
+      "accepted": [
+        "partiez"
+      ],
+      "translation": {
+        "ru": "Мне грустно, что вы уже уезжаете.",
+        "en": "I am sad that you are leaving already."
+      },
+      "reason": {
+        "ru": "После чувства: partiez.",
+        "en": "After a feeling: partiez."
+      },
+      "mistakes": {
+        "partez": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "partirez": {
+          "ru": "Это будущее.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-003",
+      "kind": "word",
+      "before": "J'espère que tu ",
+      "after": " bien.",
+      "options": [
+        "ailles",
+        "aller",
+        "vas"
+      ],
+      "accepted": [
+        "vas"
+      ],
+      "translation": {
+        "ru": "Надеюсь, у тебя всё хорошо.",
+        "en": "I hope you are well."
+      },
+      "reason": {
+        "ru": "J'espère que берёт обычную форму.",
+        "en": "J'espère que takes the plain form."
+      },
+      "mistakes": {
+        "ailles": {
+          "ru": "Ailles нужно после il faut que.",
+          "en": "Ailles goes after il faut que."
+        },
+        "aller": {
+          "ru": "Форма из словаря после que не стоит.",
+          "en": "The dictionary form does not follow que."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-004",
+      "kind": "word",
+      "before": "Ma mère préfère que nous ",
+      "after": " à table à l'heure.",
+      "options": [
+        "sommes",
+        "soyons",
+        "serons"
+      ],
+      "accepted": [
+        "soyons"
+      ],
+      "translation": {
+        "ru": "Мама любит, чтобы мы садились за стол вовремя.",
+        "en": "My mother prefers us to be at the table on time."
+      },
+      "reason": {
+        "ru": "После préférer que: soyons.",
+        "en": "After préférer que: soyons."
+      },
+      "mistakes": {
+        "sommes": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "serons": {
+          "ru": "Это будущее.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-005",
+      "kind": "word",
+      "before": "Je veux ",
+      "after": " à conduire.",
+      "options": [
+        "que j'apprenne",
+        "apprends",
+        "apprendre"
+      ],
+      "accepted": [
+        "apprendre"
+      ],
+      "translation": {
+        "ru": "Я хочу научиться водить.",
+        "en": "I want to learn to drive."
+      },
+      "reason": {
+        "ru": "Один и тот же человек: форма из словаря.",
+        "en": "The same person: the dictionary form."
+      },
+      "mistakes": {
+        "que j'apprenne": {
+          "ru": "Que нужно, когда делает другой.",
+          "en": "You need que only for somebody else."
+        },
+        "apprends": {
+          "ru": "Второй глагол не меняется.",
+          "en": "The second verb does not change."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-006",
+      "kind": "word",
+      "before": "Il est important que les enfants ",
+      "after": " assez.",
+      "options": [
+        "dorment",
+        "dorme",
+        "dormir"
+      ],
+      "accepted": [
+        "dorment"
+      ],
+      "translation": {
+        "ru": "Важно, чтобы дети высыпались.",
+        "en": "It is important that children sleep enough."
+      },
+      "reason": {
+        "ru": "Ils: dorment.",
+        "en": "Ils: dorment."
+      },
+      "mistakes": {
+        "dorme": {
+          "ru": "Dorme об одном.",
+          "en": "Dorme is for one."
+        },
+        "dormir": {
+          "ru": "После que не форма из словаря.",
+          "en": "After que it is not the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-007",
+      "kind": "word",
+      "before": "J'ai peur qu'il ",
+      "after": " froid cette nuit.",
+      "options": [
+        "fait",
+        "fera",
+        "fasse"
+      ],
+      "accepted": [
+        "fasse"
+      ],
+      "translation": {
+        "ru": "Боюсь, ночью будет холодно.",
+        "en": "I am afraid it will be cold tonight."
+      },
+      "reason": {
+        "ru": "После страха: fasse.",
+        "en": "After fear: fasse."
+      },
+      "mistakes": {
+        "fait": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "fera": {
+          "ru": "Это будущее.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-008",
+      "kind": "word",
+      "before": "Le médecin veut que je ",
+      "after": " ces gouttes.",
+      "options": [
+        "prenne",
+        "prends",
+        "prendre"
+      ],
+      "accepted": [
+        "prenne"
+      ],
+      "translation": {
+        "ru": "Врач хочет, чтобы я принимал эти капли.",
+        "en": "The doctor wants me to take these drops."
+      },
+      "reason": {
+        "ru": "После veut que: prenne.",
+        "en": "After veut que: prenne."
+      },
+      "mistakes": {
+        "prends": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "prendre": {
+          "ru": "После que не форма из словаря.",
+          "en": "After que it is not the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-009",
+      "kind": "word",
+      "before": "Il faudrait que tu ",
+      "after": " la vérité.",
+      "options": [
+        "sais",
+        "saches",
+        "saurais"
+      ],
+      "accepted": [
+        "saches"
+      ],
+      "translation": {
+        "ru": "Тебе стоило бы знать правду.",
+        "en": "You ought to know the truth."
+      },
+      "reason": {
+        "ru": "После il faudrait que: saches.",
+        "en": "After il faudrait que: saches."
+      },
+      "mistakes": {
+        "sais": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "saurais": {
+          "ru": "«Бы» уже есть в faudrait.",
+          "en": "The “would” is already in faudrait."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-010",
+      "kind": "word",
+      "before": "Je crois que Nadia ",
+      "after": " raison.",
+      "options": [
+        "a",
+        "ait",
+        "avoir"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Я думаю, Надя права.",
+        "en": "I think Nadia is right."
+      },
+      "reason": {
+        "ru": "Je crois que берёт обычную форму.",
+        "en": "Je crois que takes the plain form."
+      },
+      "mistakes": {
+        "ait": {
+          "ru": "Ait нужно после je ne crois pas que.",
+          "en": "Ait goes after je ne crois pas que."
+        },
+        "avoir": {
+          "ru": "Форма из словаря после Nadia не стоит.",
+          "en": "The dictionary form does not go here."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-011",
+      "kind": "order",
+      "accepted": [
+        "Il faut que nous parlions."
+      ],
+      "extra": [
+        "parlons"
+      ],
+      "translation": {
+        "ru": "Нам надо поговорить.",
+        "en": "We need to talk."
+      },
+      "reason": {
+        "ru": "После il faut que: parlions.",
+        "en": "After il faut que: parlions."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-012",
+      "kind": "order",
+      "accepted": [
+        "Je suis ravie que tu puisses venir."
+      ],
+      "extra": [
+        "peux"
+      ],
+      "translation": {
+        "ru": "Я очень рада, что ты сможешь прийти.",
+        "en": "I am delighted that you can come."
+      },
+      "reason": {
+        "ru": "После чувства: puisses.",
+        "en": "After a feeling: puisses."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-013",
+      "kind": "correct",
+      "accepted": [
+        "Je ne crois pas qu'il soit malade."
+      ],
+      "wrong": "Je ne crois pas qu'il sera malade.",
+      "translation": {
+        "ru": "Я не думаю, что он болен.",
+        "en": "I do not think he is ill."
+      },
+      "reason": {
+        "ru": "После ne pas croire que: soit.",
+        "en": "After ne pas croire que: soit."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-wis-014",
+      "kind": "translate",
+      "accepted": [
+        "Je veux que tu restes.",
+        "Je veux que tu restes ici."
+      ],
+      "hint": "vouloir, que, tu, rester",
+      "translation": {
+        "ru": "Я хочу, чтобы ты остался.",
+        "en": "I want you to stay."
+      },
+      "reason": {
+        "ru": "Один хочет, другой делает: que tu restes.",
+        "en": "One wants, the other does: que tu restes."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

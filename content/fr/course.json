@@ -311,6 +311,43 @@
             "fr.sentence.if",
             "fr.words.doctor"
           ]
+        },
+        {
+          "title": {
+            "ru": "Чего ты хочешь от других",
+            "en": "What you want from others"
+          },
+          "parts": [
+            "fr.verb.wish",
+            "fr.sentence.until",
+            "fr.sentence.double",
+            "fr.words.money",
+            "fr.verb.gerund"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Мнение и новости",
+            "en": "Opinions and news"
+          },
+          "parts": [
+            "fr.words.opinion",
+            "fr.words.news",
+            "fr.sentence.passive",
+            "fr.sentence.celui",
+            "fr.words.planet",
+            "fr.sentence.said",
+            "fr.sentence.although"
+          ]
+        },
+        {
+          "title": {
+            "ru": "Собрать всё вместе",
+            "en": "Put it all together"
+          },
+          "parts": [
+            "fr.sentence.mix.b1"
+          ]
         }
       ]
     }
@@ -1057,6 +1094,48 @@
               "level": "B1"
             }
           ]
+        },
+        {
+          "code": "fr.verb.wish",
+          "name": "il faut que tu viennes",
+          "title": {
+            "ru": "Хочу, чтобы ты пришёл",
+            "en": "I want you to come"
+          },
+          "example": {
+            "text": "Je veux que tu vienn[es].",
+            "translation": {
+              "ru": "Я хочу, чтобы ты пришёл.",
+              "en": "I want you to come."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.wish",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.verb.gerund",
+          "name": "en mangeant",
+          "title": {
+            "ru": "Делая одно, делаю другое",
+            "en": "While doing, by doing"
+          },
+          "example": {
+            "text": "J'écoute la radio [en] cuisin[ant].",
+            "translation": {
+              "ru": "Я слушаю радио, пока готовлю.",
+              "en": "I listen to the radio while cooking."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.verb.gerund",
+              "level": "B1"
+            }
+          ]
         }
       ]
     },
@@ -1217,6 +1296,14 @@
               "title": {
                 "ru": "Вчера, раньше, завтра",
                 "en": "Yesterday, before, tomorrow"
+              }
+            },
+            {
+              "code": "fr.sentence.mix.b1",
+              "level": "B1",
+              "title": {
+                "ru": "Факт, желание, мечта",
+                "en": "A fact, a wish, a dream"
               }
             }
           ]
@@ -1427,6 +1514,132 @@
           "parts": [
             {
               "code": "fr.sentence.if",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.until",
+          "name": "pour que, avant que, bien que",
+          "title": {
+            "ru": "Чтобы, пока, хотя",
+            "en": "So that, before, although"
+          },
+          "example": {
+            "text": "Je parle lentement [pour que] tu comprennes.",
+            "translation": {
+              "ru": "Я говорю медленно, чтобы ты понял.",
+              "en": "I speak slowly so that you understand."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.until",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.double",
+          "name": "je te le donne",
+          "title": {
+            "ru": "Дам тебе его: два слова подряд",
+            "en": "I'll give it to you: two in a row"
+          },
+          "example": {
+            "text": "Je [te le] donne.",
+            "translation": {
+              "ru": "Я тебе его дам.",
+              "en": "I will give it to you."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.double",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.passive",
+          "name": "être fait, on, se",
+          "title": {
+            "ru": "Сделано: страдательный залог и on",
+            "en": "It was done: the passive and on"
+          },
+          "example": {
+            "text": "Le pont a [été] construit en 1900.",
+            "translation": {
+              "ru": "Мост построили в 1900 году.",
+              "en": "The bridge was built in 1900."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.passive",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.celui",
+          "name": "celui, le mien, lequel",
+          "title": {
+            "ru": "Тот, мой, который из них",
+            "en": "The one, mine, which one"
+          },
+          "example": {
+            "text": "Ce sac est [le mien].",
+            "translation": {
+              "ru": "Эта сумка моя.",
+              "en": "This bag is mine."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.celui",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.said",
+          "name": "il a dit que",
+          "title": {
+            "ru": "Он сказал, что",
+            "en": "He said that"
+          },
+          "example": {
+            "text": "Il dit qu'il [est] fatigué.",
+            "translation": {
+              "ru": "Он говорит, что устал.",
+              "en": "He says he is tired."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.said",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.sentence.although",
+          "name": "pourtant, malgré, grâce à",
+          "title": {
+            "ru": "Несмотря, благодаря, из-за",
+            "en": "In spite of, thanks to, because of"
+          },
+          "example": {
+            "text": "[Malgré] la pluie, on sort.",
+            "translation": {
+              "ru": "Несмотря на дождь, мы выходим.",
+              "en": "In spite of the rain we are going out."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.sentence.although",
               "level": "B1"
             }
           ]
@@ -2208,6 +2421,90 @@
           "parts": [
             {
               "code": "fr.words.doctor",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.money",
+          "name": "l'argent",
+          "title": {
+            "ru": "Деньги и покупки всерьёз",
+            "en": "Money matters"
+          },
+          "example": {
+            "text": "On [économise] pour les vacances.",
+            "translation": {
+              "ru": "Мы копим на отпуск.",
+              "en": "We are saving for the holidays."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.money",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.opinion",
+          "name": "à mon avis",
+          "title": {
+            "ru": "Мнение и спор",
+            "en": "Opinions and arguments"
+          },
+          "example": {
+            "text": "[À mon avis], c'est une erreur.",
+            "translation": {
+              "ru": "По-моему, это ошибка.",
+              "en": "In my opinion it is a mistake."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.opinion",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.news",
+          "name": "les infos",
+          "title": {
+            "ru": "Новости",
+            "en": "The news"
+          },
+          "example": {
+            "text": "Tu as lu le [journal] ?",
+            "translation": {
+              "ru": "Ты читал газету?",
+              "en": "Have you read the paper?"
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.news",
+              "level": "B1"
+            }
+          ]
+        },
+        {
+          "code": "fr.words.planet",
+          "name": "la planète",
+          "title": {
+            "ru": "Природа, климат и технологии",
+            "en": "The planet and technology"
+          },
+          "example": {
+            "text": "Je [trie] mes déchets.",
+            "translation": {
+              "ru": "Я сортирую мусор.",
+              "en": "I sort my rubbish."
+            }
+          },
+          "parts": [
+            {
+              "code": "fr.words.planet",
               "level": "B1"
             }
           ]

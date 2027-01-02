@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.news",
+  "sources": [
+    "https://elon.io/grammar/french/texts/dialogue-discussing-news-b1",
+    "https://elon.io/grammar/french/register/journalistic-french"
+  ],
+  "exercises": [
+    {
+      "id": "fr-new-001",
+      "kind": "word",
+      "before": "Pas de métro aujourd'hui : les conducteurs sont en ",
+      "after": ", ils demandent de meilleurs salaires.",
+      "options": [
+        "vacances",
+        "grève",
+        "guerre"
+      ],
+      "accepted": [
+        "grève"
+      ],
+      "translation": {
+        "ru": "Метро не ходит: машинисты бастуют, требуют повысить зарплату.",
+        "en": "No metro today: the drivers are on strike, they want better pay."
+      },
+      "reason": {
+        "ru": "Требуют зарплату: grève.",
+        "en": "They want better pay: grève."
+      },
+      "mistakes": {
+        "vacances": {
+          "ru": "В отпуске ничего не требуют.",
+          "en": "Nobody makes demands on holiday."
+        },
+        "guerre": {
+          "ru": "Guerre это война.",
+          "en": "La guerre is war."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-002",
+      "kind": "word",
+      "before": "Cinq mille personnes ont défilé à la ",
+      "after": " contre le projet.",
+      "options": [
+        "manifestation",
+        "loi",
+        "une"
+      ],
+      "accepted": [
+        "manifestation"
+      ],
+      "translation": {
+        "ru": "Пять тысяч человек вышли на демонстрацию против проекта.",
+        "en": "Five thousand people marched in the demonstration against the project."
+      },
+      "reason": {
+        "ru": "Идут колонной: manifestation.",
+        "en": "People march in a manifestation."
+      },
+      "mistakes": {
+        "loi": {
+          "ru": "Loi это закон.",
+          "en": "Une loi is a law."
+        },
+        "une": {
+          "ru": "La une это первая полоса.",
+          "en": "La une is the front page."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-003",
+      "kind": "word",
+      "before": "Le prix du pain a ",
+      "after": " : il coûte vingt centimes de plus.",
+      "options": [
+        "baissé",
+        "voté",
+        "augmenté"
+      ],
+      "accepted": [
+        "augmenté"
+      ],
+      "translation": {
+        "ru": "Хлеб подорожал на двадцать сантимов.",
+        "en": "The price of bread has gone up: it costs twenty cents more."
+      },
+      "reason": {
+        "ru": "Дороже: augmenter.",
+        "en": "More expensive: augmenter."
+      },
+      "mistakes": {
+        "baissé": {
+          "ru": "Baisser это «снижаться».",
+          "en": "Baisser is “to go down”."
+        },
+        "voté": {
+          "ru": "Voter это «голосовать».",
+          "en": "Voter is “to vote”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-004",
+      "kind": "word",
+      "before": "La police cherche un ",
+      "after": " : quelqu'un a vu la voiture ?",
+      "options": [
+        "titre",
+        "article",
+        "témoin"
+      ],
+      "accepted": [
+        "témoin"
+      ],
+      "translation": {
+        "ru": "Полиция ищет свидетеля: кто-нибудь видел машину?",
+        "en": "The police are looking for a witness: did anybody see the car?"
+      },
+      "reason": {
+        "ru": "Кто видел, тот témoin.",
+        "en": "Whoever saw it is a témoin."
+      },
+      "mistakes": {
+        "titre": {
+          "ru": "Titre это заголовок.",
+          "en": "Un titre is a headline."
+        },
+        "article": {
+          "ru": "Article это статья.",
+          "en": "Un article is an article."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-005",
+      "kind": "word",
+      "before": "Une nouvelle ",
+      "after": " interdit de fumer sur les plages.",
+      "options": [
+        "paix",
+        "loi",
+        "enquête"
+      ],
+      "accepted": [
+        "loi"
+      ],
+      "translation": {
+        "ru": "Новый закон запрещает курить на пляжах.",
+        "en": "A new law bans smoking on beaches."
+      },
+      "reason": {
+        "ru": "Запрещает закон.",
+        "en": "A law forbids."
+      },
+      "mistakes": {
+        "paix": {
+          "ru": "Paix это мир.",
+          "en": "La paix is peace."
+        },
+        "enquête": {
+          "ru": "Enquête это расследование.",
+          "en": "Une enquête is an investigation."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-006",
+      "kind": "word",
+      "before": "",
+      "after": " la météo, il neigera demain.",
+      "options": [
+        "D'après",
+        "Avant",
+        "Depuis"
+      ],
+      "accepted": [
+        "D'après"
+      ],
+      "translation": {
+        "ru": "По прогнозу завтра пойдёт снег.",
+        "en": "According to the forecast, it will snow tomorrow."
+      },
+      "reason": {
+        "ru": "По словам: d'après.",
+        "en": "According to: d'après."
+      },
+      "mistakes": {
+        "Avant": {
+          "ru": "Avant это «до».",
+          "en": "Avant is “before”."
+        },
+        "Depuis": {
+          "ru": "Depuis это «с тех пор».",
+          "en": "Depuis is “since”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-007",
+      "kind": "word",
+      "before": "En France, on ",
+      "after": " à partir de dix-huit ans.",
+      "options": [
+        "vote",
+        "annonce",
+        "augmente"
+      ],
+      "accepted": [
+        "vote"
+      ],
+      "translation": {
+        "ru": "Во Франции голосуют с восемнадцати лет.",
+        "en": "In France you can vote from the age of eighteen."
+      },
+      "reason": {
+        "ru": "С восемнадцати голосуют.",
+        "en": "At eighteen you can vote."
+      },
+      "mistakes": {
+        "annonce": {
+          "ru": "Annoncer это «объявлять».",
+          "en": "Annoncer is “to announce”."
+        },
+        "augmente": {
+          "ru": "Augmenter это «расти».",
+          "en": "Augmenter is “to go up”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-008",
+      "kind": "word",
+      "before": "Après quatre ans de combats, les deux pays ont enfin signé la ",
+      "after": ".",
+      "options": [
+        "guerre",
+        "grève",
+        "paix"
+      ],
+      "accepted": [
+        "paix"
+      ],
+      "translation": {
+        "ru": "После четырёх лет боёв две страны наконец заключили мир.",
+        "en": "After four years of fighting the two countries finally signed a peace."
+      },
+      "reason": {
+        "ru": "Подписывают мир.",
+        "en": "You sign a peace."
+      },
+      "mistakes": {
+        "guerre": {
+          "ru": "Войну не подписывают.",
+          "en": "You do not sign a war."
+        },
+        "grève": {
+          "ru": "Grève это забастовка.",
+          "en": "Une grève is a strike."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-009",
+      "kind": "word",
+      "before": "L'",
+      "after": " a fait deux blessés et la route est fermée.",
+      "options": [
+        "article",
+        "accident",
+        "élection"
+      ],
+      "accepted": [
+        "accident"
+      ],
+      "translation": {
+        "ru": "В аварии двое раненых, дорога закрыта.",
+        "en": "Two people were hurt in the accident and the road is closed."
+      },
+      "reason": {
+        "ru": "Раненые и дорога: accident.",
+        "en": "Injuries and a road: accident."
+      },
+      "mistakes": {
+        "article": {
+          "ru": "Статья никого не ранит.",
+          "en": "An article hurts nobody."
+        },
+        "élection": {
+          "ru": "Élection это выборы.",
+          "en": "Une élection is an election."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-010",
+      "kind": "word",
+      "before": "Le ministre a ",
+      "after": " sa démission ce matin à la radio.",
+      "options": [
+        "augmenté",
+        "annoncé",
+        "voté"
+      ],
+      "accepted": [
+        "annoncé"
+      ],
+      "translation": {
+        "ru": "Министр утром по радио объявил об отставке.",
+        "en": "The minister announced his resignation on the radio this morning."
+      },
+      "reason": {
+        "ru": "По радио объявляют.",
+        "en": "You announce things on the radio."
+      },
+      "mistakes": {
+        "augmenté": {
+          "ru": "Augmenter это «повышать».",
+          "en": "Augmenter is “to raise”."
+        },
+        "voté": {
+          "ru": "Voter это «голосовать».",
+          "en": "Voter is “to vote”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Il y a eu un accident, mais personne n'est blessé.",
+        "Je suis passé par Dijon.",
+        "C'est le passé."
+      ],
+      "accepted": [
+        "Il y a eu un accident, mais personne n'est blessé."
+      ],
+      "say": "Qu'est-ce qui s'est passé ?",
+      "translation": {
+        "ru": "Что случилось?",
+        "en": "What happened?"
+      },
+      "reason": {
+        "ru": "«Была авария, но никто не пострадал.»",
+        "en": "“There was an accident, but nobody is hurt.”"
+      },
+      "mistakes": {
+        "Je suis passé par Dijon.": {
+          "ru": "Это «Я ехал через Дижон.»",
+          "en": "This says “I came through Dijon.”"
+        },
+        "C'est le passé.": {
+          "ru": "Это «Это в прошлом.»",
+          "en": "This says “That is the past.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oui, je l'ai suivi dans la rue.",
+        "Non, elles sont trop sucrées.",
+        "Oui, le premier ministre a démissionné."
+      ],
+      "accepted": [
+        "Oui, le premier ministre a démissionné."
+      ],
+      "say": "Tu as suivi les infos hier soir ?",
+      "translation": {
+        "ru": "Ты вчера смотрел новости?",
+        "en": "Did you follow the news last night?"
+      },
+      "reason": {
+        "ru": "«Да, премьер-министр ушёл в отставку.»",
+        "en": "“Yes, the prime minister has resigned.”"
+      },
+      "mistakes": {
+        "Oui, je l'ai suivi dans la rue.": {
+          "ru": "Это «Да, я шёл за ним по улице.»",
+          "en": "This says “Yes, I followed him down the street.”"
+        },
+        "Non, elles sont trop sucrées.": {
+          "ru": "Это «Нет, они слишком сладкие.»",
+          "en": "This says “No, they are too sweet.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-013",
+      "kind": "listen",
+      "accepted": [
+        "Les élections auront lieu en avril."
+      ],
+      "extra": [
+        "lieux",
+        "sélections"
+      ],
+      "translation": {
+        "ru": "Выборы пройдут в апреле.",
+        "en": "The election will take place in April."
+      },
+      "reason": {
+        "ru": "Avoir lieu: «состояться».",
+        "en": "Avoir lieu: “to take place”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-new-014",
+      "kind": "listen",
+      "accepted": [
+        "Le nombre de touristes a baissé cette année."
+      ],
+      "extra": [
+        "baisser",
+        "ombre"
+      ],
+      "translation": {
+        "ru": "Число туристов в этом году снизилось.",
+        "en": "The number of tourists has fallen this year."
+      },
+      "reason": {
+        "ru": "Baisser: снижаться.",
+        "en": "Baisser: to go down."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

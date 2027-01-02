@@ -1,0 +1,278 @@
+{
+  "skill": "fr.verb.wish",
+  "name": "il faut que tu viennes",
+  "title": {
+    "ru": "Хочу, чтобы ты пришёл",
+    "en": "I want you to come"
+  },
+  "idea": {
+    "text": {
+      "ru": "Когда один хочет, а делать должен другой, французский меняет глагол: je veux que tu viennes. Русское «чтобы ты пришёл» тоже меняется.",
+      "en": "When one person wants and another has to do it, French changes the verb: je veux que tu viennes. Like “I insist that he come”."
+    },
+    "example": {
+      "text": "Je veux que tu vienn[es].",
+      "translation": {
+        "ru": "Я хочу, чтобы ты пришёл.",
+        "en": "I want you to come."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Надо, чтобы: il faut que.",
+        "en": "It is necessary: il faut que."
+      },
+      "example": {
+        "text": "Il faut que je part[e].",
+        "translation": {
+          "ru": "Мне надо идти.",
+          "en": "I have to go."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Хочу, предпочитаю: vouloir que, préférer que.",
+        "en": "Wanting and preferring: vouloir que, préférer que."
+      },
+      "example": {
+        "text": "Elle veut que je rest[e].",
+        "translation": {
+          "ru": "Она хочет, чтобы я остался.",
+          "en": "She wants me to stay."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Чувства: être content que, avoir peur que.",
+        "en": "Feelings: être content que, avoir peur que."
+      },
+      "example": {
+        "text": "Je suis content que tu [sois] là.",
+        "translation": {
+          "ru": "Я рад, что ты здесь.",
+          "en": "I am glad you are here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сомнение: je ne crois pas que, il est possible que.",
+        "en": "Doubt: je ne crois pas que, il est possible que."
+      },
+      "example": {
+        "text": "Il est possible qu'il [vienne].",
+        "translation": {
+          "ru": "Возможно, он придёт.",
+          "en": "He may come."
+        }
+      }
+    }
+  ],
+  "conjugations": [
+    {
+      "persons": [
+        {
+          "word": "j'",
+          "meaning": {
+            "ru": "я",
+            "en": "I"
+          },
+          "form": "sg:1"
+        },
+        {
+          "word": "tu",
+          "meaning": {
+            "ru": "ты",
+            "en": "you, a friend"
+          },
+          "form": "sg:2"
+        },
+        {
+          "word": "il, elle, on",
+          "meaning": {
+            "ru": "он, она, «мы» в речи",
+            "en": "he, she, and “we” in speech"
+          },
+          "form": "sg:3"
+        },
+        {
+          "word": "nous",
+          "meaning": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "form": "pl:1"
+        },
+        {
+          "word": "vous",
+          "meaning": {
+            "ru": "вы",
+            "en": "you, polite or many"
+          },
+          "form": "pl:2"
+        },
+        {
+          "word": "ils, elles",
+          "meaning": {
+            "ru": "они",
+            "en": "they"
+          },
+          "form": "pl:3"
+        }
+      ],
+      "verbs": [
+        {
+          "verb": "partir",
+          "meaning": {
+            "ru": "уходить",
+            "en": "to leave"
+          },
+          "note": {
+            "ru": "Возьми ils partent, убери -ent: part-.",
+            "en": "Take ils partent, drop -ent: part-."
+          },
+          "forms": [
+            "part[e]",
+            "part[es]",
+            "part[e]",
+            "part[ions]",
+            "part[iez]",
+            "part[ent]"
+          ]
+        },
+        {
+          "verb": "venir",
+          "meaning": {
+            "ru": "приходить",
+            "en": "to come"
+          },
+          "note": {
+            "ru": "Nous и vous как в прошедшем на -ions, -iez.",
+            "en": "Nous and vous look like the -ions, -iez past."
+          },
+          "forms": [
+            "vienn[e]",
+            "vienn[es]",
+            "vienn[e]",
+            "ven[ions]",
+            "ven[iez]",
+            "vienn[ent]"
+          ]
+        },
+        {
+          "verb": "être",
+          "meaning": {
+            "ru": "быть",
+            "en": "to be"
+          },
+          "note": {
+            "ru": "Совсем особый.",
+            "en": "Completely irregular."
+          },
+          "forms": [
+            "[sois]",
+            "[sois]",
+            "[soit]",
+            "[soyons]",
+            "[soyez]",
+            "[soient]"
+          ]
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Особое начало",
+        "en": "A special start"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "иметь",
+            "en": "to have"
+          },
+          "base": "avoir",
+          "form": "que j'[aie], qu'il [ait]"
+        },
+        {
+          "who": {
+            "ru": "делать",
+            "en": "to do"
+          },
+          "base": "faire",
+          "form": "que je [fasse]"
+        },
+        {
+          "who": {
+            "ru": "идти",
+            "en": "to go"
+          },
+          "base": "aller",
+          "form": "que j'[aille]"
+        },
+        {
+          "who": {
+            "ru": "мочь",
+            "en": "can"
+          },
+          "base": "pouvoir",
+          "form": "que je [puisse]"
+        },
+        {
+          "who": {
+            "ru": "знать",
+            "en": "to know"
+          },
+          "base": "savoir",
+          "form": "que je [sache]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Je crois que и j'espère que берут обычную форму: факт.",
+        "en": "Je crois que and j'espère que take the normal form: you present a fact."
+      },
+      "example": {
+        "text": "Je crois qu'il [vient].",
+        "translation": {
+          "ru": "Думаю, он придёт.",
+          "en": "I think he is coming."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если делает тот же человек, нужна форма из словаря: je veux partir.",
+        "en": "If it is the same person, use the dictionary form: je veux partir."
+      },
+      "example": {
+        "text": "Je veux [partir].",
+        "translation": {
+          "ru": "Я хочу уйти.",
+          "en": "I want to leave."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/subjunctive/formation-present",
+    "https://elon.io/grammar/french/verbs/subjunctive/irregular-stems",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/desire-volition",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/falloir",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/emotion-feelings"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
