@@ -1,0 +1,504 @@
+{
+  "skill": "fr.words.nations",
+  "sources": [
+    "https://elon.io/grammar/french/adjectives/feminine-formation",
+    "https://elon.io/grammar/french/prepositions/places-and-countries",
+    "https://elon.io/grammar/french/countries/overview"
+  ],
+  "exercises": [
+    {
+      "id": "fr-nat-001",
+      "kind": "word",
+      "before": "Maria vient de Rome. Elle est ",
+      "after": ".",
+      "options": [
+        "italien",
+        "espagnole",
+        "italienne"
+      ],
+      "accepted": [
+        "italienne"
+      ],
+      "translation": {
+        "ru": "Мария из Рима. Она итальянка.",
+        "en": "Maria comes from Rome. She is Italian."
+      },
+      "reason": {
+        "ru": "О женщине: italienne.",
+        "en": "For a woman: italienne."
+      },
+      "mistakes": {
+        "italien": {
+          "ru": "Italien это о мужчине.",
+          "en": "Italien is for a man."
+        },
+        "espagnole": {
+          "ru": "Рим не в Испании.",
+          "en": "Rome is not in Spain."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-002",
+      "kind": "word",
+      "before": "Hans habite à Berlin. Il est ",
+      "after": ".",
+      "options": [
+        "allemand",
+        "allemande",
+        "anglais"
+      ],
+      "accepted": [
+        "allemand"
+      ],
+      "translation": {
+        "ru": "Ханс живёт в Берлине. Он немец.",
+        "en": "Hans lives in Berlin. He is German."
+      },
+      "reason": {
+        "ru": "О мужчине: allemand.",
+        "en": "For a man: allemand."
+      },
+      "mistakes": {
+        "allemande": {
+          "ru": "Allemande это о женщине.",
+          "en": "Allemande is for a woman."
+        },
+        "anglais": {
+          "ru": "Берлин не в Англии.",
+          "en": "Berlin is not in England."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-003",
+      "kind": "word",
+      "before": "Au Brésil, on parle ",
+      "after": ".",
+      "options": [
+        "brésilienne",
+        "portugais",
+        "espagnol"
+      ],
+      "accepted": [
+        "portugais"
+      ],
+      "translation": {
+        "ru": "В Бразилии говорят по-португальски.",
+        "en": "In Brazil people speak Portuguese."
+      },
+      "reason": {
+        "ru": "Язык называют в мужском роде: portugais.",
+        "en": "The language is masculine: portugais."
+      },
+      "mistakes": {
+        "brésilienne": {
+          "ru": "Brésilienne это бразильянка.",
+          "en": "Brésilienne is a Brazilian woman."
+        },
+        "espagnol": {
+          "ru": "По-испански говорят соседи.",
+          "en": "Spanish is what the neighbours speak."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-004",
+      "kind": "word",
+      "before": "Sophie est ",
+      "after": ", de Toulouse.",
+      "options": [
+        "française",
+        "français",
+        "France"
+      ],
+      "accepted": [
+        "française"
+      ],
+      "translation": {
+        "ru": "Софи француженка, из Тулузы.",
+        "en": "Sophie is French, from Toulouse."
+      },
+      "reason": {
+        "ru": "О женщине: française.",
+        "en": "For a woman: française."
+      },
+      "mistakes": {
+        "français": {
+          "ru": "Français это о мужчине.",
+          "en": "Français is for a man."
+        },
+        "France": {
+          "ru": "France это страна.",
+          "en": "France is the country."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-005",
+      "kind": "word",
+      "before": "Le japonais est une ",
+      "after": " difficile.",
+      "options": [
+        "pays",
+        "langue",
+        "étranger"
+      ],
+      "accepted": [
+        "langue"
+      ],
+      "translation": {
+        "ru": "Японский это трудный язык.",
+        "en": "Japanese is a difficult language."
+      },
+      "reason": {
+        "ru": "La langue это язык.",
+        "en": "La langue is a language."
+      },
+      "mistakes": {
+        "pays": {
+          "ru": "Pays это страна.",
+          "en": "Un pays is a country."
+        },
+        "étranger": {
+          "ru": "Étranger это иностранец.",
+          "en": "Un étranger is a foreigner."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-006",
+      "kind": "word",
+      "before": "L'Italie est un ",
+      "after": " d'Europe.",
+      "options": [
+        "langue",
+        "russe",
+        "pays"
+      ],
+      "accepted": [
+        "pays"
+      ],
+      "translation": {
+        "ru": "Италия это страна в Европе.",
+        "en": "Italy is a country in Europe."
+      },
+      "reason": {
+        "ru": "Le pays это страна.",
+        "en": "Le pays is a country."
+      },
+      "mistakes": {
+        "langue": {
+          "ru": "Langue это язык.",
+          "en": "Langue is a language."
+        },
+        "russe": {
+          "ru": "Russe это «русский».",
+          "en": "Russe is “Russian”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-007",
+      "kind": "word",
+      "before": "Kate est ",
+      "after": ". Elle vient de Chicago.",
+      "options": [
+        "américain",
+        "américaine",
+        "Amérique"
+      ],
+      "accepted": [
+        "américaine"
+      ],
+      "translation": {
+        "ru": "Кейт американка. Она из Чикаго.",
+        "en": "Kate is American. She comes from Chicago."
+      },
+      "reason": {
+        "ru": "О женщине: américaine, n слышно.",
+        "en": "For a woman: américaine, and you hear the n."
+      },
+      "mistakes": {
+        "américain": {
+          "ru": "Américain это о мужчине.",
+          "en": "Américain is for a man."
+        },
+        "Amérique": {
+          "ru": "Amérique это континент.",
+          "en": "Amérique is the continent."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-008",
+      "kind": "word",
+      "before": "Mes amis sont ",
+      "after": ". Ils viennent de Lviv.",
+      "options": [
+        "ukrainienne",
+        "ukrainien",
+        "ukrainiens"
+      ],
+      "accepted": [
+        "ukrainiens"
+      ],
+      "translation": {
+        "ru": "Мои друзья украинцы. Они из Львова.",
+        "en": "My friends are Ukrainian. They come from Lviv."
+      },
+      "reason": {
+        "ru": "Их много: на конце s.",
+        "en": "There are several: add -s."
+      },
+      "mistakes": {
+        "ukrainienne": {
+          "ru": "Это об одной женщине.",
+          "en": "This is for one woman."
+        },
+        "ukrainien": {
+          "ru": "Это об одном мужчине.",
+          "en": "This is for one man."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-009",
+      "kind": "word",
+      "before": "Tu parles bien ",
+      "after": " ?",
+      "options": [
+        "anglais",
+        "anglaise",
+        "Angleterre"
+      ],
+      "accepted": [
+        "anglais"
+      ],
+      "translation": {
+        "ru": "Ты хорошо говоришь по-английски?",
+        "en": "Do you speak English well?"
+      },
+      "reason": {
+        "ru": "Язык: anglais, с маленькой буквы.",
+        "en": "The language is anglais."
+      },
+      "mistakes": {
+        "anglaise": {
+          "ru": "Anglaise это англичанка.",
+          "en": "Anglaise is an Englishwoman."
+        },
+        "Angleterre": {
+          "ru": "Angleterre это Англия.",
+          "en": "Angleterre is England."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-010",
+      "kind": "word",
+      "before": "Nous passons les vacances à l'",
+      "after": ", en Grèce.",
+      "options": [
+        "pays",
+        "langue",
+        "étranger"
+      ],
+      "accepted": [
+        "étranger"
+      ],
+      "translation": {
+        "ru": "Мы проводим отпуск за границей, в Греции.",
+        "en": "We spend our holidays abroad, in Greece."
+      },
+      "reason": {
+        "ru": "À l'étranger это «за границей».",
+        "en": "À l'étranger is “abroad”."
+      },
+      "mistakes": {
+        "pays": {
+          "ru": "Pays это «страна», и l' перед ним нет.",
+          "en": "Pays is “country”, and it takes no l'."
+        },
+        "langue": {
+          "ru": "Langue это «язык».",
+          "en": "Langue is “language”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Non, je suis belge.",
+        "Oui, à Bruxelles.",
+        "Non, je parle français."
+      ],
+      "accepted": [
+        "Non, je suis belge."
+      ],
+      "say": "Vous êtes française ?",
+      "translation": {
+        "ru": "Вы француженка?",
+        "en": "Are you French?"
+      },
+      "reason": {
+        "ru": "«Нет, я бельгийка.» Belge для мужчин и женщин.",
+        "en": "“No, I am Belgian.” Belge works for men and women."
+      },
+      "mistakes": {
+        "Oui, à Bruxelles.": {
+          "ru": "Это «Да, в Брюсселе.»",
+          "en": "This says “Yes, in Brussels.”"
+        },
+        "Non, je parle français.": {
+          "ru": "Это «Нет, я говорю по-французски.»",
+          "en": "This says “No, I speak French.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "La France et l'Italie.",
+        "Le russe et un peu l'anglais.",
+        "Je viens de Russie."
+      ],
+      "accepted": [
+        "Le russe et un peu l'anglais."
+      ],
+      "say": "Quelles langues parlez-vous ?",
+      "translation": {
+        "ru": "На каких языках вы говорите?",
+        "en": "What languages do you speak?"
+      },
+      "reason": {
+        "ru": "«На русском и немного на английском.»",
+        "en": "“Russian and a little English.”"
+      },
+      "mistakes": {
+        "La France et l'Italie.": {
+          "ru": "Это страны: Франция и Италия.",
+          "en": "These are countries: France and Italy."
+        },
+        "Je viens de Russie.": {
+          "ru": "Это «Я из России.»",
+          "en": "This says “I come from Russia.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-013",
+      "kind": "listen",
+      "accepted": [
+        "Mon mari est polonais et moi, je suis russe."
+      ],
+      "extra": [
+        "polonaise",
+        "ma"
+      ],
+      "translation": {
+        "ru": "Мой муж поляк, а я русская.",
+        "en": "My husband is Polish and I am Russian."
+      },
+      "reason": {
+        "ru": "Polonais: s в конце не слышно, у женщины polonaise слышно.",
+        "en": "Polonais: a silent s. In polonaise, for a woman, you hear it."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-nat-014",
+      "kind": "listen",
+      "accepted": [
+        "Ils apprennent une nouvelle langue."
+      ],
+      "extra": [
+        "apprend",
+        "un"
+      ],
+      "translation": {
+        "ru": "Они учат новый язык.",
+        "en": "They are learning a new language."
+      },
+      "reason": {
+        "ru": "La langue: язык.",
+        "en": "La langue is a language."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

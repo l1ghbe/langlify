@@ -1,0 +1,218 @@
+{
+  "skill": "fr.sentence.questions.a0",
+  "name": "qui ? où ? quand ?",
+  "title": {
+    "ru": "Кто, что, где, когда",
+    "en": "Who, what, where, when"
+  },
+  "idea": {
+    "text": {
+      "ru": "Вопросительное слово говорит, что ты хочешь узнать. В простой речи оно может стоять и в конце: C'est où ?",
+      "en": "The question word says what you want to know. In everyday speech it can stand at the end: C'est où ?"
+    },
+    "example": {
+      "text": "[Où] est la gare ?",
+      "translation": {
+        "ru": "Где вокзал?",
+        "en": "Where is the station?"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Кто? Qui.",
+        "en": "Who? Qui."
+      },
+      "example": {
+        "text": "C'est [qui] ?",
+        "translation": {
+          "ru": "Кто это?",
+          "en": "Who is it?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Когда? Quand. Во сколько? À quelle heure.",
+        "en": "When? Quand. At what time? À quelle heure."
+      },
+      "example": {
+        "text": "C'est [quand] ?",
+        "translation": {
+          "ru": "Когда это?",
+          "en": "When is it?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Почему? Pourquoi, дословно «для чего». Отвечают parce que.",
+        "en": "Why? Pourquoi, “for what”. The answer starts with parce que."
+      },
+      "example": {
+        "text": "[Pourquoi] pas ?",
+        "translation": {
+          "ru": "Почему бы и нет?",
+          "en": "Why not?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Вопрос и короткий ответ",
+        "en": "The question and a short answer"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "кто",
+            "en": "who"
+          },
+          "base": "qui ?",
+          "form": "C'est Paul.",
+          "note": {
+            "ru": "Это Поль.",
+            "en": "It is Paul."
+          }
+        },
+        {
+          "who": {
+            "ru": "что",
+            "en": "what"
+          },
+          "base": "quoi ? qu'est-ce que ?",
+          "form": "Un livre.",
+          "note": {
+            "ru": "Книга.",
+            "en": "A book."
+          }
+        },
+        {
+          "who": {
+            "ru": "где, куда",
+            "en": "where, where to"
+          },
+          "base": "où ?",
+          "form": "À Paris.",
+          "note": {
+            "ru": "В Париже, в Париж.",
+            "en": "In Paris, to Paris."
+          }
+        },
+        {
+          "who": {
+            "ru": "откуда",
+            "en": "where from"
+          },
+          "base": "d'où ?",
+          "form": "De Paris.",
+          "note": {
+            "ru": "Из Парижа.",
+            "en": "From Paris."
+          }
+        },
+        {
+          "who": {
+            "ru": "когда",
+            "en": "when"
+          },
+          "base": "quand ?",
+          "form": "Demain.",
+          "note": {
+            "ru": "Завтра.",
+            "en": "Tomorrow."
+          }
+        },
+        {
+          "who": {
+            "ru": "как",
+            "en": "how"
+          },
+          "base": "comment ?",
+          "form": "Bien.",
+          "note": {
+            "ru": "Хорошо.",
+            "en": "Well."
+          }
+        },
+        {
+          "who": {
+            "ru": "почему",
+            "en": "why"
+          },
+          "base": "pourquoi ?",
+          "form": "Parce que…",
+          "note": {
+            "ru": "Потому что…",
+            "en": "Because…"
+          }
+        },
+        {
+          "who": {
+            "ru": "сколько",
+            "en": "how much, how many"
+          },
+          "base": "combien ?",
+          "form": "Dix euros.",
+          "note": {
+            "ru": "Десять евро.",
+            "en": "Ten euros."
+          }
+        },
+        {
+          "who": {
+            "ru": "какой",
+            "en": "which, what"
+          },
+          "base": "quel ? quelle ?",
+          "form": "Le rouge.",
+          "note": {
+            "ru": "Красный.",
+            "en": "The red one."
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Où это и «где», и «куда».",
+        "en": "Où is both “where” and “where to”."
+      },
+      "example": {
+        "text": "Tu vas [où] ?",
+        "translation": {
+          "ru": "Ты куда?",
+          "en": "Where are you going?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Quoi ставят в конец или говорят отдельно. В начале нужно qu'est-ce que.",
+        "en": "Quoi stands at the end or alone. At the start you need qu'est-ce que."
+      },
+      "example": {
+        "text": "C'est [quoi] ?",
+        "translation": {
+          "ru": "Что это?",
+          "en": "What is it?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/questions/wh-questions-overview",
+    "https://elon.io/grammar/french/questions/quel-interrogative",
+    "https://elon.io/grammar/french/questions/que-quest-ce-que"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

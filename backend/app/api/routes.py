@@ -59,6 +59,7 @@ from app.api.schemas import (
     TopicOut,
     WordListOut,
 )
+from app.config import get_settings
 from app.content import (
     BaseLanguage,
     ChoiceExercise,
@@ -116,7 +117,7 @@ from app.services.practice import (
 from app.services.reports import report_mistake
 from app.services.rules import read_page
 from app.services.stories import answer_step, list_stories, read_story, save_step
-from app.speech import recording
+from app.speech import has_recordings, recording
 
 router = APIRouter(prefix="/api")
 
@@ -448,19 +449,22 @@ def _exercise(item: PracticeItem, language: BaseLanguage) -> ExerciseOut:
             "say": exercise.say,
         }
     )
+    kind = exercise.kind
+    # Nothing to hear in this language yet, and the text is a secret until the answer. The same
+    # sentence is put together from its translation.
+    if kind == "listen" and not has_recordings(get_settings().content_dir, item.skill.language):
+        kind = "order"
     return ExerciseOut(
         **task,
         id=exercise.id,
         skill=item.skill.code,
         topic=item.topic.name,
-        kind=exercise.kind,
+        kind=kind,
         translation=exercise.translation.in_language(language),
-        is_translation_hidden=exercise.kind in ("listen", "reply")
+        is_translation_hidden=kind in ("listen", "reply")
         # "Mówię, ___ jestem zmęczony": the translation names the missing word, and here the phrase
         # itself says enough. At A0 and A1 the phrase is not clear without it.
-        or (
-            exercise.kind == "word" and item.page == "rule" and item.skill.level not in ("A0", "A1")
-        ),
+        or (kind == "word" and item.page == "rule" and item.skill.level not in ("A0", "A1")),
         state=item.state,
         page=item.page,
     )

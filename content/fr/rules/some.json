@@ -1,0 +1,176 @@
+{
+  "skill": "fr.article.some",
+  "name": "du, de la, pas de",
+  "title": {
+    "ru": "Сколько-то: хлеба, воды, сыра",
+    "en": "Some bread, some water"
+  },
+  "idea": {
+    "text": {
+      "ru": "«Хлеба, воды» это не штука, а сколько-то. Французский ставит du, de la, de l'. Почти как русское «налей воды».",
+      "en": "Bread and water are not counted. French always says “some”: du, de la, de l'."
+    },
+    "example": {
+      "text": "Je prends [du] pain.",
+      "translation": {
+        "ru": "Я возьму хлеба.",
+        "en": "I will have some bread."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Du для «он», de la для «она».",
+        "en": "Du for “he” words, de la for “she” words."
+      },
+      "example": {
+        "text": "Il y a [de la] soupe.",
+        "translation": {
+          "ru": "Есть суп.",
+          "en": "There is some soup."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "De l' перед гласной.",
+        "en": "De l' before a vowel."
+      },
+      "example": {
+        "text": "Tu veux [de l']eau ?",
+        "translation": {
+          "ru": "Хочешь воды?",
+          "en": "Do you want some water?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После «нет» всё превращается в de.",
+        "en": "After “not” they all become de."
+      },
+      "example": {
+        "text": "Je ne mange pas [de] sucre.",
+        "translation": {
+          "ru": "Я не ем сахар.",
+          "en": "I do not eat sugar."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После количества тоже de: много, немного, килограмм.",
+        "en": "After an amount it is de too: a lot, a little, a kilo."
+      },
+      "example": {
+        "text": "Un kilo [de] tomates.",
+        "translation": {
+          "ru": "Килограмм помидоров.",
+          "en": "A kilo of tomatoes."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Какой выбрать",
+        "en": "Which one to use"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "«он»",
+            "en": "a “he” word"
+          },
+          "base": "le fromage",
+          "form": "[du] fromage",
+          "note": {
+            "ru": "de + le",
+            "en": "de + le"
+          }
+        },
+        {
+          "who": {
+            "ru": "«она»",
+            "en": "a “she” word"
+          },
+          "base": "la viande",
+          "form": "[de la] viande"
+        },
+        {
+          "who": {
+            "ru": "перед гласной",
+            "en": "before a vowel"
+          },
+          "base": "l'huile",
+          "form": "[de l']huile"
+        },
+        {
+          "who": {
+            "ru": "штук несколько",
+            "en": "several pieces"
+          },
+          "base": "les fruits",
+          "form": "[des] fruits"
+        },
+        {
+          "who": {
+            "ru": "«нет»",
+            "en": "“not”"
+          },
+          "base": "du, de la, des",
+          "form": "pas [de] fromage"
+        },
+        {
+          "who": {
+            "ru": "сколько",
+            "en": "an amount"
+          },
+          "base": "du, de la, des",
+          "form": "beaucoup [de], un peu [de], un litre [de]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Aimer, adorer, préférer, détester берут le, а не du: «люблю сыр вообще».",
+        "en": "Aimer, adorer, préférer, détester take le, not du: cheese in general."
+      },
+      "example": {
+        "text": "J'aime [le] fromage, je mange [du] fromage.",
+        "translation": {
+          "ru": "Я люблю сыр, я ем сыр.",
+          "en": "I like cheese, I eat cheese."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Un café это чашка, du café это сколько-то кофе.",
+        "en": "Un café is a cup, du café is some coffee."
+      },
+      "example": {
+        "text": "Il reste [du] café ?",
+        "translation": {
+          "ru": "Кофе ещё остался?",
+          "en": "Is there any coffee left?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/articles/partitive-du-de-la",
+    "https://elon.io/grammar/french/articles/partitive-vs-definite",
+    "https://elon.io/grammar/french/articles/de-vs-des-after-quantity",
+    "https://elon.io/grammar/french/articles/negation-with-articles"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

@@ -1,5 +1,7 @@
 """Recorded speech: every text with a button to listen has its file."""
 
+import json
+
 from fastapi.testclient import TestClient
 
 from app.config import REPO_ROOT
@@ -10,7 +12,9 @@ CONTENT = REPO_ROOT / "content"
 
 
 def test_every_spoken_text_has_a_recording_and_nothing_else_does() -> None:
-    lines = list(spoken_lines(read_content(CONTENT)))
+    # A language without an archive has no voice yet. The device reads it aloud.
+    recorded = json.loads((CONTENT / "audio.json").read_text())
+    lines = [line for line in spoken_lines(read_content(CONTENT)) if line.language in recorded]
     silent = [
         line.text for line in lines if not recording(CONTENT, line.language, line.text).is_file()
     ]

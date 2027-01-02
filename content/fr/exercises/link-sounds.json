@@ -1,0 +1,392 @@
+{
+  "skill": "fr.sounds.link",
+  "sources": [
+    "https://elon.io/grammar/french/pronunciation/elision-and-contraction",
+    "https://elon.io/grammar/french/pronunciation/liaison-obligatory",
+    "https://elon.io/grammar/french/pronunciation/liaison-forbidden",
+    "https://elon.io/grammar/french/spelling/apostrophe-rules",
+    "https://elon.io/grammar/french/pronunciation/aspirated-vs-silent-h"
+  ],
+  "exercises": [
+    {
+      "id": "fr-lnk-001",
+      "kind": "sound",
+      "before": "",
+      "after": "école",
+      "options": [
+        "l'",
+        "le ",
+        "la "
+      ],
+      "accepted": [
+        "l'"
+      ],
+      "say": "l'école",
+      "translation": {
+        "ru": "Школа. Слышно «леколь», одним словом.",
+        "en": "The school. You hear “lay-KOL”, as one word."
+      },
+      "reason": {
+        "ru": "Перед гласной остаётся l'.",
+        "en": "Before a vowel only l' stays."
+      },
+      "mistakes": {
+        "le ": {
+          "ru": "Le перед гласной теряет e.",
+          "en": "Le loses its e before a vowel."
+        },
+        "la ": {
+          "ru": "La перед гласной теряет a.",
+          "en": "La loses its a before a vowel."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lnk-002",
+      "kind": "sound",
+      "before": "",
+      "after": "habite ici.",
+      "options": [
+        "Je ",
+        "Ja ",
+        "J'"
+      ],
+      "accepted": [
+        "J'"
+      ],
+      "say": "J'habite ici.",
+      "translation": {
+        "ru": "Я живу здесь. Слышно «жабит».",
+        "en": "I live here. You hear “zha-BEET”."
+      },
+      "reason": {
+        "ru": "H молчит, поэтому je становится j'.",
+        "en": "The h is silent, so je becomes j'."
+      },
+      "mistakes": {
+        "Je ": {
+          "ru": "Перед немой h тоже сокращают.",
+          "en": "A silent h counts as a vowel."
+        },
+        "Ja ": {
+          "ru": "Формы ja нет.",
+          "en": "There is no ja."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lnk-003",
+      "kind": "sound",
+      "before": "",
+      "after": "est bon.",
+      "options": [
+        "Ce ",
+        "C'",
+        "Se "
+      ],
+      "accepted": [
+        "C'"
+      ],
+      "say": "C'est bon.",
+      "translation": {
+        "ru": "Это вкусно. Слышно «сэ бон».",
+        "en": "It is good. You hear “say bon”."
+      },
+      "reason": {
+        "ru": "Ce перед est сокращается.",
+        "en": "Ce is shortened before est."
+      },
+      "mistakes": {
+        "Ce ": {
+          "ru": "Две e рядом не стоят.",
+          "en": "Two e's do not stand together."
+        },
+        "Se ": {
+          "ru": "Se это «себя».",
+          "en": "Se means “oneself”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lnk-004",
+      "kind": "sound",
+      "before": "",
+      "after": " enfants",
+      "options": [
+        "l'",
+        "les",
+        "la"
+      ],
+      "accepted": [
+        "les"
+      ],
+      "say": "les enfants",
+      "translation": {
+        "ru": "Дети. Слышно «лезанфан».",
+        "en": "The children. You hear “lay-zahn-FAHN”."
+      },
+      "reason": {
+        "ru": "Звук «з» выдаёт les.",
+        "en": "The “z” gives les away."
+      },
+      "mistakes": {
+        "l'": {
+          "ru": "L' не дало бы звука «з».",
+          "en": "L' would give no “z”."
+        },
+        "la": {
+          "ru": "Без «з» и не la: слово начинается с гласной.",
+          "en": "La gives no “z” and loses its a here."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lnk-005",
+      "kind": "sound",
+      "before": "",
+      "after": " avion",
+      "options": [
+        "un",
+        "une",
+        "le"
+      ],
+      "accepted": [
+        "un"
+      ],
+      "say": "un avion",
+      "translation": {
+        "ru": "Самолёт. Слышно «энавьон».",
+        "en": "A plane. You hear “uh-na-VYON”."
+      },
+      "reason": {
+        "ru": "N в un просыпается перед гласной.",
+        "en": "The n of un wakes up before a vowel."
+      },
+      "mistakes": {
+        "une": {
+          "ru": "Une звучит «юн», а здесь «эн».",
+          "en": "Une sounds like “ün”, and here you hear “uhn”."
+        },
+        "le": {
+          "ru": "Le здесь сократилось бы: l'avion.",
+          "en": "Le would be shortened: l'avion."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lnk-006",
+      "kind": "sound",
+      "before": "deu",
+      "after": " heures",
+      "options": [
+        "z",
+        "s",
+        "x"
+      ],
+      "accepted": [
+        "x"
+      ],
+      "say": "deux heures",
+      "translation": {
+        "ru": "Два часа. Слышно «дёзёр».",
+        "en": "Two o'clock. You hear “duh-ZUR”."
+      },
+      "reason": {
+        "ru": "X на стыке звучит «з», но пишут x.",
+        "en": "The x links as “z”, but you write x."
+      },
+      "mistakes": {
+        "z": {
+          "ru": "Слышно «з», но пишут deux.",
+          "en": "You hear “z”, but the word is deux."
+        },
+        "s": {
+          "ru": "Deux пишется через x.",
+          "en": "Deux is written with an x."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lnk-007",
+      "kind": "sound",
+      "before": "pas ",
+      "after": "argent",
+      "options": [
+        "de ",
+        "du ",
+        "d'"
+      ],
+      "accepted": [
+        "d'"
+      ],
+      "say": "pas d'argent",
+      "translation": {
+        "ru": "Нет денег. Слышно «па даржан».",
+        "en": "No money. You hear “pa dar-ZHAHN”."
+      },
+      "reason": {
+        "ru": "De перед гласной это d'.",
+        "en": "De before a vowel is d'."
+      },
+      "mistakes": {
+        "de ": {
+          "ru": "E перед гласной пропадает.",
+          "en": "The e drops out before a vowel."
+        },
+        "du ": {
+          "ru": "Слышно «да», без «ю».",
+          "en": "You hear “da”, with no u sound."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lnk-008",
+      "kind": "sound",
+      "before": "nou",
+      "after": " avons",
+      "options": [
+        "z",
+        "s",
+        "x"
+      ],
+      "accepted": [
+        "s"
+      ],
+      "say": "nous avons",
+      "translation": {
+        "ru": "У нас есть. Слышно «нузавон».",
+        "en": "We have. You hear “noo-za-VON”."
+      },
+      "reason": {
+        "ru": "S на стыке звучит «з».",
+        "en": "The s links as “z”."
+      },
+      "mistakes": {
+        "z": {
+          "ru": "Звук «з», а буква s.",
+          "en": "The sound is “z”, the letter is s."
+        },
+        "x": {
+          "ru": "Nous пишется через s.",
+          "en": "Nous is written with an s."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lnk-009",
+      "kind": "sound",
+      "before": "",
+      "after": " un chat ?",
+      "options": [
+        "Tu as",
+        "T'as",
+        "Tu'as"
+      ],
+      "accepted": [
+        "Tu as"
+      ],
+      "say": "Tu as un chat ?",
+      "translation": {
+        "ru": "У тебя есть кот? Слышно «тю а».",
+        "en": "Do you have a cat? You hear “tü a”."
+      },
+      "reason": {
+        "ru": "Tu не теряет u.",
+        "en": "Tu keeps its u."
+      },
+      "mistakes": {
+        "T'as": {
+          "ru": "Так говорят только в быстрой речи, и звучит «та».",
+          "en": "That is fast casual speech, and it sounds like “ta”."
+        },
+        "Tu'as": {
+          "ru": "Апостроф заменяет букву, а не стоит рядом.",
+          "en": "An apostrophe replaces a letter."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-lnk-010",
+      "kind": "sound",
+      "before": "",
+      "after": " huit mai",
+      "options": [
+        "le",
+        "l'",
+        "les"
+      ],
+      "accepted": [
+        "le"
+      ],
+      "say": "le huit mai",
+      "translation": {
+        "ru": "Восьмое мая. Слышно «лё юи».",
+        "en": "The eighth of May. You hear “luh weet”."
+      },
+      "reason": {
+        "ru": "Перед huit ничего не сокращают.",
+        "en": "Nothing is shortened before huit."
+      },
+      "mistakes": {
+        "l'": {
+          "ru": "Huit ведёт себя как слово с согласной.",
+          "en": "Huit behaves as if it began with a consonant."
+        },
+        "les": {
+          "ru": "Les звучит «ле», и дата одна.",
+          "en": "Les sounds like “lay”, and it is one date."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

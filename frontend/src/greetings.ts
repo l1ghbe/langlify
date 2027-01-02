@@ -13,6 +13,7 @@ export const FIRST_LANGUAGES: Spoken[] = [
   { code: "pl", name: "polski", hello: "Cześć!" },
   { code: "de", name: "Deutsch", hello: "Hallo!" },
   { code: "es", name: "español", hello: "¡Hola!" },
+  { code: "fr", name: "français", hello: "Bonjour !" },
 ];
 
 const COMMAS: Partial<Record<string, string>> = { ja: "、", zh: "，" };

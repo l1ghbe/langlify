@@ -1,0 +1,504 @@
+{
+  "skill": "fr.words.health",
+  "sources": [
+    "https://elon.io/grammar/french/expressions/health",
+    "https://elon.io/grammar/french/texts/dialogue-doctor-visit-a2",
+    "https://elon.io/grammar/french/articles/with-body-parts"
+  ],
+  "exercises": [
+    {
+      "id": "fr-hea-001",
+      "kind": "word",
+      "before": "Je tousse et j'ai mal à la ",
+      "after": ".",
+      "options": [
+        "gorge",
+        "dent",
+        "jambe"
+      ],
+      "accepted": [
+        "gorge"
+      ],
+      "translation": {
+        "ru": "Я кашляю, и у меня болит горло.",
+        "en": "I am coughing and I have a sore throat."
+      },
+      "reason": {
+        "ru": "При кашле болит горло: gorge.",
+        "en": "With a cough your throat hurts: gorge."
+      },
+      "mistakes": {
+        "dent": {
+          "ru": "Dent это зуб.",
+          "en": "La dent is a tooth."
+        },
+        "jambe": {
+          "ru": "Jambe это нога.",
+          "en": "La jambe is a leg."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-002",
+      "kind": "word",
+      "before": "J'ai mal ",
+      "after": " ventre.",
+      "options": [
+        "à la",
+        "au",
+        "aux"
+      ],
+      "accepted": [
+        "au"
+      ],
+      "translation": {
+        "ru": "У меня болит живот.",
+        "en": "I have a stomach ache."
+      },
+      "reason": {
+        "ru": "Ventre это «он»: au.",
+        "en": "Ventre is a “he” word: au."
+      },
+      "mistakes": {
+        "à la": {
+          "ru": "À la для «она».",
+          "en": "À la is for “she” words."
+        },
+        "aux": {
+          "ru": "Aux для многих.",
+          "en": "Aux is for several."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-003",
+      "kind": "word",
+      "before": "39 ! Vous avez de la ",
+      "after": ".",
+      "options": [
+        "toux",
+        "douche",
+        "fièvre"
+      ],
+      "accepted": [
+        "fièvre"
+      ],
+      "translation": {
+        "ru": "39! У вас температура.",
+        "en": "39! You have a fever."
+      },
+      "reason": {
+        "ru": "Fièvre это высокая температура.",
+        "en": "La fièvre is a fever."
+      },
+      "mistakes": {
+        "toux": {
+          "ru": "Toux это кашель, градусник его не покажет.",
+          "en": "La toux is a cough, and no thermometer shows it."
+        },
+        "douche": {
+          "ru": "Douche это душ.",
+          "en": "Une douche is a shower."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-004",
+      "kind": "word",
+      "before": "Le pharmacien demande l'",
+      "after": ".",
+      "options": [
+        "hôpital",
+        "ordonnance",
+        "école"
+      ],
+      "accepted": [
+        "ordonnance"
+      ],
+      "translation": {
+        "ru": "Аптекарь просит рецепт.",
+        "en": "The pharmacist asks for the prescription."
+      },
+      "reason": {
+        "ru": "Ordonnance это рецепт.",
+        "en": "L'ordonnance is the prescription."
+      },
+      "mistakes": {
+        "hôpital": {
+          "ru": "Hôpital это больница.",
+          "en": "L'hôpital is a hospital."
+        },
+        "école": {
+          "ru": "École это школа.",
+          "en": "L'école is a school."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-005",
+      "kind": "word",
+      "before": "Je voudrais un ",
+      "after": " avec le docteur Petit, demain si possible.",
+      "options": [
+        "médicament",
+        "rhume",
+        "rendez-vous"
+      ],
+      "accepted": [
+        "rendez-vous"
+      ],
+      "translation": {
+        "ru": "Я хотел бы записаться к доктору Пети, лучше на завтра.",
+        "en": "I would like an appointment with Dr Petit, tomorrow if possible."
+      },
+      "reason": {
+        "ru": "Запись к врачу: rendez-vous.",
+        "en": "An appointment: rendez-vous."
+      },
+      "mistakes": {
+        "médicament": {
+          "ru": "Médicament это лекарство.",
+          "en": "Un médicament is a medicine."
+        },
+        "rhume": {
+          "ru": "Rhume это простуда.",
+          "en": "Un rhume is a cold."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-006",
+      "kind": "word",
+      "before": "Il a trop marché, il a mal aux ",
+      "after": ".",
+      "options": [
+        "pieds",
+        "dents",
+        "bras"
+      ],
+      "accepted": [
+        "pieds"
+      ],
+      "translation": {
+        "ru": "Он слишком много ходил, у него болят ноги.",
+        "en": "He has walked too much, and his feet hurt."
+      },
+      "reason": {
+        "ru": "От ходьбы болят ступни: pieds.",
+        "en": "Walking hurts your feet: pieds."
+      },
+      "mistakes": {
+        "dents": {
+          "ru": "Dents это зубы.",
+          "en": "Les dents are teeth."
+        },
+        "bras": {
+          "ru": "Bras это руки.",
+          "en": "Les bras are arms."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-007",
+      "kind": "word",
+      "before": "Mon fils ne va pas à l'école, il est ",
+      "after": ".",
+      "options": [
+        "fatiguée",
+        "occupée",
+        "malade"
+      ],
+      "accepted": [
+        "malade"
+      ],
+      "translation": {
+        "ru": "Мой сын не идёт в школу, он болеет.",
+        "en": "My son is not going to school, he is ill."
+      },
+      "reason": {
+        "ru": "Malade это «больной».",
+        "en": "Malade is “ill”."
+      },
+      "mistakes": {
+        "fatiguée": {
+          "ru": "Fatiguée это о женщине.",
+          "en": "Fatiguée is for a woman."
+        },
+        "occupée": {
+          "ru": "Occupée это о женщине.",
+          "en": "Occupée is for a woman."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-008",
+      "kind": "word",
+      "before": "Prenez ce ",
+      "after": " trois fois par jour.",
+      "options": [
+        "médicament",
+        "rendez-vous",
+        "dos"
+      ],
+      "accepted": [
+        "médicament"
+      ],
+      "translation": {
+        "ru": "Принимайте это лекарство три раза в день.",
+        "en": "Take this medicine three times a day."
+      },
+      "reason": {
+        "ru": "Три раза в день принимают лекарство.",
+        "en": "Three times a day you take a medicine."
+      },
+      "mistakes": {
+        "rendez-vous": {
+          "ru": "Rendez-vous это приём.",
+          "en": "Un rendez-vous is an appointment."
+        },
+        "dos": {
+          "ru": "Dos это спина.",
+          "en": "Le dos is the back."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-009",
+      "kind": "word",
+      "before": "J'écris avec la ",
+      "after": " gauche.",
+      "options": [
+        "tête",
+        "main",
+        "jambe"
+      ],
+      "accepted": [
+        "main"
+      ],
+      "translation": {
+        "ru": "Я пишу левой рукой.",
+        "en": "I write with my left hand."
+      },
+      "reason": {
+        "ru": "Main это кисть руки.",
+        "en": "La main is the hand."
+      },
+      "mistakes": {
+        "tête": {
+          "ru": "Tête это голова.",
+          "en": "La tête is the head."
+        },
+        "jambe": {
+          "ru": "Jambe это нога.",
+          "en": "La jambe is the leg."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-010",
+      "kind": "word",
+      "before": "Ce n'est pas grave, c'est un petit ",
+      "after": ".",
+      "options": [
+        "rhume",
+        "médicament",
+        "bras"
+      ],
+      "accepted": [
+        "rhume"
+      ],
+      "translation": {
+        "ru": "Ничего страшного, это небольшая простуда.",
+        "en": "It is nothing serious, just a slight cold."
+      },
+      "reason": {
+        "ru": "Rhume это простуда.",
+        "en": "Un rhume is a cold."
+      },
+      "mistakes": {
+        "médicament": {
+          "ru": "Médicament это лекарство.",
+          "en": "Un médicament is a medicine."
+        },
+        "bras": {
+          "ru": "Bras это рука.",
+          "en": "Un bras is an arm."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Je vais au bureau.",
+        "J'ai mal au dos.",
+        "Tout droit, docteur."
+      ],
+      "accepted": [
+        "J'ai mal au dos."
+      ],
+      "say": "Qu'est-ce qui ne va pas ?",
+      "translation": {
+        "ru": "Что вас беспокоит?",
+        "en": "What is the matter?"
+      },
+      "reason": {
+        "ru": "«У меня болит спина.»",
+        "en": "“My back hurts.”"
+      },
+      "mistakes": {
+        "Je vais au bureau.": {
+          "ru": "Это «Я иду в офис.»",
+          "en": "This says “I am going to the office.”"
+        },
+        "Tout droit, docteur.": {
+          "ru": "Это «Прямо, доктор.»",
+          "en": "This says “Straight on, doctor.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Dans deux jours.",
+        "Trois fois par jour.",
+        "Depuis hier soir."
+      ],
+      "accepted": [
+        "Depuis hier soir."
+      ],
+      "say": "Depuis quand avez-vous de la fièvre ?",
+      "translation": {
+        "ru": "Как давно у вас температура?",
+        "en": "Since when have you had a fever?"
+      },
+      "reason": {
+        "ru": "«Со вчерашнего вечера.»",
+        "en": "“Since last night.”"
+      },
+      "mistakes": {
+        "Dans deux jours.": {
+          "ru": "Это «Через два дня.»",
+          "en": "This says “In two days.”"
+        },
+        "Trois fois par jour.": {
+          "ru": "Это «Три раза в день.»",
+          "en": "This says “Three times a day.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-013",
+      "kind": "listen",
+      "accepted": [
+        "Elle a mal à la jambe gauche."
+      ],
+      "extra": [
+        "au",
+        "droite"
+      ],
+      "translation": {
+        "ru": "У неё болит левая нога.",
+        "en": "Her left leg hurts."
+      },
+      "reason": {
+        "ru": "La jambe: нога. À la jambe.",
+        "en": "La jambe is the leg. À la jambe."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-hea-014",
+      "kind": "listen",
+      "accepted": [
+        "Vous avez rendez-vous avec le dentiste."
+      ],
+      "extra": [
+        "la",
+        "dent"
+      ],
+      "translation": {
+        "ru": "У вас запись к стоматологу.",
+        "en": "You have an appointment with the dentist."
+      },
+      "reason": {
+        "ru": "Avoir rendez-vous: быть записанным.",
+        "en": "Avoir rendez-vous: to have an appointment."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

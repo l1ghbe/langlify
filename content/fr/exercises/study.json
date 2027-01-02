@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.study",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/present-indicative/prendre",
+    "https://elon.io/grammar/french/texts/dialogue-school-a2"
+  ],
+  "exercises": [
+    {
+      "id": "fr-stu-001",
+      "kind": "word",
+      "before": "Je suis contente, j'ai ",
+      "after": " mon examen avec 18 sur 20 !",
+      "options": [
+        "réussi",
+        "raté",
+        "étudié"
+      ],
+      "accepted": [
+        "réussi"
+      ],
+      "translation": {
+        "ru": "Я рада, я сдала экзамен на 18 из 20!",
+        "en": "I am happy, I passed my exam with 18 out of 20!"
+      },
+      "reason": {
+        "ru": "Réussir un examen: сдать.",
+        "en": "Réussir un examen: to pass it."
+      },
+      "mistakes": {
+        "raté": {
+          "ru": "Rater это «провалить».",
+          "en": "Rater is “to fail”."
+        },
+        "étudié": {
+          "ru": "Étudier это «изучать предмет».",
+          "en": "Étudier is “to study a subject”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-002",
+      "kind": "word",
+      "before": "Le professeur a mis une mauvaise ",
+      "after": " à mon devoir.",
+      "options": [
+        "faute",
+        "note",
+        "matière"
+      ],
+      "accepted": [
+        "note"
+      ],
+      "translation": {
+        "ru": "Учитель поставил плохую оценку за мою работу.",
+        "en": "The teacher gave my homework a bad mark."
+      },
+      "reason": {
+        "ru": "Note это оценка.",
+        "en": "Une note is a mark."
+      },
+      "mistakes": {
+        "faute": {
+          "ru": "Faute это ошибка.",
+          "en": "Une faute is a mistake."
+        },
+        "matière": {
+          "ru": "Matière это предмет.",
+          "en": "Une matière is a subject."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-003",
+      "kind": "word",
+      "before": "Après le collège, les élèves vont au ",
+      "after": ".",
+      "options": [
+        "diplôme",
+        "cours",
+        "lycée"
+      ],
+      "accepted": [
+        "lycée"
+      ],
+      "translation": {
+        "ru": "После средней школы ученики идут в старшую.",
+        "en": "After collège, pupils go to high school."
+      },
+      "reason": {
+        "ru": "За collège идёт lycée.",
+        "en": "After collège comes the lycée."
+      },
+      "mistakes": {
+        "diplôme": {
+          "ru": "Диплом получают.",
+          "en": "A diploma is something you get."
+        },
+        "cours": {
+          "ru": "Cours это занятие.",
+          "en": "Un cours is a class."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-004",
+      "kind": "word",
+      "before": "Ne t'inquiète pas, tout le monde se ",
+      "after": ".",
+      "options": [
+        "trouve",
+        "trompe",
+        "lève"
+      ],
+      "accepted": [
+        "trompe"
+      ],
+      "translation": {
+        "ru": "Не волнуйся, все ошибаются.",
+        "en": "Don't worry, everybody makes mistakes."
+      },
+      "reason": {
+        "ru": "Se tromper: ошибаться.",
+        "en": "Se tromper: to make a mistake."
+      },
+      "mistakes": {
+        "trouve": {
+          "ru": "Se trouver это «находиться».",
+          "en": "Se trouver is “to be located”."
+        },
+        "lève": {
+          "ru": "Se lever это «вставать».",
+          "en": "Se lever is “to get up”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-005",
+      "kind": "word",
+      "before": "Elle fait des ",
+      "after": " d'histoire à Rennes.",
+      "options": [
+        "fautes",
+        "élèves",
+        "études"
+      ],
+      "accepted": [
+        "études"
+      ],
+      "translation": {
+        "ru": "Она учится на историка в Ренне.",
+        "en": "She is studying history in Rennes."
+      },
+      "reason": {
+        "ru": "Faire des études: учиться в вузе.",
+        "en": "Faire des études: to study at university."
+      },
+      "mistakes": {
+        "fautes": {
+          "ru": "Faire des fautes это «делать ошибки».",
+          "en": "Faire des fautes is “to make mistakes”."
+        },
+        "élèves": {
+          "ru": "Élève это ученик.",
+          "en": "Un élève is a pupil."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-006",
+      "kind": "word",
+      "before": "J'ai raté le ",
+      "after": " de ce matin, tu peux me donner tes notes ?",
+      "options": [
+        "cours",
+        "note",
+        "faute"
+      ],
+      "accepted": [
+        "cours"
+      ],
+      "translation": {
+        "ru": "Я пропустил утреннее занятие, дашь мне свои записи?",
+        "en": "I missed this morning's class, can you give me your notes?"
+      },
+      "reason": {
+        "ru": "Le cours это занятие.",
+        "en": "Le cours is the class."
+      },
+      "mistakes": {
+        "note": {
+          "ru": "Note это «она», а здесь le.",
+          "en": "Note is a “she” word, and here it is le."
+        },
+        "faute": {
+          "ru": "Faute это «она», а здесь le.",
+          "en": "Faute is a “she” word, and here it is le."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-007",
+      "kind": "word",
+      "before": "Le soir, mon fils fait ses ",
+      "after": " dans la cuisine.",
+      "options": [
+        "diplômes",
+        "examens",
+        "devoirs"
+      ],
+      "accepted": [
+        "devoirs"
+      ],
+      "translation": {
+        "ru": "Вечером мой сын делает уроки на кухне.",
+        "en": "In the evening my son does his homework in the kitchen."
+      },
+      "reason": {
+        "ru": "Faire ses devoirs: делать уроки.",
+        "en": "Faire ses devoirs: to do homework."
+      },
+      "mistakes": {
+        "diplômes": {
+          "ru": "Дипломы получают.",
+          "en": "Diplomas are something you get."
+        },
+        "examens": {
+          "ru": "Экзамен сдают: passer un examen.",
+          "en": "With an exam you say passer un examen."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-008",
+      "kind": "word",
+      "before": "Il ",
+      "after": " à conduire avec son père.",
+      "options": [
+        "apprend",
+        "étudie",
+        "réussit"
+      ],
+      "accepted": [
+        "apprend"
+      ],
+      "translation": {
+        "ru": "Он учится водить с отцом.",
+        "en": "He is learning to drive with his father."
+      },
+      "reason": {
+        "ru": "Учиться что-то делать: apprendre à.",
+        "en": "To learn to do something: apprendre à."
+      },
+      "mistakes": {
+        "étudie": {
+          "ru": "Étudier à faire так не говорят.",
+          "en": "You do not say étudier à faire."
+        },
+        "réussit": {
+          "ru": "Réussir à conduire значило бы «удаётся вести».",
+          "en": "Réussir à conduire would mean “he manages to drive”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-009",
+      "kind": "word",
+      "before": "Sans ",
+      "after": ", c'est difficile d'être infirmier.",
+      "options": [
+        "note",
+        "diplôme",
+        "devoir"
+      ],
+      "accepted": [
+        "diplôme"
+      ],
+      "translation": {
+        "ru": "Без диплома трудно стать медбратом.",
+        "en": "Without a diploma it is hard to be a nurse."
+      },
+      "reason": {
+        "ru": "Для работы нужен диплом.",
+        "en": "For the job you need a diploma."
+      },
+      "mistakes": {
+        "note": {
+          "ru": "Note это оценка.",
+          "en": "Une note is a mark."
+        },
+        "devoir": {
+          "ru": "Devoir это задание.",
+          "en": "Un devoir is homework."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-010",
+      "kind": "word",
+      "before": "Il y a trente ",
+      "after": " dans cette classe.",
+      "options": [
+        "élèves",
+        "études",
+        "lycées"
+      ],
+      "accepted": [
+        "élèves"
+      ],
+      "translation": {
+        "ru": "В этом классе тридцать учеников.",
+        "en": "There are thirty pupils in this class."
+      },
+      "reason": {
+        "ru": "Élève это ученик.",
+        "en": "Un élève is a pupil."
+      },
+      "mistakes": {
+        "études": {
+          "ru": "Études это учёба.",
+          "en": "Les études are studies."
+        },
+        "lycées": {
+          "ru": "Lycée это школа.",
+          "en": "Un lycée is a school."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "J'ai étudié hier soir.",
+        "J'ai fait des études d'économie.",
+        "Je n'ai pas de stylo."
+      ],
+      "accepted": [
+        "J'ai fait des études d'économie."
+      ],
+      "say": "Qu'est-ce que tu as étudié ?",
+      "translation": {
+        "ru": "На кого ты учился?",
+        "en": "What did you study?"
+      },
+      "reason": {
+        "ru": "«Я учился на экономиста.»",
+        "en": "“I studied economics.”"
+      },
+      "mistakes": {
+        "J'ai étudié hier soir.": {
+          "ru": "Это «Я занимался вчера вечером.», это о времени.",
+          "en": "This says when: “I studied last night.”"
+        },
+        "Je n'ai pas de stylo.": {
+          "ru": "Это «У меня нет ручки»",
+          "en": "This says “I have no pen.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Il est dans mon sac.",
+        "À neuf heures précises.",
+        "Je pense que j'ai réussi."
+      ],
+      "accepted": [
+        "Je pense que j'ai réussi."
+      ],
+      "say": "Alors, cet examen ?",
+      "translation": {
+        "ru": "Ну, как экзамен?",
+        "en": "So, how was the exam?"
+      },
+      "reason": {
+        "ru": "«Думаю, я сдал.»",
+        "en": "“I think I passed.”"
+      },
+      "mistakes": {
+        "Il est dans mon sac.": {
+          "ru": "Это «Он в моей сумке.»",
+          "en": "This says “It is in my bag.”"
+        },
+        "À neuf heures précises.": {
+          "ru": "Это «Ровно в девять.»",
+          "en": "This says “At nine o'clock sharp.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-013",
+      "kind": "listen",
+      "accepted": [
+        "Elle passe son examen demain matin."
+      ],
+      "extra": [
+        "son",
+        "réussit"
+      ],
+      "translation": {
+        "ru": "Завтра утром она сдаёт экзамен.",
+        "en": "She is sitting her exam tomorrow morning."
+      },
+      "reason": {
+        "ru": "Passer un examen: идти сдавать.",
+        "en": "Passer un examen: to sit an exam."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-stu-014",
+      "kind": "listen",
+      "accepted": [
+        "J'ai fait deux fautes dans ma lettre."
+      ],
+      "extra": [
+        "dix",
+        "font"
+      ],
+      "translation": {
+        "ru": "Я сделал две ошибки в письме.",
+        "en": "I made two mistakes in my letter."
+      },
+      "reason": {
+        "ru": "Faire une faute: сделать ошибку.",
+        "en": "Faire une faute: to make a mistake."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

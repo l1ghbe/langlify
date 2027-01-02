@@ -1,0 +1,307 @@
+{
+  "story": "fr.story.parcel",
+  "level": "A2",
+  "position": 5,
+  "title": {
+    "ru": "Где моя посылка?",
+    "en": "Where is my parcel?"
+  },
+  "about": {
+    "ru": "На сайте написано «доставлено», а посылки нет. Найди её до вечера.",
+    "en": "The website says “delivered”, but there is no parcel. Find it before tonight."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tu as commandé un cadeau pour Jules. Son anniversaire est ce soir. Le site dit : « Colis livré hier. »",
+      "translation": {
+        "ru": "Для Жюля заказан подарок. Его день рождения сегодня вечером. На сайте написано: «Посылка доставлена вчера».",
+        "en": "You ordered a present for Jules. His birthday is tonight. The website says: “Parcel delivered yesterday.”"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Ta boîte aux lettres est vide. Tu vas à la poste.",
+      "translation": {
+        "ru": "Почтовый ящик пуст. Ты идёшь на почту.",
+        "en": "Your letter box is empty. You go to the post office."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "L'employée",
+      "text": "Bonjour, je vous écoute.",
+      "translation": {
+        "ru": "Здравствуйте, слушаю вас.",
+        "en": "Hello, how can I help?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Объясни проблему",
+        "en": "Explain the problem"
+      },
+      "before": "Bonjour, je ",
+      "after": " mon colis.",
+      "options": [
+        "ne reçois",
+        "n'ai pas reçu",
+        "n'ai pas recevoir"
+      ],
+      "accepted": [
+        "n'ai pas reçu"
+      ],
+      "translation": {
+        "ru": "Здравствуйте, я не получил свою посылку.",
+        "en": "Hello, I have not received my parcel."
+      },
+      "why": {
+        "ru": "Прошлое с «нет»: je n'ai pas reçu.",
+        "en": "The past with “not”: je n'ai pas reçu."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "L'employée",
+      "text": "Vous avez le numéro ?",
+      "translation": {
+        "ru": "У вас есть номер?",
+        "en": "Do you have the number?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что он у тебя в телефоне",
+        "en": "Say you have it on your phone"
+      },
+      "before": "Oui, je ",
+      "after": "ai sur mon téléphone.",
+      "options": [
+        "le ",
+        "lui ",
+        "l'"
+      ],
+      "accepted": [
+        "l'"
+      ],
+      "translation": {
+        "ru": "Да, он у меня в телефоне.",
+        "en": "Yes, I have it on my phone."
+      },
+      "why": {
+        "ru": "Номер это «он»: le, а перед ai становится l'.",
+        "en": "The number is le, and before ai it becomes l'."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "L'employée",
+      "text": "Le facteur est passé hier à dix heures. Il a laissé le colis chez un voisin.",
+      "translation": {
+        "ru": "Почтальон приходил вчера в десять. Он оставил посылку у соседа.",
+        "en": "The postman came at ten yesterday. He left the parcel with a neighbour."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, у какого соседа",
+        "en": "Ask which neighbour"
+      },
+      "before": "Chez ",
+      "after": " voisin ?",
+      "options": [
+        "quel",
+        "quelle",
+        "quoi"
+      ],
+      "accepted": [
+        "quel"
+      ],
+      "translation": {
+        "ru": "У какого соседа?",
+        "en": "With which neighbour?"
+      },
+      "why": {
+        "ru": "Voisin это «он»: quel. Quoi это «что».",
+        "en": "Voisin is a “he” word: quel. Quoi is “what”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "L'employée",
+      "text": "Il a écrit « Mme Roux ».",
+      "translation": {
+        "ru": "Он написал «Мадам Ру».",
+        "en": "He wrote “Mme Roux”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Mme Roux habite au rez-de-chaussée. Tu sonnes.",
+      "translation": {
+        "ru": "Мадам Ру живёт на первом этаже. Ты звонишь.",
+        "en": "Mme Roux lives on the ground floor. You ring the bell."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Roux",
+      "text": "Oui ?",
+      "translation": {
+        "ru": "Да?",
+        "en": "Yes?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, не у неё ли посылка. Глагол: prendre",
+        "en": "Ask whether she took in a parcel. The verb: prendre"
+      },
+      "before": "Bonjour madame, est-ce que vous avez ",
+      "after": " un colis pour moi ?",
+      "options": [],
+      "accepted": [
+        "pris"
+      ],
+      "translation": {
+        "ru": "Здравствуйте, вы не забирали для меня посылку?",
+        "en": "Hello, did you take in a parcel for me?"
+      },
+      "why": {
+        "ru": "Prendre: j'ai pris, vous avez pris.",
+        "en": "Prendre: j'ai pris, vous avez pris."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Roux",
+      "text": "Ah, c'est vous ! Oui, mais je l'ai donné à mon fils. Il voulait vous le monter.",
+      "translation": {
+        "ru": "А, это вы! Да, но я отдала её сыну. Он хотел вам её поднять.",
+        "en": "Ah, it's you! Yes, but I gave it to my son. He wanted to take it up to you."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Попроси позвонить ему",
+        "en": "Ask her to call him"
+      },
+      "before": "Vous pouvez ",
+      "after": " téléphoner, s'il vous plaît ?",
+      "options": [
+        "le",
+        "lui",
+        "leur"
+      ],
+      "accepted": [
+        "lui"
+      ],
+      "translation": {
+        "ru": "Можете ему позвонить?",
+        "en": "Can you call him, please?"
+      },
+      "why": {
+        "ru": "Téléphoner à: lui. Le не идёт с téléphoner.",
+        "en": "Téléphoner à: lui. Le does not go with téléphoner."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Elle téléphone. Son fils rit.",
+      "translation": {
+        "ru": "Она звонит. Сын смеётся.",
+        "en": "She calls. Her son laughs."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Mme Roux",
+      "text": "Il a sonné, mais vous n'étiez pas là. Le colis est dans sa voiture, devant l'immeuble !",
+      "translation": {
+        "ru": "Он звонил в дверь, но вас не было. Посылка у него в машине, у дома!",
+        "en": "He rang, but you were not in. The parcel is in his car, outside the building!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Обрадуйся и поблагодари её за помощь",
+        "en": "Show you are glad and thank her"
+      },
+      "before": "Super, merci ",
+      "after": " votre aide !",
+      "options": [
+        "de la",
+        "à",
+        "pour"
+      ],
+      "accepted": [
+        "pour"
+      ],
+      "translation": {
+        "ru": "Отлично, спасибо за помощь!",
+        "en": "Great, thank you for your help!"
+      },
+      "why": {
+        "ru": "Merci pour: «спасибо за».",
+        "en": "Merci pour: “thank you for”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "À vingt heures, tu sonnes chez Jules, le cadeau à la main.",
+      "translation": {
+        "ru": "В восемь вечера ты звонишь в дверь Жюля с подарком в руке.",
+        "en": "At eight you ring Jules's bell, present in hand."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Jules",
+      "text": "Tu n'as pas oublié ! C'est trop gentil !",
+      "translation": {
+        "ru": "Ты не забыл! Как мило!",
+        "en": "You did not forget! That is so kind!"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Поздравь его",
+        "en": "Wish him a happy birthday"
+      },
+      "before": "",
+      "after": " anniversaire, Jules !",
+      "options": [
+        "Bon",
+        "Bonne",
+        "Bien"
+      ],
+      "accepted": [
+        "Bon"
+      ],
+      "translation": {
+        "ru": "С днём рождения, Жюль!",
+        "en": "Happy birthday, Jules!"
+      },
+      "why": {
+        "ru": "Anniversaire это «он»: bon. N связывается: «бо-наниверсер».",
+        "en": "Anniversaire is a “he” word: bon, and the n links to the next word."
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

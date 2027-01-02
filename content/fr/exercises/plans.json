@@ -1,0 +1,472 @@
+{
+  "skill": "fr.verb.plans",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/future/futur-proche",
+    "https://elon.io/grammar/french/verbs/periphrastic/futur-proche-detail",
+    "https://elon.io/grammar/french/errors/aller-a-infinitive-confusion"
+  ],
+  "exercises": [
+    {
+      "id": "fr-pla-001",
+      "kind": "word",
+      "before": "Demain, nous ",
+      "after": " visiter le château.",
+      "options": [
+        "allons",
+        "va",
+        "vont"
+      ],
+      "accepted": [
+        "allons"
+      ],
+      "translation": {
+        "ru": "Завтра мы пойдём смотреть замок.",
+        "en": "Tomorrow we are going to visit the castle."
+      },
+      "reason": {
+        "ru": "Nous allons.",
+        "en": "Nous allons."
+      },
+      "mistakes": {
+        "va": {
+          "ru": "Va говорят с il и on.",
+          "en": "Va goes with il and on."
+        },
+        "vont": {
+          "ru": "Vont говорят с ils.",
+          "en": "Vont goes with ils."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-002",
+      "kind": "word",
+      "before": "Il va ",
+      "after": ", prends ton parapluie.",
+      "options": [
+        "pleut",
+        "pleuvoir",
+        "pleuvant"
+      ],
+      "accepted": [
+        "pleuvoir"
+      ],
+      "translation": {
+        "ru": "Сейчас пойдёт дождь, возьми зонт.",
+        "en": "It is going to rain, take your umbrella."
+      },
+      "reason": {
+        "ru": "После va форма из словаря.",
+        "en": "After va comes the dictionary form."
+      },
+      "mistakes": {
+        "pleut": {
+          "ru": "Pleut это «идёт дождь».",
+          "en": "Pleut is “it is raining”."
+        },
+        "pleuvant": {
+          "ru": "После aller такой формы не бывает.",
+          "en": "This form never follows aller."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-003",
+      "kind": "word",
+      "before": "Je ",
+      "after": " appeler ma mère ce soir.",
+      "options": [
+        "vas",
+        "va",
+        "vais"
+      ],
+      "accepted": [
+        "vais"
+      ],
+      "translation": {
+        "ru": "Вечером я позвоню маме.",
+        "en": "I am going to call my mother tonight."
+      },
+      "reason": {
+        "ru": "Je vais.",
+        "en": "Je vais."
+      },
+      "mistakes": {
+        "vas": {
+          "ru": "Vas говорят с tu.",
+          "en": "Vas goes with tu."
+        },
+        "va": {
+          "ru": "Va говорят с il.",
+          "en": "Va goes with il."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-004",
+      "kind": "word",
+      "before": "Qu'est-ce que tu vas ",
+      "after": " samedi ?",
+      "options": [
+        "fais",
+        "faire",
+        "faites"
+      ],
+      "accepted": [
+        "faire"
+      ],
+      "translation": {
+        "ru": "Что ты будешь делать в субботу?",
+        "en": "What are you going to do on Saturday?"
+      },
+      "reason": {
+        "ru": "После vas форма из словаря.",
+        "en": "After vas comes the dictionary form."
+      },
+      "mistakes": {
+        "fais": {
+          "ru": "Fais это «делаешь».",
+          "en": "Fais is “you do”."
+        },
+        "faites": {
+          "ru": "Faites говорят с vous.",
+          "en": "Faites goes with vous."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-005",
+      "kind": "word",
+      "before": "Vous ",
+      "after": " adorer ce restaurant !",
+      "options": [
+        "allons",
+        "vont",
+        "allez"
+      ],
+      "accepted": [
+        "allez"
+      ],
+      "translation": {
+        "ru": "Вам очень понравится этот ресторан!",
+        "en": "You are going to love this restaurant!"
+      },
+      "reason": {
+        "ru": "Vous allez.",
+        "en": "Vous allez."
+      },
+      "mistakes": {
+        "allons": {
+          "ru": "Allons говорят с nous.",
+          "en": "Allons goes with nous."
+        },
+        "vont": {
+          "ru": "Vont говорят с ils.",
+          "en": "Vont goes with ils."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-006",
+      "kind": "word",
+      "before": "Je ne vais ",
+      "after": " cette voiture.",
+      "options": [
+        "pas acheter",
+        "acheter pas",
+        "pas achète"
+      ],
+      "accepted": [
+        "pas acheter"
+      ],
+      "translation": {
+        "ru": "Я не буду покупать эту машину.",
+        "en": "I am not going to buy this car."
+      },
+      "reason": {
+        "ru": "Pas стоит сразу после vais.",
+        "en": "Pas comes right after vais."
+      },
+      "mistakes": {
+        "acheter pas": {
+          "ru": "Pas стоит перед вторым глаголом.",
+          "en": "Pas goes before the second verb."
+        },
+        "pas achète": {
+          "ru": "Второй глагол как в словаре.",
+          "en": "The second verb is as in the dictionary."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-007",
+      "kind": "word",
+      "before": "Les voisins ",
+      "after": " déménager en mai.",
+      "options": [
+        "va",
+        "allez",
+        "vont"
+      ],
+      "accepted": [
+        "vont"
+      ],
+      "translation": {
+        "ru": "Соседи переедут в мае.",
+        "en": "The neighbours are going to move in May."
+      },
+      "reason": {
+        "ru": "Ils vont.",
+        "en": "Ils vont."
+      },
+      "mistakes": {
+        "va": {
+          "ru": "Va об одном.",
+          "en": "Va is for one person."
+        },
+        "allez": {
+          "ru": "Allez говорят с vous.",
+          "en": "Allez goes with vous."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-008",
+      "kind": "word",
+      "before": "On va ",
+      "after": " bientôt !",
+      "options": [
+        "se voir",
+        "voir se",
+        "nous voir"
+      ],
+      "accepted": [
+        "se voir"
+      ],
+      "translation": {
+        "ru": "Скоро увидимся!",
+        "en": "We are going to see each other soon!"
+      },
+      "reason": {
+        "ru": "Se перед вторым глаголом.",
+        "en": "Se before the second verb."
+      },
+      "mistakes": {
+        "voir se": {
+          "ru": "Сначала se, потом глагол.",
+          "en": "First se, then the verb."
+        },
+        "nous voir": {
+          "ru": "С on ставят se.",
+          "en": "With on you use se."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-009",
+      "kind": "word",
+      "before": "Tu ",
+      "after": " travailler pendant les vacances ?",
+      "options": [
+        "vais",
+        "vas",
+        "va"
+      ],
+      "accepted": [
+        "vas"
+      ],
+      "translation": {
+        "ru": "Ты будешь работать в отпуске?",
+        "en": "Are you going to work during the holidays?"
+      },
+      "reason": {
+        "ru": "Tu vas.",
+        "en": "Tu vas."
+      },
+      "mistakes": {
+        "vais": {
+          "ru": "Vais говорят с je.",
+          "en": "Vais goes with je."
+        },
+        "va": {
+          "ru": "Va говорят с il.",
+          "en": "Va goes with il."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-010",
+      "kind": "word",
+      "before": "Dans cinq minutes, le film va ",
+      "after": ".",
+      "options": [
+        "commencer",
+        "commence",
+        "commencé"
+      ],
+      "accepted": [
+        "commencer"
+      ],
+      "translation": {
+        "ru": "Через пять минут начнётся фильм.",
+        "en": "The film is going to start in five minutes."
+      },
+      "reason": {
+        "ru": "После va форма из словаря.",
+        "en": "After va comes the dictionary form."
+      },
+      "mistakes": {
+        "commence": {
+          "ru": "Commence это «начинается».",
+          "en": "Commence is “starts”."
+        },
+        "commencé": {
+          "ru": "Commencé это «начался».",
+          "en": "Commencé is “started”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-011",
+      "kind": "order",
+      "accepted": [
+        "Qu'est-ce qu'on va manger ce soir ?"
+      ],
+      "extra": [
+        "vont"
+      ],
+      "translation": {
+        "ru": "Что мы будем есть сегодня вечером?",
+        "en": "What are we going to eat tonight?"
+      },
+      "reason": {
+        "ru": "On va и форма из словаря.",
+        "en": "On va and the dictionary form."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-012",
+      "kind": "order",
+      "accepted": [
+        "Ils ne vont pas venir à la fête.",
+        "À la fête ils ne vont pas venir."
+      ],
+      "extra": [
+        "viennent"
+      ],
+      "translation": {
+        "ru": "Они не придут на праздник.",
+        "en": "They are not going to come to the party."
+      },
+      "reason": {
+        "ru": "Ne vont pas, потом venir.",
+        "en": "Ne vont pas, then venir."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-013",
+      "kind": "correct",
+      "accepted": [
+        "Je vais prendre une douche."
+      ],
+      "wrong": "Je vais prends une douche.",
+      "translation": {
+        "ru": "Я сейчас приму душ.",
+        "en": "I am going to take a shower."
+      },
+      "reason": {
+        "ru": "После vais форма из словаря: prendre.",
+        "en": "After vais comes the dictionary form: prendre."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pla-014",
+      "kind": "translate",
+      "accepted": [
+        "Nous allons partir demain.",
+        "On va partir demain.",
+        "Demain, nous allons partir.",
+        "Demain, on va partir."
+      ],
+      "hint": "nous, aller, partir, demain",
+      "translation": {
+        "ru": "Мы уедем завтра.",
+        "en": "We are going to leave tomorrow."
+      },
+      "reason": {
+        "ru": "Nous allons и partir.",
+        "en": "Nous allons and partir."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

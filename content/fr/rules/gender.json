@@ -1,0 +1,219 @@
+{
+  "skill": "fr.article.gender",
+  "name": "le, la, les, des",
+  "title": {
+    "ru": "Les, l' и подсказки в конце слова",
+    "en": "Les, l' and clues in the ending"
+  },
+  "idea": {
+    "text": {
+      "ru": "Когда вещей много, род уже не важен: les для всех «тех самых», des для «каких-то».",
+      "en": "With more than one, gender no longer matters: les is “the” for all, des is “some” for all."
+    },
+    "example": {
+      "text": "[Les] clés sont là.",
+      "translation": {
+        "ru": "Ключи здесь.",
+        "en": "The keys are here."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Les: те самые, которые мы знаем.",
+        "en": "Les: the ones we both know."
+      },
+      "example": {
+        "text": "[Les] voisins sont gentils.",
+        "translation": {
+          "ru": "Соседи милые.",
+          "en": "The neighbours are nice."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Des: какие-то, несколько. По-русски это слово просто не переводят.",
+        "en": "Des: some, a few. In English you often say nothing."
+      },
+      "example": {
+        "text": "J'ai [des] amis ici.",
+        "translation": {
+          "ru": "У меня здесь есть друзья.",
+          "en": "I have friends here."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Le, la, les и о вещах вообще: «люблю сыр».",
+        "en": "Le, la, les also for things in general: “I like cheese”."
+      },
+      "example": {
+        "text": "J'aime [les] chiens.",
+        "translation": {
+          "ru": "Я люблю собак.",
+          "en": "I like dogs."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Конец слова часто выдаёт род",
+        "en": "The ending often tells the gender"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "-tion, -sion",
+            "en": "-tion, -sion"
+          },
+          "base": "la station",
+          "form": "[la] sta[tion]",
+          "note": {
+            "ru": "всегда «она»",
+            "en": "always “she”"
+          }
+        },
+        {
+          "who": {
+            "ru": "-té",
+            "en": "-té"
+          },
+          "base": "la liberté",
+          "form": "[la] liber[té]",
+          "note": {
+            "ru": "обычно «она»",
+            "en": "usually “she”"
+          }
+        },
+        {
+          "who": {
+            "ru": "-ette",
+            "en": "-ette"
+          },
+          "base": "la baguette",
+          "form": "[la] bagu[ette]",
+          "note": {
+            "ru": "«она»",
+            "en": "“she”"
+          }
+        },
+        {
+          "who": {
+            "ru": "-age",
+            "en": "-age"
+          },
+          "base": "le voyage",
+          "form": "[le] voy[age]",
+          "note": {
+            "ru": "обычно «он», но la plage, la page, l'image",
+            "en": "usually “he”, but la plage, la page, l'image"
+          }
+        },
+        {
+          "who": {
+            "ru": "-ment",
+            "en": "-ment"
+          },
+          "base": "le moment",
+          "form": "[le] mo[ment]",
+          "note": {
+            "ru": "«он»",
+            "en": "“he”"
+          }
+        },
+        {
+          "who": {
+            "ru": "-eau",
+            "en": "-eau"
+          },
+          "base": "le bureau",
+          "form": "[le] bur[eau]",
+          "note": {
+            "ru": "«он», но l'eau и la peau",
+            "en": "“he”, but l'eau and la peau"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Все вместе",
+        "en": "All together"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "«он»",
+            "en": "a “he” word"
+          },
+          "base": "un livre, le livre",
+          "form": "[des] livres, [les] livres"
+        },
+        {
+          "who": {
+            "ru": "«она»",
+            "en": "a “she” word"
+          },
+          "base": "une clé, la clé",
+          "form": "[des] clés, [les] clés"
+        },
+        {
+          "who": {
+            "ru": "перед гласной",
+            "en": "before a vowel"
+          },
+          "base": "un ami, l'ami",
+          "form": "[des] amis, [les] amis",
+          "note": {
+            "ru": "слышно «з»",
+            "en": "you hear a “z”"
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Garage, massage, этаж: по-русски мужской род, и во французском тоже le. А plage женского рода: la plage.",
+        "en": "Words in -age are “he”: le garage. But the beach is la plage."
+      },
+      "example": {
+        "text": "[La] plage est belle.",
+        "translation": {
+          "ru": "Пляж красивый.",
+          "en": "The beach is beautiful."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Problème, système, programme: мужской род, хотя в конце e.",
+        "en": "Problème, système, programme are “he” words, though they end in e."
+      },
+      "example": {
+        "text": "C'est [le] problème.",
+        "translation": {
+          "ru": "В этом и проблема.",
+          "en": "That is the problem."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/nouns/gender-by-ending",
+    "https://elon.io/grammar/french/articles/definite-le-la-les",
+    "https://elon.io/grammar/french/articles/indefinite-un-une-des",
+    "https://elon.io/grammar/french/articles/with-generics"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

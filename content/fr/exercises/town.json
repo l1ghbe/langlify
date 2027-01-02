@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.town",
+  "sources": [
+    "https://elon.io/grammar/french/texts/dialogue-asking-directions-a1",
+    "https://elon.io/grammar/french/prepositions/spatial"
+  ],
+  "exercises": [
+    {
+      "id": "fr-twn-001",
+      "kind": "word",
+      "before": "Pour la poste, tournez à ",
+      "after": " après l'église.",
+      "options": [
+        "droit",
+        "pied",
+        "gauche"
+      ],
+      "accepted": [
+        "gauche"
+      ],
+      "translation": {
+        "ru": "К почте поверните налево после церкви.",
+        "en": "For the post office, turn left after the church."
+      },
+      "reason": {
+        "ru": "À gauche: налево.",
+        "en": "À gauche: left."
+      },
+      "mistakes": {
+        "droit": {
+          "ru": "«Направо» это à droite, с e.",
+          "en": "“Right” is à droite, with an e."
+        },
+        "pied": {
+          "ru": "À pied это пешком.",
+          "en": "À pied is on foot."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-002",
+      "kind": "word",
+      "before": "Continuez tout ",
+      "after": " jusqu'au bout de la rue.",
+      "options": [
+        "droite",
+        "droit",
+        "loin"
+      ],
+      "accepted": [
+        "droit"
+      ],
+      "translation": {
+        "ru": "Идите прямо до конца улицы.",
+        "en": "Go straight on to the end of the street."
+      },
+      "reason": {
+        "ru": "Tout droit: прямо.",
+        "en": "Tout droit: straight on."
+      },
+      "mistakes": {
+        "droite": {
+          "ru": "Droite это «право».",
+          "en": "Droite is “right”."
+        },
+        "loin": {
+          "ru": "Loin это «далеко».",
+          "en": "Loin is “far”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-003",
+      "kind": "word",
+      "before": "La Seine ? Traversez ce ",
+      "after": " et vous y êtes.",
+      "options": [
+        "pont",
+        "arrêt",
+        "billet"
+      ],
+      "accepted": [
+        "pont"
+      ],
+      "translation": {
+        "ru": "Сена? Перейдите этот мост, и вы на месте.",
+        "en": "The Seine? Cross this bridge and you are there."
+      },
+      "reason": {
+        "ru": "Через реку ведёт мост: pont.",
+        "en": "A bridge goes over a river: pont."
+      },
+      "mistakes": {
+        "arrêt": {
+          "ru": "Arrêt это остановка.",
+          "en": "Arrêt is a stop."
+        },
+        "billet": {
+          "ru": "Billet это билет.",
+          "en": "Billet is a ticket."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-004",
+      "kind": "word",
+      "before": "Ce n'est pas ",
+      "after": " : cinq minutes à pied.",
+      "options": [
+        "loin",
+        "près",
+        "droit"
+      ],
+      "accepted": [
+        "loin"
+      ],
+      "translation": {
+        "ru": "Это недалеко: пять минут пешком.",
+        "en": "It is not far: five minutes on foot."
+      },
+      "reason": {
+        "ru": "Pas loin это «недалеко».",
+        "en": "Pas loin is “not far”."
+      },
+      "mistakes": {
+        "près": {
+          "ru": "Pas près значило бы «неблизко», а тут пять минут.",
+          "en": "Pas près would mean it is a long way."
+        },
+        "droit": {
+          "ru": "Droit это «прямо».",
+          "en": "Droit is “straight”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-005",
+      "kind": "word",
+      "before": "J'attends le bus à l'",
+      "after": " « Mairie ».",
+      "options": [
+        "hôtel",
+        "eau",
+        "arrêt"
+      ],
+      "accepted": [
+        "arrêt"
+      ],
+      "translation": {
+        "ru": "Я жду автобус на остановке «Мэрия».",
+        "en": "I am waiting for the bus at the stop “Mairie”."
+      },
+      "reason": {
+        "ru": "L'arrêt это остановка.",
+        "en": "Un arrêt is a stop."
+      },
+      "mistakes": {
+        "hôtel": {
+          "ru": "Hôtel это отель.",
+          "en": "Hôtel is a hotel."
+        },
+        "eau": {
+          "ru": "Eau это вода.",
+          "en": "Eau is water."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-006",
+      "kind": "word",
+      "before": "Deux ",
+      "after": " pour Marseille, s'il vous plaît.",
+      "options": [
+        "rues",
+        "billets",
+        "ponts"
+      ],
+      "accepted": [
+        "billets"
+      ],
+      "translation": {
+        "ru": "Два билета до Марселя, пожалуйста.",
+        "en": "Two tickets to Marseille, please."
+      },
+      "reason": {
+        "ru": "Le billet это билет.",
+        "en": "Un billet is a ticket."
+      },
+      "mistakes": {
+        "rues": {
+          "ru": "Rue это улица.",
+          "en": "Une rue is a street."
+        },
+        "ponts": {
+          "ru": "Pont это мост.",
+          "en": "Un pont is a bridge."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-007",
+      "kind": "word",
+      "before": "La pharmacie est à ",
+      "after": " de la boulangerie.",
+      "options": [
+        "face",
+        "côté",
+        "près"
+      ],
+      "accepted": [
+        "côté"
+      ],
+      "translation": {
+        "ru": "Аптека рядом с булочной.",
+        "en": "The pharmacy is next to the bakery."
+      },
+      "reason": {
+        "ru": "À côté de: «возле».",
+        "en": "À côté de: “next to”."
+      },
+      "mistakes": {
+        "face": {
+          "ru": "Говорят en face de, с en.",
+          "en": "You say en face de, with en."
+        },
+        "près": {
+          "ru": "Говорят près de, без à.",
+          "en": "You say près de, without à."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-008",
+      "kind": "word",
+      "before": "Au feu rouge, ",
+      "after": " à droite.",
+      "options": [
+        "tournez",
+        "traversez",
+        "habitez"
+      ],
+      "accepted": [
+        "tournez"
+      ],
+      "translation": {
+        "ru": "На красном светофоре поверните направо.",
+        "en": "At the red light, turn right."
+      },
+      "reason": {
+        "ru": "Tourner это «повернуть».",
+        "en": "Tourner is “to turn”."
+      },
+      "mistakes": {
+        "traversez": {
+          "ru": "Traverser это «перейти».",
+          "en": "Traverser is “to cross”."
+        },
+        "habitez": {
+          "ru": "Habiter это «жить».",
+          "en": "Habiter is “to live”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-009",
+      "kind": "word",
+      "before": "Mon école est ",
+      "after": " du parc : je vois les arbres de la classe.",
+      "options": [
+        "à pied",
+        "tout droit",
+        "en face"
+      ],
+      "accepted": [
+        "en face"
+      ],
+      "translation": {
+        "ru": "Моя школа напротив парка: из класса видно деревья.",
+        "en": "My school is opposite the park: I can see the trees from the classroom."
+      },
+      "reason": {
+        "ru": "En face de: «напротив».",
+        "en": "En face de: “opposite”."
+      },
+      "mistakes": {
+        "à pied": {
+          "ru": "À pied это «пешком».",
+          "en": "À pied is “on foot”."
+        },
+        "tout droit": {
+          "ru": "Tout droit это «прямо», без du.",
+          "en": "Tout droit is “straight on”, with no du."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-010",
+      "kind": "word",
+      "before": "Le marché est sur la ",
+      "after": " de la République.",
+      "options": [
+        "rue",
+        "métro",
+        "place"
+      ],
+      "accepted": [
+        "place"
+      ],
+      "translation": {
+        "ru": "Рынок на площади Республики.",
+        "en": "The market is on Republic Square."
+      },
+      "reason": {
+        "ru": "Sur la place: на площади.",
+        "en": "Sur la place: on the square."
+      },
+      "mistakes": {
+        "rue": {
+          "ru": "С улицей говорят dans la rue.",
+          "en": "With a street you say dans la rue."
+        },
+        "métro": {
+          "ru": "Métro это «он».",
+          "en": "Métro is a “he” word."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "À dix heures.",
+        "Tout droit, puis à gauche.",
+        "Un aller simple."
+      ],
+      "accepted": [
+        "Tout droit, puis à gauche."
+      ],
+      "say": "Pardon, où est la gare ?",
+      "translation": {
+        "ru": "Простите, где вокзал?",
+        "en": "Excuse me, where is the station?"
+      },
+      "reason": {
+        "ru": "«Прямо, потом налево.»",
+        "en": "“Straight on, then left.”"
+      },
+      "mistakes": {
+        "À dix heures.": {
+          "ru": "Это «В десять часов.»",
+          "en": "This says “At ten o'clock.”"
+        },
+        "Un aller simple.": {
+          "ru": "Это «Билет в один конец.»",
+          "en": "This says “A single ticket.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Non, à deux minutes à pied.",
+        "Non, c'est fermé.",
+        "Oui, deux euros."
+      ],
+      "accepted": [
+        "Non, à deux minutes à pied."
+      ],
+      "say": "C'est loin d'ici ?",
+      "translation": {
+        "ru": "Это далеко отсюда?",
+        "en": "Is it far from here?"
+      },
+      "reason": {
+        "ru": "«Нет, две минуты пешком.»",
+        "en": "“No, two minutes on foot.”"
+      },
+      "mistakes": {
+        "Non, c'est fermé.": {
+          "ru": "Это «Нет, закрыто.»",
+          "en": "This says “No, it is closed.”"
+        },
+        "Oui, deux euros.": {
+          "ru": "Это «Да, два евро.»",
+          "en": "This says “Yes, two euros.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-013",
+      "kind": "listen",
+      "accepted": [
+        "Prenez la deuxième rue à droite."
+      ],
+      "extra": [
+        "droit",
+        "deux"
+      ],
+      "translation": {
+        "ru": "Поверните на вторую улицу направо.",
+        "en": "Take the second street on the right."
+      },
+      "reason": {
+        "ru": "Droite: t слышно. Deuxième: вторая.",
+        "en": "Droite: you hear the t. Deuxième is “second”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-twn-014",
+      "kind": "listen",
+      "accepted": [
+        "Le musée est en face du pont."
+      ],
+      "extra": [
+        "de",
+        "place"
+      ],
+      "translation": {
+        "ru": "Музей напротив моста.",
+        "en": "The museum is opposite the bridge."
+      },
+      "reason": {
+        "ru": "En face de + le = en face du.",
+        "en": "En face de + le = en face du."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

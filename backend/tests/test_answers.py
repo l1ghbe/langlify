@@ -1,6 +1,6 @@
 import pytest
 
-from app.domain.answers import Verdict, check_answer
+from app.domain.answers import Verdict, check_answer, check_sentence
 
 
 @pytest.mark.parametrize("answer", ["Poproszę kawę.", "poproszę kawę", "  Poproszę   kawę "])
@@ -27,3 +27,9 @@ def test_another_ending_is_wrong() -> None:
 
 def test_choosing_an_option_is_never_a_forgotten_mark() -> None:
     assert check_answer("a", ["ą"], options=["a", "ą"]) is Verdict.WRONG
+
+
+@pytest.mark.parametrize("answer", ["J'ai une sœur", "J’ai une sœur", "j’ai une soeur"])
+def test_phone_apostrophes_and_joined_letters_are_not_mistakes(answer: str) -> None:
+    assert check_answer(answer, ["J'ai une sœur."]) is Verdict.CORRECT
+    assert check_sentence(answer, ["J'ai une sœur."]) is Verdict.CORRECT

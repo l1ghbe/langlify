@@ -1,0 +1,150 @@
+{
+  "skill": "fr.sentence.object",
+  "name": "le, la, les",
+  "title": {
+    "ru": "Его, её, их",
+    "en": "Him, her, it, them"
+  },
+  "idea": {
+    "text": {
+      "ru": "Чтобы не повторять «Поль, Поль, Поль», скажи le. И поставь его перед глаголом.",
+      "en": "Instead of repeating the name say le, la or les. And put it before the verb."
+    },
+    "example": {
+      "text": "Tu vois Paul ? — Je [le] vois.",
+      "translation": {
+        "ru": "Ты видишь Поля? — Вижу.",
+        "en": "Can you see Paul? — I can see him."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "«Он» и предмет «он»: le. «Она»: la. Много: les.",
+        "en": "“He” people and things: le. “She”: la. Several: les."
+      },
+      "example": {
+        "text": "Cette robe ? Je [la] prends.",
+        "translation": {
+          "ru": "Это платье? Беру.",
+          "en": "This dress? I will take it."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Перед гласной: l'.",
+        "en": "Before a vowel: l'."
+      },
+      "example": {
+        "text": "Je [l']aime.",
+        "translation": {
+          "ru": "Я его люблю.",
+          "en": "I love him."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Меня, тебя, нас, вас: me, te, nous, vous.",
+        "en": "Me, you, us, you: me, te, nous, vous."
+      },
+      "example": {
+        "text": "Il [m']attend.",
+        "translation": {
+          "ru": "Он меня ждёт.",
+          "en": "He is waiting for me."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Где стоит",
+        "en": "Where it goes"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "сейчас",
+            "en": "now"
+          },
+          "base": "je prends le bus",
+          "form": "je [le] prends"
+        },
+        {
+          "who": {
+            "ru": "«нет»",
+            "en": "“not”"
+          },
+          "base": "je ne prends pas le bus",
+          "form": "je ne [le] prends pas"
+        },
+        {
+          "who": {
+            "ru": "два глагола",
+            "en": "two verbs"
+          },
+          "base": "je vais prendre le bus",
+          "form": "je vais [le] prendre"
+        },
+        {
+          "who": {
+            "ru": "прошлое",
+            "en": "the past"
+          },
+          "base": "j'ai pris le bus",
+          "form": "je [l']ai pris"
+        },
+        {
+          "who": {
+            "ru": "приказ",
+            "en": "a command"
+          },
+          "base": "prends le bus",
+          "form": "prends-[le]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "В прошлом форма меняется вслед за la и les: je les ai vus.",
+        "en": "In the past the form agrees with la and les: je les ai vus."
+      },
+      "example": {
+        "text": "La lettre ? Je l'ai envoy[ée].",
+        "translation": {
+          "ru": "Письмо? Я его отправил.",
+          "en": "The letter? I have sent it."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Écouter, regarder, attendre, chercher берут человека сразу, без предлога.",
+        "en": "Écouter, regarder, attendre, chercher take the person directly, with no “to”, “at” or “for”."
+      },
+      "example": {
+        "text": "Je [le] cherche.",
+        "translation": {
+          "ru": "Я его ищу.",
+          "en": "I am looking for him."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/pronouns/direct-object/overview",
+    "https://elon.io/grammar/french/pronouns/direct-object/placement",
+    "https://elon.io/grammar/french/verbs/passe-compose/agreement-with-avoir"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

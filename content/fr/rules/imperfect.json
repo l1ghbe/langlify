@@ -1,0 +1,214 @@
+{
+  "skill": "fr.verb.imperfect",
+  "name": "j'étais, je faisais",
+  "title": {
+    "ru": "Как было раньше",
+    "en": "How it used to be"
+  },
+  "idea": {
+    "text": {
+      "ru": "Это прошлое без начала и конца: «было, жил, играл». Возьми форму nous, убери -ons и добавь -ais.",
+      "en": "This is the past with no start and no end: “was, used to, was doing”. Take the nous form, drop -ons, add -ais."
+    },
+    "example": {
+      "text": "Je jou[ais] dehors.",
+      "translation": {
+        "ru": "Я играл на улице.",
+        "en": "I used to play outside."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Привычка: раньше, каждый день.",
+        "en": "A habit: before, every day."
+      },
+      "example": {
+        "text": "Avant, on all[ait] à la mer.",
+        "translation": {
+          "ru": "Раньше мы ездили на море.",
+          "en": "We used to go to the sea."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Картинка: какая погода, какой дом, как себя чувствовал.",
+        "en": "A picture: the weather, a house, how you felt."
+      },
+      "example": {
+        "text": "Il fais[ait] froid.",
+        "translation": {
+          "ru": "Было холодно.",
+          "en": "It was cold."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Что было в процессе.",
+        "en": "Something in progress."
+      },
+      "example": {
+        "text": "Je dorm[ais] à minuit.",
+        "translation": {
+          "ru": "В полночь я спал.",
+          "en": "I was asleep at midnight."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Окончания у всех одни",
+        "en": "The endings are the same for all"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "parler",
+          "form": "je parl[ais]"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you"
+          },
+          "base": "parler",
+          "form": "tu parl[ais]"
+        },
+        {
+          "who": {
+            "ru": "он, она, мы (в речи)",
+            "en": "he, she, we (in speech)"
+          },
+          "base": "parler",
+          "form": "il, elle, on parl[ait]"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "parler",
+          "form": "nous parl[ions]"
+        },
+        {
+          "who": {
+            "ru": "вы",
+            "en": "you"
+          },
+          "base": "parler",
+          "form": "vous parl[iez]"
+        },
+        {
+          "who": {
+            "ru": "они",
+            "en": "they"
+          },
+          "base": "parler",
+          "form": "ils, elles parl[aient]",
+          "note": {
+            "ru": "звучит как parlais",
+            "en": "sounds like parlais"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Откуда берётся начало",
+        "en": "Where the beginning comes from"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "заканчивать",
+            "en": "to finish"
+          },
+          "base": "nous finissons",
+          "form": "je finiss[ais]"
+        },
+        {
+          "who": {
+            "ru": "делать",
+            "en": "to do"
+          },
+          "base": "nous faisons",
+          "form": "je fais[ais]"
+        },
+        {
+          "who": {
+            "ru": "брать",
+            "en": "to take"
+          },
+          "base": "nous prenons",
+          "form": "je pren[ais]"
+        },
+        {
+          "who": {
+            "ru": "есть",
+            "en": "to eat"
+          },
+          "base": "nous mangeons",
+          "form": "je mange[ais]"
+        },
+        {
+          "who": {
+            "ru": "быть",
+            "en": "to be"
+          },
+          "base": "nous sommes",
+          "form": "j'[ét]ais",
+          "note": {
+            "ru": "единственное исключение",
+            "en": "the only exception"
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Parlais, parlait, parlaient звучат одинаково, пишутся по-разному.",
+        "en": "Parlais, parlait, parlaient sound the same but are spelled differently."
+      },
+      "example": {
+        "text": "Ils jou[aient] aux cartes.",
+        "translation": {
+          "ru": "Они играли в карты.",
+          "en": "They were playing cards."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Было» в рассказе: c'était. «Было, имелось»: il y avait.",
+        "en": "“It was” is c'était, “there was” is il y avait."
+      },
+      "example": {
+        "text": "C'[était] super !",
+        "translation": {
+          "ru": "Было здорово!",
+          "en": "It was great!"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/imparfait/formation",
+    "https://elon.io/grammar/french/verbs/imparfait/uses-habitual",
+    "https://elon.io/grammar/french/verbs/imparfait/uses-description"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

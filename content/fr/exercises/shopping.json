@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.shopping",
+  "sources": [
+    "https://elon.io/grammar/french/expressions/shopping",
+    "https://elon.io/grammar/french/pragmatics/service-encounters"
+  ],
+  "exercises": [
+    {
+      "id": "fr-sho-001",
+      "kind": "word",
+      "before": "Bonjour, je ",
+      "after": " une veste noire.",
+      "options": [
+        "cherche",
+        "vends",
+        "paie"
+      ],
+      "accepted": [
+        "cherche"
+      ],
+      "translation": {
+        "ru": "Здравствуйте, я ищу чёрную куртку.",
+        "en": "Hello, I am looking for a black jacket."
+      },
+      "reason": {
+        "ru": "Покупатель ищет: je cherche.",
+        "en": "A customer is looking: je cherche."
+      },
+      "mistakes": {
+        "vends": {
+          "ru": "Vendre это «продавать».",
+          "en": "Vendre is “to sell”."
+        },
+        "paie": {
+          "ru": "Payer это «платить».",
+          "en": "Payer is “to pay”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-002",
+      "kind": "word",
+      "before": "Ce pull est trop petit. Vous avez une autre ",
+      "after": " ?",
+      "options": [
+        "carte",
+        "monnaie",
+        "taille"
+      ],
+      "accepted": [
+        "taille"
+      ],
+      "translation": {
+        "ru": "Этот свитер слишком мал. Есть другой размер?",
+        "en": "This jumper is too small. Do you have another size?"
+      },
+      "reason": {
+        "ru": "Taille это размер.",
+        "en": "La taille is the size."
+      },
+      "mistakes": {
+        "carte": {
+          "ru": "Carte это карта.",
+          "en": "La carte is a card."
+        },
+        "monnaie": {
+          "ru": "Monnaie это мелочь.",
+          "en": "La monnaie is small change."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-003",
+      "kind": "word",
+      "before": "Désolé, je n'ai pas de ",
+      "after": ", seulement un billet de cent euros.",
+      "options": [
+        "magasin",
+        "monnaie",
+        "taille"
+      ],
+      "accepted": [
+        "monnaie"
+      ],
+      "translation": {
+        "ru": "Извините, у меня нет мелочи, только сто евро одной купюрой.",
+        "en": "Sorry, I have no change, only a hundred-euro note."
+      },
+      "reason": {
+        "ru": "Monnaie это мелочь.",
+        "en": "La monnaie is small change."
+      },
+      "mistakes": {
+        "magasin": {
+          "ru": "Magasin это магазин.",
+          "en": "Un magasin is a shop."
+        },
+        "taille": {
+          "ru": "Taille это размер.",
+          "en": "La taille is the size."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-004",
+      "kind": "word",
+      "before": "Cette chemise me plaît. Je peux l'",
+      "after": " dans la cabine ?",
+      "options": [
+        "acheter",
+        "essayer",
+        "payer"
+      ],
+      "accepted": [
+        "essayer"
+      ],
+      "translation": {
+        "ru": "Мне нравится эта рубашка. Можно примерить её в кабинке?",
+        "en": "I like this shirt. Can I try it on in the fitting room?"
+      },
+      "reason": {
+        "ru": "В кабинке примеряют: essayer.",
+        "en": "In a fitting room you try things on: essayer."
+      },
+      "mistakes": {
+        "acheter": {
+          "ru": "Покупают на кассе.",
+          "en": "You buy at the till."
+        },
+        "payer": {
+          "ru": "Платят на кассе.",
+          "en": "You pay at the till."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-005",
+      "kind": "word",
+      "before": "J'achète mes croissants à la ",
+      "after": ".",
+      "options": [
+        "boulangerie",
+        "carte",
+        "pharmacie"
+      ],
+      "accepted": [
+        "boulangerie"
+      ],
+      "translation": {
+        "ru": "Я покупаю круассаны в булочной.",
+        "en": "I buy my croissants at the bakery."
+      },
+      "reason": {
+        "ru": "Boulangerie это булочная.",
+        "en": "La boulangerie is the bakery."
+      },
+      "mistakes": {
+        "carte": {
+          "ru": "Carte это карта.",
+          "en": "Une carte is a card."
+        },
+        "pharmacie": {
+          "ru": "В аптеке круассанов нет.",
+          "en": "A pharmacy has no croissants."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-006",
+      "kind": "word",
+      "before": "Mille euros pour un sac ? C'est trop ",
+      "after": " !",
+      "options": [
+        "gratuit",
+        "petit",
+        "cher"
+      ],
+      "accepted": [
+        "cher"
+      ],
+      "translation": {
+        "ru": "Тысяча евро за сумку? Слишком дорого!",
+        "en": "A thousand euros for a bag? It is too expensive!"
+      },
+      "reason": {
+        "ru": "Cher это «дорого».",
+        "en": "Cher is “expensive”."
+      },
+      "mistakes": {
+        "gratuit": {
+          "ru": "Gratuit это «бесплатно».",
+          "en": "Gratuit is “free”."
+        },
+        "petit": {
+          "ru": "Речь о цене, а не о размере.",
+          "en": "This is about the price, not the size."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-007",
+      "kind": "word",
+      "before": "La carte ne marche pas ? Alors je paie en ",
+      "after": ".",
+      "options": [
+        "soldes",
+        "sacs",
+        "espèces"
+      ],
+      "accepted": [
+        "espèces"
+      ],
+      "translation": {
+        "ru": "Карта не работает? Тогда заплачу наличными.",
+        "en": "The card does not work? Then I will pay in cash."
+      },
+      "reason": {
+        "ru": "En espèces это «наличными».",
+        "en": "En espèces is “in cash”."
+      },
+      "mistakes": {
+        "soldes": {
+          "ru": "Soldes это распродажа.",
+          "en": "Soldes are sales."
+        },
+        "sacs": {
+          "ru": "Sac это пакет.",
+          "en": "A sac is a bag."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-008",
+      "kind": "word",
+      "before": "Pendant les ",
+      "after": ", tout est à moitié prix.",
+      "options": [
+        "tickets",
+        "soldes",
+        "marchés"
+      ],
+      "accepted": [
+        "soldes"
+      ],
+      "translation": {
+        "ru": "На распродаже всё за полцены.",
+        "en": "During the sales everything is half price."
+      },
+      "reason": {
+        "ru": "Les soldes это распродажа.",
+        "en": "Les soldes are the sales."
+      },
+      "mistakes": {
+        "tickets": {
+          "ru": "Ticket это чек.",
+          "en": "A ticket is a receipt."
+        },
+        "marchés": {
+          "ru": "На рынке цены обычные.",
+          "en": "At a market prices are normal."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-009",
+      "kind": "word",
+      "before": "Je garde le ",
+      "after": " pour échanger la robe.",
+      "options": [
+        "ticket",
+        "prix",
+        "magasin"
+      ],
+      "accepted": [
+        "ticket"
+      ],
+      "translation": {
+        "ru": "Я сохраню чек, чтобы обменять платье.",
+        "en": "I am keeping the receipt to exchange the dress."
+      },
+      "reason": {
+        "ru": "Для обмена нужен чек: le ticket.",
+        "en": "To exchange it you need the receipt: le ticket."
+      },
+      "mistakes": {
+        "prix": {
+          "ru": "Prix это цена.",
+          "en": "Le prix is the price."
+        },
+        "magasin": {
+          "ru": "Магазин не унесёшь.",
+          "en": "You cannot keep a shop."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-010",
+      "kind": "word",
+      "before": "Il ",
+      "after": " sa voiture : il n'en a plus besoin.",
+      "options": [
+        "vend",
+        "achète",
+        "cherche"
+      ],
+      "accepted": [
+        "vend"
+      ],
+      "translation": {
+        "ru": "Он продаёт машину: она ему больше не нужна.",
+        "en": "He is selling his car: he does not need it any more."
+      },
+      "reason": {
+        "ru": "Больше не нужна, значит vendre.",
+        "en": "He does not need it, so vendre."
+      },
+      "mistakes": {
+        "achète": {
+          "ru": "Acheter это «покупать».",
+          "en": "Acheter is “to buy”."
+        },
+        "cherche": {
+          "ru": "Chercher это «искать».",
+          "en": "Chercher is “to look for”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Non merci, je suis grand.",
+        "Oui, c'est lundi.",
+        "Non merci, je regarde."
+      ],
+      "accepted": [
+        "Non merci, je regarde."
+      ],
+      "say": "Je peux vous aider ?",
+      "translation": {
+        "ru": "Могу вам помочь?",
+        "en": "Can I help you?"
+      },
+      "reason": {
+        "ru": "«Нет, спасибо, я просто смотрю.»",
+        "en": "“No, thank you, I am just looking.”"
+      },
+      "mistakes": {
+        "Non merci, je suis grand.": {
+          "ru": "Это «Нет, спасибо, я высокий.»",
+          "en": "This says “No, thank you, I am tall.”"
+        },
+        "Oui, c'est lundi.": {
+          "ru": "Это «Да, это понедельник.»",
+          "en": "This says “Yes, it is Monday.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "En train.",
+        "Par carte.",
+        "Très bien."
+      ],
+      "accepted": [
+        "Par carte."
+      ],
+      "say": "Vous payez comment ?",
+      "translation": {
+        "ru": "Как будете платить?",
+        "en": "How would you like to pay?"
+      },
+      "reason": {
+        "ru": "«Картой.»",
+        "en": "“By card.”"
+      },
+      "mistakes": {
+        "En train.": {
+          "ru": "Это «На поезде.»",
+          "en": "This says “By train.”"
+        },
+        "Très bien.": {
+          "ru": "Это «Очень хорошо.»",
+          "en": "This says “Very well.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-013",
+      "kind": "listen",
+      "accepted": [
+        "Vous avez la même en rouge ?"
+      ],
+      "extra": [
+        "le",
+        "avez-vous"
+      ],
+      "translation": {
+        "ru": "У вас есть такая же в красном?",
+        "en": "Do you have the same one in red?"
+      },
+      "reason": {
+        "ru": "La même: «такая же». En и цвет.",
+        "en": "La même is “the same one”. En plus a colour."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sho-014",
+      "kind": "listen",
+      "accepted": [
+        "Le marché ferme à midi et demi."
+      ],
+      "extra": [
+        "marche",
+        "demie"
+      ],
+      "translation": {
+        "ru": "Рынок закрывается в половине первого.",
+        "en": "The market closes at half past twelve."
+      },
+      "reason": {
+        "ru": "Midi et demi: половина первого.",
+        "en": "Midi et demi is half past twelve."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

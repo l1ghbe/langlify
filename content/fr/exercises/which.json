@@ -1,0 +1,470 @@
+{
+  "skill": "fr.sentence.which",
+  "sources": [
+    "https://elon.io/grammar/french/complex/relative-clauses",
+    "https://elon.io/grammar/french/syntax/relative-clauses",
+    "https://elon.io/grammar/french/pronouns/relative/qui-vs-que",
+    "https://elon.io/grammar/french/pronouns/relative/ou"
+  ],
+  "exercises": [
+    {
+      "id": "fr-whi-001",
+      "kind": "word",
+      "before": "J'ai un ami ",
+      "after": " parle six langues.",
+      "options": [
+        "que",
+        "où",
+        "qui"
+      ],
+      "accepted": [
+        "qui"
+      ],
+      "translation": {
+        "ru": "У меня есть друг, который говорит на шести языках.",
+        "en": "I have a friend who speaks six languages."
+      },
+      "reason": {
+        "ru": "Дальше глагол: qui.",
+        "en": "A verb comes next: qui."
+      },
+      "mistakes": {
+        "que": {
+          "ru": "После que нужно «кто»: que tu connais.",
+          "en": "After que you need a “who”: que tu connais."
+        },
+        "où": {
+          "ru": "Où о месте и времени.",
+          "en": "Où is for place and time."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-002",
+      "kind": "word",
+      "before": "Le gâteau ",
+      "after": " vous avez fait est délicieux.",
+      "options": [
+        "que",
+        "qui",
+        "où"
+      ],
+      "accepted": [
+        "que"
+      ],
+      "translation": {
+        "ru": "Торт, который вы испекли, восхитителен.",
+        "en": "The cake you made is delicious."
+      },
+      "reason": {
+        "ru": "Дальше «кто»: que.",
+        "en": "A “who” comes next: que."
+      },
+      "mistakes": {
+        "qui": {
+          "ru": "После qui сразу глагол.",
+          "en": "After qui the verb comes at once."
+        },
+        "où": {
+          "ru": "Où о месте.",
+          "en": "Où is for a place."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-003",
+      "kind": "word",
+      "before": "C'est le café ",
+      "after": " nous nous sommes rencontrés.",
+      "options": [
+        "que",
+        "où",
+        "qui"
+      ],
+      "accepted": [
+        "où"
+      ],
+      "translation": {
+        "ru": "Это кафе, где мы познакомились.",
+        "en": "This is the café where we met."
+      },
+      "reason": {
+        "ru": "Место: où.",
+        "en": "A place: où."
+      },
+      "mistakes": {
+        "que": {
+          "ru": "Que заменяет «что?», а здесь «где?».",
+          "en": "Que answers “what”, and here it is “where”."
+        },
+        "qui": {
+          "ru": "После qui сразу глагол.",
+          "en": "After qui the verb comes at once."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-004",
+      "kind": "word",
+      "before": "La voisine ",
+      "after": " habite au troisième est pianiste.",
+      "options": [
+        "qui",
+        "que",
+        "qu'"
+      ],
+      "accepted": [
+        "qui"
+      ],
+      "translation": {
+        "ru": "Соседка, которая живёт на третьем, пианистка.",
+        "en": "The neighbour who lives on the third floor is a pianist."
+      },
+      "reason": {
+        "ru": "Дальше глагол: qui, и не сокращается.",
+        "en": "A verb comes next: qui, and it never shortens."
+      },
+      "mistakes": {
+        "que": {
+          "ru": "После que нужно «кто».",
+          "en": "After que you need a “who”."
+        },
+        "qu'": {
+          "ru": "Qu' это que, а здесь qui.",
+          "en": "Qu' is que, and here you need qui."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-005",
+      "kind": "ending",
+      "before": "Les chaussures ",
+      "after": "elle porte coûtent une fortune.",
+      "options": [
+        "que ",
+        "qu'",
+        "qui "
+      ],
+      "accepted": [
+        "qu'"
+      ],
+      "translation": {
+        "ru": "Туфли, которые на ней, стоят целое состояние.",
+        "en": "The shoes she is wearing cost a fortune."
+      },
+      "reason": {
+        "ru": "Que перед гласной: qu'.",
+        "en": "Que before a vowel: qu'."
+      },
+      "mistakes": {
+        "que ": {
+          "ru": "Que перед elle сокращается.",
+          "en": "Que shortens before elle."
+        },
+        "qui ": {
+          "ru": "После qui сразу глагол.",
+          "en": "After qui the verb comes at once."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-006",
+      "kind": "word",
+      "before": "Je me souviens du jour ",
+      "after": " tu as appris à marcher.",
+      "options": [
+        "que",
+        "quand",
+        "où"
+      ],
+      "accepted": [
+        "où"
+      ],
+      "translation": {
+        "ru": "Я помню день, когда ты научился ходить.",
+        "en": "I remember the day when you learned to walk."
+      },
+      "reason": {
+        "ru": "После jour: où.",
+        "en": "After jour: où."
+      },
+      "mistakes": {
+        "que": {
+          "ru": "Le jour que говорить не принято.",
+          "en": "You do not say le jour que in standard French."
+        },
+        "quand": {
+          "ru": "Quand не стоит после предмета.",
+          "en": "Quand does not follow a noun."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-007",
+      "kind": "word",
+      "before": "Les lettres qu'il m'a ",
+      "after": " sont dans cette boîte.",
+      "options": [
+        "écrit",
+        "écrites",
+        "écrire"
+      ],
+      "accepted": [
+        "écrites"
+      ],
+      "translation": {
+        "ru": "Письма, которые он мне написал, в этой коробке.",
+        "en": "The letters he wrote to me are in this box."
+      },
+      "reason": {
+        "ru": "Lettres это «она» и много: écrites.",
+        "en": "Lettres is “she” and several: écrites."
+      },
+      "mistakes": {
+        "écrit": {
+          "ru": "Écrit не повторяет lettres.",
+          "en": "Écrit does not agree with lettres."
+        },
+        "écrire": {
+          "ru": "После a не форма из словаря.",
+          "en": "After a it is not the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-008",
+      "kind": "word",
+      "before": "Tu connais quelqu'un ",
+      "after": " peut m'aider ?",
+      "options": [
+        "que",
+        "où",
+        "qui"
+      ],
+      "accepted": [
+        "qui"
+      ],
+      "translation": {
+        "ru": "Ты знаешь кого-нибудь, кто может мне помочь?",
+        "en": "Do you know anybody who can help me?"
+      },
+      "reason": {
+        "ru": "Дальше глагол: qui.",
+        "en": "A verb comes next: qui."
+      },
+      "mistakes": {
+        "que": {
+          "ru": "После que нужно «кто».",
+          "en": "After que you need a “who”."
+        },
+        "où": {
+          "ru": "Où о месте.",
+          "en": "Où is for a place."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-009",
+      "kind": "word",
+      "before": "Le pays d'",
+      "after": " je viens n'a pas de mer.",
+      "options": [
+        "où",
+        "que",
+        "qui"
+      ],
+      "accepted": [
+        "où"
+      ],
+      "translation": {
+        "ru": "В стране, откуда я родом, нет моря.",
+        "en": "The country I come from has no sea."
+      },
+      "reason": {
+        "ru": "Откуда: d'où.",
+        "en": "From where: d'où."
+      },
+      "mistakes": {
+        "que": {
+          "ru": "После d' о месте не que.",
+          "en": "After d', for a place, it is not que."
+        },
+        "qui": {
+          "ru": "D'qui не бывает.",
+          "en": "There is no d'qui."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-010",
+      "kind": "word",
+      "before": "C'est moi ",
+      "after": " ai fait la photo, pas lui.",
+      "options": [
+        "que",
+        "où",
+        "qui"
+      ],
+      "accepted": [
+        "qui"
+      ],
+      "translation": {
+        "ru": "Это я сделал фотографию, а не он.",
+        "en": "It was me who took the photo, not him."
+      },
+      "reason": {
+        "ru": "Дальше глагол: qui.",
+        "en": "A verb comes next: qui."
+      },
+      "mistakes": {
+        "que": {
+          "ru": "После que нужно «кто».",
+          "en": "After que you need a “who”."
+        },
+        "où": {
+          "ru": "Où о месте.",
+          "en": "Où is for a place."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-011",
+      "kind": "order",
+      "accepted": [
+        "Le film que nous avons vu était trop long."
+      ],
+      "extra": [
+        "qui"
+      ],
+      "translation": {
+        "ru": "Фильм, который мы посмотрели, был слишком длинный.",
+        "en": "The film we saw was too long."
+      },
+      "reason": {
+        "ru": "Дальше nous: que.",
+        "en": "Nous comes next: que."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-012",
+      "kind": "order",
+      "accepted": [
+        "La maison où il habite est à vendre."
+      ],
+      "extra": [
+        "que"
+      ],
+      "translation": {
+        "ru": "Дом, где он живёт, продаётся.",
+        "en": "The house where he lives is for sale."
+      },
+      "reason": {
+        "ru": "Место: où.",
+        "en": "A place: où."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-013",
+      "kind": "correct",
+      "accepted": [
+        "Les gens qui travaillent ici sont sympas."
+      ],
+      "wrong": "Les gens que travaillent ici sont sympas.",
+      "translation": {
+        "ru": "Люди, которые здесь работают, приятные.",
+        "en": "The people who work here are nice."
+      },
+      "reason": {
+        "ru": "Дальше глагол: qui.",
+        "en": "A verb comes next: qui."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-whi-014",
+      "kind": "translate",
+      "accepted": [
+        "Le livre que tu m'as donné est génial.",
+        "Le livre que tu m'as offert est génial."
+      ],
+      "hint": "livre, tu, donner, génial",
+      "translation": {
+        "ru": "Книга, которую ты мне дал, отличная.",
+        "en": "The book you gave me is great."
+      },
+      "reason": {
+        "ru": "Дальше tu: que.",
+        "en": "Tu comes next: que."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

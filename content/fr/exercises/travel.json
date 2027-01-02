@@ -1,0 +1,503 @@
+{
+  "skill": "fr.words.travel",
+  "sources": [
+    "https://elon.io/grammar/french/expressions/travel-and-transport",
+    "https://elon.io/grammar/french/pragmatics/service-encounters"
+  ],
+  "exercises": [
+    {
+      "id": "fr-tra-001",
+      "kind": "word",
+      "before": "Je vais à Bordeaux et je ne reviens pas : un ",
+      "after": ".",
+      "options": [
+        "aller simple",
+        "aller-retour",
+        "quai"
+      ],
+      "accepted": [
+        "aller simple"
+      ],
+      "translation": {
+        "ru": "Я еду в Бордо и не возвращаюсь: билет в один конец.",
+        "en": "I am going to Bordeaux and not coming back: a single."
+      },
+      "reason": {
+        "ru": "Только туда: aller simple.",
+        "en": "One way only: aller simple."
+      },
+      "mistakes": {
+        "aller-retour": {
+          "ru": "Aller-retour это туда и обратно.",
+          "en": "Aller-retour is there and back."
+        },
+        "quai": {
+          "ru": "Quai это платформа.",
+          "en": "Un quai is a platform."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-002",
+      "kind": "word",
+      "before": "Le train a une heure de ",
+      "after": ", on va rater le mariage !",
+      "options": [
+        "voie",
+        "vol",
+        "retard"
+      ],
+      "accepted": [
+        "retard"
+      ],
+      "translation": {
+        "ru": "Поезд опаздывает на час, мы пропустим свадьбу!",
+        "en": "The train is an hour late, we are going to miss the wedding!"
+      },
+      "reason": {
+        "ru": "Retard это опоздание.",
+        "en": "Le retard is a delay."
+      },
+      "mistakes": {
+        "voie": {
+          "ru": "Voie это путь.",
+          "en": "Une voie is a track."
+        },
+        "vol": {
+          "ru": "Vol это рейс.",
+          "en": "Un vol is a flight."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-003",
+      "kind": "word",
+      "before": "Pardon, vous ",
+      "after": " ici ? Moi, je sors.",
+      "options": [
+        "montez",
+        "descendez",
+        "louez"
+      ],
+      "accepted": [
+        "descendez"
+      ],
+      "translation": {
+        "ru": "Простите, вы здесь выходите? Мне выходить.",
+        "en": "Excuse me, are you getting off here? I am."
+      },
+      "reason": {
+        "ru": "Выходить из автобуса: descendre.",
+        "en": "To get off a bus: descendre."
+      },
+      "mistakes": {
+        "montez": {
+          "ru": "Monter это «садиться в автобус».",
+          "en": "Monter is “to get on”."
+        },
+        "louez": {
+          "ru": "Louer это «брать напрокат».",
+          "en": "Louer is “to hire”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-004",
+      "kind": "word",
+      "before": "On a ",
+      "after": " un petit appartement à Lisbonne pour une semaine.",
+      "options": [
+        "monté",
+        "loué",
+        "volé"
+      ],
+      "accepted": [
+        "loué"
+      ],
+      "translation": {
+        "ru": "Мы сняли небольшую квартиру в Лиссабоне на неделю.",
+        "en": "We rented a small flat in Lisbon for a week."
+      },
+      "reason": {
+        "ru": "Louer это «снимать».",
+        "en": "Louer is “to rent”."
+      },
+      "mistakes": {
+        "monté": {
+          "ru": "Monter это «подниматься».",
+          "en": "Monter is “to go up”."
+        },
+        "volé": {
+          "ru": "Voler это «красть».",
+          "en": "Voler is “to steal”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-005",
+      "kind": "word",
+      "before": "Votre ",
+      "after": " pour Montréal part de la porte 12.",
+      "options": [
+        "vol",
+        "quai",
+        "clé"
+      ],
+      "accepted": [
+        "vol"
+      ],
+      "translation": {
+        "ru": "Ваш рейс в Монреаль отправляется от выхода 12.",
+        "en": "Your flight to Montreal leaves from gate 12."
+      },
+      "reason": {
+        "ru": "Vol это рейс.",
+        "en": "Un vol is a flight."
+      },
+      "mistakes": {
+        "quai": {
+          "ru": "Quai это платформа.",
+          "en": "Un quai is a platform."
+        },
+        "clé": {
+          "ru": "Clé это ключ.",
+          "en": "Une clé is a key."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-006",
+      "kind": "word",
+      "before": "Il n'y a pas de train direct, il y a une ",
+      "after": " à Lille.",
+      "options": [
+        "valise",
+        "chambre",
+        "correspondance"
+      ],
+      "accepted": [
+        "correspondance"
+      ],
+      "translation": {
+        "ru": "Прямого поезда нет, пересадка в Лилле.",
+        "en": "There is no direct train, you change at Lille."
+      },
+      "reason": {
+        "ru": "Correspondance это пересадка.",
+        "en": "Une correspondance is a connection."
+      },
+      "mistakes": {
+        "valise": {
+          "ru": "Valise это чемодан.",
+          "en": "Une valise is a suitcase."
+        },
+        "chambre": {
+          "ru": "Chambre это номер.",
+          "en": "Une chambre is a room."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-007",
+      "kind": "word",
+      "before": "Le concert est ",
+      "after": " : le chanteur est malade.",
+      "options": [
+        "réservé",
+        "complet",
+        "annulé"
+      ],
+      "accepted": [
+        "annulé"
+      ],
+      "translation": {
+        "ru": "Концерт отменён: певец заболел.",
+        "en": "The concert is cancelled: the singer is ill."
+      },
+      "reason": {
+        "ru": "Annulé это «отменён».",
+        "en": "Annulé is “cancelled”."
+      },
+      "mistakes": {
+        "réservé": {
+          "ru": "Réservé это «забронирован».",
+          "en": "Réservé is “booked”."
+        },
+        "complet": {
+          "ru": "Complet это «мест нет».",
+          "en": "Complet is “full”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-008",
+      "kind": "word",
+      "before": "Ma ",
+      "after": " n'est pas arrivée, je n'ai plus de vêtements.",
+      "options": [
+        "correspondance",
+        "valise",
+        "voie"
+      ],
+      "accepted": [
+        "valise"
+      ],
+      "translation": {
+        "ru": "Мой чемодан не прилетел, у меня нет одежды.",
+        "en": "My suitcase has not arrived, I have no clothes."
+      },
+      "reason": {
+        "ru": "Одежда в чемодане.",
+        "en": "Your clothes are in the suitcase."
+      },
+      "mistakes": {
+        "correspondance": {
+          "ru": "Correspondance это пересадка.",
+          "en": "Une correspondance is a connection."
+        },
+        "voie": {
+          "ru": "Voie это путь.",
+          "en": "Une voie is a track."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-009",
+      "kind": "word",
+      "before": "Elle veut étudier à l'",
+      "after": ", au Japon ou au Brésil.",
+      "options": [
+        "étranger",
+        "aéroport",
+        "hôtel"
+      ],
+      "accepted": [
+        "étranger"
+      ],
+      "translation": {
+        "ru": "Она хочет учиться за границей, в Японии или Бразилии.",
+        "en": "She wants to study abroad, in Japan or Brazil."
+      },
+      "reason": {
+        "ru": "À l'étranger: за границей.",
+        "en": "À l'étranger: abroad."
+      },
+      "mistakes": {
+        "aéroport": {
+          "ru": "Aéroport это аэропорт.",
+          "en": "L'aéroport is the airport."
+        },
+        "hôtel": {
+          "ru": "Hôtel это отель.",
+          "en": "Un hôtel is a hotel."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-010",
+      "kind": "word",
+      "before": "Attention, ",
+      "after": " vite dans le train, les portes se ferment !",
+      "options": [
+        "montez",
+        "descendez",
+        "louez"
+      ],
+      "accepted": [
+        "montez"
+      ],
+      "translation": {
+        "ru": "Скорее садитесь в поезд, двери закрываются!",
+        "en": "Quick, get on the train, the doors are closing!"
+      },
+      "reason": {
+        "ru": "В поезд садятся: monter dans.",
+        "en": "You get on a train: monter dans."
+      },
+      "mistakes": {
+        "descendez": {
+          "ru": "Descendre это «выходить», и было бы du train.",
+          "en": "Descendre is “to get off”, and it would be du train."
+        },
+        "louez": {
+          "ru": "Louer это «снимать».",
+          "en": "Louer is “to hire”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "À gauche, puis tout droit.",
+        "Avec deux valises.",
+        "Aller-retour, je reviens dimanche."
+      ],
+      "accepted": [
+        "Aller-retour, je reviens dimanche."
+      ],
+      "say": "Aller simple ou aller-retour ?",
+      "translation": {
+        "ru": "В один конец или туда и обратно?",
+        "en": "Single or return?"
+      },
+      "reason": {
+        "ru": "«Туда и обратно, вернусь в воскресенье.»",
+        "en": "“Return, I am coming back on Sunday.”"
+      },
+      "mistakes": {
+        "À gauche, puis tout droit.": {
+          "ru": "Это «Налево, потом прямо.»",
+          "en": "This says “Left, then straight on.”"
+        },
+        "Avec deux valises.": {
+          "ru": "Это «С двумя чемоданами.»",
+          "en": "This says “With two suitcases.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oui, le vol est annulé.",
+        "Oui, chambre 12, voici la clé.",
+        "Non, je descends ici."
+      ],
+      "accepted": [
+        "Oui, chambre 12, voici la clé."
+      ],
+      "say": "J'ai une réservation au nom de Martin.",
+      "translation": {
+        "ru": "У меня бронь на фамилию Мартен.",
+        "en": "I have a booking in the name of Martin."
+      },
+      "reason": {
+        "ru": "«Да, номер 12, вот ключ.»",
+        "en": "“Yes, room 12, here is the key.”"
+      },
+      "mistakes": {
+        "Oui, le vol est annulé.": {
+          "ru": "Это «Да, рейс отменён.»",
+          "en": "This says “Yes, the flight is cancelled.”"
+        },
+        "Non, je descends ici.": {
+          "ru": "Это «Нет, я здесь выхожу.»",
+          "en": "This says “No, I am getting off here.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-013",
+      "kind": "listen",
+      "accepted": [
+        "Le train pour Paris partira voie six."
+      ],
+      "extra": [
+        "dix",
+        "voir"
+      ],
+      "translation": {
+        "ru": "Поезд на Париж отправится с шестого пути.",
+        "en": "The train to Paris will leave from track six."
+      },
+      "reason": {
+        "ru": "Так объявляют на вокзале: voie six.",
+        "en": "This is how stations announce it: voie six."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tra-014",
+      "kind": "listen",
+      "accepted": [
+        "Les bagages arrivent dans une demi-heure."
+      ],
+      "extra": [
+        "heures",
+        "demie"
+      ],
+      "translation": {
+        "ru": "Багаж будет через полчаса.",
+        "en": "The luggage will arrive in half an hour."
+      },
+      "reason": {
+        "ru": "Une demi-heure: полчаса.",
+        "en": "Une demi-heure is half an hour."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

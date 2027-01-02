@@ -1,0 +1,182 @@
+{
+  "skill": "fr.article.gender.a0",
+  "name": "le, la, l'",
+  "title": {
+    "ru": "Первое знакомство",
+    "en": "First look"
+  },
+  "idea": {
+    "text": {
+      "ru": "Каждая вещь во французском «он» или «она». Le ставят перед «он», la перед «она».",
+      "en": "In French every thing is a “he” or a “she”. Le goes before a “he” word, la before a “she” word."
+    },
+    "example": {
+      "text": "[Le] livre et [la] table.",
+      "translation": {
+        "ru": "Книга и стол.",
+        "en": "The book and the table."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Le: слово мужского рода.",
+        "en": "Le: a masculine word."
+      },
+      "example": {
+        "text": "[Le] pain est chaud.",
+        "translation": {
+          "ru": "Хлеб тёплый.",
+          "en": "The bread is warm."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "La: слово женского рода.",
+        "en": "La: a feminine word."
+      },
+      "example": {
+        "text": "[La] porte est ouverte.",
+        "translation": {
+          "ru": "Дверь открыта.",
+          "en": "The door is open."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Перед гласной и h остаётся l', для обоих.",
+        "en": "Before a vowel or h both become l'."
+      },
+      "example": {
+        "text": "[L']ami de Paul est là.",
+        "translation": {
+          "ru": "Друг Поля здесь.",
+          "en": "Paul's friend is here."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "С русским часто не совпадает",
+        "en": "Learn the word with its article"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "стол",
+            "en": "table"
+          },
+          "base": "стол, он",
+          "form": "[la] table"
+        },
+        {
+          "who": {
+            "ru": "книга",
+            "en": "book"
+          },
+          "base": "книга, она",
+          "form": "[le] livre"
+        },
+        {
+          "who": {
+            "ru": "дом",
+            "en": "house"
+          },
+          "base": "дом, он",
+          "form": "[la] maison"
+        },
+        {
+          "who": {
+            "ru": "машина",
+            "en": "car"
+          },
+          "base": "машина, она",
+          "form": "[la] voiture"
+        },
+        {
+          "who": {
+            "ru": "солнце",
+            "en": "sun"
+          },
+          "base": "солнце, оно",
+          "form": "[le] soleil"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Le или la",
+        "en": "Le or la"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он",
+            "en": "he"
+          },
+          "base": "un garçon",
+          "form": "[le] garçon"
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "she"
+          },
+          "base": "une fille",
+          "form": "[la] fille"
+        },
+        {
+          "who": {
+            "ru": "перед гласной",
+            "en": "before a vowel"
+          },
+          "base": "un enfant",
+          "form": "[l']enfant"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Не угадывай по русскому: la table, но «стол». Учи слово сразу с le или la.",
+        "en": "You cannot guess: a table is “she”. Learn each word with its le or la."
+      },
+      "example": {
+        "text": "[La] table est libre.",
+        "translation": {
+          "ru": "Столик свободен.",
+          "en": "The table is free."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "L' прячет род. Помогает un или une: une école.",
+        "en": "L' hides the gender. Un or une shows it: une école."
+      },
+      "example": {
+        "text": "[L']école est fermée.",
+        "translation": {
+          "ru": "Школа закрыта.",
+          "en": "The school is closed."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/nouns/gender-overview",
+    "https://elon.io/grammar/french/articles/definite-le-la-les",
+    "https://elon.io/grammar/french/determiners/before-vowels-elisions"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

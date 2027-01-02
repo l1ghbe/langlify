@@ -1,5 +1,7 @@
+import type { CSSProperties } from "react";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { api, type LearnedLanguage, type Me } from "../api/client";
+import { useMeasured, widthOf } from "../fit";
 import { useI18n } from "../i18n";
 import { openWithCurtain } from "../motion";
 import { HOME } from "../router";
@@ -12,6 +14,16 @@ import { Title } from "./Title";
 /** The list hardly ever changes, so every screen shares it. */
 export const useLanguages = () =>
   useQuery({ queryKey: ["languages"], queryFn: api.languages, staleTime: Number.POSITIVE_INFINITY });
+
+/** As large as its card allows. */
+function Hello({ item }: { item: LearnedLanguage }) {
+  const width = useMeasured(() => widthOf(item.hello));
+  return (
+    <span className="learn-hello" lang={item.code} style={{ "--width": width } as CSSProperties}>
+      {item.hello}
+    </span>
+  );
+}
 
 interface Props {
   /** null: a new user, and this is the first question. */
@@ -57,9 +69,7 @@ export function LanguageChoice({ current, onChosen }: Props) {
                 <Flag flag={item.flag} />
                 {item.title[language]}
               </span>
-              <span className="learn-hello" lang={item.code}>
-                {item.hello}
-              </span>
+              <Hello item={item} />
               <span className="learn-fact">{item.fact[language]}</span>
               <span className="learn-about">{item.about[language]}</span>
               {item.code === current && <span className="learn-now">{t("learnNow")}</span>}

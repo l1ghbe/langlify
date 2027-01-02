@@ -1,0 +1,162 @@
+{
+  "skill": "fr.sentence.if",
+  "name": "si j'avais, je ferais",
+  "title": {
+    "ru": "Если и если бы",
+    "en": "If I can, if I could"
+  },
+  "idea": {
+    "text": {
+      "ru": "Одно правило на все случаи: после si никогда не бывает -rai и -rais.",
+      "en": "One rule for every case: after si there is never -rai or -rais."
+    },
+    "example": {
+      "text": "Si j'[avais] le temps, je lir[ais] plus.",
+      "translation": {
+        "ru": "Если бы у меня было время, я бы больше читал.",
+        "en": "If I had time, I would read more."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Это возможно: si и настоящее, потом будущее.",
+        "en": "It may happen: si and the present, then the future."
+      },
+      "example": {
+        "text": "S'il [fait] beau, on [ira] à la plage.",
+        "translation": {
+          "ru": "Если будет хорошая погода, пойдём на пляж.",
+          "en": "If the weather is nice, we will go to the beach."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Это мечта: si и -ais, потом -rais.",
+        "en": "It is a dream: si and -ais, then -rais."
+      },
+      "example": {
+        "text": "Si j'[étais] riche, j'[achèterais] une île.",
+        "translation": {
+          "ru": "Был бы я богат, купил бы остров.",
+          "en": "If I were rich, I would buy an island."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Уже не исправить: si и avais fait, потом aurais fait.",
+        "en": "Too late: si and avais fait, then aurais fait."
+      },
+      "example": {
+        "text": "Si tu m'[avais dit], je [serais venu].",
+        "translation": {
+          "ru": "Если бы ты сказал, я бы пришёл.",
+          "en": "If you had told me, I would have come."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Три пары",
+        "en": "Three pairs"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "возможно",
+            "en": "possible"
+          },
+          "base": "si tu veux",
+          "form": "on [sortira]"
+        },
+        {
+          "who": {
+            "ru": "мечта",
+            "en": "a dream"
+          },
+          "base": "si tu voulais",
+          "form": "on [sortirait]"
+        },
+        {
+          "who": {
+            "ru": "поздно",
+            "en": "too late"
+          },
+          "base": "si tu avais voulu",
+          "form": "on [serait sortis]"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "После si",
+        "en": "After si"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "можно",
+            "en": "right"
+          },
+          "base": "avoir",
+          "form": "si j'[ai], si j'[avais]"
+        },
+        {
+          "who": {
+            "ru": "нельзя",
+            "en": "wrong"
+          },
+          "base": "avoir",
+          "form": "«si j'aurai», «si j'aurais»",
+          "note": {
+            "ru": "никогда",
+            "en": "never"
+          }
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Si сокращается только перед il и ils: s'il, но si elle.",
+        "en": "Si shortens only before il and ils: s'il, but si elle."
+      },
+      "example": {
+        "text": "[Si] elle vient, dis-lui bonjour.",
+        "translation": {
+          "ru": "Если она придёт, передай ей привет.",
+          "en": "If she comes, say hello to her."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Si и imparfait без продолжения это предложение: si on sortait?",
+        "en": "Si with -ais alone is a suggestion: si on sortait?"
+      },
+      "example": {
+        "text": "Et si on [mangeait] dehors ?",
+        "translation": {
+          "ru": "А может, поедим на улице?",
+          "en": "How about eating outside?"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/conditional/si-clauses",
+    "https://elon.io/grammar/french/complex/hypothetical-conditionals-three-types",
+    "https://elon.io/grammar/french/conjunctions/si-the-conditional-and-question"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

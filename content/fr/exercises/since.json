@@ -1,0 +1,467 @@
+{
+  "skill": "fr.sentence.since",
+  "sources": [
+    "https://elon.io/grammar/french/prepositions/pendant-depuis-il-y-a-pour",
+    "https://elon.io/grammar/french/prepositions/temporal"
+  ],
+  "exercises": [
+    {
+      "id": "fr-sin-001",
+      "kind": "word",
+      "before": "Nous sommes mariés ",
+      "after": " dix ans, et nous sommes heureux.",
+      "options": [
+        "depuis",
+        "pendant",
+        "il y a"
+      ],
+      "accepted": [
+        "depuis"
+      ],
+      "translation": {
+        "ru": "Мы женаты десять лет, и мы счастливы.",
+        "en": "We have been married for ten years, and we are happy."
+      },
+      "reason": {
+        "ru": "Ещё женаты: depuis.",
+        "en": "Still married: depuis."
+      },
+      "mistakes": {
+        "pendant": {
+          "ru": "Pendant это о законченном.",
+          "en": "Pendant is for something finished."
+        },
+        "il y a": {
+          "ru": "Il y a это «назад».",
+          "en": "Il y a is “ago”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-002",
+      "kind": "word",
+      "before": "J'ai commencé le piano ",
+      "after": " six mois.",
+      "options": [
+        "depuis",
+        "il y a",
+        "dans"
+      ],
+      "accepted": [
+        "il y a"
+      ],
+      "translation": {
+        "ru": "Я начал заниматься на пианино полгода назад.",
+        "en": "I started the piano six months ago."
+      },
+      "reason": {
+        "ru": "Начал в прошлом: il y a.",
+        "en": "It began in the past: il y a."
+      },
+      "mistakes": {
+        "depuis": {
+          "ru": "Depuis говорит, сколько длится, а начать можно только раз.",
+          "en": "Depuis is for how long, but you start only once."
+        },
+        "dans": {
+          "ru": "Dans это «через».",
+          "en": "Dans is “in, from now”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-003",
+      "kind": "word",
+      "before": "Ils ont vécu à Dakar ",
+      "after": " trois ans, puis ils sont rentrés.",
+      "options": [
+        "depuis",
+        "dans",
+        "pendant"
+      ],
+      "accepted": [
+        "pendant"
+      ],
+      "translation": {
+        "ru": "Они три года жили в Дакаре, потом вернулись.",
+        "en": "They lived in Dakar for three years, then came back."
+      },
+      "reason": {
+        "ru": "Кончилось: pendant.",
+        "en": "It is over: pendant."
+      },
+      "mistakes": {
+        "depuis": {
+          "ru": "Depuis это о том, что ещё длится.",
+          "en": "Depuis is for something still going on."
+        },
+        "dans": {
+          "ru": "Dans это о будущем.",
+          "en": "Dans is about the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-004",
+      "kind": "word",
+      "before": "Dépêche-toi, le train part ",
+      "after": " trois minutes !",
+      "options": [
+        "il y a",
+        "dans",
+        "pendant"
+      ],
+      "accepted": [
+        "dans"
+      ],
+      "translation": {
+        "ru": "Скорее, поезд отходит через три минуты!",
+        "en": "Hurry up, the train leaves in three minutes!"
+      },
+      "reason": {
+        "ru": "Вперёд: dans.",
+        "en": "Forward: dans."
+      },
+      "mistakes": {
+        "il y a": {
+          "ru": "Il y a это «назад».",
+          "en": "Il y a is “ago”."
+        },
+        "pendant": {
+          "ru": "Pendant это «в течение».",
+          "en": "Pendant is “during”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-005",
+      "kind": "word",
+      "before": "J'",
+      "after": " le bus depuis vingt minutes, et il n'arrive pas.",
+      "options": [
+        "ai attendu",
+        "attendais",
+        "attends"
+      ],
+      "accepted": [
+        "attends"
+      ],
+      "translation": {
+        "ru": "Я жду автобус уже двадцать минут, а его всё нет.",
+        "en": "I have been waiting for the bus for twenty minutes, and it is not coming."
+      },
+      "reason": {
+        "ru": "Ещё жду: настоящее.",
+        "en": "Still waiting: the present."
+      },
+      "mistakes": {
+        "ai attendu": {
+          "ru": "Это уже кончилось бы.",
+          "en": "That would be over already."
+        },
+        "attendais": {
+          "ru": "Attendais это «ждал тогда».",
+          "en": "Attendais is “was waiting” back then."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-006",
+      "kind": "word",
+      "before": "Elle sait faire un portrait ",
+      "after": " dix minutes. Quel talent !",
+      "options": [
+        "en",
+        "depuis",
+        "il y a"
+      ],
+      "accepted": [
+        "en"
+      ],
+      "translation": {
+        "ru": "Она умеет рисовать портрет за десять минут. Какой талант!",
+        "en": "She can do a portrait in ten minutes. What talent!"
+      },
+      "reason": {
+        "ru": "За сколько: en.",
+        "en": "How long it took: en."
+      },
+      "mistakes": {
+        "depuis": {
+          "ru": "Depuis говорит, что ещё длится.",
+          "en": "Depuis says it is still going on."
+        },
+        "il y a": {
+          "ru": "Il y a это «назад», а она умеет и сейчас.",
+          "en": "Il y a is “ago”, and she can do it now."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-007",
+      "kind": "word",
+      "before": "Tu apprends le français ",
+      "after": " combien de temps ?",
+      "options": [
+        "il y a",
+        "dans",
+        "depuis"
+      ],
+      "accepted": [
+        "depuis"
+      ],
+      "translation": {
+        "ru": "Сколько времени ты уже учишь французский?",
+        "en": "How long have you been learning French?"
+      },
+      "reason": {
+        "ru": "Ещё учишь: depuis.",
+        "en": "You are still learning: depuis."
+      },
+      "mistakes": {
+        "il y a": {
+          "ru": "Il y a это о законченном.",
+          "en": "Il y a is for something finished."
+        },
+        "dans": {
+          "ru": "Dans это о будущем.",
+          "en": "Dans is about the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-008",
+      "kind": "word",
+      "before": "Je pars en Espagne ",
+      "after": " deux semaines, je reviens le 15.",
+      "options": [
+        "pour",
+        "depuis",
+        "il y a"
+      ],
+      "accepted": [
+        "pour"
+      ],
+      "translation": {
+        "ru": "Я еду в Испанию на две недели, вернусь 15-го.",
+        "en": "I am going to Spain for two weeks, I will be back on the 15th."
+      },
+      "reason": {
+        "ru": "План на срок: pour.",
+        "en": "A planned stay: pour."
+      },
+      "mistakes": {
+        "depuis": {
+          "ru": "Depuis это о том, что уже длится.",
+          "en": "Depuis is for something already going on."
+        },
+        "il y a": {
+          "ru": "Il y a это «назад».",
+          "en": "Il y a is “ago”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-009",
+      "kind": "word",
+      "before": "Il pleut ",
+      "after": " ce matin, ça ne s'arrête pas.",
+      "options": [
+        "pendant",
+        "depuis",
+        "en"
+      ],
+      "accepted": [
+        "depuis"
+      ],
+      "translation": {
+        "ru": "Дождь идёт с утра и не прекращается.",
+        "en": "It has been raining since this morning, and it will not stop."
+      },
+      "reason": {
+        "ru": "С утра и до сих пор: depuis.",
+        "en": "Since this morning and still now: depuis."
+      },
+      "mistakes": {
+        "pendant": {
+          "ru": "Pendant не говорит «с какого момента».",
+          "en": "Pendant does not say since when."
+        },
+        "en": {
+          "ru": "En это «за сколько».",
+          "en": "En is how long it takes."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-010",
+      "kind": "word",
+      "before": "Mon grand-père est mort il y a ",
+      "after": ".",
+      "options": [
+        "longtemps",
+        "hier",
+        "toujours"
+      ],
+      "accepted": [
+        "longtemps"
+      ],
+      "translation": {
+        "ru": "Мой дедушка умер давно.",
+        "en": "My grandfather died a long time ago."
+      },
+      "reason": {
+        "ru": "Il y a longtemps: давно.",
+        "en": "Il y a longtemps: a long time ago."
+      },
+      "mistakes": {
+        "hier": {
+          "ru": "Hier стоит без il y a.",
+          "en": "Hier goes without il y a."
+        },
+        "toujours": {
+          "ru": "Toujours это «всегда».",
+          "en": "Toujours is “always”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-011",
+      "kind": "order",
+      "accepted": [
+        "Je ne fume plus depuis trois mois."
+      ],
+      "extra": [
+        "pendant"
+      ],
+      "translation": {
+        "ru": "Я не курю уже три месяца.",
+        "en": "I have not smoked for three months."
+      },
+      "reason": {
+        "ru": "Ещё не курю: depuis.",
+        "en": "Still not smoking: depuis."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-012",
+      "kind": "order",
+      "accepted": [
+        "On s'est rencontrés il y a deux ans."
+      ],
+      "extra": [
+        "depuis"
+      ],
+      "translation": {
+        "ru": "Мы познакомились два года назад.",
+        "en": "We met two years ago."
+      },
+      "reason": {
+        "ru": "Назад: il y a.",
+        "en": "Ago: il y a."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-013",
+      "kind": "correct",
+      "accepted": [
+        "Ils habitent à Nantes depuis 2015."
+      ],
+      "wrong": "Ils habitent à Nantes pendant 2015.",
+      "translation": {
+        "ru": "Они живут в Нанте с 2015 года.",
+        "en": "They have lived in Nantes since 2015."
+      },
+      "reason": {
+        "ru": "Ещё живут: depuis.",
+        "en": "They still live there: depuis."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-sin-014",
+      "kind": "translate",
+      "accepted": [
+        "Je travaille ici depuis deux ans."
+      ],
+      "hint": "travailler, ici, deux, an",
+      "translation": {
+        "ru": "Я работаю здесь два года.",
+        "en": "I have worked here for two years."
+      },
+      "reason": {
+        "ru": "Ещё работаю: настоящее и depuis.",
+        "en": "Still working: the present and depuis."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

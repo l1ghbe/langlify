@@ -1,0 +1,273 @@
+{
+  "story": "fr.story.keys",
+  "level": "A1",
+  "position": 3,
+  "title": {
+    "ru": "Квартира у моря",
+    "en": "The flat by the sea"
+  },
+  "about": {
+    "ru": "Ты в Марселе, хозяйки нет, а ключ у соседа.",
+    "en": "You have arrived in Marseille, the owner is away, and a neighbour has the key."
+  },
+  "steps": [
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Marseille, dix-neuf heures. Tu es devant la porte, rue Paradis. Ton téléphone sonne.",
+      "translation": {
+        "ru": "Марсель, семь вечера. Ты у двери на улице Паради. Звонит телефон.",
+        "en": "Marseille, seven p.m. You are at the door in rue Paradis. Your phone rings."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Claire",
+      "text": "Bonsoir, c'est Claire, la propriétaire. Vous êtes là ?",
+      "translation": {
+        "ru": "Добрый вечер, это Клер, хозяйка. Вы на месте?",
+        "en": "Good evening, this is Claire, the owner. Are you there?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Скажи, что ты перед домом",
+        "en": "Say you are in front of the building"
+      },
+      "before": "Oui, je suis ",
+      "after": " l'immeuble.",
+      "options": [
+        "sous",
+        "devant",
+        "dans"
+      ],
+      "accepted": [
+        "devant"
+      ],
+      "translation": {
+        "ru": "Да, я перед домом.",
+        "en": "Yes, I am in front of the building."
+      },
+      "why": {
+        "ru": "Devant «перед», sous «под», dans «внутри».",
+        "en": "Devant is “in front of”, sous is “under”, dans is “inside”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Claire",
+      "text": "Parfait. Le code de la porte, c'est quatre-vingt-dix, douze.",
+      "translation": {
+        "ru": "Отлично. Код двери девяносто, двенадцать.",
+        "en": "Perfect. The door code is ninety, twelve."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Какие цифры набрать? Напиши четыре цифры подряд",
+        "en": "Which digits do you press? Type all four"
+      },
+      "before": "Je tape ",
+      "after": ".",
+      "options": [],
+      "accepted": [
+        "9012"
+      ],
+      "translation": {
+        "ru": "Набираю 9012.",
+        "en": "I key in 9012."
+      },
+      "why": {
+        "ru": "Quatre-vingt-dix это 90, douze 12.",
+        "en": "Quatre-vingt-dix is 90, douze is 12."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Claire",
+      "text": "La clé est chez M. Bruno, au deuxième étage. L'appartement est au troisième.",
+      "translation": {
+        "ru": "Ключ у месье Бруно, на третьем этаже. Квартира на четвёртом.",
+        "en": "The key is at M. Bruno's, on the second floor. The flat is on the third."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Уточни, есть ли лифт",
+        "en": "Ask whether there is a lift"
+      },
+      "before": "Il y ",
+      "after": " un ascenseur ?",
+      "options": [
+        "est",
+        "ai",
+        "a"
+      ],
+      "accepted": [
+        "a"
+      ],
+      "translation": {
+        "ru": "Лифт есть?",
+        "en": "Is there a lift?"
+      },
+      "why": {
+        "ru": "Il y a: «есть, имеется». Форма одна на всё.",
+        "en": "Il y a: “there is”. It never changes."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Claire",
+      "text": "Non, désolée ! Bon courage avec la valise.",
+      "translation": {
+        "ru": "Нет, извините! Удачи с чемоданом.",
+        "en": "No, sorry! Good luck with the suitcase."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tu montes au deuxième étage et tu sonnes.",
+      "translation": {
+        "ru": "Ты поднимаешься на третий этаж и звонишь.",
+        "en": "You go up to the second floor and ring the bell."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "M. Bruno",
+      "text": "Bonsoir ! Vous cherchez quelqu'un ?",
+      "translation": {
+        "ru": "Добрый вечер! Вы кого-то ищете?",
+        "en": "Good evening! Are you looking for somebody?"
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Объясни, зачем ты здесь",
+        "en": "Explain why you are here"
+      },
+      "before": "Bonsoir, je viens ",
+      "after": " la clé de Claire.",
+      "options": [
+        "pour",
+        "par",
+        "sans"
+      ],
+      "accepted": [
+        "pour"
+      ],
+      "translation": {
+        "ru": "Добрый вечер, я за ключом Клер.",
+        "en": "Good evening, I have come for Claire's key."
+      },
+      "why": {
+        "ru": "Pour: «за, для». Sans это «без».",
+        "en": "Pour is “for”. Sans is “without”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "M. Bruno",
+      "text": "Ah oui ! La voilà. Attention, la porte est un peu difficile.",
+      "translation": {
+        "ru": "А, да! Вот он. Осторожно, дверь немного капризная.",
+        "en": "Ah yes! Here it is. Careful, the door is a bit tricky."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Спроси, как её открыть",
+        "en": "Ask how to open it"
+      },
+      "before": "",
+      "after": " est-ce qu'on ouvre ?",
+      "options": [
+        "Combien",
+        "Comment",
+        "Pourquoi"
+      ],
+      "accepted": [
+        "Comment"
+      ],
+      "translation": {
+        "ru": "Как её открыть?",
+        "en": "How do you open it?"
+      },
+      "why": {
+        "ru": "Comment «как», combien «сколько», pourquoi «почему».",
+        "en": "Comment is “how”, combien is “how much”, pourquoi is “why”."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "M. Bruno",
+      "text": "Vous tirez la porte et vous tournez la clé à gauche.",
+      "translation": {
+        "ru": "Тянете дверь на себя и поворачиваете ключ налево.",
+        "en": "You pull the door and turn the key to the left."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "Tu montes. Tu tires, tu tournes à gauche… La porte s'ouvre !",
+      "translation": {
+        "ru": "Ты поднимаешься. Тянешь, поворачиваешь налево… Дверь открывается!",
+        "en": "You go up. You pull, you turn left… The door opens!"
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": null,
+      "text": "De la fenêtre, on voit la mer. Tu écris à Claire.",
+      "translation": {
+        "ru": "Из окна видно море. Ты пишешь Клер.",
+        "en": "You can see the sea from the window. You write to Claire."
+      }
+    },
+    {
+      "kind": "answer",
+      "prompt": {
+        "ru": "Напиши, что ты в квартире и что здесь красиво",
+        "en": "Write that you are in the flat and that it is beautiful"
+      },
+      "before": "Je suis dans l'appartement. C'est très ",
+      "after": " !",
+      "options": [
+        "belle",
+        "beaux",
+        "beau"
+      ],
+      "accepted": [
+        "beau"
+      ],
+      "translation": {
+        "ru": "Я в квартире. Очень красиво!",
+        "en": "I am in the flat. It is beautiful!"
+      },
+      "why": {
+        "ru": "После c'est всегда форма «он»: c'est beau.",
+        "en": "After c'est always use the “he” form: c'est beau."
+      }
+    },
+    {
+      "kind": "line",
+      "speaker": "Claire",
+      "text": "Super ! Bonnes vacances à Marseille !",
+      "translation": {
+        "ru": "Отлично! Хорошего отдыха в Марселе!",
+        "en": "Great! Have a good holiday in Marseille!"
+      }
+    }
+  ],
+  "checks": [
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

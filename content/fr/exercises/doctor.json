@@ -1,0 +1,504 @@
+{
+  "skill": "fr.words.doctor",
+  "sources": [
+    "https://elon.io/grammar/french/expressions/health",
+    "https://elon.io/grammar/french/texts/dialogue-doctor-visit-a2",
+    "https://fr.wikipedia.org/wiki/Carte_Vitale"
+  ],
+  "exercises": [
+    {
+      "id": "fr-doc-001",
+      "kind": "word",
+      "before": "J'ai une ",
+      "after": " ici, quand je respire.",
+      "options": [
+        "douleur",
+        "analyse",
+        "grippe"
+      ],
+      "accepted": [
+        "douleur"
+      ],
+      "translation": {
+        "ru": "У меня здесь боль, когда я дышу.",
+        "en": "I have a pain here when I breathe."
+      },
+      "reason": {
+        "ru": "«Здесь, при вдохе»: боль.",
+        "en": "Here, when breathing: a pain."
+      },
+      "mistakes": {
+        "analyse": {
+          "ru": "Analyse это анализ.",
+          "en": "Une analyse is a test."
+        },
+        "grippe": {
+          "ru": "Грипп не бывает «здесь».",
+          "en": "Flu is not “here”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-002",
+      "kind": "word",
+      "before": "Elle est tombée à ski et elle s'est ",
+      "after": " le bras.",
+      "options": [
+        "cassée",
+        "cassé",
+        "casser"
+      ],
+      "accepted": [
+        "cassé"
+      ],
+      "translation": {
+        "ru": "Она упала на лыжах и сломала руку.",
+        "en": "She fell skiing and broke her arm."
+      },
+      "reason": {
+        "ru": "Le bras стоит после: cassé без e.",
+        "en": "Le bras comes after: cassé with no e."
+      },
+      "mistakes": {
+        "cassée": {
+          "ru": "E не нужно, потому что сломана рука, а не она.",
+          "en": "No e: it is the arm that broke, not her."
+        },
+        "casser": {
+          "ru": "После est не форма из словаря.",
+          "en": "After est it is not the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-003",
+      "kind": "word",
+      "before": "Prenez deux ",
+      "after": " par jour avec un verre d'eau.",
+      "options": [
+        "blessures",
+        "vertiges",
+        "comprimés"
+      ],
+      "accepted": [
+        "comprimés"
+      ],
+      "translation": {
+        "ru": "Принимайте две таблетки в день, запивая водой.",
+        "en": "Take two tablets a day with a glass of water."
+      },
+      "reason": {
+        "ru": "Запивают таблетки.",
+        "en": "Tablets go with water."
+      },
+      "mistakes": {
+        "blessures": {
+          "ru": "Blessure это рана.",
+          "en": "Une blessure is a wound."
+        },
+        "vertiges": {
+          "ru": "Vertige это головокружение.",
+          "en": "Un vertige is dizziness."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-004",
+      "kind": "word",
+      "before": "Il ne respire plus ! Appelez une ",
+      "after": " !",
+      "options": [
+        "ordonnance",
+        "ambulance",
+        "pharmacie"
+      ],
+      "accepted": [
+        "ambulance"
+      ],
+      "translation": {
+        "ru": "Он не дышит! Вызовите скорую!",
+        "en": "He has stopped breathing! Call an ambulance!"
+      },
+      "reason": {
+        "ru": "Срочно: скорая.",
+        "en": "It is urgent: an ambulance."
+      },
+      "mistakes": {
+        "ordonnance": {
+          "ru": "Ordonnance это рецепт.",
+          "en": "Une ordonnance is a prescription."
+        },
+        "pharmacie": {
+          "ru": "Аптека не поможет.",
+          "en": "A pharmacy will not help."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-005",
+      "kind": "word",
+      "before": "J'ai la tête qui tourne, j'ai des ",
+      "after": ".",
+      "options": [
+        "genoux",
+        "comprimés",
+        "vertiges"
+      ],
+      "accepted": [
+        "vertiges"
+      ],
+      "translation": {
+        "ru": "Всё кружится, у меня головокружение.",
+        "en": "My head is spinning, I feel dizzy."
+      },
+      "reason": {
+        "ru": "Голова кружится: vertiges.",
+        "en": "A spinning head: vertiges."
+      },
+      "mistakes": {
+        "genoux": {
+          "ru": "Genou это колено.",
+          "en": "Un genou is a knee."
+        },
+        "comprimés": {
+          "ru": "Comprimé это таблетка.",
+          "en": "Un comprimé is a tablet."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-006",
+      "kind": "word",
+      "before": "Je ",
+      "after": " depuis une semaine, j'ai mal à la gorge.",
+      "options": [
+        "tousse",
+        "guéris",
+        "respire"
+      ],
+      "accepted": [
+        "tousse"
+      ],
+      "translation": {
+        "ru": "Я кашляю уже неделю, болит горло.",
+        "en": "I have been coughing for a week, my throat hurts."
+      },
+      "reason": {
+        "ru": "При больном горле кашляют.",
+        "en": "A sore throat comes with a cough."
+      },
+      "mistakes": {
+        "guéris": {
+          "ru": "Guérir это «выздоравливать».",
+          "en": "Guérir is “to recover”."
+        },
+        "respire": {
+          "ru": "Дышит человек всегда.",
+          "en": "You breathe all the time."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-007",
+      "kind": "word",
+      "before": "Ma femme est ",
+      "after": " de six mois, le bébé arrive en mars.",
+      "options": [
+        "malade",
+        "fatiguée",
+        "enceinte"
+      ],
+      "accepted": [
+        "enceinte"
+      ],
+      "translation": {
+        "ru": "Моя жена на шестом месяце, малыш появится в марте.",
+        "en": "My wife is six months pregnant, the baby is due in March."
+      },
+      "reason": {
+        "ru": "Малыш в марте: enceinte.",
+        "en": "A baby in March: enceinte."
+      },
+      "mistakes": {
+        "malade": {
+          "ru": "Malade это «больна».",
+          "en": "Malade is “ill”."
+        },
+        "fatiguée": {
+          "ru": "Fatiguée это «устала».",
+          "en": "Fatiguée is “tired”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-008",
+      "kind": "word",
+      "before": "J'ai couru trop longtemps, j'ai mal à la ",
+      "after": ".",
+      "options": [
+        "cheville",
+        "grippe",
+        "fièvre"
+      ],
+      "accepted": [
+        "cheville"
+      ],
+      "translation": {
+        "ru": "Я слишком долго бежал, болит щиколотка.",
+        "en": "I ran too long, my ankle hurts."
+      },
+      "reason": {
+        "ru": "От бега болит нога: cheville.",
+        "en": "Running hurts your ankle: cheville."
+      },
+      "mistakes": {
+        "grippe": {
+          "ru": "Grippe это грипп.",
+          "en": "La grippe is the flu."
+        },
+        "fièvre": {
+          "ru": "Fièvre это температура.",
+          "en": "La fièvre is a fever."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-009",
+      "kind": "word",
+      "before": "Avec ce ",
+      "after": ", vous irez mieux dans trois jours.",
+      "options": [
+        "symptôme",
+        "traitement",
+        "genou"
+      ],
+      "accepted": [
+        "traitement"
+      ],
+      "translation": {
+        "ru": "С этим лечением вам станет лучше через три дня.",
+        "en": "With this treatment you will feel better in three days."
+      },
+      "reason": {
+        "ru": "Помогает лечение.",
+        "en": "A treatment helps."
+      },
+      "mistakes": {
+        "symptôme": {
+          "ru": "Symptôme это признак болезни.",
+          "en": "Un symptôme is a sign of illness."
+        },
+        "genou": {
+          "ru": "Genou это колено.",
+          "en": "Un genou is a knee."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-010",
+      "kind": "word",
+      "before": "Il a passé la nuit aux ",
+      "after": ", mais ce n'était pas grave.",
+      "options": [
+        "urgences",
+        "symptômes",
+        "analyses"
+      ],
+      "accepted": [
+        "urgences"
+      ],
+      "translation": {
+        "ru": "Он провёл ночь в приёмном отделении, но ничего серьёзного не было.",
+        "en": "He spent the night in A&E, but it was nothing serious."
+      },
+      "reason": {
+        "ru": "Ночью в больнице: aux urgences.",
+        "en": "A night at the hospital: aux urgences."
+      },
+      "mistakes": {
+        "symptômes": {
+          "ru": "Symptôme это признак.",
+          "en": "Un symptôme is a sign of illness."
+        },
+        "analyses": {
+          "ru": "Analyse это анализ.",
+          "en": "Une analyse is a test."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oui, deux fois par jour.",
+        "Oui, à la pénicilline.",
+        "Non, je n'ai pas soif."
+      ],
+      "accepted": [
+        "Oui, à la pénicilline."
+      ],
+      "say": "Vous êtes allergique à un médicament ?",
+      "translation": {
+        "ru": "У вас есть аллергия на лекарства?",
+        "en": "Are you allergic to any medicine?"
+      },
+      "reason": {
+        "ru": "«Да, на пенициллин.»",
+        "en": "“Yes, to penicillin.”"
+      },
+      "mistakes": {
+        "Oui, deux fois par jour.": {
+          "ru": "Это «Да, два раза в день.»",
+          "en": "This says “Yes, twice a day.”"
+        },
+        "Non, je n'ai pas soif.": {
+          "ru": "Это «Нет, я не хочу пить.»",
+          "en": "This says “No, I am not thirsty.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Depuis ce matin, je crois.",
+        "À pied, c'est mieux.",
+        "Là, sous les côtes, à droite."
+      ],
+      "accepted": [
+        "Là, sous les côtes, à droite."
+      ],
+      "say": "Où est-ce que vous avez mal exactement ?",
+      "translation": {
+        "ru": "Где именно болит?",
+        "en": "Where exactly does it hurt?"
+      },
+      "reason": {
+        "ru": "«Вот тут, под рёбрами, справа.»",
+        "en": "“Here, under the ribs, on the right.”"
+      },
+      "mistakes": {
+        "Depuis ce matin, je crois.": {
+          "ru": "Это о том, когда: «С утра, кажется.»",
+          "en": "This says when: “Since this morning, I think.”"
+        },
+        "À pied, c'est mieux.": {
+          "ru": "Это «Лучше пешком.»",
+          "en": "This says “On foot is better.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-013",
+      "kind": "listen",
+      "accepted": [
+        "Vous devez rester au lit trois jours."
+      ],
+      "extra": [
+        "treize",
+        "lis"
+      ],
+      "translation": {
+        "ru": "Вам нужно три дня лежать.",
+        "en": "You have to stay in bed for three days."
+      },
+      "reason": {
+        "ru": "Trois это 3, treize 13.",
+        "en": "Trois is 3, treize is 13."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-doc-014",
+      "kind": "listen",
+      "accepted": [
+        "J'ai mal quand je plie le genou."
+      ],
+      "extra": [
+        "les",
+        "plus"
+      ],
+      "translation": {
+        "ru": "Мне больно сгибать колено.",
+        "en": "It hurts when I bend my knee."
+      },
+      "reason": {
+        "ru": "Plier это «сгибать».",
+        "en": "Plier is “to bend”."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

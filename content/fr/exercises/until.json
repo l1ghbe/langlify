@@ -1,0 +1,469 @@
+{
+  "skill": "fr.sentence.until",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/conjunctions-purpose",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/conjunctions-time-anteriority",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/conjunctions-concession",
+    "https://elon.io/grammar/french/verbs/subjunctive/triggers/conjunctions-condition"
+  ],
+  "exercises": [
+    {
+      "id": "fr-unt-001",
+      "kind": "word",
+      "before": "Je t'explique encore une fois pour que tu ",
+      "after": " bien.",
+      "options": [
+        "comprennes",
+        "comprends",
+        "comprendre"
+      ],
+      "accepted": [
+        "comprennes"
+      ],
+      "translation": {
+        "ru": "Объясню ещё раз, чтобы ты хорошо понял.",
+        "en": "I am explaining it once more so that you understand properly."
+      },
+      "reason": {
+        "ru": "После pour que: comprennes.",
+        "en": "After pour que: comprennes."
+      },
+      "mistakes": {
+        "comprends": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "comprendre": {
+          "ru": "Форма из словаря стоит после pour без que.",
+          "en": "The dictionary form follows pour without que."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-002",
+      "kind": "word",
+      "before": "Elle économise ",
+      "after": " acheter une moto.",
+      "options": [
+        "pour que",
+        "que",
+        "pour"
+      ],
+      "accepted": [
+        "pour"
+      ],
+      "translation": {
+        "ru": "Она копит, чтобы купить мотоцикл.",
+        "en": "She is saving up to buy a motorbike."
+      },
+      "reason": {
+        "ru": "Один человек: pour и форма из словаря.",
+        "en": "One person: pour plus the dictionary form."
+      },
+      "mistakes": {
+        "pour que": {
+          "ru": "Pour que нужно, если делает другой.",
+          "en": "Pour que is for somebody else."
+        },
+        "que": {
+          "ru": "Не хватает pour.",
+          "en": "The pour is missing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-003",
+      "kind": "word",
+      "before": "Range ta chambre avant que les invités ",
+      "after": ".",
+      "options": [
+        "arriver",
+        "arrivent",
+        "arrivant"
+      ],
+      "accepted": [
+        "arrivent"
+      ],
+      "translation": {
+        "ru": "Убери комнату, пока не пришли гости.",
+        "en": "Tidy your room before the guests arrive."
+      },
+      "reason": {
+        "ru": "После que нужна форма для ils.",
+        "en": "After que you need a form for ils."
+      },
+      "mistakes": {
+        "arriver": {
+          "ru": "Форма из словаря стоит после avant de.",
+          "en": "The dictionary form follows avant de."
+        },
+        "arrivant": {
+          "ru": "Такая форма здесь не стоит.",
+          "en": "That form does not work here."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-004",
+      "kind": "word",
+      "before": "",
+      "after": " l'appartement soit petit, on y est heureux.",
+      "options": [
+        "Parce que",
+        "Bien que",
+        "Pour que"
+      ],
+      "accepted": [
+        "Bien que"
+      ],
+      "translation": {
+        "ru": "Хотя квартира маленькая, нам в ней хорошо.",
+        "en": "Although the flat is small, we are happy there."
+      },
+      "reason": {
+        "ru": "Одно вопреки другому: bien que.",
+        "en": "One thing in spite of another: bien que."
+      },
+      "mistakes": {
+        "Parce que": {
+          "ru": "Parce que берёт est, а не soit.",
+          "en": "Parce que takes est, not soit."
+        },
+        "Pour que": {
+          "ru": "Pour que это цель.",
+          "en": "Pour que is a purpose."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-005",
+      "kind": "word",
+      "before": "Nous resterons ici jusqu'à ce qu'il ",
+      "after": " jour.",
+      "options": [
+        "fasse",
+        "fait",
+        "fera"
+      ],
+      "accepted": [
+        "fasse"
+      ],
+      "translation": {
+        "ru": "Мы останемся здесь, пока не рассветёт.",
+        "en": "We will stay here until it gets light."
+      },
+      "reason": {
+        "ru": "После jusqu'à ce que: fasse.",
+        "en": "After jusqu'à ce que: fasse."
+      },
+      "mistakes": {
+        "fait": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "fera": {
+          "ru": "Это будущее.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-006",
+      "kind": "word",
+      "before": "Lave-toi les mains avant ",
+      "after": " manger.",
+      "options": [
+        "que",
+        "à",
+        "de"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "Помой руки перед едой.",
+        "en": "Wash your hands before eating."
+      },
+      "reason": {
+        "ru": "Тот же человек: avant de.",
+        "en": "The same person: avant de."
+      },
+      "mistakes": {
+        "que": {
+          "ru": "Avant que нужно, если делает другой.",
+          "en": "Avant que is for somebody else."
+        },
+        "à": {
+          "ru": "Говорят avant de.",
+          "en": "You say avant de."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-007",
+      "kind": "word",
+      "before": "Je te prête la voiture à condition que tu ",
+      "after": " le plein.",
+      "options": [
+        "fais",
+        "feras",
+        "fasses"
+      ],
+      "accepted": [
+        "fasses"
+      ],
+      "translation": {
+        "ru": "Дам тебе машину, если заправишь полный бак.",
+        "en": "I will lend you the car on condition that you fill it up."
+      },
+      "reason": {
+        "ru": "После à condition que: fasses.",
+        "en": "After à condition que: fasses."
+      },
+      "mistakes": {
+        "fais": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "feras": {
+          "ru": "Это будущее.",
+          "en": "That is the future."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-008",
+      "kind": "word",
+      "before": "Il est entré sans que personne ne le ",
+      "after": ".",
+      "options": [
+        "voit",
+        "voie",
+        "voir"
+      ],
+      "accepted": [
+        "voie"
+      ],
+      "translation": {
+        "ru": "Он вошёл так, что его никто не увидел.",
+        "en": "He came in without anybody seeing him."
+      },
+      "reason": {
+        "ru": "После sans que: voie.",
+        "en": "After sans que: voie."
+      },
+      "mistakes": {
+        "voit": {
+          "ru": "Это обычная форма.",
+          "en": "That is the plain form."
+        },
+        "voir": {
+          "ru": "После que не форма из словаря.",
+          "en": "After que it is not the dictionary form."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-009",
+      "kind": "word",
+      "before": "Je prépare le dîner ",
+      "after": " les enfants font leurs devoirs.",
+      "options": [
+        "pendant que",
+        "pour que",
+        "avant que"
+      ],
+      "accepted": [
+        "pendant que"
+      ],
+      "translation": {
+        "ru": "Я готовлю ужин, пока дети делают уроки.",
+        "en": "I make dinner while the children do their homework."
+      },
+      "reason": {
+        "ru": "Font обычная форма: pendant que.",
+        "en": "Font is the plain form: pendant que."
+      },
+      "mistakes": {
+        "pour que": {
+          "ru": "Pour que берёт fassent.",
+          "en": "Pour que takes fassent."
+        },
+        "avant que": {
+          "ru": "Avant que берёт fassent.",
+          "en": "Avant que takes fassent."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-010",
+      "kind": "word",
+      "before": "Il a beaucoup dormi, et ",
+      "after": " il est encore fatigué.",
+      "options": [
+        "pourtant",
+        "bien que",
+        "pour que"
+      ],
+      "accepted": [
+        "pourtant"
+      ],
+      "translation": {
+        "ru": "Он много спал, и всё равно устал.",
+        "en": "He slept a lot, and yet he is still tired."
+      },
+      "reason": {
+        "ru": "После pourtant обычная форма: il est.",
+        "en": "After pourtant comes the plain form: il est."
+      },
+      "mistakes": {
+        "bien que": {
+          "ru": "Bien que берёт soit.",
+          "en": "Bien que takes soit."
+        },
+        "pour que": {
+          "ru": "Pour que берёт soit.",
+          "en": "Pour que takes soit."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-011",
+      "kind": "order",
+      "accepted": [
+        "Ferme la porte pour que le chat ne sorte pas."
+      ],
+      "extra": [
+        "sort"
+      ],
+      "translation": {
+        "ru": "Закрой дверь, чтобы кот не вышел.",
+        "en": "Close the door so that the cat does not get out."
+      },
+      "reason": {
+        "ru": "После pour que: sorte.",
+        "en": "After pour que: sorte."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-012",
+      "kind": "order",
+      "accepted": [
+        "Réfléchis bien avant de répondre."
+      ],
+      "extra": [
+        "que"
+      ],
+      "translation": {
+        "ru": "Хорошо подумай, прежде чем ответить.",
+        "en": "Think carefully before you answer."
+      },
+      "reason": {
+        "ru": "Тот же человек: avant de.",
+        "en": "The same person: avant de."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-013",
+      "kind": "correct",
+      "accepted": [
+        "Il travaille encore bien qu'il soit riche."
+      ],
+      "wrong": "Il travaille encore bien qu'il est riche.",
+      "translation": {
+        "ru": "Он всё ещё работает, хотя богат.",
+        "en": "He still works although he is rich."
+      },
+      "reason": {
+        "ru": "После bien que: soit.",
+        "en": "After bien que: soit."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-unt-014",
+      "kind": "translate",
+      "accepted": [
+        "Il est parti sans payer."
+      ],
+      "hint": "il, partir, sans, payer",
+      "translation": {
+        "ru": "Он ушёл не заплатив.",
+        "en": "He left without paying."
+      },
+      "reason": {
+        "ru": "Тот же человек: sans и форма из словаря.",
+        "en": "The same person: sans plus the dictionary form."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

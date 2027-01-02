@@ -1,0 +1,165 @@
+{
+  "skill": "fr.verb.before",
+  "name": "j'avais déjà mangé",
+  "title": {
+    "ru": "Ещё раньше",
+    "en": "Even earlier"
+  },
+  "idea": {
+    "text": {
+      "ru": "Если история уже в прошлом, а что-то случилось ещё раньше, поставь avoir или être в форму на -ais. Точно как английское had.",
+      "en": "When the story is already in the past and something happened even earlier, put avoir or être in the -ais form. Exactly like “had”."
+    },
+    "example": {
+      "text": "Quand je suis arrivé, le train [était parti].",
+      "translation": {
+        "ru": "Когда я пришёл, поезд уже ушёл.",
+        "en": "When I arrived, the train had left."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Случилось раньше другого.",
+        "en": "It happened before something else."
+      },
+      "example": {
+        "text": "J'[avais oublié] mes clés, alors j'ai sonné.",
+        "translation": {
+          "ru": "Я забыл ключи, поэтому позвонил в дверь.",
+          "en": "I had forgotten my keys, so I rang the bell."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Объяснить почему.",
+        "en": "To explain why."
+      },
+      "example": {
+        "text": "Elle était fatiguée : elle [avait mal dormi].",
+        "translation": {
+          "ru": "Она была уставшей: плохо спала.",
+          "en": "She was tired: she had slept badly."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Ещё никогда до того».",
+        "en": "“Never before that”."
+      },
+      "example": {
+        "text": "Je n'[avais] jamais [vu] la mer.",
+        "translation": {
+          "ru": "Я до этого никогда не видел моря.",
+          "en": "I had never seen the sea before."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Как собрать",
+        "en": "How to build it"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "я",
+            "en": "I"
+          },
+          "base": "manger",
+          "form": "j'[avais mangé]"
+        },
+        {
+          "who": {
+            "ru": "ты",
+            "en": "you"
+          },
+          "base": "finir",
+          "form": "tu [avais fini]"
+        },
+        {
+          "who": {
+            "ru": "он",
+            "en": "he"
+          },
+          "base": "partir",
+          "form": "il [était parti]"
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "she"
+          },
+          "base": "sortir",
+          "form": "elle [était sortie]"
+        },
+        {
+          "who": {
+            "ru": "мы",
+            "en": "we"
+          },
+          "base": "voir",
+          "form": "nous [avions vu]"
+        },
+        {
+          "who": {
+            "ru": "вы",
+            "en": "you"
+          },
+          "base": "dire",
+          "form": "vous [aviez dit]"
+        },
+        {
+          "who": {
+            "ru": "они",
+            "en": "they"
+          },
+          "base": "se lever",
+          "form": "ils [s'étaient levés]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Кто берёт être, берёт его и здесь: elle était venue.",
+        "en": "Verbs with être keep it here: elle était venue."
+      },
+      "example": {
+        "text": "Ils [étaient] déjà rentré[s].",
+        "translation": {
+          "ru": "Они уже вернулись домой.",
+          "en": "They had already gone home."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Déjà, jamais, encore встают в середину.",
+        "en": "Déjà, jamais, encore go in the middle."
+      },
+      "example": {
+        "text": "Il avait [déjà] payé.",
+        "translation": {
+          "ru": "Он уже заплатил.",
+          "en": "He had already paid."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/verbs/plus-que-parfait/formation",
+    "https://elon.io/grammar/french/verbs/plus-que-parfait/uses-anteriority"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

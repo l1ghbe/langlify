@@ -1,0 +1,180 @@
+{
+  "skill": "fr.sentence.questions",
+  "name": "est-ce que, parles-tu",
+  "title": {
+    "ru": "Три способа задать вопрос",
+    "en": "Three ways to ask a question"
+  },
+  "idea": {
+    "text": {
+      "ru": "Самый простой вопрос: та же фраза, но голос вверх. Est-ce que впереди делает вопрос ясным с первого слова.",
+      "en": "The easiest question is the same sentence with a rising voice. Est-ce que at the start makes it clear from the first word."
+    },
+    "example": {
+      "text": "[Est-ce que] tu parles allemand ?",
+      "translation": {
+        "ru": "Ты говоришь по-немецки?",
+        "en": "Do you speak German?"
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "В разговоре: голос вверх.",
+        "en": "In conversation: raise your voice."
+      },
+      "example": {
+        "text": "Tu aimes le jazz [?]",
+        "translation": {
+          "ru": "Ты любишь джаз?",
+          "en": "Do you like jazz?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Везде и всегда: est-ce que и обычный порядок слов.",
+        "en": "Anywhere: est-ce que and the normal word order."
+      },
+      "example": {
+        "text": "[Est-ce que] vous avez une table ?",
+        "translation": {
+          "ru": "У вас есть столик?",
+          "en": "Do you have a table?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Вежливо и в письме: глагол впереди, через дефис.",
+        "en": "Politely and in writing: the verb first, with a hyphen."
+      },
+      "example": {
+        "text": "[Avez-vous] une réservation ?",
+        "translation": {
+          "ru": "У вас есть бронь?",
+          "en": "Do you have a booking?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С вопросительным словом можно так же тремя способами.",
+        "en": "With a question word the three ways work too."
+      },
+      "example": {
+        "text": "Où [est-ce que] vous habitez ?",
+        "translation": {
+          "ru": "Где вы живёте?",
+          "en": "Where do you live?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Один вопрос, три способа",
+        "en": "One question, three ways"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "в разговоре",
+            "en": "in speech"
+          },
+          "form": "tu viens ?"
+        },
+        {
+          "who": {
+            "ru": "везде",
+            "en": "anywhere"
+          },
+          "form": "[est-ce que] tu viens ?"
+        },
+        {
+          "who": {
+            "ru": "вежливо, письменно",
+            "en": "polite, written"
+          },
+          "form": "[viens-tu] ?"
+        },
+        {
+          "who": {
+            "ru": "«куда» в разговоре",
+            "en": "“where” in speech"
+          },
+          "form": "tu vas [où] ?"
+        },
+        {
+          "who": {
+            "ru": "«куда» везде",
+            "en": "“where” anywhere"
+          },
+          "form": "où [est-ce que] tu vas ?"
+        },
+        {
+          "who": {
+            "ru": "«куда» вежливо",
+            "en": "“where”, polite"
+          },
+          "form": "où [vas-tu] ?"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Que перед гласной: qu'est-ce qu'il fait.",
+        "en": "Before a vowel que becomes qu': qu'est-ce qu'il fait."
+      },
+      "example": {
+        "text": "Est-ce [qu']elle travaille ici ?",
+        "translation": {
+          "ru": "Она здесь работает?",
+          "en": "Does she work here?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Если две гласные встретились, между ними ставят -t-: a-t-il, parle-t-elle.",
+        "en": "When two vowels meet, a -t- goes between: a-t-il, parle-t-elle."
+      },
+      "example": {
+        "text": "Y [a-t-il] un médecin ici ?",
+        "translation": {
+          "ru": "Здесь есть врач?",
+          "en": "Is there a doctor here?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "«Нет» на вопрос с «не» звучит как si: «да нет же, хочу».",
+        "en": "To say “yes” to a negative question use si."
+      },
+      "example": {
+        "text": "Tu ne viens pas ? — [Si] !",
+        "translation": {
+          "ru": "Ты не идёшь? — Иду!",
+          "en": "Are you not coming? — Yes, I am!"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/questions/three-forms-overview",
+    "https://elon.io/grammar/french/questions/est-ce-que-construction",
+    "https://elon.io/grammar/french/questions/inversion-rules",
+    "https://elon.io/grammar/french/syntax/t-euphonic",
+    "https://elon.io/grammar/french/adverbs/oui-non-si-bien"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

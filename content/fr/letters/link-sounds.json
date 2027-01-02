@@ -1,0 +1,193 @@
+{
+  "kind": "letters",
+  "skill": "fr.sounds.link",
+  "name": "l'ami, les‿amis",
+  "title": {
+    "ru": "Как слова сливаются",
+    "en": "How words flow together"
+  },
+  "about": {
+    "ru": "Французы не любят, когда две гласные встречаются. Поэтому одна буква пропадает, а молчащая вдруг звучит.",
+    "en": "French does not like two vowels to meet. So one letter drops out, or a silent one wakes up."
+  },
+  "groups": [
+    {
+      "title": {
+        "ru": "Гласная пропадает: апостроф",
+        "en": "A vowel drops out: the apostrophe"
+      },
+      "letters": [
+        {
+          "sign": "l'",
+          "sound": {
+            "ru": "le и la перед гласной и h",
+            "en": "le and la before a vowel or h"
+          },
+          "example": {
+            "text": "[l']hôtel",
+            "translation": {
+              "ru": "отель",
+              "en": "the hotel"
+            }
+          },
+          "note": {
+            "ru": "Le hôtel сказать нельзя.",
+            "en": "You cannot say le hôtel."
+          }
+        },
+        {
+          "sign": "j'",
+          "sound": {
+            "ru": "je перед гласной",
+            "en": "je before a vowel"
+          },
+          "example": {
+            "text": "[j']aime",
+            "translation": {
+              "ru": "я люблю",
+              "en": "I love"
+            }
+          }
+        },
+        {
+          "sign": "c'",
+          "sound": {
+            "ru": "ce перед est",
+            "en": "ce before est"
+          },
+          "example": {
+            "text": "[c']est",
+            "translation": {
+              "ru": "это",
+              "en": "it is"
+            }
+          }
+        },
+        {
+          "sign": "d', n', qu'",
+          "sound": {
+            "ru": "de, ne, que перед гласной",
+            "en": "de, ne, que before a vowel"
+          },
+          "example": {
+            "text": "pas [d']eau",
+            "translation": {
+              "ru": "нет воды",
+              "en": "no water"
+            }
+          },
+          "note": {
+            "ru": "Tu не сокращают: tu as.",
+            "en": "Tu keeps its u: tu as."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Молчащая буква звучит: связывание",
+        "en": "A silent letter wakes up: liaison"
+      },
+      "letters": [
+        {
+          "sign": "s, x → «з»",
+          "sound": {
+            "ru": "на стыке с гласной",
+            "en": "before a vowel"
+          },
+          "example": {
+            "text": "le[s] amis",
+            "translation": {
+              "ru": "друзья, «лезами»",
+              "en": "the friends, “lay-za-MEE”"
+            }
+          },
+          "note": {
+            "ru": "Отдельно les звучит «ле».",
+            "en": "On its own les is just “lay”."
+          }
+        },
+        {
+          "sign": "n",
+          "sound": {
+            "ru": "на стыке с гласной",
+            "en": "before a vowel"
+          },
+          "example": {
+            "text": "u[n] ami",
+            "translation": {
+              "ru": "друг, «энами»",
+              "en": "a friend, “uh-na-MEE”"
+            }
+          }
+        },
+        {
+          "sign": "t, d → «т»",
+          "sound": {
+            "ru": "на стыке с гласной",
+            "en": "before a vowel"
+          },
+          "example": {
+            "text": "un peti[t] hôtel",
+            "translation": {
+              "ru": "маленький отель, «пётитотель»",
+              "en": "a small hotel, “puh-tee-to-TEL”"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "ru": "Где связывать нельзя",
+        "en": "Where you never link"
+      },
+      "letters": [
+        {
+          "sign": "et",
+          "sound": {
+            "ru": "после et всегда пауза",
+            "en": "always a break after et"
+          },
+          "example": {
+            "text": "un café [et] un thé",
+            "translation": {
+              "ru": "кофе и чай",
+              "en": "a coffee and a tea"
+            }
+          }
+        },
+        {
+          "sign": "h aspiré",
+          "sound": {
+            "ru": "перед некоторыми h слова не сливаются",
+            "en": "before some words in h nothing links"
+          },
+          "example": {
+            "text": "[le] héros",
+            "translation": {
+              "ru": "герой",
+              "en": "the hero"
+            }
+          },
+          "note": {
+            "ru": "Иначе les héros звучало бы как les zéros, «нули».",
+            "en": "Otherwise les héros would sound like les zéros, “the zeros”."
+          }
+        }
+      ]
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/pronunciation/elision-and-contraction",
+    "https://elon.io/grammar/french/pronunciation/liaison-obligatory",
+    "https://elon.io/grammar/french/pronunciation/liaison-forbidden",
+    "https://elon.io/grammar/french/spelling/apostrophe-rules",
+    "https://elon.io/grammar/french/pronunciation/aspirated-vs-silent-h"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

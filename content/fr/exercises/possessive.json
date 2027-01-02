@@ -1,0 +1,469 @@
+{
+  "skill": "fr.article.possessive",
+  "sources": [
+    "https://elon.io/grammar/french/determiners/possessive-determiners",
+    "https://elon.io/grammar/french/determiners/mon-vs-ma-with-vowels"
+  ],
+  "exercises": [
+    {
+      "id": "fr-pos-001",
+      "kind": "word",
+      "before": "",
+      "after": " voiture est au garage.",
+      "options": [
+        "Mon",
+        "Mes",
+        "Ma"
+      ],
+      "accepted": [
+        "Ma"
+      ],
+      "translation": {
+        "ru": "Моя машина в гараже.",
+        "en": "My car is in the garage."
+      },
+      "reason": {
+        "ru": "Voiture это «она»: ma.",
+        "en": "Voiture is a “she” word: ma."
+      },
+      "mistakes": {
+        "Mon": {
+          "ru": "Mon для «он».",
+          "en": "Mon is for “he” words."
+        },
+        "Mes": {
+          "ru": "Mes для многих.",
+          "en": "Mes is for several."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-002",
+      "kind": "word",
+      "before": "Tu me donnes ",
+      "after": " numéro ?",
+      "options": [
+        "ta",
+        "ton",
+        "tes"
+      ],
+      "accepted": [
+        "ton"
+      ],
+      "translation": {
+        "ru": "Дашь мне свой номер?",
+        "en": "Will you give me your number?"
+      },
+      "reason": {
+        "ru": "Numéro это «он»: ton.",
+        "en": "Numéro is a “he” word: ton."
+      },
+      "mistakes": {
+        "ta": {
+          "ru": "Ta для «она».",
+          "en": "Ta is for “she” words."
+        },
+        "tes": {
+          "ru": "Номер один.",
+          "en": "There is one number."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-003",
+      "kind": "word",
+      "before": "Julie aime beaucoup ",
+      "after": " travail.",
+      "options": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "accepted": [
+        "son"
+      ],
+      "translation": {
+        "ru": "Жюли очень любит свою работу.",
+        "en": "Julie likes her job a lot."
+      },
+      "reason": {
+        "ru": "Travail это «он»: son, хотя Жюли «она».",
+        "en": "Travail is a “he” word: son, though Julie is a woman."
+      },
+      "mistakes": {
+        "sa": {
+          "ru": "Смотрим на работу, а не на Жюли.",
+          "en": "Look at the job, not at Julie."
+        },
+        "ses": {
+          "ru": "Работа одна.",
+          "en": "There is one job."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-004",
+      "kind": "word",
+      "before": "",
+      "after": " adresse est dans l'e-mail.",
+      "options": [
+        "Mon",
+        "Ma",
+        "Mes"
+      ],
+      "accepted": [
+        "Mon"
+      ],
+      "translation": {
+        "ru": "Мой адрес в письме.",
+        "en": "My address is in the email."
+      },
+      "reason": {
+        "ru": "Adresse это «она», но начинается с гласной: mon.",
+        "en": "Adresse is “she” but starts with a vowel: mon."
+      },
+      "mistakes": {
+        "Ma": {
+          "ru": "Ma перед гласной не говорят.",
+          "en": "You do not say ma before a vowel."
+        },
+        "Mes": {
+          "ru": "Адрес один.",
+          "en": "There is one address."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-005",
+      "kind": "word",
+      "before": "Marc a deux enfants. ",
+      "after": " enfants sont grands.",
+      "options": [
+        "Son",
+        "Sa",
+        "Ses"
+      ],
+      "accepted": [
+        "Ses"
+      ],
+      "translation": {
+        "ru": "У Марка двое детей. Его дети уже большие.",
+        "en": "Marc has two children. His children are grown up."
+      },
+      "reason": {
+        "ru": "Их двое: ses.",
+        "en": "There are two: ses."
+      },
+      "mistakes": {
+        "Son": {
+          "ru": "Son для одной вещи.",
+          "en": "Son is for one."
+        },
+        "Sa": {
+          "ru": "Sa для одной вещи.",
+          "en": "Sa is for one."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-006",
+      "kind": "word",
+      "before": "Nous adorons ",
+      "after": " appartement.",
+      "options": [
+        "nos",
+        "notre",
+        "mon"
+      ],
+      "accepted": [
+        "notre"
+      ],
+      "translation": {
+        "ru": "Мы обожаем нашу квартиру.",
+        "en": "We love our flat."
+      },
+      "reason": {
+        "ru": "Квартира одна: notre.",
+        "en": "There is one flat: notre."
+      },
+      "mistakes": {
+        "nos": {
+          "ru": "Nos для многих.",
+          "en": "Nos is for several."
+        },
+        "mon": {
+          "ru": "Мы, значит «наш».",
+          "en": "We, so “our”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-007",
+      "kind": "word",
+      "before": "Les voisins vendent ",
+      "after": " maison.",
+      "options": [
+        "leurs",
+        "leur",
+        "son"
+      ],
+      "accepted": [
+        "leur"
+      ],
+      "translation": {
+        "ru": "Соседи продают свой дом.",
+        "en": "The neighbours are selling their house."
+      },
+      "reason": {
+        "ru": "Дом один, хозяев несколько: leur.",
+        "en": "One house, several owners: leur."
+      },
+      "mistakes": {
+        "leurs": {
+          "ru": "Дом один, без s.",
+          "en": "There is one house: no s."
+        },
+        "son": {
+          "ru": "Son это «его» или «её», хозяин один.",
+          "en": "Son is “his” or “her”: one owner."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-008",
+      "kind": "word",
+      "before": "Madame, vous oubliez ",
+      "after": " gants !",
+      "options": [
+        "vos",
+        "votre",
+        "tes"
+      ],
+      "accepted": [
+        "vos"
+      ],
+      "translation": {
+        "ru": "Мадам, вы забыли перчатки!",
+        "en": "Madam, you are forgetting your gloves!"
+      },
+      "reason": {
+        "ru": "Перчаток две: vos.",
+        "en": "Two gloves: vos."
+      },
+      "mistakes": {
+        "votre": {
+          "ru": "Votre для одной вещи.",
+          "en": "Votre is for one thing."
+        },
+        "tes": {
+          "ru": "Madame это «вы».",
+          "en": "With madame it is vous."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-009",
+      "kind": "word",
+      "before": "Ils voyagent avec ",
+      "after": " trois chiens.",
+      "options": [
+        "leur",
+        "ses",
+        "leurs"
+      ],
+      "accepted": [
+        "leurs"
+      ],
+      "translation": {
+        "ru": "Они путешествуют со своими тремя собаками.",
+        "en": "They travel with their three dogs."
+      },
+      "reason": {
+        "ru": "Собак три: leurs.",
+        "en": "Three dogs: leurs."
+      },
+      "mistakes": {
+        "leur": {
+          "ru": "Leur для одной.",
+          "en": "Leur is for one."
+        },
+        "ses": {
+          "ru": "Ses это «его», хозяин один.",
+          "en": "Ses is “his” or “her”: one owner."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-010",
+      "kind": "word",
+      "before": "Où sont ",
+      "after": " lunettes ?",
+      "options": [
+        "mon",
+        "ma",
+        "mes"
+      ],
+      "accepted": [
+        "mes"
+      ],
+      "translation": {
+        "ru": "Где мои очки?",
+        "en": "Where are my glasses?"
+      },
+      "reason": {
+        "ru": "Lunettes всегда много: mes.",
+        "en": "Lunettes is always plural: mes."
+      },
+      "mistakes": {
+        "mon": {
+          "ru": "Mon для одной вещи.",
+          "en": "Mon is for one thing."
+        },
+        "ma": {
+          "ru": "Ma для одной вещи.",
+          "en": "Ma is for one thing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-011",
+      "kind": "order",
+      "accepted": [
+        "Son mari et ses fils sont en vacances."
+      ],
+      "extra": [
+        "sa"
+      ],
+      "translation": {
+        "ru": "Её муж и сыновья в отпуске.",
+        "en": "Her husband and her sons are on holiday."
+      },
+      "reason": {
+        "ru": "Муж один: son. Сыновей несколько: ses.",
+        "en": "One husband: son. Several sons: ses."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-012",
+      "kind": "order",
+      "accepted": [
+        "Votre passeport, s'il vous plaît, monsieur.",
+        "S'il vous plaît, monsieur, votre passeport.",
+        "Monsieur, votre passeport, s'il vous plaît."
+      ],
+      "extra": [
+        "vos"
+      ],
+      "translation": {
+        "ru": "Ваш паспорт, пожалуйста.",
+        "en": "Your passport, please, sir."
+      },
+      "reason": {
+        "ru": "Паспорт один: votre.",
+        "en": "One passport: votre."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-013",
+      "kind": "correct",
+      "accepted": [
+        "Mon école est fermée."
+      ],
+      "wrong": "Ma école est fermée.",
+      "translation": {
+        "ru": "Моя школа закрыта.",
+        "en": "My school is closed."
+      },
+      "reason": {
+        "ru": "École «она», но перед гласной mon.",
+        "en": "École is “she”, but before a vowel it is mon."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-pos-014",
+      "kind": "translate",
+      "accepted": [
+        "Ma mère travaille avec sa sœur."
+      ],
+      "hint": "mère, travailler, avec, sœur",
+      "translation": {
+        "ru": "Моя мама работает со своей сестрой.",
+        "en": "My mother works with her sister."
+      },
+      "reason": {
+        "ru": "Mère и sœur это «она»: ma, sa.",
+        "en": "Mère and sœur are “she”: ma, sa."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

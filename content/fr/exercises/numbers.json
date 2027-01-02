@@ -1,0 +1,504 @@
+{
+  "skill": "fr.words.numbers",
+  "sources": [
+    "https://elon.io/grammar/french/numbers/cardinal",
+    "https://elon.io/grammar/french/numbers/overview",
+    "https://elon.io/grammar/french/determiners/numerals-cardinal"
+  ],
+  "exercises": [
+    {
+      "id": "fr-num-001",
+      "kind": "word",
+      "before": "Dix et trois : ",
+      "after": ".",
+      "options": [
+        "trente",
+        "seize",
+        "treize"
+      ],
+      "accepted": [
+        "treize"
+      ],
+      "translation": {
+        "ru": "Десять и три: тринадцать.",
+        "en": "Ten and three is thirteen."
+      },
+      "reason": {
+        "ru": "Treize это 13.",
+        "en": "Treize is 13."
+      },
+      "mistakes": {
+        "trente": {
+          "ru": "Trente это 30.",
+          "en": "Trente is 30."
+        },
+        "seize": {
+          "ru": "Seize это 16.",
+          "en": "Seize is 16."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-002",
+      "kind": "word",
+      "before": "Dans une journée, il y a ",
+      "after": " heures.",
+      "options": [
+        "vingt-quatre",
+        "quarante-deux",
+        "quatorze"
+      ],
+      "accepted": [
+        "vingt-quatre"
+      ],
+      "translation": {
+        "ru": "В сутках двадцать четыре часа.",
+        "en": "There are twenty-four hours in a day."
+      },
+      "reason": {
+        "ru": "Vingt-quatre: двадцать-четыре.",
+        "en": "Vingt-quatre: twenty-four."
+      },
+      "mistakes": {
+        "quarante-deux": {
+          "ru": "Это 42.",
+          "en": "This is 42."
+        },
+        "quatorze": {
+          "ru": "Это 14.",
+          "en": "This is 14."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-003",
+      "kind": "word",
+      "before": "En France, on vote à ",
+      "after": " ans.",
+      "options": [
+        "huit",
+        "dix-huit",
+        "quatre-vingts"
+      ],
+      "accepted": [
+        "dix-huit"
+      ],
+      "translation": {
+        "ru": "Во Франции голосуют с восемнадцати лет.",
+        "en": "In France you can vote at eighteen."
+      },
+      "reason": {
+        "ru": "Dix-huit: десять-восемь.",
+        "en": "Dix-huit: ten-eight."
+      },
+      "mistakes": {
+        "huit": {
+          "ru": "Это 8.",
+          "en": "This is 8."
+        },
+        "quatre-vingts": {
+          "ru": "Это 80.",
+          "en": "This is 80."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-004",
+      "kind": "word",
+      "before": "Deux fois vingt-cinq : ",
+      "after": ".",
+      "options": [
+        "cinquante",
+        "quinze",
+        "cinq"
+      ],
+      "accepted": [
+        "cinquante"
+      ],
+      "translation": {
+        "ru": "Дважды двадцать пять: пятьдесят.",
+        "en": "Twice twenty-five is fifty."
+      },
+      "reason": {
+        "ru": "Cinquante это 50.",
+        "en": "Cinquante is 50."
+      },
+      "mistakes": {
+        "quinze": {
+          "ru": "Quinze это 15.",
+          "en": "Quinze is 15."
+        },
+        "cinq": {
+          "ru": "Cinq это 5.",
+          "en": "Cinq is 5."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-005",
+      "kind": "word",
+      "before": "Après vingt-neuf vient ",
+      "after": ".",
+      "options": [
+        "treize",
+        "trente",
+        "trois"
+      ],
+      "accepted": [
+        "trente"
+      ],
+      "translation": {
+        "ru": "После двадцати девяти идёт тридцать.",
+        "en": "After twenty-nine comes thirty."
+      },
+      "reason": {
+        "ru": "Trente это 30.",
+        "en": "Trente is 30."
+      },
+      "mistakes": {
+        "treize": {
+          "ru": "Treize это 13.",
+          "en": "Treize is 13."
+        },
+        "trois": {
+          "ru": "Trois это 3.",
+          "en": "Trois is 3."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-006",
+      "kind": "word",
+      "before": "Trente plus un : trente ",
+      "after": ".",
+      "options": [
+        "un",
+        "-un",
+        "et un"
+      ],
+      "accepted": [
+        "et un"
+      ],
+      "translation": {
+        "ru": "Тридцать плюс один: тридцать один.",
+        "en": "Thirty plus one is thirty-one."
+      },
+      "reason": {
+        "ru": "Перед un нужно et: trente et un.",
+        "en": "Before un you need et: trente et un."
+      },
+      "mistakes": {
+        "un": {
+          "ru": "Не хватает et.",
+          "en": "The et is missing."
+        },
+        "-un": {
+          "ru": "Et нужно и здесь: trente et un.",
+          "en": "You still need et: trente et un."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-007",
+      "kind": "word",
+      "before": "Février a ",
+      "after": " jours.",
+      "options": [
+        "trente-huit",
+        "vingt-huit",
+        "dix-huit"
+      ],
+      "accepted": [
+        "vingt-huit"
+      ],
+      "translation": {
+        "ru": "В феврале двадцать восемь дней.",
+        "en": "February has twenty-eight days."
+      },
+      "reason": {
+        "ru": "Vingt-huit это 28.",
+        "en": "Vingt-huit is 28."
+      },
+      "mistakes": {
+        "trente-huit": {
+          "ru": "Это 38.",
+          "en": "This is 38."
+        },
+        "dix-huit": {
+          "ru": "Это 18.",
+          "en": "This is 18."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-008",
+      "kind": "word",
+      "before": "Une équipe de foot a ",
+      "after": " joueurs.",
+      "options": [
+        "douze",
+        "un",
+        "onze"
+      ],
+      "accepted": [
+        "onze"
+      ],
+      "translation": {
+        "ru": "В футбольной команде одиннадцать игроков.",
+        "en": "A football team has eleven players."
+      },
+      "reason": {
+        "ru": "Onze это 11.",
+        "en": "Onze is 11."
+      },
+      "mistakes": {
+        "douze": {
+          "ru": "Douze это 12.",
+          "en": "Douze is 12."
+        },
+        "un": {
+          "ru": "Un это 1.",
+          "en": "Un is 1."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-009",
+      "kind": "word",
+      "before": "Trois fois vingt : ",
+      "after": ".",
+      "options": [
+        "soixante",
+        "seize",
+        "six"
+      ],
+      "accepted": [
+        "soixante"
+      ],
+      "translation": {
+        "ru": "Трижды двадцать: шестьдесят.",
+        "en": "Three times twenty is sixty."
+      },
+      "reason": {
+        "ru": "Soixante это 60.",
+        "en": "Soixante is 60."
+      },
+      "mistakes": {
+        "seize": {
+          "ru": "Seize это 16.",
+          "en": "Seize is 16."
+        },
+        "six": {
+          "ru": "Six это 6.",
+          "en": "Six is 6."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-010",
+      "kind": "word",
+      "before": "Quatre fois dix : ",
+      "after": ".",
+      "options": [
+        "quatorze",
+        "quatre",
+        "quarante"
+      ],
+      "accepted": [
+        "quarante"
+      ],
+      "translation": {
+        "ru": "Четырежды десять: сорок.",
+        "en": "Four times ten is forty."
+      },
+      "reason": {
+        "ru": "Quarante это 40.",
+        "en": "Quarante is 40."
+      },
+      "mistakes": {
+        "quatorze": {
+          "ru": "Quatorze это 14.",
+          "en": "Quatorze is 14."
+        },
+        "quatre": {
+          "ru": "Quatre это 4.",
+          "en": "Quatre is 4."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Au trente-deux.",
+        "À trente-deux ans.",
+        "Trente-deux euros."
+      ],
+      "accepted": [
+        "Au trente-deux."
+      ],
+      "say": "Vous êtes à quel numéro ?",
+      "translation": {
+        "ru": "Вы в каком номере, какой дом?",
+        "en": "What number are you at?"
+      },
+      "reason": {
+        "ru": "«В тридцать втором.» Так называют дом или комнату.",
+        "en": "“At thirty-two.” This is for a house or a room."
+      },
+      "mistakes": {
+        "À trente-deux ans.": {
+          "ru": "Это «В тридцать два года.»",
+          "en": "This says “At the age of thirty-two.”"
+        },
+        "Trente-deux euros.": {
+          "ru": "Это «Тридцать два евро.»",
+          "en": "This says “Thirty-two euros.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "À quinze heures.",
+        "Vingt-cinq.",
+        "Cinq euros."
+      ],
+      "accepted": [
+        "Vingt-cinq."
+      ],
+      "say": "Il y a combien d'élèves ?",
+      "translation": {
+        "ru": "Сколько учеников?",
+        "en": "How many pupils are there?"
+      },
+      "reason": {
+        "ru": "«Двадцать пять.»",
+        "en": "“Twenty-five.”"
+      },
+      "mistakes": {
+        "À quinze heures.": {
+          "ru": "Это «В пятнадцать часов.»",
+          "en": "This says “At three p.m.”"
+        },
+        "Cinq euros.": {
+          "ru": "Это «Пять евро.»",
+          "en": "This says “Five euros.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-013",
+      "kind": "listen",
+      "accepted": [
+        "Le bus cinquante-trois passe ici."
+      ],
+      "extra": [
+        "treize",
+        "cinq"
+      ],
+      "translation": {
+        "ru": "Здесь проходит пятьдесят третий автобус.",
+        "en": "The number fifty-three bus stops here."
+      },
+      "reason": {
+        "ru": "Cinquante-trois: пятьдесят-три.",
+        "en": "Cinquante-trois: fifty-three."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-num-014",
+      "kind": "listen",
+      "accepted": [
+        "Elle a quarante et un ans."
+      ],
+      "extra": [
+        "quatorze",
+        "en"
+      ],
+      "translation": {
+        "ru": "Ей сорок один год.",
+        "en": "She is forty-one."
+      },
+      "reason": {
+        "ru": "Et un: «и» перед один.",
+        "en": "Et un: the “and” before one."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

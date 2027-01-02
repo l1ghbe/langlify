@@ -1,0 +1,141 @@
+{
+  "skill": "fr.article.un",
+  "name": "un, une",
+  "title": {
+    "ru": "Какой-то один",
+    "en": "A, an, one"
+  },
+  "idea": {
+    "text": {
+      "ru": "Un и une говорят о вещи впервые: «какой-то один». Un для «он», une для «она».",
+      "en": "Un and une are “a” or “one”. Un goes with a “he” word, une with a “she” word."
+    },
+    "example": {
+      "text": "J'ai [un] chat et [une] tortue.",
+      "translation": {
+        "ru": "У меня есть кот и черепаха.",
+        "en": "I have a cat and a tortoise."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Просишь или называешь что-то впервые.",
+        "en": "You ask for something or name it for the first time."
+      },
+      "example": {
+        "text": "Je voudrais [un] thé.",
+        "translation": {
+          "ru": "Я бы хотел чай.",
+          "en": "I would like a tea."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Потом о той же вещи уже le, la.",
+        "en": "After that, the same thing takes le or la."
+      },
+      "example": {
+        "text": "C'est [un] restaurant. [Le] restaurant est petit.",
+        "translation": {
+          "ru": "Это ресторан. Ресторан маленький.",
+          "en": "It is a restaurant. The restaurant is small."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Это ещё и число «один».",
+        "en": "It is also the number one."
+      },
+      "example": {
+        "text": "[Une] baguette ou deux ?",
+        "translation": {
+          "ru": "Один багет или два?",
+          "en": "One baguette or two?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Какой-то и тот самый",
+        "en": "A and the"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "он",
+            "en": "he"
+          },
+          "base": "un livre",
+          "form": "[le] livre"
+        },
+        {
+          "who": {
+            "ru": "она",
+            "en": "she"
+          },
+          "base": "une chaise",
+          "form": "[la] chaise"
+        },
+        {
+          "who": {
+            "ru": "он, перед гласной",
+            "en": "he, before a vowel"
+          },
+          "base": "un ami",
+          "form": "[l']ami"
+        },
+        {
+          "who": {
+            "ru": "она, перед гласной",
+            "en": "she, before a vowel"
+          },
+          "base": "une amie",
+          "form": "[l']amie"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "В un перед гласной слышно n: un ami, «энами».",
+        "en": "Before a vowel you hear the n of un: “uh-na-MEE”."
+      },
+      "example": {
+        "text": "C'est [un] hôtel.",
+        "translation": {
+          "ru": "Это отель.",
+          "en": "It is a hotel."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "После «нет» un и une превращаются в de.",
+        "en": "After “not”, un and une turn into de."
+      },
+      "example": {
+        "text": "Je n'ai pas [de] voiture.",
+        "translation": {
+          "ru": "У меня нет машины.",
+          "en": "I do not have a car."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/articles/indefinite-un-une-des",
+    "https://elon.io/grammar/french/nouns/gender-overview"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

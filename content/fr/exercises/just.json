@@ -1,0 +1,468 @@
+{
+  "skill": "fr.verb.just",
+  "sources": [
+    "https://elon.io/grammar/french/verbs/periphrastic/passe-recent-venir-de",
+    "https://elon.io/grammar/french/verbs/periphrastic/etre-en-train-de"
+  ],
+  "exercises": [
+    {
+      "id": "fr-jus-001",
+      "kind": "word",
+      "before": "Tu arrives trop tard, le bus ",
+      "after": " de partir.",
+      "options": [
+        "est",
+        "va",
+        "vient"
+      ],
+      "accepted": [
+        "vient"
+      ],
+      "translation": {
+        "ru": "Ты опоздал, автобус только что ушёл.",
+        "en": "You are too late, the bus has just left."
+      },
+      "reason": {
+        "ru": "Только что: vient de.",
+        "en": "Just now: vient de."
+      },
+      "mistakes": {
+        "est": {
+          "ru": "Est de так не говорят.",
+          "en": "You do not say est de."
+        },
+        "va": {
+          "ru": "После va не бывает de.",
+          "en": "There is no de after va."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-002",
+      "kind": "word",
+      "before": "Ne fais pas de bruit, le bébé est en train ",
+      "after": " dormir.",
+      "options": [
+        "de",
+        "à",
+        "d'"
+      ],
+      "accepted": [
+        "de"
+      ],
+      "translation": {
+        "ru": "Не шуми, малыш спит.",
+        "en": "Don't make any noise, the baby is sleeping."
+      },
+      "reason": {
+        "ru": "En train de.",
+        "en": "En train de."
+      },
+      "mistakes": {
+        "à": {
+          "ru": "En train à не говорят.",
+          "en": "You do not say en train à."
+        },
+        "d'": {
+          "ru": "Dormir начинается с согласной.",
+          "en": "Dormir starts with a consonant."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-003",
+      "kind": "word",
+      "before": "Nous venons d'",
+      "after": " la nouvelle. Félicitations !",
+      "options": [
+        "apprenons",
+        "apprendre",
+        "appris"
+      ],
+      "accepted": [
+        "apprendre"
+      ],
+      "translation": {
+        "ru": "Мы только что узнали новость. Поздравляем!",
+        "en": "We have just heard the news. Congratulations!"
+      },
+      "reason": {
+        "ru": "После de форма из словаря.",
+        "en": "After de comes the dictionary form."
+      },
+      "mistakes": {
+        "apprenons": {
+          "ru": "Apprenons это «учим».",
+          "en": "Apprenons is “we learn”."
+        },
+        "appris": {
+          "ru": "Appris нужно после avoir.",
+          "en": "Appris goes with avoir."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-004",
+      "kind": "word",
+      "before": "Je te rappelle, je suis ",
+      "after": " conduire.",
+      "options": [
+        "en train de",
+        "venir de",
+        "en train"
+      ],
+      "accepted": [
+        "en train de"
+      ],
+      "translation": {
+        "ru": "Перезвоню, я сейчас за рулём.",
+        "en": "I will call you back, I am driving."
+      },
+      "reason": {
+        "ru": "Прямо сейчас: en train de.",
+        "en": "Right now: en train de."
+      },
+      "mistakes": {
+        "venir de": {
+          "ru": "Venir de не сочетается с suis.",
+          "en": "Venir de does not go with suis."
+        },
+        "en train": {
+          "ru": "Не хватает de.",
+          "en": "The de is missing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-005",
+      "kind": "word",
+      "before": "Mes parents ",
+      "after": " de déménager : ils habitent ici depuis lundi.",
+      "options": [
+        "vont",
+        "viennent",
+        "venaient"
+      ],
+      "accepted": [
+        "viennent"
+      ],
+      "translation": {
+        "ru": "Мои родители только что переехали: они живут здесь с понедельника.",
+        "en": "My parents have just moved: they have lived here since Monday."
+      },
+      "reason": {
+        "ru": "Только что: viennent de.",
+        "en": "Just now: viennent de."
+      },
+      "mistakes": {
+        "vont": {
+          "ru": "После vont не бывает de.",
+          "en": "There is no de after vont."
+        },
+        "venaient": {
+          "ru": "Venaient de значит «к тому моменту только что».",
+          "en": "Venaient de is “had just”, at some past moment."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-006",
+      "kind": "word",
+      "before": "Prends un parapluie, il ",
+      "after": " pleuvoir.",
+      "options": [
+        "vient de",
+        "est",
+        "va"
+      ],
+      "accepted": [
+        "va"
+      ],
+      "translation": {
+        "ru": "Возьми зонт, сейчас пойдёт дождь.",
+        "en": "Take an umbrella, it is going to rain."
+      },
+      "reason": {
+        "ru": "Вот-вот: va.",
+        "en": "About to: va."
+      },
+      "mistakes": {
+        "vient de": {
+          "ru": "Vient de значит, что дождь уже прошёл.",
+          "en": "Vient de would mean it has already rained."
+        },
+        "est": {
+          "ru": "Est не стоит перед pleuvoir.",
+          "en": "Est does not go before pleuvoir."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-007",
+      "kind": "word",
+      "before": "Attention, la peinture est fraîche, je viens ",
+      "after": " la porte.",
+      "options": [
+        "à peindre",
+        "de peindre",
+        "peindre"
+      ],
+      "accepted": [
+        "de peindre"
+      ],
+      "translation": {
+        "ru": "Осторожно, краска свежая, я только что покрасил дверь.",
+        "en": "Careful, the paint is wet, I have just painted the door."
+      },
+      "reason": {
+        "ru": "Venir de.",
+        "en": "Venir de."
+      },
+      "mistakes": {
+        "à peindre": {
+          "ru": "Нужно de, а не à.",
+          "en": "You need de, not à."
+        },
+        "peindre": {
+          "ru": "Без de это «иду красить».",
+          "en": "Without de it is “I am coming to paint”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-008",
+      "kind": "word",
+      "before": "Qu'est-ce que tu es en train de ",
+      "after": " ?",
+      "options": [
+        "lis",
+        "lu",
+        "lire"
+      ],
+      "accepted": [
+        "lire"
+      ],
+      "translation": {
+        "ru": "Что ты сейчас читаешь?",
+        "en": "What are you reading right now?"
+      },
+      "reason": {
+        "ru": "После de форма из словаря.",
+        "en": "After de comes the dictionary form."
+      },
+      "mistakes": {
+        "lis": {
+          "ru": "Lis это «читаешь».",
+          "en": "Lis is “you read”."
+        },
+        "lu": {
+          "ru": "Lu нужно после avoir.",
+          "en": "Lu goes with avoir."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-009",
+      "kind": "word",
+      "before": "Il ne peut pas répondre, il ",
+      "after": " en train de se doucher.",
+      "options": [
+        "est",
+        "a",
+        "vient"
+      ],
+      "accepted": [
+        "est"
+      ],
+      "translation": {
+        "ru": "Он не может ответить, он в душе.",
+        "en": "He cannot answer, he is having a shower."
+      },
+      "reason": {
+        "ru": "Être en train de.",
+        "en": "Être en train de."
+      },
+      "mistakes": {
+        "a": {
+          "ru": "С avoir так не говорят.",
+          "en": "Avoir does not work here."
+        },
+        "vient": {
+          "ru": "Venir берёт просто de.",
+          "en": "Venir just takes de."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-010",
+      "kind": "word",
+      "before": "Vous ",
+      "after": " de rater le directeur, il est sorti il y a deux minutes.",
+      "options": [
+        "allez",
+        "êtes",
+        "venez"
+      ],
+      "accepted": [
+        "venez"
+      ],
+      "translation": {
+        "ru": "Вы только что разминулись с директором, он вышел две минуты назад.",
+        "en": "You have just missed the manager, he went out two minutes ago."
+      },
+      "reason": {
+        "ru": "Только что: venez de.",
+        "en": "Just now: venez de."
+      },
+      "mistakes": {
+        "allez": {
+          "ru": "После allez не бывает de.",
+          "en": "There is no de after allez."
+        },
+        "êtes": {
+          "ru": "Êtes de так не говорят.",
+          "en": "You do not say êtes de."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-011",
+      "kind": "order",
+      "accepted": [
+        "On vient de finir les travaux."
+      ],
+      "extra": [
+        "fini"
+      ],
+      "translation": {
+        "ru": "Мы только что закончили ремонт.",
+        "en": "We have just finished the building work."
+      },
+      "reason": {
+        "ru": "После de форма из словаря.",
+        "en": "After de comes the dictionary form."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-012",
+      "kind": "order",
+      "accepted": [
+        "Elle est en train de préparer le dîner."
+      ],
+      "extra": [
+        "prépare"
+      ],
+      "translation": {
+        "ru": "Она как раз готовит ужин.",
+        "en": "She is making dinner right now."
+      },
+      "reason": {
+        "ru": "En train de и форма из словаря.",
+        "en": "En train de and the dictionary form."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-013",
+      "kind": "correct",
+      "accepted": [
+        "Je viens de recevoir ton message."
+      ],
+      "wrong": "Je viens de reçu ton message.",
+      "translation": {
+        "ru": "Я только что получил твоё сообщение.",
+        "en": "I have just got your message."
+      },
+      "reason": {
+        "ru": "После de форма из словаря.",
+        "en": "After de comes the dictionary form."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-jus-014",
+      "kind": "translate",
+      "accepted": [
+        "Ils viennent d'arriver.",
+        "Elles viennent d'arriver."
+      ],
+      "hint": "venir, arriver",
+      "translation": {
+        "ru": "Они только что приехали.",
+        "en": "They have just arrived."
+      },
+      "reason": {
+        "ru": "Venir de, перед гласной d'.",
+        "en": "Venir de, and d' before a vowel."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

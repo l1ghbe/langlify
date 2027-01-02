@@ -1,0 +1,470 @@
+{
+  "skill": "fr.sentence.celui",
+  "sources": [
+    "https://elon.io/grammar/french/pronouns/demonstrative/celui-celle",
+    "https://elon.io/grammar/french/pronouns/possessive/overview",
+    "https://elon.io/grammar/french/pronouns/interrogative/lequel-which"
+  ],
+  "exercises": [
+    {
+      "id": "fr-cel-001",
+      "kind": "word",
+      "before": "Ma voiture est en panne, on prend ",
+      "after": " ?",
+      "options": [
+        "le tien",
+        "ta",
+        "la tienne"
+      ],
+      "accepted": [
+        "la tienne"
+      ],
+      "translation": {
+        "ru": "Моя машина сломалась, поедем на твоей?",
+        "en": "My car has broken down, shall we take yours?"
+      },
+      "reason": {
+        "ru": "Voiture это «она»: la tienne.",
+        "en": "Voiture is a “she” word: la tienne."
+      },
+      "mistakes": {
+        "le tien": {
+          "ru": "Le tien для «он».",
+          "en": "Le tien is for “he” words."
+        },
+        "ta": {
+          "ru": "Ta стоит перед предметом.",
+          "en": "Ta goes before a thing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-002",
+      "kind": "word",
+      "before": "Quelle robe ? ",
+      "after": " de la vitrine.",
+      "options": [
+        "Celui",
+        "Celle",
+        "Cette"
+      ],
+      "accepted": [
+        "Celle"
+      ],
+      "translation": {
+        "ru": "Какое платье? То, что в витрине.",
+        "en": "Which dress? The one in the window."
+      },
+      "reason": {
+        "ru": "Robe это «она»: celle.",
+        "en": "Robe is a “she” word: celle."
+      },
+      "mistakes": {
+        "Celui": {
+          "ru": "Celui для «он».",
+          "en": "Celui is for “he” words."
+        },
+        "Cette": {
+          "ru": "Cette стоит перед предметом.",
+          "en": "Cette goes before a thing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-003",
+      "kind": "word",
+      "before": "Il y a deux vins. ",
+      "after": " veux-tu goûter ?",
+      "options": [
+        "Lequel",
+        "Laquelle",
+        "Quel"
+      ],
+      "accepted": [
+        "Lequel"
+      ],
+      "translation": {
+        "ru": "Есть два вина. Какое хочешь попробовать?",
+        "en": "There are two wines. Which one would you like to taste?"
+      },
+      "reason": {
+        "ru": "Vin это «он»: lequel.",
+        "en": "Vin is a “he” word: lequel."
+      },
+      "mistakes": {
+        "Laquelle": {
+          "ru": "Laquelle для «она».",
+          "en": "Laquelle is for “she” words."
+        },
+        "Quel": {
+          "ru": "Quel стоит перед предметом.",
+          "en": "Quel goes before a thing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-004",
+      "kind": "word",
+      "before": "Mes enfants sont plus bruyants que ",
+      "after": ".",
+      "options": [
+        "les vôtres",
+        "le vôtre",
+        "vos"
+      ],
+      "accepted": [
+        "les vôtres"
+      ],
+      "translation": {
+        "ru": "Мои дети шумнее ваших.",
+        "en": "My children are noisier than yours."
+      },
+      "reason": {
+        "ru": "Детей несколько: les vôtres.",
+        "en": "Several children: les vôtres."
+      },
+      "mistakes": {
+        "le vôtre": {
+          "ru": "Le vôtre об одном.",
+          "en": "Le vôtre is for one."
+        },
+        "vos": {
+          "ru": "Vos стоит перед предметом.",
+          "en": "Vos goes before a noun."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-005",
+      "kind": "word",
+      "before": "",
+      "after": " qui arrivent tôt ont les meilleures places.",
+      "options": [
+        "Celui",
+        "Ces",
+        "Ceux"
+      ],
+      "accepted": [
+        "Ceux"
+      ],
+      "translation": {
+        "ru": "Кто приходит рано, получает лучшие места.",
+        "en": "Those who come early get the best seats."
+      },
+      "reason": {
+        "ru": "Arrivent: их много, ceux.",
+        "en": "Arrivent means several: ceux."
+      },
+      "mistakes": {
+        "Celui": {
+          "ru": "Celui берёт arrive.",
+          "en": "Celui takes arrive."
+        },
+        "Ces": {
+          "ru": "Ces стоит перед предметом.",
+          "en": "Ces goes before a thing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-006",
+      "kind": "word",
+      "before": "Ces lunettes sont à toi ? — Non, ",
+      "after": " sont rouges.",
+      "options": [
+        "les miens",
+        "les miennes",
+        "la mienne"
+      ],
+      "accepted": [
+        "les miennes"
+      ],
+      "translation": {
+        "ru": "Это твои очки? — Нет, мои красные.",
+        "en": "Are these glasses yours? — No, mine are red."
+      },
+      "reason": {
+        "ru": "Lunettes это «она» и много.",
+        "en": "Lunettes is “she” and several."
+      },
+      "mistakes": {
+        "les miens": {
+          "ru": "Les miens для «он».",
+          "en": "Les miens is for “he” words."
+        },
+        "la mienne": {
+          "ru": "La mienne для одной.",
+          "en": "La mienne is for one."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-007",
+      "kind": "word",
+      "before": "Ce parapluie est à ",
+      "after": " ?",
+      "options": [
+        "il",
+        "lui",
+        "son"
+      ],
+      "accepted": [
+        "lui"
+      ],
+      "translation": {
+        "ru": "Этот зонт его?",
+        "en": "Is this umbrella his?"
+      },
+      "reason": {
+        "ru": "После à: lui.",
+        "en": "After à: lui."
+      },
+      "mistakes": {
+        "il": {
+          "ru": "Il это «он делает».",
+          "en": "Il is the one who does it."
+        },
+        "son": {
+          "ru": "Son стоит перед предметом.",
+          "en": "Son goes before a thing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-008",
+      "kind": "word",
+      "before": "J'aime ces deux photos. ",
+      "after": " est la plus belle ?",
+      "options": [
+        "Laquelle",
+        "Lesquelles",
+        "Lequel"
+      ],
+      "accepted": [
+        "Laquelle"
+      ],
+      "translation": {
+        "ru": "Мне нравятся обе фотографии. Какая красивее?",
+        "en": "I like both photos. Which one is more beautiful?"
+      },
+      "reason": {
+        "ru": "Est: одна, laquelle.",
+        "en": "Est means one: laquelle."
+      },
+      "mistakes": {
+        "Lesquelles": {
+          "ru": "Lesquelles берёт sont.",
+          "en": "Lesquelles takes sont."
+        },
+        "Lequel": {
+          "ru": "Lequel для «он».",
+          "en": "Lequel is for “he” words."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-009",
+      "kind": "word",
+      "before": "Notre jardin est petit, ",
+      "after": " est immense.",
+      "options": [
+        "la leur",
+        "leur",
+        "le leur"
+      ],
+      "accepted": [
+        "le leur"
+      ],
+      "translation": {
+        "ru": "У нас маленький сад, у них огромный.",
+        "en": "Our garden is small, theirs is huge."
+      },
+      "reason": {
+        "ru": "Jardin это «он»: le leur.",
+        "en": "Jardin is a “he” word: le leur."
+      },
+      "mistakes": {
+        "la leur": {
+          "ru": "La leur для «она».",
+          "en": "La leur is for “she” words."
+        },
+        "leur": {
+          "ru": "Без le это «их» перед предметом.",
+          "en": "Without le it goes before a thing."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-010",
+      "kind": "word",
+      "before": "Je ne veux pas ce gâteau-ci, je veux ",
+      "after": ".",
+      "options": [
+        "celui",
+        "cela-là",
+        "celui-là"
+      ],
+      "accepted": [
+        "celui-là"
+      ],
+      "translation": {
+        "ru": "Я хочу не это пирожное, а вон то.",
+        "en": "I do not want this cake, I want that one."
+      },
+      "reason": {
+        "ru": "Вон тот: celui-là.",
+        "en": "That one: celui-là."
+      },
+      "mistakes": {
+        "celui": {
+          "ru": "Celui один не стоит.",
+          "en": "Celui cannot stand alone."
+        },
+        "cela-là": {
+          "ru": "Такого слова нет.",
+          "en": "There is no such word."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-011",
+      "kind": "order",
+      "accepted": [
+        "Ta chambre est plus claire que la mienne."
+      ],
+      "extra": [
+        "ma"
+      ],
+      "translation": {
+        "ru": "Твоя комната светлее моей.",
+        "en": "Your room is brighter than mine."
+      },
+      "reason": {
+        "ru": "Chambre это «она»: la mienne.",
+        "en": "Chambre is a “she” word: la mienne."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-012",
+      "kind": "order",
+      "accepted": [
+        "C'est celui que je cherchais."
+      ],
+      "extra": [
+        "ce"
+      ],
+      "translation": {
+        "ru": "Это тот, который я искал.",
+        "en": "It is the one I was looking for."
+      },
+      "reason": {
+        "ru": "После celui: que.",
+        "en": "After celui comes que."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-013",
+      "kind": "correct",
+      "accepted": [
+        "Mes clés sont ici, où sont les tiennes ?"
+      ],
+      "wrong": "Mes clés sont ici, où sont les tiens ?",
+      "translation": {
+        "ru": "Мои ключи здесь, а где твои?",
+        "en": "My keys are here, where are yours?"
+      },
+      "reason": {
+        "ru": "Clé это «она»: les tiennes.",
+        "en": "Clé is a “she” word: les tiennes."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-cel-014",
+      "kind": "translate",
+      "accepted": [
+        "Cette place est à moi.",
+        "Cette place est la mienne.",
+        "C'est ma place."
+      ],
+      "hint": "place, être, à moi",
+      "translation": {
+        "ru": "Это место моё.",
+        "en": "This seat is mine."
+      },
+      "reason": {
+        "ru": "À moi или la mienne.",
+        "en": "À moi or la mienne."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

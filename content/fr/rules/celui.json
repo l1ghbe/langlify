@@ -1,0 +1,187 @@
+{
+  "skill": "fr.sentence.celui",
+  "name": "celui, le mien, lequel",
+  "title": {
+    "ru": "Тот, мой, который из них",
+    "en": "The one, mine, which one"
+  },
+  "idea": {
+    "text": {
+      "ru": "Предмет уже назван, повторять не нужно. Остаётся одно слово, и оно помнит, «он» это или «она».",
+      "en": "The thing has been named already. One word replaces it, and it remembers whether it was “he” or “she”."
+    },
+    "example": {
+      "text": "Ton sac est noir, [le mien] est bleu.",
+      "translation": {
+        "ru": "Твоя сумка чёрная, моя синяя.",
+        "en": "Your bag is black, mine is blue."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Тот, что: celui qui, celui de.",
+        "en": "The one that, the one of: celui qui, celui de."
+      },
+      "example": {
+        "text": "[Celui] de Paul est neuf.",
+        "translation": {
+          "ru": "Тот, что у Поля, новый.",
+          "en": "Paul's is new."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Этот или тот: celui-ci, celui-là.",
+        "en": "This one, that one: celui-ci, celui-là."
+      },
+      "example": {
+        "text": "Je prends [celle-là].",
+        "translation": {
+          "ru": "Я возьму вон ту.",
+          "en": "I will take that one."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Мой, твой без предмета: le mien, le tien.",
+        "en": "Mine, yours: le mien, le tien."
+      },
+      "example": {
+        "text": "C'est [la tienne] ?",
+        "translation": {
+          "ru": "Это твоя?",
+          "en": "Is it yours?"
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Какой из них: lequel.",
+        "en": "Which one: lequel."
+      },
+      "example": {
+        "text": "[Lequel] préfères-tu ?",
+        "translation": {
+          "ru": "Какой тебе больше нравится?",
+          "en": "Which one do you prefer?"
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Он, она, много",
+        "en": "He, she, several"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "тот",
+            "en": "the one"
+          },
+          "base": "ce train, cette rue",
+          "form": "[celui], [celle], [ceux], [celles]"
+        },
+        {
+          "who": {
+            "ru": "какой из",
+            "en": "which one"
+          },
+          "base": "quel train, quelle rue",
+          "form": "[lequel], [laquelle], [lesquels], [lesquelles]"
+        },
+        {
+          "who": {
+            "ru": "мой",
+            "en": "mine"
+          },
+          "base": "mon, ma, mes",
+          "form": "[le mien], [la mienne], [les miens], [les miennes]"
+        },
+        {
+          "who": {
+            "ru": "твой",
+            "en": "yours"
+          },
+          "base": "ton, ta, tes",
+          "form": "[le tien], [la tienne], [les tiens], [les tiennes]"
+        },
+        {
+          "who": {
+            "ru": "его, её",
+            "en": "his, hers"
+          },
+          "base": "son, sa, ses",
+          "form": "[le sien], [la sienne], [les siens], [les siennes]"
+        },
+        {
+          "who": {
+            "ru": "наш",
+            "en": "ours"
+          },
+          "base": "notre, nos",
+          "form": "[le nôtre], [la nôtre], [les nôtres]"
+        },
+        {
+          "who": {
+            "ru": "ваш",
+            "en": "yours"
+          },
+          "base": "votre, vos",
+          "form": "[le vôtre], [la vôtre], [les vôtres]"
+        },
+        {
+          "who": {
+            "ru": "их",
+            "en": "theirs"
+          },
+          "base": "leur, leurs",
+          "form": "[le leur], [la leur], [les leurs]"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Проще: c'est à moi, c'est à lui.",
+        "en": "The easy way: c'est à moi, c'est à lui."
+      },
+      "example": {
+        "text": "Ce stylo est [à] moi.",
+        "translation": {
+          "ru": "Эта ручка моя.",
+          "en": "This pen is mine."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Celui один не живёт: после него всегда qui, que, de, -ci или -là.",
+        "en": "Celui never stands alone: qui, que, de, -ci or -là must follow."
+      },
+      "example": {
+        "text": "Prends [celui-ci].",
+        "translation": {
+          "ru": "Возьми этот.",
+          "en": "Take this one."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/pronouns/demonstrative/celui-celle",
+    "https://elon.io/grammar/french/pronouns/possessive/overview",
+    "https://elon.io/grammar/french/pronouns/interrogative/lequel-which"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

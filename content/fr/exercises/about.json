@@ -1,0 +1,504 @@
+{
+  "skill": "fr.words.about",
+  "sources": [
+    "https://elon.io/grammar/french/pragmatics/introductions",
+    "https://elon.io/grammar/french/expressions/with-avoir",
+    "https://elon.io/grammar/french/verbs/present-indicative/venir-tenir"
+  ],
+  "exercises": [
+    {
+      "id": "fr-abt-001",
+      "kind": "word",
+      "before": "Ma fille a dix ",
+      "after": ".",
+      "options": [
+        "âge",
+        "nom",
+        "ans"
+      ],
+      "accepted": [
+        "ans"
+      ],
+      "translation": {
+        "ru": "Моей дочери десять лет.",
+        "en": "My daughter is ten."
+      },
+      "reason": {
+        "ru": "После числа ans.",
+        "en": "After a number you say ans."
+      },
+      "mistakes": {
+        "âge": {
+          "ru": "Âge это «возраст», его не считают.",
+          "en": "Âge is “age”; you do not count it."
+        },
+        "nom": {
+          "ru": "Nom это фамилия.",
+          "en": "Nom is a surname."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-002",
+      "kind": "word",
+      "before": "Nous ",
+      "after": " dans un petit appartement.",
+      "options": [
+        "habitons",
+        "avons",
+        "apprenons"
+      ],
+      "accepted": [
+        "habitons"
+      ],
+      "translation": {
+        "ru": "Мы живём в маленькой квартире.",
+        "en": "We live in a small flat."
+      },
+      "reason": {
+        "ru": "Habiter это «жить где-то».",
+        "en": "Habiter is “to live somewhere”."
+      },
+      "mistakes": {
+        "avons": {
+          "ru": "Avons это «у нас есть», без dans.",
+          "en": "Avons is “we have”, with no dans."
+        },
+        "apprenons": {
+          "ru": "Apprendre это «учить».",
+          "en": "Apprendre is “to learn”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-003",
+      "kind": "word",
+      "before": "Quel ",
+      "after": " a votre fils ? — Six ans.",
+      "options": [
+        "an",
+        "âge",
+        "prénom"
+      ],
+      "accepted": [
+        "âge"
+      ],
+      "translation": {
+        "ru": "Сколько лет вашему сыну? — Шесть.",
+        "en": "How old is your son? — Six."
+      },
+      "reason": {
+        "ru": "Quel âge: «какой возраст».",
+        "en": "Quel âge: “what age”."
+      },
+      "mistakes": {
+        "an": {
+          "ru": "Вопрос задают с âge, ответ с ans.",
+          "en": "You ask with âge and answer with ans."
+        },
+        "prénom": {
+          "ru": "«Шесть» это не имя.",
+          "en": "“Six” is not a first name."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-004",
+      "kind": "word",
+      "before": "Il ",
+      "after": " comme cuisinier dans un hôtel.",
+      "options": [
+        "travaille",
+        "habite",
+        "vient"
+      ],
+      "accepted": [
+        "travaille"
+      ],
+      "translation": {
+        "ru": "Он работает поваром в отеле.",
+        "en": "He works as a cook in a hotel."
+      },
+      "reason": {
+        "ru": "Travailler comme: «работать кем-то».",
+        "en": "Travailler comme: “to work as”."
+      },
+      "mistakes": {
+        "habite": {
+          "ru": "Habiter это «жить».",
+          "en": "Habiter is “to live”."
+        },
+        "vient": {
+          "ru": "Venir это «приходить».",
+          "en": "Venir is “to come”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-005",
+      "kind": "word",
+      "before": "Paul n'est pas marié. Il est ",
+      "after": ".",
+      "options": [
+        "étudiant",
+        "célibataire",
+        "enchanté"
+      ],
+      "accepted": [
+        "célibataire"
+      ],
+      "translation": {
+        "ru": "Поль не женат. Он холост.",
+        "en": "Paul is not married. He is single."
+      },
+      "reason": {
+        "ru": "Célibataire это «не женат».",
+        "en": "Célibataire is “single”."
+      },
+      "mistakes": {
+        "étudiant": {
+          "ru": "Студент может быть и женат.",
+          "en": "A student can be married too."
+        },
+        "enchanté": {
+          "ru": "Enchanté это «приятно познакомиться».",
+          "en": "Enchanté is “pleased to meet you”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-006",
+      "kind": "word",
+      "before": "Votre ",
+      "after": ", s'il vous plaît ? — Martin. M, A, R, T, I, N.",
+      "options": [
+        "âge",
+        "métier",
+        "nom"
+      ],
+      "accepted": [
+        "nom"
+      ],
+      "translation": {
+        "ru": "Ваша фамилия? — Мартен, по буквам М, А, Р, Т, И, Н.",
+        "en": "Your surname, please? — Martin. M, A, R, T, I, N."
+      },
+      "reason": {
+        "ru": "По буквам диктуют фамилию: nom.",
+        "en": "You spell a surname: nom."
+      },
+      "mistakes": {
+        "âge": {
+          "ru": "Âge это возраст.",
+          "en": "Âge is your age."
+        },
+        "métier": {
+          "ru": "Métier это профессия.",
+          "en": "Métier is your job."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-007",
+      "kind": "word",
+      "before": "J'",
+      "after": " le français depuis un mois.",
+      "options": [
+        "habite",
+        "apprends",
+        "ai"
+      ],
+      "accepted": [
+        "apprends"
+      ],
+      "translation": {
+        "ru": "Я учу французский месяц.",
+        "en": "I have been learning French for a month."
+      },
+      "reason": {
+        "ru": "Apprendre это «учить».",
+        "en": "Apprendre is “to learn”."
+      },
+      "mistakes": {
+        "habite": {
+          "ru": "Habiter это «жить».",
+          "en": "Habiter is “to live”."
+        },
+        "ai": {
+          "ru": "Ai это «имею».",
+          "en": "Ai is “have”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-008",
+      "kind": "word",
+      "before": "J'ai de la fièvre. Je cherche un ",
+      "after": ".",
+      "options": [
+        "serveur",
+        "métier",
+        "médecin"
+      ],
+      "accepted": [
+        "médecin"
+      ],
+      "translation": {
+        "ru": "У меня температура. Я ищу врача.",
+        "en": "I have a fever. I am looking for a doctor."
+      },
+      "reason": {
+        "ru": "Médecin это врач.",
+        "en": "Un médecin is a doctor."
+      },
+      "mistakes": {
+        "serveur": {
+          "ru": "Serveur это официант.",
+          "en": "Un serveur is a waiter."
+        },
+        "métier": {
+          "ru": "Métier это профессия.",
+          "en": "Un métier is a job."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-009",
+      "kind": "word",
+      "before": "Voici Julie. — ",
+      "after": ", Julie ! Moi, c'est Anna.",
+      "options": [
+        "Enchantée",
+        "Mariée",
+        "Étudiante"
+      ],
+      "accepted": [
+        "Enchantée"
+      ],
+      "translation": {
+        "ru": "Это Жюли. — Очень приятно, Жюли! Я Анна.",
+        "en": "This is Julie. — Pleased to meet you, Julie! I am Anna."
+      },
+      "reason": {
+        "ru": "Так отвечают при знакомстве.",
+        "en": "This is what you say when you meet."
+      },
+      "mistakes": {
+        "Mariée": {
+          "ru": "Mariée это «замужем».",
+          "en": "Mariée is “married”."
+        },
+        "Étudiante": {
+          "ru": "Étudiante это «студентка».",
+          "en": "Étudiante is “a student”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-010",
+      "kind": "word",
+      "before": "Je ",
+      "after": " du Brésil, mais j'habite à Lille.",
+      "options": [
+        "travaille",
+        "parle",
+        "viens"
+      ],
+      "accepted": [
+        "viens"
+      ],
+      "translation": {
+        "ru": "Я из Бразилии, но живу в Лилле.",
+        "en": "I come from Brazil, but I live in Lille."
+      },
+      "reason": {
+        "ru": "Venir de: «быть родом из».",
+        "en": "Venir de: “to come from”."
+      },
+      "mistakes": {
+        "travaille": {
+          "ru": "Travailler это «работать».",
+          "en": "Travailler is “to work”."
+        },
+        "parle": {
+          "ru": "Parler de это «говорить о».",
+          "en": "Parler de is “to talk about”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Je suis médecin.",
+        "J'ai trente ans.",
+        "Je suis marié."
+      ],
+      "accepted": [
+        "Je suis médecin."
+      ],
+      "say": "Vous faites quoi dans la vie ?",
+      "translation": {
+        "ru": "Кем вы работаете?",
+        "en": "What do you do for a living?"
+      },
+      "reason": {
+        "ru": "«Я врач.» Так спрашивают о работе.",
+        "en": "“I am a doctor.” This question is about your job."
+      },
+      "mistakes": {
+        "J'ai trente ans.": {
+          "ru": "Это «Мне тридцать лет.»",
+          "en": "This says “I am thirty.”"
+        },
+        "Je suis marié.": {
+          "ru": "Это «Я женат.»",
+          "en": "This says “I am married.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "À dix heures.",
+        "Vingt-deux ans.",
+        "Oui, c'est moi."
+      ],
+      "accepted": [
+        "Vingt-deux ans."
+      ],
+      "say": "Tu as quel âge ?",
+      "translation": {
+        "ru": "Сколько тебе лет?",
+        "en": "How old are you?"
+      },
+      "reason": {
+        "ru": "«Двадцать два года.»",
+        "en": "“Twenty-two.”"
+      },
+      "mistakes": {
+        "À dix heures.": {
+          "ru": "Это «В десять часов.»",
+          "en": "This says “At ten o'clock.”"
+        },
+        "Oui, c'est moi.": {
+          "ru": "Это «Да, это я.»",
+          "en": "This says “Yes, that is me.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-013",
+      "kind": "listen",
+      "accepted": [
+        "J'habite à Bordeaux avec mon mari."
+      ],
+      "extra": [
+        "habites",
+        "mes"
+      ],
+      "translation": {
+        "ru": "Я живу в Бордо с мужем.",
+        "en": "I live in Bordeaux with my husband."
+      },
+      "reason": {
+        "ru": "Habiter à и город. H молчит: j'habite.",
+        "en": "Habiter à plus a town. The h is silent: j'habite."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-abt-014",
+      "kind": "listen",
+      "accepted": [
+        "Elle est étudiante et elle a vingt ans."
+      ],
+      "extra": [
+        "étudiant",
+        "et"
+      ],
+      "translation": {
+        "ru": "Она студентка, и ей двадцать лет.",
+        "en": "She is a student and she is twenty."
+      },
+      "reason": {
+        "ru": "Étudiante: в конце слышно t.",
+        "en": "Étudiante: you hear the t at the end."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

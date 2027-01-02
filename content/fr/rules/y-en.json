@@ -1,0 +1,171 @@
+{
+  "skill": "fr.sentence.yen",
+  "name": "y, en",
+  "title": {
+    "ru": "Туда и оттуда, об этом",
+    "en": "There, and some of it"
+  },
+  "idea": {
+    "text": {
+      "ru": "Y заменяет всё, что с à, en, chez, dans. En заменяет всё, что с de. По-русски это часто просто пропускают.",
+      "en": "Y stands for anything with à, en, chez, dans. En stands for anything with de. English often just drops it."
+    },
+    "example": {
+      "text": "J'[y] vais demain.",
+      "translation": {
+        "ru": "Я еду туда завтра.",
+        "en": "I am going there tomorrow."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Место: y.",
+        "en": "A place: y."
+      },
+      "example": {
+        "text": "On [y] mange bien.",
+        "translation": {
+          "ru": "Там хорошо кормят.",
+          "en": "The food is good there."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сколько: en. Число остаётся.",
+        "en": "How many: en, and the number stays."
+      },
+      "example": {
+        "text": "Des frères ? J'[en] ai deux.",
+        "translation": {
+          "ru": "Братья? У меня их двое.",
+          "en": "Brothers? I have two."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Сколько-то и «нет»: en.",
+        "en": "Some, or none: en."
+      },
+      "example": {
+        "text": "Du lait ? Il n'y [en] a plus.",
+        "translation": {
+          "ru": "Молоко? Больше нет.",
+          "en": "Milk? There is none left."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Об этом: en parler. Думать об этом: y penser.",
+        "en": "About it: en parler. To think about it: y penser."
+      },
+      "example": {
+        "text": "J'[y] pense souvent.",
+        "translation": {
+          "ru": "Я часто об этом думаю.",
+          "en": "I often think about it."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Что заменяют",
+        "en": "What they replace"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "место",
+            "en": "a place"
+          },
+          "base": "je vais à la gare",
+          "form": "j'[y] vais"
+        },
+        {
+          "who": {
+            "ru": "внутри",
+            "en": "inside"
+          },
+          "base": "la clé est dans le sac",
+          "form": "elle [y] est"
+        },
+        {
+          "who": {
+            "ru": "у кого-то",
+            "en": "at somebody's"
+          },
+          "base": "je suis chez Anna",
+          "form": "j'[y] suis"
+        },
+        {
+          "who": {
+            "ru": "сколько-то",
+            "en": "some"
+          },
+          "base": "je veux du café",
+          "form": "j'[en] veux"
+        },
+        {
+          "who": {
+            "ru": "число",
+            "en": "a number"
+          },
+          "base": "j'ai trois chats",
+          "form": "j'[en] ai trois"
+        },
+        {
+          "who": {
+            "ru": "de после глагола",
+            "en": "de after a verb"
+          },
+          "base": "j'ai besoin d'aide",
+          "form": "j'[en] ai besoin"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Не забудь en с числом: «j'ai deux» звучит оборванно.",
+        "en": "Do not drop en with a number: “j'ai deux” sounds cut off."
+      },
+      "example": {
+        "text": "J'[en] prends trois.",
+        "translation": {
+          "ru": "Возьму три.",
+          "en": "I will take three."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Застывшие: on y va, ça y est, je m'en vais.",
+        "en": "Set phrases: on y va, ça y est, je m'en vais."
+      },
+      "example": {
+        "text": "Ça [y] est, j'ai fini !",
+        "translation": {
+          "ru": "Всё, готово!",
+          "en": "There, I am done!"
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/pronouns/y-and-en/y-en-combined",
+    "https://elon.io/grammar/french/pronouns/clitic-y/overview",
+    "https://elon.io/grammar/french/pronouns/clitic-en/overview"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}

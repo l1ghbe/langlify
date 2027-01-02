@@ -1,0 +1,504 @@
+{
+  "skill": "fr.words.time",
+  "sources": [
+    "https://elon.io/grammar/french/numbers/dates-and-time",
+    "https://elon.io/grammar/french/expressions/with-etre",
+    "https://elon.io/grammar/french/adverbs/time"
+  ],
+  "exercises": [
+    {
+      "id": "fr-tim-001",
+      "kind": "word",
+      "before": "Il est midi. On ",
+      "after": " ? J'ai faim.",
+      "options": [
+        "dort",
+        "mange",
+        "commence"
+      ],
+      "accepted": [
+        "mange"
+      ],
+      "translation": {
+        "ru": "Полдень. Поедим? Я хочу есть.",
+        "en": "It is noon. Shall we eat? I am hungry."
+      },
+      "reason": {
+        "ru": "Голоден, значит manger.",
+        "en": "Hungry means manger."
+      },
+      "mistakes": {
+        "dort": {
+          "ru": "Dormir это «спать».",
+          "en": "Dormir is “to sleep”."
+        },
+        "commence": {
+          "ru": "Commencer это «начинать».",
+          "en": "Commencer is “to begin”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-002",
+      "kind": "word",
+      "before": "8 h 30 : huit heures et ",
+      "after": ".",
+      "options": [
+        "quart",
+        "midi",
+        "demie"
+      ],
+      "accepted": [
+        "demie"
+      ],
+      "translation": {
+        "ru": "8:30. Половина девятого.",
+        "en": "8.30. Half past eight."
+      },
+      "reason": {
+        "ru": "Et demie: «и половина».",
+        "en": "Et demie: “and a half”."
+      },
+      "mistakes": {
+        "quart": {
+          "ru": "Quart это 15 минут.",
+          "en": "Quart is 15 minutes."
+        },
+        "midi": {
+          "ru": "Midi это полдень.",
+          "en": "Midi is noon."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-003",
+      "kind": "word",
+      "before": "9 h 15 : neuf heures et ",
+      "after": ".",
+      "options": [
+        "quart",
+        "demie",
+        "moins"
+      ],
+      "accepted": [
+        "quart"
+      ],
+      "translation": {
+        "ru": "9:15. Четверть десятого.",
+        "en": "9.15. A quarter past nine."
+      },
+      "reason": {
+        "ru": "Quart это четверть.",
+        "en": "Quart is a quarter."
+      },
+      "mistakes": {
+        "demie": {
+          "ru": "Demie это 30 минут.",
+          "en": "Demie is 30 minutes."
+        },
+        "moins": {
+          "ru": "Moins это «минус».",
+          "en": "Moins is “minus”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-004",
+      "kind": "word",
+      "before": "10 h 45 : onze heures ",
+      "after": " le quart.",
+      "options": [
+        "et",
+        "après",
+        "moins"
+      ],
+      "accepted": [
+        "moins"
+      ],
+      "translation": {
+        "ru": "10:45. Без четверти одиннадцать.",
+        "en": "10.45. A quarter to eleven."
+      },
+      "reason": {
+        "ru": "Одиннадцать минус четверть.",
+        "en": "Eleven minus a quarter."
+      },
+      "mistakes": {
+        "et": {
+          "ru": "Et прибавляет, а не отнимает.",
+          "en": "Et adds, it does not take away."
+        },
+        "après": {
+          "ru": "Après так не говорят.",
+          "en": "You do not use après here."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-005",
+      "kind": "word",
+      "before": "Après lundi vient ",
+      "after": ".",
+      "options": [
+        "mardi",
+        "jeudi",
+        "dimanche"
+      ],
+      "accepted": [
+        "mardi"
+      ],
+      "translation": {
+        "ru": "После понедельника идёт вторник.",
+        "en": "After Monday comes Tuesday."
+      },
+      "reason": {
+        "ru": "Lundi, mardi, mercredi.",
+        "en": "Lundi, mardi, mercredi."
+      },
+      "mistakes": {
+        "jeudi": {
+          "ru": "Jeudi это четверг.",
+          "en": "Jeudi is Thursday."
+        },
+        "dimanche": {
+          "ru": "Dimanche идёт перед lundi.",
+          "en": "Dimanche comes before lundi."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-006",
+      "kind": "word",
+      "before": "Le week-end, c'est samedi et ",
+      "after": ".",
+      "options": [
+        "vendredi",
+        "dimanche",
+        "mercredi"
+      ],
+      "accepted": [
+        "dimanche"
+      ],
+      "translation": {
+        "ru": "Выходные это суббота и воскресенье.",
+        "en": "The weekend is Saturday and Sunday."
+      },
+      "reason": {
+        "ru": "Dimanche это воскресенье.",
+        "en": "Dimanche is Sunday."
+      },
+      "mistakes": {
+        "vendredi": {
+          "ru": "Vendredi это пятница.",
+          "en": "Vendredi is Friday."
+        },
+        "mercredi": {
+          "ru": "Mercredi это среда.",
+          "en": "Mercredi is Wednesday."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-007",
+      "kind": "word",
+      "before": "Aujourd'hui c'est jeudi, ",
+      "after": " c'est vendredi.",
+      "options": [
+        "demain",
+        "hier",
+        "midi"
+      ],
+      "accepted": [
+        "demain"
+      ],
+      "translation": {
+        "ru": "Сегодня четверг, завтра пятница.",
+        "en": "Today is Thursday, tomorrow is Friday."
+      },
+      "reason": {
+        "ru": "Demain это завтра.",
+        "en": "Demain is tomorrow."
+      },
+      "mistakes": {
+        "hier": {
+          "ru": "Hier это вчера.",
+          "en": "Hier is yesterday."
+        },
+        "midi": {
+          "ru": "Midi это полдень.",
+          "en": "Midi is noon."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-008",
+      "kind": "word",
+      "before": "Le train part ",
+      "after": " quinze heures dix.",
+      "options": [
+        "en",
+        "à",
+        "dans"
+      ],
+      "accepted": [
+        "à"
+      ],
+      "translation": {
+        "ru": "Поезд отправляется в 15:10.",
+        "en": "The train leaves at 3.10 p.m."
+      },
+      "reason": {
+        "ru": "Во сколько: à.",
+        "en": "At what time: à."
+      },
+      "mistakes": {
+        "en": {
+          "ru": "En ставят перед месяцем.",
+          "en": "En goes before a month."
+        },
+        "dans": {
+          "ru": "Dans значило бы «через».",
+          "en": "Dans would mean “in, after”."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-009",
+      "kind": "word",
+      "before": "Je prends un café le ",
+      "after": ", au réveil.",
+      "options": [
+        "minuit",
+        "semaine",
+        "matin"
+      ],
+      "accepted": [
+        "matin"
+      ],
+      "translation": {
+        "ru": "Я пью кофе утром, как проснусь.",
+        "en": "I have a coffee in the morning, when I wake up."
+      },
+      "reason": {
+        "ru": "Le matin это утром.",
+        "en": "Le matin is in the morning."
+      },
+      "mistakes": {
+        "minuit": {
+          "ru": "Minuit это полночь.",
+          "en": "Minuit is midnight."
+        },
+        "semaine": {
+          "ru": "Semaine это «она».",
+          "en": "Semaine is a “she” word."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-010",
+      "kind": "word",
+      "before": "Il est trois ",
+      "after": ", l'école est finie dans une heure et demie.",
+      "options": [
+        "heure",
+        "heures",
+        "minutes"
+      ],
+      "accepted": [
+        "heures"
+      ],
+      "translation": {
+        "ru": "Три часа, школа заканчивается через полтора часа.",
+        "en": "It is three o'clock, and school ends in an hour and a half."
+      },
+      "reason": {
+        "ru": "Три: heures.",
+        "en": "Three: heures."
+      },
+      "mistakes": {
+        "heure": {
+          "ru": "Heure без s только для часа дня и ночи.",
+          "en": "Heure without s is only for one o'clock."
+        },
+        "minutes": {
+          "ru": "Il est и число говорят о часах.",
+          "en": "Il est with a number means the hours."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-011",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Oui, il a cinq ans.",
+        "Non, c'est mardi.",
+        "Oui, il est cinq heures."
+      ],
+      "accepted": [
+        "Oui, il est cinq heures."
+      ],
+      "say": "Vous avez l'heure ?",
+      "translation": {
+        "ru": "Не подскажете, который час?",
+        "en": "Do you have the time?"
+      },
+      "reason": {
+        "ru": "«Да, пять часов.»",
+        "en": "“Yes, it is five o'clock.”"
+      },
+      "mistakes": {
+        "Oui, il a cinq ans.": {
+          "ru": "Это «Да, ему пять лет.»",
+          "en": "This says “Yes, he is five.”"
+        },
+        "Non, c'est mardi.": {
+          "ru": "Это «Нет, сегодня вторник.»",
+          "en": "This says “No, it is Tuesday.”"
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-012",
+      "kind": "reply",
+      "before": "",
+      "after": "",
+      "options": [
+        "Jeudi, à dix-huit heures.",
+        "En voiture.",
+        "Hier soir."
+      ],
+      "accepted": [
+        "Jeudi, à dix-huit heures."
+      ],
+      "say": "On se voit quel jour ?",
+      "translation": {
+        "ru": "В какой день увидимся?",
+        "en": "What day shall we meet?"
+      },
+      "reason": {
+        "ru": "«В четверг, в шесть вечера.»",
+        "en": "“On Thursday, at six p.m.”"
+      },
+      "mistakes": {
+        "En voiture.": {
+          "ru": "Это «На машине.»",
+          "en": "This says “By car.”"
+        },
+        "Hier soir.": {
+          "ru": "Это «Вчера вечером.», уже поздно.",
+          "en": "This says “Last night.” Too late."
+        }
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-013",
+      "kind": "listen",
+      "accepted": [
+        "Le cours commence à neuf heures moins dix."
+      ],
+      "extra": [
+        "demi",
+        "heure"
+      ],
+      "translation": {
+        "ru": "Урок начинается без десяти девять.",
+        "en": "The class starts at ten to nine."
+      },
+      "reason": {
+        "ru": "Девять минус десять.",
+        "en": "Nine minus ten."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    },
+    {
+      "id": "fr-tim-014",
+      "kind": "listen",
+      "accepted": [
+        "Je ne travaille pas le vendredi après-midi."
+      ],
+      "extra": [
+        "la",
+        "soir"
+      ],
+      "translation": {
+        "ru": "По пятницам после обеда я не работаю.",
+        "en": "I do not work on Friday afternoons."
+      },
+      "reason": {
+        "ru": "Le vendredi: каждую пятницу.",
+        "en": "Le vendredi: every Friday."
+      },
+      "checks": [
+        "sources",
+        "second_reading"
+      ],
+      "human_reviewed": false
+    }
+  ]
+}

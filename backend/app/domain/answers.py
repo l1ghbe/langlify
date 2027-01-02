@@ -20,9 +20,14 @@ class Verdict(StrEnum):
         return self is Verdict.CORRECT
 
 
+# A phone types a curly apostrophe, and "œ" is not on most keyboards.
+_TYPED = str.maketrans({"’": "'", "œ": "oe"})
+
+
 def normalize(text: str) -> str:
-    """Ignore letter case, extra spaces and the final full stop."""
-    return re.sub(r"\s+", " ", text).strip().removesuffix(".").strip().lower()
+    """Ignore letter case, extra spaces, the final full stop and how a sign was typed."""
+    text = text.lower().translate(_TYPED)
+    return re.sub(r"\s+", " ", text).strip().removesuffix(".").strip()
 
 
 # Without the letters on the keyboard, Germans write "schoen" and "Strasse".

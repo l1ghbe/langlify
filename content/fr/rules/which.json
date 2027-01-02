@@ -1,0 +1,156 @@
+{
+  "skill": "fr.sentence.which",
+  "name": "qui, que, où",
+  "title": {
+    "ru": "Который: qui, que, où",
+    "en": "Who, which, where"
+  },
+  "idea": {
+    "text": {
+      "ru": "По-русски «который» меняется, а во французском есть готовые qui и que. Смотри, что дальше: глагол или «кто».",
+      "en": "French does not care about person or thing. Look at what comes next: a verb or a “who”."
+    },
+    "example": {
+      "text": "L'homme [qui] parle est mon père.",
+      "translation": {
+        "ru": "Мужчина, который говорит, мой отец.",
+        "en": "The man who is talking is my father."
+      }
+    }
+  },
+  "when": [
+    {
+      "text": {
+        "ru": "Дальше сразу глагол: qui.",
+        "en": "A verb comes next: qui."
+      },
+      "example": {
+        "text": "Le bus [qui] arrive est le nôtre.",
+        "translation": {
+          "ru": "Автобус, который подъезжает, наш.",
+          "en": "The bus that is coming is ours."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Дальше «кто» и глагол: que.",
+        "en": "A “who” and a verb come next: que."
+      },
+      "example": {
+        "text": "Le livre [que] tu lis est à moi.",
+        "translation": {
+          "ru": "Книга, которую ты читаешь, моя.",
+          "en": "The book you are reading is mine."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Место и время: où.",
+        "en": "Place and time: où."
+      },
+      "example": {
+        "text": "La ville [où] je suis né est petite.",
+        "translation": {
+          "ru": "Город, где я родился, маленький.",
+          "en": "The town where I was born is small."
+        }
+      }
+    }
+  ],
+  "tables": [
+    {
+      "title": {
+        "ru": "Две фразы в одну",
+        "en": "Two sentences into one"
+      },
+      "rows": [
+        {
+          "who": {
+            "ru": "qui",
+            "en": "qui"
+          },
+          "base": "une amie, elle chante",
+          "form": "une amie [qui] chante"
+        },
+        {
+          "who": {
+            "ru": "que",
+            "en": "que"
+          },
+          "base": "un film, j'aime ce film",
+          "form": "un film [que] j'aime"
+        },
+        {
+          "who": {
+            "ru": "où, место",
+            "en": "où, a place"
+          },
+          "base": "un bar, on danse là",
+          "form": "un bar [où] on danse"
+        },
+        {
+          "who": {
+            "ru": "où, время",
+            "en": "où, a time"
+          },
+          "base": "le jour, il est parti ce jour",
+          "form": "le jour [où] il est parti"
+        }
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "text": {
+        "ru": "Que перед гласной: qu'. Qui не сокращается никогда.",
+        "en": "Que becomes qu' before a vowel. Qui never shortens."
+      },
+      "example": {
+        "text": "La fille [qu']il aime s'appelle Zoé.",
+        "translation": {
+          "ru": "Девушку, которую он любит, зовут Зоэ.",
+          "en": "The girl he loves is called Zoé."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "Que нельзя выкинуть, как which в английском.",
+        "en": "You cannot drop que the way English drops “that”."
+      },
+      "example": {
+        "text": "Le vin [que] j'ai acheté est bon.",
+        "translation": {
+          "ru": "Вино, которое я купил, хорошее.",
+          "en": "The wine I bought is good."
+        }
+      }
+    },
+    {
+      "text": {
+        "ru": "С que форма прошлого меняется вслед за вещью: la robe que j'ai achetée.",
+        "en": "With que the past form agrees with the thing: la robe que j'ai achetée."
+      },
+      "example": {
+        "text": "Les photos [que] tu as pris[es] sont belles.",
+        "translation": {
+          "ru": "Фотографии, которые ты сделал, красивые.",
+          "en": "The photos you took are beautiful."
+        }
+      }
+    }
+  ],
+  "sources": [
+    "https://elon.io/grammar/french/complex/relative-clauses",
+    "https://elon.io/grammar/french/syntax/relative-clauses",
+    "https://elon.io/grammar/french/pronouns/relative/qui-vs-que",
+    "https://elon.io/grammar/french/pronouns/relative/ou"
+  ],
+  "checks": [
+    "sources",
+    "second_reading"
+  ],
+  "human_reviewed": false
+}
