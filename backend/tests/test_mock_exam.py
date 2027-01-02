@@ -121,3 +121,8 @@ def test_the_second_test_is_as_long_as_the_exam_and_has_its_own_result(client: T
     second = client.get(URL.replace("first", "second")).json()
     assert not second["is_started"]
     assert client.get(URL).json()["is_started"]
+
+
+def test_only_a_shorter_exam_says_that_it_is_shorter(client: TestClient) -> None:
+    assert client.get(URL).json()["is_full"] is False
+    assert client.get(URL.replace("first", "second")).json()["is_full"] is True

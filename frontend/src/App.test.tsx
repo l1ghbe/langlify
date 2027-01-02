@@ -4,6 +4,7 @@ import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, expect, test, vi } from "vitest";
 import { App } from "./App";
 import { api, type ExamPage, type HomeData } from "./api/client";
+import { forgetDrafts } from "./device";
 
 const part = (code: string, level = "A1", total = 10, answered = 0) => ({
   code,
@@ -551,4 +552,21 @@ test("a key is guessed from three pairs, and the rule comes after the guess", as
   await user.click(screen.getByRole("button", { name: "Следующий ключ" }));
   expect(screen.queryByText("Почему")).toBeNull();
   expect(screen.getByRole("button", { name: "мышь" }).hasAttribute("disabled")).toBe(false);
+});
+
+test("a link to another language offers to open it there", async () => {
+  const learn = vi.spyOn(api, "learn").mockResolvedValue({ ...me, target_language: "de", level: "A2" });
+  window.history.replaceState(null, "", "/de/case/dative");
+  renderApp();
+  await userEvent.click(await screen.findByRole("button", { name: "Открыть: Немецкий" }));
+  expect(learn.mock.calls[0]?.[0]).toBe("de");
+  await waitFor(() => expect(window.location.pathname).toBe("/de/case/dative"));
+});
+
+test("the next person does not find the drafts of the last one", async () => {
+  sessionStorage.setItem("level-test.pl.A1", "{}");
+  sessionStorage.setItem("something-else", "stays");
+  forgetDrafts();
+  expect(Object.keys(sessionStorage)).toEqual(["something-else"]);
+  sessionStorage.clear();
 });

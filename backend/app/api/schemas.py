@@ -126,6 +126,9 @@ class MeUpdate(BaseModel):
     ui_language: BaseLanguage | None = None
     # Another language brings back its own level and goal.
     target_language: str | None = None
+    # The language that the page shows. Another tab may have changed it, and then a level would go
+    # to the wrong one.
+    language: str | None = None
     level: str | None = None
     # Sent as null: no exam is planned. Its date goes with it.
     exam: str | None = None
@@ -956,7 +959,7 @@ class LetterPageOut(BaseModel):
 
 class AttemptIn(BaseModel):
     # Empty: a word without an ending can be the right form, as in "il répond".
-    answer: str = Field(max_length=200)
+    answer: str = Field(max_length=200, pattern=r"^[^\x00]*$")
 
 
 class ReportIn(BaseModel):
@@ -1172,6 +1175,8 @@ class TestTryOut(BaseModel):
 class ExamTestOut(BaseModel):
     title: str
     pass_percent: int
+    # As long as the state exam. A shorter one says that it is shorter.
+    is_full: bool
     is_started: bool
     is_finished: bool
     parts: list[TestPartOut]
@@ -1191,6 +1196,12 @@ class ExamTestOut(BaseModel):
         return cls(
             title=title,
             pass_percent=latest.page.pass_percent,
+            is_full=all(
+                item.part.minutes >= real.minutes
+                for item in latest.parts
+                for real in latest.page.parts
+                if real.code == item.part.part
+            ),
             is_started=latest.started_at is not None,
             is_finished=done,
             parts=[

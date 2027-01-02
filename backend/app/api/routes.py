@@ -135,6 +135,8 @@ def read_me(user: UserDep, settings: SettingsDep) -> MeOut:
 def update_me(
     changes: MeUpdate, session: SessionDep, user: UserDep, settings: SettingsDep
 ) -> MeOut:
+    if changes.language is not None and changes.language != user.target_language:
+        raise HTTPException(status_code=409, detail="another_language")
     if changes.target_language is not None:
         try:
             learn_language(session, user, changes.target_language)

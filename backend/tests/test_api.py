@@ -446,3 +446,11 @@ def test_nobody_is_asked_to_listen_without_a_recording(client: TestClient) -> No
     french = client.get("/api/skills/fr.words.about").json()["exercises"]
     assert "listen" not in [item["kind"] for item in french]
     assert not any(item["is_translation_hidden"] for item in french if item["kind"] == "order")
+
+
+def test_a_level_never_goes_to_the_language_of_another_tab(client: TestClient) -> None:
+    client.patch("/api/me", json={"target_language": "de"})
+    late = client.patch("/api/me", json={"language": "pl", "level": "A0"})
+    assert (late.status_code, late.json()["detail"]) == (409, "another_language")
+    assert client.get("/api/me").json()["level"] is None
+    assert client.patch("/api/me", json={"language": "de", "level": "A1"}).status_code == 200

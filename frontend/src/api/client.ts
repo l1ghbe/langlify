@@ -664,7 +664,8 @@ export const api = {
   deleteAccount: (proof: { password: string } | { email: string }) =>
     request<void>("/auth/delete-account", "POST", proof),
   setMe: (changes: MeChanges) => request<Me>("/me", "PATCH", changes),
-  setStart: (start: Start) => request<Me>("/me", "PATCH", start),
+  /** The language goes with the level: another tab may have opened another language. */
+  setStart: (start: Start, language: string | null) => request<Me>("/me", "PATCH", { ...start, language }),
   setGoal: (goal: ExamGoal) => request<Me>("/me", "PATCH", goal),
   level: (code: string) => request<LevelPage>(`/levels/${code}`),
   saveLevelDraft: (code: string, prompt: string, draft: ExamDraft) =>

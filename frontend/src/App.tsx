@@ -10,7 +10,7 @@ import {
   type Start,
   type Topic,
 } from "./api/client";
-import { rememberAccount } from "./device";
+import { forgetDrafts, rememberAccount } from "./device";
 import { AccountMenu } from "./components/AccountMenu";
 import { AuthScreen } from "./components/AuthScreen";
 import { Brand } from "./components/Brand";
@@ -27,6 +27,7 @@ import { LevelPrompt, LevelScreen } from "./components/LevelScreen";
 import { LevelTest } from "./components/LevelTest";
 import type { Learn } from "./components/Plan";
 import { Notice } from "./components/Notice";
+import { OtherLanguage } from "./components/OtherLanguage";
 import { Practice } from "./components/Practice";
 import { ProfileScreen } from "./components/ProfileScreen";
 import { SectionScreen, TopicScreen, TopicsScreen } from "./components/SectionScreen";
@@ -180,11 +181,13 @@ function Content({ home, screen, me, onStart, onGoal, onChange, onDeleted, onLea
       return <LanguageChoice current={me.target_language} onChosen={onLearn} />;
     case "unknown":
       return (
-        <Notice title={t("notFoundTitle")} text={t("notFound")}>
-          <Link className="primary" href={HOME}>
-            {t("toHome")}
-          </Link>
-        </Notice>
+        <OtherLanguage current={home.language} onLearn={onLearn}>
+          <Notice title={t("notFoundTitle")} text={t("notFound")}>
+            <Link className="primary" href={HOME}>
+              {t("toHome")}
+            </Link>
+          </Notice>
+        </OtherLanguage>
       );
   }
 }
@@ -246,7 +249,8 @@ function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
   });
   const signOut = useMutation({ mutationFn: api.signOut, onSuccess: onSignedOut });
   const setStart = useMutation({
-    mutationFn: api.setStart,
+    mutationFn: (start: Start) => api.setStart(start, me.target_language),
+    onError: () => queryClient.invalidateQueries({ queryKey: ["me"] }),
     onSuccess: (updated) => {
       queryClient.setQueryData(["me"], updated);
       // The next topic follows the level.
@@ -282,6 +286,10 @@ function SignedIn({ me, onSignedOut, onLearn }: SignedInProps) {
               ? t("stories")
               : screen.kind === "story"
                 ? screen.story.title
+                : "level" in screen
+                  ? screen.level.code
+                  : screen.kind === "language"
+                    ? t("languageAbout")
                 : home.data && screen.kind === "unknown"
                   ? t("notFoundTitle")
                   : null;
@@ -416,7 +424,8 @@ function SignedOut({ language, onLanguage, onSignedIn }: SignedOutProps) {
 
 export function App() {
   const queryClient = useQueryClient();
-  const me = useQuery({ queryKey: ["me"], queryFn: api.me });
+  // Another tab may have changed the language.
+  const me = useQuery({ queryKey: ["me"], queryFn: api.me, refetchOnWindowFocus: true });
   // Chosen or guessed before the account tells it.
   const [guess, setGuess] = useState(guessLanguage);
   const language = me.data?.ui_language ?? guess;
@@ -458,6 +467,7 @@ export function App() {
           }}
           onSignedOut={() => {
             setGuess(language);
+            forgetDrafts();
             navigate(HOME);
             setUser(null);
           }}
